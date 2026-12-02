@@ -1,61 +1,70 @@
 {
   "schemaVersion": 1,
-  "id": "ru-sentences-everyday",
+  "id": "ru-sentences-travel",
   "title": "여행과 식당",
+  "level": "A1",
+  "topic": "여행",
+  "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
   "items": [
     {
-      "id": "ru-sentences-toilet",
+      "id": "ru-sentences-travel-toilet",
       "locale": "ru-RU",
       "type": "sentences",
       "level": "A1",
       "text": "Где туалет?",
       "translation": "화장실이 어디예요?",
-      "pronunciation": "gde tualét"
+      "pronunciation": "gde tualét",
+      "note": "Где = 어디. 명사만 바꿔 길을 물을 수 있어요."
     },
     {
-      "id": "ru-sentences-price",
+      "id": "ru-sentences-travel-price",
       "locale": "ru-RU",
       "type": "sentences",
       "level": "A1",
       "text": "Сколько это стоит?",
       "translation": "이거 얼마예요?",
-      "pronunciation": "skól’ka éta stóit"
+      "pronunciation": "skól’ka éta stóit",
+      "note": "가격을 묻는 기본 표현이에요. Сколько = 얼마나."
     },
     {
-      "id": "ru-sentences-menu",
+      "id": "ru-sentences-travel-menu",
       "locale": "ru-RU",
       "type": "sentences",
       "level": "A1",
       "text": "Можно меню, пожалуйста?",
       "translation": "메뉴판 좀 주시겠어요?",
-      "pronunciation": "mózhna menyú, pazhálusta"
+      "pronunciation": "mózhna menyú, pazhálusta",
+      "note": "Можно + 명사 = ~ 주실 수 있나요?"
     },
     {
-      "id": "ru-sentences-not-understand",
+      "id": "ru-sentences-travel-not-understand",
       "locale": "ru-RU",
       "type": "sentences",
       "level": "A1",
       "text": "Я не понимаю.",
       "translation": "이해하지 못했어요.",
-      "pronunciation": "ya ni panimáyu"
+      "pronunciation": "ya ni panimáyu",
+      "note": "не는 동사 앞에 두어 부정해요."
     },
     {
-      "id": "ru-sentences-slowly",
+      "id": "ru-sentences-travel-slowly",
       "locale": "ru-RU",
       "type": "sentences",
       "level": "A1",
       "text": "Говорите медленнее, пожалуйста.",
       "translation": "좀 더 천천히 말해 주세요.",
-      "pronunciation": "gavarítye médlinniye, pazhálusta"
+      "pronunciation": "gavarítye médlinniye, pazhálusta",
+      "note": "медленнее는 ‘더 천천히’라는 비교급이에요."
     },
     {
-      "id": "ru-sentences-delicious",
+      "id": "ru-sentences-travel-delicious",
       "locale": "ru-RU",
       "type": "sentences",
       "level": "A1",
       "text": "Очень вкусно!",
       "translation": "정말 맛있어요!",
-      "pronunciation": "óchen’ fkúsna"
+      "pronunciation": "óchen’ fkúsna",
+      "note": "вкусно의 в는 [f]로 소리 나요."
     }
   ]
 }

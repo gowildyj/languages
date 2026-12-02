@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-food",
+  "title": "음식과 음료",
+  "level": "A1",
+  "topic": "음식",
+  "description": "식당과 카페에서 바로 쓰는 기본 단어예요.",
+  "items": [
+    {
+      "id": "th-vocabulary-food-water",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "น้ำ",
+      "translation": "물",
+      "pronunciation": "náam",
+      "image": {
+        "path": "media/images/water.webp",
+        "alt": "유리잔에 담긴 물"
+      },
+      "examples": [
+        {
+          "text": "ขอน้ำหนึ่งแก้วค่ะ",
+          "translation": "물 한 잔 주세요.",
+          "pronunciation": "khɔ̌ɔ náam nʉ̀ng kɛ̂ɛw khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-food-coffee",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "กาแฟ",
+      "translation": "커피",
+      "pronunciation": "kaa-fɛɛ",
+      "image": {
+        "path": "media/images/coffee.webp",
+        "alt": "커피 한 잔"
+      },
+      "examples": [
+        {
+          "text": "ฉันดื่มกาแฟทุกเช้า",
+          "translation": "저는 매일 아침 커피를 마셔요.",
+          "pronunciation": "chǎn dʉ̀ʉm kaa-fɛɛ thúk cháo"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-food-orange",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ส้ม",
+      "translation": "오렌지",
+      "pronunciation": "sôm",
+      "image": {
+        "path": "media/images/orange.webp",
+        "alt": "오렌지"
+      },
+      "examples": [
+        {
+          "text": "ส้มนี้หวานมาก",
+          "translation": "이 오렌지는 아주 달아요.",
+          "pronunciation": "sôm níi wǎan mâak"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-food-rice",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ข้าว",
+      "translation": "밥, 쌀",
+      "pronunciation": "khâaw",
+      "note": "태국에서 ‘กินข้าวหรือยัง(밥 먹었어요?)’은 안부 인사처럼 쓰여요.",
+      "examples": [
+        {
+          "text": "กินข้าวหรือยัง",
+          "translation": "밥 먹었어요?",
+          "pronunciation": "kin khâaw rʉ̌ʉ yang"
+        }
+      ]
+    }
+  ]
+}

@@ -3,15 +3,14 @@ import { useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { PageTitle, TopBar } from '../../components/layout/TopBar.tsx'
 import { PlaybackSettings } from '../../components/learning/PlaybackSettings.tsx'
-import { LanguageBadge } from '../../components/ui/LanguageBadge.tsx'
+import { LanguageFlag } from '../../components/ui/LanguageFlag.tsx'
 import { Segmented } from '../../components/ui/Segmented.tsx'
 import { Sheet } from '../../components/ui/Sheet.tsx'
-import { Switch } from '../../components/ui/Switch.tsx'
 import { createBackup, resetLearning, restoreBackup } from '../../core/storage/backup.ts'
 import { GOALS, prefsStore } from '../../core/storage/prefs.ts'
-import { viewStore } from '../../core/storage/view.ts'
-import { usePrefs, useProgress, useView } from '../../hooks/stores.ts'
+import { usePrefs, useProgress } from '../../hooks/stores.ts'
 import { useCatalog } from '../../hooks/useLanguage.ts'
+import { Templates } from './Templates.tsx'
 import { VoiceStatus } from './VoiceStatus.tsx'
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
@@ -24,7 +23,6 @@ function Section({ title, children }: { title: string; children: React.ReactNode
 export function SettingsPage() {
   const catalog = useCatalog()
   const prefs = usePrefs()
-  const view = useView()
   const { favorites, heard } = useProgress()
   const file = useRef<HTMLInputElement>(null)
   const [message, setMessage] = useState<{ tone: 'ok' | 'error'; text: string }>()
@@ -53,7 +51,7 @@ export function SettingsPage() {
 
     <Section title="학습">
       <Link to="/languages" className="-mx-2 flex min-h-14 items-center gap-3 rounded-2xl px-2 hover:bg-bg-2">
-        {current ? <LanguageBadge language={current} /> : <span className="size-10 rounded-full bg-bg-2" />}
+        {current ? <LanguageFlag language={current} /> : <span className="size-10 rounded-full bg-bg-2" />}
         <span className="flex-1"><span className="block text-sm text-ink-2">학습 언어</span><span className="block text-[17px] font-extrabold">{current?.name ?? '선택 안 함'}</span></span>
         <ChevronRight size={22} className="text-ink-3" />
       </Link>
@@ -66,14 +64,12 @@ export function SettingsPage() {
 
     <Section title="재생"><div className="py-1"><PlaybackSettings /></div></Section>
 
-    <Section title="화면">
-      <Switch label="발음 표기" description="원문 아래에 로마자·병음·발음 기호 표시" checked={view.pronunciation} onChange={() => viewStore.toggle('pronunciation')} />
-    </Section>
-
     <Section title="기기 음성">
       {catalog.value && <VoiceStatus languages={catalog.value.languages} />}
-      <p className="mt-2 text-[13px] leading-relaxed text-ink-3">음성은 기기와 브라우저에 설치된 TTS 음성을 사용해요. 음성이 없으면 기기 설정의 텍스트 음성 변환에서 해당 언어를 추가하세요.</p>
+      <p className="mt-2 text-[13px] leading-relaxed text-ink-3">기기와 브라우저에 설치된 TTS 음성을 사용해요. 발음이 어색하면 다른 음성을 골라 보세요. 음성이 없으면 기기 설정의 텍스트 음성 변환에서 언어를 추가하세요.</p>
     </Section>
+
+    <Section title="콘텐츠 등록 양식"><Templates /></Section>
 
     <Section title="데이터">
       <p className="text-[15px] text-ink-2">학습 기록은 이 브라우저에만 저장돼요. 즐겨찾기 {favorites.length}개 · 들은 항목 {heard.length}개</p>

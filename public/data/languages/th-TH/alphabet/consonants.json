@@ -2,10 +2,12 @@
   "schemaVersion": 1,
   "id": "th-alphabet-consonants",
   "title": "자음",
-  "intro": "태국어 자음은 이름에 대표 단어가 붙어 있습니다. 중·고·저 자음 등급은 성조를 정하는 기준입니다.",
+  "level": "A1",
+  "topic": "문자",
+  "description": "자음 이름에는 대표 단어가 붙어 있어요. 중·고·저 자음 등급은 성조를 정하는 기준이에요.",
   "items": [
     {
-      "id": "th-alphabet-ko-kai",
+      "id": "th-alphabet-consonants-ko-kai",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -20,7 +22,7 @@
       }
     },
     {
-      "id": "th-alphabet-kho-khai",
+      "id": "th-alphabet-consonants-kho-khai",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -35,7 +37,7 @@
       }
     },
     {
-      "id": "th-alphabet-kho-khuat",
+      "id": "th-alphabet-consonants-kho-khuat",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -51,7 +53,7 @@
       }
     },
     {
-      "id": "th-alphabet-kho-khwai",
+      "id": "th-alphabet-consonants-kho-khwai",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -66,7 +68,7 @@
       }
     },
     {
-      "id": "th-alphabet-kho-khon",
+      "id": "th-alphabet-consonants-kho-khon",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -82,7 +84,7 @@
       }
     },
     {
-      "id": "th-alphabet-ngo-ngu",
+      "id": "th-alphabet-consonants-ngo-ngu",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -97,7 +99,7 @@
       }
     },
     {
-      "id": "th-alphabet-cho-chan",
+      "id": "th-alphabet-consonants-cho-chan",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -112,7 +114,7 @@
       }
     },
     {
-      "id": "th-alphabet-cho-ching",
+      "id": "th-alphabet-consonants-cho-ching",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -127,7 +129,7 @@
       }
     },
     {
-      "id": "th-alphabet-cho-chang",
+      "id": "th-alphabet-consonants-cho-chang",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -142,7 +144,7 @@
       }
     },
     {
-      "id": "th-alphabet-do-dek",
+      "id": "th-alphabet-consonants-do-dek",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -157,7 +159,7 @@
       }
     },
     {
-      "id": "th-alphabet-to-tao",
+      "id": "th-alphabet-consonants-to-tao",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -172,7 +174,7 @@
       }
     },
     {
-      "id": "th-alphabet-tho-thung",
+      "id": "th-alphabet-consonants-tho-thung",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -187,7 +189,7 @@
       }
     },
     {
-      "id": "th-alphabet-tho-thahan",
+      "id": "th-alphabet-consonants-tho-thahan",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -202,7 +204,7 @@
       }
     },
     {
-      "id": "th-alphabet-no-nu",
+      "id": "th-alphabet-consonants-no-nu",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -217,7 +219,7 @@
       }
     },
     {
-      "id": "th-alphabet-bo-baimai",
+      "id": "th-alphabet-consonants-bo-baimai",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -232,7 +234,7 @@
       }
     },
     {
-      "id": "th-alphabet-po-pla",
+      "id": "th-alphabet-consonants-po-pla",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -247,7 +249,7 @@
       }
     },
     {
-      "id": "th-alphabet-mo-ma",
+      "id": "th-alphabet-consonants-mo-ma",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -262,7 +264,7 @@
       }
     },
     {
-      "id": "th-alphabet-ro-ruea",
+      "id": "th-alphabet-consonants-ro-ruea",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -277,7 +279,7 @@
       }
     },
     {
-      "id": "th-alphabet-so-suea",
+      "id": "th-alphabet-consonants-so-suea",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -292,7 +294,7 @@
       }
     },
     {
-      "id": "th-alphabet-ho-hip",
+      "id": "th-alphabet-consonants-ho-hip",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -307,7 +309,7 @@
       }
     },
     {
-      "id": "th-alphabet-o-ang",
+      "id": "th-alphabet-consonants-o-ang",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",

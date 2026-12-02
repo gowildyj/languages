@@ -2,60 +2,69 @@
   "schemaVersion": 1,
   "id": "ru-sentences-greetings",
   "title": "인사",
+  "level": "A1",
+  "topic": "인사",
+  "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
   "items": [
     {
-      "id": "ru-sentences-hello",
+      "id": "ru-sentences-greetings-hello",
       "locale": "ru-RU",
       "type": "sentences",
       "level": "A1",
       "text": "Здравствуйте!",
       "translation": "안녕하세요.",
-      "pronunciation": "zdrástvuyte"
+      "pronunciation": "zdrástvuyte",
+      "note": "처음 보는 사람이나 윗사람에게 쓰는 정중한 인사예요. 첫 в는 발음하지 않아요."
     },
     {
-      "id": "ru-sentences-hi",
+      "id": "ru-sentences-greetings-hi",
       "locale": "ru-RU",
       "type": "sentences",
       "level": "A1",
       "text": "Привет!",
       "translation": "안녕! (친한 사이)",
-      "pronunciation": "privét"
+      "pronunciation": "privét",
+      "note": "친구·가족 사이의 반말 인사예요. 처음 보는 사람에게는 쓰지 않아요."
     },
     {
-      "id": "ru-sentences-thanks",
+      "id": "ru-sentences-greetings-thanks",
       "locale": "ru-RU",
       "type": "sentences",
       "level": "A1",
       "text": "Спасибо!",
       "translation": "감사합니다.",
-      "pronunciation": "spasíba"
+      "pronunciation": "spasíba",
+      "note": "더 정중하게는 Большое спасибо(정말 감사합니다)."
     },
     {
-      "id": "ru-sentences-please",
+      "id": "ru-sentences-greetings-please",
       "locale": "ru-RU",
       "type": "sentences",
       "level": "A1",
       "text": "Пожалуйста.",
       "translation": "천만에요. / 부탁합니다.",
-      "pronunciation": "pazhálusta"
+      "pronunciation": "pazhálusta",
+      "note": "‘천만에요’와 ‘부탁합니다’ 두 가지 뜻으로 써요."
     },
     {
-      "id": "ru-sentences-how-are-you",
+      "id": "ru-sentences-greetings-how-are-you",
       "locale": "ru-RU",
       "type": "sentences",
       "level": "A1",
       "text": "Как дела?",
       "translation": "어떻게 지내요?",
-      "pronunciation": "kak dilá"
+      "pronunciation": "kak dilá",
+      "note": "아는 사이의 안부 인사예요. 대답은 Хорошо(좋아요)."
     },
     {
-      "id": "ru-sentences-nice-to-meet",
+      "id": "ru-sentences-greetings-nice-to-meet",
       "locale": "ru-RU",
       "type": "sentences",
       "level": "A1",
       "text": "Очень приятно.",
       "translation": "만나서 반가워요.",
-      "pronunciation": "óchen’ priyátna"
+      "pronunciation": "óchen’ priyátna",
+      "note": "소개를 받은 뒤 ‘반갑습니다’라고 할 때 써요."
     }
   ]
 }

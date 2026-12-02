@@ -1,0 +1,72 @@
+import { ChevronRight, GalleryHorizontal, Lightbulb } from 'lucide-react'
+import { useEffect, useMemo } from 'react'
+import { Link, Navigate, useParams } from 'react-router-dom'
+import { TopBar } from '../../components/layout/TopBar.tsx'
+import { PlayAllButton } from '../../components/learning/PlayAllButton.tsx'
+import { CardList, StudyCard } from '../../components/learning/StudyCard.tsx'
+import { StudyToolbar } from '../../components/learning/StudyToolbar.tsx'
+import { LoadError, Loading } from '../../components/ui/Status.tsx'
+import { toTracks } from '../../core/content/tracks.ts'
+import { progress } from '../../core/progress/store.ts'
+import { useLanguage, useUnit } from '../../hooks/useLanguage.ts'
+import { DialogueView } from '../dialogues/DialogueView.tsx'
+import { CARD_MODULES, LEVEL_LABELS } from './meta.ts'
+
+export function UnitPage() {
+  const { locale: param, module: type, unit: unitId } = useParams()
+  const { locale, config, language, invalid } = useLanguage(param)
+  const { module, unit, collection } = useUnit(config.value, type, unitId)
+  const tracks = useMemo(() => collection.value ? toTracks(collection.value.items) : [], [collection.value])
+
+  useEffect(() => { if (locale && module) progress.visit(locale, module.type) }, [locale, module])
+
+  if (invalid) return <Navigate replace to="/languages" />
+  if (config.value && (!module || !unit)) return <Navigate replace to={module ? `/learn/${locale}/${module.type}` : `/learn/${locale}`} />
+  const top = <TopBar back={`/learn/${param}/${type}`} title={module?.title} />
+  if (config.error) return <>{top}<LoadError retry={config.retry} /></>
+  if (!config.value || !module || !unit || !language || !locale) return <>{top}<Loading /></>
+
+  const data = collection.value
+  const cards = CARD_MODULES.includes(module.type)
+  const position = module.units.indexOf(unit)
+  const next = module.units[position + 1]
+  const listen = <PlayAllButton tracks={tracks} queueId={unit.id} onStart={() => progress.listened(locale, module.type)}
+    label={module.type === 'dialogues' ? '대화 듣기' : module.type === 'grammar' ? '예문 듣기' : '전체 듣기'} className="w-full" />
+
+  return <div data-module={module.type}>
+    {top}
+    <header className="pt-1 pb-5">
+      <p className="flex items-center gap-2 text-sm font-bold text-mod">
+        <span>{unit.level} {LEVEL_LABELS[unit.level]}</span>{unit.topic && <><span className="text-ink-3">·</span><span>{unit.topic}</span></>}
+      </p>
+      <h1 className="mt-1 text-[26px] leading-tight font-extrabold tracking-tight">{unit.title}</h1>
+      {unit.description && <p className="mt-1.5 text-[15px] leading-relaxed text-ink-2">{unit.description}</p>}
+    </header>
+
+    {collection.error ? <LoadError retry={collection.retry} /> : !data ? <Loading /> : <>
+      {module.type === 'grammar' && (data.explanation?.length || data.points?.length) ? <section aria-label="설명" className="mb-7">
+        <div className="space-y-3.5 text-[16px] leading-[1.8]">{data.explanation?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
+        {data.points && <div className="mt-5 rounded-[20px] bg-mod-soft p-5">
+          <p className="mb-2 flex items-center gap-2 text-sm font-extrabold text-mod"><Lightbulb size={17} strokeWidth={2.4} />핵심 정리</p>
+          <ul className="space-y-1.5">{data.points.map((point) => <li key={point} className="flex gap-2.5 text-[15px] leading-relaxed font-semibold">
+            <span aria-hidden className="mt-[0.6em] size-1.5 shrink-0 rounded-full bg-mod" />{point}</li>)}</ul>
+        </div>}
+        <h2 className="mt-8 text-lg font-extrabold">예문</h2>
+      </section> : null}
+
+      <div className={cards ? 'mb-4 grid grid-cols-2 gap-3' : 'mb-4'}>
+        {listen}
+        {cards && <Link to={`/cards/${locale}/${module.type}/${unit.id}`} className="btn btn-ghost"><GalleryHorizontal size={18} />카드 보기</Link>}
+      </div>
+      <StudyToolbar languageName={language.name} />
+
+      {module.type === 'dialogues' ? <DialogueView items={data.items} tracks={tracks} />
+        : <CardList>{data.items.map((item, index) => <StudyCard key={item.id} item={item} track={tracks[index]} showMark={cards} />)}</CardList>}
+
+      {next && <Link to={`/learn/${locale}/${module.type}/${next.id}`} className="press mt-8 flex items-center gap-3 p-4">
+        <span className="min-w-0 flex-1"><span className="block text-sm font-bold text-ink-3">다음 단원</span><span className="block truncate text-[17px] font-extrabold">{next.title}</span></span>
+        <ChevronRight size={22} className="text-ink-3" />
+      </Link>}
+    </>}
+  </div>
+}

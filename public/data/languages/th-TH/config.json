@@ -4,48 +4,146 @@
   "direction": "ltr",
   "modules": [
     {
-      "type": "sentences",
-      "title": "문장",
-      "description": "바로 쓰는 표현을 듣고 따라 하기",
-      "collections": [
-        "data/languages/th-TH/sentences/greetings.json",
-        "data/languages/th-TH/sentences/everyday.json"
-      ]
-    },
-    {
-      "type": "vocabulary",
-      "title": "단어",
-      "description": "목록과 이미지 카드로 익히기",
-      "collections": [
-        "data/languages/th-TH/vocabulary/basics.json"
-      ]
-    },
-    {
       "type": "alphabet",
-      "title": "문자·발음",
+      "title": "문자",
       "description": "글자와 소리를 하나씩 듣기",
-      "collections": [
-        "data/languages/th-TH/alphabet/consonants.json",
-        "data/languages/th-TH/alphabet/vowels.json",
-        "data/languages/th-TH/alphabet/tones.json"
-      ]
-    },
-    {
-      "type": "dialogues",
-      "title": "회화",
-      "description": "화자별 목소리로 짧은 대화 듣기",
-      "collections": [
-        "data/languages/th-TH/dialogues/cafe.json",
-        "data/languages/th-TH/dialogues/intro.json"
+      "units": [
+        {
+          "id": "th-alphabet-consonants",
+          "title": "자음",
+          "level": "A1",
+          "topic": "문자",
+          "description": "자음 이름에는 대표 단어가 붙어 있어요. 중·고·저 자음 등급은 성조를 정하는 기준이에요.",
+          "path": "data/languages/th-TH/alphabet/consonants.json",
+          "count": 21
+        },
+        {
+          "id": "th-alphabet-vowels",
+          "title": "모음",
+          "level": "A1",
+          "topic": "문자",
+          "description": "모음은 자음의 앞·뒤·위·아래에 붙어요. ◌ 자리에 자음이 들어갑니다.",
+          "path": "data/languages/th-TH/alphabet/vowels.json",
+          "count": 9
+        },
+        {
+          "id": "th-alphabet-tones",
+          "title": "성조 부호",
+          "level": "A1",
+          "topic": "문자",
+          "description": "같은 부호라도 자음 등급에 따라 성조가 달라져요. 예시는 중자음 ก 기준이에요.",
+          "path": "data/languages/th-TH/alphabet/tones.json",
+          "count": 4
+        }
       ]
     },
     {
       "type": "grammar",
       "title": "문법",
-      "description": "핵심 규칙과 예문",
-      "collections": [
-        "data/languages/th-TH/grammar/polite.json",
-        "data/languages/th-TH/grammar/negation.json"
+      "description": "규칙을 이해하고 예문으로 익히기",
+      "units": [
+        {
+          "id": "th-grammar-polite",
+          "title": "정중한 어미 ครับ · ค่ะ · คะ",
+          "level": "A1",
+          "topic": "문장 끝",
+          "description": "말하는 사람의 성별에 따라 달라지는 공손 어미",
+          "path": "data/languages/th-TH/grammar/polite.json",
+          "count": 4
+        },
+        {
+          "id": "th-grammar-negation",
+          "title": "부정문 ไม่",
+          "level": "A1",
+          "topic": "문장 구조",
+          "description": "동사·형용사 앞에 ไม่ 하나로 만드는 부정",
+          "path": "data/languages/th-TH/grammar/negation.json",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "단어",
+      "description": "주제별 단어와 예문",
+      "units": [
+        {
+          "id": "th-vocabulary-food",
+          "title": "음식과 음료",
+          "level": "A1",
+          "topic": "음식",
+          "description": "식당과 카페에서 바로 쓰는 기본 단어예요.",
+          "path": "data/languages/th-TH/vocabulary/food.json",
+          "count": 4
+        },
+        {
+          "id": "th-vocabulary-people",
+          "title": "사람과 동물",
+          "level": "A1",
+          "topic": "사람",
+          "description": "주변 사람과 동물을 가리키는 단어예요.",
+          "path": "data/languages/th-TH/vocabulary/people.json",
+          "count": 4
+        },
+        {
+          "id": "th-vocabulary-daily",
+          "title": "일상",
+          "level": "A1",
+          "topic": "일상",
+          "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
+          "path": "data/languages/th-TH/vocabulary/daily.json",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "type": "sentences",
+      "title": "문장",
+      "description": "바로 쓰는 표현",
+      "units": [
+        {
+          "id": "th-sentences-greetings",
+          "title": "인사",
+          "level": "A1",
+          "topic": "인사",
+          "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
+          "path": "data/languages/th-TH/sentences/greetings.json",
+          "count": 6
+        },
+        {
+          "id": "th-sentences-travel",
+          "title": "여행과 식당",
+          "level": "A1",
+          "topic": "여행",
+          "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+          "path": "data/languages/th-TH/sentences/travel.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "type": "dialogues",
+      "title": "회화",
+      "description": "상황별 대화를 화자별로 듣기",
+      "units": [
+        {
+          "id": "th-dialogues-cafe",
+          "title": "카페에서 주문하기",
+          "level": "A1",
+          "topic": "일상",
+          "description": "아이스커피를 주문하고 단맛을 정한 뒤 계산까지 해 봐요. 태국 카페는 기본이 꽤 달아요.",
+          "path": "data/languages/th-TH/dialogues/cafe.json",
+          "count": 6
+        },
+        {
+          "id": "th-dialogues-intro",
+          "title": "처음 만났을 때",
+          "level": "A1",
+          "topic": "만남",
+          "description": "처음 만난 사람과 이름과 출신을 주고받아요. 남성은 ผม/ครับ, 여성은 ฉัน/ค่ะ를 써요.",
+          "path": "data/languages/th-TH/dialogues/intro.json",
+          "count": 4
+        }
       ]
     }
   ]

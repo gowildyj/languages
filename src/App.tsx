@@ -3,7 +3,9 @@ import { AppShell } from './components/layout/AppShell.tsx'
 import { CoursePage } from './features/course/CoursePage.tsx'
 import { LanguagePicker } from './features/languages/LanguagePicker.tsx'
 import { ListenPage } from './features/listening/ListenPage.tsx'
-import { ModulePage } from './features/module/ModulePage.tsx'
+import { CardsPage } from './features/cards/CardsPage.tsx'
+import { ModuleIndexPage } from './features/module/ModuleIndexPage.tsx'
+import { UnitPage } from './features/module/UnitPage.tsx'
 import { QuizPage } from './features/practice/QuizPage.tsx'
 import { ReviewPage } from './features/review/ReviewPage.tsx'
 import { SettingsPage } from './features/settings/SettingsPage.tsx'
@@ -20,7 +22,9 @@ export default function App() {
       <Route path="/" element={<Start />} />
       <Route path="/languages" element={<LanguagePicker />} />
       <Route path="/learn/:locale" element={<CoursePage />} />
-      <Route path="/learn/:locale/:module" element={<ModulePage />} />
+      <Route path="/learn/:locale/:module" element={<ModuleIndexPage />} />
+      <Route path="/learn/:locale/:module/:unit" element={<UnitPage />} />
+      <Route path="/cards/:locale/:module/:unit" element={<CardsPage />} />
       <Route path="/practice/:locale" element={<QuizPage />} />
       <Route path="/listen" element={<ListenPage />} />
       <Route path="/review" element={<ReviewPage />} />

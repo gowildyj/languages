@@ -2,10 +2,12 @@
   "schemaVersion": 1,
   "id": "fr-alphabet-sounds",
   "title": "철자와 소리",
-  "intro": "프랑스어는 철자와 소리의 대응이 규칙적입니다. 대표 단어로 소리를 들어 보세요.",
+  "level": "A1",
+  "topic": "문자",
+  "description": "프랑스어는 철자와 소리의 대응이 규칙적이에요. 대표 단어로 소리를 들어 보세요.",
   "items": [
     {
-      "id": "fr-alphabet-e-aigu",
+      "id": "fr-alphabet-sounds-e-aigu",
       "locale": "fr-FR",
       "type": "alphabet",
       "level": "A1",
@@ -16,7 +18,7 @@
       "speechText": "café"
     },
     {
-      "id": "fr-alphabet-e-grave",
+      "id": "fr-alphabet-sounds-e-grave",
       "locale": "fr-FR",
       "type": "alphabet",
       "level": "A1",
@@ -27,7 +29,7 @@
       "speechText": "mère"
     },
     {
-      "id": "fr-alphabet-e-circonflexe",
+      "id": "fr-alphabet-sounds-e-circonflexe",
       "locale": "fr-FR",
       "type": "alphabet",
       "level": "A1",
@@ -38,7 +40,7 @@
       "speechText": "forêt"
     },
     {
-      "id": "fr-alphabet-c-cedille",
+      "id": "fr-alphabet-sounds-c-cedille",
       "locale": "fr-FR",
       "type": "alphabet",
       "level": "A1",
@@ -49,7 +51,7 @@
       "speechText": "garçon"
     },
     {
-      "id": "fr-alphabet-ou",
+      "id": "fr-alphabet-sounds-ou",
       "locale": "fr-FR",
       "type": "alphabet",
       "level": "A1",
@@ -60,7 +62,7 @@
       "speechText": "vous"
     },
     {
-      "id": "fr-alphabet-u",
+      "id": "fr-alphabet-sounds-u",
       "locale": "fr-FR",
       "type": "alphabet",
       "level": "A1",
@@ -71,7 +73,7 @@
       "speechText": "tu"
     },
     {
-      "id": "fr-alphabet-eu",
+      "id": "fr-alphabet-sounds-eu",
       "locale": "fr-FR",
       "type": "alphabet",
       "level": "A1",
@@ -82,7 +84,7 @@
       "speechText": "deux"
     },
     {
-      "id": "fr-alphabet-oi",
+      "id": "fr-alphabet-sounds-oi",
       "locale": "fr-FR",
       "type": "alphabet",
       "level": "A1",
@@ -93,7 +95,7 @@
       "speechText": "moi"
     },
     {
-      "id": "fr-alphabet-on",
+      "id": "fr-alphabet-sounds-on",
       "locale": "fr-FR",
       "type": "alphabet",
       "level": "A1",
@@ -104,7 +106,7 @@
       "speechText": "bonjour"
     },
     {
-      "id": "fr-alphabet-an",
+      "id": "fr-alphabet-sounds-an",
       "locale": "fr-FR",
       "type": "alphabet",
       "level": "A1",
@@ -115,7 +117,7 @@
       "speechText": "enfant"
     },
     {
-      "id": "fr-alphabet-in",
+      "id": "fr-alphabet-sounds-in",
       "locale": "fr-FR",
       "type": "alphabet",
       "level": "A1",
@@ -126,7 +128,7 @@
       "speechText": "vin"
     },
     {
-      "id": "fr-alphabet-ch",
+      "id": "fr-alphabet-sounds-ch",
       "locale": "fr-FR",
       "type": "alphabet",
       "level": "A1",
@@ -137,7 +139,7 @@
       "speechText": "chat"
     },
     {
-      "id": "fr-alphabet-gn",
+      "id": "fr-alphabet-sounds-gn",
       "locale": "fr-FR",
       "type": "alphabet",
       "level": "A1",
@@ -148,7 +150,7 @@
       "speechText": "montagne"
     },
     {
-      "id": "fr-alphabet-r",
+      "id": "fr-alphabet-sounds-r",
       "locale": "fr-FR",
       "type": "alphabet",
       "level": "A1",
@@ -159,7 +161,7 @@
       "speechText": "rouge"
     },
     {
-      "id": "fr-alphabet-h",
+      "id": "fr-alphabet-sounds-h",
       "locale": "fr-FR",
       "type": "alphabet",
       "level": "A1",

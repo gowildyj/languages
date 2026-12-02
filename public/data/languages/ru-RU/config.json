@@ -4,46 +4,128 @@
   "direction": "ltr",
   "modules": [
     {
-      "type": "sentences",
-      "title": "문장",
-      "description": "바로 쓰는 표현을 듣고 따라 하기",
-      "collections": [
-        "data/languages/ru-RU/sentences/greetings.json",
-        "data/languages/ru-RU/sentences/everyday.json"
-      ]
-    },
-    {
-      "type": "vocabulary",
-      "title": "단어",
-      "description": "목록과 이미지 카드로 익히기",
-      "collections": [
-        "data/languages/ru-RU/vocabulary/basics.json"
-      ]
-    },
-    {
       "type": "alphabet",
-      "title": "문자·발음",
+      "title": "문자",
       "description": "글자와 소리를 하나씩 듣기",
-      "collections": [
-        "data/languages/ru-RU/alphabet/letters.json"
-      ]
-    },
-    {
-      "type": "dialogues",
-      "title": "회화",
-      "description": "화자별 목소리로 짧은 대화 듣기",
-      "collections": [
-        "data/languages/ru-RU/dialogues/cafe.json",
-        "data/languages/ru-RU/dialogues/intro.json"
+      "units": [
+        {
+          "id": "ru-alphabet-letters",
+          "title": "키릴 문자 33자",
+          "level": "A1",
+          "topic": "문자",
+          "description": "러시아어 알파벳 33자예요. 글자를 누르면 글자 이름을 들을 수 있어요.",
+          "path": "data/languages/ru-RU/alphabet/letters.json",
+          "count": 33
+        }
       ]
     },
     {
       "type": "grammar",
       "title": "문법",
-      "description": "핵심 규칙과 예문",
-      "collections": [
-        "data/languages/ru-RU/grammar/gender.json",
-        "data/languages/ru-RU/grammar/have.json"
+      "description": "규칙을 이해하고 예문으로 익히기",
+      "units": [
+        {
+          "id": "ru-grammar-gender",
+          "title": "명사의 성",
+          "level": "A1",
+          "topic": "명사",
+          "description": "어미로 구분하는 남성·여성·중성",
+          "path": "data/languages/ru-RU/grammar/gender.json",
+          "count": 4
+        },
+        {
+          "id": "ru-grammar-have",
+          "title": "소유 표현 У меня есть",
+          "level": "A1",
+          "topic": "동사",
+          "description": "‘가지다’ 대신 ‘~에게 있다’로 말하기",
+          "path": "data/languages/ru-RU/grammar/have.json",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "단어",
+      "description": "주제별 단어와 예문",
+      "units": [
+        {
+          "id": "ru-vocabulary-food",
+          "title": "음식과 음료",
+          "level": "A1",
+          "topic": "음식",
+          "description": "식당과 카페에서 바로 쓰는 기본 단어예요.",
+          "path": "data/languages/ru-RU/vocabulary/food.json",
+          "count": 4
+        },
+        {
+          "id": "ru-vocabulary-people",
+          "title": "사람과 동물",
+          "level": "A1",
+          "topic": "사람",
+          "description": "주변 사람과 동물을 가리키는 단어예요.",
+          "path": "data/languages/ru-RU/vocabulary/people.json",
+          "count": 4
+        },
+        {
+          "id": "ru-vocabulary-daily",
+          "title": "일상",
+          "level": "A1",
+          "topic": "일상",
+          "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
+          "path": "data/languages/ru-RU/vocabulary/daily.json",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "type": "sentences",
+      "title": "문장",
+      "description": "바로 쓰는 표현",
+      "units": [
+        {
+          "id": "ru-sentences-greetings",
+          "title": "인사",
+          "level": "A1",
+          "topic": "인사",
+          "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
+          "path": "data/languages/ru-RU/sentences/greetings.json",
+          "count": 6
+        },
+        {
+          "id": "ru-sentences-travel",
+          "title": "여행과 식당",
+          "level": "A1",
+          "topic": "여행",
+          "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+          "path": "data/languages/ru-RU/sentences/travel.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "type": "dialogues",
+      "title": "회화",
+      "description": "상황별 대화를 화자별로 듣기",
+      "units": [
+        {
+          "id": "ru-dialogues-cafe",
+          "title": "카페에서 주문하기",
+          "level": "A1",
+          "topic": "일상",
+          "description": "카푸치노를 주문하고 크기를 고른 뒤 계산해 봐요.",
+          "path": "data/languages/ru-RU/dialogues/cafe.json",
+          "count": 6
+        },
+        {
+          "id": "ru-dialogues-intro",
+          "title": "처음 만났을 때",
+          "level": "A1",
+          "topic": "만남",
+          "description": "또래 친구와 반말로 이름과 출신을 소개해요. Меня зовут…은 ‘내 이름은 …’이에요.",
+          "path": "data/languages/ru-RU/dialogues/intro.json",
+          "count": 4
+        }
       ]
     }
   ]

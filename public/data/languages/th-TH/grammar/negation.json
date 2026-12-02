@@ -1,38 +1,59 @@
 {
   "schemaVersion": 1,
   "id": "th-grammar-negation",
-  "title": "부정 ไม่",
-  "intro": "동사나 형용사 바로 앞에 ไม่ (mâi)를 놓으면 부정문이 됩니다. 어순은 바뀌지 않습니다.",
+  "title": "부정문 ไม่",
+  "level": "A1",
+  "topic": "문장 구조",
+  "description": "동사·형용사 앞에 ไม่ 하나로 만드는 부정",
+  "explanation": [
+    "태국어의 부정은 아주 간단합니다. 동사나 형용사 바로 앞에 ไม่(mâi)를 놓으면 됩니다. 어순이나 동사 형태는 바뀌지 않아요.",
+    "태국어 형용사는 ‘이다’ 없이 그대로 서술어가 됩니다. 그래서 เผ็ด(맵다) 앞에 ไม่를 붙인 ไม่เผ็ด는 ‘맵지 않다’가 됩니다.",
+    "명사를 부정할 때는 ไม่ใช่(mâi châi, ~이 아니다)를 씁니다. 예를 들어 ไม่ใช่กาแฟ는 ‘커피가 아니다’예요."
+  ],
+  "points": [
+    "ไม่ + 동사/형용사",
+    "ไม่ใช่ + 명사"
+  ],
   "items": [
     {
-      "id": "th-grammar-neg-spicy",
+      "id": "th-grammar-negation-spicy",
       "locale": "th-TH",
       "type": "grammar",
       "level": "A1",
       "text": "ไม่เผ็ด",
       "translation": "맵지 않아요.",
       "pronunciation": "mâi phèt",
-      "note": "형용사 앞에 ไม่"
+      "note": "형용사 앞에 ไม่ · ‘이다’가 필요 없어요."
     },
     {
-      "id": "th-grammar-neg-understand",
+      "id": "th-grammar-negation-understand",
       "locale": "th-TH",
       "type": "grammar",
       "level": "A1",
       "text": "ฉันไม่เข้าใจค่ะ",
       "translation": "저는 이해하지 못했어요.",
       "pronunciation": "chǎn mâi khâo-jai khâ",
-      "note": "동사 앞에 ไม่"
+      "note": "동사 앞에 ไม่ · เข้าใจ = 이해하다"
     },
     {
-      "id": "th-grammar-neg-problem",
+      "id": "th-grammar-negation-not-coffee",
+      "locale": "th-TH",
+      "type": "grammar",
+      "level": "A1",
+      "text": "ไม่ใช่กาแฟค่ะ",
+      "translation": "커피가 아니에요.",
+      "pronunciation": "mâi châi kaa-fɛɛ khâ",
+      "note": "명사를 부정할 때는 ไม่ใช่"
+    },
+    {
+      "id": "th-grammar-negation-no-problem",
       "locale": "th-TH",
       "type": "grammar",
       "level": "A1",
       "text": "ไม่เป็นไร",
       "translation": "괜찮아요.",
       "pronunciation": "mâi pen rai",
-      "note": "직역: 아무것도 되지 않는다 → 괜찮다"
+      "note": "직역하면 ‘아무것도 되지 않는다’ → 괜찮다"
     }
   ]
 }

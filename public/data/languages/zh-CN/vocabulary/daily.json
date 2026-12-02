@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-daily",
+  "title": "일상",
+  "level": "A1",
+  "topic": "일상",
+  "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
+  "items": [
+    {
+      "id": "zh-vocabulary-daily-book",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "书",
+      "translation": "책",
+      "pronunciation": "shū",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shū",
+        "measureWord": "本"
+      },
+      "image": {
+        "path": "media/images/book.webp",
+        "alt": "펼친 책"
+      },
+      "examples": [
+        {
+          "text": "这本书很有意思。",
+          "translation": "이 책은 아주 재미있어요.",
+          "pronunciation": "zhè běn shū hěn yǒuyìsi"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-daily-home",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "家",
+      "translation": "집",
+      "pronunciation": "jiā",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiā"
+      },
+      "examples": [
+        {
+          "text": "我家很近。",
+          "translation": "우리 집은 가까워요.",
+          "pronunciation": "wǒ jiā hěn jìn"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-daily-school",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "学校",
+      "translation": "학교",
+      "pronunciation": "xuéxiào",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xuéxiào",
+        "measureWord": "所"
+      },
+      "examples": [
+        {
+          "text": "我们的学校很大。",
+          "translation": "우리 학교는 커요.",
+          "pronunciation": "wǒmen de xuéxiào hěn dà"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-daily-today",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "今天",
+      "translation": "오늘",
+      "pronunciation": "jīntiān",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jīntiān"
+      },
+      "examples": [
+        {
+          "text": "今天天气很好。",
+          "translation": "오늘 날씨가 좋아요.",
+          "pronunciation": "jīntiān tiānqì hěn hǎo"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-daily-tomorrow",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "明天",
+      "translation": "내일",
+      "pronunciation": "míngtiān",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "míngtiān"
+      },
+      "examples": [
+        {
+          "text": "明天见！",
+          "translation": "내일 봐요!",
+          "pronunciation": "míngtiān jiàn"
+        }
+      ]
+    }
+  ]
+}

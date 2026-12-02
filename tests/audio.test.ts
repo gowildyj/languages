@@ -132,3 +132,16 @@ test('settings changed mid-session apply to the next repetition', (t) => {
   t.mock.timers.tick(1000)
   assert.deepEqual(calls.filter((call) => call.startsWith('play')), ['play:a:1', 'play:a:1.5'])
 })
+
+test('shuffle keeps the chosen start track first and plays every track once', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] })
+  const calls: string[] = []
+  const ends: (() => void)[] = []
+  const tracks = ['a', 'b', 'c', 'd'].map((id) => ({ id, locale: 'fr-FR', text: id }))
+  const engine = new AudioEngine((track, _rate, ready, end) => { calls.push(track.id); ends.push(end); ready(); return { pause() {}, resume() {}, stop() {} } }, () => 0)
+  engine.playQueue(tracks, { ...settings, gap: 0, shuffle: true }, 'q', 2)
+  for (let index = 0; index < 4; index += 1) { ends[index](); t.mock.timers.tick(0) }
+  assert.equal(calls[0], 'c')
+  assert.deepEqual([...calls].sort(), ['a', 'b', 'c', 'd'])
+  assert.equal(engine.snapshot().phase, 'idle')
+})

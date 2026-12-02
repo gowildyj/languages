@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-vocabulary-people",
+  "title": "사람과 동물",
+  "level": "A1",
+  "topic": "사람",
+  "description": "주변 사람과 동물을 가리키는 단어예요.",
+  "items": [
+    {
+      "id": "fr-vocabulary-people-friend",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "un ami",
+      "translation": "친구 (남성)",
+      "pronunciation": "/œ̃.n‿a.mi/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "un"
+      },
+      "note": "여성 친구는 une amie. 발음은 같아요.",
+      "examples": [
+        {
+          "text": "C’est mon ami Paul.",
+          "translation": "제 친구 폴이에요.",
+          "pronunciation": "/sɛ mɔ̃.n‿a.mi pɔl/"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-people-teacher",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le professeur",
+      "translation": "선생님",
+      "pronunciation": "/lə pʁɔ.fɛ.sœʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "note": "구어로는 줄여서 le prof라고 해요.",
+      "examples": [
+        {
+          "text": "Le professeur est sympa.",
+          "translation": "선생님이 친절해요.",
+          "pronunciation": "/lə pʁɔ.fɛ.sœʁ ɛ sɛ̃.pa/"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-people-cat",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le chat",
+      "translation": "고양이",
+      "pronunciation": "/lə ʃa/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Le chat dort.",
+          "translation": "고양이가 자요.",
+          "pronunciation": "/lə ʃa dɔʁ/"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-people-dog",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le chien",
+      "translation": "개",
+      "pronunciation": "/lə ʃjɛ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "J’ai un chien.",
+          "translation": "저는 개가 한 마리 있어요.",
+          "pronunciation": "/ʒe œ̃ ʃjɛ̃/"
+        }
+      ]
+    }
+  ]
+}

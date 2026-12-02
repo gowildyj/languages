@@ -1,0 +1,182 @@
+import { Check, ChevronLeft, ChevronRight, RotateCcw } from 'lucide-react'
+import { useState } from 'react'
+import { Navigate, useNavigate, useParams } from 'react-router-dom'
+import { FocusFooter, FocusFrame } from '../../components/layout/FocusFrame.tsx'
+import { useTrackState } from '../../components/learning/AudioButton.tsx'
+import { ExampleLine, playableProps } from '../../components/learning/StudyCard.tsx'
+import { FavoriteButton } from '../../components/learning/FavoriteButton.tsx'
+import { Segmented } from '../../components/ui/Segmented.tsx'
+import { LoadError, Loading, ProgressBar } from '../../components/ui/Status.tsx'
+import { Switch } from '../../components/ui/Switch.tsx'
+import { cx } from '../../components/ui/cx.ts'
+import { audio } from '../../core/audio/browser.ts'
+import { asset } from '../../core/content/load.ts'
+import { toTrack } from '../../core/content/tracks.ts'
+import { progress } from '../../core/progress/store.ts'
+import type { Mark } from '../../core/progress/store.ts'
+import { useProgress, useView } from '../../hooks/stores.ts'
+import { useLanguage, useUnit } from '../../hooks/useLanguage.ts'
+import type { LessonItem } from '../../types/content.ts'
+
+type Filter = 'favorites' | 'new' | 'review' | 'known'
+const FILTERS: { value: Filter; label: string }[] = [
+  { value: 'favorites', label: '즐겨찾기' }, { value: 'new', label: '아직 안 한' }, { value: 'review', label: '모르는' }, { value: 'known', label: '아는' },
+]
+type Setup = { filters: Filter[]; count: number; front: 'original' | 'meaning'; shuffle: boolean }
+
+function shuffle<T>(list: T[]) {
+  const copy = [...list]
+  for (let index = copy.length - 1; index > 0; index -= 1) {
+    const swap = Math.floor(Math.random() * (index + 1))
+    ;[copy[index], copy[swap]] = [copy[swap], copy[index]]
+  }
+  return copy
+}
+
+export function CardsPage() {
+  const { locale: param, module: type, unit: unitId } = useParams()
+  const navigate = useNavigate()
+  const { config, invalid } = useLanguage(param)
+  const { unit, collection } = useUnit(config.value, type, unitId)
+  const { favorites, marks } = useProgress()
+  const [setup, setSetup] = useState<Setup>({ filters: [], count: 20, front: 'original', shuffle: true })
+  const [deck, setDeck] = useState<LessonItem[]>()
+  const [index, setIndex] = useState(0)
+  const [results, setResults] = useState<Record<string, Mark>>({})
+  const close = `/learn/${param}/${type}/${unitId}`
+
+  if (invalid) return <Navigate replace to="/languages" />
+  if (config.value && !unit) return <Navigate replace to={`/learn/${param}`} />
+  if (collection.error) return <FocusFrame close={close}><LoadError retry={collection.retry} /></FocusFrame>
+  if (!collection.value || !unit) return <FocusFrame close={close}><Loading /></FocusFrame>
+
+  const items = collection.value.items
+  const statusOf = (item: LessonItem): Mark => marks[item.id] ?? 'new'
+  const matches = (item: LessonItem) => !setup.filters.length || setup.filters.some((filter) =>
+    filter === 'favorites' ? favorites.includes(item.id) : statusOf(item) === filter)
+  const available = items.filter(matches)
+  const begin = (source = available) => {
+    const ordered = setup.shuffle ? shuffle(source) : source
+    setDeck(ordered.slice(0, setup.count || ordered.length))
+    setIndex(0)
+    setResults({})
+  }
+
+  if (!deck) {
+    const toggle = (filter: Filter) => setSetup({ ...setup, filters: setup.filters.includes(filter) ? setup.filters.filter((value) => value !== filter) : [...setup.filters, filter] })
+    const countOf = (filter: Filter) => items.filter((item) => filter === 'favorites' ? favorites.includes(item.id) : statusOf(item) === filter).length
+    const size = Math.min(setup.count || available.length, available.length)
+    return <FocusFrame close={close}>
+      <div data-module={type} className="flex-1 space-y-7 pt-2">
+        <div><p className="text-sm font-bold text-mod">카드 보기</p><h1 className="text-[26px] font-extrabold">{unit.title}</h1></div>
+        <section className="space-y-2.5">
+          <h2 className="text-[15px] font-bold">어떤 카드를 볼까요?</h2>
+          <div className="flex flex-wrap gap-2">
+            <button type="button" aria-pressed={!setup.filters.length} onClick={() => setSetup({ ...setup, filters: [] })}
+              className={cx('min-h-11 rounded-full border-2 px-4 text-[15px] font-bold', !setup.filters.length ? 'border-primary bg-primary-soft text-primary' : 'border-line text-ink-2')}>
+              전체 <span className="tabular-nums opacity-70">{items.length}</span></button>
+            {FILTERS.map(({ value, label }) => {
+              const on = setup.filters.includes(value)
+              return <button key={value} type="button" aria-pressed={on} onClick={() => toggle(value)}
+                className={cx('min-h-11 rounded-full border-2 px-4 text-[15px] font-bold', on ? 'border-primary bg-primary-soft text-primary' : 'border-line text-ink-2')}>
+                {label} <span className="tabular-nums opacity-70">{countOf(value)}</span></button>
+            })}
+          </div>
+        </section>
+        <section className="space-y-2.5">
+          <h2 className="text-[15px] font-bold">카드 수</h2>
+          <Segmented label="카드 수" value={setup.count} onChange={(count) => setSetup({ ...setup, count })}
+            options={[{ value: 10, label: '10장' }, { value: 20, label: '20장' }, { value: 0, label: '모두' }]} />
+        </section>
+        <section className="space-y-2.5">
+          <h2 className="text-[15px] font-bold">먼저 보여 줄 면</h2>
+          <Segmented label="먼저 보여 줄 면" value={setup.front} onChange={(front) => setSetup({ ...setup, front })}
+            options={[{ value: 'original', label: '원문 먼저' }, { value: 'meaning', label: '뜻 먼저' }]} />
+        </section>
+        <Switch label="순서 섞기" checked={setup.shuffle} onChange={(value) => setSetup({ ...setup, shuffle: value })} />
+      </div>
+      <FocusFooter>
+        <button type="button" disabled={!available.length} onClick={() => begin()} className="btn btn-primary w-full">
+          {available.length ? `${size}장 시작하기` : '조건에 맞는 카드가 없어요'}</button>
+      </FocusFooter>
+    </FocusFrame>
+  }
+
+  if (index >= deck.length) {
+    const unknown = deck.filter((item) => results[item.id] === 'review')
+    const known = deck.filter((item) => results[item.id] === 'known').length
+    return <FocusFrame close={close}>
+      <div className="flex flex-1 flex-col items-center justify-center text-center">
+        <span className="grid size-20 place-items-center rounded-full bg-success text-white"><Check size={44} strokeWidth={3} /></span>
+        <h1 className="mt-5 text-[26px] font-extrabold">카드를 모두 봤어요</h1>
+        <p className="mt-2 text-[17px] text-ink-2">알아요 <b className="text-success">{known}</b> · 몰라요 <b className="text-danger">{unknown.length}</b></p>
+      </div>
+      <FocusFooter>
+        <div className="grid gap-3">
+          {unknown.length > 0 && <button type="button" onClick={() => begin(unknown)} className="btn btn-primary"><RotateCcw size={18} />모르는 카드 {unknown.length}장 다시</button>}
+          <button type="button" onClick={() => begin()} className="btn btn-ghost">처음부터 다시</button>
+          <button type="button" onClick={() => navigate(close)} className="btn btn-ghost">단원으로 돌아가기</button>
+        </div>
+      </FocusFooter>
+    </FocusFrame>
+  }
+
+  const item = deck[index]
+  const rate = (mark: Mark) => {
+    progress.mark(item.id, mark)
+    setResults({ ...results, [item.id]: mark })
+    audio.stop()
+    setIndex(index + 1)
+  }
+  return <FocusFrame fixed close={close} top={<>
+    <ProgressBar value={index / deck.length} label="카드 진행" tone="bg-success" className="flex-1" />
+    <span className="text-sm font-bold text-ink-2 tabular-nums">{index + 1}/{deck.length}</span>
+  </>}>
+    <Flashcard key={item.id} item={item} front={setup.front} />
+    <FocusFooter>
+      <div className="grid grid-cols-2 gap-3">
+        <button type="button" onClick={() => rate('review')} className="btn btn-ghost !text-danger">몰라요</button>
+        <button type="button" onClick={() => rate('known')} className="btn btn-success">알아요</button>
+      </div>
+      <div className="mt-2 flex justify-between">
+        <button type="button" disabled={index === 0} onClick={() => { audio.stop(); setIndex(index - 1) }} className="inline-flex min-h-11 items-center gap-1 rounded-full px-3 text-sm font-bold text-ink-2 hover:bg-bg-2 disabled:opacity-30"><ChevronLeft size={18} />이전</button>
+        <button type="button" onClick={() => { audio.stop(); setIndex(index + 1) }} className="inline-flex min-h-11 items-center gap-1 rounded-full px-3 text-sm font-bold text-ink-2 hover:bg-bg-2">다음<ChevronRight size={18} /></button>
+      </div>
+    </FocusFooter>
+  </FocusFrame>
+}
+
+/**
+ * One card: image on top, then the front side and a grey cover over the other side. Tapping the
+ * card plays it; tapping the cover reveals the answer (and examples). All parts are always laid
+ * out, only hidden, so nothing shifts when revealed.
+ */
+function Flashcard({ item, front }: { item: LessonItem; front: 'original' | 'meaning' }) {
+  const [revealed, setRevealed] = useState(false)
+  const view = useView()
+  const track = toTrack(item)
+  const state = useTrackState(item.id)
+  const playing = state === 'active' || state === 'paused'
+  const original = <div lang={item.locale} className="study-text">
+    <p className={cx('text-[clamp(24px,7vw,36px)] leading-tight font-extrabold transition-colors', playing && 'text-primary')}>{item.text}</p>
+    {view.pronunciation && item.pronunciation && <p className="mt-1 text-base font-medium text-ink-3">{item.pronunciation}</p>}
+  </div>
+  const meaning = <p className="text-[clamp(20px,5.5vw,28px)] leading-snug font-bold">{item.translation}</p>
+  const back = front === 'original' ? meaning : original
+  const reveal = (event: React.SyntheticEvent) => { event.stopPropagation(); setRevealed(!revealed) }
+  return <div className="card relative flex min-h-0 flex-1 flex-col overflow-hidden">
+    {item.image && <img src={asset(item.image.path)} alt={item.image.alt} className="min-h-0 w-full flex-[1.1] bg-bg-2 object-cover" />}
+    <div {...playableProps(track)} className="flex min-h-0 flex-1 cursor-pointer flex-col items-center justify-center gap-4 overflow-hidden px-5 py-5 text-center">
+      {front === 'original' ? original : meaning}
+      <div role="button" tabIndex={0} onClick={reveal} aria-label={revealed ? '답 가리기' : '답 보기'}
+        onKeyDown={(event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); reveal(event) } }}
+        className={cx('min-w-[60%] rounded-xl px-3 py-1', !revealed && 'concealed')}>
+        <div aria-hidden={!revealed}>{back}</div>
+      </div>
+      {item.examples?.length ? <div className={cx('w-full text-left', !revealed && 'invisible')} onClick={(event) => event.stopPropagation()}>
+        <ExampleLine item={item} index={0} />
+      </div> : null}
+    </div>
+    <div className="absolute top-2 right-2 rounded-full bg-surface"><FavoriteButton id={item.id} text={item.text} /></div>
+  </div>
+}

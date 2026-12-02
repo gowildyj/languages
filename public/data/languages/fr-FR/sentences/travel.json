@@ -1,61 +1,70 @@
 {
   "schemaVersion": 1,
-  "id": "fr-sentences-everyday",
+  "id": "fr-sentences-travel",
   "title": "여행과 식당",
+  "level": "A1",
+  "topic": "여행",
+  "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
   "items": [
     {
-      "id": "fr-sentences-toilet",
+      "id": "fr-sentences-travel-toilet",
       "locale": "fr-FR",
       "type": "sentences",
       "level": "A1",
       "text": "Où sont les toilettes ?",
       "translation": "화장실이 어디예요?",
-      "pronunciation": "/u sɔ̃ le twa.lɛt/"
+      "pronunciation": "/u sɔ̃ le twa.lɛt/",
+      "note": "toilettes는 항상 복수형으로 써요."
     },
     {
-      "id": "fr-sentences-price",
+      "id": "fr-sentences-travel-price",
       "locale": "fr-FR",
       "type": "sentences",
       "level": "A1",
       "text": "Combien ça coûte ?",
       "translation": "이거 얼마예요?",
-      "pronunciation": "/kɔ̃.bjɛ̃ sa kut/"
+      "pronunciation": "/kɔ̃.bjɛ̃ sa kut/",
+      "note": "구어체 가격 질문이에요."
     },
     {
-      "id": "fr-sentences-coffee-please",
+      "id": "fr-sentences-travel-coffee-please",
       "locale": "fr-FR",
       "type": "sentences",
       "level": "A1",
       "text": "Un café, s’il vous plaît.",
       "translation": "커피 한 잔 주세요.",
-      "pronunciation": "/œ̃ ka.fe sil vu plɛ/"
+      "pronunciation": "/œ̃ ka.fe sil vu plɛ/",
+      "note": "명사 + s’il vous plaît로 간단히 주문해요. un café는 보통 에스프레소예요."
     },
     {
-      "id": "fr-sentences-bill",
+      "id": "fr-sentences-travel-bill",
       "locale": "fr-FR",
       "type": "sentences",
       "level": "A1",
       "text": "L’addition, s’il vous plaît.",
       "translation": "계산서 부탁합니다.",
-      "pronunciation": "/la.di.sjɔ̃ sil vu plɛ/"
+      "pronunciation": "/la.di.sjɔ̃ sil vu plɛ/",
+      "note": "식당에서 계산서를 요청할 때 써요."
     },
     {
-      "id": "fr-sentences-not-understand",
+      "id": "fr-sentences-travel-not-understand",
       "locale": "fr-FR",
       "type": "sentences",
       "level": "A1",
       "text": "Je ne comprends pas.",
       "translation": "이해하지 못했어요.",
-      "pronunciation": "/ʒə nə kɔ̃.pʁɑ̃ pa/"
+      "pronunciation": "/ʒə nə kɔ̃.pʁɑ̃ pa/",
+      "note": "부정은 ne … pas로 동사를 감싸요."
     },
     {
-      "id": "fr-sentences-slowly",
+      "id": "fr-sentences-travel-slowly",
       "locale": "fr-FR",
       "type": "sentences",
       "level": "A1",
       "text": "Vous pouvez parler plus lentement ?",
       "translation": "좀 더 천천히 말씀해 주시겠어요?",
-      "pronunciation": "/vu pu.ve paʁ.le ply lɑ̃t.mɑ̃/"
+      "pronunciation": "/vu pu.ve paʁ.le ply lɑ̃t.mɑ̃/",
+      "note": "plus lentement = 더 천천히. 억양만 올려 질문해요."
     }
   ]
 }

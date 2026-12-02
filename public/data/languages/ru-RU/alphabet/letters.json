@@ -2,10 +2,12 @@
   "schemaVersion": 1,
   "id": "ru-alphabet-letters",
   "title": "키릴 문자 33자",
-  "intro": "러시아어 알파벳은 33자입니다. 글자를 누르면 글자 이름을 들을 수 있습니다.",
+  "level": "A1",
+  "topic": "문자",
+  "description": "러시아어 알파벳 33자예요. 글자를 누르면 글자 이름을 들을 수 있어요.",
   "items": [
     {
-      "id": "ru-alphabet-a",
+      "id": "ru-alphabet-letters-a",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -15,7 +17,7 @@
       "speechText": "а"
     },
     {
-      "id": "ru-alphabet-be",
+      "id": "ru-alphabet-letters-be",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -25,7 +27,7 @@
       "speechText": "бэ"
     },
     {
-      "id": "ru-alphabet-ve",
+      "id": "ru-alphabet-letters-ve",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -35,7 +37,7 @@
       "speechText": "вэ"
     },
     {
-      "id": "ru-alphabet-ge",
+      "id": "ru-alphabet-letters-ge",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -45,7 +47,7 @@
       "speechText": "гэ"
     },
     {
-      "id": "ru-alphabet-de",
+      "id": "ru-alphabet-letters-de",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -55,7 +57,7 @@
       "speechText": "дэ"
     },
     {
-      "id": "ru-alphabet-ye",
+      "id": "ru-alphabet-letters-ye",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -65,7 +67,7 @@
       "speechText": "е"
     },
     {
-      "id": "ru-alphabet-yo",
+      "id": "ru-alphabet-letters-yo",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -75,7 +77,7 @@
       "speechText": "ё"
     },
     {
-      "id": "ru-alphabet-zhe",
+      "id": "ru-alphabet-letters-zhe",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -85,7 +87,7 @@
       "speechText": "жэ"
     },
     {
-      "id": "ru-alphabet-ze",
+      "id": "ru-alphabet-letters-ze",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -95,7 +97,7 @@
       "speechText": "зэ"
     },
     {
-      "id": "ru-alphabet-i",
+      "id": "ru-alphabet-letters-i",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -105,7 +107,7 @@
       "speechText": "и"
     },
     {
-      "id": "ru-alphabet-i-kratkoye",
+      "id": "ru-alphabet-letters-i-kratkoye",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -115,7 +117,7 @@
       "speechText": "и краткое"
     },
     {
-      "id": "ru-alphabet-ka",
+      "id": "ru-alphabet-letters-ka",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -125,7 +127,7 @@
       "speechText": "ка"
     },
     {
-      "id": "ru-alphabet-el",
+      "id": "ru-alphabet-letters-el",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -135,7 +137,7 @@
       "speechText": "эль"
     },
     {
-      "id": "ru-alphabet-em",
+      "id": "ru-alphabet-letters-em",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -145,7 +147,7 @@
       "speechText": "эм"
     },
     {
-      "id": "ru-alphabet-en",
+      "id": "ru-alphabet-letters-en",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -155,7 +157,7 @@
       "speechText": "эн"
     },
     {
-      "id": "ru-alphabet-o",
+      "id": "ru-alphabet-letters-o",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -165,7 +167,7 @@
       "speechText": "о"
     },
     {
-      "id": "ru-alphabet-pe",
+      "id": "ru-alphabet-letters-pe",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -175,7 +177,7 @@
       "speechText": "пэ"
     },
     {
-      "id": "ru-alphabet-er",
+      "id": "ru-alphabet-letters-er",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -185,7 +187,7 @@
       "speechText": "эр"
     },
     {
-      "id": "ru-alphabet-es",
+      "id": "ru-alphabet-letters-es",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -195,7 +197,7 @@
       "speechText": "эс"
     },
     {
-      "id": "ru-alphabet-te",
+      "id": "ru-alphabet-letters-te",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -205,7 +207,7 @@
       "speechText": "тэ"
     },
     {
-      "id": "ru-alphabet-u",
+      "id": "ru-alphabet-letters-u",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -215,7 +217,7 @@
       "speechText": "у"
     },
     {
-      "id": "ru-alphabet-ef",
+      "id": "ru-alphabet-letters-ef",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -225,7 +227,7 @@
       "speechText": "эф"
     },
     {
-      "id": "ru-alphabet-kha",
+      "id": "ru-alphabet-letters-kha",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -235,7 +237,7 @@
       "speechText": "ха"
     },
     {
-      "id": "ru-alphabet-tse",
+      "id": "ru-alphabet-letters-tse",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -245,7 +247,7 @@
       "speechText": "цэ"
     },
     {
-      "id": "ru-alphabet-che",
+      "id": "ru-alphabet-letters-che",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -255,7 +257,7 @@
       "speechText": "че"
     },
     {
-      "id": "ru-alphabet-sha",
+      "id": "ru-alphabet-letters-sha",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -265,7 +267,7 @@
       "speechText": "ша"
     },
     {
-      "id": "ru-alphabet-shcha",
+      "id": "ru-alphabet-letters-shcha",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -275,7 +277,7 @@
       "speechText": "ща"
     },
     {
-      "id": "ru-alphabet-tvyordiy",
+      "id": "ru-alphabet-letters-tvyordiy",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -285,7 +287,7 @@
       "speechText": "твёрдый знак"
     },
     {
-      "id": "ru-alphabet-y",
+      "id": "ru-alphabet-letters-y",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -295,7 +297,7 @@
       "speechText": "ы"
     },
     {
-      "id": "ru-alphabet-myagkiy",
+      "id": "ru-alphabet-letters-myagkiy",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -305,7 +307,7 @@
       "speechText": "мягкий знак"
     },
     {
-      "id": "ru-alphabet-e",
+      "id": "ru-alphabet-letters-e",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -315,7 +317,7 @@
       "speechText": "э"
     },
     {
-      "id": "ru-alphabet-yu",
+      "id": "ru-alphabet-letters-yu",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",
@@ -325,7 +327,7 @@
       "speechText": "ю"
     },
     {
-      "id": "ru-alphabet-ya",
+      "id": "ru-alphabet-letters-ya",
       "locale": "ru-RU",
       "type": "alphabet",
       "level": "A1",

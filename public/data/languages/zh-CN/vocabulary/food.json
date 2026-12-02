@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-food",
+  "title": "음식과 음료",
+  "level": "A1",
+  "topic": "음식",
+  "description": "식당과 카페에서 바로 쓰는 기본 단어예요. 양사도 함께 익혀요.",
+  "items": [
+    {
+      "id": "zh-vocabulary-food-water",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "水",
+      "translation": "물",
+      "pronunciation": "shuǐ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shuǐ",
+        "measureWord": "杯"
+      },
+      "image": {
+        "path": "media/images/water.webp",
+        "alt": "유리잔에 담긴 물"
+      },
+      "examples": [
+        {
+          "text": "我想喝水。",
+          "translation": "물 마시고 싶어요.",
+          "pronunciation": "wǒ xiǎng hē shuǐ"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-food-coffee",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "咖啡",
+      "translation": "커피",
+      "pronunciation": "kāfēi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kāfēi",
+        "measureWord": "杯"
+      },
+      "image": {
+        "path": "media/images/coffee.webp",
+        "alt": "커피 한 잔"
+      },
+      "examples": [
+        {
+          "text": "我每天早上喝咖啡。",
+          "translation": "저는 매일 아침 커피를 마셔요.",
+          "pronunciation": "wǒ měitiān zǎoshang hē kāfēi"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-food-orange",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "橙子",
+      "translation": "오렌지",
+      "pronunciation": "chéngzi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chéngzi",
+        "measureWord": "个"
+      },
+      "image": {
+        "path": "media/images/orange.webp",
+        "alt": "오렌지"
+      },
+      "examples": [
+        {
+          "text": "这个橙子很甜。",
+          "translation": "이 오렌지는 아주 달아요.",
+          "pronunciation": "zhège chéngzi hěn tián"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-food-rice",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "米饭",
+      "translation": "밥",
+      "pronunciation": "mǐfàn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mǐfàn",
+        "measureWord": "碗"
+      },
+      "examples": [
+        {
+          "text": "我要一碗米饭。",
+          "translation": "밥 한 그릇 주세요.",
+          "pronunciation": "wǒ yào yì wǎn mǐfàn"
+        }
+      ]
+    }
+  ]
+}
