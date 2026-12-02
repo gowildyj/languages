@@ -10,6 +10,7 @@ import { createBackup, resetLearning, restoreBackup } from '../../core/storage/b
 import { GOALS, prefsStore } from '../../core/storage/prefs.ts'
 import { usePrefs, useProgress } from '../../hooks/stores.ts'
 import { useCatalog } from '../../hooks/useLanguage.ts'
+import { AppVersion } from './AppVersion.tsx'
 import { Templates } from './Templates.tsx'
 import { VoiceStatus } from './VoiceStatus.tsx'
 
@@ -90,6 +91,6 @@ export function SettingsPage() {
       </div>
     </Sheet>
 
-    <p className="px-1 text-center text-[13px] text-ink-3">Languages · 개인 언어 학습</p>
+    <Section title="앱 정보"><AppVersion /></Section>
   </>
 }

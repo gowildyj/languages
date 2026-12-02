@@ -1,5 +1,6 @@
 import { Navigate, Route, Routes } from 'react-router-dom'
 import { AppShell } from './components/layout/AppShell.tsx'
+import { UpdateNotice } from './components/layout/UpdateNotice.tsx'
 import { CoursePage } from './features/course/CoursePage.tsx'
 import { LanguagePicker } from './features/languages/LanguagePicker.tsx'
 import { ListenPage } from './features/listening/ListenPage.tsx'
@@ -18,6 +19,7 @@ function Start() {
 
 export default function App() {
   return <AppShell>
+    <UpdateNotice />
     <Routes>
       <Route path="/" element={<Start />} />
       <Route path="/languages" element={<LanguagePicker />} />
