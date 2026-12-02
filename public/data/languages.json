@@ -5,8 +5,7 @@
       "locale": "th-TH",
       "name": "태국어",
       "nativeName": "ภาษาไทย",
-      "mark": "ก",
-      "description": "자음 등급과 성조로 소리를 읽는 언어",
+      "flag": "th",
       "greeting": {
         "text": "สวัสดีค่ะ",
         "translation": "안녕하세요",
@@ -17,8 +16,7 @@
       "locale": "ru-RU",
       "name": "러시아어",
       "nativeName": "Русский",
-      "mark": "Я",
-      "description": "키릴 문자와 강세를 익히는 언어",
+      "flag": "ru",
       "greeting": {
         "text": "Здравствуйте!",
         "translation": "안녕하세요",
@@ -29,8 +27,7 @@
       "locale": "fr-FR",
       "name": "프랑스어",
       "nativeName": "Français",
-      "mark": "É",
-      "description": "철자와 소리의 규칙, 명사의 성",
+      "flag": "fr",
       "greeting": {
         "text": "Bonjour !",
         "translation": "안녕하세요",
@@ -41,8 +38,7 @@
       "locale": "zh-CN",
       "name": "중국어",
       "nativeName": "中文",
-      "mark": "中",
-      "description": "병음과 네 개의 성조, 한자",
+      "flag": "cn",
       "greeting": {
         "text": "你好！",
         "translation": "안녕하세요",

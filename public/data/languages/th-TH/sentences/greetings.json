@@ -2,60 +2,69 @@
   "schemaVersion": 1,
   "id": "th-sentences-greetings",
   "title": "인사",
+  "level": "A1",
+  "topic": "인사",
+  "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
   "items": [
     {
-      "id": "th-sentences-hello",
+      "id": "th-sentences-greetings-hello",
       "locale": "th-TH",
       "type": "sentences",
       "level": "A1",
       "text": "สวัสดีค่ะ",
       "translation": "안녕하세요.",
-      "pronunciation": "sa-wàt-dii khâ"
+      "pronunciation": "sa-wàt-dii khâ",
+      "note": "만날 때와 헤어질 때 모두 쓰는 기본 인사예요. 여성은 ค่ะ, 남성은 ครับ으로 끝내요."
     },
     {
-      "id": "th-sentences-thanks",
+      "id": "th-sentences-greetings-thanks",
       "locale": "th-TH",
       "type": "sentences",
       "level": "A1",
       "text": "ขอบคุณค่ะ",
       "translation": "감사합니다.",
-      "pronunciation": "khɔ̀ɔp-khun khâ"
+      "pronunciation": "khɔ̀ɔp-khun khâ",
+      "note": "가장 일반적인 감사 표현이에요. 손아랫사람에게는 가볍게 ขอบใจ라고도 해요."
     },
     {
-      "id": "th-sentences-no-problem",
+      "id": "th-sentences-greetings-no-problem",
       "locale": "th-TH",
       "type": "sentences",
       "level": "A1",
       "text": "ไม่เป็นไรค่ะ",
       "translation": "괜찮아요.",
-      "pronunciation": "mâi pen rai khâ"
+      "pronunciation": "mâi pen rai khâ",
+      "note": "“괜찮아요, 천만에요, 신경 쓰지 마세요”처럼 아주 폭넓게 쓰여요."
     },
     {
-      "id": "th-sentences-how-are-you",
+      "id": "th-sentences-greetings-how-are-you",
       "locale": "th-TH",
       "type": "sentences",
       "level": "A1",
       "text": "สบายดีไหมคะ",
       "translation": "잘 지내세요?",
-      "pronunciation": "sa-baai dii mǎi khá"
+      "pronunciation": "sa-baai dii mǎi khá",
+      "note": "ไหม는 예/아니요 질문을 만드는 말이에요. 대답은 สบายดีค่ะ(잘 지내요)."
     },
     {
-      "id": "th-sentences-nice-to-meet",
+      "id": "th-sentences-greetings-nice-to-meet",
       "locale": "th-TH",
       "type": "sentences",
       "level": "A1",
       "text": "ยินดีที่ได้รู้จักค่ะ",
       "translation": "만나서 반가워요.",
-      "pronunciation": "yin-dii thîi dâi rúu-jàk khâ"
+      "pronunciation": "yin-dii thîi dâi rúu-jàk khâ",
+      "note": "처음 만난 사람에게 쓰는 정중한 표현이에요."
     },
     {
-      "id": "th-sentences-sorry",
+      "id": "th-sentences-greetings-sorry",
       "locale": "th-TH",
       "type": "sentences",
       "level": "A1",
       "text": "ขอโทษค่ะ",
       "translation": "죄송합니다. / 실례합니다.",
-      "pronunciation": "khɔ̌ɔ-thôot khâ"
+      "pronunciation": "khɔ̌ɔ-thôot khâ",
+      "note": "사과할 때와 사람을 부를 때(실례합니다) 모두 써요."
     }
   ]
 }

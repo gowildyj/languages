@@ -2,10 +2,12 @@
   "schemaVersion": 1,
   "id": "th-alphabet-tones",
   "title": "성조 부호",
-  "intro": "같은 부호라도 자음 등급에 따라 성조가 달라집니다. 아래 예시는 중자음 ก 기준입니다.",
+  "level": "A1",
+  "topic": "문자",
+  "description": "같은 부호라도 자음 등급에 따라 성조가 달라져요. 예시는 중자음 ก 기준이에요.",
   "items": [
     {
-      "id": "th-alphabet-mai-ek",
+      "id": "th-alphabet-tones-mai-ek",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -16,7 +18,7 @@
       "speechText": "ไม้เอก"
     },
     {
-      "id": "th-alphabet-mai-tho",
+      "id": "th-alphabet-tones-mai-tho",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -27,7 +29,7 @@
       "speechText": "ไม้โท"
     },
     {
-      "id": "th-alphabet-mai-tri",
+      "id": "th-alphabet-tones-mai-tri",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -38,7 +40,7 @@
       "speechText": "ไม้ตรี"
     },
     {
-      "id": "th-alphabet-mai-chattawa",
+      "id": "th-alphabet-tones-mai-chattawa",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",

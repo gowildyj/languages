@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-people",
+  "title": "사람과 동물",
+  "level": "A1",
+  "topic": "사람",
+  "description": "주변 사람과 동물을 가리키는 단어예요.",
+  "items": [
+    {
+      "id": "zh-vocabulary-people-friend",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "朋友",
+      "translation": "친구",
+      "pronunciation": "péngyou",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "péngyou",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "他是我的好朋友。",
+          "translation": "그는 제 좋은 친구예요.",
+          "pronunciation": "tā shì wǒ de hǎo péngyou"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-people-teacher",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "老师",
+      "translation": "선생님",
+      "pronunciation": "lǎoshī",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lǎoshī",
+        "measureWord": "位"
+      },
+      "examples": [
+        {
+          "text": "我们的老师很好。",
+          "translation": "우리 선생님은 좋은 분이에요.",
+          "pronunciation": "wǒmen de lǎoshī hěn hǎo"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-people-cat",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "猫",
+      "translation": "고양이",
+      "pronunciation": "māo",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "māo",
+        "measureWord": "只"
+      },
+      "examples": [
+        {
+          "text": "我家有一只猫。",
+          "translation": "우리 집에 고양이가 한 마리 있어요.",
+          "pronunciation": "wǒ jiā yǒu yì zhī māo"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-people-dog",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "狗",
+      "translation": "개",
+      "pronunciation": "gǒu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gǒu",
+        "measureWord": "只"
+      },
+      "examples": [
+        {
+          "text": "这只狗很可爱。",
+          "translation": "이 강아지 정말 귀여워요.",
+          "pronunciation": "zhè zhī gǒu hěn kě’ài"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-vocabulary-food",
+  "title": "음식과 음료",
+  "level": "A1",
+  "topic": "음식",
+  "description": "식당과 카페에서 바로 쓰는 기본 단어예요. 관사와 함께 외워요.",
+  "items": [
+    {
+      "id": "fr-vocabulary-food-water",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’eau",
+      "translation": "물",
+      "pronunciation": "/lo/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "image": {
+        "path": "media/images/water.webp",
+        "alt": "유리잔에 담긴 물"
+      },
+      "examples": [
+        {
+          "text": "Une bouteille d’eau, s’il vous plaît.",
+          "translation": "물 한 병 주세요.",
+          "pronunciation": "/yn bu.tɛj do sil vu plɛ/"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-food-coffee",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le café",
+      "translation": "커피",
+      "pronunciation": "/lə ka.fe/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "image": {
+        "path": "media/images/coffee.webp",
+        "alt": "커피 한 잔"
+      },
+      "examples": [
+        {
+          "text": "Je bois un café le matin.",
+          "translation": "저는 아침에 커피를 마셔요.",
+          "pronunciation": "/ʒə bwa œ̃ ka.fe lə ma.tɛ̃/"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-food-orange",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’orange",
+      "translation": "오렌지",
+      "pronunciation": "/lɔ.ʁɑ̃ʒ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "image": {
+        "path": "media/images/orange.webp",
+        "alt": "오렌지"
+      },
+      "examples": [
+        {
+          "text": "Cette orange est très sucrée.",
+          "translation": "이 오렌지는 아주 달아요.",
+          "pronunciation": "/sɛ.t‿ɔ.ʁɑ̃ʒ ɛ tʁɛ sy.kʁe/"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-food-bread",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le pain",
+      "translation": "빵",
+      "pronunciation": "/lə pɛ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "J’achète du pain.",
+          "translation": "빵을 사요.",
+          "pronunciation": "/ʒa.ʃɛt dy pɛ̃/"
+        }
+      ]
+    }
+  ]
+}

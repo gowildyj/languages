@@ -1,23 +1,22 @@
 import { SlidersHorizontal } from 'lucide-react'
 import { useState } from 'react'
-import { RATES, REPEATS, settingsStore } from '../../core/storage/settings.ts'
+import { GAPS, RATES, REPEATS, settingsStore } from '../../core/storage/settings.ts'
+import { viewStore } from '../../core/storage/view.ts'
 import type { Settings } from '../../core/audio/engine.ts'
-import { useSettings } from '../../hooks/stores.ts'
+import { useSettings, useView } from '../../hooks/stores.ts'
 import { Segmented } from '../ui/Segmented.tsx'
 import { Sheet } from '../ui/Sheet.tsx'
 import { Switch } from '../ui/Switch.tsx'
 
 export const repeatLabel = (count: number) => Number.isFinite(count) ? `${count}회` : '무한'
 
-function Field({ label, value, children }: { label: string; value?: string; children: React.ReactNode }) {
-  return <div className="space-y-2.5">
-    <div className="flex items-baseline justify-between"><span className="text-[15px] font-bold">{label}</span>{value && <span className="text-sm font-semibold text-primary tabular-nums">{value}</span>}</div>
-    {children}
-  </div>
+function Field({ label, children }: { label: string; children: React.ReactNode }) {
+  return <div className="space-y-2.5"><p className="text-[15px] font-bold">{label}</p>{children}</div>
 }
 
-export function PlaybackSettings() {
+export function PlaybackSettings({ display = true }: { display?: boolean }) {
   const settings = useSettings()
+  const view = useView()
   const change = (next: Partial<Settings>) => settingsStore.set({ ...settings, ...next })
   return <div className="space-y-6">
     <Field label="재생 속도">
@@ -28,18 +27,22 @@ export function PlaybackSettings() {
       <Segmented label="항목마다 반복" value={settings.repeats} onChange={(repeats) => change({ repeats })}
         options={REPEATS.map((count) => ({ value: count, label: Number.isFinite(count) ? String(count) : '∞' }))} />
     </Field>
-    <Field label="반복 사이 간격" value={`${settings.gap}초`}>
-      <input type="range" min={0} max={10} step={1} value={settings.gap} aria-label="반복 사이 간격(초)"
-        onChange={(event) => change({ gap: Number(event.target.value) })} className="h-11 w-full" />
+    <Field label="반복 사이 간격 (초)">
+      <Segmented label="반복 사이 간격(초)" value={settings.gap} onChange={(gap) => change({ gap })}
+        options={GAPS.map((gap) => ({ value: gap, label: String(gap) }))} />
     </Field>
-    <Switch label="목록 반복" description="전체 듣기가 끝나면 처음부터 다시 재생" checked={settings.loop} onChange={(loop) => change({ loop })} />
+    <div className="divide-y-2 divide-line">
+      <div className="pb-2"><Switch label="목록 반복" description="전체 듣기가 끝나면 처음부터 다시 재생" checked={settings.loop} onChange={(loop) => change({ loop })} /></div>
+      <div className="py-2"><Switch label="순서 랜덤" description="전체 듣기를 무작위 순서로 재생" checked={settings.shuffle} onChange={(shuffle) => change({ shuffle })} /></div>
+      {display && <div className="pt-2"><Switch label="발음 보기" description="원문 아래에 로마자·병음·발음 기호 표시" checked={view.pronunciation} onChange={(value) => viewStore.set('pronunciation', value)} /></div>}
+    </div>
   </div>
 }
 
 export function SettingsButton() {
   const settings = useSettings()
   const [open, setOpen] = useState(false)
-  const custom = settings.rate !== 1 || settings.repeats !== 1 || settings.loop
+  const custom = settings.rate !== 1 || settings.repeats !== 1 || settings.loop || settings.shuffle
   return <>
     <button type="button" onClick={() => setOpen(true)} aria-label={`재생 설정: ${settings.rate}배속, ${repeatLabel(settings.repeats)} 반복`}
       className="relative inline-flex min-h-11 items-center gap-1.5 rounded-full px-3 text-sm font-bold text-ink-2 tabular-nums hover:bg-bg-2 hover:text-ink">

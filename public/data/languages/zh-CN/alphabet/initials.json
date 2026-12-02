@@ -2,10 +2,12 @@
   "schemaVersion": 1,
   "id": "zh-alphabet-initials",
   "title": "헷갈리는 성모",
-  "intro": "병음 철자가 영어와 다르게 읽히는 성모입니다. 대표 한자로 소리를 들어 보세요.",
+  "level": "A1",
+  "topic": "발음",
+  "description": "병음 철자가 영어와 다르게 읽히는 성모예요. 대표 한자로 소리를 들어 보세요.",
   "items": [
     {
-      "id": "zh-alphabet-zh",
+      "id": "zh-alphabet-initials-zh",
       "locale": "zh-CN",
       "type": "alphabet",
       "level": "A1",
@@ -20,7 +22,7 @@
       }
     },
     {
-      "id": "zh-alphabet-ch",
+      "id": "zh-alphabet-initials-ch",
       "locale": "zh-CN",
       "type": "alphabet",
       "level": "A1",
@@ -35,7 +37,7 @@
       }
     },
     {
-      "id": "zh-alphabet-sh",
+      "id": "zh-alphabet-initials-sh",
       "locale": "zh-CN",
       "type": "alphabet",
       "level": "A1",
@@ -50,7 +52,7 @@
       }
     },
     {
-      "id": "zh-alphabet-r",
+      "id": "zh-alphabet-initials-r",
       "locale": "zh-CN",
       "type": "alphabet",
       "level": "A1",
@@ -65,7 +67,7 @@
       }
     },
     {
-      "id": "zh-alphabet-z",
+      "id": "zh-alphabet-initials-z",
       "locale": "zh-CN",
       "type": "alphabet",
       "level": "A1",
@@ -80,7 +82,7 @@
       }
     },
     {
-      "id": "zh-alphabet-c",
+      "id": "zh-alphabet-initials-c",
       "locale": "zh-CN",
       "type": "alphabet",
       "level": "A1",
@@ -95,7 +97,7 @@
       }
     },
     {
-      "id": "zh-alphabet-s",
+      "id": "zh-alphabet-initials-s",
       "locale": "zh-CN",
       "type": "alphabet",
       "level": "A1",
@@ -110,7 +112,7 @@
       }
     },
     {
-      "id": "zh-alphabet-j",
+      "id": "zh-alphabet-initials-j",
       "locale": "zh-CN",
       "type": "alphabet",
       "level": "A1",
@@ -125,7 +127,7 @@
       }
     },
     {
-      "id": "zh-alphabet-q",
+      "id": "zh-alphabet-initials-q",
       "locale": "zh-CN",
       "type": "alphabet",
       "level": "A1",
@@ -140,7 +142,7 @@
       }
     },
     {
-      "id": "zh-alphabet-x",
+      "id": "zh-alphabet-initials-x",
       "locale": "zh-CN",
       "type": "alphabet",
       "level": "A1",
@@ -155,7 +157,7 @@
       }
     },
     {
-      "id": "zh-alphabet-yu",
+      "id": "zh-alphabet-initials-yu",
       "locale": "zh-CN",
       "type": "alphabet",
       "level": "A1",

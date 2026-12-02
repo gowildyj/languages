@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-daily",
+  "title": "일상",
+  "level": "A1",
+  "topic": "일상",
+  "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-daily-book",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "книга",
+      "translation": "책",
+      "pronunciation": "kníga",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "кни́га",
+        "gender": "feminine"
+      },
+      "image": {
+        "path": "media/images/book.webp",
+        "alt": "펼친 책"
+      },
+      "examples": [
+        {
+          "text": "Это интересная книга.",
+          "translation": "재미있는 책이에요.",
+          "pronunciation": "éta intirésnaya kníga"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-daily-house",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "дом",
+      "translation": "집",
+      "pronunciation": "dom",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "дом",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Мой дом рядом.",
+          "translation": "우리 집은 가까워요.",
+          "pronunciation": "moy dom ryádam"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-daily-school",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "школа",
+      "translation": "학교",
+      "pronunciation": "shkóla",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "шко́ла",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Дети идут в школу.",
+          "translation": "아이들이 학교에 가요.",
+          "pronunciation": "déti idút f shkólu"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-daily-today",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "сегодня",
+      "translation": "오늘",
+      "pronunciation": "sivódnya",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "сего́дня"
+      },
+      "note": "г는 [v]로 읽어요.",
+      "examples": [
+        {
+          "text": "Сегодня хорошая погода.",
+          "translation": "오늘 날씨가 좋아요.",
+          "pronunciation": "sivódnya kharóshaya pagóda"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-daily-tomorrow",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "завтра",
+      "translation": "내일",
+      "pronunciation": "záftra",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "за́втра"
+      },
+      "examples": [
+        {
+          "text": "До завтра!",
+          "translation": "내일 봐요!",
+          "pronunciation": "da záftra"
+        }
+      ]
+    }
+  ]
+}

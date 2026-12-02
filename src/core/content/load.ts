@@ -3,9 +3,9 @@ import type { Catalog, Collection, LanguageConfig, Locale } from '../../types/co
 
 /** Resolves a public path against Vite's base so it works under GitHub Pages' /languages/. */
 export const asset = (path: string) => import.meta.env.BASE_URL + path
+export const flagUrl = (flag: string) => asset(`media/flags/${flag}.svg`)
 
 const cache = new Map<string, Promise<unknown>>()
-
 function cached<T>(key: string, load: () => Promise<T>): Promise<T> {
   let value = cache.get(key) as Promise<T> | undefined
   if (!value) {
@@ -25,15 +25,22 @@ async function read(path: string): Promise<unknown> {
 export const loadCatalog = (): Promise<Catalog> => cached('catalog', async () => catalogSchema.parse(await read('data/languages.json')))
 export const loadLanguage = (locale: Locale): Promise<LanguageConfig> =>
   cached(`config:${locale}`, async () => configSchema.parse(await read(`data/languages/${locale}/config.json`)))
-export const loadCollection = (path: string): Promise<Collection> => cached(path, async () => collectionSchema.parse(await read(path)))
-export const loadCollections = (paths: string[]) => Promise.all(paths.map(loadCollection))
+/** Loads one unit file — units are fetched lazily, only when opened. */
+export const loadUnit = (path: string): Promise<Collection> => cached(path, async () => collectionSchema.parse(await read(path)))
+export const loadUnits = (paths: string[]) => Promise.all(paths.map(loadUnit))
 
-/** Loads every collection of every language — used by review to resolve favourite IDs. */
+/** Every unit of the given module types for one language (quiz and listening pools). */
+export async function loadModuleItems(config: LanguageConfig, types: string[]) {
+  const units = config.modules.filter((module) => types.includes(module.type)).flatMap((module) => module.units)
+  return (await loadUnits(units.map((unit) => unit.path))).flatMap((collection) => collection.items)
+}
+
+/** Every unit of every language — used by review to resolve saved IDs. */
 export async function loadEverything() {
   const catalog = await loadCatalog()
   return Promise.all(catalog.languages.map(async (language) => {
     const config = await loadLanguage(language.locale)
-    const modules = await Promise.all(config.modules.map(async (module) => ({ module, collections: await loadCollections(module.collections) })))
-    return { language, modules }
+    const units = await loadUnits(config.modules.flatMap((module) => module.units.map((unit) => unit.path)))
+    return { language, items: units.flatMap((unit) => unit.items) }
   }))
 }

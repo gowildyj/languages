@@ -1,11 +1,7 @@
 import { contentFiles, exists } from './content-files.ts'
 
 const items = await contentFiles()
-const lookup = new Map(items.map((item) => [item.id, item]))
 for (const item of items) {
-  if (item.image && !await exists(item.image.path)) throw new Error(`이미지 참조 오류: ${item.id}`)
-  for (const example of item.examples ?? []) {
-    if (lookup.get(example)?.locale !== item.locale) throw new Error(`예문 참조 오류: ${item.id} → ${example}`)
-  }
+  if (item.image && !await exists(item.image.path)) throw new Error(`이미지 참조 오류: ${item.id} → ${item.image.path}`)
 }
-console.log(`${items.length}개 학습 항목과 이미지·예문 참조 검증 완료`)
+console.log(`${items.length}개 학습 항목 검증 완료 (스키마, 단원 manifest, ID, 이미지, 국기)`)

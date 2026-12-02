@@ -1,8 +1,12 @@
 import type { Track } from '../audio/engine.ts'
-import type { LessonItem } from '../../types/content.ts'
+import type { Example, LessonItem } from '../../types/content.ts'
 
 export const toTrack = (item: LessonItem, voice?: number): Track => ({
   id: item.id, locale: item.locale, text: item.text, speechText: item.speechText, translation: item.translation, voice,
+})
+
+export const exampleTrack = (item: LessonItem, example: Example, index: number): Track => ({
+  id: `${item.id}~ex${index}`, locale: item.locale, text: example.text, translation: example.translation,
 })
 
 /** Dialogue turns get a voice per speaker, in order of first appearance. */

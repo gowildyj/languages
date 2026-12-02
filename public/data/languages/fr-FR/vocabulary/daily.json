@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-vocabulary-daily",
+  "title": "일상",
+  "level": "A1",
+  "topic": "일상",
+  "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
+  "items": [
+    {
+      "id": "fr-vocabulary-daily-book",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le livre",
+      "translation": "책",
+      "pronunciation": "/lə livʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "image": {
+        "path": "media/images/book.webp",
+        "alt": "펼친 책"
+      },
+      "examples": [
+        {
+          "text": "J’adore ce livre.",
+          "translation": "이 책 정말 좋아요.",
+          "pronunciation": "/ʒa.dɔʁ sə livʁ/"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-daily-house",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la maison",
+      "translation": "집",
+      "pronunciation": "/la mɛ.zɔ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Ma maison est près d’ici.",
+          "translation": "우리 집은 여기서 가까워요.",
+          "pronunciation": "/ma mɛ.zɔ̃ ɛ pʁɛ di.si/"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-daily-school",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’école",
+      "translation": "학교",
+      "pronunciation": "/le.kɔl/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Les enfants vont à l’école.",
+          "translation": "아이들이 학교에 가요.",
+          "pronunciation": "/le.z‿ɑ̃.fɑ̃ vɔ̃ a le.kɔl/"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-daily-today",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "aujourd’hui",
+      "translation": "오늘",
+      "pronunciation": "/o.ʒuʁ.dɥi/",
+      "details": {
+        "locale": "fr-FR"
+      },
+      "examples": [
+        {
+          "text": "Il fait beau aujourd’hui.",
+          "translation": "오늘 날씨가 좋아요.",
+          "pronunciation": "/il fɛ bo o.ʒuʁ.dɥi/"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-daily-tomorrow",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "demain",
+      "translation": "내일",
+      "pronunciation": "/də.mɛ̃/",
+      "details": {
+        "locale": "fr-FR"
+      },
+      "examples": [
+        {
+          "text": "À demain !",
+          "translation": "내일 봐요!",
+          "pronunciation": "/a də.mɛ̃/"
+        }
+      ]
+    }
+  ]
+}

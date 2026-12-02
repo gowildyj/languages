@@ -4,47 +4,137 @@
   "direction": "ltr",
   "modules": [
     {
-      "type": "sentences",
-      "title": "문장",
-      "description": "바로 쓰는 표현을 듣고 따라 하기",
-      "collections": [
-        "data/languages/zh-CN/sentences/greetings.json",
-        "data/languages/zh-CN/sentences/everyday.json"
-      ]
-    },
-    {
-      "type": "vocabulary",
-      "title": "단어",
-      "description": "목록과 이미지 카드로 익히기",
-      "collections": [
-        "data/languages/zh-CN/vocabulary/basics.json"
-      ]
-    },
-    {
       "type": "alphabet",
-      "title": "문자·발음",
+      "title": "문자",
       "description": "글자와 소리를 하나씩 듣기",
-      "collections": [
-        "data/languages/zh-CN/alphabet/tones.json",
-        "data/languages/zh-CN/alphabet/initials.json"
-      ]
-    },
-    {
-      "type": "dialogues",
-      "title": "회화",
-      "description": "화자별 목소리로 짧은 대화 듣기",
-      "collections": [
-        "data/languages/zh-CN/dialogues/cafe.json",
-        "data/languages/zh-CN/dialogues/intro.json"
+      "units": [
+        {
+          "id": "zh-alphabet-tones",
+          "title": "네 개의 성조",
+          "level": "A1",
+          "topic": "발음",
+          "description": "같은 음절도 성조에 따라 뜻이 달라져요. ma 하나로 다섯 가지 소리를 들어 보세요.",
+          "path": "data/languages/zh-CN/alphabet/tones.json",
+          "count": 5
+        },
+        {
+          "id": "zh-alphabet-initials",
+          "title": "헷갈리는 성모",
+          "level": "A1",
+          "topic": "발음",
+          "description": "병음 철자가 영어와 다르게 읽히는 성모예요. 대표 한자로 소리를 들어 보세요.",
+          "path": "data/languages/zh-CN/alphabet/initials.json",
+          "count": 11
+        }
       ]
     },
     {
       "type": "grammar",
       "title": "문법",
-      "description": "핵심 규칙과 예문",
-      "collections": [
-        "data/languages/zh-CN/grammar/shi.json",
-        "data/languages/zh-CN/grammar/ma.json"
+      "description": "규칙을 이해하고 예문으로 익히기",
+      "units": [
+        {
+          "id": "zh-grammar-shi",
+          "title": "A 是 B (A는 B이다)",
+          "level": "A1",
+          "topic": "문장 구조",
+          "description": "두 명사를 잇는 동사 是",
+          "path": "data/languages/zh-CN/grammar/shi.json",
+          "count": 4
+        },
+        {
+          "id": "zh-grammar-ma",
+          "title": "吗 의문문",
+          "level": "A1",
+          "topic": "문장 구조",
+          "description": "문장 끝에 吗 하나로 만드는 예/아니요 질문",
+          "path": "data/languages/zh-CN/grammar/ma.json",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "단어",
+      "description": "주제별 단어와 예문",
+      "units": [
+        {
+          "id": "zh-vocabulary-food",
+          "title": "음식과 음료",
+          "level": "A1",
+          "topic": "음식",
+          "description": "식당과 카페에서 바로 쓰는 기본 단어예요. 양사도 함께 익혀요.",
+          "path": "data/languages/zh-CN/vocabulary/food.json",
+          "count": 4
+        },
+        {
+          "id": "zh-vocabulary-people",
+          "title": "사람과 동물",
+          "level": "A1",
+          "topic": "사람",
+          "description": "주변 사람과 동물을 가리키는 단어예요.",
+          "path": "data/languages/zh-CN/vocabulary/people.json",
+          "count": 4
+        },
+        {
+          "id": "zh-vocabulary-daily",
+          "title": "일상",
+          "level": "A1",
+          "topic": "일상",
+          "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
+          "path": "data/languages/zh-CN/vocabulary/daily.json",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "type": "sentences",
+      "title": "문장",
+      "description": "바로 쓰는 표현",
+      "units": [
+        {
+          "id": "zh-sentences-greetings",
+          "title": "인사",
+          "level": "A1",
+          "topic": "인사",
+          "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
+          "path": "data/languages/zh-CN/sentences/greetings.json",
+          "count": 6
+        },
+        {
+          "id": "zh-sentences-travel",
+          "title": "여행과 식당",
+          "level": "A1",
+          "topic": "여행",
+          "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+          "path": "data/languages/zh-CN/sentences/travel.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "type": "dialogues",
+      "title": "회화",
+      "description": "상황별 대화를 화자별로 듣기",
+      "units": [
+        {
+          "id": "zh-dialogues-cafe",
+          "title": "카페에서 주문하기",
+          "level": "A1",
+          "topic": "일상",
+          "description": "라테를 주문하고 따뜻한 것과 차가운 것 중에 고른 뒤 계산해 봐요.",
+          "path": "data/languages/zh-CN/dialogues/cafe.json",
+          "count": 6
+        },
+        {
+          "id": "zh-dialogues-intro",
+          "title": "처음 만났을 때",
+          "level": "A1",
+          "topic": "만남",
+          "description": "처음 만난 사람과 이름과 국적을 소개해요. 我叫…는 ‘제 이름은 …’이에요.",
+          "path": "data/languages/zh-CN/dialogues/intro.json",
+          "count": 4
+        }
       ]
     }
   ]

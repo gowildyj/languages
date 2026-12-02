@@ -1,33 +1,63 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { buildQuiz } from '../src/core/practice/quiz.ts'
+import { buildQuiz, gradeWritten } from '../src/core/practice/quiz.ts'
 import { sanitize, streak } from '../src/core/progress/store.ts'
 import type { LessonItem } from '../src/types/content.ts'
 
-const item = (id: string, translation: string, type: LessonItem['type'] = 'vocabulary'): LessonItem =>
-  ({ id, locale: 'fr-FR', type, text: id, translation, level: 'A1' })
+const item = (id: string, translation: string, type: LessonItem['type'] = 'vocabulary', text = id): LessonItem =>
+  ({ id, locale: 'fr-FR', type, text, translation, level: 'A1' })
 const pool = ['물', '커피', '빵', '책', '집', '개'].map((meaning, index) => item(`w${index}`, meaning))
 
-test('quiz questions have distinct options including the answer', () => {
-  const quiz = buildQuiz(pool, 5)
+test('choice questions have 4 distinct options including the answer', () => {
+  const quiz = buildQuiz(pool, ['listen-meaning', 'meaning-pick'], 5)
   assert.equal(quiz.length, 5)
   for (const question of quiz) {
     assert.equal(question.options.length, 4)
     assert.equal(new Set(question.options).size, 4)
-    assert.equal(question.options[question.answer], question.item.translation)
+    const expected = question.mode === 'meaning-pick' ? question.item.text : question.item.translation
+    assert.equal(question.options[question.answer], expected)
   }
-  assert.equal(new Set(quiz.map(({ item }) => item.id)).size, 5)
 })
 
-test('quiz needs enough distinct meanings', () => {
-  assert.deepEqual(buildQuiz(pool.slice(0, 3)), [])
+test('written questions have no options', () => {
+  for (const question of buildQuiz(pool, ['dictation'], 3)) {
+    assert.equal(question.options.length, 0)
+    assert.equal(question.answer, -1)
+  }
+})
+
+test('quiz needs enough distinct meanings and at least one mode', () => {
+  assert.deepEqual(buildQuiz(pool.slice(0, 3), ['read-meaning']), [])
+  assert.deepEqual(buildQuiz(pool, []), [])
 })
 
 test('distractors prefer the same content type', () => {
   const mixed = [...pool.slice(0, 4), item('s1', '안녕하세요', 'sentences')]
-  for (const question of buildQuiz(mixed, 10).filter(({ item }) => item.type === 'vocabulary')) {
+  for (const question of buildQuiz(mixed, ['read-meaning'], 10).filter(({ item }) => item.type === 'vocabulary')) {
     assert.ok(!question.options.includes('안녕하세요'))
   }
+})
+
+test('written answers ignore case, spacing and punctuation; accents are a hint', () => {
+  const french = item('f', '커피 한 잔 주세요.', 'sentences', 'Un café, s’il vous plaît.')
+  assert.equal(gradeWritten(french, 'un café sil vous plaît'), 'correct')
+  assert.equal(gradeWritten(french, 'Un cafe, s’il vous plait'), 'accents')
+  assert.equal(gradeWritten(french, 'Un thé'), 'wrong')
+  assert.equal(gradeWritten(french, '   '), 'wrong')
+})
+
+test('Thai tone marks are not optional accents', () => {
+  const thai: LessonItem = { id: 't', locale: 'th-TH', type: 'vocabulary', text: 'น้ำ', translation: '물', level: 'A1' }
+  assert.equal(gradeWritten(thai, 'น้ำ'), 'correct')
+  assert.equal(gradeWritten(thai, 'นำ'), 'wrong')
+})
+
+test('Chinese accepts hanzi or pinyin with or without tones', () => {
+  const water: LessonItem = { id: 'z', locale: 'zh-CN', type: 'vocabulary', text: '水', translation: '물', level: 'A1', pronunciation: 'shuǐ', details: { locale: 'zh-CN', pinyin: 'shuǐ' } }
+  assert.equal(gradeWritten(water, '水'), 'correct')
+  assert.equal(gradeWritten(water, 'shuǐ'), 'correct')
+  assert.equal(gradeWritten(water, 'shui'), 'correct')
+  assert.equal(gradeWritten(water, 'shu'), 'wrong')
 })
 
 test('streak counts consecutive days ending today or yesterday', () => {

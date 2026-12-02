@@ -1,18 +1,22 @@
-import type { Locale } from '../../types/content.ts'
 import { localeSchema } from '../../types/content.ts'
+import type { Locale } from '../../types/content.ts'
 import { readLocal, writeLocal } from './local.ts'
 
-/** The learner's active course and daily listening goal. */
-export type Prefs = { language?: Locale; dailyGoal: number }
+/** Active course, daily goal and per-language preferred device voice (voiceURI). */
+export type Prefs = { language?: Locale; dailyGoal: number; voices: Record<string, string> }
 export const GOALS = [10, 20, 40, 80] as const
-const fallback: Prefs = { dailyGoal: 20 }
+const fallback: Prefs = { dailyGoal: 20, voices: {} }
 
 export function parsePrefs(saved: unknown): Prefs {
   const value = (saved && typeof saved === 'object' ? saved : {}) as Partial<Prefs>
   const language = localeSchema.safeParse(value.language)
+  const voices = value.voices && typeof value.voices === 'object'
+    ? Object.fromEntries(Object.entries(value.voices).filter(([key, uri]) => localeSchema.safeParse(key).success && typeof uri === 'string'))
+    : {}
   return {
     language: language.success ? language.data : undefined,
-    dailyGoal: GOALS.includes(value.dailyGoal as (typeof GOALS)[number]) ? value.dailyGoal as number : fallback.dailyGoal,
+    dailyGoal: (GOALS as readonly number[]).includes(value.dailyGoal as number) ? value.dailyGoal as number : fallback.dailyGoal,
+    voices,
   }
 }
 

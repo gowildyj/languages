@@ -6,7 +6,7 @@
  * events from a previous utterance or timer are ignored.
  */
 export type Track = { id: string; locale: string; text: string; speechText?: string; voice?: number; translation?: string }
-export type Settings = { rate: number; repeats: number; gap: number; loop: boolean }
+export type Settings = { rate: number; repeats: number; gap: number; loop: boolean; shuffle: boolean }
 export type Playback = { pause(): void; resume(): void; stop(): void }
 export type StartTrack = (
   track: Track, rate: number, ready: () => void, ended: () => void, error: (message: string) => void,
@@ -28,7 +28,7 @@ export type Snapshot = {
 }
 
 const idle: Snapshot = { phase: 'idle', index: 0, total: 0, repetition: 0, utterance: 0 }
-export const defaultSettings: Settings = { rate: 1, repeats: 1, gap: 1, loop: false }
+export const defaultSettings: Settings = { rate: 1, repeats: 1, gap: 1, loop: false, shuffle: false }
 export const isActive = (phase: Phase) => phase === 'playing' || phase === 'loading' || phase === 'waiting'
 
 export class AudioEngine {
@@ -44,9 +44,21 @@ export class AudioEngine {
   private next?: { index: number; repetition: number }
 
   private readonly start: StartTrack
+  private readonly random: () => number
 
-  constructor(start: StartTrack) {
+  constructor(start: StartTrack, random: () => number = Math.random) {
     this.start = start
+    this.random = random
+  }
+
+  /** Random order for shuffle mode; `first` (if given) stays at the front. */
+  private shuffled(tracks: Track[], first?: Track) {
+    const rest = tracks.filter((track) => track !== first)
+    for (let index = rest.length - 1; index > 0; index -= 1) {
+      const swap = Math.floor(this.random() * (index + 1))
+      ;[rest[index], rest[swap]] = [rest[swap], rest[index]]
+    }
+    return first ? [first, ...rest] : rest
   }
 
   snapshot = () => this.state
@@ -91,7 +103,9 @@ export class AudioEngine {
 
   playQueue(tracks: Track[], settings: Settings, queueId = 'queue', startIndex = 0) {
     if (!tracks.length) return
-    this.begin(tracks, 'queue', settings, queueId, Math.min(Math.max(0, startIndex), tracks.length - 1))
+    const index = Math.min(Math.max(0, startIndex), tracks.length - 1)
+    if (settings.shuffle) this.begin(this.shuffled(tracks, tracks[index]), 'queue', settings, queueId, 0)
+    else this.begin(tracks, 'queue', settings, queueId, index)
   }
 
   /** Applies new settings to the following utterances and gaps of the running session. */
@@ -153,6 +167,7 @@ export class AudioEngine {
     } else if (mode === 'queue' && index + 1 < this.tracks.length) {
       this.next = { index: index + 1, repetition: 1 }
     } else if (mode === 'queue' && this.settings.loop) {
+      if (this.settings.shuffle) this.tracks = this.shuffled(this.tracks)
       this.next = { index: 0, repetition: 1 }
     } else {
       this.stop()

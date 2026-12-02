@@ -2,10 +2,12 @@
   "schemaVersion": 1,
   "id": "th-alphabet-vowels",
   "title": "모음",
-  "intro": "모음은 자음의 앞, 뒤, 위, 아래에 붙습니다. ◌ 자리에 자음이 들어갑니다.",
+  "level": "A1",
+  "topic": "문자",
+  "description": "모음은 자음의 앞·뒤·위·아래에 붙어요. ◌ 자리에 자음이 들어갑니다.",
   "items": [
     {
-      "id": "th-alphabet-sara-a",
+      "id": "th-alphabet-vowels-sara-a",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -16,7 +18,7 @@
       "speechText": "สระอะ"
     },
     {
-      "id": "th-alphabet-sara-aa",
+      "id": "th-alphabet-vowels-sara-aa",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -27,7 +29,7 @@
       "speechText": "สระอา"
     },
     {
-      "id": "th-alphabet-sara-i",
+      "id": "th-alphabet-vowels-sara-i",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -38,7 +40,7 @@
       "speechText": "สระอิ"
     },
     {
-      "id": "th-alphabet-sara-ii",
+      "id": "th-alphabet-vowels-sara-ii",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -49,7 +51,7 @@
       "speechText": "สระอี"
     },
     {
-      "id": "th-alphabet-sara-u",
+      "id": "th-alphabet-vowels-sara-u",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -60,7 +62,7 @@
       "speechText": "สระอุ"
     },
     {
-      "id": "th-alphabet-sara-uu",
+      "id": "th-alphabet-vowels-sara-uu",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -71,7 +73,7 @@
       "speechText": "สระอู"
     },
     {
-      "id": "th-alphabet-sara-e",
+      "id": "th-alphabet-vowels-sara-e",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -82,7 +84,7 @@
       "speechText": "สระเอ"
     },
     {
-      "id": "th-alphabet-sara-ae",
+      "id": "th-alphabet-vowels-sara-ae",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -93,7 +95,7 @@
       "speechText": "สระแอ"
     },
     {
-      "id": "th-alphabet-sara-o",
+      "id": "th-alphabet-vowels-sara-o",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",

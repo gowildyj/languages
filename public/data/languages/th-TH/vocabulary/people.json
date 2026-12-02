@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-people",
+  "title": "사람과 동물",
+  "level": "A1",
+  "topic": "사람",
+  "description": "주변 사람과 동물을 가리키는 단어예요.",
+  "items": [
+    {
+      "id": "th-vocabulary-people-friend",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "เพื่อน",
+      "translation": "친구",
+      "pronunciation": "phʉ̂an",
+      "examples": [
+        {
+          "text": "เขาเป็นเพื่อนของฉัน",
+          "translation": "그는 제 친구예요.",
+          "pronunciation": "khǎo pen phʉ̂an khɔ̌ɔng chǎn"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-people-teacher",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ครู",
+      "translation": "선생님",
+      "pronunciation": "khruu",
+      "examples": [
+        {
+          "text": "ครูใจดีมาก",
+          "translation": "선생님이 아주 친절해요.",
+          "pronunciation": "khruu jai-dii mâak"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-people-cat",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "แมว",
+      "translation": "고양이",
+      "pronunciation": "mɛɛw",
+      "examples": [
+        {
+          "text": "แมวตัวนี้น่ารัก",
+          "translation": "이 고양이 귀여워요.",
+          "pronunciation": "mɛɛw tua níi nâa-rák"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-people-dog",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "หมา",
+      "translation": "개",
+      "pronunciation": "mǎa",
+      "note": "격식 있는 말로는 สุนัข(sù-nák)이라고 해요.",
+      "examples": [
+        {
+          "text": "ฉันมีหมาหนึ่งตัว",
+          "translation": "저는 개 한 마리가 있어요.",
+          "pronunciation": "chǎn mii mǎa nʉ̀ng tua"
+        }
+      ]
+    }
+  ]
+}

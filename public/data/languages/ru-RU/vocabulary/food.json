@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-food",
+  "title": "음식과 음료",
+  "level": "A1",
+  "topic": "음식",
+  "description": "식당과 카페에서 바로 쓰는 기본 단어예요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-food-water",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "вода",
+      "translation": "물",
+      "pronunciation": "vadá",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "вода́",
+        "gender": "feminine"
+      },
+      "image": {
+        "path": "media/images/water.webp",
+        "alt": "유리잔에 담긴 물"
+      },
+      "examples": [
+        {
+          "text": "Можно воды, пожалуйста?",
+          "translation": "물 좀 주시겠어요?",
+          "pronunciation": "mózhna vadý, pazhálusta"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-food-coffee",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "кофе",
+      "translation": "커피",
+      "pronunciation": "kófe",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "ко́фе",
+        "gender": "masculine"
+      },
+      "image": {
+        "path": "media/images/coffee.webp",
+        "alt": "커피 한 잔"
+      },
+      "note": "-е로 끝나지만 남성 명사예요.",
+      "examples": [
+        {
+          "text": "Я пью кофе каждое утро.",
+          "translation": "저는 매일 아침 커피를 마셔요.",
+          "pronunciation": "ya pʲyu kófe kázhdaye útra"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-food-orange",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "апельсин",
+      "translation": "오렌지",
+      "pronunciation": "apel’sín",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "апельси́н",
+        "gender": "masculine"
+      },
+      "image": {
+        "path": "media/images/orange.webp",
+        "alt": "오렌지"
+      },
+      "examples": [
+        {
+          "text": "Этот апельсин очень сладкий.",
+          "translation": "이 오렌지는 아주 달아요.",
+          "pronunciation": "état apel’sín óchen’ slátkiy"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-food-bread",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "хлеб",
+      "translation": "빵",
+      "pronunciation": "khlep",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "хлеб",
+        "gender": "masculine"
+      },
+      "note": "끝의 б는 [p]로 소리 나요.",
+      "examples": [
+        {
+          "text": "Я покупаю хлеб.",
+          "translation": "저는 빵을 사요.",
+          "pronunciation": "ya pakupáyu khlep"
+        }
+      ]
+    }
+  ]
+}

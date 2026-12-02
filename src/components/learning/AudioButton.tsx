@@ -35,20 +35,3 @@ export function AudioButton({ track, size = 'md', className }: { track: Track; s
     <Icon size={icon} strokeWidth={2.2} fill={state === 'active' || state === 'paused' ? 'currentColor' : 'none'} />
   </button>
 }
-
-/**
- * Original text that plays on tap. A div with button semantics keeps the text selectable;
- * a tap that finishes a text selection does not trigger playback.
- */
-export function PlayableText({ track, lang, className, children }: { track: Track; lang: string; className?: string; children: React.ReactNode }) {
-  const state = useTrackState(track.id)
-  const play = () => {
-    if (window.getSelection()?.toString()) return
-    playTrack(track)
-  }
-  return <div role="button" tabIndex={0} lang={lang} onClick={play} aria-label={`${track.text} 듣기`}
-    onKeyDown={(event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); playTrack(track) } }}
-    className={cx('study-text cursor-pointer select-text rounded-md transition-colors', (state === 'active' || state === 'paused') && 'text-primary', className)}>
-    {children}
-  </div>
-}

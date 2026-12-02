@@ -2,7 +2,20 @@
   "schemaVersion": 1,
   "id": "zh-grammar-ma",
   "title": "吗 의문문",
-  "intro": "평서문 끝에 경성 吗(ma)를 붙이면 \"예/아니요\" 의문문이 됩니다. 어순은 그대로입니다.",
+  "level": "A1",
+  "topic": "문장 구조",
+  "description": "문장 끝에 吗 하나로 만드는 예/아니요 질문",
+  "explanation": [
+    "평서문 끝에 吗(ma)를 붙이면 ‘예/아니요’로 대답하는 의문문이 됩니다. 어순은 바꾸지 않아요.",
+    "吗는 가볍고 짧게 읽는 경성입니다.",
+    "대답할 때는 질문의 동사나 형용사를 그대로 반복합니다. 你喝咖啡吗? → 喝。/ 不喝。",
+    "什么(무엇), 哪儿(어디) 같은 의문사가 있는 질문에는 吗를 붙이지 않아요."
+  ],
+  "points": [
+    "평서문 + 吗？",
+    "대답: 동사 반복 / 不 + 동사",
+    "의문사 질문에는 吗 없음"
+  ],
   "items": [
     {
       "id": "zh-grammar-ma-student",
@@ -30,7 +43,7 @@
         "locale": "zh-CN",
         "pinyin": "nǐ hē kāfēi ma"
       },
-      "note": "대답: 喝 / 不喝"
+      "note": "대답: 喝(마셔요) / 不喝(안 마셔요)"
     },
     {
       "id": "zh-grammar-ma-busy",
@@ -45,6 +58,20 @@
         "pinyin": "nǐ máng ma"
       },
       "note": "형용사 문장에도 吗"
+    },
+    {
+      "id": "zh-grammar-ma-where",
+      "locale": "zh-CN",
+      "type": "grammar",
+      "level": "A1",
+      "text": "你去哪儿？",
+      "translation": "어디 가요?",
+      "pronunciation": "nǐ qù nǎr",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ qù nǎr"
+      },
+      "note": "의문사가 있으면 吗를 붙이지 않아요."
     }
   ]
 }

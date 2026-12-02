@@ -12,7 +12,7 @@ function useRouteLocale() {
   const { pathname } = useLocation()
   const [query] = useSearchParams()
   const [page, locale] = pathname.split('/').filter(Boolean)
-  if (page === 'learn' || page === 'practice') return locale
+  if (page === 'learn' || page === 'practice' || page === 'cards') return locale
   if (page === 'listen') return query.get('locale') ?? undefined
   return undefined
 }
@@ -29,7 +29,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   const routeLocale = useRouteLocale()
   const { language } = usePrefs()
   const locale = routeLocale ?? language
-  const immersive = pathname.startsWith('/practice')
+  const immersive = pathname.startsWith('/practice') || pathname.startsWith('/cards')
 
   // Moving to another language stops the previous language's audio.
   const previous = useRef(routeLocale)

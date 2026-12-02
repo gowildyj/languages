@@ -2,6 +2,9 @@
   "schemaVersion": 1,
   "id": "zh-dialogues-intro",
   "title": "처음 만났을 때",
+  "level": "A1",
+  "topic": "만남",
+  "description": "처음 만난 사람과 이름과 국적을 소개해요. 我叫…는 ‘제 이름은 …’이에요.",
   "items": [
     {
       "id": "zh-dialogues-intro-1",

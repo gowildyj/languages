@@ -1,10 +1,13 @@
 {
   "schemaVersion": 1,
-  "id": "zh-sentences-everyday",
+  "id": "zh-sentences-travel",
   "title": "여행과 식당",
+  "level": "A1",
+  "topic": "여행",
+  "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
   "items": [
     {
-      "id": "zh-sentences-toilet",
+      "id": "zh-sentences-travel-toilet",
       "locale": "zh-CN",
       "type": "sentences",
       "level": "A1",
@@ -14,10 +17,11 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xǐshǒujiān zài nǎr"
-      }
+      },
+      "note": "장소 + 在哪儿 = ~는 어디에 있어요? 哪儿은 북방식 발음이에요."
     },
     {
-      "id": "zh-sentences-price",
+      "id": "zh-sentences-travel-price",
       "locale": "zh-CN",
       "type": "sentences",
       "level": "A1",
@@ -27,10 +31,11 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhège duōshao qián"
-      }
+      },
+      "note": "多少钱 = 얼마예요?"
     },
     {
-      "id": "zh-sentences-water",
+      "id": "zh-sentences-travel-water",
       "locale": "zh-CN",
       "type": "sentences",
       "level": "A1",
@@ -40,10 +45,11 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qǐng gěi wǒ yì bēi shuǐ"
-      }
+      },
+      "note": "请 = 정중한 부탁. 一는 뒤 성조에 따라 yī / yí / yì로 바뀌어요."
     },
     {
-      "id": "zh-sentences-not-understand",
+      "id": "zh-sentences-travel-not-understand",
       "locale": "zh-CN",
       "type": "sentences",
       "level": "A1",
@@ -53,10 +59,11 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǒ tīng bu dǒng"
-      }
+      },
+      "note": "听不懂 = 들어도 이해하지 못하다."
     },
     {
-      "id": "zh-sentences-slowly",
+      "id": "zh-sentences-travel-slowly",
       "locale": "zh-CN",
       "type": "sentences",
       "level": "A1",
@@ -66,10 +73,11 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qǐng shuō màn yìdiǎn"
-      }
+      },
+      "note": "慢一点 = 조금 천천히."
     },
     {
-      "id": "zh-sentences-delicious",
+      "id": "zh-sentences-travel-delicious",
       "locale": "zh-CN",
       "type": "sentences",
       "level": "A1",
@@ -79,7 +87,8 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tài hǎochī le"
-      }
+      },
+      "note": "太…了 = 너무 ~하다(감탄)."
     }
   ]
 }

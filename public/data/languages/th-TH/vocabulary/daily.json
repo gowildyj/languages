@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-daily",
+  "title": "일상",
+  "level": "A1",
+  "topic": "일상",
+  "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
+  "items": [
+    {
+      "id": "th-vocabulary-daily-book",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "หนังสือ",
+      "translation": "책",
+      "pronunciation": "nǎng-sʉ̌ʉ",
+      "image": {
+        "path": "media/images/book.webp",
+        "alt": "펼친 책"
+      },
+      "examples": [
+        {
+          "text": "ฉันชอบอ่านหนังสือ",
+          "translation": "저는 책 읽는 걸 좋아해요.",
+          "pronunciation": "chǎn chɔ̂ɔp àan nǎng-sʉ̌ʉ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-daily-house",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "บ้าน",
+      "translation": "집",
+      "pronunciation": "bâan",
+      "examples": [
+        {
+          "text": "บ้านฉันอยู่ใกล้ที่นี่",
+          "translation": "우리 집은 여기서 가까워요.",
+          "pronunciation": "bâan chǎn yùu klâi thîi-nîi"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-daily-school",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "โรงเรียน",
+      "translation": "학교",
+      "pronunciation": "roong-rian",
+      "examples": [
+        {
+          "text": "ลูกไปโรงเรียนทุกวัน",
+          "translation": "아이는 매일 학교에 가요.",
+          "pronunciation": "lûuk pai roong-rian thúk wan"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-daily-today",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "วันนี้",
+      "translation": "오늘",
+      "pronunciation": "wan-níi",
+      "examples": [
+        {
+          "text": "วันนี้อากาศดี",
+          "translation": "오늘 날씨가 좋아요.",
+          "pronunciation": "wan-níi aa-kàat dii"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-daily-tomorrow",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "พรุ่งนี้",
+      "translation": "내일",
+      "pronunciation": "phrûng-níi",
+      "examples": [
+        {
+          "text": "พรุ่งนี้เจอกัน",
+          "translation": "내일 만나요.",
+          "pronunciation": "phrûng-níi jəə kan"
+        }
+      ]
+    }
+  ]
+}

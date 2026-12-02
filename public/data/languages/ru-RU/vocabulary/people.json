@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-people",
+  "title": "사람과 동물",
+  "level": "A1",
+  "topic": "사람",
+  "description": "주변 사람과 동물을 가리키는 단어예요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-people-friend",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "друг",
+      "translation": "친구",
+      "pronunciation": "druk",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "друг",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Это мой друг Антон.",
+          "translation": "이쪽은 제 친구 안톤이에요.",
+          "pronunciation": "éta moy druk antón"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-people-teacher",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "учитель",
+      "translation": "선생님",
+      "pronunciation": "uchítel’",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "учи́тель",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Наш учитель очень добрый.",
+          "translation": "우리 선생님은 아주 친절해요.",
+          "pronunciation": "nash uchítel’ óchen’ dóbryy"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-people-cat",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "кошка",
+      "translation": "고양이",
+      "pronunciation": "kóshka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "ко́шка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "У меня есть кошка.",
+          "translation": "저는 고양이가 있어요.",
+          "pronunciation": "u minyá yest’ kóshka"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-people-dog",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "собака",
+      "translation": "개",
+      "pronunciation": "sabáka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "соба́ка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Собака спит.",
+          "translation": "개가 자고 있어요.",
+          "pronunciation": "sabáka spit"
+        }
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { PageTitle, TopBar } from '../../components/layout/TopBar.tsx'
 import { AudioButton } from '../../components/learning/AudioButton.tsx'
 import { PlaybackSettings, repeatLabel } from '../../components/learning/PlaybackSettings.tsx'
-import { LanguageBadge } from '../../components/ui/LanguageBadge.tsx'
+import { LanguageFlag } from '../../components/ui/LanguageFlag.tsx'
 import { LoadError, Loading } from '../../components/ui/Status.tsx'
 import { cx } from '../../components/ui/cx.ts'
 import { audio } from '../../core/audio/browser.ts'
@@ -12,7 +12,7 @@ import { toTracks } from '../../core/content/tracks.ts'
 import { progress } from '../../core/progress/store.ts'
 import { settingsStore } from '../../core/storage/settings.ts'
 import { usePlayback, usePrefs, useSettings } from '../../hooks/stores.ts'
-import { useCatalog, useLanguage, useModule } from '../../hooks/useLanguage.ts'
+import { useCatalog, useLanguage, useUnit } from '../../hooks/useLanguage.ts'
 
 function Chip({ to, current, children }: { to: string; current: boolean; children: React.ReactNode }) {
   return <Link to={to} replace aria-current={current ? 'page' : undefined}
@@ -25,16 +25,18 @@ export function ListenPage() {
   const catalog = useCatalog()
   const prefs = usePrefs()
   const { locale, config, language } = useLanguage(query.get('locale') ?? prefs.language ?? catalog.value?.languages[0].locale)
-  const { module, collections } = useModule(config.value, query.get('module') ?? config.value?.modules[0].type)
-  const tracks = useMemo(() => collections.value?.flatMap((collection) => toTracks(collection.items)) ?? [], [collections.value])
+  const moduleType = query.get('module') ?? config.value?.modules.find((entry) => entry.type !== 'alphabet')?.type ?? config.value?.modules[0].type
+  const firstUnit = config.value?.modules.find((entry) => entry.type === moduleType)?.units[0].id
+  const { module, unit, collection } = useUnit(config.value, moduleType, query.get('unit') ?? firstUnit)
+  const tracks = useMemo(() => collection.value ? toTracks(collection.value.items) : [], [collection.value])
   const state = usePlayback()
   const settings = useSettings()
 
   const top = <TopBar title="집중 듣기" />
   if (catalog.error) return <>{top}<LoadError retry={catalog.retry} /></>
-  if (!catalog.value || !config.value || !language || !locale || !module) return <>{top}<Loading /></>
+  if (!catalog.value || !config.value || !language || !locale || !module || !unit) return <>{top}<Loading /></>
 
-  const queueId = `${locale}/${module.type}`
+  const queueId = unit.id
   const mine = state.mode === 'queue' && state.queueId === queueId
   const running = mine && (state.phase === 'playing' || state.phase === 'loading' || state.phase === 'waiting')
   const current = mine && state.track ? state.track : tracks[0]
@@ -50,16 +52,19 @@ export function ListenPage() {
 
     <nav aria-label="언어" className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 pb-2 lg:-mx-8 lg:px-8">
       {catalog.value.languages.map((entry) => <Chip key={entry.locale} to={`/listen?locale=${entry.locale}`} current={entry.locale === locale}>
-        <LanguageBadge language={entry} size="sm" />{entry.name}
+        <LanguageFlag language={entry} size="sm" />{entry.name}
       </Chip>)}
     </nav>
     <nav aria-label="모듈" className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 pb-1 lg:-mx-8 lg:px-8">
       {config.value.modules.map((entry) => <Chip key={entry.type} to={`/listen?locale=${locale}&module=${entry.type}`} current={entry.type === module.type}>{entry.title}</Chip>)}
     </nav>
+    {module.units.length > 1 && <nav aria-label="단원" className="no-scrollbar -mx-4 mt-2 flex gap-2 overflow-x-auto px-4 pb-1 lg:-mx-8 lg:px-8">
+      {module.units.map((entry) => <Chip key={entry.id} to={`/listen?locale=${locale}&module=${module.type}&unit=${entry.id}`} current={entry.id === unit.id}>{entry.title}</Chip>)}
+    </nav>}
 
     <section aria-label="지금 듣는 항목" className="mt-4 overflow-hidden rounded-[28px] border-b-[6px] border-[var(--mod-edge)] bg-mod p-6 text-white lg:p-8">
       <div className="flex items-center justify-between text-sm font-bold text-white/80 tabular-nums">
-        <span>{language.name} · {module.title}</span>
+        <span className="truncate">{module.title} · {unit.title}</span>
         <span aria-live="polite">{mine ? `${state.index + 1} / ${state.total}` : `${tracks.length}개`}</span>
       </div>
       <div className="flex min-h-44 flex-col items-center justify-center py-6 text-center">
@@ -94,10 +99,10 @@ export function ListenPage() {
 
     <section aria-labelledby="listen-queue" className="mt-8">
       <h2 id="listen-queue" className="mb-3 text-lg font-extrabold">재생 목록 <span className="text-[15px] text-ink-3">{tracks.length}</span></h2>
-      {collections.error ? <LoadError retry={collections.retry} /> : !collections.value ? <Loading /> :
+      {collection.error ? <LoadError retry={collection.retry} /> : !collection.value ? <Loading /> :
         <ol className="card divide-y divide-line overflow-hidden">
           {tracks.map((track, index) => {
-            const now = mine && state.index === index
+            const now = mine && state.track?.id === track.id
             return <li key={track.id} className={cx('flex items-center gap-1 pr-2', now && 'bg-mod-soft')}>
               <button type="button" onClick={() => start(index)} className="flex min-h-16 min-w-0 flex-1 items-center gap-3 py-2.5 pl-4 text-left">
                 <span className={cx('w-6 shrink-0 text-center text-sm font-bold tabular-nums', now ? 'text-mod' : 'text-ink-3')}>{index + 1}</span>

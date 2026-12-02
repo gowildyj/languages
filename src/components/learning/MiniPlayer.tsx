@@ -1,4 +1,4 @@
-import { Pause, Play, RotateCcw, SkipForward, X } from 'lucide-react'
+import { Pause, Play, RotateCcw, SkipBack, SkipForward, X } from 'lucide-react'
 import { audio } from '../../core/audio/browser.ts'
 import { usePlayback } from '../../hooks/stores.ts'
 
@@ -17,6 +17,7 @@ export function MiniPlayer({ hideQueue }: { hideQueue: boolean }) {
       <p lang={state.track.locale} className="study-text truncate text-[15px] font-bold">{state.track.text}</p>
       {state.track.translation && <p className="truncate text-[13px] text-white/65">{state.track.translation}</p>}
     </div>
+    <button type="button" onClick={() => audio.skip(-1)} aria-label="이전" className="grid size-11 shrink-0 place-items-center rounded-full hover:bg-white/10"><SkipBack size={20} fill="currentColor" /></button>
     <button type="button" onClick={audio.toggle} aria-label={playing ? '일시정지' : '재생'} className="grid size-11 shrink-0 place-items-center rounded-full bg-white text-[#15171c]">
       {playing ? <Pause size={18} fill="currentColor" strokeWidth={0} /> : <Play size={18} fill="currentColor" strokeWidth={0} className="translate-x-px" />}
     </button>

@@ -30,12 +30,6 @@
   color-scheme: light;
 }
 
-/* Language identity colours (badges, highlights). */
-[data-lang="th-TH"] { --accent: #e0730b; }
-[data-lang="ru-RU"] { --accent: #7a55f0; }
-[data-lang="fr-FR"] { --accent: #2f6bff; }
-[data-lang="zh-CN"] { --accent: #e5402b; }
-
 /* Module colours (tiles, play-all buttons). Each keeps ≥3:1 against white for large bold text. */
 [data-module="sentences"] { --mod: #f0533a; --mod-edge: #c63e28; }
 [data-module="vocabulary"] { --mod: #e07a00; --mod-edge: #b35f00; }
@@ -141,6 +135,11 @@ button:disabled { cursor: default; }
   .btn-ghost { background: var(--surface); color: var(--ink); border: 2px solid var(--line); box-shadow: 0 3px 0 0 var(--line); }
   .btn-primary:hover, .btn-mod:hover, .btn-success:hover, .btn-danger:hover { filter: brightness(1.06); }
   .btn-ghost:hover { background: var(--bg-2); }
+
+  /* Covered text: keeps the exact size of the content, shows a flat grey block. */
+  .concealed { border-radius: 8px; background: var(--bg-2); color: transparent !important; user-select: none; }
+  .concealed * { color: transparent !important; visibility: visible; }
+  .concealed img { visibility: hidden; }
 
   .icon-btn { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; flex-shrink: 0; color: var(--ink-2); transition: background-color 120ms ease, color 120ms ease; }
   .icon-btn:hover { background: var(--bg-2); color: var(--ink); }

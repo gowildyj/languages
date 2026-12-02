@@ -2,61 +2,69 @@
   "schemaVersion": 1,
   "id": "fr-sentences-greetings",
   "title": "인사",
+  "level": "A1",
+  "topic": "인사",
+  "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
   "items": [
     {
-      "id": "fr-sentences-hello",
+      "id": "fr-sentences-greetings-hello",
       "locale": "fr-FR",
       "type": "sentences",
       "level": "A1",
       "text": "Bonjour !",
       "translation": "안녕하세요.",
-      "pronunciation": "/bɔ̃.ʒuʁ/"
+      "pronunciation": "/bɔ̃.ʒuʁ/",
+      "note": "낮 동안 누구에게나 쓰는 기본 인사예요. 가게에 들어갈 때도 꼭 말해요."
     },
     {
-      "id": "fr-sentences-good-evening",
+      "id": "fr-sentences-greetings-good-evening",
       "locale": "fr-FR",
       "type": "sentences",
       "level": "A1",
       "text": "Bonsoir !",
       "translation": "안녕하세요. (저녁 인사)",
-      "pronunciation": "/bɔ̃.swaʁ/"
+      "pronunciation": "/bɔ̃.swaʁ/",
+      "note": "대략 저녁 6시 이후에 쓰는 인사예요."
     },
     {
-      "id": "fr-sentences-thanks",
+      "id": "fr-sentences-greetings-thanks",
       "locale": "fr-FR",
       "type": "sentences",
       "level": "A1",
       "text": "Merci beaucoup.",
       "translation": "정말 감사합니다.",
-      "pronunciation": "/mɛʁ.si bo.ku/"
+      "pronunciation": "/mɛʁ.si bo.ku/",
+      "note": "beaucoup = 많이. 간단히 Merci만 해도 좋아요."
     },
     {
-      "id": "fr-sentences-how-are-you",
+      "id": "fr-sentences-greetings-how-are-you",
       "locale": "fr-FR",
       "type": "sentences",
       "level": "A1",
       "text": "Comment allez-vous ?",
       "translation": "어떻게 지내세요?",
-      "pronunciation": "/kɔ.mɑ̃.t‿a.le.vu/"
+      "pronunciation": "/kɔ.mɑ̃.t‿a.le.vu/",
+      "note": "vous를 쓰는 정중한 안부예요. 친구에게는 Ça va ?"
     },
     {
-      "id": "fr-sentences-nice-to-meet",
+      "id": "fr-sentences-greetings-nice-to-meet",
       "locale": "fr-FR",
       "type": "sentences",
       "level": "A1",
       "text": "Enchanté.",
       "translation": "만나서 반가워요.",
       "pronunciation": "/ɑ̃.ʃɑ̃.te/",
-      "note": "여성 화자는 Enchantée로 씁니다. 발음은 같습니다."
+      "note": "여성 화자는 Enchantée로 써요. 발음은 같아요."
     },
     {
-      "id": "fr-sentences-excuse-me",
+      "id": "fr-sentences-greetings-excuse-me",
       "locale": "fr-FR",
       "type": "sentences",
       "level": "A1",
       "text": "Excusez-moi.",
       "translation": "실례합니다.",
-      "pronunciation": "/ɛk.sky.ze.mwa/"
+      "pronunciation": "/ɛk.sky.ze.mwa/",
+      "note": "사람을 부르거나 사과할 때 써요. 친구에게는 Excuse-moi."
     }
   ]
 }

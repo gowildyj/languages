@@ -2,7 +2,20 @@
   "schemaVersion": 1,
   "id": "zh-grammar-shi",
   "title": "A 是 B (A는 B이다)",
-  "intro": "是는 명사와 명사를 잇는 \"~이다\"입니다. 형용사 앞에는 是를 쓰지 않습니다.",
+  "level": "A1",
+  "topic": "문장 구조",
+  "description": "두 명사를 잇는 동사 是",
+  "explanation": [
+    "是(shì)는 ‘A는 B이다’처럼 두 명사를 연결하는 동사입니다. 주어 + 是 + 명사 순서로 씁니다.",
+    "중국어 동사는 주어에 따라 형태가 바뀌지 않아요. 我是, 你是, 他是 모두 같은 是를 씁니다.",
+    "부정은 是 앞에 不를 붙인 不是입니다. 不는 원래 4성이지만 4성인 是 앞에서는 2성 bú로 읽어요.",
+    "‘그녀는 바쁘다’처럼 형용사로 서술할 때는 是를 쓰지 않고 보통 很을 넣습니다: 她很忙."
+  ],
+  "points": [
+    "주어 + 是 + 명사",
+    "부정: 不是 (bú shì)",
+    "형용사 서술: 주어 + 很 + 형용사"
+  ],
   "items": [
     {
       "id": "zh-grammar-shi-student",
@@ -30,7 +43,7 @@
         "locale": "zh-CN",
         "pinyin": "tā shì wǒ de péngyou"
       },
-      "note": "的: ~의"
+      "note": "的 = ~의"
     },
     {
       "id": "zh-grammar-shi-not",
@@ -45,6 +58,20 @@
         "pinyin": "wǒ bú shì lǎoshī"
       },
       "note": "부정은 不是 · 不는 4성 앞에서 bú"
+    },
+    {
+      "id": "zh-grammar-shi-adjective",
+      "locale": "zh-CN",
+      "type": "grammar",
+      "level": "A1",
+      "text": "她很忙。",
+      "translation": "그녀는 바빠요.",
+      "pronunciation": "tā hěn máng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tā hěn máng"
+      },
+      "note": "형용사 앞에는 是 대신 很"
     }
   ]
 }

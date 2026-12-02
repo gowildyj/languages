@@ -4,19 +4,20 @@
 
 ## 화면 구성
 
-한 번에 한 언어(코스)에 집중하는 구조입니다. 하단 탭(모바일)·사이드바(PC): **홈 / 듣기 / 복습 / 설정**.
+한 번에 한 언어(코스)에 집중합니다. 하단 탭(모바일)·사이드바(PC): **홈 / 듣기 / 복습 / 설정**.
 
-- **언어 선택** `#/languages`: 첫 방문 시 표시. 홈 상단의 언어 이름을 눌러 언제든 변경
-- **코스 홈** `#/learn/<locale>`: 이어서 학습 카드, 오늘의 듣기 목표·연속 학습일·최근 7일, 모듈 타일(들은 항목 진행률), 퀴즈·집중 듣기
-- **모듈** `#/learn/<locale>/<module>`: 상단 고정 도구 막대(전체 듣기, 원문/뜻 숨기기, 재생 설정)
-  - 문장: 주제별 묶음, 검색 · 단어: 목록 ↔ 플래시카드(뒤집기, 스와이프, 알아요/다시 볼게요)
-  - 문자·발음: 글자 타일(태국어 자음 등급 색, 미사용 문자 표시) · 회화: 화자별 말풍선·음성 · 문법: 설명, 핵심 정리, 예문
-- **듣기 퀴즈** `#/practice/<locale>`: 소리를 듣고 뜻 고르기 10문제, 느리게 듣기, 틀린 항목은 복습 목록에 자동 추가
-- **집중 듣기** `#/listen`: 현재 항목, 진행률·반복 회차, 이전/다음, 재생 설정, 재생 목록
-- **복습** `#/review`: 즐겨찾기, 다시 볼 항목
-- **설정** `#/settings`: 학습 언어, 하루 목표, 재생, 발음 표기, 기기 음성 확인, 백업 내보내기/불러오기, 기록 초기화
-
-목록 행은 원문·뜻·스피커·즐겨찾기만 표시하며 재생 상태는 스피커 아이콘으로만 나타냅니다. 미니 플레이어는 전체 듣기 중에만 나타납니다. 오늘의 목표와 연속 학습일은 실제로 재생이 시작된 횟수로만 계산합니다.
+- **언어 선택** `#/languages`: 국기, 현지어 이름, 한국어 이름
+- **코스 홈** `#/learn/<locale>`: 이어서 학습, 오늘의 듣기 목표·연속 학습일, 모듈 타일(문자·문법 / 단어·문장 / 회화·퀴즈), 집중 듣기
+- **모듈** `#/learn/<locale>/<module>`: 단원 목록을 레벨별로 묶어 표시(레벨 필터, 단원이 많으면 검색). 문자는 모든 글자를 한 화면에 표시
+- **단원** `#/learn/<locale>/<module>/<unitId>`: 단원 설명(문법은 여러 문단 설명 + 핵심 정리), 전체 듣기 / 카드 보기, 학습 카드
+  - 카드(또는 회화 말풍선)를 누르면 재생, 별 아래 펼치기로 설명·예문(예문도 눌러서 재생)
+  - 상단 막대에서 원문(발음 포함)·한국어 가리기. 가려진 부분은 같은 크기의 회색 블록이며, 누르면 그 항목만 보기/가리기
+  - 단어·문장 카드는 오른쪽 테두리 색으로 아는(초록)/모르는(빨강) 항목 표시
+- **카드 보기** `#/cards/<locale>/<module>/<unitId>`: 범위(전체/즐겨찾기/아직 안 한/모르는/아는, 다중 선택), 카드 수, 원문 먼저/뜻 먼저, 순서 섞기 → 한 화면 플래시카드(몰라요/알아요, 이전/다음)
+- **퀴즈** `#/practice/<locale>`: 듣고 뜻 고르기, 보고 뜻 고르기, 뜻 보고 원문 고르기, 듣고 받아쓰기, 뜻 보고 원문 쓰기(다중 선택), 출제 범위·문제 수
+- **집중 듣기** `#/listen`: 언어·모듈·단원 선택, 진행률·반복 회차, 이전/다음
+- **복습** `#/review`: 즐겨찾기, 모르는 항목
+- **설정** `#/settings`: 학습 언어, 하루 목표, 재생(속도, 반복 1/2/3/5/10/∞, 간격 0/1/2/3/5/10초, 목록 반복, 순서 랜덤, 발음 보기), 언어별 기기 음성 선택, 백업, 콘텐츠 등록 양식(JSON 복사)
 
 ## 로컬 실행
 
@@ -40,15 +41,19 @@ npm run build
 ## 콘텐츠 추가
 
 ```
-public/data/languages.json                       언어 목록(이름, 대표 글자, 인사말)
-public/data/languages/<locale>/config.json       모듈 순서·제목·설명과 묶음(collection) 경로
-public/data/languages/<locale>/<module>/*.json   묶음 파일: title, intro?, points?, items
+public/data/languages.json                        언어 목록: locale, name, nativeName, flag, color?, greeting
+public/data/languages/<locale>/config.json        모듈과 단원 manifest(id, title, level, topic, description, path, count)
+public/data/languages/<locale>/<module>/<slug>.json  단원 파일: title, level, topic?, description?, explanation?, points?, items
+public/media/flags/<flag>.svg                     원형 국기 (flag-icons, MIT)
 ```
 
-- 모듈은 `collections` 배열로 여러 묶음 파일을 가집니다. 예: `sentences/greetings.json`, `sentences/everyday.json`.
-- 항목은 전역 고유 `id`, `locale`, `type`, `text`, `translation`, `level`을 갖고, 선택적으로 `pronunciation`, `speechText`(글자 이름·대표 단어처럼 읽을 텍스트가 다를 때), `note`, `image`, `speaker`(회화 필수), 언어별 `details`(태국어 consonantClass/obsolete, 러시아어 stress/gender, 프랑스어 gender/article, 중국어 pinyin/measureWord)를 가집니다.
-- 새 로케일은 `src/types/content.ts`의 스키마에 추가합니다. `npm run validate-content`가 스키마, 중복 ID, 로케일·유형 불일치, 이미지와 예문 참조를 검사합니다.
-- 이미지는 `npm run optimize-image -- <원본 이미지> <이미지 ID>`로 WebP를 만든 뒤 `media/images/<id>.webp` 경로와 대체 텍스트를 기록합니다.
+- 로케일은 `ll-CC` 형식이라 `pt-BR`, `pt-PT`처럼 같은 언어의 변형을 따로 등록할 수 있고, 국기도 데이터로 지정합니다. 코드 수정은 필요 없습니다.
+- 언어 색은 `color`(예: `#2f6bff`)로 지정할 수 있고, 없으면 로케일에서 일정한 밝기·채도의 고유 색을 자동으로 만듭니다(`src/core/content/colors.ts`).
+- 단원은 manifest로만 목록을 만들고, 단원 파일은 열 때 하나씩 불러옵니다. 단원이 수천 개여도 목록 화면은 config.json만 읽습니다.
+- 항목 ID는 반드시 `<단원 ID>-`로 시작합니다(진행률을 manifest만으로 계산). manifest의 `count`는 항목 수와 같아야 합니다.
+- 항목: `text`, `translation`, `pronunciation?`, `note?`(펼치면 보이는 설명), `examples?`([{text, translation, pronunciation?}]), `image?`, `speechText?`(글자 이름처럼 읽을 텍스트가 다를 때), `speaker`(회화), 언어별 `details`.
+- 설정 화면의 **콘텐츠 등록 양식**에서 유형별 JSON을 복사할 수 있습니다. 등록 후 `npm run validate-content`가 스키마, 중복 ID, ID 접두사, manifest 일치, 이미지·국기 파일을 검사합니다.
+- 이미지는 `npm run optimize-image -- <원본 이미지> <이미지 ID>`로 WebP를 만든 뒤 경로와 대체 텍스트를 기록합니다.
 
 ## 저장
 
