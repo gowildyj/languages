@@ -10,7 +10,6 @@
       "text": "вода",
       "translation": "물",
       "level": "A1",
-      "audioRef": "ru-vocabulary-water",
       "pronunciation": "вода́",
       "image": {
         "path": "media/images/water.webp",
@@ -29,7 +28,6 @@
       "text": "кофе",
       "translation": "커피",
       "level": "A1",
-      "audioRef": "ru-vocabulary-coffee",
       "pronunciation": "ко́фе",
       "image": {
         "path": "media/images/coffee.webp",
@@ -48,7 +46,6 @@
       "text": "апельсин",
       "translation": "오렌지",
       "level": "A1",
-      "audioRef": "ru-vocabulary-orange",
       "pronunciation": "апельси́н",
       "image": {
         "path": "media/images/orange.webp",
@@ -67,7 +64,6 @@
       "text": "книга",
       "translation": "책",
       "level": "A1",
-      "audioRef": "ru-vocabulary-book",
       "pronunciation": "кни́га",
       "image": {
         "path": "media/images/book.webp",

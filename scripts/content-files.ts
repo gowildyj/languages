@@ -1,6 +1,6 @@
 import { readFile, stat } from 'node:fs/promises'
 import { join } from 'node:path'
-import { audioManifestSchema, catalogSchema, collectionSchema, configSchema } from '../src/types/content.ts'
+import { catalogSchema, collectionSchema, configSchema } from '../src/types/content.ts'
 
 export async function json(path: string): Promise<unknown> {
   return JSON.parse(await readFile(join('public', path), 'utf8'))
@@ -37,8 +37,4 @@ export async function contentFiles() {
     }
   }
   return collections.flatMap((collection) => collection.items)
-}
-
-export async function audioManifest() {
-  return audioManifestSchema.parse(await json('media/audio/manifest.json'))
 }

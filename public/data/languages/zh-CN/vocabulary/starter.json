@@ -10,7 +10,6 @@
       "text": "水",
       "translation": "물",
       "level": "A1",
-      "audioRef": "zh-vocabulary-water",
       "pronunciation": "shuǐ",
       "image": {
         "path": "media/images/water.webp",
@@ -29,7 +28,6 @@
       "text": "咖啡",
       "translation": "커피",
       "level": "A1",
-      "audioRef": "zh-vocabulary-coffee",
       "pronunciation": "kāfēi",
       "image": {
         "path": "media/images/coffee.webp",
@@ -48,7 +46,6 @@
       "text": "橙子",
       "translation": "오렌지",
       "level": "A1",
-      "audioRef": "zh-vocabulary-orange",
       "pronunciation": "chéngzi",
       "image": {
         "path": "media/images/orange.webp",
@@ -67,7 +64,6 @@
       "text": "书",
       "translation": "책",
       "level": "A1",
-      "audioRef": "zh-vocabulary-book",
       "pronunciation": "shū",
       "image": {
         "path": "media/images/book.webp",

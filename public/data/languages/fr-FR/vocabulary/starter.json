@@ -10,7 +10,6 @@
       "text": "l’eau",
       "translation": "물",
       "level": "A1",
-      "audioRef": "fr-vocabulary-water",
       "pronunciation": "/lo/",
       "image": {
         "path": "media/images/water.webp",
@@ -29,7 +28,6 @@
       "text": "le café",
       "translation": "커피",
       "level": "A1",
-      "audioRef": "fr-vocabulary-coffee",
       "pronunciation": "/lə kafe/",
       "image": {
         "path": "media/images/coffee.webp",
@@ -48,7 +46,6 @@
       "text": "l’orange",
       "translation": "오렌지",
       "level": "A1",
-      "audioRef": "fr-vocabulary-orange",
       "pronunciation": "/lɔʁɑ̃ʒ/",
       "image": {
         "path": "media/images/orange.webp",
@@ -67,7 +64,6 @@
       "text": "le livre",
       "translation": "책",
       "level": "A1",
-      "audioRef": "fr-vocabulary-book",
       "pronunciation": "/lə livʁ/",
       "image": {
         "path": "media/images/book.webp",

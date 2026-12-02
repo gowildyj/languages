@@ -1,4 +1,4 @@
-export type Track = { id: string; locale: string; text: string; speechText?: string; url?: string; speaker?: string }
+export type Track = { id: string; locale: string; text: string; speechText?: string; speaker?: string }
 export type Settings = { rate: number; repeats: number; gap: number; loop: boolean }
 export type Playback = { pause(): void; resume(): void; stop(): void }
 export type StartTrack = (

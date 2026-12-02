@@ -1,4 +1,4 @@
-import { audioManifestSchema, catalogSchema, collectionSchema, configSchema } from '../../types/content.ts'
+import { catalogSchema, collectionSchema, configSchema } from '../../types/content.ts'
 import type { Locale } from '../../types/content.ts'
 
 export const asset = (path: string) => import.meta.env.BASE_URL + path
@@ -17,7 +17,4 @@ export async function loadLanguage(locale: Locale) {
 }
 export async function loadCollection(path: string) {
   return collectionSchema.parse(await read(path))
-}
-export async function loadAudioManifest() {
-  return audioManifestSchema.parse(await read('media/audio/manifest.json')).entries
 }

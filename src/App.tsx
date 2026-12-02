@@ -7,7 +7,7 @@ import { Lesson } from './components/learning/Lesson.tsx'
 import type { LessonProps } from './components/learning/Lesson.tsx'
 import { Home } from './features/home/Home.tsx'
 import { audio } from './core/audio/browser.ts'
-import { asset, loadAudioManifest, loadCatalog, loadCollection, loadLanguage } from './core/content/load.ts'
+import { loadCatalog, loadCollection, loadLanguage } from './core/content/load.ts'
 import { loadSettings, readLearning, saveSettings, writeLearning } from './core/storage/preferences.ts'
 import type { Recent } from './core/storage/preferences.ts'
 import type { Catalog, Collection, LanguageConfig, Locale } from './types/content.ts'
@@ -91,7 +91,6 @@ export default function App() {
   const [marks, setMarks] = useState<Record<string, string>>({})
   const [historyReady, setHistoryReady] = useState(false)
   const catalog = useResource('catalog', loadCatalog)
-  const audioManifest = useResource('audio', loadAudioManifest)
   const [page, languageParam, moduleParam, ...rest] = pathname.split('/').filter(Boolean)
   const isListening = page === 'listen'
   const isReview = page === 'review'
@@ -157,11 +156,9 @@ export default function App() {
   const props: LessonProps = {
     settings, favorites, marks,
     changeSettings: (next) => { setSettings(next); saveSettings(next) },
-    trackFor: (item) => {
-      const manifestEntry = audioManifest.value?.[item.audioRef]
-      const path = manifestEntry?.path ?? (audioManifest.value === undefined ? `media/audio/${item.locale}/${item.audioRef}.mp3` : undefined)
-      return { id: item.id, locale: item.locale, text: item.text, speechText: item.speechText, url: path ? asset(path) : undefined, speaker: item.speaker }
-    },
+    trackFor: (item) => ({
+      id: item.id, locale: item.locale, text: item.text, speechText: item.speechText, speaker: item.speaker,
+    }),
     toggleFavorite: (id) => {
       if (!historyReady) return
       if (isReview) setReviewSelection(reviewSelection ?? favorites.join(','))

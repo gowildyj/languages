@@ -31,7 +31,7 @@ export function SettingsPanel({ settings, onChange }: { settings: Settings; onCh
       </select></label>
       <label className="checkbox"><input type="checkbox" checked={settings.loop} onChange={(e) => onChange({ ...settings, loop: e.target.checked })} />목록 반복</label>
     </div>
-    <p>설정은 다음 재생부터 적용됩니다. 기본 음원은 합성음이며, 음원 항목이 없으면 기기 음성을 임시로 사용합니다.</p>
+    <p>설정은 다음 재생부터 적용됩니다. 음성 재생은 브라우저에서 제공하는 언어별 음성을 사용합니다.</p>
   </details>
 }
 

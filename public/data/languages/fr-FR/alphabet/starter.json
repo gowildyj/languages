@@ -10,7 +10,6 @@
       "text": "é",
       "translation": "악상 테귀가 붙은 e",
       "level": "A1",
-      "audioRef": "fr-alphabet-e-acute",
       "pronunciation": "/e/",
       "note": "café의 끝 모음입니다.",
       "speechText": "café"
@@ -22,7 +21,6 @@
       "text": "u",
       "translation": "입술을 둥글게 한 위 소리",
       "level": "A1",
-      "audioRef": "fr-alphabet-u",
       "pronunciation": "/y/",
       "note": "혀는 /i/를 발음할 때처럼 앞에 둡니다.",
       "speechText": "tu"
@@ -34,7 +32,6 @@
       "text": "ou",
       "translation": "우 소리",
       "level": "A1",
-      "audioRef": "fr-alphabet-ou",
       "pronunciation": "/u/",
       "note": "vous의 모음입니다.",
       "speechText": "vous"
@@ -46,7 +43,6 @@
       "text": "on",
       "translation": "비모음 옹",
       "level": "A1",
-      "audioRef": "fr-alphabet-on",
       "pronunciation": "/ɔ̃/",
       "note": "bon에서 끝의 n을 따로 발음하지 않습니다.",
       "speechText": "bon"

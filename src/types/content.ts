@@ -24,7 +24,7 @@ const details = z.discriminatedUnion('locale', [
 export const itemSchema = z.object({
   id, locale: localeSchema, type: moduleSchema, text: label, translation: label,
   pronunciation: label.optional(), tags: z.array(label).optional(), level: z.literal('A1'),
-  audioRef: id, speechText: label.optional(), speaker: label.optional(),
+  speechText: label.optional(), speaker: label.optional(),
   image: z.object({ path, alt: label }).optional(), details: details.optional(),
   note: label.optional(), examples: z.array(id).optional(),
 }).superRefine((item, ctx) => {
@@ -38,10 +38,6 @@ export const itemSchema = z.object({
 export const collectionSchema = z.object({
   schemaVersion: z.literal(1), id, title: label, intro: label.optional(),
   items: z.array(itemSchema).min(1),
-})
-export const audioManifestSchema = z.object({
-  schemaVersion: z.literal(1),
-  entries: z.record(id, z.object({ path, locale: localeSchema, hash: label, voice: label })),
 })
 export type Locale = z.infer<typeof localeSchema>
 export type Module = z.infer<typeof moduleSchema>
