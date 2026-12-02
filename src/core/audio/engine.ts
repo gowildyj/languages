@@ -4,15 +4,22 @@
  * Every start/end/error callback and every gap timer captures the current `token`;
  * any cancel (stop, new item, skip, pause during a gap) bumps the token so stale
  * events from a previous utterance or timer are ignored.
+ *
+ * In a queue, each item is a sequence of parts: optional Korean meaning before,
+ * the original × repeats, optional Korean meaning after. Individual playback only
+ * plays the original (× repeats).
  */
 export type Track = { id: string; locale: string; text: string; speechText?: string; voice?: number; translation?: string }
-export type Settings = { rate: number; repeats: number; gap: number; loop: boolean; shuffle: boolean }
+export type Meaning = 'off' | 'before' | 'after'
+export type Settings = { rate: number; repeats: number; gap: number; loop: boolean; shuffle: boolean; meaning: Meaning }
 export type Playback = { pause(): void; resume(): void; stop(): void }
 export type StartTrack = (
   track: Track, rate: number, ready: () => void, ended: () => void, error: (message: string) => void,
 ) => Playback
 
 export type Phase = 'idle' | 'loading' | 'playing' | 'waiting' | 'paused' | 'error'
+/** Which part of the current item is (or was last) spoken. */
+export type Part = 'original' | 'meaning-before' | 'meaning-after'
 export type Snapshot = {
   phase: Phase
   mode?: 'single' | 'queue'
@@ -22,13 +29,17 @@ export type Snapshot = {
   index: number
   total: number
   repetition: number
+  part: Part
   /** Increments for every utterance started, so listeners can count plays without double-counting resumes. */
   utterance: number
   error?: string
 }
 
-const idle: Snapshot = { phase: 'idle', index: 0, total: 0, repetition: 0, utterance: 0 }
-export const defaultSettings: Settings = { rate: 1, repeats: 1, gap: 1, loop: false, shuffle: false }
+type Step = { index: number; repetition: number; part: Part }
+
+export const MEANING_LOCALE = 'ko-KR'
+const idle: Snapshot = { phase: 'idle', index: 0, total: 0, repetition: 0, part: 'original', utterance: 0 }
+export const defaultSettings: Settings = { rate: 1, repeats: 1, gap: 1, loop: false, shuffle: false, meaning: 'off' }
 export const isActive = (phase: Phase) => phase === 'playing' || phase === 'loading' || phase === 'waiting'
 
 export class AudioEngine {
@@ -41,7 +52,7 @@ export class AudioEngine {
   private token = 0
   private deadline = 0
   private remaining = 0
-  private next?: { index: number; repetition: number }
+  private next?: Step
 
   private readonly start: StartTrack
   private readonly random: () => number
@@ -113,6 +124,12 @@ export class AudioEngine {
     this.settings = { ...settings }
   }
 
+  /** Jumps to an item of the running queue (used by skip and by tapping an item in the player). */
+  jump(index: number) {
+    if (this.state.mode !== 'queue' || index < 0 || index >= this.tracks.length) return
+    this.play(this.firstStep(index))
+  }
+
   skip(delta: number) {
     if (this.state.mode !== 'queue' || !this.tracks.length) return
     const count = this.tracks.length
@@ -122,7 +139,16 @@ export class AudioEngine {
       if (!this.settings.loop) return
       index = 0
     }
-    this.play(index, 1)
+    this.play(this.firstStep(index))
+  }
+
+  private meaning() {
+    return this.state.mode === 'queue' ? this.settings.meaning : 'off'
+  }
+
+  private firstStep(index: number): Step {
+    const track = this.tracks[index]
+    return { index, repetition: 1, part: this.meaning() === 'before' && track?.translation ? 'meaning-before' : 'original' }
   }
 
   private begin(tracks: Track[], mode: 'single' | 'queue', settings: Settings, queueId?: string, index = 0) {
@@ -130,21 +156,23 @@ export class AudioEngine {
     this.tracks = tracks
     this.settings = { ...settings }
     this.update({ phase: 'loading', mode, queueId, total: tracks.length, error: undefined })
-    this.play(index, 1)
+    this.play(this.firstStep(index))
   }
 
-  private play(index: number, repetition: number) {
+  private play({ index, repetition, part }: Step) {
     this.cancel()
     const token = this.token
     const track = this.tracks[index]
-    this.update({ phase: 'loading', track, index, repetition, utterance: this.state.utterance + 1, error: undefined })
+    this.update({ phase: 'loading', track, index, repetition, part, utterance: this.state.utterance + 1, error: undefined })
+    const spoken: Track = part === 'original' ? track
+      : { id: `${track.id}~meaning`, locale: MEANING_LOCALE, text: track.translation ?? '' }
     const fail = (error: string) => {
       if (this.token !== token) return
       this.cancel()
       this.update({ phase: 'error', error })
     }
     try {
-      const playback = this.start(track, this.settings.rate, () => {
+      const playback = this.start(spoken, this.settings.rate, () => {
         if (this.token === token && this.state.phase === 'loading') this.update({ phase: 'playing' })
       }, () => {
         if (this.token === token && this.state.phase !== 'paused') this.advance()
@@ -159,20 +187,29 @@ export class AudioEngine {
     }
   }
 
+  private nextItem(): Step | undefined {
+    const { index, mode } = this.state
+    if (mode !== 'queue') return undefined
+    if (index + 1 < this.tracks.length) return this.firstStep(index + 1)
+    if (!this.settings.loop) return undefined
+    if (this.settings.shuffle) this.tracks = this.shuffled(this.tracks)
+    return this.firstStep(0)
+  }
+
   private advance() {
-    const { index, repetition, mode } = this.state
+    const { index, repetition, part } = this.state
+    const track = this.tracks[index]
     this.cancel()
-    if (repetition < this.settings.repeats) {
-      this.next = { index, repetition: repetition + 1 }
-    } else if (mode === 'queue' && index + 1 < this.tracks.length) {
-      this.next = { index: index + 1, repetition: 1 }
-    } else if (mode === 'queue' && this.settings.loop) {
-      if (this.settings.shuffle) this.tracks = this.shuffled(this.tracks)
-      this.next = { index: 0, repetition: 1 }
-    } else {
+    let next: Step | undefined
+    if (part === 'meaning-before') next = { index, repetition: 1, part: 'original' }
+    else if (part === 'original' && repetition < this.settings.repeats) next = { index, repetition: repetition + 1, part: 'original' }
+    else if (part === 'original' && this.meaning() === 'after' && track?.translation) next = { index, repetition, part: 'meaning-after' }
+    else next = this.nextItem()
+    if (!next) {
       this.stop()
       return
     }
+    this.next = next
     this.remaining = this.settings.gap * 1000
     this.wait()
   }
@@ -184,7 +221,7 @@ export class AudioEngine {
     this.update({ phase: 'waiting' })
     this.deadline = Date.now() + this.remaining
     this.timer = setTimeout(() => {
-      if (this.token === token) this.play(next.index, next.repetition)
+      if (this.token === token) this.play(next)
     }, this.remaining)
   }
 
@@ -214,6 +251,7 @@ export class AudioEngine {
   }
 
   retry = () => {
-    if (this.state.phase === 'error' && this.state.track) this.play(this.state.index, this.state.repetition)
+    const { phase, track, index, repetition, part } = this.state
+    if (phase === 'error' && track) this.play({ index, repetition, part })
   }
 }

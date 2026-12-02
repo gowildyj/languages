@@ -145,3 +145,33 @@ test('shuffle keeps the chosen start track first and plays every track once', (t
   assert.deepEqual([...calls].sort(), ['a', 'b', 'c', 'd'])
   assert.equal(engine.snapshot().phase, 'idle')
 })
+
+test('play all can read the Korean meaning before or after each item; single taps never do', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] })
+  const spoken: string[] = []
+  const ends: (() => void)[] = []
+  const engine = new AudioEngine((track, _rate, ready, end) => { spoken.push(`${track.locale}:${track.text}`); ends.push(end); ready(); return { pause() {}, resume() {}, stop() {} } })
+  const water = { id: 'w', locale: 'zh-CN', text: '水', translation: '물' }
+  const tea = { id: 't', locale: 'zh-CN', text: '茶', translation: '차' }
+  engine.playQueue([water, tea], { ...settings, gap: 0, repeats: 2, meaning: 'before' }, 'q')
+  for (let index = 0; index < 6; index += 1) { assert.ok(ends[index], `utterance ${index}`); ends[index](); t.mock.timers.tick(0) }
+  assert.deepEqual(spoken, ['ko-KR:물', 'zh-CN:水', 'zh-CN:水', 'ko-KR:차', 'zh-CN:茶', 'zh-CN:茶'])
+  assert.equal(engine.snapshot().phase, 'idle')
+
+  spoken.length = 0
+  engine.playItem(water, { ...settings, meaning: 'after' })
+  ends.at(-1)!()
+  t.mock.timers.tick(5000)
+  assert.deepEqual(spoken, ['zh-CN:水'])
+})
+
+test('meaning after: original × repeats, then Korean, and the part is exposed', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] })
+  const ends: (() => void)[] = []
+  const engine = new AudioEngine((_track, _rate, ready, end) => { ends.push(end); ready(); return { pause() {}, resume() {}, stop() {} } })
+  engine.playQueue([{ id: 'w', locale: 'zh-CN', text: '水', translation: '물' }], { ...settings, gap: 0, meaning: 'after' }, 'q')
+  assert.equal(engine.snapshot().part, 'original')
+  ends[0](); t.mock.timers.tick(0)
+  assert.equal(engine.snapshot().part, 'meaning-after')
+  assert.equal(engine.snapshot().track?.id, 'w', 'the item stays current while its meaning is read')
+})

@@ -39,9 +39,10 @@ export function createUpdater(current: BuildInfo, fetchLatest: () => Promise<Bui
   }
 }
 
-/** Short human label: commit and build date. */
+/** Human label from the build time only (no commit hashes): e.g. 2026.12.2 15:57 */
 export const versionLabel = (info: BuildInfo) => {
   const date = new Date(info.builtAt)
-  const day = Number.isNaN(date.getTime()) ? '' : ` · ${date.getFullYear()}.${date.getMonth() + 1}.${date.getDate()}`
-  return `${info.commit}${day}`
+  if (Number.isNaN(date.getTime())) return '개발 버전'
+  const pad = (value: number) => String(value).padStart(2, '0')
+  return `${date.getFullYear()}.${date.getMonth() + 1}.${date.getDate()} ${pad(date.getHours())}:${pad(date.getMinutes())}`
 }

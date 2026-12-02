@@ -22,7 +22,12 @@ async function read(path: string): Promise<unknown> {
   return response.json()
 }
 
-export const loadCatalog = (): Promise<Catalog> => cached('catalog', async () => catalogSchema.parse(await read('data/languages.json')))
+/** Languages are listed in Korean alphabetical order (가나다) of their Korean names. */
+export const sortLanguages = <T extends { name: string }>(languages: T[]) => [...languages].sort((a, b) => a.name.localeCompare(b.name, 'ko'))
+export const loadCatalog = (): Promise<Catalog> => cached('catalog', async () => {
+  const catalog = catalogSchema.parse(await read('data/languages.json'))
+  return { ...catalog, languages: sortLanguages(catalog.languages) }
+})
 export const loadLanguage = (locale: Locale): Promise<LanguageConfig> =>
   cached(`config:${locale}`, async () => configSchema.parse(await read(`data/languages/${locale}/config.json`)))
 /** Loads one unit file — units are fetched lazily, only when opened. */

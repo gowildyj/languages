@@ -1,4 +1,4 @@
-import { ChevronRight, GalleryHorizontal, Lightbulb } from 'lucide-react'
+import { ChevronRight, GalleryHorizontal, Lightbulb, Target } from 'lucide-react'
 import { useEffect, useMemo } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { TopBar } from '../../components/layout/TopBar.tsx'
@@ -37,7 +37,7 @@ export function UnitPage() {
     {top}
     <header className="pt-1 pb-5">
       <p className="flex items-center gap-2 text-sm font-bold text-mod">
-        <span>{unit.level} {LEVEL_LABELS[unit.level]}</span>{unit.topic && <><span className="text-ink-3">·</span><span>{unit.topic}</span></>}
+        <span>{unit.group ?? `${unit.level} ${LEVEL_LABELS[unit.level]}`}</span>{unit.topic && <><span className="text-ink-3">·</span><span>{unit.topic}</span></>}
       </p>
       <h1 className="mt-1 text-[26px] leading-tight font-extrabold tracking-tight">{unit.title}</h1>
       {unit.description && <p className="mt-1.5 text-[15px] leading-relaxed text-ink-2">{unit.description}</p>}
@@ -57,6 +57,7 @@ export function UnitPage() {
       <div className={cards ? 'mb-4 grid grid-cols-2 gap-3' : 'mb-4'}>
         {listen}
         {cards && <Link to={`/cards/${locale}/${module.type}/${unit.id}`} className="btn btn-ghost"><GalleryHorizontal size={18} />카드 보기</Link>}
+        {cards && <Link to={`/practice/${locale}/setup?units=${unit.id}`} className="btn btn-ghost col-span-2"><Target size={18} />이 단원으로 퀴즈</Link>}
       </div>
       <StudyToolbar languageName={language.name} />
 

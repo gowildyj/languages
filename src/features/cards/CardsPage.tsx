@@ -1,5 +1,5 @@
-import { Check, ChevronLeft, ChevronRight, RotateCcw } from 'lucide-react'
-import { useState } from 'react'
+import { Check, ChevronLeft, ChevronRight, Pause, Play, RotateCcw } from 'lucide-react'
+import { useEffect, useState } from 'react'
 import { Navigate, useNavigate, useParams } from 'react-router-dom'
 import { FocusFooter, FocusFrame } from '../../components/layout/FocusFrame.tsx'
 import { useTrackState } from '../../components/learning/AudioButton.tsx'
@@ -14,7 +14,8 @@ import { asset } from '../../core/content/load.ts'
 import { toTrack } from '../../core/content/tracks.ts'
 import { progress } from '../../core/progress/store.ts'
 import type { Mark } from '../../core/progress/store.ts'
-import { useProgress, useView } from '../../hooks/stores.ts'
+import { settingsStore } from '../../core/storage/settings.ts'
+import { usePlayback, useProgress, useView } from '../../hooks/stores.ts'
 import { useLanguage, useUnit } from '../../hooks/useLanguage.ts'
 import type { LessonItem } from '../../types/content.ts'
 
@@ -44,6 +45,14 @@ export function CardsPage() {
   const [index, setIndex] = useState(0)
   const [results, setResults] = useState<Record<string, Mark>>({})
   const close = `/learn/${param}/${type}/${unitId}`
+  const playback = usePlayback()
+  const queueId = `cards:${unitId}`
+  const autoplay = playback.mode === 'queue' && playback.queueId === queueId
+  // While auto-playing, the audio queue drives which card is shown.
+  useEffect(() => audio.subscribe(() => {
+    const snapshot = audio.snapshot()
+    if (snapshot.mode === 'queue' && snapshot.queueId === queueId) setIndex(snapshot.index)
+  }), [queueId])
 
   if (invalid) return <Navigate replace to="/languages" />
   if (config.value && !unit) return <Navigate replace to={`/learn/${param}`} />
@@ -122,25 +131,39 @@ export function CardsPage() {
   }
 
   const item = deck[index]
+  const go = (target: number) => {
+    if (autoplay && target >= 0 && target < deck.length) return audio.jump(target)
+    audio.stop()
+    setIndex(Math.max(0, target))
+  }
   const rate = (mark: Mark) => {
     progress.mark(item.id, mark)
     setResults({ ...results, [item.id]: mark })
-    audio.stop()
-    setIndex(index + 1)
+    go(index + 1)
   }
+  const toggleAuto = () => {
+    if (autoplay) return audio.stop()
+    audio.playQueue(deck.map((entry) => toTrack(entry)), { ...settingsStore.get(), shuffle: false, loop: false }, queueId, index)
+  }
+  // In auto mode the answer appears once the card has been heard (after the first utterance or during the meaning).
+  const autoReveal = autoplay && playback.track?.id === item.id && (playback.part !== 'original' || playback.repetition > 1 || playback.phase === 'waiting')
   return <FocusFrame fixed close={close} top={<>
     <ProgressBar value={index / deck.length} label="카드 진행" tone="bg-success" className="flex-1" />
     <span className="text-sm font-bold text-ink-2 tabular-nums">{index + 1}/{deck.length}</span>
+    <button type="button" onClick={toggleAuto} aria-pressed={autoplay} aria-label={autoplay ? '자동 재생 멈추기' : '자동 재생'}
+      className={cx('inline-flex min-h-10 items-center gap-1.5 rounded-full px-3 text-sm font-bold', autoplay ? 'bg-primary text-white' : 'bg-primary-soft text-primary')}>
+      {autoplay ? <Pause size={15} fill="currentColor" strokeWidth={0} /> : <Play size={15} fill="currentColor" strokeWidth={0} />}자동
+    </button>
   </>}>
-    <Flashcard key={item.id} item={item} front={setup.front} />
+    <Flashcard key={item.id} item={item} front={setup.front} forceReveal={autoReveal} />
     <FocusFooter>
       <div className="grid grid-cols-2 gap-3">
         <button type="button" onClick={() => rate('review')} className="btn btn-ghost !text-danger">몰라요</button>
         <button type="button" onClick={() => rate('known')} className="btn btn-success">알아요</button>
       </div>
       <div className="mt-2 flex justify-between">
-        <button type="button" disabled={index === 0} onClick={() => { audio.stop(); setIndex(index - 1) }} className="inline-flex min-h-11 items-center gap-1 rounded-full px-3 text-sm font-bold text-ink-2 hover:bg-bg-2 disabled:opacity-30"><ChevronLeft size={18} />이전</button>
-        <button type="button" onClick={() => { audio.stop(); setIndex(index + 1) }} className="inline-flex min-h-11 items-center gap-1 rounded-full px-3 text-sm font-bold text-ink-2 hover:bg-bg-2">다음<ChevronRight size={18} /></button>
+        <button type="button" disabled={index === 0} onClick={() => go(index - 1)} className="inline-flex min-h-11 items-center gap-1 rounded-full px-3 text-sm font-bold text-ink-2 hover:bg-bg-2 disabled:opacity-30"><ChevronLeft size={18} />이전</button>
+        <button type="button" onClick={() => go(index + 1)} className="inline-flex min-h-11 items-center gap-1 rounded-full px-3 text-sm font-bold text-ink-2 hover:bg-bg-2">다음<ChevronRight size={18} /></button>
       </div>
     </FocusFooter>
   </FocusFrame>
@@ -151,8 +174,9 @@ export function CardsPage() {
  * card plays it; tapping the cover reveals the answer (and examples). All parts are always laid
  * out, only hidden, so nothing shifts when revealed.
  */
-function Flashcard({ item, front }: { item: LessonItem; front: 'original' | 'meaning' }) {
-  const [revealed, setRevealed] = useState(false)
+function Flashcard({ item, front, forceReveal }: { item: LessonItem; front: 'original' | 'meaning'; forceReveal: boolean }) {
+  const [revealedByTap, setRevealed] = useState(false)
+  const revealed = revealedByTap || forceReveal
   const view = useView()
   const track = toTrack(item)
   const state = useTrackState(item.id)
@@ -163,7 +187,7 @@ function Flashcard({ item, front }: { item: LessonItem; front: 'original' | 'mea
   </div>
   const meaning = <p className="text-[clamp(20px,5.5vw,28px)] leading-snug font-bold">{item.translation}</p>
   const back = front === 'original' ? meaning : original
-  const reveal = (event: React.SyntheticEvent) => { event.stopPropagation(); setRevealed(!revealed) }
+  const reveal = (event: React.SyntheticEvent) => { event.stopPropagation(); setRevealed(!revealedByTap) }
   return <div className="card relative flex min-h-0 flex-1 flex-col overflow-hidden">
     {item.image && <img src={asset(item.image.path)} alt={item.image.alt} className="min-h-0 w-full flex-[1.1] bg-bg-2 object-cover" />}
     <div {...playableProps(track)} className="flex min-h-0 flex-1 cursor-pointer flex-col items-center justify-center gap-4 overflow-hidden px-5 py-5 text-center">

@@ -28,6 +28,8 @@ test('concurrent checks share one request', async () => {
   assert.equal(calls, 1)
 })
 
-test('version label shows commit and build date', () => {
-  assert.equal(versionLabel(current), 'abc1234 · 2026.12.2')
+test('version label shows the build time, never the commit', () => {
+  const label = versionLabel(current)
+  assert.match(label, /^2026\.12\.[12] \d{2}:\d{2}$/)
+  assert.ok(!label.includes('abc1234'))
 })

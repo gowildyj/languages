@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk1-people",
+  "title": "가족과 사람",
+  "level": "A1",
+  "group": "HSK 1급",
+  "topic": "사람",
+  "description": "가족과 주변 사람을 부르는 기본 단어예요.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk1-people-baba",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "爸爸",
+      "translation": "아빠",
+      "pronunciation": "bàba",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bàba"
+      },
+      "examples": [
+        {
+          "text": "我爸爸是医生。",
+          "translation": "우리 아빠는 의사예요.",
+          "pronunciation": "wǒ bàba shì yīshēng"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk1-people-mama",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "妈妈",
+      "translation": "엄마",
+      "pronunciation": "māma",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "māma"
+      },
+      "examples": [
+        {
+          "text": "妈妈在家。",
+          "translation": "엄마는 집에 계세요.",
+          "pronunciation": "māma zài jiā"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk1-people-erzi",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "儿子",
+      "translation": "아들",
+      "pronunciation": "érzi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "érzi"
+      },
+      "examples": [
+        {
+          "text": "他有一个儿子。",
+          "translation": "그는 아들이 하나 있어요.",
+          "pronunciation": "tā yǒu yí ge érzi"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk1-people-nver",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "女儿",
+      "translation": "딸",
+      "pronunciation": "nǚ’ér",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǚ’ér"
+      },
+      "examples": [
+        {
+          "text": "她女儿很漂亮。",
+          "translation": "그녀의 딸은 아주 예뻐요.",
+          "pronunciation": "tā nǚ’ér hěn piàoliang"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk1-people-xuesheng",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "学生",
+      "translation": "학생",
+      "pronunciation": "xuésheng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xuésheng"
+      },
+      "examples": [
+        {
+          "text": "他们都是学生。",
+          "translation": "그들은 모두 학생이에요.",
+          "pronunciation": "tāmen dōu shì xuésheng"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk1-people-tongxue",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "同学",
+      "translation": "학교 친구, 동급생",
+      "pronunciation": "tóngxué",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tóngxué"
+      },
+      "examples": [
+        {
+          "text": "他是我的同学。",
+          "translation": "그는 제 반 친구예요.",
+          "pronunciation": "tā shì wǒ de tóngxué"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk1-people-yisheng",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "医生",
+      "translation": "의사",
+      "pronunciation": "yīshēng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yīshēng"
+      },
+      "examples": [
+        {
+          "text": "医生说我没事。",
+          "translation": "의사가 괜찮다고 했어요.",
+          "pronunciation": "yīshēng shuō wǒ méi shì"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk1-people-xiansheng",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "先生",
+      "translation": "~씨(남성), 선생님",
+      "pronunciation": "xiānsheng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiānsheng"
+      },
+      "note": "성 뒤에 붙이는 남성 존칭이에요. 남편이라는 뜻도 있어요.",
+      "examples": [
+        {
+          "text": "王先生，你好！",
+          "translation": "왕 선생님, 안녕하세요!",
+          "pronunciation": "Wáng xiānsheng, nǐ hǎo"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk1-people-xiaojie",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "小姐",
+      "translation": "~씨(젊은 여성)",
+      "pronunciation": "xiǎojiě",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiǎojiě"
+      },
+      "note": "성 뒤에 붙이는 여성 존칭이에요.",
+      "examples": [
+        {
+          "text": "李小姐是我的朋友。",
+          "translation": "리 씨는 제 친구예요.",
+          "pronunciation": "Lǐ xiǎojiě shì wǒ de péngyou"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk1-people-ren",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "人",
+      "translation": "사람",
+      "pronunciation": "rén",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rén"
+      },
+      "examples": [
+        {
+          "text": "这里人很多。",
+          "translation": "여기는 사람이 많아요.",
+          "pronunciation": "zhèlǐ rén hěn duō"
+        }
+      ]
+    }
+  ]
+}

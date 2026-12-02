@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk3-feelings",
+  "title": "감정과 상태",
+  "level": "B1",
+  "group": "HSK 3급",
+  "topic": "감정",
+  "description": "기분과 상태를 표현하는 형용사·동사예요.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk3-feelings-manyi",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "满意",
+      "translation": "만족하다",
+      "pronunciation": "mǎnyì",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mǎnyì"
+      },
+      "note": "对 + 대상 + 满意: ~에 만족하다",
+      "examples": [
+        {
+          "text": "我对这个房间很满意。",
+          "translation": "이 방이 아주 마음에 들어요.",
+          "pronunciation": "wǒ duì zhège fángjiān hěn mǎnyì"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk3-feelings-nanguo",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "难过",
+      "translation": "슬프다, 괴롭다",
+      "pronunciation": "nánguò",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nánguò"
+      },
+      "examples": [
+        {
+          "text": "听到这个消息，我很难过。",
+          "translation": "그 소식을 듣고 많이 슬펐어요.",
+          "pronunciation": "tīngdào zhège xiāoxi, wǒ hěn nánguò"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk3-feelings-shengqi",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "生气",
+      "translation": "화내다",
+      "pronunciation": "shēngqì",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shēngqì"
+      },
+      "examples": [
+        {
+          "text": "别生气了。",
+          "translation": "화내지 마세요.",
+          "pronunciation": "bié shēngqì le"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk3-feelings-danxin",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "担心",
+      "translation": "걱정하다",
+      "pronunciation": "dānxīn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dānxīn"
+      },
+      "examples": [
+        {
+          "text": "别担心，没问题。",
+          "translation": "걱정 마세요, 문제없어요.",
+          "pronunciation": "bié dānxīn, méi wèntí"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk3-feelings-haipa",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "害怕",
+      "translation": "무서워하다",
+      "pronunciation": "hàipà",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hàipà"
+      },
+      "examples": [
+        {
+          "text": "我害怕狗。",
+          "translation": "저는 개가 무서워요.",
+          "pronunciation": "wǒ hàipà gǒu"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk3-feelings-zhaoji",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "着急",
+      "translation": "조급하다, 초조하다",
+      "pronunciation": "zháojí",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zháojí"
+      },
+      "examples": [
+        {
+          "text": "不要着急，慢慢来。",
+          "translation": "서두르지 말고 천천히 해요.",
+          "pronunciation": "búyào zháojí, mànmàn lái"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk3-feelings-qiguai",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "奇怪",
+      "translation": "이상하다",
+      "pronunciation": "qíguài",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qíguài"
+      },
+      "examples": [
+        {
+          "text": "这件事很奇怪。",
+          "translation": "이 일은 참 이상해요.",
+          "pronunciation": "zhè jiàn shì hěn qíguài"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk3-feelings-renzhen",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "认真",
+      "translation": "성실하다, 진지하다",
+      "pronunciation": "rènzhēn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rènzhēn"
+      },
+      "examples": [
+        {
+          "text": "他工作很认真。",
+          "translation": "그는 일을 아주 성실하게 해요.",
+          "pronunciation": "tā gōngzuò hěn rènzhēn"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk3-feelings-jiandan",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "简单",
+      "translation": "간단하다",
+      "pronunciation": "jiǎndān",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiǎndān"
+      },
+      "examples": [
+        {
+          "text": "这个问题很简单。",
+          "translation": "이 문제는 아주 간단해요.",
+          "pronunciation": "zhège wèntí hěn jiǎndān"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk3-feelings-jiankang",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "健康",
+      "translation": "건강(하다)",
+      "pronunciation": "jiànkāng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiànkāng"
+      },
+      "examples": [
+        {
+          "text": "祝你身体健康！",
+          "translation": "건강하세요!",
+          "pronunciation": "zhù nǐ shēntǐ jiànkāng"
+        }
+      ]
+    }
+  ]
+}

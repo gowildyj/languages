@@ -84,6 +84,56 @@
           "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
           "path": "data/languages/zh-CN/vocabulary/daily.json",
           "count": 5
+        },
+        {
+          "id": "zh-vocabulary-hsk1-numbers",
+          "title": "숫자",
+          "level": "A1",
+          "group": "HSK 1급",
+          "topic": "숫자",
+          "description": "1부터 10까지. 가격, 시간, 날짜를 말할 때 바로 써요.",
+          "path": "data/languages/zh-CN/vocabulary/hsk1-numbers.json",
+          "count": 10
+        },
+        {
+          "id": "zh-vocabulary-hsk1-people",
+          "title": "가족과 사람",
+          "level": "A1",
+          "group": "HSK 1급",
+          "topic": "사람",
+          "description": "가족과 주변 사람을 부르는 기본 단어예요.",
+          "path": "data/languages/zh-CN/vocabulary/hsk1-people.json",
+          "count": 10
+        },
+        {
+          "id": "zh-vocabulary-hsk1-verbs",
+          "title": "기본 동사",
+          "level": "A1",
+          "group": "HSK 1급",
+          "topic": "동사",
+          "description": "먹고, 보고, 가고, 사는 가장 기본적인 동사예요.",
+          "path": "data/languages/zh-CN/vocabulary/hsk1-verbs.json",
+          "count": 10
+        },
+        {
+          "id": "zh-vocabulary-hsk2-activities",
+          "title": "여가와 일상 활동",
+          "level": "A2",
+          "group": "HSK 2급",
+          "topic": "활동",
+          "description": "취미와 하루 일과를 말하는 동사예요.",
+          "path": "data/languages/zh-CN/vocabulary/hsk2-activities.json",
+          "count": 10
+        },
+        {
+          "id": "zh-vocabulary-hsk3-feelings",
+          "title": "감정과 상태",
+          "level": "B1",
+          "group": "HSK 3급",
+          "topic": "감정",
+          "description": "기분과 상태를 표현하는 형용사·동사예요.",
+          "path": "data/languages/zh-CN/vocabulary/hsk3-feelings.json",
+          "count": 10
         }
       ]
     },
