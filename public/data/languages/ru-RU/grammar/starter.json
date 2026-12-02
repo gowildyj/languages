@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-grammar-starter",
+  "title": "강세가 있는 음절",
+  "intro": "강세 표시가 있는 모음을 선명하게 발음합니다. вода́에서는 두 번째 음절에 강세가 옵니다.",
+  "items": [
+    {
+      "id": "ru-grammar-example",
+      "locale": "ru-RU",
+      "type": "grammar",
+      "text": "Кофе, пожалуйста.",
+      "translation": "커피 주세요.",
+      "level": "A1",
+      "audioRef": "ru-grammar-example",
+      "examples": [
+        "ru-dialogues-order",
+        "ru-vocabulary-water"
+      ]
+    }
+  ]
+}

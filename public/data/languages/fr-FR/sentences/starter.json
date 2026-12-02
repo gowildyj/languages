@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-sentences-starter",
+  "title": "인사와 첫 대화",
+  "items": [
+    {
+      "id": "fr-sentences-hello",
+      "locale": "fr-FR",
+      "type": "sentences",
+      "text": "Bonjour !",
+      "translation": "안녕하세요.",
+      "level": "A1",
+      "audioRef": "fr-sentences-hello",
+      "pronunciation": "/bɔ̃ʒuʁ/",
+      "tags": [
+        "인사"
+      ]
+    },
+    {
+      "id": "fr-sentences-thanks",
+      "locale": "fr-FR",
+      "type": "sentences",
+      "text": "Merci beaucoup.",
+      "translation": "정말 감사합니다.",
+      "level": "A1",
+      "audioRef": "fr-sentences-thanks",
+      "pronunciation": "/mɛʁsi boku/",
+      "tags": [
+        "인사"
+      ]
+    },
+    {
+      "id": "fr-sentences-water",
+      "locale": "fr-FR",
+      "type": "sentences",
+      "text": "Je voudrais de l’eau, s’il vous plaît.",
+      "translation": "물 좀 주세요.",
+      "level": "A1",
+      "audioRef": "fr-sentences-water",
+      "pronunciation": "/ʒə vudʁɛ də lo sil vu plɛ/",
+      "tags": [
+        "카페"
+      ]
+    },
+    {
+      "id": "fr-sentences-price",
+      "locale": "fr-FR",
+      "type": "sentences",
+      "text": "Combien ça coûte ?",
+      "translation": "얼마인가요?",
+      "level": "A1",
+      "audioRef": "fr-sentences-price",
+      "pronunciation": "/kɔ̃bjɛ̃ sa kut/",
+      "tags": [
+        "쇼핑"
+      ]
+    }
+  ]
+}

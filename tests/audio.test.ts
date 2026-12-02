@@ -1,0 +1,95 @@
+import assert from 'node:assert/strict'
+import { test } from 'node:test'
+import { AudioEngine, defaultSettings } from '../src/core/audio/engine.ts'
+import type { Track } from '../src/core/audio/engine.ts'
+
+const a: Track = { id: 'a', locale: 'th-TH', text: 'น้ำ' }
+const b: Track = { id: 'b', locale: 'th-TH', text: 'กาแฟ' }
+const settings = { ...defaultSettings, gap: 1 }
+
+function fixture() {
+  const calls: string[] = []
+  const operations: { end: () => void; fail: (message: string) => void; ready: () => void }[] = []
+  const engine = new AudioEngine((track, rate, ready, end, fail) => {
+    calls.push(`play:${track.id}:${rate}`)
+    operations.push({ end, fail, ready })
+    ready()
+    return {
+      pause: () => calls.push(`pause:${track.id}`),
+      resume: () => { calls.push(`resume:${track.id}`); ready() },
+      stop: () => calls.push(`stop:${track.id}`),
+    }
+  })
+  return { engine, calls, operations }
+}
+
+test('a new item cancels a pending repeat and ignores stale events', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] })
+  const { engine, calls, operations } = fixture()
+  engine.playItem(a, { ...settings, repeats: 3 })
+  operations[0].end()
+  assert.equal(engine.snapshot().phase, 'waiting')
+  engine.playItem(b, settings)
+  operations[0].fail('stale')
+  operations[0].end()
+  t.mock.timers.tick(5000)
+  assert.equal(engine.snapshot().track?.id, 'b')
+  assert.deepEqual(calls, ['play:a:1', 'stop:a', 'play:b:1'])
+})
+
+test('same item pauses, resumes, and replays after completion', () => {
+  const { engine, calls, operations } = fixture()
+  engine.playItem(a, settings)
+  engine.playItem(a, settings)
+  assert.equal(engine.snapshot().phase, 'paused')
+  engine.playItem(a, settings)
+  assert.equal(engine.snapshot().phase, 'playing')
+  operations[0].end()
+  assert.equal(engine.snapshot().phase, 'idle')
+  engine.playItem(a, settings)
+  assert.deepEqual(calls, ['play:a:1', 'pause:a', 'resume:a', 'stop:a', 'play:a:1'])
+})
+
+test('queue applies speed, repeats and gaps before advancing and loops', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] })
+  const { engine, calls, operations } = fixture()
+  engine.playQueue([a, b], { ...settings, repeats: 3, loop: true, rate: 0.75 })
+  for (let index = 0; index < 6; index += 1) {
+    operations[index].end()
+    t.mock.timers.tick(1000)
+  }
+  assert.deepEqual(calls.filter((call) => call.startsWith('play')), [
+    'play:a:0.75', 'play:a:0.75', 'play:a:0.75', 'play:b:0.75', 'play:b:0.75', 'play:b:0.75', 'play:a:0.75',
+  ])
+})
+
+test('pausing a gap preserves its remaining time', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] })
+  const { engine, operations } = fixture()
+  engine.playQueue([a, b], settings)
+  operations[0].end()
+  t.mock.timers.tick(300)
+  engine.pause()
+  t.mock.timers.tick(3000)
+  assert.equal(engine.snapshot().phase, 'paused')
+  engine.resume()
+  t.mock.timers.tick(699)
+  assert.equal(engine.snapshot().track?.id, 'a')
+  t.mock.timers.tick(1)
+  assert.equal(engine.snapshot().track?.id, 'b')
+})
+
+test('rapid switches and retry affect only the latest playback', () => {
+  const { engine, operations } = fixture()
+  engine.playItem(a, settings)
+  engine.playItem(b, settings)
+  engine.playItem(a, settings)
+  operations[1].fail('stale')
+  operations[2].fail('offline')
+  assert.equal(engine.snapshot().phase, 'error')
+  assert.equal(engine.snapshot().error, 'offline')
+  engine.retry()
+  assert.equal(engine.snapshot().phase, 'playing')
+  operations[3].end()
+  assert.equal(engine.snapshot().phase, 'idle')
+})

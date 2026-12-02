@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-starter",
+  "title": "그림으로 익히는 단어",
+  "items": [
+    {
+      "id": "th-vocabulary-water",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "text": "น้ำ",
+      "translation": "물",
+      "level": "A1",
+      "audioRef": "th-vocabulary-water",
+      "pronunciation": "náam",
+      "image": {
+        "path": "media/images/water.webp",
+        "alt": "물"
+      }
+    },
+    {
+      "id": "th-vocabulary-coffee",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "text": "กาแฟ",
+      "translation": "커피",
+      "level": "A1",
+      "audioRef": "th-vocabulary-coffee",
+      "pronunciation": "gaa-fae",
+      "image": {
+        "path": "media/images/coffee.webp",
+        "alt": "커피"
+      }
+    },
+    {
+      "id": "th-vocabulary-orange",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "text": "ส้ม",
+      "translation": "오렌지",
+      "level": "A1",
+      "audioRef": "th-vocabulary-orange",
+      "pronunciation": "sôm",
+      "image": {
+        "path": "media/images/orange.webp",
+        "alt": "오렌지"
+      }
+    },
+    {
+      "id": "th-vocabulary-book",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "text": "หนังสือ",
+      "translation": "책",
+      "level": "A1",
+      "audioRef": "th-vocabulary-book",
+      "pronunciation": "nǎng-sʉ̌ʉ",
+      "image": {
+        "path": "media/images/book.webp",
+        "alt": "책"
+      }
+    }
+  ]
+}

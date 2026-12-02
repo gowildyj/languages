@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "locale": "th-TH",
+  "direction": "ltr",
+  "modules": [
+    {
+      "type": "sentences",
+      "title": "문장",
+      "path": "data/languages/th-TH/sentences/starter.json"
+    },
+    {
+      "type": "vocabulary",
+      "title": "단어",
+      "path": "data/languages/th-TH/vocabulary/starter.json"
+    },
+    {
+      "type": "alphabet",
+      "title": "문자·발음",
+      "path": "data/languages/th-TH/alphabet/starter.json"
+    },
+    {
+      "type": "dialogues",
+      "title": "회화",
+      "path": "data/languages/th-TH/dialogues/starter.json"
+    },
+    {
+      "type": "grammar",
+      "title": "문법",
+      "path": "data/languages/th-TH/grammar/starter.json"
+    }
+  ]
+}

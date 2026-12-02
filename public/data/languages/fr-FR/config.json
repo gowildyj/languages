@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "locale": "fr-FR",
+  "direction": "ltr",
+  "modules": [
+    {
+      "type": "sentences",
+      "title": "문장",
+      "path": "data/languages/fr-FR/sentences/starter.json"
+    },
+    {
+      "type": "vocabulary",
+      "title": "단어",
+      "path": "data/languages/fr-FR/vocabulary/starter.json"
+    },
+    {
+      "type": "alphabet",
+      "title": "문자·발음",
+      "path": "data/languages/fr-FR/alphabet/starter.json"
+    },
+    {
+      "type": "dialogues",
+      "title": "회화",
+      "path": "data/languages/fr-FR/dialogues/starter.json"
+    },
+    {
+      "type": "grammar",
+      "title": "문법",
+      "path": "data/languages/fr-FR/grammar/starter.json"
+    }
+  ]
+}
