@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-grammar-shi",
+  "title": "A 是 B (A는 B이다)",
+  "intro": "是는 명사와 명사를 잇는 \"~이다\"입니다. 형용사 앞에는 是를 쓰지 않습니다.",
+  "items": [
+    {
+      "id": "zh-grammar-shi-student",
+      "locale": "zh-CN",
+      "type": "grammar",
+      "level": "A1",
+      "text": "我是学生。",
+      "translation": "저는 학생이에요.",
+      "pronunciation": "wǒ shì xuésheng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ shì xuésheng"
+      },
+      "note": "주어 + 是 + 명사"
+    },
+    {
+      "id": "zh-grammar-shi-friend",
+      "locale": "zh-CN",
+      "type": "grammar",
+      "level": "A1",
+      "text": "他是我的朋友。",
+      "translation": "그는 제 친구예요.",
+      "pronunciation": "tā shì wǒ de péngyou",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tā shì wǒ de péngyou"
+      },
+      "note": "的: ~의"
+    },
+    {
+      "id": "zh-grammar-shi-not",
+      "locale": "zh-CN",
+      "type": "grammar",
+      "level": "A1",
+      "text": "我不是老师。",
+      "translation": "저는 선생님이 아니에요.",
+      "pronunciation": "wǒ bú shì lǎoshī",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ bú shì lǎoshī"
+      },
+      "note": "부정은 不是 · 不는 4성 앞에서 bú"
+    }
+  ]
+}

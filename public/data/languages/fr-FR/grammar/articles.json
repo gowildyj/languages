@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-grammar-articles",
+  "title": "명사의 성과 정관사",
+  "intro": "모든 프랑스어 명사에는 성이 있습니다. 단어를 외울 때 관사와 함께 외우는 것이 좋습니다.",
+  "points": [
+    "남성: le / un",
+    "여성: la / une",
+    "모음·무음 h 앞: l’"
+  ],
+  "items": [
+    {
+      "id": "fr-grammar-article-m",
+      "locale": "fr-FR",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Le café est chaud.",
+      "translation": "커피가 뜨거워요.",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "note": "남성 명사 → le"
+    },
+    {
+      "id": "fr-grammar-article-f",
+      "locale": "fr-FR",
+      "type": "grammar",
+      "level": "A1",
+      "text": "La maison est grande.",
+      "translation": "집이 커요.",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "note": "여성 명사 → la · 형용사도 여성형 grande"
+    },
+    {
+      "id": "fr-grammar-article-elision",
+      "locale": "fr-FR",
+      "type": "grammar",
+      "level": "A1",
+      "text": "L’eau est froide.",
+      "translation": "물이 차가워요.",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "note": "모음 앞 → l’"
+    }
+  ]
+}

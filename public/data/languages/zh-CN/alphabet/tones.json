@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-alphabet-tones",
+  "title": "네 개의 성조",
+  "intro": "중국어는 같은 음절도 성조에 따라 뜻이 달라집니다. ma 하나로 다섯 가지 소리를 들어 보세요.",
+  "items": [
+    {
+      "id": "zh-alphabet-tone-1",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "mā",
+      "translation": "1성 · 높고 평평하게",
+      "pronunciation": "妈",
+      "note": "妈 엄마",
+      "speechText": "妈",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mā"
+      }
+    },
+    {
+      "id": "zh-alphabet-tone-2",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "má",
+      "translation": "2성 · 아래에서 위로",
+      "pronunciation": "麻",
+      "note": "麻 삼베",
+      "speechText": "麻",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "má"
+      }
+    },
+    {
+      "id": "zh-alphabet-tone-3",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "mǎ",
+      "translation": "3성 · 낮게 내렸다 올리기",
+      "pronunciation": "马",
+      "note": "马 말(동물)",
+      "speechText": "马",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mǎ"
+      }
+    },
+    {
+      "id": "zh-alphabet-tone-4",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "mà",
+      "translation": "4성 · 위에서 아래로 짧게",
+      "pronunciation": "骂",
+      "note": "骂 꾸짖다",
+      "speechText": "骂",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mà"
+      }
+    },
+    {
+      "id": "zh-alphabet-tone-0",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ma",
+      "translation": "경성 · 가볍고 짧게",
+      "pronunciation": "吗",
+      "note": "吗 의문 조사",
+      "speechText": "吗",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ma"
+      }
+    }
+  ]
+}

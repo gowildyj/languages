@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-basics",
+  "title": "기초 단어",
+  "items": [
+    {
+      "id": "zh-vocabulary-water",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "水",
+      "translation": "물",
+      "pronunciation": "shuǐ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shuǐ",
+        "measureWord": "杯"
+      },
+      "image": {
+        "path": "media/images/water.webp",
+        "alt": "유리잔에 담긴 물"
+      }
+    },
+    {
+      "id": "zh-vocabulary-coffee",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "咖啡",
+      "translation": "커피",
+      "pronunciation": "kāfēi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kāfēi",
+        "measureWord": "杯"
+      },
+      "image": {
+        "path": "media/images/coffee.webp",
+        "alt": "커피 한 잔"
+      }
+    },
+    {
+      "id": "zh-vocabulary-orange",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "橙子",
+      "translation": "오렌지",
+      "pronunciation": "chéngzi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chéngzi",
+        "measureWord": "个"
+      },
+      "image": {
+        "path": "media/images/orange.webp",
+        "alt": "오렌지"
+      }
+    },
+    {
+      "id": "zh-vocabulary-book",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "书",
+      "translation": "책",
+      "pronunciation": "shū",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shū",
+        "measureWord": "本"
+      },
+      "image": {
+        "path": "media/images/book.webp",
+        "alt": "펼친 책"
+      }
+    },
+    {
+      "id": "zh-vocabulary-rice",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "米饭",
+      "translation": "밥",
+      "pronunciation": "mǐfàn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mǐfàn",
+        "measureWord": "碗"
+      }
+    },
+    {
+      "id": "zh-vocabulary-cat",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "猫",
+      "translation": "고양이",
+      "pronunciation": "māo",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "māo",
+        "measureWord": "只"
+      }
+    },
+    {
+      "id": "zh-vocabulary-dog",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "狗",
+      "translation": "개",
+      "pronunciation": "gǒu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gǒu",
+        "measureWord": "只"
+      }
+    },
+    {
+      "id": "zh-vocabulary-home",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "家",
+      "translation": "집",
+      "pronunciation": "jiā",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiā"
+      }
+    },
+    {
+      "id": "zh-vocabulary-friend",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "朋友",
+      "translation": "친구",
+      "pronunciation": "péngyou",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "péngyou",
+        "measureWord": "个"
+      }
+    },
+    {
+      "id": "zh-vocabulary-school",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "学校",
+      "translation": "학교",
+      "pronunciation": "xuéxiào",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xuéxiào",
+        "measureWord": "所"
+      }
+    },
+    {
+      "id": "zh-vocabulary-today",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "今天",
+      "translation": "오늘",
+      "pronunciation": "jīntiān",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jīntiān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-tomorrow",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "明天",
+      "translation": "내일",
+      "pronunciation": "míngtiān",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "míngtiān"
+      }
+    }
+  ]
+}

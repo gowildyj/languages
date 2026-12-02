@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-intro",
+  "title": "처음 만났을 때",
+  "items": [
+    {
+      "id": "ru-dialogues-intro-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Привет! Меня зовут Мин.",
+      "translation": "안녕! 내 이름은 민이야.",
+      "pronunciation": "privét! minyá zavút min",
+      "speaker": "민"
+    },
+    {
+      "id": "ru-dialogues-intro-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Привет! Я Анна.",
+      "translation": "안녕! 나는 안나야.",
+      "pronunciation": "privét! ya ánna",
+      "speaker": "안나"
+    },
+    {
+      "id": "ru-dialogues-intro-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Я из Кореи.",
+      "translation": "나는 한국에서 왔어.",
+      "pronunciation": "ya is karéi",
+      "speaker": "민"
+    },
+    {
+      "id": "ru-dialogues-intro-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Очень приятно!",
+      "translation": "반가워!",
+      "pronunciation": "óchen’ priyátna",
+      "speaker": "안나"
+    }
+  ]
+}

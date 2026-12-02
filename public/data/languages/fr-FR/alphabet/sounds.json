@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-alphabet-sounds",
+  "title": "철자와 소리",
+  "intro": "프랑스어는 철자와 소리의 대응이 규칙적입니다. 대표 단어로 소리를 들어 보세요.",
+  "items": [
+    {
+      "id": "fr-alphabet-e-aigu",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "é",
+      "translation": "입을 좁게 여는 에",
+      "pronunciation": "/e/",
+      "note": "café · 커피",
+      "speechText": "café"
+    },
+    {
+      "id": "fr-alphabet-e-grave",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "è",
+      "translation": "입을 넓게 여는 에",
+      "pronunciation": "/ɛ/",
+      "note": "mère · 어머니",
+      "speechText": "mère"
+    },
+    {
+      "id": "fr-alphabet-e-circonflexe",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ê",
+      "translation": "넓은 에 · 옛 s의 흔적",
+      "pronunciation": "/ɛ/",
+      "note": "forêt · 숲",
+      "speechText": "forêt"
+    },
+    {
+      "id": "fr-alphabet-c-cedille",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ç",
+      "translation": "a, o, u 앞에서 ㅅ 소리",
+      "pronunciation": "/s/",
+      "note": "garçon · 소년",
+      "speechText": "garçon"
+    },
+    {
+      "id": "fr-alphabet-ou",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ou",
+      "translation": "입술을 둥글게 모은 우",
+      "pronunciation": "/u/",
+      "note": "vous · 당신",
+      "speechText": "vous"
+    },
+    {
+      "id": "fr-alphabet-u",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "u",
+      "translation": "입술은 우, 혀는 이",
+      "pronunciation": "/y/",
+      "note": "tu · 너",
+      "speechText": "tu"
+    },
+    {
+      "id": "fr-alphabet-eu",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "eu",
+      "translation": "입술을 둥글게 한 에",
+      "pronunciation": "/ø/",
+      "note": "deux · 둘",
+      "speechText": "deux"
+    },
+    {
+      "id": "fr-alphabet-oi",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "oi",
+      "translation": "와",
+      "pronunciation": "/wa/",
+      "note": "moi · 나",
+      "speechText": "moi"
+    },
+    {
+      "id": "fr-alphabet-on",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "on",
+      "translation": "코로 울리는 옹",
+      "pronunciation": "/ɔ̃/",
+      "note": "bonjour · 안녕하세요",
+      "speechText": "bonjour"
+    },
+    {
+      "id": "fr-alphabet-an",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "an · en",
+      "translation": "코로 울리는 앙",
+      "pronunciation": "/ɑ̃/",
+      "note": "enfant · 아이",
+      "speechText": "enfant"
+    },
+    {
+      "id": "fr-alphabet-in",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "in",
+      "translation": "코로 울리는 앵",
+      "pronunciation": "/ɛ̃/",
+      "note": "vin · 와인",
+      "speechText": "vin"
+    },
+    {
+      "id": "fr-alphabet-ch",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ch",
+      "translation": "쉬",
+      "pronunciation": "/ʃ/",
+      "note": "chat · 고양이",
+      "speechText": "chat"
+    },
+    {
+      "id": "fr-alphabet-gn",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "gn",
+      "translation": "뉴에 가까운 소리",
+      "pronunciation": "/ɲ/",
+      "note": "montagne · 산",
+      "speechText": "montagne"
+    },
+    {
+      "id": "fr-alphabet-r",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "r",
+      "translation": "목 안쪽에서 긁는 소리",
+      "pronunciation": "/ʁ/",
+      "note": "rouge · 빨간",
+      "speechText": "rouge"
+    },
+    {
+      "id": "fr-alphabet-h",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "h",
+      "translation": "글자를 읽지 않음",
+      "pronunciation": "무음",
+      "note": "hôtel · 호텔",
+      "speechText": "hôtel"
+    }
+  ]
+}

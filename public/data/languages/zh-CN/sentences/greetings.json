@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-sentences-greetings",
+  "title": "인사",
+  "items": [
+    {
+      "id": "zh-sentences-hello",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "你好！",
+      "translation": "안녕하세요.",
+      "pronunciation": "nǐ hǎo",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ hǎo"
+      }
+    },
+    {
+      "id": "zh-sentences-thanks",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "谢谢！",
+      "translation": "감사합니다.",
+      "pronunciation": "xièxie",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xièxie"
+      }
+    },
+    {
+      "id": "zh-sentences-welcome",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "不客气。",
+      "translation": "천만에요.",
+      "pronunciation": "bú kèqi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bú kèqi"
+      }
+    },
+    {
+      "id": "zh-sentences-how-are-you",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "你最近怎么样？",
+      "translation": "요즘 어떻게 지내요?",
+      "pronunciation": "nǐ zuìjìn zěnmeyàng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ zuìjìn zěnmeyàng"
+      }
+    },
+    {
+      "id": "zh-sentences-nice-to-meet",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "认识你很高兴。",
+      "translation": "만나서 반가워요.",
+      "pronunciation": "rènshi nǐ hěn gāoxìng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rènshi nǐ hěn gāoxìng"
+      }
+    },
+    {
+      "id": "zh-sentences-sorry",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "对不起。",
+      "translation": "미안합니다.",
+      "pronunciation": "duìbuqǐ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duìbuqǐ"
+      }
+    }
+  ]
+}

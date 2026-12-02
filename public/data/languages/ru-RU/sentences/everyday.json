@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-sentences-everyday",
+  "title": "여행과 식당",
+  "items": [
+    {
+      "id": "ru-sentences-toilet",
+      "locale": "ru-RU",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Где туалет?",
+      "translation": "화장실이 어디예요?",
+      "pronunciation": "gde tualét"
+    },
+    {
+      "id": "ru-sentences-price",
+      "locale": "ru-RU",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Сколько это стоит?",
+      "translation": "이거 얼마예요?",
+      "pronunciation": "skól’ka éta stóit"
+    },
+    {
+      "id": "ru-sentences-menu",
+      "locale": "ru-RU",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Можно меню, пожалуйста?",
+      "translation": "메뉴판 좀 주시겠어요?",
+      "pronunciation": "mózhna menyú, pazhálusta"
+    },
+    {
+      "id": "ru-sentences-not-understand",
+      "locale": "ru-RU",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Я не понимаю.",
+      "translation": "이해하지 못했어요.",
+      "pronunciation": "ya ni panimáyu"
+    },
+    {
+      "id": "ru-sentences-slowly",
+      "locale": "ru-RU",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Говорите медленнее, пожалуйста.",
+      "translation": "좀 더 천천히 말해 주세요.",
+      "pronunciation": "gavarítye médlinniye, pazhálusta"
+    },
+    {
+      "id": "ru-sentences-delicious",
+      "locale": "ru-RU",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Очень вкусно!",
+      "translation": "정말 맛있어요!",
+      "pronunciation": "óchen’ fkúsna"
+    }
+  ]
+}

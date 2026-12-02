@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-grammar-have",
+  "title": "소유 표현 У меня есть",
+  "intro": "러시아어에는 \"가지다\" 대신 \"~에게 있다\" 구조를 주로 씁니다. 소유자는 у 뒤에 생격으로 옵니다.",
+  "items": [
+    {
+      "id": "ru-grammar-have-cat",
+      "locale": "ru-RU",
+      "type": "grammar",
+      "level": "A1",
+      "text": "У меня есть кошка.",
+      "translation": "저는 고양이가 있어요.",
+      "pronunciation": "u minyá yest’ kóshka",
+      "note": "у + 소유자(생격) + есть + 대상"
+    },
+    {
+      "id": "ru-grammar-have-time",
+      "locale": "ru-RU",
+      "type": "grammar",
+      "level": "A1",
+      "text": "У тебя есть время?",
+      "translation": "너 시간 있어?",
+      "pronunciation": "u tibyá yest’ vrémya",
+      "note": "у тебя: 너에게"
+    },
+    {
+      "id": "ru-grammar-have-question",
+      "locale": "ru-RU",
+      "type": "grammar",
+      "level": "A1",
+      "text": "У меня есть вопрос.",
+      "translation": "질문이 하나 있어요.",
+      "pronunciation": "u minyá yest’ vaprós"
+    }
+  ]
+}

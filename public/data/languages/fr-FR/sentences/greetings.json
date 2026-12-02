@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-sentences-greetings",
+  "title": "인사",
+  "items": [
+    {
+      "id": "fr-sentences-hello",
+      "locale": "fr-FR",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Bonjour !",
+      "translation": "안녕하세요.",
+      "pronunciation": "/bɔ̃.ʒuʁ/"
+    },
+    {
+      "id": "fr-sentences-good-evening",
+      "locale": "fr-FR",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Bonsoir !",
+      "translation": "안녕하세요. (저녁 인사)",
+      "pronunciation": "/bɔ̃.swaʁ/"
+    },
+    {
+      "id": "fr-sentences-thanks",
+      "locale": "fr-FR",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Merci beaucoup.",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "/mɛʁ.si bo.ku/"
+    },
+    {
+      "id": "fr-sentences-how-are-you",
+      "locale": "fr-FR",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Comment allez-vous ?",
+      "translation": "어떻게 지내세요?",
+      "pronunciation": "/kɔ.mɑ̃.t‿a.le.vu/"
+    },
+    {
+      "id": "fr-sentences-nice-to-meet",
+      "locale": "fr-FR",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Enchanté.",
+      "translation": "만나서 반가워요.",
+      "pronunciation": "/ɑ̃.ʃɑ̃.te/",
+      "note": "여성 화자는 Enchantée로 씁니다. 발음은 같습니다."
+    },
+    {
+      "id": "fr-sentences-excuse-me",
+      "locale": "fr-FR",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Excusez-moi.",
+      "translation": "실례합니다.",
+      "pronunciation": "/ɛk.sky.ze.mwa/"
+    }
+  ]
+}

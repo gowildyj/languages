@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-intro",
+  "title": "처음 만났을 때",
+  "items": [
+    {
+      "id": "fr-dialogues-intro-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Bonjour, je m’appelle Min.",
+      "translation": "안녕하세요, 저는 민이에요.",
+      "speaker": "민"
+    },
+    {
+      "id": "fr-dialogues-intro-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Bonjour ! Moi, c’est Léa.",
+      "translation": "안녕하세요! 저는 레아예요.",
+      "speaker": "레아"
+    },
+    {
+      "id": "fr-dialogues-intro-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Je viens de Corée.",
+      "translation": "한국에서 왔어요.",
+      "speaker": "민"
+    },
+    {
+      "id": "fr-dialogues-intro-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Enchantée !",
+      "translation": "반가워요!",
+      "speaker": "레아"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-cafe",
+  "title": "카페에서 주문하기",
+  "items": [
+    {
+      "id": "ru-dialogues-cafe-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Здравствуйте! Что будете заказывать?",
+      "translation": "안녕하세요! 무엇을 주문하시겠어요?",
+      "pronunciation": "zdrástvuyte! shto búditye zakázyvat’",
+      "speaker": "직원"
+    },
+    {
+      "id": "ru-dialogues-cafe-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Капучино, пожалуйста.",
+      "translation": "카푸치노 주세요.",
+      "pronunciation": "kaputchína, pazhálusta",
+      "speaker": "손님"
+    },
+    {
+      "id": "ru-dialogues-cafe-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Большой или маленький?",
+      "translation": "큰 걸로 드릴까요, 작은 걸로 드릴까요?",
+      "pronunciation": "bal’shóy íli málen’kiy",
+      "speaker": "직원"
+    },
+    {
+      "id": "ru-dialogues-cafe-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Маленький.",
+      "translation": "작은 걸로요.",
+      "pronunciation": "málen’kiy",
+      "speaker": "손님"
+    },
+    {
+      "id": "ru-dialogues-cafe-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "С вас двести рублей.",
+      "translation": "200루블입니다.",
+      "pronunciation": "s vas dvésti rubléy",
+      "speaker": "직원"
+    },
+    {
+      "id": "ru-dialogues-cafe-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Вот, пожалуйста. Спасибо!",
+      "translation": "여기 있어요. 감사합니다!",
+      "pronunciation": "vot, pazhálusta. spasíba",
+      "speaker": "손님"
+    }
+  ]
+}

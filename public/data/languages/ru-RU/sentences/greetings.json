@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-sentences-greetings",
+  "title": "인사",
+  "items": [
+    {
+      "id": "ru-sentences-hello",
+      "locale": "ru-RU",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Здравствуйте!",
+      "translation": "안녕하세요.",
+      "pronunciation": "zdrástvuyte"
+    },
+    {
+      "id": "ru-sentences-hi",
+      "locale": "ru-RU",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Привет!",
+      "translation": "안녕! (친한 사이)",
+      "pronunciation": "privét"
+    },
+    {
+      "id": "ru-sentences-thanks",
+      "locale": "ru-RU",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Спасибо!",
+      "translation": "감사합니다.",
+      "pronunciation": "spasíba"
+    },
+    {
+      "id": "ru-sentences-please",
+      "locale": "ru-RU",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Пожалуйста.",
+      "translation": "천만에요. / 부탁합니다.",
+      "pronunciation": "pazhálusta"
+    },
+    {
+      "id": "ru-sentences-how-are-you",
+      "locale": "ru-RU",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Как дела?",
+      "translation": "어떻게 지내요?",
+      "pronunciation": "kak dilá"
+    },
+    {
+      "id": "ru-sentences-nice-to-meet",
+      "locale": "ru-RU",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Очень приятно.",
+      "translation": "만나서 반가워요.",
+      "pronunciation": "óchen’ priyátna"
+    }
+  ]
+}

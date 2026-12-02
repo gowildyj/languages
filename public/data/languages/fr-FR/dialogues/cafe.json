@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-cafe",
+  "title": "카페에서 주문하기",
+  "items": [
+    {
+      "id": "fr-dialogues-cafe-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Bonjour ! Qu’est-ce que je vous sers ?",
+      "translation": "안녕하세요! 무엇을 드릴까요?",
+      "speaker": "직원"
+    },
+    {
+      "id": "fr-dialogues-cafe-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Un café crème, s’il vous plaît.",
+      "translation": "카페 크렘 한 잔 주세요.",
+      "speaker": "손님"
+    },
+    {
+      "id": "fr-dialogues-cafe-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sur place ou à emporter ?",
+      "translation": "드시고 가세요, 가져가세요?",
+      "speaker": "직원"
+    },
+    {
+      "id": "fr-dialogues-cafe-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sur place.",
+      "translation": "먹고 갈게요.",
+      "speaker": "손님"
+    },
+    {
+      "id": "fr-dialogues-cafe-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ça fait trois euros cinquante.",
+      "translation": "3유로 50센트입니다.",
+      "speaker": "직원"
+    },
+    {
+      "id": "fr-dialogues-cafe-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Voilà. Merci !",
+      "translation": "여기 있어요. 감사합니다!",
+      "speaker": "손님"
+    }
+  ]
+}

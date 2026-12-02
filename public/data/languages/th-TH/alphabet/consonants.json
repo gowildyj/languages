@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "id": "th-alphabet-consonants",
+  "title": "자음",
+  "intro": "태국어 자음은 이름에 대표 단어가 붙어 있습니다. 중·고·저 자음 등급은 성조를 정하는 기준입니다.",
+  "items": [
+    {
+      "id": "th-alphabet-ko-kai",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ก",
+      "translation": "닭",
+      "pronunciation": "กอ ไก่",
+      "note": "중자음 · /k/",
+      "speechText": "กอ ไก่",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "middle"
+      }
+    },
+    {
+      "id": "th-alphabet-kho-khai",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ข",
+      "translation": "달걀",
+      "pronunciation": "ขอ ไข่",
+      "note": "고자음 · /kʰ/",
+      "speechText": "ขอ ไข่",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "high"
+      }
+    },
+    {
+      "id": "th-alphabet-kho-khuat",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ฃ",
+      "translation": "병",
+      "pronunciation": "ขอ ขวด",
+      "note": "고자음 · 현재 쓰지 않는 문자",
+      "speechText": "ขอ ขวด",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "high",
+        "obsolete": true
+      }
+    },
+    {
+      "id": "th-alphabet-kho-khwai",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ค",
+      "translation": "물소",
+      "pronunciation": "คอ ควาย",
+      "note": "저자음 · /kʰ/",
+      "speechText": "คอ ควาย",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-kho-khon",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ฅ",
+      "translation": "사람",
+      "pronunciation": "คอ คน",
+      "note": "저자음 · 현재 쓰지 않는 문자",
+      "speechText": "คอ คน",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low",
+        "obsolete": true
+      }
+    },
+    {
+      "id": "th-alphabet-ngo-ngu",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ง",
+      "translation": "뱀",
+      "pronunciation": "งอ งู",
+      "note": "저자음 · /ŋ/",
+      "speechText": "งอ งู",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-cho-chan",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "จ",
+      "translation": "접시",
+      "pronunciation": "จอ จาน",
+      "note": "중자음 · /tɕ/",
+      "speechText": "จอ จาน",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "middle"
+      }
+    },
+    {
+      "id": "th-alphabet-cho-ching",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ฉ",
+      "translation": "작은 심벌즈",
+      "pronunciation": "ฉอ ฉิ่ง",
+      "note": "고자음 · /tɕʰ/",
+      "speechText": "ฉอ ฉิ่ง",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "high"
+      }
+    },
+    {
+      "id": "th-alphabet-cho-chang",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ช",
+      "translation": "코끼리",
+      "pronunciation": "ชอ ช้าง",
+      "note": "저자음 · /tɕʰ/",
+      "speechText": "ชอ ช้าง",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-do-dek",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ด",
+      "translation": "아이",
+      "pronunciation": "ดอ เด็ก",
+      "note": "중자음 · /d/",
+      "speechText": "ดอ เด็ก",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "middle"
+      }
+    },
+    {
+      "id": "th-alphabet-to-tao",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ต",
+      "translation": "거북이",
+      "pronunciation": "ตอ เต่า",
+      "note": "중자음 · /t/",
+      "speechText": "ตอ เต่า",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "middle"
+      }
+    },
+    {
+      "id": "th-alphabet-tho-thung",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ถ",
+      "translation": "봉지",
+      "pronunciation": "ถอ ถุง",
+      "note": "고자음 · /tʰ/",
+      "speechText": "ถอ ถุง",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "high"
+      }
+    },
+    {
+      "id": "th-alphabet-tho-thahan",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ท",
+      "translation": "군인",
+      "pronunciation": "ทอ ทหาร",
+      "note": "저자음 · /tʰ/",
+      "speechText": "ทอ ทหาร",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-no-nu",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "น",
+      "translation": "쥐",
+      "pronunciation": "นอ หนู",
+      "note": "저자음 · /n/",
+      "speechText": "นอ หนู",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-bo-baimai",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "บ",
+      "translation": "나뭇잎",
+      "pronunciation": "บอ ใบไม้",
+      "note": "중자음 · /b/",
+      "speechText": "บอ ใบไม้",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "middle"
+      }
+    },
+    {
+      "id": "th-alphabet-po-pla",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ป",
+      "translation": "물고기",
+      "pronunciation": "ปอ ปลา",
+      "note": "중자음 · /p/",
+      "speechText": "ปอ ปลา",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "middle"
+      }
+    },
+    {
+      "id": "th-alphabet-mo-ma",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ม",
+      "translation": "말",
+      "pronunciation": "มอ ม้า",
+      "note": "저자음 · /m/",
+      "speechText": "มอ ม้า",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-ro-ruea",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ร",
+      "translation": "배",
+      "pronunciation": "รอ เรือ",
+      "note": "저자음 · /r/",
+      "speechText": "รอ เรือ",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-so-suea",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ส",
+      "translation": "호랑이",
+      "pronunciation": "สอ เสือ",
+      "note": "고자음 · /s/",
+      "speechText": "สอ เสือ",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "high"
+      }
+    },
+    {
+      "id": "th-alphabet-ho-hip",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ห",
+      "translation": "상자",
+      "pronunciation": "หอ หีบ",
+      "note": "고자음 · /h/",
+      "speechText": "หอ หีบ",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "high"
+      }
+    },
+    {
+      "id": "th-alphabet-o-ang",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "อ",
+      "translation": "대야",
+      "pronunciation": "ออ อ่าง",
+      "note": "중자음 · 무음 · 모음 자리",
+      "speechText": "ออ อ่าง",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "middle"
+      }
+    }
+  ]
+}
