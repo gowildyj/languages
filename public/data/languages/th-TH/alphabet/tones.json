@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "th-alphabet-tones",
+  "title": "성조 부호",
+  "intro": "같은 부호라도 자음 등급에 따라 성조가 달라집니다. 아래 예시는 중자음 ก 기준입니다.",
+  "items": [
+    {
+      "id": "th-alphabet-mai-ek",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "◌่",
+      "translation": "마이 엑",
+      "pronunciation": "ไม้เอก",
+      "note": "ก่า → 저성",
+      "speechText": "ไม้เอก"
+    },
+    {
+      "id": "th-alphabet-mai-tho",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "◌้",
+      "translation": "마이 토",
+      "pronunciation": "ไม้โท",
+      "note": "ก้า → 하강조",
+      "speechText": "ไม้โท"
+    },
+    {
+      "id": "th-alphabet-mai-tri",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "◌๊",
+      "translation": "마이 뜨리",
+      "pronunciation": "ไม้ตรี",
+      "note": "ก๊า → 고성",
+      "speechText": "ไม้ตรี"
+    },
+    {
+      "id": "th-alphabet-mai-chattawa",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "◌๋",
+      "translation": "마이 짯따와",
+      "pronunciation": "ไม้จัตวา",
+      "note": "ก๋า → 상승조",
+      "speechText": "ไม้จัตวา"
+    }
+  ]
+}

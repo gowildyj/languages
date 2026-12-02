@@ -6,27 +6,46 @@
     {
       "type": "sentences",
       "title": "문장",
-      "path": "data/languages/zh-CN/sentences/starter.json"
+      "description": "바로 쓰는 표현을 듣고 따라 하기",
+      "collections": [
+        "data/languages/zh-CN/sentences/greetings.json",
+        "data/languages/zh-CN/sentences/everyday.json"
+      ]
     },
     {
       "type": "vocabulary",
       "title": "단어",
-      "path": "data/languages/zh-CN/vocabulary/starter.json"
+      "description": "목록과 이미지 카드로 익히기",
+      "collections": [
+        "data/languages/zh-CN/vocabulary/basics.json"
+      ]
     },
     {
       "type": "alphabet",
       "title": "문자·발음",
-      "path": "data/languages/zh-CN/alphabet/starter.json"
+      "description": "글자와 소리를 하나씩 듣기",
+      "collections": [
+        "data/languages/zh-CN/alphabet/tones.json",
+        "data/languages/zh-CN/alphabet/initials.json"
+      ]
     },
     {
       "type": "dialogues",
       "title": "회화",
-      "path": "data/languages/zh-CN/dialogues/starter.json"
+      "description": "화자별 목소리로 짧은 대화 듣기",
+      "collections": [
+        "data/languages/zh-CN/dialogues/cafe.json",
+        "data/languages/zh-CN/dialogues/intro.json"
+      ]
     },
     {
       "type": "grammar",
       "title": "문법",
-      "path": "data/languages/zh-CN/grammar/starter.json"
+      "description": "핵심 규칙과 예문",
+      "collections": [
+        "data/languages/zh-CN/grammar/shi.json",
+        "data/languages/zh-CN/grammar/ma.json"
+      ]
     }
   ]
 }

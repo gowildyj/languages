@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "th-grammar-polite",
+  "title": "정중한 어미 ครับ · ค่ะ · คะ",
+  "intro": "태국어는 문장 끝 어미로 공손함을 나타냅니다. 화자의 성별에 따라 어미가 달라집니다.",
+  "points": [
+    "남성: ครับ (khráp)",
+    "여성 평서문: ค่ะ (khâ)",
+    "여성 의문문: คะ (khá)"
+  ],
+  "items": [
+    {
+      "id": "th-grammar-polite-male",
+      "locale": "th-TH",
+      "type": "grammar",
+      "level": "A1",
+      "text": "สวัสดีครับ",
+      "translation": "안녕하세요. (남성 화자)",
+      "pronunciation": "sa-wàt-dii khráp",
+      "note": "남성은 문장 끝에 ครับ을 붙입니다."
+    },
+    {
+      "id": "th-grammar-polite-female",
+      "locale": "th-TH",
+      "type": "grammar",
+      "level": "A1",
+      "text": "สวัสดีค่ะ",
+      "translation": "안녕하세요. (여성 화자)",
+      "pronunciation": "sa-wàt-dii khâ",
+      "note": "여성은 평서문 끝에 ค่ะ를 붙입니다."
+    },
+    {
+      "id": "th-grammar-polite-question",
+      "locale": "th-TH",
+      "type": "grammar",
+      "level": "A1",
+      "text": "สบายดีไหมคะ",
+      "translation": "잘 지내세요? (여성 화자)",
+      "pronunciation": "sa-baai dii mǎi khá",
+      "note": "여성의 의문문은 고성 คะ로 끝납니다."
+    }
+  ]
+}

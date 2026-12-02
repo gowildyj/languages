@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-sentences-everyday",
+  "title": "여행과 식당",
+  "items": [
+    {
+      "id": "fr-sentences-toilet",
+      "locale": "fr-FR",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Où sont les toilettes ?",
+      "translation": "화장실이 어디예요?",
+      "pronunciation": "/u sɔ̃ le twa.lɛt/"
+    },
+    {
+      "id": "fr-sentences-price",
+      "locale": "fr-FR",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Combien ça coûte ?",
+      "translation": "이거 얼마예요?",
+      "pronunciation": "/kɔ̃.bjɛ̃ sa kut/"
+    },
+    {
+      "id": "fr-sentences-coffee-please",
+      "locale": "fr-FR",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Un café, s’il vous plaît.",
+      "translation": "커피 한 잔 주세요.",
+      "pronunciation": "/œ̃ ka.fe sil vu plɛ/"
+    },
+    {
+      "id": "fr-sentences-bill",
+      "locale": "fr-FR",
+      "type": "sentences",
+      "level": "A1",
+      "text": "L’addition, s’il vous plaît.",
+      "translation": "계산서 부탁합니다.",
+      "pronunciation": "/la.di.sjɔ̃ sil vu plɛ/"
+    },
+    {
+      "id": "fr-sentences-not-understand",
+      "locale": "fr-FR",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Je ne comprends pas.",
+      "translation": "이해하지 못했어요.",
+      "pronunciation": "/ʒə nə kɔ̃.pʁɑ̃ pa/"
+    },
+    {
+      "id": "fr-sentences-slowly",
+      "locale": "fr-FR",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Vous pouvez parler plus lentement ?",
+      "translation": "좀 더 천천히 말씀해 주시겠어요?",
+      "pronunciation": "/vu pu.ve paʁ.le ply lɑ̃t.mɑ̃/"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-grammar-gender",
+  "title": "명사의 성",
+  "intro": "러시아어 명사는 남성·여성·중성으로 나뉘며, 소유 대명사와 형용사가 명사의 성에 맞춰 바뀝니다.",
+  "points": [
+    "남성: 자음 · -й",
+    "여성: -а · -я",
+    "중성: -о · -е"
+  ],
+  "items": [
+    {
+      "id": "ru-grammar-gender-m",
+      "locale": "ru-RU",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Это мой дом.",
+      "translation": "이것은 나의 집이에요.",
+      "pronunciation": "éta moy dom",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "дом",
+        "gender": "masculine"
+      },
+      "note": "자음으로 끝나면 대개 남성 · мой"
+    },
+    {
+      "id": "ru-grammar-gender-f",
+      "locale": "ru-RU",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Это моя книга.",
+      "translation": "이것은 나의 책이에요.",
+      "pronunciation": "éta mayá kníga",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "кни́га",
+        "gender": "feminine"
+      },
+      "note": "-а, -я로 끝나면 대개 여성 · моя"
+    },
+    {
+      "id": "ru-grammar-gender-n",
+      "locale": "ru-RU",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Это моё окно.",
+      "translation": "이것은 나의 창문이에요.",
+      "pronunciation": "éta mayó aknó",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "окно́",
+        "gender": "neuter"
+      },
+      "note": "-о, -е로 끝나면 대개 중성 · моё"
+    }
+  ]
+}

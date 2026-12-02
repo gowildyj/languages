@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-basics",
+  "title": "기초 단어",
+  "items": [
+    {
+      "id": "ru-vocabulary-water",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "вода",
+      "translation": "물",
+      "pronunciation": "vadá",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "вода́",
+        "gender": "feminine"
+      },
+      "image": {
+        "path": "media/images/water.webp",
+        "alt": "유리잔에 담긴 물"
+      }
+    },
+    {
+      "id": "ru-vocabulary-coffee",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "кофе",
+      "translation": "커피",
+      "pronunciation": "kófe",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "ко́фе",
+        "gender": "masculine"
+      },
+      "image": {
+        "path": "media/images/coffee.webp",
+        "alt": "커피 한 잔"
+      }
+    },
+    {
+      "id": "ru-vocabulary-orange",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "апельсин",
+      "translation": "오렌지",
+      "pronunciation": "apel’sín",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "апельси́н",
+        "gender": "masculine"
+      },
+      "image": {
+        "path": "media/images/orange.webp",
+        "alt": "오렌지"
+      }
+    },
+    {
+      "id": "ru-vocabulary-book",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "книга",
+      "translation": "책",
+      "pronunciation": "kníga",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "кни́га",
+        "gender": "feminine"
+      },
+      "image": {
+        "path": "media/images/book.webp",
+        "alt": "펼친 책"
+      }
+    },
+    {
+      "id": "ru-vocabulary-bread",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "хлеб",
+      "translation": "빵",
+      "pronunciation": "khlep",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "хлеб",
+        "gender": "masculine"
+      }
+    },
+    {
+      "id": "ru-vocabulary-cat",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "кошка",
+      "translation": "고양이",
+      "pronunciation": "kóshka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "ко́шка",
+        "gender": "feminine"
+      }
+    },
+    {
+      "id": "ru-vocabulary-dog",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "собака",
+      "translation": "개",
+      "pronunciation": "sabáka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "соба́ка",
+        "gender": "feminine"
+      }
+    },
+    {
+      "id": "ru-vocabulary-house",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "дом",
+      "translation": "집",
+      "pronunciation": "dom",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "дом",
+        "gender": "masculine"
+      }
+    },
+    {
+      "id": "ru-vocabulary-friend",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "друг",
+      "translation": "친구",
+      "pronunciation": "druk",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "друг",
+        "gender": "masculine"
+      }
+    },
+    {
+      "id": "ru-vocabulary-school",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "школа",
+      "translation": "학교",
+      "pronunciation": "shkóla",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "шко́ла",
+        "gender": "feminine"
+      }
+    },
+    {
+      "id": "ru-vocabulary-today",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "сегодня",
+      "translation": "오늘",
+      "pronunciation": "sivódnya",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "сего́дня"
+      }
+    },
+    {
+      "id": "ru-vocabulary-tomorrow",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "завтра",
+      "translation": "내일",
+      "pronunciation": "záftra",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "за́втра"
+      }
+    }
+  ]
+}

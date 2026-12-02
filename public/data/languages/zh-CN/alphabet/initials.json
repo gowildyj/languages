@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-alphabet-initials",
+  "title": "헷갈리는 성모",
+  "intro": "병음 철자가 영어와 다르게 읽히는 성모입니다. 대표 한자로 소리를 들어 보세요.",
+  "items": [
+    {
+      "id": "zh-alphabet-zh",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "zh",
+      "translation": "혀끝을 말아 올린 즈",
+      "pronunciation": "知 zhī",
+      "note": "知 zhī",
+      "speechText": "知",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhī"
+      }
+    },
+    {
+      "id": "zh-alphabet-ch",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ch",
+      "translation": "혀를 말아 올린 츠 · 숨을 세게",
+      "pronunciation": "吃 chī",
+      "note": "吃 chī",
+      "speechText": "吃",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chī"
+      }
+    },
+    {
+      "id": "zh-alphabet-sh",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "sh",
+      "translation": "혀를 말아 올린 스",
+      "pronunciation": "是 shì",
+      "note": "是 shì",
+      "speechText": "是",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shì"
+      }
+    },
+    {
+      "id": "zh-alphabet-r",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "r",
+      "translation": "혀를 말아 올린 르",
+      "pronunciation": "热 rè",
+      "note": "热 rè",
+      "speechText": "热",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rè"
+      }
+    },
+    {
+      "id": "zh-alphabet-z",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "z",
+      "translation": "혀끝을 앞니 뒤에 댄 쯔",
+      "pronunciation": "字 zì",
+      "note": "字 zì",
+      "speechText": "字",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zì"
+      }
+    },
+    {
+      "id": "zh-alphabet-c",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "c",
+      "translation": "혀끝을 앞니 뒤에 댄 츠 · 숨을 세게",
+      "pronunciation": "菜 cài",
+      "note": "菜 cài",
+      "speechText": "菜",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cài"
+      }
+    },
+    {
+      "id": "zh-alphabet-s",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "s",
+      "translation": "혀끝을 앞니 뒤에 댄 쓰",
+      "pronunciation": "四 sì",
+      "note": "四 sì",
+      "speechText": "四",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "sì"
+      }
+    },
+    {
+      "id": "zh-alphabet-j",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "j",
+      "translation": "혀를 평평하게 한 지",
+      "pronunciation": "鸡 jī",
+      "note": "鸡 jī",
+      "speechText": "鸡",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jī"
+      }
+    },
+    {
+      "id": "zh-alphabet-q",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "q",
+      "translation": "혀를 평평하게 한 치 · 숨을 세게",
+      "pronunciation": "七 qī",
+      "note": "七 qī",
+      "speechText": "七",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qī"
+      }
+    },
+    {
+      "id": "zh-alphabet-x",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "x",
+      "translation": "혀를 평평하게 한 시",
+      "pronunciation": "西 xī",
+      "note": "西 xī",
+      "speechText": "西",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xī"
+      }
+    },
+    {
+      "id": "zh-alphabet-yu",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ü",
+      "translation": "입술은 우, 혀는 이",
+      "pronunciation": "绿 lǜ",
+      "note": "绿 lǜ",
+      "speechText": "绿",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lǜ"
+      }
+    }
+  ]
+}

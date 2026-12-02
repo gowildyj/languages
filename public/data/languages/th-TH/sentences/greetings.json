@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "th-sentences-greetings",
+  "title": "인사",
+  "items": [
+    {
+      "id": "th-sentences-hello",
+      "locale": "th-TH",
+      "type": "sentences",
+      "level": "A1",
+      "text": "สวัสดีค่ะ",
+      "translation": "안녕하세요.",
+      "pronunciation": "sa-wàt-dii khâ"
+    },
+    {
+      "id": "th-sentences-thanks",
+      "locale": "th-TH",
+      "type": "sentences",
+      "level": "A1",
+      "text": "ขอบคุณค่ะ",
+      "translation": "감사합니다.",
+      "pronunciation": "khɔ̀ɔp-khun khâ"
+    },
+    {
+      "id": "th-sentences-no-problem",
+      "locale": "th-TH",
+      "type": "sentences",
+      "level": "A1",
+      "text": "ไม่เป็นไรค่ะ",
+      "translation": "괜찮아요.",
+      "pronunciation": "mâi pen rai khâ"
+    },
+    {
+      "id": "th-sentences-how-are-you",
+      "locale": "th-TH",
+      "type": "sentences",
+      "level": "A1",
+      "text": "สบายดีไหมคะ",
+      "translation": "잘 지내세요?",
+      "pronunciation": "sa-baai dii mǎi khá"
+    },
+    {
+      "id": "th-sentences-nice-to-meet",
+      "locale": "th-TH",
+      "type": "sentences",
+      "level": "A1",
+      "text": "ยินดีที่ได้รู้จักค่ะ",
+      "translation": "만나서 반가워요.",
+      "pronunciation": "yin-dii thîi dâi rúu-jàk khâ"
+    },
+    {
+      "id": "th-sentences-sorry",
+      "locale": "th-TH",
+      "type": "sentences",
+      "level": "A1",
+      "text": "ขอโทษค่ะ",
+      "translation": "죄송합니다. / 실례합니다.",
+      "pronunciation": "khɔ̌ɔ-thôot khâ"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-grammar-ma",
+  "title": "吗 의문문",
+  "intro": "평서문 끝에 경성 吗(ma)를 붙이면 \"예/아니요\" 의문문이 됩니다. 어순은 그대로입니다.",
+  "items": [
+    {
+      "id": "zh-grammar-ma-student",
+      "locale": "zh-CN",
+      "type": "grammar",
+      "level": "A1",
+      "text": "你是学生吗？",
+      "translation": "당신은 학생이에요?",
+      "pronunciation": "nǐ shì xuésheng ma",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ shì xuésheng ma"
+      },
+      "note": "평서문 끝에 吗"
+    },
+    {
+      "id": "zh-grammar-ma-coffee",
+      "locale": "zh-CN",
+      "type": "grammar",
+      "level": "A1",
+      "text": "你喝咖啡吗？",
+      "translation": "커피 마셔요?",
+      "pronunciation": "nǐ hē kāfēi ma",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ hē kāfēi ma"
+      },
+      "note": "대답: 喝 / 不喝"
+    },
+    {
+      "id": "zh-grammar-ma-busy",
+      "locale": "zh-CN",
+      "type": "grammar",
+      "level": "A1",
+      "text": "你忙吗？",
+      "translation": "바빠요?",
+      "pronunciation": "nǐ máng ma",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ máng ma"
+      },
+      "note": "형용사 문장에도 吗"
+    }
+  ]
+}

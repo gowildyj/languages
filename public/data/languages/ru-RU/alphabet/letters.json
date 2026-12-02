@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-alphabet-letters",
+  "title": "키릴 문자 33자",
+  "intro": "러시아어 알파벳은 33자입니다. 글자를 누르면 글자 이름을 들을 수 있습니다.",
+  "items": [
+    {
+      "id": "ru-alphabet-a",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "А а",
+      "translation": "/a/ 아",
+      "pronunciation": "а",
+      "speechText": "а"
+    },
+    {
+      "id": "ru-alphabet-be",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Б б",
+      "translation": "/b/ ㅂ",
+      "pronunciation": "бэ",
+      "speechText": "бэ"
+    },
+    {
+      "id": "ru-alphabet-ve",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "В в",
+      "translation": "/v/ 영어 v",
+      "pronunciation": "вэ",
+      "speechText": "вэ"
+    },
+    {
+      "id": "ru-alphabet-ge",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Г г",
+      "translation": "/g/ ㄱ",
+      "pronunciation": "гэ",
+      "speechText": "гэ"
+    },
+    {
+      "id": "ru-alphabet-de",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Д д",
+      "translation": "/d/ ㄷ",
+      "pronunciation": "дэ",
+      "speechText": "дэ"
+    },
+    {
+      "id": "ru-alphabet-ye",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Е е",
+      "translation": "/je/ 예",
+      "pronunciation": "е",
+      "speechText": "е"
+    },
+    {
+      "id": "ru-alphabet-yo",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Ё ё",
+      "translation": "/jo/ 요 · 항상 강세",
+      "pronunciation": "ё",
+      "speechText": "ё"
+    },
+    {
+      "id": "ru-alphabet-zhe",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Ж ж",
+      "translation": "/ʐ/ 쥬에 가까운 소리",
+      "pronunciation": "жэ",
+      "speechText": "жэ"
+    },
+    {
+      "id": "ru-alphabet-ze",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "З з",
+      "translation": "/z/ 영어 z",
+      "pronunciation": "зэ",
+      "speechText": "зэ"
+    },
+    {
+      "id": "ru-alphabet-i",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "И и",
+      "translation": "/i/ 이",
+      "pronunciation": "и",
+      "speechText": "и"
+    },
+    {
+      "id": "ru-alphabet-i-kratkoye",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Й й",
+      "translation": "/j/ 짧은 이",
+      "pronunciation": "и краткое",
+      "speechText": "и краткое"
+    },
+    {
+      "id": "ru-alphabet-ka",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "К к",
+      "translation": "/k/ ㄲ·ㅋ",
+      "pronunciation": "ка",
+      "speechText": "ка"
+    },
+    {
+      "id": "ru-alphabet-el",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Л л",
+      "translation": "/l/ ㄹ",
+      "pronunciation": "эль",
+      "speechText": "эль"
+    },
+    {
+      "id": "ru-alphabet-em",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "М м",
+      "translation": "/m/ ㅁ",
+      "pronunciation": "эм",
+      "speechText": "эм"
+    },
+    {
+      "id": "ru-alphabet-en",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Н н",
+      "translation": "/n/ ㄴ",
+      "pronunciation": "эн",
+      "speechText": "эн"
+    },
+    {
+      "id": "ru-alphabet-o",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "О о",
+      "translation": "/o/ 오 · 강세 없으면 아",
+      "pronunciation": "о",
+      "speechText": "о"
+    },
+    {
+      "id": "ru-alphabet-pe",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "П п",
+      "translation": "/p/ ㅃ·ㅍ",
+      "pronunciation": "пэ",
+      "speechText": "пэ"
+    },
+    {
+      "id": "ru-alphabet-er",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Р р",
+      "translation": "/r/ 혀를 굴리는 r",
+      "pronunciation": "эр",
+      "speechText": "эр"
+    },
+    {
+      "id": "ru-alphabet-es",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "С с",
+      "translation": "/s/ ㅅ",
+      "pronunciation": "эс",
+      "speechText": "эс"
+    },
+    {
+      "id": "ru-alphabet-te",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Т т",
+      "translation": "/t/ ㄸ·ㅌ",
+      "pronunciation": "тэ",
+      "speechText": "тэ"
+    },
+    {
+      "id": "ru-alphabet-u",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "У у",
+      "translation": "/u/ 우",
+      "pronunciation": "у",
+      "speechText": "у"
+    },
+    {
+      "id": "ru-alphabet-ef",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Ф ф",
+      "translation": "/f/ 영어 f",
+      "pronunciation": "эф",
+      "speechText": "эф"
+    },
+    {
+      "id": "ru-alphabet-kha",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Х х",
+      "translation": "/x/ 흐",
+      "pronunciation": "ха",
+      "speechText": "ха"
+    },
+    {
+      "id": "ru-alphabet-tse",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Ц ц",
+      "translation": "/ts/ ㅉ",
+      "pronunciation": "цэ",
+      "speechText": "цэ"
+    },
+    {
+      "id": "ru-alphabet-che",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Ч ч",
+      "translation": "/tɕ/ 취",
+      "pronunciation": "че",
+      "speechText": "че"
+    },
+    {
+      "id": "ru-alphabet-sha",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Ш ш",
+      "translation": "/ʂ/ 쉬",
+      "pronunciation": "ша",
+      "speechText": "ша"
+    },
+    {
+      "id": "ru-alphabet-shcha",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Щ щ",
+      "translation": "/ɕː/ 길게 시",
+      "pronunciation": "ща",
+      "speechText": "ща"
+    },
+    {
+      "id": "ru-alphabet-tvyordiy",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Ъ ъ",
+      "translation": "경음 부호 · 소리 없음",
+      "pronunciation": "твёрдый знак",
+      "speechText": "твёрдый знак"
+    },
+    {
+      "id": "ru-alphabet-y",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Ы ы",
+      "translation": "/ɨ/ 으와 이 사이",
+      "pronunciation": "ы",
+      "speechText": "ы"
+    },
+    {
+      "id": "ru-alphabet-myagkiy",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Ь ь",
+      "translation": "연음 부호 · 앞 자음을 부드럽게",
+      "pronunciation": "мягкий знак",
+      "speechText": "мягкий знак"
+    },
+    {
+      "id": "ru-alphabet-e",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Э э",
+      "translation": "/e/ 에",
+      "pronunciation": "э",
+      "speechText": "э"
+    },
+    {
+      "id": "ru-alphabet-yu",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Ю ю",
+      "translation": "/ju/ 유",
+      "pronunciation": "ю",
+      "speechText": "ю"
+    },
+    {
+      "id": "ru-alphabet-ya",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Я я",
+      "translation": "/ja/ 야",
+      "pronunciation": "я",
+      "speechText": "я"
+    }
+  ]
+}

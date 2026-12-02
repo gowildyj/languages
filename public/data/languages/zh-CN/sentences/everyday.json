@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-sentences-everyday",
+  "title": "여행과 식당",
+  "items": [
+    {
+      "id": "zh-sentences-toilet",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "洗手间在哪儿？",
+      "translation": "화장실이 어디예요?",
+      "pronunciation": "xǐshǒujiān zài nǎr",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xǐshǒujiān zài nǎr"
+      }
+    },
+    {
+      "id": "zh-sentences-price",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "这个多少钱？",
+      "translation": "이건 얼마예요?",
+      "pronunciation": "zhège duōshao qián",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhège duōshao qián"
+      }
+    },
+    {
+      "id": "zh-sentences-water",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "请给我一杯水。",
+      "translation": "물 한 잔 주세요.",
+      "pronunciation": "qǐng gěi wǒ yì bēi shuǐ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qǐng gěi wǒ yì bēi shuǐ"
+      }
+    },
+    {
+      "id": "zh-sentences-not-understand",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "我听不懂。",
+      "translation": "못 알아들었어요.",
+      "pronunciation": "wǒ tīng bu dǒng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ tīng bu dǒng"
+      }
+    },
+    {
+      "id": "zh-sentences-slowly",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "请说慢一点。",
+      "translation": "조금 천천히 말해 주세요.",
+      "pronunciation": "qǐng shuō màn yìdiǎn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qǐng shuō màn yìdiǎn"
+      }
+    },
+    {
+      "id": "zh-sentences-delicious",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "太好吃了！",
+      "translation": "정말 맛있어요!",
+      "pronunciation": "tài hǎochī le",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tài hǎochī le"
+      }
+    }
+  ]
+}

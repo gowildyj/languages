@@ -93,3 +93,42 @@ test('rapid switches and retry affect only the latest playback', () => {
   operations[3].end()
   assert.equal(engine.snapshot().phase, 'idle')
 })
+
+test('individual playback stops after its repeats and never advances', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] })
+  const { engine, calls, operations } = fixture()
+  engine.playItem(a, { ...settings, repeats: 3 })
+  for (let index = 0; index < 3; index += 1) {
+    operations[index].end()
+    t.mock.timers.tick(1000)
+  }
+  assert.equal(engine.snapshot().phase, 'idle')
+  assert.deepEqual(calls.filter((call) => call.startsWith('play')), ['play:a:1', 'play:a:1', 'play:a:1'])
+})
+
+test('queue tracks its id, skips both ways and stops at the end without loop', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] })
+  const { engine, operations } = fixture()
+  engine.playQueue([a, b], settings, 'th/sentences', 1)
+  assert.equal(engine.snapshot().queueId, 'th/sentences')
+  assert.equal(engine.snapshot().track?.id, 'b')
+  engine.skip(1)
+  assert.equal(engine.snapshot().track?.id, 'b', 'no wrap without loop')
+  engine.skip(-1)
+  assert.equal(engine.snapshot().track?.id, 'a')
+  operations.at(-1)!.end()
+  t.mock.timers.tick(1000)
+  operations.at(-1)!.end()
+  assert.equal(engine.snapshot().phase, 'idle')
+  assert.equal(engine.snapshot().queueId, undefined)
+})
+
+test('settings changed mid-session apply to the next repetition', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] })
+  const { engine, calls, operations } = fixture()
+  engine.playQueue([a, b], settings)
+  engine.updateSettings({ ...settings, rate: 1.5, repeats: 2 })
+  operations[0].end()
+  t.mock.timers.tick(1000)
+  assert.deepEqual(calls.filter((call) => call.startsWith('play')), ['play:a:1', 'play:a:1.5'])
+})

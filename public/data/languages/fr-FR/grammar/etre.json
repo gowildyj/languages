@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-grammar-etre",
+  "title": "동사 être (~이다)",
+  "intro": "être는 가장 기본적인 불규칙 동사입니다. 주어에 따라 형태가 모두 다릅니다.",
+  "points": [
+    "je suis · tu es · il/elle est",
+    "nous sommes · vous êtes · ils/elles sont"
+  ],
+  "items": [
+    {
+      "id": "fr-grammar-etre-je",
+      "locale": "fr-FR",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Je suis coréen.",
+      "translation": "저는 한국인이에요. (남성)",
+      "pronunciation": "/ʒə sɥi kɔ.ʁe.ɛ̃/",
+      "note": "여성은 coréenne"
+    },
+    {
+      "id": "fr-grammar-etre-tu",
+      "locale": "fr-FR",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Tu es fatigué ?",
+      "translation": "너 피곤하니?",
+      "pronunciation": "/ty ɛ fa.ti.ɡe/",
+      "note": "tu es · 억양만 올려도 의문문"
+    },
+    {
+      "id": "fr-grammar-etre-nous",
+      "locale": "fr-FR",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Nous sommes amis.",
+      "translation": "우리는 친구예요.",
+      "pronunciation": "/nu sɔm.z‿a.mi/",
+      "note": "nous sommes · 연음 z"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "th-alphabet-vowels",
+  "title": "모음",
+  "intro": "모음은 자음의 앞, 뒤, 위, 아래에 붙습니다. ◌ 자리에 자음이 들어갑니다.",
+  "items": [
+    {
+      "id": "th-alphabet-sara-a",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "◌ะ",
+      "translation": "짧은 아",
+      "pronunciation": "สระอะ",
+      "note": "/a/ 짧게",
+      "speechText": "สระอะ"
+    },
+    {
+      "id": "th-alphabet-sara-aa",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "◌า",
+      "translation": "긴 아",
+      "pronunciation": "สระอา",
+      "note": "/aː/ 길게",
+      "speechText": "สระอา"
+    },
+    {
+      "id": "th-alphabet-sara-i",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "◌ิ",
+      "translation": "짧은 이",
+      "pronunciation": "สระอิ",
+      "note": "/i/ 짧게",
+      "speechText": "สระอิ"
+    },
+    {
+      "id": "th-alphabet-sara-ii",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "◌ี",
+      "translation": "긴 이",
+      "pronunciation": "สระอี",
+      "note": "/iː/ 길게",
+      "speechText": "สระอี"
+    },
+    {
+      "id": "th-alphabet-sara-u",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "◌ุ",
+      "translation": "짧은 우",
+      "pronunciation": "สระอุ",
+      "note": "/u/ 짧게",
+      "speechText": "สระอุ"
+    },
+    {
+      "id": "th-alphabet-sara-uu",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "◌ู",
+      "translation": "긴 우",
+      "pronunciation": "สระอู",
+      "note": "/uː/ 길게",
+      "speechText": "สระอู"
+    },
+    {
+      "id": "th-alphabet-sara-e",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "เ◌",
+      "translation": "에 · 자음 앞에 씀",
+      "pronunciation": "สระเอ",
+      "note": "/eː/",
+      "speechText": "สระเอ"
+    },
+    {
+      "id": "th-alphabet-sara-ae",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "แ◌",
+      "translation": "애 · 자음 앞에 씀",
+      "pronunciation": "สระแอ",
+      "note": "/ɛː/",
+      "speechText": "สระแอ"
+    },
+    {
+      "id": "th-alphabet-sara-o",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "โ◌",
+      "translation": "오 · 자음 앞에 씀",
+      "pronunciation": "สระโอ",
+      "note": "/oː/",
+      "speechText": "สระโอ"
+    }
+  ]
+}

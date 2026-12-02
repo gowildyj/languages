@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "th-grammar-negation",
+  "title": "부정 ไม่",
+  "intro": "동사나 형용사 바로 앞에 ไม่ (mâi)를 놓으면 부정문이 됩니다. 어순은 바뀌지 않습니다.",
+  "items": [
+    {
+      "id": "th-grammar-neg-spicy",
+      "locale": "th-TH",
+      "type": "grammar",
+      "level": "A1",
+      "text": "ไม่เผ็ด",
+      "translation": "맵지 않아요.",
+      "pronunciation": "mâi phèt",
+      "note": "형용사 앞에 ไม่"
+    },
+    {
+      "id": "th-grammar-neg-understand",
+      "locale": "th-TH",
+      "type": "grammar",
+      "level": "A1",
+      "text": "ฉันไม่เข้าใจค่ะ",
+      "translation": "저는 이해하지 못했어요.",
+      "pronunciation": "chǎn mâi khâo-jai khâ",
+      "note": "동사 앞에 ไม่"
+    },
+    {
+      "id": "th-grammar-neg-problem",
+      "locale": "th-TH",
+      "type": "grammar",
+      "level": "A1",
+      "text": "ไม่เป็นไร",
+      "translation": "괜찮아요.",
+      "pronunciation": "mâi pen rai",
+      "note": "직역: 아무것도 되지 않는다 → 괜찮다"
+    }
+  ]
+}

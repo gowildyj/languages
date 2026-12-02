@@ -27,7 +27,7 @@ const start: StartTrack = (track, rate, ready, ended, error) => {
   const candidates = exact.length ? exact : matching
   const primary = candidates.find((voice) => voice.default) ?? candidates[0]
   const secondary = candidates.find((voice) => voice !== primary)
-  const voice = track.speaker === '손님' ? secondary ?? primary : primary
+  const voice = track.voice === 1 ? secondary ?? primary : primary
   // Some browsers populate getVoices() asynchronously and can select by lang themselves.
   if (voice) speech.voice = voice
   speech.rate = rate
@@ -54,3 +54,25 @@ const start: StartTrack = (track, rate, ready, ended, error) => {
 }
 
 export const audio = new AudioEngine(start)
+
+/** Progressive Media Session support: metadata and lock-screen actions where the browser offers them. */
+if (typeof navigator !== 'undefined' && 'mediaSession' in navigator) {
+  const session = navigator.mediaSession
+  const handlers: [MediaSessionAction, () => void][] = [
+    ['play', audio.resume], ['pause', audio.pause], ['stop', audio.stop],
+    ['previoustrack', () => audio.skip(-1)], ['nexttrack', () => audio.skip(1)],
+  ]
+  for (const [action, handler] of handlers) {
+    try { session.setActionHandler(action, handler) } catch { /* Unsupported action. */ }
+  }
+  let last: string | undefined
+  audio.subscribe(() => {
+    const { track, phase, mode } = audio.snapshot()
+    session.playbackState = phase === 'paused' ? 'paused' : phase === 'idle' ? 'none' : 'playing'
+    const key = mode === 'queue' && track ? track.id : undefined
+    if (key === last) return
+    last = key
+    try { session.metadata = key && track && typeof MediaMetadata !== 'undefined' ? new MediaMetadata({ title: track.text, artist: track.translation ?? 'Languages' }) : null }
+    catch { /* Metadata unsupported. */ }
+  })
+}
