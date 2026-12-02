@@ -7,14 +7,23 @@ export type Progress = {
   ready: boolean
   favorites: string[]
   marks: Record<string, Mark>
+  /** IDs of items played at least once. */
+  heard: string[]
+  /** Number of utterances played per local day (YYYY-MM-DD). */
+  days: Record<string, number>
   recent?: Recent
   listening?: Recent
 }
+export type LearningRecords = Omit<Progress, 'ready'>
 
-let state: Progress = { ready: false, favorites: [], marks: {} }
+const empty: Progress = { ready: false, favorites: [], marks: {}, heard: [], days: {} }
+let state: Progress = empty
 const listeners = new Set<() => void>()
 const emit = () => { for (const listener of listeners) listener() }
 const set = (change: Partial<Progress>) => { state = { ...state, ...change }; emit() }
+
+export const dayKey = (date = new Date()) =>
+  `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`
 
 const validRecent = (value: unknown): Recent | undefined => {
   const recent = value as Partial<Recent & { lesson: string }> | undefined
@@ -22,24 +31,42 @@ const validRecent = (value: unknown): Recent | undefined => {
   const module = recent.module ?? recent.lesson
   return module ? { locale: recent.locale, module: module as ModuleType, at: recent.at ?? 0 } : undefined
 }
+const isRecord = (value: unknown): value is Record<string, unknown> => !!value && typeof value === 'object' && !Array.isArray(value)
+
+/** Normalises stored or imported records, dropping anything malformed. */
+export function sanitize(input: Partial<Record<keyof LearningRecords, unknown>>): LearningRecords {
+  const strings = (value: unknown) => Array.isArray(value) ? value.filter((entry): entry is string => typeof entry === 'string') : []
+  const marks = isRecord(input.marks) ? Object.fromEntries(Object.entries(input.marks).filter(([, value]) => value === 'new' || value === 'review' || value === 'known')) as Record<string, Mark> : {}
+  const days = isRecord(input.days) ? Object.fromEntries(Object.entries(input.days).filter(([key, value]) => /^\d{4}-\d{2}-\d{2}$/.test(key) && typeof value === 'number' && value >= 0)) as Record<string, number> : {}
+  return { favorites: strings(input.favorites), heard: strings(input.heard), marks, days, recent: validRecent(input.recent), listening: validRecent(input.listening) }
+}
+
+const KEYS = ['favorites', 'marks', 'heard', 'days', 'recent', 'listening'] as const
 
 let hydrating: Promise<void> | undefined
 function hydrate() {
-  hydrating ??= Promise.all([
-    readRecord<unknown>('recent', undefined),
-    readRecord<unknown>('listening', undefined),
-    readRecord<string[]>('favorites', []),
-    readRecord<Record<string, Mark>>('marks', {}),
-  ]).then(([recent, listening, favorites, marks]) => {
+  hydrating ??= Promise.all(KEYS.map((key) => readRecord<unknown>(key, undefined))).then((values) => {
+    const stored = sanitize(Object.fromEntries(KEYS.map((key, index) => [key, values[index]])))
+    // Merge with anything recorded before hydration finished.
     set({
-      ready: true,
-      recent: state.recent ?? validRecent(recent),
-      listening: state.listening ?? validRecent(listening),
-      favorites: Array.isArray(favorites) ? favorites : [],
-      marks: marks && typeof marks === 'object' ? marks : {},
+      ...stored, ready: true,
+      heard: [...new Set([...stored.heard, ...state.heard])],
+      days: Object.fromEntries([...new Set([...Object.keys(stored.days), ...Object.keys(state.days)])].map((key) => [key, (stored.days[key] ?? 0) + (state.days[key] ?? 0)])),
+      recent: state.recent ?? stored.recent,
+      listening: state.listening ?? stored.listening,
     })
   })
   return hydrating
+}
+
+let flush: ReturnType<typeof setTimeout> | undefined
+function persistActivity() {
+  clearTimeout(flush)
+  flush = setTimeout(() => {
+    if (!state.ready) return persistActivity()
+    void writeRecord('heard', state.heard)
+    void writeRecord('days', state.days)
+  }, 800)
 }
 
 export const progress = {
@@ -68,9 +95,38 @@ export const progress = {
     void writeRecord('recent', recent)
   },
   listened(locale: Locale, module: ModuleType) {
-    if (state.listening?.locale === locale && state.listening.module === module) return
     const listening = { locale, module, at: Date.now() }
     set({ listening })
     void writeRecord('listening', listening)
   },
+  /** Counts one played utterance toward today's goal and marks the item as heard. */
+  recordPlay(id: string) {
+    const today = dayKey()
+    set({
+      days: { ...state.days, [today]: (state.days[today] ?? 0) + 1 },
+      heard: state.heard.includes(id) ? state.heard : [...state.heard, id],
+    })
+    persistActivity()
+  },
+  async replace(records: LearningRecords) {
+    await hydrate()
+    for (const key of KEYS) await writeRecord(key, records[key])
+    set({ ...records, ready: true })
+  },
+  records: (): LearningRecords => {
+    const { favorites, marks, heard, days, recent, listening } = state
+    return { favorites, marks, heard, days, recent, listening }
+  },
+}
+
+/** Consecutive days with at least one play, ending today (or yesterday if today has none yet). */
+export function streak(days: Record<string, number>, now = new Date()) {
+  const date = new Date(now)
+  if (!days[dayKey(date)]) date.setDate(date.getDate() - 1)
+  let count = 0
+  while (days[dayKey(date)]) {
+    count += 1
+    date.setDate(date.getDate() - 1)
+  }
+  return count
 }

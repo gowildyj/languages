@@ -18,27 +18,27 @@ export function useTrackState(id: string) {
 }
 
 /**
- * The shared speaker control. State is expressed only through the icon and its colour —
- * no text, counters or progress — as required for list rows.
+ * The shared speaker control. Playback state is shown only through the icon and its colour —
+ * never text, counters or progress — as required for list rows.
  */
-export function AudioButton({ track, size = 'md', className }: { track: Track; size?: 'md' | 'lg'; className?: string }) {
+export function AudioButton({ track, size = 'md', className }: { track: Track; size?: 'sm' | 'md' | 'lg' | 'xl'; className?: string }) {
   const state = useTrackState(track.id)
   const Icon = state === 'active' ? Pause : state === 'paused' ? Play : state === 'error' ? CircleAlert : Volume2
   const label = state === 'active' ? '일시정지' : state === 'paused' ? '이어 듣기' : state === 'error' ? '다시 듣기' : '듣기'
+  const dims = { sm: 'size-10', md: 'size-11', lg: 'size-14', xl: 'size-20' }[size]
+  const icon = { sm: 18, md: 20, lg: 26, xl: 34 }[size]
   return <button type="button" onClick={() => playTrack(track)} aria-label={`${track.text} ${label}`}
-    className={cx('grid shrink-0 place-items-center rounded-full transition-colors',
-      size === 'lg' ? 'size-14' : 'size-11',
-      state === 'active' ? 'bg-accent text-white' :
-        state === 'paused' ? 'bg-accent-soft text-accent' :
-          state === 'error' ? 'text-danger hover:bg-surface-2' : 'text-ink-3 hover:bg-accent-soft hover:text-accent',
+    className={cx('grid shrink-0 place-items-center rounded-full transition-colors', dims,
+      state === 'active' ? 'bg-primary text-white' :
+        state === 'error' ? 'bg-danger-soft text-danger' : 'bg-primary-soft text-primary hover:bg-primary hover:text-white',
       className)}>
-    <Icon size={size === 'lg' ? 24 : 20} strokeWidth={2} fill={state === 'active' || state === 'paused' ? 'currentColor' : 'none'} />
+    <Icon size={icon} strokeWidth={2.2} fill={state === 'active' || state === 'paused' ? 'currentColor' : 'none'} />
   </button>
 }
 
 /**
  * Original text that plays on tap. A div with button semantics keeps the text selectable;
- * a tap that ends a text selection does not trigger playback.
+ * a tap that finishes a text selection does not trigger playback.
  */
 export function PlayableText({ track, lang, className, children }: { track: Track; lang: string; className?: string; children: React.ReactNode }) {
   const state = useTrackState(track.id)
@@ -48,7 +48,7 @@ export function PlayableText({ track, lang, className, children }: { track: Trac
   }
   return <div role="button" tabIndex={0} lang={lang} onClick={play} aria-label={`${track.text} 듣기`}
     onKeyDown={(event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); playTrack(track) } }}
-    className={cx('study-text cursor-pointer select-text rounded-md transition-colors', state === 'active' || state === 'paused' ? 'text-accent-ink' : '', className)}>
+    className={cx('study-text cursor-pointer select-text rounded-md transition-colors', (state === 'active' || state === 'paused') && 'text-primary', className)}>
     {children}
   </div>
 }

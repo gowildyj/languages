@@ -1,97 +1,159 @@
 @import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
 @import "tailwindcss";
 
-/* ---------- Design tokens ---------- */
+/*
+ * Design language: flat, bright and tactile.
+ * No blurred shadows — depth comes from 2px borders and a solid "edge" under pressable
+ * elements that collapses when pressed.
+ */
 :root {
-  --bg: #f6f4ef;
+  --bg: #ffffff;
+  --bg-2: #f4f5f8;
   --surface: #ffffff;
-  --surface-2: #efece5;
-  --ink: #1a1916;
-  --ink-2: #57534b;
-  --ink-3: #7d786e;
-  --line: #e5e1d8;
-  --danger: #b42318;
-  --accent: #3150c4;
-  --shadow: 0 1px 2px rgb(26 25 22 / 0.04), 0 8px 24px -12px rgb(26 25 22 / 0.12);
+  --line: #e7e9ee;
+  --edge: #d9dce3;
+  --ink: #15171c;
+  --ink-2: #565c6b;
+  --ink-3: #8b91a0;
+
+  --primary: #5b4bff;
+  --primary-edge: #4334d6;
+  --success: #1fae6a;
+  --success-edge: #178a53;
+  --success-soft: #e6f7ee;
+  --danger: #ea3f55;
+  --danger-edge: #c22d42;
+  --danger-soft: #fdecef;
+  --streak: #ff8a00;
+
+  --accent: var(--primary);
   color-scheme: light;
 }
-[data-lang="th-TH"] { --accent: #b0620d; }
-[data-lang="ru-RU"] { --accent: #6747c7; }
-[data-lang="fr-FR"] { --accent: #2a5db0; }
-[data-lang="zh-CN"] { --accent: #c03a24; }
+
+/* Language identity colours (badges, highlights). */
+[data-lang="th-TH"] { --accent: #e0730b; }
+[data-lang="ru-RU"] { --accent: #7a55f0; }
+[data-lang="fr-FR"] { --accent: #2f6bff; }
+[data-lang="zh-CN"] { --accent: #e5402b; }
+
+/* Module colours (tiles, play-all buttons). Each keeps ≥3:1 against white for large bold text. */
+[data-module="sentences"] { --mod: #f0533a; --mod-edge: #c63e28; }
+[data-module="vocabulary"] { --mod: #e07a00; --mod-edge: #b35f00; }
+[data-module="alphabet"] { --mod: #7a55f0; --mod-edge: #5d3dcc; }
+[data-module="dialogues"] { --mod: #0f9488; --mod-edge: #0b7068; }
+[data-module="grammar"] { --mod: #2f6bff; --mod-edge: #1f4fd1; }
+[data-module="listening"] { --mod: #e5487f; --mod-edge: #bf3464; }
+[data-module="practice"] { --mod: #1fae6a; --mod-edge: #178a53; }
+[data-module] { --mod-soft: color-mix(in oklab, var(--mod) 12%, var(--surface)); }
+:root, [data-lang] { --accent-soft: color-mix(in oklab, var(--accent) 12%, var(--surface)); }
+:root { --primary-soft: color-mix(in oklab, var(--primary) 11%, var(--surface)); }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #121211;
-    --surface: #1c1b19;
-    --surface-2: #262522;
-    --ink: #f3f0e9;
-    --ink-2: #bcb6aa;
-    --ink-3: #8f897e;
-    --line: #2f2e2a;
-    --danger: #f97066;
-    --accent: #8ea2ff;
-    --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px -12px rgb(0 0 0 / 0.5);
+    --bg: #0e1015;
+    --bg-2: #161922;
+    --surface: #161922;
+    --line: #262a35;
+    --edge: #2f3441;
+    --ink: #f2f4f8;
+    --ink-2: #aab0bf;
+    --ink-3: #7c8293;
+    --primary: #7d70ff;
+    --primary-edge: #5546e0;
+    --success-soft: #0f2a1e;
+    --danger-soft: #2f141a;
     color-scheme: dark;
   }
-  [data-lang="th-TH"] { --accent: #f0a54a; }
-  [data-lang="ru-RU"] { --accent: #ad98ff; }
-  [data-lang="fr-FR"] { --accent: #7fa8f0; }
-  [data-lang="zh-CN"] { --accent: #ff8a73; }
-}
-
-/* Derived accents must be recomputed wherever --accent changes. */
-:root, [data-lang] {
-  --accent-soft: color-mix(in oklab, var(--accent) 11%, var(--surface));
-  --accent-ink: color-mix(in oklab, var(--accent) 80%, black);
-}
-@media (prefers-color-scheme: dark) {
-  :root, [data-lang] {
-    --accent-soft: color-mix(in oklab, var(--accent) 16%, var(--surface));
-    --accent-ink: color-mix(in oklab, var(--accent) 80%, white);
-  }
+  :root { --primary-soft: color-mix(in oklab, var(--primary) 18%, var(--surface)); }
+  :root, [data-lang] { --accent-soft: color-mix(in oklab, var(--accent) 20%, var(--surface)); }
+  [data-module] { --mod-soft: color-mix(in oklab, var(--mod) 20%, var(--surface)); }
 }
 
 @theme inline {
   --color-bg: var(--bg);
+  --color-bg-2: var(--bg-2);
   --color-surface: var(--surface);
-  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-edge: var(--edge);
   --color-ink: var(--ink);
   --color-ink-2: var(--ink-2);
   --color-ink-3: var(--ink-3);
-  --color-line: var(--line);
+  --color-primary: var(--primary);
+  --color-primary-soft: var(--primary-soft);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
   --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-streak: var(--streak);
   --color-accent: var(--accent);
   --color-accent-soft: var(--accent-soft);
-  --color-accent-ink: var(--accent-ink);
-  --shadow-soft: var(--shadow);
+  --color-mod: var(--mod);
+  --color-mod-soft: var(--mod-soft);
   --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
 }
 
-/* ---------- Base ---------- */
+@layer base {
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
   font-family: var(--font-sans);
-  font-feature-settings: "ss06";
-  letter-spacing: -0.006em;
+  letter-spacing: -0.01em;
   -webkit-font-smoothing: antialiased;
   -webkit-tap-highlight-color: transparent;
 }
-::selection { background: color-mix(in oklab, var(--accent) 24%, transparent); }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 10px; }
-button { cursor: pointer; }
+::selection { background: color-mix(in oklab, var(--primary) 25%, transparent); }
+:focus-visible { outline: 3px solid color-mix(in oklab, var(--primary) 55%, transparent); outline-offset: 2px; }
+button { cursor: pointer; font: inherit; }
 button:disabled { cursor: default; }
 
-/* Learning-language typography: each script gets a face and rhythm that reads well. */
-.study-text { font-feature-settings: normal; letter-spacing: 0; }
-.study-text:lang(th) { font-family: "Noto Sans Thai", "Thonburi", "Leelawadee UI", "Sukhumvit Set", var(--font-sans); line-height: 1.6; }
+}
+
+@layer components {
+  /* Flat card */
+  .card { background: var(--surface); border: 2px solid var(--line); border-radius: 20px; }
+
+  /* Pressable: border with a solid bottom edge that collapses on press. */
+  .press {
+    background: var(--surface);
+    border: 2px solid var(--line);
+    border-bottom-width: 4px;
+    border-radius: 20px;
+    transition: transform 80ms ease, border-color 120ms ease, background-color 120ms ease;
+  }
+  .press:hover { background: var(--bg-2); }
+  .press:active { transform: translateY(2px); border-bottom-width: 2px; margin-bottom: 2px; }
+
+  /* Solid buttons */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+    min-height: 48px; padding: 0 1.25rem; border-radius: 16px;
+    font-weight: 800; font-size: 15px; letter-spacing: 0.01em;
+    transition: transform 80ms ease, box-shadow 80ms ease, filter 120ms ease;
+  }
+  .btn:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 0 0 0 transparent !important; }
+  .btn:disabled { opacity: 0.45; }
+  .btn-primary { background: var(--primary); color: #fff; box-shadow: 0 3px 0 0 var(--primary-edge); }
+  .btn-mod { background: var(--mod); color: #fff; box-shadow: 0 3px 0 0 var(--mod-edge); }
+  .btn-success { background: var(--success); color: #fff; box-shadow: 0 3px 0 0 var(--success-edge); }
+  .btn-danger { background: var(--danger); color: #fff; box-shadow: 0 3px 0 0 var(--danger-edge); }
+  .btn-ghost { background: var(--surface); color: var(--ink); border: 2px solid var(--line); box-shadow: 0 3px 0 0 var(--line); }
+  .btn-primary:hover, .btn-mod:hover, .btn-success:hover, .btn-danger:hover { filter: brightness(1.06); }
+  .btn-ghost:hover { background: var(--bg-2); }
+
+  .icon-btn { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; flex-shrink: 0; color: var(--ink-2); transition: background-color 120ms ease, color 120ms ease; }
+  .icon-btn:hover { background: var(--bg-2); color: var(--ink); }
+}
+
+/* Learning-language typography */
+.study-text { letter-spacing: 0; }
+.study-text:lang(th) { font-family: "Noto Sans Thai", "Thonburi", "Leelawadee UI", "Sukhumvit Set", var(--font-sans); line-height: 1.55; }
 .study-text:lang(zh) { font-family: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", "Source Han Sans SC", var(--font-sans); letter-spacing: 0.02em; }
-.study-text:lang(ru), .study-text:lang(fr) { font-family: var(--font-sans); letter-spacing: -0.01em; }
+.study-text:lang(ru), .study-text:lang(fr) { letter-spacing: -0.01em; }
 
 .safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+.safe-top { padding-top: env(safe-area-inset-top); }
 .no-scrollbar { scrollbar-width: none; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 
@@ -104,11 +166,15 @@ button:disabled { cursor: default; }
 
 /* Bottom sheet dialog */
 dialog.sheet { padding: 0; border: 0; background: transparent; max-width: none; max-height: none; width: 100%; height: 100%; margin: 0; }
-dialog.sheet::backdrop { background: rgb(10 10 9 / 0.38); backdrop-filter: blur(2px); }
-dialog.sheet[open] .sheet-panel { animation: sheet-in 0.24s cubic-bezier(.2,.8,.2,1); }
-@keyframes sheet-in { from { transform: translateY(24px); opacity: 0; } }
+dialog.sheet::backdrop { background: rgb(8 10 15 / 0.45); }
+dialog.sheet[open] .sheet-panel { animation: sheet-in 0.22s cubic-bezier(.2,.8,.2,1); }
+@keyframes sheet-in { from { transform: translateY(32px); opacity: 0; } }
+@keyframes pop { 0% { transform: scale(0.96); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+.animate-pop { animation: pop 0.18s ease-out; }
+@keyframes slide-up { from { transform: translateY(100%); } }
+.animate-slide-up { animation: slide-up 0.22s cubic-bezier(.2,.8,.2,1); }
 
-input[type="range"] { accent-color: var(--accent); }
+input[type="range"] { accent-color: var(--primary); }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }

@@ -13,12 +13,14 @@ export function useQueueState(queueId: string) {
   return isActive(state.phase) ? 'active' : 'idle'
 }
 
-export function PlayAllButton({ tracks, queueId, onStart, variant = 'primary', label = '전체 듣기' }: {
+/** Starts, pauses or resumes "play all" for one list. `variant="mod"` uses the surrounding module colour. */
+export function PlayAllButton({ tracks, queueId, onStart, variant = 'mod', label = '전체 듣기', className }: {
   tracks: Track[]
   queueId: string
   onStart?: () => void
-  variant?: 'primary' | 'quiet'
+  variant?: 'mod' | 'primary' | 'link'
   label?: string
+  className?: string
 }) {
   const state = useQueueState(queueId)
   const start = () => {
@@ -29,9 +31,11 @@ export function PlayAllButton({ tracks, queueId, onStart, variant = 'primary', l
   }
   const Icon = state === 'active' ? Pause : Play
   const text = state === 'active' ? '일시정지' : state === 'paused' ? '이어 듣기' : label
-  return <button type="button" onClick={start} disabled={!tracks.length}
-    className={cx('inline-flex min-h-11 shrink-0 items-center gap-2 rounded-full font-semibold transition-colors disabled:opacity-40',
-      variant === 'primary' ? 'bg-ink pr-5 pl-4 text-[15px] text-bg hover:bg-ink/90' : 'px-3 text-sm text-accent hover:bg-accent-soft')}>
-    <Icon size={variant === 'primary' ? 17 : 15} fill="currentColor" strokeWidth={0} />{text}
+  if (variant === 'link') return <button type="button" onClick={start} disabled={!tracks.length}
+    className={cx('inline-flex min-h-11 items-center gap-1.5 rounded-full px-3 text-sm font-bold text-mod hover:bg-mod-soft disabled:opacity-40', className)}>
+    <Icon size={15} fill="currentColor" strokeWidth={0} />{text}
+  </button>
+  return <button type="button" onClick={start} disabled={!tracks.length} className={cx('btn', variant === 'mod' ? 'btn-mod' : 'btn-primary', className)}>
+    <Icon size={18} fill="currentColor" strokeWidth={0} />{text}
   </button>
 }

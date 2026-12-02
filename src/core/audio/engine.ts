@@ -22,10 +22,12 @@ export type Snapshot = {
   index: number
   total: number
   repetition: number
+  /** Increments for every utterance started, so listeners can count plays without double-counting resumes. */
+  utterance: number
   error?: string
 }
 
-const idle: Snapshot = { phase: 'idle', index: 0, total: 0, repetition: 0 }
+const idle: Snapshot = { phase: 'idle', index: 0, total: 0, repetition: 0, utterance: 0 }
 export const defaultSettings: Settings = { rate: 1, repeats: 1, gap: 1, loop: false }
 export const isActive = (phase: Phase) => phase === 'playing' || phase === 'loading' || phase === 'waiting'
 
@@ -75,7 +77,7 @@ export class AudioEngine {
   stop = () => {
     this.cancel()
     this.tracks = []
-    this.update({ ...idle, mode: undefined, queueId: undefined, track: undefined, error: undefined })
+    this.update({ ...idle, utterance: this.state.utterance, mode: undefined, queueId: undefined, track: undefined, error: undefined })
   }
 
   /** Individual playback: the current item toggles pause/resume; any other item cancels everything and plays once (× repeats). */
@@ -121,7 +123,7 @@ export class AudioEngine {
     this.cancel()
     const token = this.token
     const track = this.tracks[index]
-    this.update({ phase: 'loading', track, index, repetition, error: undefined })
+    this.update({ phase: 'loading', track, index, repetition, utterance: this.state.utterance + 1, error: undefined })
     const fail = (error: string) => {
       if (this.token !== token) return
       this.cancel()
