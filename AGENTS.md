@@ -9,7 +9,7 @@
 ## 기술 및 초기 범위
 - React + Vite + TypeScript(strict), React Router HashRouter, Tailwind CSS, Lucide. 필요 이상의 의존성은 피한다.
 - 모바일 우선 반응형. PC 사이드바, 모바일 하단 탐색. GitHub Pages /languages/ 경로 지원(Vite base, 정적 리소스 URL 및 새로고침 검증).
-- 정적 JSON, 이미지, 오디오 파일로 MVP 구현. 백엔드, 회원가입, 관리자 화면, DB, 외부 동기화는 초기 범위 제외.
+- 정적 JSON, 이미지, 브라우저 TTS로 MVP 구현. 백엔드, 회원가입, 관리자 화면, DB, 외부 동기화는 초기 범위 제외.
 - 설정은 localStorage, 학습 기록·즐겨찾기·개인 플레이리스트는 IndexedDB 또는 검증된 경량 래퍼를 사용. 스키마 버전 및 향후 백업/복원 지원 고려.
 - 공개 저장소이므로 비공개 교재, 개인 정보, 토큰, 서비스 계정 키, .env를 커밋하지 않는다. 정적 페이지 비밀번호는 실제 접근 제어가 아니다.
 
@@ -34,8 +34,8 @@
 - 배속, 항목 반복 횟수(1/3/5/10/20/무한), 반복 간격(0~10초), 자동 다음 항목, 전체 반복, 랜덤, 한국어/외국어 교차 패턴, 쉐도잉을 공통 엔진에서 설계한다. MVP는 배속·반복·간격·전체 듣기 필수, 기타 기능은 단계적 구현.
 - 미니 플레이어는 전체 듣기 또는 집중 듣기 세션에만 기본 노출하고, 개별 단어/문장 재생으로 강제 노출하지 않는다. 상세 진행률, 반복 횟수 등은 집중 듣기 화면에만 표시.
 - 언어 전환 시 이전 언어 음성을 기본 중단. 같은 언어 내에서 전체 듣기 세션은 화면 이동 시 유지한다.
-- 단일 공유 오디오 엔진 사용. HTMLAudioElement, ended/error/play rejection 처리. 큐와 반복은 명시적 상태 머신으로 구현. 세션 식별자 또는 취소 토큰으로 stale 이벤트와 타이머 경쟁 조건을 방지한다. 타이머는 일시정지/정지/변경 시 정리한다.
-- 최초 재생은 사용자 제스처에서 시작. 음원 없음/네트워크 실패 시 간결한 오류 및 재시도 제공. 실패를 재생 성공으로 표시하지 않는다.
+- 단일 공유 오디오 엔진 사용. Web Speech API의 시작·종료·오류 이벤트를 처리한다. 큐와 반복은 명시적 상태 머신으로 구현. 세션 식별자 또는 취소 토큰으로 stale 이벤트와 타이머 경쟁 조건을 방지한다. 타이머는 일시정지/정지/변경 시 정리한다.
+- 최초 재생은 사용자 제스처에서 시작. 브라우저 음성 미지원/재생 실패 시 간결한 오류 및 재시도 제공. 실패를 재생 성공으로 표시하지 않는다.
 - iOS Safari 및 홈 화면 PWA의 잠금 화면·백그라운드·오디오 인터럽트·반복 간격은 실제 기기 검증 전 보장하지 않는다. Media Session API는 지원 환경에서 점진적으로 적용.
 
 ## 콘텐츠 및 학습 기능
@@ -51,23 +51,20 @@
 - public/data/languages.json: 언어 목록.
 - public/data/languages/{locale}/config.json: 언어별 설정.
 - 각 언어 폴더에 alphabet/, vocabulary/, sentences/, dialogues/, grammar/, readings/, courses/, books/ JSON. 언어별 manifest로 데이터 목록과 지연 로딩 경로 관리.
-- public/media/images/, public/media/audio/{locale}/: 이미지·음성. 추후 R2 등으로 이전 가능한 URL resolver 사용.
+- public/media/images/: 이미지. GitHub Pages 하위 경로를 지원하는 URL resolver 사용.
 - src/features/{alphabet,vocabulary,sentences,dialogues,grammar,reading,listening,library,review}/
 - src/core/{audio,content,storage,progress}/, src/components/{layout,ui,learning}/, src/types/, src/hooks/.
-- scripts/validate-content.ts, scripts/generate-audio.ts, scripts/optimize-images.ts, tests/, docs/.
+- scripts/validate-content.ts, scripts/optimize-images.ts, tests/, docs/.
 - 공통 기능은 한 번 구현하고 언어별 config/데이터 및 필요한 전용 컴포넌트로 확장한다. 언어별 화면 전체를 복제하지 않는다.
-- schemaVersion, stable unique ID, locale, type, text, translation, optional pronunciation, tags, level, image, audioRef, examples, 언어별 details를 정의한다. 집합 파일에는 title, items 또는 itemRefs를 사용한다. 회화의 turn에는 고유 ID와 speaker를 포함한다.
+- schemaVersion, stable unique ID, locale, type, text, translation, optional pronunciation, tags, level, image, speechText, examples, 언어별 details를 정의한다. 집합 파일에는 title, items 또는 itemRefs를 사용한다. 회화의 turn에는 고유 ID와 speaker를 포함한다.
 - 언어별 details는 타입을 구분하고 검증한다(프랑스어 gender/article/plural, 러시아어 stress/gender, 태국어 consonantClass/tone, 중국어 pinyin/measureWord 등).
 - JSON Schema 또는 Zod 런타임 검증. 중복 ID, 깨진 참조, 잘못된 로케일, 누락된 필수 데이터 검출. ID를 배열 인덱스나 텍스트로 대체하지 않는다.
 - 플레이리스트는 {type, refId} 배열로 단어/문장/회화 등을 참조. 개인별 재생 설정과 콘텐츠를 분리한다.
 - 샘플은 태국어, 러시아어, 프랑스어를 시작으로 언어별 실제 자연스러운 표현을 검수해 제공한다. 추가 언어는 config와 콘텐츠로 확장한다.
 
-## TTS 및 음원
-- Google Cloud TTS Chirp 3 HD 기반 사전 생성 MP3를 우선 고려한다. 실제 지원 로케일·음성은 공식 문서/목록으로 확인한다. 문자 발음은 TTS가 원하는 소리를 내는지 별도 검수하며 필요한 경우 검증된 음원 사용.
-- API를 매 재생마다 호출하지 않는다. 로컬 생성 스크립트가 텍스트, locale, voice, synthesis options의 안정적 해시를 계산하여 변경된 것만 재합성한다. audio manifest에는 경로 및 생성 메타데이터 저장.
-- 서버 측/로컬 ADC 환경에서만 인증. 브라우저 번들, GitHub Pages, 저장소에 자격 증명을 포함하지 않는다.
-- 자격 증명이 없는 개발 환경은 사용 가능한 브라우저 TTS를 선택적 임시 폴백으로 제공할 수 있다. 실제 기기 언어/음성 지원 여부를 확인하고 임시 음성임을 설정에서 명시한다. 구현되지 않은 음원을 가짜 MP3나 성공 표시로 대체하지 않는다.
-- 실제 음성 없이도 UI 검증이 가능하되 최소 샘플 재생을 검증하고 실제 기기/외부 API 검증 범위를 보고한다.
+## 브라우저 TTS
+- Web Speech API로 학습 언어의 원문을 읽는다. 문자 이름이나 대표 단어처럼 읽을 텍스트가 다르면 `speechText`를 사용한다.
+- 해당 언어 음성이 없거나 재생에 실패하면 간결한 오류와 재시도를 제공한다. 브라우저와 기기별 음성 지원 및 발음 검증 범위를 보고한다.
 
 ## 구현 순서
 1. 빈 저장소 확인 후 Vite 프로젝트, 타입/콘텐츠 검증, 공통 레이아웃, 언어 선택, GitHub Pages 배포 기반 구성.
@@ -80,7 +77,7 @@
 ## 검증 및 작업 규칙
 - npm run lint, typecheck, test, build, validate-content 명령을 정의하고 검증한다. CI에서 동일 검증 후 Pages 산출물을 생성한다.
 - 핵심 테스트: A 재생 중 B 터치 시 A와 예약 반복 취소, 같은 항목 정지/재개/다시 듣기, 개별 재생 종료 후 자동 다음 없음, 전체 듣기에서 N회 반복 후 다음, 빠른 연타, 오류/재시도, 원문/번역 표시, 데이터 참조 검증, Pages 하위 경로, 모바일/PC 화면.
-- 테스트에서 가짜 타이머와 오디오 adapter를 사용할 수 있으나 실제 음원 및 모바일 기기 테스트와 구분한다.
-- 기존 파일과 변경 범위를 먼저 확인. README에 실행/데이터 등록/음성 생성/배포 방법 기록. 보안 위협이나 불필요한 구조 변경을 피한다.
+- 테스트에서 가짜 타이머와 오디오 adapter를 사용할 수 있으나 실제 브라우저 음성 및 모바일 기기 테스트와 구분한다.
+- 기존 파일과 변경 범위를 먼저 확인. README에 실행/데이터 등록/음성 재생/배포 방법 기록. 보안 위협이나 불필요한 구조 변경을 피한다.
 - 원격 작업은 작업 브랜치에서 진행하고 변경사항·테스트 결과·미확인 사항을 보고한다. 사용자 승인 없이 main 병합, 운영 배포 설정 변경, 외부 유료 호출을 실행하지 않는다.
 - 설계가 모호하면 최소 구현으로 진행하고 중요한 가정과 제한을 명시한다.

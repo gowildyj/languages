@@ -8,7 +8,6 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "validate-content": "node scripts/validate-content.ts",
-    "generate-audio": "node scripts/generate-audio.ts",
     "optimize-image": "node scripts/optimize-images.ts"
   },
   "repository": {

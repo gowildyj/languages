@@ -10,7 +10,6 @@
       "text": "Vous désirez ?",
       "translation": "무엇을 드릴까요?",
       "level": "A1",
-      "audioRef": "fr-dialogues-ask",
       "speaker": "직원"
     },
     {
@@ -20,7 +19,6 @@
       "text": "Un café, s’il vous plaît.",
       "translation": "커피 한 잔 주세요.",
       "level": "A1",
-      "audioRef": "fr-dialogues-order",
       "speaker": "손님"
     }
   ]

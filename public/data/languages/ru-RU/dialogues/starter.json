@@ -10,7 +10,6 @@
       "text": "Что будете пить?",
       "translation": "무엇을 드시겠어요?",
       "level": "A1",
-      "audioRef": "ru-dialogues-ask",
       "speaker": "직원"
     },
     {
@@ -20,7 +19,6 @@
       "text": "Кофе, пожалуйста.",
       "translation": "커피 주세요.",
       "level": "A1",
-      "audioRef": "ru-dialogues-order",
       "speaker": "손님"
     }
   ]

@@ -10,7 +10,6 @@
       "text": "น้ำ",
       "translation": "물",
       "level": "A1",
-      "audioRef": "th-vocabulary-water",
       "pronunciation": "náam",
       "image": {
         "path": "media/images/water.webp",
@@ -24,7 +23,6 @@
       "text": "กาแฟ",
       "translation": "커피",
       "level": "A1",
-      "audioRef": "th-vocabulary-coffee",
       "pronunciation": "gaa-fae",
       "image": {
         "path": "media/images/coffee.webp",
@@ -38,7 +36,6 @@
       "text": "ส้ม",
       "translation": "오렌지",
       "level": "A1",
-      "audioRef": "th-vocabulary-orange",
       "pronunciation": "sôm",
       "image": {
         "path": "media/images/orange.webp",
@@ -52,7 +49,6 @@
       "text": "หนังสือ",
       "translation": "책",
       "level": "A1",
-      "audioRef": "th-vocabulary-book",
       "pronunciation": "nǎng-sʉ̌ʉ",
       "image": {
         "path": "media/images/book.webp",
