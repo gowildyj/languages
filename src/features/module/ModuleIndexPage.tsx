@@ -7,7 +7,7 @@ import { LoadError, Loading, ProgressBar } from '../../components/ui/Status.tsx'
 import { cx } from '../../components/ui/cx.ts'
 import { useProgress } from '../../hooks/stores.ts'
 import { unitProgress, useLanguage } from '../../hooks/useLanguage.ts'
-import type { Level } from '../../types/content.ts'
+import type { Unit } from '../../types/content.ts'
 import { AlphabetModule } from '../alphabet/AlphabetModule.tsx'
 import { LEVEL_LABELS, MODULE_ICONS } from './meta.ts'
 
@@ -16,7 +16,7 @@ export function ModuleIndexPage() {
   const { locale: param, module: type } = useParams()
   const { locale, config, language, invalid } = useLanguage(param)
   const { heard } = useProgress()
-  const [level, setLevel] = useState<Level | 'all'>('all')
+  const [level, setLevel] = useState<string>('all')
   const [search, setSearch] = useState('')
   const module = config.value?.modules.find((entry) => entry.type === type)
   const heardSet = useMemo(() => new Set(heard), [heard])
@@ -29,9 +29,10 @@ export function ModuleIndexPage() {
   if (module.type === 'alphabet') return <AlphabetModule language={language} module={module} />
 
   const Icon = MODULE_ICONS[module.type]
-  const levels = [...new Set(module.units.map((unit) => unit.level))]
+  const groupOf = (unit: Unit) => unit.group ?? `${unit.level} ${LEVEL_LABELS[unit.level]}`
+  const levels = [...new Set(module.units.map(groupOf))]
   const query = search.trim().toLocaleLowerCase()
-  const units = module.units.filter((unit) => (level === 'all' || unit.level === level) &&
+  const units = module.units.filter((unit) => (level === 'all' || groupOf(unit) === level) &&
     (!query || [unit.title, unit.topic, unit.description].some((value) => value?.toLocaleLowerCase().includes(query))))
   const total = module.units.reduce((sum, unit) => sum + unit.count, 0)
   const done = module.units.reduce((sum, unit) => sum + unitProgress(unit.id, unit.count, heardSet).heard, 0)
@@ -55,14 +56,14 @@ export function ModuleIndexPage() {
       {levels.length > 1 && <div className="no-scrollbar flex gap-2 overflow-x-auto">
         {(['all', ...levels] as const).map((entry) => <button key={entry} type="button" onClick={() => setLevel(entry)} aria-pressed={level === entry}
           className={cx('min-h-10 shrink-0 rounded-full border-2 px-4 text-sm font-bold', level === entry ? 'border-ink bg-ink text-bg' : 'border-line text-ink-2')}>
-          {entry === 'all' ? '전체' : `${entry} ${LEVEL_LABELS[entry]}`}</button>)}
+          {entry === 'all' ? '전체' : entry}</button>)}
       </div>}
     </div>}
 
-    {levels.filter((entry) => units.some((unit) => unit.level === entry)).map((entry) => <section key={entry} aria-labelledby={`level-${entry}`} className="mb-8">
-      <h2 id={`level-${entry}`} className="mb-3 flex items-baseline gap-2 text-lg font-extrabold">{entry}<span className="text-[15px] font-bold text-ink-3">{LEVEL_LABELS[entry]}</span></h2>
+    {levels.filter((entry) => units.some((unit) => groupOf(unit) === entry)).map((entry, groupIndex) => <section key={entry} aria-labelledby={`group-${groupIndex}`} className="mb-8">
+      <h2 id={`group-${groupIndex}`} className="mb-3 text-lg font-extrabold">{entry}</h2>
       <ol className="space-y-2.5">
-        {units.filter((unit) => unit.level === entry).map((unit) => {
+        {units.filter((unit) => groupOf(unit) === entry).map((unit) => {
           const progress = unitProgress(unit.id, unit.count, heardSet)
           const complete = progress.heard === progress.total
           return <li key={unit.id}>

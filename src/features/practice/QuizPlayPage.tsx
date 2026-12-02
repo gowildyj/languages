@@ -1,0 +1,182 @@
+import { Check, Eye, Snail, Volume2 } from 'lucide-react'
+import { useCallback, useEffect, useState } from 'react'
+import { Navigate, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import { FocusFooter, FocusFrame } from '../../components/layout/FocusFrame.tsx'
+import { AudioButton, playTrack, useTrackState } from '../../components/learning/AudioButton.tsx'
+import { LoadError, Loading, ProgressBar } from '../../components/ui/Status.tsx'
+import { cx } from '../../components/ui/cx.ts'
+import { audio } from '../../core/audio/browser.ts'
+import { loadUnits } from '../../core/content/load.ts'
+import { toTrack } from '../../core/content/tracks.ts'
+import { buildQuiz, choosesOriginal, isCorrectWritten, isWritten, modeLabel, promptIsAudio, resolveModes } from '../../core/practice/quiz.ts'
+import type { Question } from '../../core/practice/quiz.ts'
+import { loadQuizSetup } from '../../core/practice/prefs.ts'
+import { progress } from '../../core/progress/store.ts'
+import { settingsStore } from '../../core/storage/settings.ts'
+import { useView } from '../../hooks/stores.ts'
+import { useLanguage } from '../../hooks/useLanguage.ts'
+import { useResource } from '../../hooks/useResource.ts'
+import type { LessonItem } from '../../types/content.ts'
+
+type Answer = { choice?: number; text: string; result?: 'correct' | 'wrong'; reveal: boolean }
+const playSlow = (item: LessonItem) => audio.playItem({ ...toTrack(item), id: `${item.id}:slow` }, { ...settingsStore.get(), rate: 0.6, repeats: 1 })
+
+function AudioOption({ item, index, state, disabled, onChoose }: { item: LessonItem; index: number; state: 'idle' | 'chosen' | 'right' | 'wrong'; disabled: boolean; onChoose: () => void }) {
+  const track = { ...toTrack(item), id: `${item.id}:option` }
+  const playing = useTrackState(track.id)
+  return <div className={cx('press flex min-h-[64px] items-center gap-2 pr-2 pl-2',
+    state === 'right' ? '!border-success !bg-success-soft' : state === 'wrong' ? '!border-danger !bg-danger-soft' : '')}>
+    <button type="button" onClick={() => playTrack(track)} aria-label={`보기 ${index + 1} 듣기`}
+      className={cx('grid size-12 shrink-0 place-items-center rounded-full', playing === 'active' ? 'bg-primary text-white' : 'bg-primary-soft text-primary')}><Volume2 size={22} /></button>
+    <button type="button" disabled={disabled} onClick={onChoose} className="flex min-h-12 flex-1 items-center justify-between rounded-xl px-2 text-left text-[17px] font-bold">
+      <span>{index + 1}번</span>
+      {disabled ? <span lang={item.locale} className="study-text text-[15px] font-semibold text-ink-2">{item.text}</span> : <span className="text-sm font-bold text-ink-3">이걸로 선택</span>}
+    </button>
+  </div>
+}
+
+/** Step 3: the quiz itself. Choices are graded on tap; typed answers as soon as they match. */
+export function QuizPlayPage() {
+  const { locale: param } = useParams()
+  const [query] = useSearchParams()
+  const navigate = useNavigate()
+  const { config, language, invalid } = useLanguage(param)
+  const ids = (query.get('units') ?? '').split(',').filter(Boolean)
+  const paths = config.value?.modules.flatMap((module) => module.units).filter((unit) => ids.includes(unit.id)).map((unit) => unit.path)
+  const pool = useResource(paths?.length ? paths.join('|') : undefined, useCallback((key: string) => loadUnits(key.split('|')).then((units) => units.flatMap((unit) => unit.items)), []))
+  const [setup] = useState(loadQuizSetup)
+  const [questions, setQuestions] = useState<Question[]>()
+  const [index, setIndex] = useState(0)
+  const [answer, setAnswer] = useState<Answer>({ text: '', reveal: false })
+  const [wrong, setWrong] = useState<string[]>([])
+  const view = useView()
+  const setupUrl = `/practice/${param}/setup?units=${ids.join(',')}`
+
+  const begin = useCallback((items: LessonItem[]) => {
+    setQuestions(buildQuiz(items, resolveModes(setup.prompt, setup.kinds), setup.count))
+    setIndex(0)
+    setWrong([])
+    setAnswer({ text: '', reveal: false })
+  }, [setup])
+  useEffect(() => { if (pool.value && !questions) begin(pool.value) }, [pool.value, questions, begin])
+
+  if (invalid) return <Navigate replace to="/languages" />
+  if (config.value && !paths?.length) return <Navigate replace to={`/practice/${param}`} />
+  if (pool.error) return <FocusFrame close={setupUrl}><LoadError retry={pool.retry} /></FocusFrame>
+  if (!questions || !language) return <FocusFrame close={setupUrl}><Loading /></FocusFrame>
+
+  if (!questions.length) return <FocusFrame close={setupUrl}>
+    <p className="py-16 text-center text-ink-2">문제를 만들 항목이 부족해요. 범위를 넓혀 주세요.</p>
+    <FocusFooter><button type="button" onClick={() => navigate(setupUrl)} className="btn btn-ghost w-full">설정으로</button></FocusFooter>
+  </FocusFrame>
+
+  if (index >= questions.length) {
+    const score = questions.length - wrong.length
+    return <FocusFrame close={setupUrl}>
+      <div className="flex flex-1 flex-col items-center justify-center text-center">
+        <span className={cx('grid size-24 place-items-center rounded-full text-white', wrong.length ? 'bg-primary' : 'bg-success')}><Check size={52} strokeWidth={3} /></span>
+        <h1 className="mt-6 text-[28px] font-extrabold">{wrong.length ? '퀴즈 완료!' : '완벽해요!'}</h1>
+        <p className="mt-2 text-[17px] text-ink-2">{questions.length}문제 중 <b className="text-ink">{score}문제</b> 정답</p>
+        {wrong.length > 0 && <p className="mt-1 text-[15px] text-ink-3">틀린 {wrong.length}개는 ‘모르는 항목’으로 표시했어요.</p>}
+      </div>
+      <FocusFooter>
+        <div className="grid gap-3">
+          <button type="button" onClick={() => begin(pool.value!)} className="btn btn-primary">한 번 더</button>
+          {wrong.length > 0 && <button type="button" onClick={() => begin(pool.value!.filter((item) => wrong.includes(item.id)).concat(pool.value!.filter((item) => !wrong.includes(item.id))).slice(0, Math.max(4, wrong.length)))} className="btn btn-ghost">틀린 문제 위주로 다시</button>}
+          <button type="button" onClick={() => navigate(setupUrl)} className="btn btn-ghost">설정 바꾸기</button>
+        </div>
+      </FocusFooter>
+    </FocusFrame>
+  }
+
+  const question = questions[index]
+  const { item, mode } = question
+  const written = isWritten(mode)
+  const checked = answer.result !== undefined
+  const correct = answer.result === 'correct'
+  const grade = (result: 'correct' | 'wrong', change: Partial<Answer> = {}) => {
+    if (result === 'wrong') { setWrong([...wrong, item.id]); progress.mark(item.id, 'review') }
+    setAnswer({ ...answer, ...change, result, reveal: true })
+    if (!promptIsAudio(mode)) playTrack(toTrack(item))
+  }
+  const choose = (optionIndex: number) => { if (!checked) grade(optionIndex === question.answer ? 'correct' : 'wrong', { choice: optionIndex }) }
+  const type = (text: string) => {
+    if (checked) return
+    if (isCorrectWritten(item, text)) grade('correct', { text })
+    else setAnswer({ ...answer, text })
+  }
+  const next = () => {
+    const following = questions[index + 1]
+    setIndex(index + 1)
+    setAnswer({ text: '', reveal: false })
+    if (following && promptIsAudio(following.mode)) playTrack(toTrack(following.item))
+    else audio.stop()
+  }
+  const pronunciation = view.pronunciation && item.pronunciation
+
+  return <FocusFrame close={setupUrl} top={<ProgressBar value={(index + (checked ? 1 : 0)) / questions.length} label="퀴즈 진행" tone="bg-success" className="flex-1" />}>
+    <div className="flex-1 pt-1">
+      <p className="text-sm font-bold text-ink-3">{modeLabel(mode, language.name)}</p>
+
+      <div className="mt-5 min-h-[96px]">
+        {promptIsAudio(mode) ? <div className="flex items-center gap-4">
+          <AudioButton track={toTrack(item)} size="xl" />
+          <button type="button" aria-label="느리게 듣기" onClick={() => playSlow(item)}
+            className="grid size-14 place-items-center rounded-full bg-primary-soft text-primary hover:bg-primary hover:text-white"><Snail size={26} strokeWidth={2.2} /></button>
+          {mode === 'listen-meaning' && !answer.reveal && <button type="button" onClick={() => setAnswer({ ...answer, reveal: true })} className="inline-flex min-h-11 items-center gap-1.5 rounded-full px-3 text-sm font-bold text-ink-3 hover:bg-bg-2"><Eye size={17} />글자 보기</button>}
+          {mode === 'listen-meaning' && answer.reveal && <p lang={item.locale} className="study-text min-w-0 flex-1 text-xl font-bold">{item.text}</p>}
+        </div>
+          : mode === 'read-meaning' ? <button type="button" onClick={() => playTrack(toTrack(item))} className="text-left">
+            <span lang={item.locale} className="study-text block text-[28px] leading-snug font-extrabold">{item.text}</span>
+            {checked && pronunciation && <span className="mt-1 block text-[15px] text-ink-3">{item.pronunciation}</span>}
+          </button>
+            : <p className="text-[26px] leading-snug font-extrabold">{item.translation}</p>}
+      </div>
+
+      {written ? <div className="mt-5">
+        <textarea value={answer.text} onChange={(event) => type(event.target.value)} disabled={checked}
+          lang={item.locale} rows={2} autoCapitalize="off" autoCorrect="off" spellCheck={false} placeholder={`${language.name}로 입력`}
+          onKeyDown={(event) => { if (event.key === 'Enter' && !event.shiftKey) { event.preventDefault(); if (checked) next(); else if (answer.text.trim()) grade('wrong') } }}
+          className="study-text w-full resize-none rounded-[20px] border-2 border-line bg-bg-2 px-4 py-3 text-[19px] font-semibold outline-none focus:border-primary focus:bg-surface disabled:opacity-80" />
+        <p className="mt-2 text-sm text-ink-3">띄어쓰기·문장부호·악센트는 채점하지 않아요.{item.locale.startsWith('zh') ? ' 한자나 병음으로 입력하세요.' : ''} 맞으면 바로 정답 처리돼요.</p>
+      </div>
+        : mode === 'meaning-audio-pick' ? <div className="mt-5 space-y-3">
+          {question.options.map((option, optionIndex) => <AudioOption key={option.id} item={option} index={optionIndex} disabled={checked} onChoose={() => choose(optionIndex)}
+            state={checked && optionIndex === question.answer ? 'right' : checked && answer.choice === optionIndex ? 'wrong' : 'idle'} />)}
+        </div>
+          : <div role="radiogroup" aria-label="보기" className="mt-5 space-y-3">
+            {question.options.map((option, optionIndex) => {
+              const right = checked && optionIndex === question.answer
+              const bad = checked && answer.choice === optionIndex && !correct
+              const original = choosesOriginal(mode)
+              return <button key={option.id} type="button" role="radio" aria-checked={answer.choice === optionIndex} disabled={checked} onClick={() => choose(optionIndex)}
+                className={cx('press flex min-h-[60px] w-full items-center gap-3 px-4 text-left text-[17px] font-semibold',
+                  right ? '!border-success !bg-success-soft text-success' : bad ? '!border-danger !bg-danger-soft text-danger' : '')}>
+                <span className={cx('grid size-7 shrink-0 place-items-center rounded-lg border-2 text-sm font-extrabold', right || bad ? 'border-current' : 'border-line text-ink-3')}>{optionIndex + 1}</span>
+                <span lang={original ? option.locale : 'ko'} className={original ? 'study-text' : undefined}>{original ? option.text : option.translation}</span>
+              </button>
+            })}
+          </div>}
+    </div>
+
+    <div className="sticky bottom-0 z-10 -mx-4 mt-6 bg-bg px-4">
+    {checked ? <button type="button" onClick={() => playTrack(toTrack(item))} aria-label={`${item.text} 듣기`}
+      className={cx('animate-slide-up -mx-4 block w-[calc(100%+2rem)] border-t-2 px-4 pt-4 pb-1 text-left', correct ? 'border-success/30 bg-success-soft' : 'border-danger/30 bg-danger-soft')} role="status">
+      <span className="mx-auto block max-w-xl">
+        <span className={cx('flex items-center gap-2 text-xl font-extrabold', correct ? 'text-success' : 'text-danger')}>{correct ? '정답이에요!' : '아쉬워요'}<Volume2 size={20} className="opacity-70" /></span>
+        <span lang={item.locale} className="study-text mt-1 block text-[18px] font-bold">{item.text}</span>
+        {item.pronunciation && <span className="block text-sm text-ink-2">{item.pronunciation}</span>}
+        <span className="block text-[15px] font-semibold text-ink-2">{item.translation}</span>
+      </span>
+    </button> : null}
+    <FocusFooter>
+      {checked ? <button type="button" autoFocus onClick={next} className={cx('btn w-full', correct ? 'btn-success' : 'btn-danger')}>계속</button>
+        : written ? <div className="grid grid-cols-2 gap-3">
+          <button type="button" onClick={() => grade('wrong')} className="btn btn-ghost">모르겠어요</button>
+          <button type="button" disabled={!answer.text.trim()} onClick={() => grade(isCorrectWritten(item, answer.text) ? 'correct' : 'wrong')} className="btn btn-success">확인</button>
+        </div>
+          : <p className="py-3 text-center text-sm font-semibold text-ink-3">답을 누르면 바로 채점돼요</p>}
+    </FocusFooter>
+    </div>
+  </FocusFrame>
+}

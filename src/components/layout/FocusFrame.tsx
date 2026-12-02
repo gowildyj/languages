@@ -16,5 +16,5 @@ export function FocusFrame({ close, top, children, fixed = false }: { close: str
 }
 
 export function FocusFooter({ children }: { children: ReactNode }) {
-  return <div className="safe-bottom -mx-4 mt-4 shrink-0 border-t-2 border-line px-4 pt-4 pb-4">{children}</div>
+  return <div className="safe-bottom -mx-4 mt-4 shrink-0 border-t-2 border-line bg-bg px-4 pt-4 pb-4">{children}</div>
 }

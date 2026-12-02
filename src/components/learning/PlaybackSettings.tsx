@@ -31,6 +31,10 @@ export function PlaybackSettings({ display = true }: { display?: boolean }) {
       <Segmented label="반복 사이 간격(초)" value={settings.gap} onChange={(gap) => change({ gap })}
         options={GAPS.map((gap) => ({ value: gap, label: String(gap) }))} />
     </Field>
+    <Field label="전체 듣기에서 뜻 읽기 (한국어)">
+      <Segmented label="뜻 읽기" value={settings.meaning} onChange={(meaning) => change({ meaning })}
+        options={[{ value: 'off', label: '끄기' }, { value: 'before', label: '원문 앞' }, { value: 'after', label: '원문 뒤' }]} />
+    </Field>
     <div className="divide-y-2 divide-line">
       <div className="pb-2"><Switch label="목록 반복" description="전체 듣기가 끝나면 처음부터 다시 재생" checked={settings.loop} onChange={(loop) => change({ loop })} /></div>
       <div className="py-2"><Switch label="순서 랜덤" description="전체 듣기를 무작위 순서로 재생" checked={settings.shuffle} onChange={(shuffle) => change({ shuffle })} /></div>
@@ -42,7 +46,7 @@ export function PlaybackSettings({ display = true }: { display?: boolean }) {
 export function SettingsButton() {
   const settings = useSettings()
   const [open, setOpen] = useState(false)
-  const custom = settings.rate !== 1 || settings.repeats !== 1 || settings.loop || settings.shuffle
+  const custom = settings.rate !== 1 || settings.repeats !== 1 || settings.loop || settings.shuffle || settings.meaning !== 'off'
   return <>
     <button type="button" onClick={() => setOpen(true)} aria-label={`재생 설정: ${settings.rate}배속, ${repeatLabel(settings.repeats)} 반복`}
       className="relative inline-flex min-h-11 items-center gap-1.5 rounded-full px-3 text-sm font-bold text-ink-2 tabular-nums hover:bg-bg-2 hover:text-ink">

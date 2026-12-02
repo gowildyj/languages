@@ -15,11 +15,21 @@ function load(): View {
 }
 
 let current = load()
+/**
+ * Bumped whenever the original/translation cover is switched globally. Items revealed or
+ * re-covered one by one remember the generation they were changed in, so a global switch
+ * always applies to every item regardless of individual taps.
+ */
+let generation = 0
+export const coverGeneration = {
+  get: () => generation,
+}
 const listeners = new Set<() => void>()
 export const viewStore = {
   get: () => current,
   subscribe: (listener: () => void) => { listeners.add(listener); return () => { listeners.delete(listener) } },
   set(key: keyof View, value: boolean) {
+    if (key !== 'pronunciation') generation += 1
     current = { ...current, [key]: value }
     writeLocal('view', current)
     for (const listener of listeners) listener()

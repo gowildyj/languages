@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { buildQuiz, gradeWritten } from '../src/core/practice/quiz.ts'
+import { buildQuiz, isCorrectWritten, resolveModes } from '../src/core/practice/quiz.ts'
 import { sanitize, streak } from '../src/core/progress/store.ts'
 import type { LessonItem } from '../src/types/content.ts'
 
@@ -8,14 +8,22 @@ const item = (id: string, translation: string, type: LessonItem['type'] = 'vocab
   ({ id, locale: 'fr-FR', type, text, translation, level: 'A1' })
 const pool = ['물', '커피', '빵', '책', '집', '개'].map((meaning, index) => item(`w${index}`, meaning))
 
+test('question language × type resolves to the valid modes only', () => {
+  assert.deepEqual(resolveModes('target', ['choice']), ['read-meaning'])
+  assert.deepEqual(resolveModes('target', ['choice', 'choice-audio']), ['read-meaning', 'listen-meaning'])
+  assert.deepEqual(resolveModes('target', ['written']), [], 'reading and writing the same language is not a question')
+  assert.deepEqual(resolveModes('target', ['written-audio']), ['dictation'])
+  assert.deepEqual(resolveModes('korean', ['choice', 'choice-audio', 'written', 'written-audio']), ['meaning-pick', 'meaning-audio-pick', 'meaning-write'])
+  assert.deepEqual(resolveModes('random', ['written', 'written-audio']), ['dictation', 'meaning-write'])
+})
+
 test('choice questions have 4 distinct options including the answer', () => {
-  const quiz = buildQuiz(pool, ['listen-meaning', 'meaning-pick'], 5)
+  const quiz = buildQuiz(pool, ['listen-meaning', 'meaning-pick', 'meaning-audio-pick'], 5)
   assert.equal(quiz.length, 5)
   for (const question of quiz) {
     assert.equal(question.options.length, 4)
-    assert.equal(new Set(question.options).size, 4)
-    const expected = question.mode === 'meaning-pick' ? question.item.text : question.item.translation
-    assert.equal(question.options[question.answer], expected)
+    assert.equal(new Set(question.options.map(({ id }) => id)).size, 4)
+    assert.equal(question.options[question.answer], question.item)
   }
 })
 
@@ -34,30 +42,30 @@ test('quiz needs enough distinct meanings and at least one mode', () => {
 test('distractors prefer the same content type', () => {
   const mixed = [...pool.slice(0, 4), item('s1', '안녕하세요', 'sentences')]
   for (const question of buildQuiz(mixed, ['read-meaning'], 10).filter(({ item }) => item.type === 'vocabulary')) {
-    assert.ok(!question.options.includes('안녕하세요'))
+    assert.ok(!question.options.some(({ id }) => id === 's1'))
   }
 })
 
-test('written answers ignore case, spacing and punctuation; accents are a hint', () => {
-  const french = item('f', '커피 한 잔 주세요.', 'sentences', 'Un café, s’il vous plaît.')
-  assert.equal(gradeWritten(french, 'un café sil vous plaît'), 'correct')
-  assert.equal(gradeWritten(french, 'Un cafe, s’il vous plait'), 'accents')
-  assert.equal(gradeWritten(french, 'Un thé'), 'wrong')
-  assert.equal(gradeWritten(french, '   '), 'wrong')
+test('typed answers ignore spaces, punctuation, case and accents', () => {
+  assert.ok(isCorrectWritten(item('e', '어떻게 지내요?', 'sentences', 'How are you?'), 'Howareyou'))
+  assert.ok(isCorrectWritten(item('g', '소년', 'vocabulary', 'garçon'), 'garcon'))
+  assert.ok(isCorrectWritten(item('f', '커피 주세요', 'sentences', 'Un café, s’il vous plaît.'), 'un cafe sil vous plait'))
+  assert.ok(!isCorrectWritten(item('t', '차', 'vocabulary', 'thé'), 'the café'))
+  assert.ok(!isCorrectWritten(item('t', '차', 'vocabulary', 'thé'), '  '))
 })
 
-test('Thai tone marks are not optional accents', () => {
+test('Thai tone marks still count', () => {
   const thai: LessonItem = { id: 't', locale: 'th-TH', type: 'vocabulary', text: 'น้ำ', translation: '물', level: 'A1' }
-  assert.equal(gradeWritten(thai, 'น้ำ'), 'correct')
-  assert.equal(gradeWritten(thai, 'นำ'), 'wrong')
+  assert.ok(isCorrectWritten(thai, 'น้ำ'))
+  assert.ok(!isCorrectWritten(thai, 'นำ'))
 })
 
 test('Chinese accepts hanzi or pinyin with or without tones', () => {
   const water: LessonItem = { id: 'z', locale: 'zh-CN', type: 'vocabulary', text: '水', translation: '물', level: 'A1', pronunciation: 'shuǐ', details: { locale: 'zh-CN', pinyin: 'shuǐ' } }
-  assert.equal(gradeWritten(water, '水'), 'correct')
-  assert.equal(gradeWritten(water, 'shuǐ'), 'correct')
-  assert.equal(gradeWritten(water, 'shui'), 'correct')
-  assert.equal(gradeWritten(water, 'shu'), 'wrong')
+  assert.ok(isCorrectWritten(water, '水'))
+  assert.ok(isCorrectWritten(water, 'shuǐ'))
+  assert.ok(isCorrectWritten(water, 'shui'))
+  assert.ok(!isCorrectWritten(water, 'shu'))
 })
 
 test('streak counts consecutive days ending today or yesterday', () => {

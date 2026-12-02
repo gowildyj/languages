@@ -8,12 +8,12 @@ export function AppVersion() {
     idle: undefined,
     checking: '확인 중…',
     latest: '최신 버전을 사용하고 있어요.',
-    available: state.latest ? `새 버전이 있어요 (${versionLabel(state.latest)})` : '새 버전이 있어요',
+    available: state.latest ? `새 버전이 있어요 (${versionLabel(state.latest)} 배포)` : '새 버전이 있어요',
     error: '확인하지 못했어요. 인터넷 연결을 확인해 주세요.',
   }[state.status]
   return <div>
     <div className="flex items-center gap-3">
-      <span className="min-w-0 flex-1"><span className="block text-sm text-ink-2">현재 버전</span><span className="block font-mono text-[15px] font-bold">{versionLabel(currentBuild)}</span></span>
+      <span className="min-w-0 flex-1"><span className="block text-sm text-ink-2">현재 버전</span><span className="block text-[15px] font-bold tabular-nums">{versionLabel(currentBuild)}</span></span>
       {state.status === 'available'
         ? <button type="button" onClick={applyUpdate} className="btn btn-primary !min-h-11 !text-sm">지금 업데이트</button>
         : <button type="button" disabled={state.status === 'checking'} onClick={() => void updater.check()} className="btn btn-ghost !min-h-11 !text-sm">업데이트 확인</button>}

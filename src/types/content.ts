@@ -24,7 +24,9 @@ export const catalogSchema = z.object({
 })
 
 export const unitSchema = z.object({
-  id, title: label, level: levelSchema, topic: label.optional(), description: label.optional(), path, count: z.number().int().positive(),
+  id, title: label, level: levelSchema,
+  /** Optional grouping label used instead of the CEFR level on the module page (e.g. "HSK 1급"). */
+  group: label.optional(), topic: label.optional(), description: label.optional(), path, count: z.number().int().positive(),
 })
 export const configSchema = z.object({
   schemaVersion: z.literal(1), locale: localeSchema, direction: z.enum(['ltr', 'rtl']),
@@ -59,7 +61,7 @@ export const itemSchema = z.object({
 })
 
 export const collectionSchema = z.object({
-  schemaVersion: z.literal(1), id, title: label, level: levelSchema, topic: label.optional(), description: label.optional(),
+  schemaVersion: z.literal(1), id, title: label, level: levelSchema, group: label.optional(), topic: label.optional(), description: label.optional(),
   /** Grammar: explanation paragraphs and a short summary list. */
   explanation: z.array(label).optional(), points: z.array(label).optional(),
   items: z.array(itemSchema).min(1),
