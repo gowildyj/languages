@@ -59,6 +59,12 @@ public/media/flags/<flag>.svg                     원형 국기 (flag-icons, MIT
 
 재생·표시 설정과 학습 언어·하루 목표는 localStorage(버전 포함), 최근 학습·듣기, 즐겨찾기, 단어 상태, 들은 항목, 일별 재생 수는 IndexedDB(`languages` DB, 버전 1)에 저장됩니다. 설정 화면에서 JSON 백업(`schemaVersion: 1`)을 내보내고 불러올 수 있으며, 불러올 때 형식을 검증합니다. [브라우저 음성 재생](docs/audio.md)
 
+## 업데이트와 홈 화면 앱
+
+빌드할 때마다 `version.json`(커밋 + 빌드 시각)이 함께 배포됩니다. 앱은 시작할 때, 다시 화면에 나타날 때(홈 화면 앱을 다시 열 때), 그리고 30분마다 이 파일을 캐시 없이 확인합니다. 새 버전이 있으면 상단에 작은 알림이 뜨고, ‘업데이트’를 누르면 같은 화면으로 새로고침합니다. 업데이트 직후에는 완료 알림이 한 번 표시됩니다. 설정 > 앱 정보에서 현재 버전 확인과 수동 업데이트 확인이 가능합니다. 학습 기록과 설정은 브라우저 저장소에 있어 업데이트해도 유지됩니다.
+
+`public/manifest.webmanifest`와 `public/icons/`가 홈 화면 앱의 이름·아이콘·standalone 모드를 정의합니다.
+
 ## GitHub Pages
 
 `.github/workflows/pages.yml`은 `main` 대상 PR에서 검사와 빌드를 실행하고, `main`에 반영되면 같은 검사를 통과한 `dist/`를 배포합니다. 최초 배포 전에 **Settings → Pages → Build and deployment → Source**를 **GitHub Actions**로 설정해야 합니다.
