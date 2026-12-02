@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "th-sentences-hello": {
+      "path": "media/audio/th-TH/th-sentences-hello.mp3",
+      "locale": "th-TH",
+      "hash": "e9be1ebd86879938efd71ddd8ce7ee71b639834ae9cd91ea073f299bdce739af",
+      "voice": "espeak-ng:th"
+    },
+    "th-sentences-thanks": {
+      "path": "media/audio/th-TH/th-sentences-thanks.mp3",
+      "locale": "th-TH",
+      "hash": "49c767d04531eb639d7f3b20056fe41ed62f8eace8768ae4a3fdc7084887b6bd",
+      "voice": "espeak-ng:th"
+    },
+    "th-sentences-water": {
+      "path": "media/audio/th-TH/th-sentences-water.mp3",
+      "locale": "th-TH",
+      "hash": "85f89f8beef789247cb3f1bfa1c9bafabf4afaf33859e2b8090862166e58c9b4",
+      "voice": "espeak-ng:th"
+    },
+    "th-sentences-price": {
+      "path": "media/audio/th-TH/th-sentences-price.mp3",
+      "locale": "th-TH",
+      "hash": "44595522ba4ec84deb42f4a2bc69e7b0afbdb86f8efa8e6058f230312738fb30",
+      "voice": "espeak-ng:th"
+    },
+    "th-vocabulary-water": {
+      "path": "media/audio/th-TH/th-vocabulary-water.mp3",
+      "locale": "th-TH",
+      "hash": "6a5a277ba3378bf9d567e7e842c8399237ac7f4918dd5cb85c668bfeec110b49",
+      "voice": "espeak-ng:th"
+    },
+    "th-vocabulary-coffee": {
+      "path": "media/audio/th-TH/th-vocabulary-coffee.mp3",
+      "locale": "th-TH",
+      "hash": "c208ab03250d9ceab684215cda727d947159f3bd3775f6ad9867b87f40815746",
+      "voice": "espeak-ng:th"
+    },
+    "th-vocabulary-orange": {
+      "path": "media/audio/th-TH/th-vocabulary-orange.mp3",
+      "locale": "th-TH",
+      "hash": "097dab8909a3341e072afc7bdaa480bfb471268a6a3552f93421d6cddfd3ef6c",
+      "voice": "espeak-ng:th"
+    },
+    "th-vocabulary-book": {
+      "path": "media/audio/th-TH/th-vocabulary-book.mp3",
+      "locale": "th-TH",
+      "hash": "5d8e207367b2f5e5671604a8a2f5f7daad1e503bc9f00402e968cdecc91995dd",
+      "voice": "espeak-ng:th"
+    },
+    "th-alphabet-ko-kai": {
+      "path": "media/audio/th-TH/th-alphabet-ko-kai.mp3",
+      "locale": "th-TH",
+      "hash": "75294eaccda8823f22b3b556f646243741b607bb6a05dff3863c96a1fdae5ffe",
+      "voice": "espeak-ng:th"
+    },
+    "th-alphabet-kho-khai": {
+      "path": "media/audio/th-TH/th-alphabet-kho-khai.mp3",
+      "locale": "th-TH",
+      "hash": "a3c94c9e3f4c8b34a93b5a0d264beca3e892d99e7eed7f389d905b84dffe4792",
+      "voice": "espeak-ng:th"
+    },
+    "th-alphabet-kho-khuat": {
+      "path": "media/audio/th-TH/th-alphabet-kho-khuat.mp3",
+      "locale": "th-TH",
+      "hash": "ac93d34ce979d3a118faf2a18bcf994862ba47c242da49931504265acd4e4fd3",
+      "voice": "espeak-ng:th"
+    },
+    "th-alphabet-sara-a": {
+      "path": "media/audio/th-TH/th-alphabet-sara-a.mp3",
+      "locale": "th-TH",
+      "hash": "4239c6b6a41b84cac76812c0caa94afafd3eb8d8c4d8abbbce48a105ffae1dd7",
+      "voice": "espeak-ng:th"
+    },
+    "th-dialogues-ask": {
+      "path": "media/audio/th-TH/th-dialogues-ask.mp3",
+      "locale": "th-TH",
+      "hash": "b513cee825929a816092747f56388d8ed26d2b3bf76e3a9c2a8c41135b7bc195",
+      "voice": "espeak-ng:th"
+    },
+    "th-dialogues-order": {
+      "path": "media/audio/th-TH/th-dialogues-order.mp3",
+      "locale": "th-TH",
+      "hash": "61d5dfe81f519fc4d0bda1dde9aabffd8b357ace2a4b76b9c06670db5b430704",
+      "voice": "espeak-ng:th+f3"
+    },
+    "th-grammar-example": {
+      "path": "media/audio/th-TH/th-grammar-example.mp3",
+      "locale": "th-TH",
+      "hash": "731a8706cffcc0d907b70978a21c82b28d8f12db43976caa86e9ca0c1447a454",
+      "voice": "espeak-ng:th"
+    },
+    "ru-sentences-hello": {
+      "path": "media/audio/ru-RU/ru-sentences-hello.mp3",
+      "locale": "ru-RU",
+      "hash": "e4c7ac0ffa1d177682ac3b953bd6ed79fb7c005dad6668264ff318c83a9fa937",
+      "voice": "espeak-ng:ru"
+    },
+    "ru-sentences-thanks": {
+      "path": "media/audio/ru-RU/ru-sentences-thanks.mp3",
+      "locale": "ru-RU",
+      "hash": "e90bda3eed0ee8917e6536ad981fac06b1f452e276cbc98f0323702499c77690",
+      "voice": "espeak-ng:ru"
+    },
+    "ru-sentences-water": {
+      "path": "media/audio/ru-RU/ru-sentences-water.mp3",
+      "locale": "ru-RU",
+      "hash": "8662d8329b125a7dabff1b595718c249261dca83c896c22e4d4e22c58c533c7c",
+      "voice": "espeak-ng:ru"
+    },
+    "ru-sentences-price": {
+      "path": "media/audio/ru-RU/ru-sentences-price.mp3",
+      "locale": "ru-RU",
+      "hash": "ad0c533d44e7addd8afd5feab17d93fe8a2afc9e62effdab106f1bf3d1f62574",
+      "voice": "espeak-ng:ru"
+    },
+    "ru-vocabulary-water": {
+      "path": "media/audio/ru-RU/ru-vocabulary-water.mp3",
+      "locale": "ru-RU",
+      "hash": "fcb8b8b2acab17d8f45fc5197766cf0aff44de11804572da789a7ff5a7705808",
+      "voice": "espeak-ng:ru"
+    },
+    "ru-vocabulary-coffee": {
+      "path": "media/audio/ru-RU/ru-vocabulary-coffee.mp3",
+      "locale": "ru-RU",
+      "hash": "07171e4b4b44bdcb2189c0a27f56d6ab18fc1b7bd1470cea5aaeab5879e5eac9",
+      "voice": "espeak-ng:ru"
+    },
+    "ru-vocabulary-orange": {
+      "path": "media/audio/ru-RU/ru-vocabulary-orange.mp3",
+      "locale": "ru-RU",
+      "hash": "47120169c16bc3eb15e340a318d2c15c8e29e8c022de8a5f0361ae66f3a4e589",
+      "voice": "espeak-ng:ru"
+    },
+    "ru-vocabulary-book": {
+      "path": "media/audio/ru-RU/ru-vocabulary-book.mp3",
+      "locale": "ru-RU",
+      "hash": "1870191ae4f1ae553ff5c7f08e251951196fdfb8f462311e9ce145e8ba245ed3",
+      "voice": "espeak-ng:ru"
+    },
+    "ru-alphabet-a": {
+      "path": "media/audio/ru-RU/ru-alphabet-a.mp3",
+      "locale": "ru-RU",
+      "hash": "918ef276c12b28a5e068a82a4bb41f6b9354a397fb798959154589b49e23f6ea",
+      "voice": "espeak-ng:ru"
+    },
+    "ru-alphabet-be": {
+      "path": "media/audio/ru-RU/ru-alphabet-be.mp3",
+      "locale": "ru-RU",
+      "hash": "c466108535ccc4d3e919d66ab155858caa93215a2de0fcf08eb3f09bd0142e66",
+      "voice": "espeak-ng:ru"
+    },
+    "ru-alphabet-ve": {
+      "path": "media/audio/ru-RU/ru-alphabet-ve.mp3",
+      "locale": "ru-RU",
+      "hash": "a40ddc7e8b96ae42e723160f86b3295520004fcb52df925ebf14145deb1deef0",
+      "voice": "espeak-ng:ru"
+    },
+    "ru-alphabet-ya": {
+      "path": "media/audio/ru-RU/ru-alphabet-ya.mp3",
+      "locale": "ru-RU",
+      "hash": "95a080c10c97bd20ffb4f5e0246b94595654e8289722de9b1865379223bb8a34",
+      "voice": "espeak-ng:ru"
+    },
+    "ru-dialogues-ask": {
+      "path": "media/audio/ru-RU/ru-dialogues-ask.mp3",
+      "locale": "ru-RU",
+      "hash": "b106afbb1bc9d98b61b560e6bfd42f2d82ec4f90468f78619c313f3054698f93",
+      "voice": "espeak-ng:ru"
+    },
+    "ru-dialogues-order": {
+      "path": "media/audio/ru-RU/ru-dialogues-order.mp3",
+      "locale": "ru-RU",
+      "hash": "ac07b834eec8dedddd78d77e7c45fa18b40319b395445e00f80e2fcea7f55388",
+      "voice": "espeak-ng:ru+f3"
+    },
+    "ru-grammar-example": {
+      "path": "media/audio/ru-RU/ru-grammar-example.mp3",
+      "locale": "ru-RU",
+      "hash": "736aa0eba1d93be382e36e3583695e3386176f7dac4a1bc1318206b1890dd1e3",
+      "voice": "espeak-ng:ru"
+    },
+    "fr-sentences-hello": {
+      "path": "media/audio/fr-FR/fr-sentences-hello.mp3",
+      "locale": "fr-FR",
+      "hash": "495b74fbddc5197a312d2967f7c68d7e957a6d03c41e0a08bee93e2caf470ab2",
+      "voice": "espeak-ng:fr-fr"
+    },
+    "fr-sentences-thanks": {
+      "path": "media/audio/fr-FR/fr-sentences-thanks.mp3",
+      "locale": "fr-FR",
+      "hash": "043b82ebbba2fa84d380eb6d9d9d46ad42d8e9d3884c3a451b2ad576a7b1a127",
+      "voice": "espeak-ng:fr-fr"
+    },
+    "fr-sentences-water": {
+      "path": "media/audio/fr-FR/fr-sentences-water.mp3",
+      "locale": "fr-FR",
+      "hash": "8451f5d1c4069caa16e88133a6f8991d58b9d41deb0c59f91aa1160245cdffd3",
+      "voice": "espeak-ng:fr-fr"
+    },
+    "fr-sentences-price": {
+      "path": "media/audio/fr-FR/fr-sentences-price.mp3",
+      "locale": "fr-FR",
+      "hash": "2ed70d46fabbc0c5775948076b517333a890968073d7cb98ed03e8e048578485",
+      "voice": "espeak-ng:fr-fr"
+    },
+    "fr-vocabulary-water": {
+      "path": "media/audio/fr-FR/fr-vocabulary-water.mp3",
+      "locale": "fr-FR",
+      "hash": "9a6e39b2aba26513f9591d5650236b18d27568ba6ee0f4b01fc3dce0c9c3e543",
+      "voice": "espeak-ng:fr-fr"
+    },
+    "fr-vocabulary-coffee": {
+      "path": "media/audio/fr-FR/fr-vocabulary-coffee.mp3",
+      "locale": "fr-FR",
+      "hash": "c9cbf9fc5f8bf51ce2574fdde725850a40ea5ceb5a22eec4356e5033c33b7a1b",
+      "voice": "espeak-ng:fr-fr"
+    },
+    "fr-vocabulary-orange": {
+      "path": "media/audio/fr-FR/fr-vocabulary-orange.mp3",
+      "locale": "fr-FR",
+      "hash": "0c5689809394a2a7557b0b77f6c9bda54e18e0ae617713c307b5451f3deac6ac",
+      "voice": "espeak-ng:fr-fr"
+    },
+    "fr-vocabulary-book": {
+      "path": "media/audio/fr-FR/fr-vocabulary-book.mp3",
+      "locale": "fr-FR",
+      "hash": "220c34ff0ff1e15dea800ebb3fc62e1231d455e6ffdb16ef19fc0098967fbf36",
+      "voice": "espeak-ng:fr-fr"
+    },
+    "fr-alphabet-e-acute": {
+      "path": "media/audio/fr-FR/fr-alphabet-e-acute.mp3",
+      "locale": "fr-FR",
+      "hash": "4dbe71860b40814ca27c8503d09b8a22d9eb6e7dfae1575f5a4403a9f95fcae6",
+      "voice": "espeak-ng:fr-fr"
+    },
+    "fr-alphabet-u": {
+      "path": "media/audio/fr-FR/fr-alphabet-u.mp3",
+      "locale": "fr-FR",
+      "hash": "70a9fb96636aa66a67e4bf141c0de73eaba7d12ba2cfe42428e03b341c9e9f3b",
+      "voice": "espeak-ng:fr-fr"
+    },
+    "fr-alphabet-ou": {
+      "path": "media/audio/fr-FR/fr-alphabet-ou.mp3",
+      "locale": "fr-FR",
+      "hash": "f290ab4c2a3268f048775ef40b0cf375b93f2e6ddf1f851fd801fb8ce5a65887",
+      "voice": "espeak-ng:fr-fr"
+    },
+    "fr-alphabet-on": {
+      "path": "media/audio/fr-FR/fr-alphabet-on.mp3",
+      "locale": "fr-FR",
+      "hash": "be8a05c75a55b7c049c4194bc6f41af8d3813941c13498098f13f93a9f5c98b8",
+      "voice": "espeak-ng:fr-fr"
+    },
+    "fr-dialogues-ask": {
+      "path": "media/audio/fr-FR/fr-dialogues-ask.mp3",
+      "locale": "fr-FR",
+      "hash": "52186b4962985377328f1e938d2a0cad29d82d1b328205d03c436fc375916ec4",
+      "voice": "espeak-ng:fr-fr"
+    },
+    "fr-dialogues-order": {
+      "path": "media/audio/fr-FR/fr-dialogues-order.mp3",
+      "locale": "fr-FR",
+      "hash": "40c1c3289fdf30faffa1af571c1281def806d13bce5639d63f189a930df4fa7a",
+      "voice": "espeak-ng:fr-fr+f3"
+    },
+    "fr-grammar-example": {
+      "path": "media/audio/fr-FR/fr-grammar-example.mp3",
+      "locale": "fr-FR",
+      "hash": "67713dfa462e83be5d53380c732a8b8c80c458eb6f3a8b7c9d87cd449f93e27f",
+      "voice": "espeak-ng:fr-fr"
+    },
+    "zh-sentences-hello": {
+      "path": "media/audio/zh-CN/zh-sentences-hello.mp3",
+      "locale": "zh-CN",
+      "hash": "07147a4765f8c7c576111b5cbd229df117d9a5e874f9b42f2fc8b71194e1b17f",
+      "voice": "espeak-ng:cmn"
+    },
+    "zh-sentences-thanks": {
+      "path": "media/audio/zh-CN/zh-sentences-thanks.mp3",
+      "locale": "zh-CN",
+      "hash": "a22b0cd9079397735b4a43b90312ea03bc720c47fc946c706598ff3e14ab764c",
+      "voice": "espeak-ng:cmn"
+    },
+    "zh-sentences-water": {
+      "path": "media/audio/zh-CN/zh-sentences-water.mp3",
+      "locale": "zh-CN",
+      "hash": "fcdaa962515f6c4be01c9375c3dd36a14c6847519118d137e4956bc50f83d110",
+      "voice": "espeak-ng:cmn"
+    },
+    "zh-sentences-price": {
+      "path": "media/audio/zh-CN/zh-sentences-price.mp3",
+      "locale": "zh-CN",
+      "hash": "6b5df951490f7739aa2ec81c1047f62247bf03cac69148bc6882a78a11f41ccf",
+      "voice": "espeak-ng:cmn"
+    },
+    "zh-vocabulary-water": {
+      "path": "media/audio/zh-CN/zh-vocabulary-water.mp3",
+      "locale": "zh-CN",
+      "hash": "8ee4c21c8fbb751f7fce1f8445767a3e7cddfd1f6f527303a09d6a101d1ec337",
+      "voice": "espeak-ng:cmn"
+    },
+    "zh-vocabulary-coffee": {
+      "path": "media/audio/zh-CN/zh-vocabulary-coffee.mp3",
+      "locale": "zh-CN",
+      "hash": "0b47dade26b7466da269ba0641d97e1e0d7c66c5830bcb7724d5f46eb5001ff4",
+      "voice": "espeak-ng:cmn"
+    },
+    "zh-vocabulary-orange": {
+      "path": "media/audio/zh-CN/zh-vocabulary-orange.mp3",
+      "locale": "zh-CN",
+      "hash": "c451f4c8e440f3f535651ce7d52b52fed73d8edbf809a125ace03632ccf9e59c",
+      "voice": "espeak-ng:cmn"
+    },
+    "zh-vocabulary-book": {
+      "path": "media/audio/zh-CN/zh-vocabulary-book.mp3",
+      "locale": "zh-CN",
+      "hash": "ac638e6ff9ec0c25ff62dbfdb78967148ab6966d6e559c1317cd0664379d16a5",
+      "voice": "espeak-ng:cmn"
+    },
+    "zh-alphabet-ma-1": {
+      "path": "media/audio/zh-CN/zh-alphabet-ma-1.mp3",
+      "locale": "zh-CN",
+      "hash": "3b7de1f128ad7a1986cfb8884c4bfcba08eb40a22c595d3f4ba9a56d10ffd317",
+      "voice": "espeak-ng:cmn"
+    },
+    "zh-alphabet-ma-2": {
+      "path": "media/audio/zh-CN/zh-alphabet-ma-2.mp3",
+      "locale": "zh-CN",
+      "hash": "3495c2a0e75e900a8fc837785901d38ba981c302de9d6eb0440023ff290ef72a",
+      "voice": "espeak-ng:cmn"
+    },
+    "zh-alphabet-ma-3": {
+      "path": "media/audio/zh-CN/zh-alphabet-ma-3.mp3",
+      "locale": "zh-CN",
+      "hash": "b943d92c752a1ecf35690393787648a7af99138cd832f10fa23b67cf3e07ab5e",
+      "voice": "espeak-ng:cmn"
+    },
+    "zh-alphabet-ma-4": {
+      "path": "media/audio/zh-CN/zh-alphabet-ma-4.mp3",
+      "locale": "zh-CN",
+      "hash": "7e146e785bd0763cc6549ef6666700b8f90f06b65c1fc81f6d56fb8087065620",
+      "voice": "espeak-ng:cmn"
+    },
+    "zh-dialogues-ask": {
+      "path": "media/audio/zh-CN/zh-dialogues-ask.mp3",
+      "locale": "zh-CN",
+      "hash": "132bfda04bf87c544a7cd1709b462ad70c8a81be86e8449db20070dc94a39f6a",
+      "voice": "espeak-ng:cmn"
+    },
+    "zh-dialogues-order": {
+      "path": "media/audio/zh-CN/zh-dialogues-order.mp3",
+      "locale": "zh-CN",
+      "hash": "90f69fbb6481e64e9dfcd4b6abe2c2b06e555f6e05cb265b1308c607a9e9244b",
+      "voice": "espeak-ng:cmn+f3"
+    },
+    "zh-grammar-example": {
+      "path": "media/audio/zh-CN/zh-grammar-example.mp3",
+      "locale": "zh-CN",
+      "hash": "485de2a5303ec63fff43ecd44cece9f89e4986cf929f8b9d11b588dc17cb56c5",
+      "voice": "espeak-ng:cmn"
+    }
+  }
+}

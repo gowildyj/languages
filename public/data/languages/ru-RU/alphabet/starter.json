@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-alphabet-starter",
+  "title": "문자와 소리",
+  "items": [
+    {
+      "id": "ru-alphabet-a",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "text": "А а",
+      "translation": "키릴 문자 아",
+      "level": "A1",
+      "audioRef": "ru-alphabet-a",
+      "pronunciation": "а",
+      "note": "입을 벌려 내는 /a/",
+      "speechText": "а"
+    },
+    {
+      "id": "ru-alphabet-be",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "text": "Б б",
+      "translation": "키릴 문자 베",
+      "level": "A1",
+      "audioRef": "ru-alphabet-be",
+      "pronunciation": "бэ",
+      "note": "유성 자음 /b/",
+      "speechText": "бэ"
+    },
+    {
+      "id": "ru-alphabet-ve",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "text": "В в",
+      "translation": "키릴 문자 베 (v)",
+      "level": "A1",
+      "audioRef": "ru-alphabet-ve",
+      "pronunciation": "вэ",
+      "note": "윗니를 아랫입술에 대고 내는 /v/",
+      "speechText": "вэ"
+    },
+    {
+      "id": "ru-alphabet-ya",
+      "locale": "ru-RU",
+      "type": "alphabet",
+      "text": "Я я",
+      "translation": "키릴 문자 야",
+      "level": "A1",
+      "audioRef": "ru-alphabet-ya",
+      "pronunciation": "я",
+      "note": "단어 첫머리에서는 /ja/로 들립니다.",
+      "speechText": "я"
+    }
+  ]
+}
