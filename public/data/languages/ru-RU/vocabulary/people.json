@@ -25,11 +25,7 @@
           "translation": "이쪽은 제 친구 안톤이에요.",
           "pronunciation": "éta moy druk antón"
         }
-      ],
-      "image": {
-        "path": "media/images/friend.webp",
-        "alt": "벤치에 앉아 이야기하는 두 친구"
-      }
+      ]
     },
     {
       "id": "ru-vocabulary-people-teacher",
@@ -50,11 +46,7 @@
           "translation": "우리 선생님은 아주 친절해요.",
           "pronunciation": "nash uchítel’ óchen’ dóbryy"
         }
-      ],
-      "image": {
-        "path": "media/images/teacher.webp",
-        "alt": "아이들에게 식물을 설명하는 선생님"
-      }
+      ]
     },
     {
       "id": "ru-vocabulary-people-cat",
@@ -75,11 +67,7 @@
           "translation": "저는 고양이가 있어요.",
           "pronunciation": "u minyá yest’ kóshka"
         }
-      ],
-      "image": {
-        "path": "media/images/cat.webp",
-        "alt": "쿠션에 누운 고양이"
-      }
+      ]
     },
     {
       "id": "ru-vocabulary-people-dog",
@@ -100,11 +88,7 @@
           "translation": "개가 자고 있어요.",
           "pronunciation": "sabáka spit"
         }
-      ],
-      "image": {
-        "path": "media/images/dog.webp",
-        "alt": "목줄을 한 개"
-      }
+      ]
     }
   ]
 }

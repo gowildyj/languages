@@ -26,11 +26,7 @@
           "translation": "밥 먹었어요?",
           "pronunciation": "nǐ chī fàn le ma"
         }
-      ],
-      "image": {
-        "path": "media/images/eat.webp",
-        "alt": "멜론을 먹는 아이"
-      }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk1-verbs-he",
@@ -50,11 +46,7 @@
           "translation": "저는 차를 마셔요.",
           "pronunciation": "wǒ hē chá"
         }
-      ],
-      "image": {
-        "path": "media/images/drink.webp",
-        "alt": "유리잔으로 물을 마시는 사람"
-      }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk1-verbs-kan",
@@ -74,11 +66,7 @@
           "translation": "저는 영화 보는 걸 좋아해요.",
           "pronunciation": "wǒ xǐhuan kàn diànyǐng"
         }
-      ],
-      "image": {
-        "path": "media/images/look.webp",
-        "alt": "창밖의 새를 바라보는 사람"
-      }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk1-verbs-ting",
@@ -98,11 +86,7 @@
           "translation": "저는 음악을 듣고 있어요.",
           "pronunciation": "wǒ zài tīng yīnyuè"
         }
-      ],
-      "image": {
-        "path": "media/images/listen.webp",
-        "alt": "이야기에 귀 기울이는 아이"
-      }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk1-verbs-shuo",
@@ -122,11 +106,7 @@
           "translation": "중국어 할 줄 알아요?",
           "pronunciation": "nǐ huì shuō Hànyǔ ma"
         }
-      ],
-      "image": {
-        "path": "media/images/speak.webp",
-        "alt": "손짓하며 이야기하는 사람"
-      }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk1-verbs-du",
@@ -146,11 +126,7 @@
           "translation": "이 글자를 읽어 주세요.",
           "pronunciation": "qǐng dú zhège zì"
         }
-      ],
-      "image": {
-        "path": "media/images/read.webp",
-        "alt": "책을 읽는 사람"
-      }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk1-verbs-xie",
@@ -170,11 +146,7 @@
           "translation": "제 이름을 쓸 줄 알아요.",
           "pronunciation": "wǒ huì xiě wǒ de míngzi"
         }
-      ],
-      "image": {
-        "path": "media/images/write.webp",
-        "alt": "연필로 노트에 쓰는 사람"
-      }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk1-verbs-qu",
@@ -235,11 +207,7 @@
           "translation": "책 한 권 사고 싶어요.",
           "pronunciation": "wǒ xiǎng mǎi yì běn shū"
         }
-      ],
-      "image": {
-        "path": "media/images/buy.webp",
-        "alt": "빵집에서 빵을 사는 손님"
-      }
+      ]
     }
   ]
 }

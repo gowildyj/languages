@@ -26,11 +26,7 @@
           "translation": "우리 아빠는 의사예요.",
           "pronunciation": "wǒ bàba shì yīshēng"
         }
-      ],
-      "image": {
-        "path": "media/images/father.webp",
-        "alt": "아이에게 자전거 헬멧을 씌워 주는 아빠"
-      }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-01-0005",
@@ -178,11 +174,7 @@
           "translation": "저는 택시를 타고 호텔에 가요.",
           "pronunciation": "wǒ zuò chūzūchē qù jiǔdiàn"
         }
-      ],
-      "image": {
-        "path": "media/images/taxi.webp",
-        "alt": "승객이 자동차에 타도록 문을 열어 주는 택시 기사"
-      }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-01-0027",
@@ -343,11 +335,7 @@
           "translation": "그는 아들이 하나 있어요.",
           "pronunciation": "tā yǒu yí ge érzi"
         }
-      ],
-      "image": {
-        "path": "media/images/son.webp",
-        "alt": "부모의 손을 잡고 걷는 아들"
-      }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-01-0050",
@@ -467,11 +455,7 @@
           "translation": "이 강아지 정말 귀여워요.",
           "pronunciation": "zhè zhī gǒu hěn kě’ài"
         }
-      ],
-      "image": {
-        "path": "media/images/dog.webp",
-        "alt": "목줄을 한 개"
-      }
+      ]
     }
   ]
 }

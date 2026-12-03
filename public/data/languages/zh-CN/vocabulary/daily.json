@@ -49,11 +49,7 @@
           "translation": "우리 집은 가까워요.",
           "pronunciation": "wǒ jiā hěn jìn"
         }
-      ],
-      "image": {
-        "path": "media/images/house.webp",
-        "alt": "현관에 가족이 서 있는 집"
-      }
+      ]
     },
     {
       "id": "zh-vocabulary-daily-school",
@@ -74,11 +70,7 @@
           "translation": "우리 학교는 커요.",
           "pronunciation": "wǒmen de xuéxiào hěn dà"
         }
-      ],
-      "image": {
-        "path": "media/images/school.webp",
-        "alt": "교실에서 수업을 듣는 학생들"
-      }
+      ]
     },
     {
       "id": "zh-vocabulary-daily-today",
