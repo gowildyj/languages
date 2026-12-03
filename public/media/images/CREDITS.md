@@ -1,6 +1,6 @@
 # 이미지 출처 / Image credits
 
-아래 31개 WebP는 Word Atlas의 AI 생성 삽화입니다. 원본 512×512 WebP를 그대로 사용했으며 파일명 이외의 변경은 없습니다.
+아래 49개 WebP는 Word Atlas의 AI 생성 삽화입니다. 원본 512×512 WebP를 그대로 사용했으며 파일명 이외의 변경은 없습니다.
 
 **Word Atlas contributors（词光） — CC BY 4.0**
 
@@ -41,3 +41,23 @@
 | read.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/read.webp |
 | write.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/write.webp |
 | buy.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/buy.webp |
+| sing.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/sing.webp |
+| dance.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/dance.webp |
+| travel.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/travel.webp |
+| exercise.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/exercise.webp |
+| swim.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/swim.webp |
+| run.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/run.webp |
+| football.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/football.webp |
+| basketball.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/basketball.webp |
+| wake.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/wake.webp |
+| sadness.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/sadness.webp |
+| angry.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/angry.webp |
+| worried.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/worried.webp |
+| afraid.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/afraid.webp |
+| satisfied.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/satisfied.webp |
+| anxious.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/anxious.webp |
+| commute.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/commute.webp |
+| strange.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/strange.webp |
+| simple.webp | https://github.com/designfuchen/word-atlas/blob/main/public/atlas/img/simple.webp |
+
+`number-1.svg` ~ `number-10.svg`는 숫자 학습용으로 이 프로젝트에 직접 작성한 원 개수 도식입니다. 외부 이미지가 아닙니다.
