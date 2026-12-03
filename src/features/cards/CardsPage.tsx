@@ -49,10 +49,22 @@ export function CardsPage() {
   const queueId = `cards:${unitId}`
   const autoplay = playback.mode === 'queue' && playback.queueId === queueId
   // While auto-playing, the audio queue drives which card is shown.
-  useEffect(() => audio.subscribe(() => {
-    const snapshot = audio.snapshot()
-    if (snapshot.mode === 'queue' && snapshot.queueId === queueId) setIndex(snapshot.index)
-  }), [queueId])
+  // Cards fully heard in auto mode stay revealed — including the last one after the queue ends.
+  const [heard, setHeard] = useState<string[]>([])
+  useEffect(() => {
+    let current: string | undefined
+    return audio.subscribe(() => {
+      const snapshot = audio.snapshot()
+      const mine = snapshot.mode === 'queue' && snapshot.queueId === queueId
+      const finished = current && (!mine || snapshot.track?.id !== current)
+      if (finished) {
+        const id = current!
+        setHeard((list) => list.includes(id) ? list : [...list, id])
+      }
+      current = mine && snapshot.phase !== 'idle' ? snapshot.track?.id : undefined
+      if (mine) setIndex(snapshot.index)
+    })
+  }, [queueId])
 
   if (invalid) return <Navigate replace to="/languages" />
   if (config.value && !unit) return <Navigate replace to={`/learn/${param}`} />
@@ -69,6 +81,7 @@ export function CardsPage() {
     setDeck(ordered.slice(0, setup.count || ordered.length))
     setIndex(0)
     setResults({})
+    setHeard([])
   }
 
   if (!deck) {
@@ -146,9 +159,10 @@ export function CardsPage() {
     audio.playQueue(deck.map((entry) => toTrack(entry)), { ...settingsStore.get(), shuffle: false, loop: false }, queueId, index)
   }
   // In auto mode the answer appears once the card has been heard (after the first utterance or during the meaning).
-  const autoReveal = autoplay && playback.track?.id === item.id && (playback.part !== 'original' || playback.repetition > 1 || playback.phase === 'waiting')
+  const autoReveal = heard.includes(item.id) ||
+    (autoplay && playback.track?.id === item.id && (playback.part !== 'original' || playback.repetition > 1 || playback.phase === 'waiting'))
   return <FocusFrame fixed close={close} top={<>
-    <ProgressBar value={index / deck.length} label="카드 진행" tone="bg-success" className="flex-1" />
+    <ProgressBar value={(index + 1) / deck.length} label="카드 진행" tone="bg-success" className="flex-1" />
     <span className="text-sm font-bold text-ink-2 tabular-nums">{index + 1}/{deck.length}</span>
     <button type="button" onClick={toggleAuto} aria-pressed={autoplay} aria-label={autoplay ? '자동 재생 멈추기' : '자동 재생'}
       className={cx('inline-flex min-h-10 items-center gap-1.5 rounded-full px-3 text-sm font-bold', autoplay ? 'bg-primary text-white' : 'bg-primary-soft text-primary')}>
@@ -189,7 +203,8 @@ function Flashcard({ item, front, forceReveal }: { item: LessonItem; front: 'ori
   const back = front === 'original' ? meaning : original
   const reveal = (event: React.SyntheticEvent) => { event.stopPropagation(); setRevealed(!revealedByTap) }
   return <div className="card relative flex min-h-0 flex-1 flex-col overflow-hidden">
-    {item.image && <img src={asset(item.image.path)} alt={item.image.alt} className="min-h-0 w-full flex-[1.1] bg-bg-2 object-cover" />}
+    {/* Fixed frame: 4:3, at most 40% of the screen height, centre-cropped (see docs/images.md). */}
+    {item.image && <img src={asset(item.image.path)} alt={item.image.alt} className="aspect-[4/3] max-h-[40dvh] w-full shrink-0 bg-bg-2 object-cover object-center" />}
     <div {...playableProps(track)} className="flex min-h-0 flex-1 cursor-pointer flex-col items-center justify-center gap-4 overflow-hidden px-5 py-5 text-center">
       {front === 'original' ? original : meaning}
       <div role="button" tabIndex={0} onClick={reveal} aria-label={revealed ? '답 가리기' : '답 보기'}

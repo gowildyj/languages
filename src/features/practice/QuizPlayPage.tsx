@@ -160,23 +160,24 @@ export function QuizPlayPage() {
     </div>
 
     <div className="sticky bottom-0 z-10 -mx-4 mt-6 bg-bg px-4">
-    {checked ? <button type="button" onClick={() => playTrack(toTrack(item))} aria-label={`${item.text} 듣기`}
-      className={cx('animate-slide-up -mx-4 block w-[calc(100%+2rem)] border-t-2 px-4 pt-4 pb-1 text-left', correct ? 'border-success/30 bg-success-soft' : 'border-danger/30 bg-danger-soft')} role="status">
-      <span className="mx-auto block max-w-xl">
-        <span className={cx('flex items-center gap-2 text-xl font-extrabold', correct ? 'text-success' : 'text-danger')}>{correct ? '정답이에요!' : '아쉬워요'}<Volume2 size={20} className="opacity-70" /></span>
-        <span lang={item.locale} className="study-text mt-1 block text-[18px] font-bold">{item.text}</span>
-        {item.pronunciation && <span className="block text-sm text-ink-2">{item.pronunciation}</span>}
-        <span className="block text-[15px] font-semibold text-ink-2">{item.translation}</span>
-      </span>
-    </button> : null}
-    <FocusFooter>
-      {checked ? <button type="button" autoFocus onClick={next} className={cx('btn w-full', correct ? 'btn-success' : 'btn-danger')}>계속</button>
-        : written ? <div className="grid grid-cols-2 gap-3">
+    {checked
+      ? <div role="status" className={cx('animate-slide-up safe-bottom -mx-4 border-t-2 px-4 pt-4 pb-4', correct ? 'border-success/30 bg-success-soft' : 'border-danger/30 bg-danger-soft')}>
+        {/* One coloured panel: verdict (tap to hear the answer) and the continue button, no gap or divider between. */}
+        <button type="button" onClick={() => playTrack(toTrack(item))} aria-label={`${item.text} 듣기`} className="block w-full rounded-xl text-left">
+          <span className={cx('flex items-center gap-2 text-xl font-extrabold', correct ? 'text-success' : 'text-danger')}>{correct ? '정답이에요!' : '아쉬워요'}<Volume2 size={20} className="opacity-70" /></span>
+          <span lang={item.locale} className="study-text mt-1 block text-[18px] font-bold">{item.text}</span>
+          {item.pronunciation && <span className="block text-sm text-ink-2">{item.pronunciation}</span>}
+          <span className="block text-[15px] font-semibold text-ink-2">{item.translation}</span>
+        </button>
+        <button type="button" autoFocus onClick={next} className={cx('btn mt-4 w-full', correct ? 'btn-success' : 'btn-danger')}>계속</button>
+      </div>
+      : <FocusFooter>
+        {written ? <div className="grid grid-cols-2 gap-3">
           <button type="button" onClick={() => grade('wrong')} className="btn btn-ghost">모르겠어요</button>
           <button type="button" disabled={!answer.text.trim()} onClick={() => grade(isCorrectWritten(item, answer.text) ? 'correct' : 'wrong')} className="btn btn-success">확인</button>
         </div>
           : <p className="py-3 text-center text-sm font-semibold text-ink-3">답을 누르면 바로 채점돼요</p>}
-    </FocusFooter>
+      </FocusFooter>}
     </div>
   </FocusFrame>
 }
