@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "men"
-      }
+      },
+      "examples": [
+        {
+          "text": "同学们好！",
+          "translation": "학생 여러분 안녕하세요!",
+          "pronunciation": "tóngxuémen hǎo"
+        }
+      ]
     }
   ]
 }

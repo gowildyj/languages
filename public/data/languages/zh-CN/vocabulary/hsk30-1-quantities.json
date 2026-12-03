@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yíxià"
-      }
+      },
+      "examples": [
+        {
+          "text": "请看一下。",
+          "translation": "잠깐 봐 주세요.",
+          "pronunciation": "qǐng kàn yíxià"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-quantities-0261",
@@ -33,7 +40,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yìdiǎnr"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想喝一点儿水。",
+          "translation": "물을 조금 마시고 싶어요.",
+          "pronunciation": "wǒ xiǎng hē yìdiǎnr shuǐ"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-quantities-0262",
@@ -47,7 +61,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yìxiē"
-      }
+      },
+      "examples": [
+        {
+          "text": "我买了一些水果。",
+          "translation": "과일을 좀 샀어요.",
+          "pronunciation": "wǒ mǎi le yìxiē shuǐguǒ"
+        }
+      ]
     }
   ]
 }

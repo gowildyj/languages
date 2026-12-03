@@ -40,7 +40,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "báitiān"
-      }
+      },
+      "examples": [
+        {
+          "text": "我白天工作。",
+          "translation": "저는 낮에 일해요.",
+          "pronunciation": "wǒ báitiān gōngzuò"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0008",
@@ -54,7 +61,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bāozi"
-      }
+      },
+      "examples": [
+        {
+          "text": "我要两个包子。",
+          "translation": "찐빵 두 개 주세요.",
+          "pronunciation": "wǒ yào liǎng ge bāozi"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0009",
@@ -68,7 +82,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bēizi"
-      }
+      },
+      "examples": [
+        {
+          "text": "这是我的杯子。",
+          "translation": "이건 제 컵이에요.",
+          "pronunciation": "zhè shì wǒ de bēizi"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0011",
@@ -82,7 +103,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "biān"
-      }
+      },
+      "examples": [
+        {
+          "text": "你坐我这边吧。",
+          "translation": "제 쪽에 앉으세요.",
+          "pronunciation": "nǐ zuò wǒ zhè biān ba"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0012",
@@ -96,7 +124,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bìng"
-      }
+      },
+      "examples": [
+        {
+          "text": "他的病好了。",
+          "translation": "그의 병이 나았어요.",
+          "pronunciation": "tā de bìng hǎo le"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0016",
@@ -110,7 +145,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cài"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个菜很好吃。",
+          "translation": "이 요리는 맛있어요.",
+          "pronunciation": "zhè ge cài hěn hǎochī"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0017",
@@ -124,7 +166,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chá"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想喝茶。",
+          "translation": "차를 마시고 싶어요.",
+          "pronunciation": "wǒ xiǎng hē chá"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0019",
@@ -138,7 +187,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chāoshì"
-      }
+      },
+      "examples": [
+        {
+          "text": "我去超市买水果。",
+          "translation": "슈퍼마켓에 과일을 사러 가요.",
+          "pronunciation": "wǒ qù chāoshì mǎi shuǐguǒ"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0020",
@@ -152,7 +208,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chē"
-      }
+      },
+      "examples": [
+        {
+          "text": "这是我的车。",
+          "translation": "이건 제 차예요.",
+          "pronunciation": "zhè shì wǒ de chē"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0022",
@@ -188,7 +251,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàxué"
-      }
+      },
+      "examples": [
+        {
+          "text": "他在大学学习。",
+          "translation": "그는 대학교에서 공부해요.",
+          "pronunciation": "tā zài dàxué xuéxí"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0028",
@@ -202,7 +272,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàxuéshēng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我是大学生。",
+          "translation": "저는 대학생이에요.",
+          "pronunciation": "wǒ shì dàxuéshēng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0032",
@@ -216,7 +293,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dìdi"
-      }
+      },
+      "examples": [
+        {
+          "text": "弟弟在看电视。",
+          "translation": "남동생은 텔레비전을 보고 있어요.",
+          "pronunciation": "dìdi zài kàn diànshì"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0034",
@@ -230,7 +314,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "diàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "那家店很大。",
+          "translation": "저 가게는 커요.",
+          "pronunciation": "nà jiā diàn hěn dà"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0035",
@@ -244,7 +335,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "diànhuà"
-      }
+      },
+      "examples": [
+        {
+          "text": "这是他的电话。",
+          "translation": "이것은 그의 전화번호예요.",
+          "pronunciation": "zhè shì tā de diànhuà"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0036",
@@ -258,7 +356,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "diànnǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "我的电脑很新。",
+          "translation": "제 컴퓨터는 새것이에요.",
+          "pronunciation": "wǒ de diànnǎo hěn xīn"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0037",
@@ -272,7 +377,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "diànshì"
-      }
+      },
+      "examples": [
+        {
+          "text": "爸爸在看电视。",
+          "translation": "아빠는 텔레비전을 보고 계세요.",
+          "pronunciation": "bàba zài kàn diànshì"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0038",
@@ -286,7 +398,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "diànyǐng"
-      }
+      },
+      "examples": [
+        {
+          "text": "电影很好看。",
+          "translation": "영화가 재미있어요.",
+          "pronunciation": "diànyǐng hěn hǎokàn"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0039",
@@ -300,7 +419,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "diànyǐngyuàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们去电影院吧。",
+          "translation": "우리 영화관에 가요.",
+          "pronunciation": "wǒmen qù diànyǐngyuàn ba"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0040",
@@ -314,7 +440,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dōngxi"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想买东西。",
+          "translation": "물건을 사고 싶어요.",
+          "pronunciation": "wǒ xiǎng mǎi dōngxi"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0048",
@@ -349,7 +482,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们吃饭吧。",
+          "translation": "우리 밥 먹어요.",
+          "pronunciation": "wǒmen chīfàn ba"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0051",
@@ -363,7 +503,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fàndiàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们在饭店吃饭。",
+          "translation": "우리는 식당에서 밥을 먹어요.",
+          "pronunciation": "wǒmen zài fàndiàn chīfàn"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0052",
@@ -377,7 +524,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fángjiān"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个房间很小。",
+          "translation": "이 방은 작아요.",
+          "pronunciation": "zhè ge fángjiān hěn xiǎo"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0054",
@@ -391,7 +545,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fēijī"
-      }
+      },
+      "examples": [
+        {
+          "text": "我坐飞机去中国。",
+          "translation": "비행기를 타고 중국에 가요.",
+          "pronunciation": "wǒ zuò fēijī qù zhōngguó"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0058",
@@ -405,7 +566,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gē"
-      }
+      },
+      "examples": [
+        {
+          "text": "这歌很好听。",
+          "translation": "이 노래는 듣기 좋아요.",
+          "pronunciation": "zhè gē hěn hǎotīng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0059",
@@ -419,7 +587,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gēge"
-      }
+      },
+      "examples": [
+        {
+          "text": "哥哥在公司工作。",
+          "translation": "오빠는 회사에서 일해요.",
+          "pronunciation": "gēge zài gōngsī gōngzuò"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0062",
@@ -433,7 +608,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gōngsī"
-      }
+      },
+      "examples": [
+        {
+          "text": "我在这家公司工作。",
+          "translation": "저는 이 회사에서 일해요.",
+          "pronunciation": "wǒ zài zhè jiā gōngsī gōngzuò"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0064",
@@ -469,7 +651,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "guó"
-      }
+      },
+      "examples": [
+        {
+          "text": "你是哪国人？",
+          "translation": "어느 나라 사람이에요?",
+          "pronunciation": "nǐ shì nǎ guó rén"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0068",
@@ -483,7 +672,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "háizi"
-      }
+      },
+      "examples": [
+        {
+          "text": "孩子在睡觉。",
+          "translation": "아이는 자고 있어요.",
+          "pronunciation": "háizi zài shuìjiào"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0069",
@@ -497,7 +693,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "Hànyǔ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我会说汉语。",
+          "translation": "저는 중국어를 할 줄 알아요.",
+          "pronunciation": "wǒ huì shuō hànyǔ"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0070",
@@ -511,7 +714,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "Hànzì"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个汉字怎么写？",
+          "translation": "이 한자는 어떻게 써요?",
+          "pronunciation": "zhè ge hànzì zěnme xiě"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0076",
@@ -525,7 +735,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hào"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天是几号？",
+          "translation": "오늘은 며칠이에요?",
+          "pronunciation": "jīntiān shì jǐ hào"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0080",
@@ -539,7 +756,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hòu"
-      }
+      },
+      "examples": [
+        {
+          "text": "三天后见。",
+          "translation": "사흘 뒤에 만나요.",
+          "pronunciation": "sān tiān hòu jiàn"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0083",
@@ -553,7 +777,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huǒchē"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们坐火车去。",
+          "translation": "우리는 기차를 타고 가요.",
+          "pronunciation": "wǒmen zuò huǒchē qù"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0084",
@@ -567,7 +798,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jīdàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我早上吃鸡蛋。",
+          "translation": "아침에 달걀을 먹어요.",
+          "pronunciation": "wǒ zǎoshang chī jīdàn"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0086",
@@ -602,7 +840,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiārén"
-      }
+      },
+      "examples": [
+        {
+          "text": "我的家人都很好。",
+          "translation": "우리 가족은 모두 잘 지내요.",
+          "pronunciation": "wǒ de jiārén dōu hěn hǎo"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0090",
@@ -616,7 +861,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiǎozi"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们吃饺子吧。",
+          "translation": "우리 만두 먹어요.",
+          "pronunciation": "wǒmen chī jiǎozi ba"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0092",
@@ -630,7 +882,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiějie"
-      }
+      },
+      "examples": [
+        {
+          "text": "姐姐是老师。",
+          "translation": "언니는 선생님이에요.",
+          "pronunciation": "jiějie shì lǎoshī"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0093",
@@ -644,7 +903,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jīnnián"
-      }
+      },
+      "examples": [
+        {
+          "text": "我今年二十岁。",
+          "translation": "저는 올해 스무 살이에요.",
+          "pronunciation": "wǒ jīnnián èrshí suì"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0094",
@@ -679,7 +945,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kè"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天有汉语课。",
+          "translation": "오늘 중국어 수업이 있어요.",
+          "pronunciation": "jīntiān yǒu hànyǔ kè"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0104",
@@ -693,7 +966,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kǒu"
-      }
+      },
+      "examples": [
+        {
+          "text": "我家有四口人。",
+          "translation": "우리 가족은 네 명이에요.",
+          "pronunciation": "wǒ jiā yǒu sì kǒu rén"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0107",
@@ -729,7 +1009,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "他在房间里。",
+          "translation": "그는 방 안에 있어요.",
+          "pronunciation": "tā zài fángjiān lǐ"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0114",
@@ -786,7 +1073,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "mèimei"
-      }
+      },
+      "examples": [
+        {
+          "text": "妹妹今年八岁。",
+          "translation": "여동생은 올해 여덟 살이에요.",
+          "pronunciation": "mèimei jīnnián bā suì"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0125",
@@ -822,7 +1116,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "miànbāo"
-      }
+      },
+      "examples": [
+        {
+          "text": "我早上吃面包。",
+          "translation": "아침에 빵을 먹어요.",
+          "pronunciation": "wǒ zǎoshang chī miànbāo"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0127",
@@ -836,7 +1137,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "miàntiáor"
-      }
+      },
+      "examples": [
+        {
+          "text": "我喜欢吃面条儿。",
+          "translation": "국수를 먹는 것을 좋아해요.",
+          "pronunciation": "wǒ xǐhuan chī miàntiáor"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0128",
@@ -850,7 +1158,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "míngnián"
-      }
+      },
+      "examples": [
+        {
+          "text": "我明年去中国。",
+          "translation": "내년에 중국에 가요.",
+          "pronunciation": "wǒ míngnián qù zhōngguó"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0129",
@@ -885,7 +1200,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "míngzi"
-      }
+      },
+      "examples": [
+        {
+          "text": "你的名字是什么？",
+          "translation": "이름이 뭐예요?",
+          "pronunciation": "nǐ de míngzi shì shénme"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0143",
@@ -899,7 +1221,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nánpéngyou"
-      }
+      },
+      "examples": [
+        {
+          "text": "他是我的男朋友。",
+          "translation": "그는 제 남자 친구예요.",
+          "pronunciation": "tā shì wǒ de nánpéngyou"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0149",
@@ -913,7 +1242,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nián"
-      }
+      },
+      "examples": [
+        {
+          "text": "我在中国住了一年。",
+          "translation": "중국에서 1년 살았어요.",
+          "pronunciation": "wǒ zài zhōngguó zhù le yì nián"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0151",
@@ -927,7 +1263,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "niúnǎi"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想喝牛奶。",
+          "translation": "우유를 마시고 싶어요.",
+          "pronunciation": "wǒ xiǎng hē niúnǎi"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0153",
@@ -962,7 +1305,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǚpéngyou"
-      }
+      },
+      "examples": [
+        {
+          "text": "她是我的女朋友。",
+          "translation": "그녀는 제 여자 친구예요.",
+          "pronunciation": "tā shì wǒ de nǚpéngyou"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0155",
@@ -976,7 +1326,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǚshì"
-      }
+      },
+      "examples": [
+        {
+          "text": "王女士，您好！",
+          "translation": "왕 여사님, 안녕하세요!",
+          "pronunciation": "wáng nǚshì, nín hǎo"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0156",
@@ -1012,7 +1369,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "píngguǒ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我喜欢吃苹果。",
+          "translation": "저는 사과를 먹는 것을 좋아해요.",
+          "pronunciation": "wǒ xǐhuan chī píngguǒ"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0163",
@@ -1026,7 +1390,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qián"
-      }
+      },
+      "examples": [
+        {
+          "text": "三天前我在中国。",
+          "translation": "사흘 전에 중국에 있었어요.",
+          "pronunciation": "sān tiān qián wǒ zài zhōngguó"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0164",
@@ -1040,7 +1411,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qián"
-      }
+      },
+      "examples": [
+        {
+          "text": "我没有钱。",
+          "translation": "저는 돈이 없어요.",
+          "pronunciation": "wǒ méiyǒu qián"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0168",
@@ -1054,7 +1432,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qùnián"
-      }
+      },
+      "examples": [
+        {
+          "text": "我去年是学生。",
+          "translation": "작년에 저는 학생이었어요.",
+          "pronunciation": "wǒ qùnián shì xuésheng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0170",
@@ -1089,7 +1474,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shāngdiàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我去商店买衣服。",
+          "translation": "상점에 옷을 사러 가요.",
+          "pronunciation": "wǒ qù shāngdiàn mǎi yīfu"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0175",
@@ -1103,7 +1495,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "书在桌子上。",
+          "translation": "책은 책상 위에 있어요.",
+          "pronunciation": "shū zài zhuōzi shàng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0178",
@@ -1117,7 +1516,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shàngwǔ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我上午有课。",
+          "translation": "오전에 수업이 있어요.",
+          "pronunciation": "wǒ shàngwǔ yǒu kè"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0185",
@@ -1131,7 +1537,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shíhou"
-      }
+      },
+      "examples": [
+        {
+          "text": "吃饭的时候不要看手机。",
+          "translation": "밥 먹을 때 휴대전화를 보지 마세요.",
+          "pronunciation": "chīfàn de shíhou bú yào kàn shǒujī"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0186",
@@ -1145,7 +1558,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shíjiān"
-      }
+      },
+      "examples": [
+        {
+          "text": "你有时间吗？",
+          "translation": "시간 있어요?",
+          "pronunciation": "nǐ yǒu shíjiān ma"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0187",
@@ -1159,7 +1579,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shì"
-      }
+      },
+      "examples": [
+        {
+          "text": "你有什么事？",
+          "translation": "무슨 일이 있어요?",
+          "pronunciation": "nǐ yǒu shénme shì"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0189",
@@ -1173,7 +1600,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shǒujī"
-      }
+      },
+      "examples": [
+        {
+          "text": "这是我的手机。",
+          "translation": "이건 제 휴대전화예요.",
+          "pronunciation": "zhè shì wǒ de shǒujī"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0190",
@@ -1213,7 +1647,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shūdiàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我去书店买书。",
+          "translation": "서점에 책을 사러 가요.",
+          "pronunciation": "wǒ qù shūdiàn mǎi shū"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0192",
@@ -1253,7 +1694,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shuǐguǒ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我喜欢吃水果。",
+          "translation": "저는 과일을 좋아해요.",
+          "pronunciation": "wǒ xǐhuan chī shuǐguǒ"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0207",
@@ -1267,7 +1715,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tiān"
-      }
+      },
+      "examples": [
+        {
+          "text": "我在这儿住三天。",
+          "translation": "여기에 사흘 묵어요.",
+          "pronunciation": "wǒ zài zhèr zhù sān tiān"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0208",
@@ -1281,7 +1736,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tiānqì"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天天气怎么样？",
+          "translation": "오늘 날씨가 어때요?",
+          "pronunciation": "jīntiān tiānqì zěnmeyàng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0211",
@@ -1316,7 +1778,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wài"
-      }
+      },
+      "examples": [
+        {
+          "text": "他在房间外。",
+          "translation": "그는 방 밖에 있어요.",
+          "pronunciation": "tā zài fángjiān wài"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0213",
@@ -1330,7 +1799,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wàibian"
-      }
+      },
+      "examples": [
+        {
+          "text": "外边很冷。",
+          "translation": "밖은 추워요.",
+          "pronunciation": "wàibian hěn lěng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0216",
@@ -1344,7 +1820,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǎnfàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们吃晚饭吧。",
+          "translation": "우리 저녁 먹어요.",
+          "pronunciation": "wǒmen chī wǎnfàn ba"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0217",
@@ -1358,7 +1841,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǎnshang"
-      }
+      },
+      "examples": [
+        {
+          "text": "我晚上看电视。",
+          "translation": "저녁에 텔레비전을 봐요.",
+          "pronunciation": "wǒ wǎnshang kàn diànshì"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0220",
@@ -1372,7 +1862,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wèntí"
-      }
+      },
+      "examples": [
+        {
+          "text": "我有一个问题。",
+          "translation": "질문이 하나 있어요.",
+          "pronunciation": "wǒ yǒu yí ge wèntí"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0224",
@@ -1386,7 +1883,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǔfàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "你吃午饭了吗？",
+          "translation": "점심 먹었어요?",
+          "pronunciation": "nǐ chī wǔfàn le ma"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0226",
@@ -1400,7 +1904,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xià"
-      }
+      },
+      "examples": [
+        {
+          "text": "猫在桌子下。",
+          "translation": "고양이는 책상 아래에 있어요.",
+          "pronunciation": "māo zài zhuōzi xià"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0230",
@@ -1414,7 +1925,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiàwǔ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我下午去医院。",
+          "translation": "오후에 병원에 가요.",
+          "pronunciation": "wǒ xiàwǔ qù yīyuàn"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0231",
@@ -1449,7 +1967,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiànzài"
-      }
+      },
+      "examples": [
+        {
+          "text": "你现在在哪儿？",
+          "translation": "지금 어디에 있어요?",
+          "pronunciation": "nǐ xiànzài zài nǎr"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0235",
@@ -1463,7 +1988,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiǎopéngyǒu"
-      }
+      },
+      "examples": [
+        {
+          "text": "小朋友，你好！",
+          "translation": "어린이, 안녕!",
+          "pronunciation": "xiǎopéngyou, nǐ hǎo"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0236",
@@ -1477,7 +2009,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiǎoshí"
-      }
+      },
+      "examples": [
+        {
+          "text": "我学汉语两个小时。",
+          "translation": "중국어를 두 시간 공부해요.",
+          "pronunciation": "wǒ xué hànyǔ liǎng ge xiǎoshí"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0237",
@@ -1491,7 +2030,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiǎoxué"
-      }
+      },
+      "examples": [
+        {
+          "text": "弟弟在小学读书。",
+          "translation": "남동생은 초등학교에 다녀요.",
+          "pronunciation": "dìdi zài xiǎoxué dúshū"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0238",
@@ -1505,7 +2051,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiǎoxuéshēng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我女儿是小学生。",
+          "translation": "제 딸은 초등학생이에요.",
+          "pronunciation": "wǒ nǚ'ér shì xiǎoxuéshēng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0243",
@@ -1519,7 +2072,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīngqī"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天星期几？",
+          "translation": "오늘 무슨 요일이에요?",
+          "pronunciation": "jīntiān xīngqī jǐ"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0244",
@@ -1533,7 +2093,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīngqīrì"
-      }
+      },
+      "examples": [
+        {
+          "text": "星期日我在家。",
+          "translation": "일요일에는 집에 있어요.",
+          "pronunciation": "xīngqīrì wǒ zài jiā"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0245",
@@ -1547,7 +2114,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīngqītiān"
-      }
+      },
+      "examples": [
+        {
+          "text": "星期天我不工作。",
+          "translation": "일요일에는 일하지 않아요.",
+          "pronunciation": "xīngqītiān wǒ bù gōngzuò"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0248",
@@ -1604,7 +2178,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xuě"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天有雪。",
+          "translation": "오늘 눈이 내려요.",
+          "pronunciation": "jīntiān yǒu xuě"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0255",
@@ -1618,7 +2199,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yīfu"
-      }
+      },
+      "examples": [
+        {
+          "text": "这件衣服很漂亮。",
+          "translation": "이 옷은 예뻐요.",
+          "pronunciation": "zhè jiàn yīfu hěn piàoliang"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0256",
@@ -1653,7 +2241,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yīyuàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "医院在哪儿？",
+          "translation": "병원이 어디예요?",
+          "pronunciation": "yīyuàn zài nǎr"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0260",
@@ -1667,7 +2262,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǐzi"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个椅子很小。",
+          "translation": "이 의자는 작아요.",
+          "pronunciation": "zhè ge yǐzi hěn xiǎo"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0267",
@@ -1681,7 +2283,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǔ"
-      }
+      },
+      "examples": [
+        {
+          "text": "雨很大。",
+          "translation": "비가 많이 와요.",
+          "pronunciation": "yǔ hěn dà"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0269",
@@ -1695,7 +2304,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yuè"
-      }
+      },
+      "examples": [
+        {
+          "text": "现在是五月。",
+          "translation": "지금은 5월이에요.",
+          "pronunciation": "xiànzài shì wǔ yuè"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0274",
@@ -1709,7 +2325,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zǎofàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "你吃早饭了吗？",
+          "translation": "아침 먹었어요?",
+          "pronunciation": "nǐ chī zǎofàn le ma"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0275",
@@ -1723,7 +2346,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zǎoshang"
-      }
+      },
+      "examples": [
+        {
+          "text": "我早上喝牛奶。",
+          "translation": "아침에 우유를 마셔요.",
+          "pronunciation": "wǒ zǎoshang hē niúnǎi"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0289",
@@ -1737,7 +2367,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "Zhōngguó"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想去中国。",
+          "translation": "중국에 가고 싶어요.",
+          "pronunciation": "wǒ xiǎng qù zhōngguó"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0290",
@@ -1751,7 +2388,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "Zhōngwén"
-      }
+      },
+      "examples": [
+        {
+          "text": "你会说中文吗？",
+          "translation": "중국어를 할 줄 아세요?",
+          "pronunciation": "nǐ huì shuō zhōngwén ma"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0291",
@@ -1765,7 +2409,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhōngwǔ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我中午吃饭。",
+          "translation": "정오에 밥을 먹어요.",
+          "pronunciation": "wǒ zhōngwǔ chīfàn"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0292",
@@ -1779,7 +2430,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhōngxué"
-      }
+      },
+      "examples": [
+        {
+          "text": "姐姐在中学读书。",
+          "translation": "언니는 중·고등학교에 다녀요.",
+          "pronunciation": "jiějie zài zhōngxué dúshū"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0293",
@@ -1793,7 +2451,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhōngxuéshēng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我哥哥是中学生。",
+          "translation": "오빠는 중·고등학생이에요.",
+          "pronunciation": "wǒ gēge shì zhōngxuéshēng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0295",
@@ -1807,7 +2472,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhuōzi"
-      }
+      },
+      "examples": [
+        {
+          "text": "书在桌子上。",
+          "translation": "책은 책상 위에 있어요.",
+          "pronunciation": "shū zài zhuōzi shàng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0296",
@@ -1821,7 +2493,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zì"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个字怎么写？",
+          "translation": "이 글자는 어떻게 써요?",
+          "pronunciation": "zhè ge zì zěnme xiě"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-0297",
@@ -1835,7 +2514,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zuótiān"
-      }
+      },
+      "examples": [
+        {
+          "text": "昨天我在家。",
+          "translation": "어제 집에 있었어요.",
+          "pronunciation": "zuótiān wǒ zài jiā"
+        }
+      ]
     }
   ]
 }

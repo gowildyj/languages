@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "ba"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们吃饭吧。",
+          "translation": "우리 밥 먹어요.",
+          "pronunciation": "wǒmen chīfàn ba"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-particles-0030",
@@ -33,7 +40,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "de"
-      }
+      },
+      "examples": [
+        {
+          "text": "这是我的书。",
+          "translation": "이건 제 책이에요.",
+          "pronunciation": "zhè shì wǒ de shū"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-particles-0108",
@@ -47,7 +61,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "le"
-      }
+      },
+      "examples": [
+        {
+          "text": "我吃饭了。",
+          "translation": "밥을 먹었어요.",
+          "pronunciation": "wǒ chīfàn le"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-particles-0115",
@@ -61,7 +82,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "ma"
-      }
+      },
+      "examples": [
+        {
+          "text": "你是学生吗？",
+          "translation": "학생이에요?",
+          "pronunciation": "nǐ shì xuésheng ma"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-particles-0144",
@@ -75,7 +103,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "ne"
-      }
+      },
+      "examples": [
+        {
+          "text": "我很好，你呢？",
+          "translation": "저는 잘 지내요, 당신은요?",
+          "pronunciation": "wǒ hěn hǎo, nǐ ne"
+        }
+      ]
     }
   ]
 }

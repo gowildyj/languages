@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dì"
-      }
+      },
+      "examples": [
+        {
+          "text": "这是第一课。",
+          "translation": "이것은 첫 번째 수업이에요.",
+          "pronunciation": "zhè shì dì yī kè"
+        }
+      ]
     }
   ]
 }
