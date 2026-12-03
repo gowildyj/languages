@@ -11,6 +11,7 @@ import { GOALS, prefsStore } from '../../core/storage/prefs.ts'
 import { usePrefs, useProgress } from '../../hooks/stores.ts'
 import { useCatalog } from '../../hooks/useLanguage.ts'
 import { AppVersion } from './AppVersion.tsx'
+import { SyncSettings } from './SyncSettings.tsx'
 import { Templates } from './Templates.tsx'
 import { VoiceStatus } from './VoiceStatus.tsx'
 
@@ -70,10 +71,11 @@ export function SettingsPage() {
       <p className="mt-2 text-[13px] leading-relaxed text-ink-3">기기와 브라우저에 설치된 TTS 음성을 사용해요. 발음이 어색하면 다른 음성을 골라 보세요. 음성이 없으면 기기 설정의 텍스트 음성 변환에서 언어를 추가하세요.</p>
     </Section>
 
-    <Section title="콘텐츠 등록 양식"><Templates /></Section>
+
+    <Section title="기기 동기화"><SyncSettings /></Section>
 
     <Section title="데이터">
-      <p className="text-[15px] text-ink-2">학습 기록은 이 브라우저에만 저장돼요. 즐겨찾기 {favorites.length}개 · 들은 항목 {heard.length}개</p>
+      <p className="text-[15px] text-ink-2">학습 기록은 이 브라우저에 저장돼요(동기화를 켜면 GitHub에도). 즐겨찾기 {favorites.length}개 · 들은 항목 {heard.length}개</p>
       <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
         <button type="button" onClick={download} className="btn btn-ghost"><Download size={18} />백업 내보내기</button>
         <button type="button" onClick={() => file.current?.click()} className="btn btn-ghost"><Upload size={18} />백업 불러오기</button>
@@ -90,6 +92,8 @@ export function SettingsPage() {
         <button type="button" onClick={() => { void resetLearning().then(() => { setConfirmReset(false); setMessage({ tone: 'ok', text: '학습 기록을 초기화했어요.' }) }) }} className="btn btn-danger">지우기</button>
       </div>
     </Sheet>
+
+    <Section title="콘텐츠 등록 양식"><Templates /></Section>
 
     <Section title="앱 정보"><AppVersion /></Section>
   </>

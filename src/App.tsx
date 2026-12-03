@@ -20,8 +20,9 @@ function Start() {
 }
 
 export default function App() {
-  return <AppShell>
-    <UpdateNotice />
+  return <>
+  <UpdateNotice />
+  <AppShell>
     <Routes>
       <Route path="/" element={<Start />} />
       <Route path="/languages" element={<LanguagePicker />} />
@@ -39,4 +40,5 @@ export default function App() {
       <Route path="*" element={<Navigate replace to="/" />} />
     </Routes>
   </AppShell>
+  </>
 }
