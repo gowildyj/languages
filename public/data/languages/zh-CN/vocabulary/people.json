@@ -25,7 +25,11 @@
           "translation": "그는 제 좋은 친구예요.",
           "pronunciation": "tā shì wǒ de hǎo péngyou"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/friend.webp",
+        "alt": "벤치에 앉아 이야기하는 두 친구"
+      }
     },
     {
       "id": "zh-vocabulary-people-teacher",
@@ -46,7 +50,11 @@
           "translation": "우리 선생님은 좋은 분이에요.",
           "pronunciation": "wǒmen de lǎoshī hěn hǎo"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/teacher.webp",
+        "alt": "아이들에게 식물을 설명하는 선생님"
+      }
     },
     {
       "id": "zh-vocabulary-people-cat",
@@ -67,7 +75,11 @@
           "translation": "우리 집에 고양이가 한 마리 있어요.",
           "pronunciation": "wǒ jiā yǒu yì zhī māo"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/cat.webp",
+        "alt": "쿠션에 누운 고양이"
+      }
     },
     {
       "id": "zh-vocabulary-people-dog",
@@ -88,7 +100,11 @@
           "translation": "이 강아지 정말 귀여워요.",
           "pronunciation": "zhè zhī gǒu hěn kě’ài"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/dog.webp",
+        "alt": "목줄을 한 개"
+      }
     }
   ]
 }
