@@ -41,25 +41,25 @@ test('voice gender is inferred from common voice names, unknown names stay unkno
   assert.equal(voiceGender('Some Female Voice'), 'female')
 })
 
-test('lines spoken by a man or a woman get a matching voice, or a pitch shift when none exists', () => {
+test('lines spoken by a man or a woman get a matching voice; otherwise the default voice, unchanged', () => {
   const both = [v('Amélie', 'fr-FR'), v('Thomas', 'fr-FR')]
-  assert.equal(pickVoice(both, 'fr-FR', { gender: 'male' }).voice?.name, 'Thomas')
-  assert.equal(pickVoice(both, 'fr-FR', { gender: 'female' }).voice?.name, 'Amélie')
-  assert.equal(pickVoice(both, 'fr-FR', { gender: 'male' }).pitch, 1)
+  assert.equal(pickVoice(both, 'fr-FR', { gender: 'male' })?.name, 'Thomas')
+  assert.equal(pickVoice(both, 'fr-FR', { gender: 'female' })?.name, 'Amélie')
+  assert.equal(pickVoice([v('Amélie', 'fr-FR')], 'fr-FR', { gender: 'male' })?.name, 'Amélie')
+})
 
-  const onlyFemale = [v('Amélie', 'fr-FR')]
-  const male = pickVoice(onlyFemale, 'fr-FR', { gender: 'male' })
-  assert.equal(male.voice?.name, 'Amélie')
-  assert.ok(male.pitch < 1, 'no male voice → lower pitch')
-  assert.equal(pickVoice(onlyFemale, 'fr-FR', { gender: 'female' }).pitch, 1)
-
-  const unknown = [v('Google français', 'fr-FR')]
-  assert.ok(pickVoice(unknown, 'fr-FR', { gender: 'female' }).pitch > 1)
+test('the same voice listed twice (compact + enhanced) counts once, keeping the better copy', () => {
+  const voices = [
+    { name: 'Milena', lang: 'ru-RU', voiceURI: 'com.apple.voice.compact.ru-RU.Milena' },
+    { name: 'Milena', lang: 'ru-RU', voiceURI: 'com.apple.voice.enhanced.ru-RU.Milena' },
+    { name: 'Milena', lang: 'ru_RU', voiceURI: 'Milena' },
+  ]
+  const ranked = rankVoices(voices, 'ru-RU')
+  assert.equal(ranked.length, 1)
+  assert.match(ranked[0].voiceURI, /enhanced/)
 })
 
 test("the learner's own choice for a gender wins", () => {
   const voices = [v('Google français', 'fr-FR'), v('Thomas', 'fr-FR')]
-  const choice = pickVoice(voices, 'fr-FR', { gender: 'male', genderPreferred: { male: 'Google français' } })
-  assert.equal(choice.voice?.name, 'Google français')
-  assert.equal(choice.pitch, 1)
+  assert.equal(pickVoice(voices, 'fr-FR', { gender: 'male', genderPreferred: { male: 'Google français' } })?.name, 'Google français')
 })

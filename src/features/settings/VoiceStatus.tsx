@@ -2,7 +2,7 @@ import { CircleAlert, CircleCheck } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { playTrack } from '../../components/learning/AudioButton.tsx'
 import { LanguageFlag } from '../../components/ui/LanguageFlag.tsx'
-import { chooseVoice, pickVoice, rankVoices, voiceGender } from '../../core/audio/voices.ts'
+import { chooseVoice, pickVoice, rankVoices, voiceGender, voiceQuality } from '../../core/audio/voices.ts'
 import type { Gender } from '../../core/audio/voices.ts'
 import { prefsStore } from '../../core/storage/prefs.ts'
 import { usePrefs } from '../../hooks/stores.ts'
@@ -38,7 +38,7 @@ export function VoiceStatus({ languages }: { languages: Language[] }) {
             <span className="flex items-center gap-1 text-sm text-ink-2">
               {!supported ? <><CircleAlert size={15} className="text-danger" />이 브라우저는 음성을 지원하지 않아요</>
                 : !voices.length ? '들어보기로 음성을 확인하세요'
-                  : ranked.length ? <><CircleCheck size={15} className="text-success" />음성 {ranked.length}개</>
+                  : ranked.length ? <><CircleCheck size={15} className="shrink-0 text-success" /><span className="truncate">{ranked.map((voice) => voice.name).join(', ')}</span></>
                     : <><CircleAlert size={15} className="text-danger" />기기에 음성이 없어요</>}
             </span>
           </span>
@@ -50,7 +50,8 @@ export function VoiceStatus({ languages }: { languages: Language[] }) {
             onChange={(value) => prefsStore.set({ voices: { ...prefs.voices, [language.locale]: value } })} />
           {(['male', 'female'] as const).map((gender) => {
             const auto = pickVoice(voices, language.locale, { gender })
-            const autoLabel = auto.voice ? `자동: ${auto.voice.name}${auto.pitch !== 1 ? ' (음높이 조절)' : ''}` : '자동'
+            const matched = auto && voiceGender(auto.name) === gender
+            const autoLabel = auto ? `자동: ${auto.name}${matched ? '' : ' (기본 음성)'}` : '자동'
             return <VoiceSelect key={gender} label={gender === 'male' ? '남성 문장' : '여성 문장'} voices={ranked} autoLabel={autoLabel}
               value={prefs.genderVoices[language.locale]?.[gender] ?? ''} dot={gender}
               onChange={(value) => prefsStore.set({ genderVoices: { ...prefs.genderVoices, [language.locale]: { ...prefs.genderVoices[language.locale], [gender]: value || undefined } } })} />
@@ -75,7 +76,7 @@ function VoiceSelect({ label, voices, value, onChange, autoLabel, dot }: {
     <select value={value} onChange={(event) => onChange(event.target.value)}
       className="min-h-11 min-w-0 flex-1 rounded-xl border-2 border-line bg-bg-2 px-3 text-base font-medium">
       {autoLabel !== undefined && <option value="">{autoLabel}</option>}
-      {voices.map((voice) => <option key={key(voice)} value={key(voice)}>{voice.name} ({voice.lang}){guess(voice)}</option>)}
+      {voices.map((voice) => <option key={key(voice)} value={key(voice)}>{voice.name} ({voice.lang}){guess(voice)}{voiceQuality(voice) >= 2 ? ' · 고음질' : ''}</option>)}
     </select>
   </label>
 }
