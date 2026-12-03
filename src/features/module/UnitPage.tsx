@@ -1,4 +1,4 @@
-import { ChevronRight, GalleryHorizontal, Lightbulb, Target } from 'lucide-react'
+import { ArrowRight, GalleryHorizontal, Lightbulb, Target } from 'lucide-react'
 import { useEffect, useMemo } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { TopBar } from '../../components/layout/TopBar.tsx'
@@ -64,9 +64,15 @@ export function UnitPage() {
       {module.type === 'dialogues' ? <DialogueView items={data.items} tracks={tracks} />
         : <CardList>{data.items.map((item, index) => <StudyCard key={item.id} item={item} track={tracks[index]} showMark={cards} />)}</CardList>}
 
-      {next && <Link to={`/learn/${locale}/${module.type}/${next.id}`} className="press mt-8 flex items-center gap-3 p-4">
-        <span className="min-w-0 flex-1"><span className="block text-sm font-bold text-ink-3">다음 단원</span><span className="block truncate text-[17px] font-extrabold">{next.title}</span></span>
-        <ChevronRight size={22} className="text-ink-3" />
+      {/* Navigation, not content: a solid module-coloured block so it never reads as another study card. */}
+      {next ? <Link to={`/learn/${locale}/${module.type}/${next.id}`}
+        className="mt-10 flex items-center gap-4 rounded-[22px] border-b-[5px] border-[var(--mod-edge)] bg-mod px-5 py-4 text-white transition-transform active:translate-y-0.5 active:border-b-[3px]">
+        <span className="min-w-0 flex-1"><span className="block text-sm font-bold text-white/80">다음 단원</span><span className="block truncate text-lg font-extrabold">{next.title}</span></span>
+        <span className="grid size-11 shrink-0 place-items-center rounded-full bg-white text-mod"><ArrowRight size={22} strokeWidth={2.6} /></span>
+      </Link> : <Link to={`/learn/${locale}/${module.type}`}
+        className="mt-10 flex items-center gap-4 rounded-[22px] border-2 border-dashed border-mod/50 bg-mod-soft px-5 py-4 text-mod">
+        <span className="min-w-0 flex-1"><span className="block text-sm font-bold">마지막 단원이에요</span><span className="block text-lg font-extrabold">{module.title} 목록으로</span></span>
+        <span className="grid size-11 shrink-0 place-items-center rounded-full bg-mod text-white"><ArrowRight size={22} strokeWidth={2.6} /></span>
       </Link>}
     </>}
   </div>

@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { playTrack, useTrackState } from './AudioButton.tsx'
 import { Concealable } from './Concealable.tsx'
 import { FavoriteButton } from './FavoriteButton.tsx'
+import { GenderMarks } from './GenderMarks.tsx'
 import { cx } from '../ui/cx.ts'
 import { asset } from '../../core/content/load.ts'
 import { exampleTrack, toTrack } from '../../core/content/tracks.ts'
@@ -26,7 +27,7 @@ export function playableProps(track: Track, label = `${track.text} 듣기`) {
 export function OriginalBlock({ item, playing, size = 'md' }: { item: LessonItem; playing: boolean; size?: 'md' | 'lg' }) {
   const view = useView()
   return <Concealable covered={!view.original} label="원문" className="w-fit max-w-full">
-    <p lang={item.locale} className={cx('study-text font-semibold transition-colors', size === 'lg' ? 'text-[22px] leading-snug' : 'text-[19px] leading-snug', playing && 'text-primary')}>{item.text}</p>
+    <p lang={item.locale} className={cx('study-text font-semibold transition-colors', size === 'lg' ? 'text-[22px] leading-snug' : 'text-[19px] leading-snug', playing && 'text-primary')}>{item.text}<GenderMarks item={item} /></p>
     {view.pronunciation && item.pronunciation && <p className="mt-0.5 text-sm text-ink-3">{item.pronunciation}</p>}
   </Concealable>
 }

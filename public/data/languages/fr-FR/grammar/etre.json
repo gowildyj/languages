@@ -22,9 +22,10 @@
       "type": "grammar",
       "level": "A1",
       "text": "Je suis coréen.",
-      "translation": "저는 한국인이에요. (남성)",
+      "translation": "저는 한국인이에요.",
       "pronunciation": "/ʒə sɥi kɔ.ʁe.ɛ̃/",
-      "note": "여성은 coréenne"
+      "speakerGender": "male",
+      "note": "여성 화자는 Je suis coréenne. (발음 /kɔ.ʁe.ɛn/)"
     },
     {
       "id": "fr-grammar-etre-tu",

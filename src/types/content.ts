@@ -46,6 +46,8 @@ export const itemSchema = z.object({
   id, locale: localeSchema, type: moduleSchema, text: label, translation: label,
   pronunciation: label.optional(), tags: z.array(label).optional(), level: levelSchema,
   speechText: label.optional(), speaker: label.optional(),
+  /** Whose speech this form is (Thai ครับ/ค่ะ, French Enchanté/Enchantée, Arabic …). */
+  speakerGender: z.enum(['male', 'female']).optional(),
   image: z.object({ path, alt: label }).optional(), details: details.optional(),
   /** Short explanation shown when a card is expanded. */
   note: label.optional(),
