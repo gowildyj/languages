@@ -39,13 +39,3 @@ export async function loadModuleItems(config: LanguageConfig, types: string[]) {
   const units = config.modules.filter((module) => types.includes(module.type)).flatMap((module) => module.units)
   return (await loadUnits(units.map((unit) => unit.path))).flatMap((collection) => collection.items)
 }
-
-/** Every unit of every language — used by review to resolve saved IDs. */
-export async function loadEverything() {
-  const catalog = await loadCatalog()
-  return Promise.all(catalog.languages.map(async (language) => {
-    const config = await loadLanguage(language.locale)
-    const units = await loadUnits(config.modules.flatMap((module) => module.units.map((unit) => unit.path)))
-    return { language, items: units.flatMap((unit) => unit.items) }
-  }))
-}

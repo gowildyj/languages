@@ -56,7 +56,7 @@ public/media/flags/<flag>.svg                     원형 국기 (flag-icons, MIT
 - 항목 ID는 반드시 `<단원 ID>-`로 시작합니다(진행률을 manifest만으로 계산). manifest의 `count`는 항목 수와 같아야 합니다.
 - 항목: `text`, `translation`, `pronunciation?`, `note?`(펼치면 보이는 설명), `examples?`([{text, translation, pronunciation?}]), `image?`, `speechText?`(글자 이름처럼 읽을 텍스트가 다를 때), `speaker`(회화), 언어별 `details`.
 - 설정 화면의 **콘텐츠 등록 양식**에서 유형별 JSON을 복사할 수 있습니다. 등록 후 `npm run validate-content`가 스키마, 중복 ID, ID 접두사, manifest 일치, 이미지·국기 파일을 검사합니다.
-- 이미지는 `npm run optimize-image -- <원본 이미지> <이미지 ID>`로 WebP를 만든 뒤 경로와 대체 텍스트를 기록합니다.
+- 이미지는 정사각형으로 준비해 `npm run optimize-image -- <원본 이미지> <이미지 ID>`로 800×800 WebP를 만든 뒤 경로와 대체 텍스트를 기록합니다. 비율과 잘리는 영역은 [이미지 준비](docs/images.md)를 보세요.
 
 ## 저장
 
