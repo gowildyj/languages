@@ -20,7 +20,11 @@
           "translation": "버스로 출근해요.",
           "pronunciation": "pai tham-ngaan dûai rót-mee"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/bus.webp",
+        "alt": "승객이 타고 있는 시내버스"
+      }
     },
     {
       "id": "th-vocabulary-transport-subway",
@@ -36,7 +40,11 @@
           "translation": "지하철 타고 가요.",
           "pronunciation": "pai dûai rót-fai tâi-din kan thə̀"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/subway.webp",
+        "alt": "지하철 열차에 탑승하는 승객"
+      }
     },
     {
       "id": "th-vocabulary-transport-taxi",
@@ -52,7 +60,11 @@
           "translation": "택시 좀 불러 줘요.",
           "pronunciation": "rîak thɛ́k-sîi hâi nɔ̀i"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/taxi.webp",
+        "alt": "승객이 자동차에 타도록 문을 열어 주는 택시 기사"
+      }
     },
     {
       "id": "th-vocabulary-transport-airport",
@@ -68,7 +80,11 @@
           "translation": "공항에 가는 중이에요.",
           "pronunciation": "kam-lang pai sa-nǎam-bin"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/airport.webp",
+        "alt": "비행기가 보이는 공항 터미널"
+      }
     },
     {
       "id": "th-vocabulary-transport-station",
@@ -84,7 +100,11 @@
           "translation": "기차역이 가까이 있어요.",
           "pronunciation": "sa-thǎa-nii rót-fai yùu klâi-klâi"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/station.webp",
+        "alt": "열차가 도착하는 기차역"
+      }
     },
     {
       "id": "th-vocabulary-transport-ticket",
@@ -100,7 +120,11 @@
           "translation": "표 두 장을 사요.",
           "pronunciation": "sʉ́ʉ tǔa sɔ̌ɔng bai"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/ticket.webp",
+        "alt": "승무원에게 승차권을 건네는 승객"
+      }
     },
     {
       "id": "th-vocabulary-transport-platform",
@@ -116,7 +140,11 @@
           "translation": "승강장에서 기차를 기다려요.",
           "pronunciation": "rɔɔ rót-fai thîi chaan-chaa-laa"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/platform.webp",
+        "alt": "열차 옆 승강장에서 기다리는 승객"
+      }
     },
     {
       "id": "th-vocabulary-transport-exit",
@@ -132,7 +160,11 @@
           "translation": "출구는 오른쪽에 있어요.",
           "pronunciation": "thaang-ɔ̀ɔk yùu thaang khwǎa"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/exit.webp",
+        "alt": "사람들이 밖으로 나가는 열린 출구"
+      }
     }
   ]
 }

@@ -26,7 +26,11 @@
           "translation": "이 방이 아주 마음에 들어요.",
           "pronunciation": "wǒ duì zhège fángjiān hěn mǎnyì"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/satisfied.webp",
+        "alt": "수선한 구두를 보고 만족스러워하는 손님"
+      }
     },
     {
       "id": "zh-vocabulary-hsk3-feelings-nanguo",
@@ -46,7 +50,11 @@
           "translation": "그 소식을 듣고 많이 슬펐어요.",
           "pronunciation": "tīngdào zhège xiāoxi, wǒ hěn nánguò"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/sadness.webp",
+        "alt": "눈물을 흘리는 아이"
+      }
     },
     {
       "id": "zh-vocabulary-hsk3-feelings-shengqi",
@@ -66,7 +74,11 @@
           "translation": "화내지 마세요.",
           "pronunciation": "bié shēngqì le"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/angry.webp",
+        "alt": "고장 난 자전거 앞에서 화를 내는 사람"
+      }
     },
     {
       "id": "zh-vocabulary-hsk3-feelings-danxin",
@@ -86,7 +98,11 @@
           "translation": "걱정 마세요, 문제없어요.",
           "pronunciation": "bié dānxīn, méi wèntí"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/worried.webp",
+        "alt": "문 앞에서 걱정스럽게 기다리는 사람"
+      }
     },
     {
       "id": "zh-vocabulary-hsk3-feelings-haipa",
@@ -106,7 +122,11 @@
           "translation": "저는 개가 무서워요.",
           "pronunciation": "wǒ hàipà gǒu"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/afraid.webp",
+        "alt": "청소기를 무서워해 소파 뒤에 숨은 개"
+      }
     },
     {
       "id": "zh-vocabulary-hsk3-feelings-zhaoji",
@@ -126,7 +146,11 @@
           "translation": "서두르지 말고 천천히 해요.",
           "pronunciation": "búyào zháojí, mànmàn lái"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/anxious.webp",
+        "alt": "불안한 표정으로 손을 만지작거리는 사람"
+      }
     },
     {
       "id": "zh-vocabulary-hsk3-feelings-qiguai",
@@ -146,7 +170,11 @@
           "translation": "이 일은 참 이상해요.",
           "pronunciation": "zhè jiàn shì hěn qíguài"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/strange.webp",
+        "alt": "주전자 주둥이에서 식물이 자라는 이상한 모습"
+      }
     },
     {
       "id": "zh-vocabulary-hsk3-feelings-renzhen",
@@ -186,7 +214,11 @@
           "translation": "이 문제는 아주 간단해요.",
           "pronunciation": "zhège wèntí hěn jiǎndān"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/simple.webp",
+        "alt": "복잡한 퍼즐 대신 조각이 적은 간단한 퍼즐을 맞추는 아이"
+      }
     },
     {
       "id": "zh-vocabulary-hsk3-feelings-jiankang",
