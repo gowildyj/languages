@@ -13,13 +13,21 @@ export type Progress = {
   days: Record<string, number>
   recent?: Recent
   listening?: Recent
+  /**
+   * When each favourite / mark last changed (`fav:<id>`, `mark:<id>` → epoch ms), so that
+   * syncing devices can tell an un-favourite from a favourite the other device never had.
+   */
+  stamps: Record<string, number>
 }
 export type LearningRecords = Omit<Progress, 'ready'>
 
-const empty: Progress = { ready: false, favorites: [], marks: {}, heard: [], days: {} }
+const empty: Progress = { ready: false, favorites: [], marks: {}, heard: [], days: {}, stamps: {} }
 let state: Progress = empty
 const listeners = new Set<() => void>()
+const changeListeners = new Set<() => void>()
 const emit = () => { for (const listener of listeners) listener() }
+/** Notifies sync that something worth uploading changed (not on hydrate or replace). */
+const changed = () => { for (const listener of changeListeners) listener() }
 const set = (change: Partial<Progress>) => { state = { ...state, ...change }; emit() }
 
 export const dayKey = (date = new Date()) =>
@@ -38,10 +46,11 @@ export function sanitize(input: Partial<Record<keyof LearningRecords, unknown>>)
   const strings = (value: unknown) => Array.isArray(value) ? value.filter((entry): entry is string => typeof entry === 'string') : []
   const marks = isRecord(input.marks) ? Object.fromEntries(Object.entries(input.marks).filter(([, value]) => value === 'new' || value === 'review' || value === 'known')) as Record<string, Mark> : {}
   const days = isRecord(input.days) ? Object.fromEntries(Object.entries(input.days).filter(([key, value]) => /^\d{4}-\d{2}-\d{2}$/.test(key) && typeof value === 'number' && value >= 0)) as Record<string, number> : {}
-  return { favorites: strings(input.favorites), heard: strings(input.heard), marks, days, recent: validRecent(input.recent), listening: validRecent(input.listening) }
+  const stamps = isRecord(input.stamps) ? Object.fromEntries(Object.entries(input.stamps).filter(([key, value]) => /^(fav|mark):/.test(key) && typeof value === 'number' && value > 0)) as Record<string, number> : {}
+  return { favorites: strings(input.favorites), heard: strings(input.heard), marks, days, stamps, recent: validRecent(input.recent), listening: validRecent(input.listening) }
 }
 
-const KEYS = ['favorites', 'marks', 'heard', 'days', 'recent', 'listening'] as const
+const KEYS = ['favorites', 'marks', 'heard', 'days', 'stamps', 'recent', 'listening'] as const
 
 let hydrating: Promise<void> | undefined
 function hydrate() {
@@ -52,6 +61,7 @@ function hydrate() {
       ...stored, ready: true,
       heard: [...new Set([...stored.heard, ...state.heard])],
       days: Object.fromEntries([...new Set([...Object.keys(stored.days), ...Object.keys(state.days)])].map((key) => [key, (stored.days[key] ?? 0) + (state.days[key] ?? 0)])),
+      stamps: { ...stored.stamps, ...state.stamps },
       recent: state.recent ?? stored.recent,
       listening: state.listening ?? stored.listening,
     })
@@ -79,25 +89,33 @@ export const progress = {
   toggleFavorite(id: string) {
     if (!state.ready) return
     const favorites = state.favorites.includes(id) ? state.favorites.filter((value) => value !== id) : [...state.favorites, id]
-    set({ favorites })
+    const stamps = { ...state.stamps, [`fav:${id}`]: Date.now() }
+    set({ favorites, stamps })
     void writeRecord('favorites', favorites)
+    void writeRecord('stamps', stamps)
+    changed()
   },
   mark(id: string, value: Mark) {
     if (!state.ready) return
     const marks = { ...state.marks, [id]: value }
-    set({ marks })
+    const stamps = { ...state.stamps, [`mark:${id}`]: Date.now() }
+    set({ marks, stamps })
     void writeRecord('marks', marks)
+    void writeRecord('stamps', stamps)
+    changed()
   },
   visit(locale: Locale, module: ModuleType) {
     if (state.recent?.locale === locale && state.recent.module === module) return
     const recent = { locale, module, at: Date.now() }
     set({ recent })
     void writeRecord('recent', recent)
+    changed()
   },
   listened(locale: Locale, module: ModuleType) {
     const listening = { locale, module, at: Date.now() }
     set({ listening })
     void writeRecord('listening', listening)
+    changed()
   },
   /** Counts one played utterance toward today's goal and marks the item as heard. */
   recordPlay(id: string) {
@@ -107,15 +125,21 @@ export const progress = {
       heard: state.heard.includes(id) ? state.heard : [...state.heard, id],
     })
     persistActivity()
+    changed()
   },
+  onChange(listener: () => void) {
+    changeListeners.add(listener)
+    return () => { changeListeners.delete(listener) }
+  },
+  whenReady: () => hydrate(),
   async replace(records: LearningRecords) {
     await hydrate()
     for (const key of KEYS) await writeRecord(key, records[key])
     set({ ...records, ready: true })
   },
   records: (): LearningRecords => {
-    const { favorites, marks, heard, days, recent, listening } = state
-    return { favorites, marks, heard, days, recent, listening }
+    const { favorites, marks, heard, days, stamps, recent, listening } = state
+    return { favorites, marks, heard, days, stamps, recent, listening }
   },
 }
 

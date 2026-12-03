@@ -3,17 +3,24 @@ import { useEffect, useState, useSyncExternalStore } from 'react'
 import { applyUpdate, consumeJustUpdated, currentBuild, updater } from '../../core/update/app.ts'
 import { versionLabel } from '../../core/update/updater.ts'
 
-// Read once per page load (not per render), so the "updated" notice shows exactly once.
-const updatedFrom = consumeJustUpdated()
+/**
+ * "Updated" notice state lives at module level, not in component state: the notice must
+ * show once per update and stay closed even if this component is re-mounted while navigating.
+ */
+let updatedPending = Boolean(consumeJustUpdated())
+const closeUpdated = () => { updatedPending = false }
+/** Version whose "new version" notice was dismissed with X (until the next app start). */
+let dismissedVersion: string | undefined
 
 /** Small top notice: "a new version is available" (with update) or, once, "updated". */
 export function UpdateNotice() {
   const state = useSyncExternalStore(updater.subscribe, updater.get)
-  const [justUpdated, setJustUpdated] = useState(() => Boolean(updatedFrom))
-  const [dismissed, setDismissed] = useState<string>()
+  const [justUpdated, setJustUpdated] = useState(updatedPending)
+  const [dismissed, setDismissed] = useState(dismissedVersion)
 
   useEffect(() => {
     if (!justUpdated) return
+    closeUpdated() // shown now; never again for this update
     const timer = setTimeout(() => setJustUpdated(false), 5000)
     return () => clearTimeout(timer)
   }, [justUpdated])
@@ -26,7 +33,7 @@ export function UpdateNotice() {
         <RefreshCw size={20} strokeWidth={2.4} className="shrink-0 text-primary" />
         <p className="min-w-0 flex-1 text-[15px] leading-snug font-bold">새 버전이 있어요<span className="block text-xs font-medium text-ink-3">학습 기록은 그대로 유지돼요</span></p>
         <button type="button" onClick={applyUpdate} className="btn btn-primary !min-h-10 shrink-0 !px-4 !text-sm">업데이트</button>
-        <button type="button" onClick={() => setDismissed(state.latest?.version)} aria-label="나중에" className="icon-btn"><X size={20} /></button>
+        <button type="button" onClick={() => { dismissedVersion = state.latest?.version; setDismissed(dismissedVersion) }} aria-label="나중에" className="icon-btn"><X size={20} /></button>
       </> : <>
         <PartyPopper size={20} strokeWidth={2.4} className="shrink-0 text-success" />
         <p className="min-w-0 flex-1 text-[15px] leading-snug font-bold">최신 버전으로 업데이트했어요<span className="block text-xs font-medium text-ink-3">{versionLabel(currentBuild)}</span></p>
