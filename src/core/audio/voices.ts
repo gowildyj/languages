@@ -5,10 +5,20 @@ const normalize = (tag: string) => tag.replaceAll('_', '-').toLowerCase()
 /** Chinese voices that are not Mandarin (Cantonese) or use a different standard. */
 const CANTONESE = /yue|cantonese|粵|粤|hong ?kong|香港/i
 
+/** Installed quality of a voice: Apple lists one voice as compact / default / enhanced / premium. */
+export function voiceQuality(voice: VoiceLike): number {
+  const id = `${voice.voiceURI ?? ''} ${voice.name}`.toLowerCase()
+  if (/premium/.test(id)) return 3
+  if (/enhanced|neural|natural/.test(id)) return 2
+  if (/compact/.test(id)) return 0
+  return 1
+}
+
 /**
  * Ranks device voices for a learning locale. Exact locale wins; for zh-CN, Cantonese/Hong Kong
  * voices are pushed to the end so a missing zh-CN voice never silently falls back to Cantonese.
- * Higher-quality voices (Google, neural, premium, enhanced) get a small bonus.
+ * Higher-quality voices get a small bonus. The same voice reported several times (iOS/macOS list
+ * compact and enhanced copies, or duplicates) is kept once — the best-quality copy.
  */
 export function rankVoices<T extends VoiceLike>(voices: T[], locale: string): T[] {
   const target = normalize(locale)
@@ -23,11 +33,18 @@ export function rankVoices<T extends VoiceLike>(voices: T[], locale: string): T[
       if (rest.includes('hk') || CANTONESE.test(voice.name) || CANTONESE.test(lang)) value -= 45
       else if (region === 'cn' && rest.includes('tw')) value -= 15
     }
-    if (/google|neural|natural|premium|enhanced|siri/i.test(voice.name)) value += 5
-    return value
+    if (/google|siri/i.test(voice.name ?? '')) value += 5
+    return value + voiceQuality(voice) * 2
   }
+  const seen = new Set<string>()
   return voices.map((voice) => ({ voice, value: score(voice) })).filter(({ value }) => value >= 0)
     .sort((a, b) => b.value - a.value).map(({ voice }) => voice)
+    .filter((voice) => {
+      const key = `${normalize(voice.lang)}|${(voice.name ?? voice.voiceURI ?? '').trim().toLowerCase()}`
+      if (seen.has(key)) return false
+      seen.add(key)
+      return true
+    })
 }
 
 /** The voice to use: the learner's saved choice if still installed, else the best ranked one. */
@@ -67,28 +84,23 @@ export function voiceGender(name: string): Gender | undefined {
   return undefined
 }
 
-export type VoiceChoice<T> = { voice?: T; pitch: number }
-
 /**
  * Picks the voice for one utterance. For lines spoken by a man or a woman (`gender`):
- * 1) the learner's chosen voice for that gender, 2) an installed voice recognised as that
- * gender, 3) otherwise the usual voice with its pitch lowered (male) or raised (female).
+ * 1) the learner's chosen voice for that gender, 2) an installed voice recognised as that gender,
+ * 3) otherwise the usual voice, unchanged (no pitch tricks).
  */
 export function pickVoice<T extends VoiceLike>(voices: T[], locale: string, options: {
   preferred?: string; alternate?: boolean; gender?: Gender; genderPreferred?: Partial<Record<Gender, string>>
-} = {}): VoiceChoice<T> {
+} = {}): T | undefined {
   const ranked = rankVoices(voices, locale)
   const key = (voice: T) => voice.voiceURI ?? voice.name
   const { gender } = options
-  if (!gender) return { voice: chooseVoice(voices, locale, options.preferred, options.alternate), pitch: 1 }
+  if (!gender) return chooseVoice(voices, locale, options.preferred, options.alternate)
   const chosen = options.genderPreferred?.[gender]
   const explicit = chosen ? ranked.find((voice) => key(voice) === chosen) : undefined
-  if (explicit) return { voice: explicit, pitch: 1 }
+  if (explicit) return explicit
   const best = ranked[0]
   const sameLocale = ranked.filter((voice) => best && normalize(voice.lang) === normalize(best.lang))
-  const matched = sameLocale.find((voice) => voiceGender(voice.name) === gender) ?? ranked.find((voice) => voiceGender(voice.name) === gender)
-  if (matched) return { voice: matched, pitch: 1 }
-  const base = chooseVoice(voices, locale, options.preferred)
-  const baseGender = base ? voiceGender(base.name) : undefined
-  return { voice: base, pitch: baseGender === gender ? 1 : gender === 'male' ? 0.8 : 1.2 }
+  return sameLocale.find((voice) => voiceGender(voice.name) === gender) ?? ranked.find((voice) => voiceGender(voice.name) === gender)
+    ?? chooseVoice(voices, locale, options.preferred)
 }

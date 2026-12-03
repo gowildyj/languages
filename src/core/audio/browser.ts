@@ -22,12 +22,11 @@ const start: StartTrack = (track, rate, ready, ended, error) => {
   const speech = new window.SpeechSynthesisUtterance(track.speechText ?? track.text)
   speech.lang = track.locale
   const prefs = prefsStore.get()
-  const { voice, pitch } = pickVoice(voices, track.locale, {
+  const voice = pickVoice(voices, track.locale, {
     preferred: prefs.voices[track.locale], alternate: track.voice === 1, gender: track.gender, genderPreferred: prefs.genderVoices[track.locale],
   })
   // Some browsers populate getVoices() asynchronously and can still select by lang.
   if (voice) speech.voice = voice
-  speech.pitch = pitch
   speech.rate = rate
   speech.onstart = ready
   speech.onresume = ready
