@@ -313,7 +313,7 @@ export function canonicalHskId(id: string): string {
   const [item, example] = id.split('~ex', 2)
   const suffix = example === undefined ? '' : '~ex' + example
   if (Object.hasOwn(legacyIds, item)) return legacyIds[item] + suffix
-  const match = /^zh-vocabulary-hsk30-([1-4])-(nouns|verbs|adjectives|pronouns|numbers|function|expressions)-\\d{2}-(\\d{4})$/.exec(item)
+  const match = /^zh-vocabulary-hsk30-([1-4])-(nouns|verbs|adjectives|pronouns|numbers|function|expressions)-\d{2}-(\d{4})$/.exec(item)
   if (!match) return id
   const [, level, group, number] = match
   return 'zh-vocabulary-hsk30-' + level + '-' + (splitPos[number] ?? group) + '-' + number + suffix
