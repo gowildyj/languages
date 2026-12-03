@@ -354,8 +354,14 @@ export function migrateHskRecords(records: LearningRecords): LearningRecords {
     const next = key.slice(0, colon + 1) + canonicalHskId(key.slice(colon + 1))
     stamps[next] = Math.max(stamps[next] ?? 0, at)
   }
+  const quizAnswered: Record<string, number> = {}
+  for (const [id, at] of Object.entries(records.quizAnswered ?? {})) {
+    const key = canonicalHskId(id)
+    quizAnswered[key] = Math.max(quizAnswered[key] ?? 0, at)
+  }
   return {
     ...records,
+    ...(records.quizAnswered ? { quizAnswered } : {}),
     favorites: [...fav].filter(([, entry]) => entry.value).map(([id]) => id),
     marks,
     heard: [...new Set(records.heard.map(canonicalHskId))],

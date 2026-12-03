@@ -58,18 +58,57 @@ function shuffle<T>(list: T[], random: () => number): T[] {
   return copy
 }
 
-/** Builds `count` questions with randomly chosen modes; distractors prefer the same content type. */
-export function buildQuiz(pool: LessonItem[], modes: QuizMode[], count = 10, choices = 4, random: () => number = Math.random): Question[] {
-  const unique = [...new Map(pool.map((item) => [item.translation, item])).values()]
-  if (unique.length < choices || !modes.length) return []
-  return shuffle(unique, random).slice(0, count).map((item) => {
-    const mode = modes[Math.floor(random() * modes.length)]
-    if (isWritten(mode)) return { item, mode, options: [], answer: -1 }
-    const others = unique.filter((other) => other !== item && other.text !== item.text)
-    const ordered = [...shuffle(others.filter((other) => other.type === item.type), random), ...shuffle(others.filter((other) => other.type !== item.type), random)]
-    const options = shuffle([item, ...ordered.slice(0, choices - 1)], random)
-    return { item, mode, options, answer: options.indexOf(item) }
-  })
+export const QUIZ_COUNTS = [10, 20, 30, 50, 100, 'all'] as const
+export type QuizCount = typeof QUIZ_COUNTS[number]
+export type ChineseAnswer = 'hanzi' | 'either'
+export type QuizHistory = Readonly<Record<string, number>>
+
+/** Unanswered items first, then least recently answered; ties are random.
+ * A retry restricts question items, not the distractor pool.
+ */
+export function buildQuiz(pool: LessonItem[], modes: QuizMode[], count: number | 'all' = 10, choices = 4, random: () => number = Math.random, history: QuizHistory = {}, retry?: ReadonlySet<string>): Question[] {
+  const unique = [...new Map(pool.map(item => [item.id, item])).values()]
+  if (!modes.length) return []
+  const eligible = shuffle(unique.filter(item => !retry || retry.has(item.id)), random)
+    .sort((a, b) => (history[a.id] ?? 0) - (history[b.id] ?? 0))
+  const result: Question[] = []
+  const limit = count === 'all' ? eligible.length : count
+  const labels = new Map(unique.map(item => [item.id, { text: normalizeAnswer(item.text), meaning: normalizeAnswer(item.translation) }]))
+  const randomized = shuffle(unique, random)
+  const byType = new Map<LessonItem['type'], LessonItem[]>()
+  for (const item of randomized) {
+    const group = byType.get(item.type) ?? []
+    group.push(item)
+    byType.set(item.type, group)
+  }
+  const hasChoice = modes.some(mode => !isWritten(mode))
+  for (const item of eligible) {
+    if (result.length >= limit) break
+    const selected = [item]
+    if (hasChoice) {
+      // Random cyclic scans of shuffled pools avoid re-shuffling thousands of items per question.
+      const label = labels.get(item.id)!
+      const texts = new Set([label.text]), meanings = new Set([label.meaning])
+      const addOptions = (candidates: LessonItem[]) => {
+        const offset = Math.floor(random() * candidates.length)
+        for (let i = 0; i < candidates.length && selected.length < choices; i++) {
+          const other = candidates[(offset + i) % candidates.length]
+          const { text, meaning } = labels.get(other.id)!
+          if (texts.has(text) || meanings.has(meaning)) continue
+          texts.add(text); meanings.add(meaning); selected.push(other)
+        }
+      }
+      addOptions(byType.get(item.type) ?? [])
+      if (selected.length < choices) addOptions(randomized)
+    }
+    const validModes = modes.filter(mode => isWritten(mode) || selected.length > 1)
+    if (!validModes.length) continue
+    const mode = validModes[Math.floor(random() * validModes.length)]
+    if (isWritten(mode)) { result.push({ item, mode, options: [], answer: -1 }); continue }
+    const options = shuffle(selected, random)
+    result.push({ item, mode, options, answer: options.indexOf(item) })
+  }
+  return result
 }
 
 /** Removes case, spacing, punctuation/symbols and accents (Latin/Cyrillic only — Thai marks are letters). */
@@ -80,14 +119,25 @@ export function normalizeAnswer(value: string) {
     : plain
 }
 
-/**
- * True when a typed answer matches. Spaces, punctuation and accents never count
- * ("How are you?" = "howareyou", "garçon" = "garcon"). Chinese also accepts pinyin with or without tones.
- */
-export function isCorrectWritten(item: LessonItem, input: string) {
+/** Ignore tone marks for keyboard convenience, but distinguish u from ü (v/u:). */
+function normalizePinyin(value: string) {
+  return value.toLowerCase().replace(/u:/g, 'v').normalize('NFD')
+    .replace(/u\u0308/g, 'v').replace(/\p{M}/gu, '')
+    .replace(/([a-z])[0-5](?=\s|[a-z'’]|$)/g, '$1')
+    .replace(/[\s'’.-]/g, '')
+}
+
+export function isCorrectWritten(item: LessonItem, input: string, chineseAnswer: ChineseAnswer = 'either') {
   const given = normalizeAnswer(input)
   if (!given) return false
   if (given === normalizeAnswer(item.text)) return true
-  const pinyin = item.details?.locale === 'zh-CN' ? item.details.pinyin : item.locale.startsWith('zh') ? item.pronunciation : undefined
-  return Boolean(pinyin && given.replace(/ü/g, 'u') === normalizeAnswer(pinyin).replace(/ü/g, 'u'))
+  if (chineseAnswer === 'hanzi' || !item.locale.startsWith('zh')) return false
+  const pinyin = item.details?.locale === 'zh-CN' ? item.details.pinyin : item.pronunciation
+  const roman = normalizePinyin(input)
+  return Boolean(pinyin && /^[a-z]+$/.test(roman) && pinyin.split('/').some(value => normalizePinyin(value) === roman))
+}
+
+/** Never grade an unfinished IME composition, even when its temporary text matches. */
+export function shouldAutoGradeWritten(item: LessonItem, input: string, chineseAnswer: ChineseAnswer, composing: boolean) {
+  return !composing && isCorrectWritten(item, input, chineseAnswer)
 }

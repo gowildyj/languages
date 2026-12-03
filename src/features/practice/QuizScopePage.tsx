@@ -70,8 +70,8 @@ export function QuizScopePage() {
       </section>
     })}
     <div className="sticky bottom-[calc(76px+env(safe-area-inset-bottom))] z-10 -mx-4 bg-bg/95 px-4 py-3 lg:bottom-0">
-      <button type="button" disabled={count < 4} onClick={next} className="btn btn-primary w-full">
-        {count ? count < 4 ? '항목이 4개 이상 필요해요' : `${count}개 항목으로 다음` : '단원을 선택하세요'}</button>
+      <button type="button" disabled={!count} onClick={next} className="btn btn-primary w-full">
+        {count ? `${count}개 항목으로 다음` : '단원을 선택하세요'}</button>
     </div>
   </div>
 }
