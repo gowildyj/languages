@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-hotel-checkin",
+  "title": "호텔 체크인",
+  "level": "A1",
+  "topic": "숙소",
+  "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-hotel-checkin-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Здравствуйте! У вас есть бронь?",
+      "translation": "안녕하세요! 예약하셨나요?",
+      "pronunciation": "zdrástvuyte! u vas yest' bron'",
+      "speaker": "직원"
+    },
+    {
+      "id": "ru-dialogues-hotel-checkin-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Да, на фамилию Ким.",
+      "translation": "네, 김이라는 성으로 예약했어요.",
+      "pronunciation": "da, na famíliyu kim",
+      "speaker": "손님"
+    },
+    {
+      "id": "ru-dialogues-hotel-checkin-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ваш паспорт, пожалуйста.",
+      "translation": "여권 부탁합니다.",
+      "pronunciation": "vash pásport, pazhálusta",
+      "speaker": "직원"
+    },
+    {
+      "id": "ru-dialogues-hotel-checkin-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Вот, пожалуйста.",
+      "translation": "네, 여기 있습니다.",
+      "pronunciation": "vot, pazhálusta",
+      "speaker": "손님"
+    },
+    {
+      "id": "ru-dialogues-hotel-checkin-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ваш номер на пятом этаже. Вот ваша ключ-карта.",
+      "translation": "객실은 5층입니다. 여기 카드키입니다.",
+      "pronunciation": "vash nómer na pyátam etazhé. vot vásha klyuch-kárta",
+      "speaker": "직원"
+    },
+    {
+      "id": "ru-dialogues-hotel-checkin-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Спасибо. Где лифт?",
+      "translation": "감사합니다. 엘리베이터는 어디에 있나요?",
+      "pronunciation": "spasíba. gde lift",
+      "speaker": "손님"
+    },
+    {
+      "id": "ru-dialogues-hotel-checkin-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Лифт справа от стойки регистрации.",
+      "translation": "엘리베이터는 리셉션 오른쪽에 있어요.",
+      "pronunciation": "lift správa at stóyki registrátsii",
+      "speaker": "직원"
+    },
+    {
+      "id": "ru-dialogues-hotel-checkin-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Хорошо, большое спасибо.",
+      "translation": "알겠습니다. 정말 감사합니다.",
+      "pronunciation": "kharashó, bal'shóye spasíba",
+      "speaker": "손님"
+    }
+  ]
+}

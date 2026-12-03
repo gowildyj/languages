@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-transport",
+  "title": "교통수단과 이동",
+  "level": "A1",
+  "topic": "교통",
+  "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-transport-bus",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "автобус",
+      "translation": "버스",
+      "pronunciation": "aftóbus",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "авто́бус",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Я еду на автобусе.",
+          "translation": "버스를 타고 가요.",
+          "pronunciation": "ya yédu na aftóbuse"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-transport-metro",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "метро",
+      "translation": "지하철",
+      "pronunciation": "mitró",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "метро́",
+        "gender": "neuter"
+      },
+      "examples": [
+        {
+          "text": "Мы едем на метро.",
+          "translation": "우리는 지하철을 타고 가요.",
+          "pronunciation": "my yédim na mitró"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-transport-taxi",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "такси",
+      "translation": "택시",
+      "pronunciation": "taksí",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "такси́",
+        "gender": "neuter"
+      },
+      "examples": [
+        {
+          "text": "Я вызову такси.",
+          "translation": "택시를 부를게요.",
+          "pronunciation": "ya výzavu taksí"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-transport-airport",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "аэропорт",
+      "translation": "공항",
+      "pronunciation": "aerapórt",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "аэропо́рт",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Я еду в аэропорт.",
+          "translation": "공항으로 가요.",
+          "pronunciation": "ya yédu v aerapórt"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-transport-station",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "вокзал",
+      "translation": "기차역, 터미널",
+      "pronunciation": "vagzál",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "вокза́л",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Вокзал недалеко.",
+          "translation": "역은 멀지 않아요.",
+          "pronunciation": "vagzál nidalikó"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-transport-ticket",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "билет",
+      "translation": "표, 승차권",
+      "pronunciation": "bilét",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "биле́т",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Мне нужен билет.",
+          "translation": "표가 필요해요.",
+          "pronunciation": "mnye núzhen bilét"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-transport-platform",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "платформа",
+      "translation": "승강장",
+      "pronunciation": "platfórma",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "платфо́рма",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Поезд на второй платформе.",
+          "translation": "기차는 두 번째 승강장에 있어요.",
+          "pronunciation": "póyezd na ftaróy platfórme"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-transport-exit",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "выход",
+      "translation": "출구",
+      "pronunciation": "výkhad",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "вы́ход",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Выход справа.",
+          "translation": "출구는 오른쪽이에요.",
+          "pronunciation": "výkhad správa"
+        }
+      ]
+    }
+  ]
+}

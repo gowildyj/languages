@@ -75,6 +75,15 @@
           "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
           "path": "data/languages/fr-FR/vocabulary/daily.json",
           "count": 5
+        },
+        {
+          "id": "fr-vocabulary-transport",
+          "title": "교통수단과 이동",
+          "level": "A1",
+          "topic": "교통",
+          "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
+          "path": "data/languages/fr-FR/vocabulary/transport.json",
+          "count": 8
         }
       ]
     },
@@ -100,6 +109,15 @@
           "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
           "path": "data/languages/fr-FR/sentences/travel.json",
           "count": 6
+        },
+        {
+          "id": "fr-sentences-hotel-requests",
+          "title": "호텔에서 요청하기",
+          "level": "A2",
+          "topic": "숙소",
+          "description": "호텔 예약, 시설 이용, 짐 보관 등 숙소에서 필요한 요청을 익혀요.",
+          "path": "data/languages/fr-FR/sentences/hotel-requests.json",
+          "count": 8
         }
       ]
     },
@@ -125,6 +143,15 @@
           "description": "처음 만난 사람과 이름과 출신을 소개해요. Je m’appelle…은 ‘제 이름은 …’이에요.",
           "path": "data/languages/fr-FR/dialogues/intro.json",
           "count": 4
+        },
+        {
+          "id": "fr-dialogues-hotel-checkin",
+          "title": "호텔 체크인",
+          "level": "A1",
+          "topic": "숙소",
+          "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
+          "path": "data/languages/fr-FR/dialogues/hotel-checkin.json",
+          "count": 8
         }
       ]
     }

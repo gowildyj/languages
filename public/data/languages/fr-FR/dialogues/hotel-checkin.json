@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-hotel-checkin",
+  "title": "호텔 체크인",
+  "level": "A1",
+  "topic": "숙소",
+  "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-hotel-checkin-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Bonjour, vous avez une réservation ?",
+      "translation": "안녕하세요, 예약하셨나요?",
+      "pronunciation": "/bɔ̃.ʒuʁ vu.za.ve yn ʁe.zɛʁ.va.sjɔ̃/",
+      "speaker": "직원"
+    },
+    {
+      "id": "fr-dialogues-hotel-checkin-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Oui, au nom de Kim.",
+      "translation": "네, 김이라는 이름으로 예약했어요.",
+      "pronunciation": "/wi o nɔ̃ də kim/",
+      "speaker": "손님"
+    },
+    {
+      "id": "fr-dialogues-hotel-checkin-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Je peux voir votre passeport, s’il vous plaît ?",
+      "translation": "여권을 보여 주시겠어요?",
+      "pronunciation": "/ʒə pø vwaʁ vɔtʁ pas.pɔʁ sil vu plɛ/",
+      "speaker": "직원"
+    },
+    {
+      "id": "fr-dialogues-hotel-checkin-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Bien sûr, le voici.",
+      "translation": "물론이죠, 여기 있습니다.",
+      "pronunciation": "/bjɛ̃ syʁ lə vwa.si/",
+      "speaker": "손님"
+    },
+    {
+      "id": "fr-dialogues-hotel-checkin-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Votre chambre est au deuxième étage. Voici votre carte.",
+      "translation": "객실은 한국식 3층에 있습니다. 여기 카드키입니다.",
+      "pronunciation": "/vɔtʁ ʃɑ̃bʁ ɛ.t‿o dø.zjɛm e.taʒ vwa.si vɔtʁ kaʁt/",
+      "speaker": "직원",
+      "note": "프랑스의 rez-de-chaussée는 지상층(한국식 1층), deuxième étage는 한국식 3층이에요."
+    },
+    {
+      "id": "fr-dialogues-hotel-checkin-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Merci. Où est l’ascenseur ?",
+      "translation": "감사합니다. 엘리베이터는 어디에 있나요?",
+      "pronunciation": "/mɛʁ.si u ɛ la.sɑ̃.sœʁ/",
+      "speaker": "손님"
+    },
+    {
+      "id": "fr-dialogues-hotel-checkin-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Juste à droite de la réception.",
+      "translation": "리셉션 바로 오른쪽에 있어요.",
+      "pronunciation": "/ʒyst a dʁwat də la ʁe.sɛp.sjɔ̃/",
+      "speaker": "직원"
+    },
+    {
+      "id": "fr-dialogues-hotel-checkin-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "D’accord, merci beaucoup.",
+      "translation": "알겠습니다. 정말 감사합니다.",
+      "pronunciation": "/da.kɔʁ mɛʁ.si bo.ku/",
+      "speaker": "손님"
+    }
+  ]
+}
