@@ -1,6 +1,6 @@
 import { AudioEngine } from './engine.ts'
 import type { StartTrack } from './engine.ts'
-import { chooseVoice, rankVoices } from './voices.ts'
+import { pickVoice, rankVoices } from './voices.ts'
 import { prefsStore } from '../storage/prefs.ts'
 
 const unavailable = '이 언어의 기기 음성이 없습니다. 설정 > 기기 음성에서 확인해 주세요.'
@@ -21,9 +21,13 @@ const start: StartTrack = (track, rate, ready, ended, error) => {
   // Always speak the learning-language text (or its speechText), never the Korean translation.
   const speech = new window.SpeechSynthesisUtterance(track.speechText ?? track.text)
   speech.lang = track.locale
-  const voice = chooseVoice(voices, track.locale, prefsStore.get().voices[track.locale], track.voice === 1)
+  const prefs = prefsStore.get()
+  const { voice, pitch } = pickVoice(voices, track.locale, {
+    preferred: prefs.voices[track.locale], alternate: track.voice === 1, gender: track.gender, genderPreferred: prefs.genderVoices[track.locale],
+  })
   // Some browsers populate getVoices() asynchronously and can still select by lang.
   if (voice) speech.voice = voice
+  speech.pitch = pitch
   speech.rate = rate
   speech.onstart = ready
   speech.onresume = ready

@@ -9,7 +9,8 @@
  * the original × repeats, optional Korean meaning after. Individual playback only
  * plays the original (× repeats).
  */
-export type Track = { id: string; locale: string; text: string; speechText?: string; voice?: number; translation?: string }
+/** `gender`: the line is spoken by a man or a woman (e.g. Enchanté / Enchantée); picks a matching voice. */
+export type Track = { id: string; locale: string; text: string; speechText?: string; voice?: number; translation?: string; gender?: 'male' | 'female' }
 export type Meaning = 'off' | 'before' | 'after'
 export type Settings = { rate: number; repeats: number; gap: number; loop: boolean; shuffle: boolean; meaning: Meaning }
 export type Playback = { pause(): void; resume(): void; stop(): void }
