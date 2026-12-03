@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-4-nouns-04",
+  "title": "명사 04",
+  "level": "B2",
+  "group": "HSK 3.0 · 4급",
+  "topic": "명사",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 4급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1242",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "歌声",
+      "translation": "노랫소리",
+      "pronunciation": "gēshēng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gēshēng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1243",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "歌手",
+      "translation": "가수",
+      "pronunciation": "gēshǒu",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gēshǒu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1245",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "各地",
+      "translation": "각지",
+      "pronunciation": "gèdì",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gèdì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1250",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "工厂",
+      "translation": "공장",
+      "pronunciation": "gōngchǎng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gōngchǎng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1251",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "功夫",
+      "translation": "솜씨, 시간, 무술",
+      "pronunciation": "gōngfu",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gōngfu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1253",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "功课",
+      "translation": "학과 공부, 숙제",
+      "pronunciation": "gōngkè",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gōngkè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1255",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "公路",
+      "translation": "도로",
+      "pronunciation": "gōnglù",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gōnglù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1256",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "工人",
+      "translation": "노동자",
+      "pronunciation": "gōngrén",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gōngrén"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1257",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "工资",
+      "translation": "급여, 임금",
+      "pronunciation": "gōngzī",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gōngzī"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1264",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "姑娘",
+      "translation": "아가씨, 젊은 여성",
+      "pronunciation": "gūniang",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gūniang"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1266",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "顾客",
+      "translation": "고객",
+      "pronunciation": "gùkè",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gùkè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1269",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "关键",
+      "translation": "관건, 핵심적이다",
+      "pronunciation": "guānjiàn",
+      "note": "품사: 명사 · 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "guānjiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1271",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "观众",
+      "translation": "관객",
+      "pronunciation": "guānzhòng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "guānzhòng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1274",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "光",
+      "translation": "빛, 밝다, 맨~, 오직",
+      "pronunciation": "guāng",
+      "note": "품사: 명사 · 형용사 · 동사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "guāng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1276",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "广告",
+      "translation": "광고",
+      "pronunciation": "guǎnggào",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "guǎnggào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1279",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "国籍",
+      "translation": "국적",
+      "pronunciation": "guójí",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "guójí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1281",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "果汁",
+      "translation": "과일 주스",
+      "pronunciation": "guǒzhī",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "guǒzhī"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1282",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "过程",
+      "translation": "과정",
+      "pronunciation": "guòchéng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "guòchéng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1283",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "海洋",
+      "translation": "해양",
+      "pronunciation": "hǎiyáng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎiyáng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1285",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "寒假",
+      "translation": "겨울방학",
+      "pronunciation": "hánjià",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hánjià"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1288",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "汗",
+      "translation": "땀",
+      "pronunciation": "hàn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1289",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "航班",
+      "translation": "항공편",
+      "pronunciation": "hángbān",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hángbān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1290",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "好处",
+      "translation": "이점, 좋은 점",
+      "pronunciation": "hǎochù",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎochù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1294",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "盒子",
+      "translation": "상자",
+      "pronunciation": "hézi",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hézi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1295",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "红包",
+      "translation": "붉은 봉투, 축의금·세뱃돈",
+      "pronunciation": "hóngbāo",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hóngbāo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1299",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "互联网",
+      "translation": "인터넷",
+      "pronunciation": "hùliánwǎng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hùliánwǎng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1300",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "护士",
+      "translation": "간호사",
+      "pronunciation": "hùshi",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hùshi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1302",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "话剧",
+      "translation": "연극(대사 중심)",
+      "pronunciation": "huàjù",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "huàjù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1304",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "坏处",
+      "translation": "단점, 나쁜 점",
+      "pronunciation": "huàichù",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "huàichù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-04-1305",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "环保",
+      "translation": "환경 보호, 친환경",
+      "pronunciation": "huánbǎo",
+      "note": "품사: 명사 · 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "huánbǎo"
+      }
+    }
+  ]
+}

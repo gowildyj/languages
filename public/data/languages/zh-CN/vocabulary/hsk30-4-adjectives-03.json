@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-4-adjectives-03",
+  "title": "형용사 03",
+  "level": "B2",
+  "group": "HSK 3.0 · 4급",
+  "topic": "형용사",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 4급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1500",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "美",
+      "translation": "아름답다",
+      "pronunciation": "měi",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "měi"
+      }
+    }
+  ]
+}

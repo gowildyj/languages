@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-4-nouns-07",
+  "title": "명사 07",
+  "level": "B2",
+  "group": "HSK 3.0 · 4급",
+  "topic": "명사",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 4급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1467",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "例子",
+      "translation": "예, 사례",
+      "pronunciation": "lìzi",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lìzi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1477",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "零花钱",
+      "translation": "용돈",
+      "pronunciation": "línghuāqián",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "línghuāqián"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1478",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "零钱",
+      "translation": "잔돈",
+      "pronunciation": "língqián",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "língqián"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1479",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "零食",
+      "translation": "간식",
+      "pronunciation": "língshí",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "língshí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1488",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "旅馆",
+      "translation": "여관, 숙박시설",
+      "pronunciation": "lǚguǎn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lǚguǎn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1489",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "旅客",
+      "translation": "여행객, 승객",
+      "pronunciation": "lǚkè",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lǚkè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1491",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "律师",
+      "translation": "변호사",
+      "pronunciation": "lǜshī",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lǜshī"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1495",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "馒头",
+      "translation": "속 없는 찐빵(만터우)",
+      "pronunciation": "mántou",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mántou"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1497",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "毛巾",
+      "translation": "수건",
+      "pronunciation": "máojīn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "máojīn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1498",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "毛衣",
+      "translation": "스웨터",
+      "pronunciation": "máoyī",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "máoyī"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1499",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "帽子",
+      "translation": "모자",
+      "pronunciation": "màozi",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "màozi"
+      }
+    }
+  ]
+}

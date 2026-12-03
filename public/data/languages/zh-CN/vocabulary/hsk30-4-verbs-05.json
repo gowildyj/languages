@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-4-verbs-05",
+  "title": "동사 05",
+  "level": "B2",
+  "group": "HSK 3.0 · 4급",
+  "topic": "동사",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 4급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1338",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "加入",
+      "translation": "가입하다, 합류하다",
+      "pronunciation": "jiārù",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiārù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1342",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "加油",
+      "translation": "힘내다, 주유하다",
+      "pronunciation": "jiāyóu",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiāyóu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1349",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "减",
+      "translation": "줄이다, 빼다",
+      "pronunciation": "jiǎn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiǎn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1350",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "减轻",
+      "translation": "경감하다",
+      "pronunciation": "jiǎnqīng",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiǎnqīng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1351",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "减少",
+      "translation": "줄이다, 감소하다",
+      "pronunciation": "jiǎnshǎo",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiǎnshǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1352",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "健身",
+      "translation": "운동하여 몸을 단련하다",
+      "pronunciation": "jiànshēn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiànshēn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1354",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "建议",
+      "translation": "제안하다, 제안",
+      "pronunciation": "jiànyì",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiànyì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1362",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "降",
+      "translation": "내려가다, 내리다",
+      "pronunciation": "jiàng",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1363",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "降低",
+      "translation": "낮추다",
+      "pronunciation": "jiàngdī",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiàngdī"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1364",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "降价",
+      "translation": "가격을 내리다",
+      "pronunciation": "jiàngjià",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiàngjià"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1365",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "降落",
+      "translation": "착륙하다",
+      "pronunciation": "jiàngluò",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiàngluò"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1366",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "降温",
+      "translation": "기온이 내려가다, 온도를 낮추다",
+      "pronunciation": "jiàngwēn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiàngwēn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1367",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "交",
+      "translation": "내다, 교류하다",
+      "pronunciation": "jiāo",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiāo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1370",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "交流",
+      "translation": "교류하다",
+      "pronunciation": "jiāoliú",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiāoliú"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1378",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "叫作",
+      "translation": "~라고 부르다",
+      "pronunciation": "jiàozuò",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiàozuò"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1380",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "接受",
+      "translation": "받아들이다",
+      "pronunciation": "jiēshòu",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiēshòu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1381",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "接着",
+      "translation": "이어서, 계속하다",
+      "pronunciation": "jiēzhe",
+      "note": "품사: 동사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiēzhe"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1384",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "节约",
+      "translation": "절약하다",
+      "pronunciation": "jiéyuē",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiéyuē"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1385",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "结账",
+      "translation": "계산하다, 결제하다",
+      "pronunciation": "jiézhàng",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiézhàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1386",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "解释",
+      "translation": "설명하다, 해석하다",
+      "pronunciation": "jiěshì",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiěshì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1392",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "进入",
+      "translation": "들어가다",
+      "pronunciation": "jìnrù",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jìnrù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1393",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "进行",
+      "translation": "진행하다",
+      "pronunciation": "jìnxíng",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jìnxíng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1394",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "禁止",
+      "translation": "금지하다",
+      "pronunciation": "jìnzhǐ",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jìnzhǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1398",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "经历",
+      "translation": "경험하다, 경험",
+      "pronunciation": "jīnglì",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jīnglì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1405",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "竞争",
+      "translation": "경쟁하다",
+      "pronunciation": "jìngzhēng",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jìngzhēng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1409",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "举",
+      "translation": "들다, 들어 올리다",
+      "pronunciation": "jǔ",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jǔ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1410",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "举办",
+      "translation": "개최하다",
+      "pronunciation": "jǔbàn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jǔbàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1411",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "举例",
+      "translation": "예를 들다",
+      "pronunciation": "jǔlì",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jǔlì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1412",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "举行",
+      "translation": "거행하다, 개최하다",
+      "pronunciation": "jǔxíng",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jǔxíng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-05-1413",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "聚",
+      "translation": "모이다",
+      "pronunciation": "jù",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jù"
+      }
+    }
+  ]
+}
