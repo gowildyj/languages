@@ -8,7 +8,10 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "validate-content": "node scripts/validate-content.ts",
-    "optimize-image": "node scripts/optimize-images.ts"
+    "optimize-image": "node scripts/optimize-images.ts",
+    "format-content": "node scripts/format-content.ts",
+    "export-csv": "node scripts/content-csv.ts export",
+    "import-csv": "node scripts/content-csv.ts import"
   },
   "repository": {
     "type": "git",

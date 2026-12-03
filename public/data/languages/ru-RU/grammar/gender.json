@@ -25,12 +25,12 @@
       "text": "Это мой дом.",
       "translation": "이것은 나의 집이에요.",
       "pronunciation": "éta moy dom",
+      "note": "자음으로 끝나면 대개 남성 → мой",
       "details": {
         "locale": "ru-RU",
         "stress": "дом",
         "gender": "masculine"
-      },
-      "note": "자음으로 끝나면 대개 남성 → мой"
+      }
     },
     {
       "id": "ru-grammar-gender-f",
@@ -40,12 +40,12 @@
       "text": "Это моя книга.",
       "translation": "이것은 나의 책이에요.",
       "pronunciation": "éta mayá kníga",
+      "note": "-а, -я로 끝나면 대개 여성 → моя",
       "details": {
         "locale": "ru-RU",
         "stress": "кни́га",
         "gender": "feminine"
-      },
-      "note": "-а, -я로 끝나면 대개 여성 → моя"
+      }
     },
     {
       "id": "ru-grammar-gender-n",
@@ -55,12 +55,12 @@
       "text": "Это моё окно.",
       "translation": "이것은 나의 창문이에요.",
       "pronunciation": "éta mayó aknó",
+      "note": "-о, -е로 끝나면 대개 중성 → моё",
       "details": {
         "locale": "ru-RU",
         "stress": "окно́",
         "gender": "neuter"
-      },
-      "note": "-о, -е로 끝나면 대개 중성 → моё"
+      }
     },
     {
       "id": "ru-grammar-gender-papa",
@@ -70,12 +70,12 @@
       "text": "Это мой папа.",
       "translation": "이분은 우리 아빠예요.",
       "pronunciation": "éta moy pápa",
+      "note": "-а로 끝나도 남자를 가리키면 남성이에요.",
       "details": {
         "locale": "ru-RU",
         "stress": "па́па",
         "gender": "masculine"
-      },
-      "note": "-а로 끝나도 남자를 가리키면 남성이에요."
+      }
     }
   ]
 }

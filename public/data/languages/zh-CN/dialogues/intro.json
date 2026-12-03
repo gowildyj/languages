@@ -14,11 +14,11 @@
       "text": "你好，我叫敏。",
       "translation": "안녕하세요, 저는 민이라고 해요.",
       "pronunciation": "nǐ hǎo, wǒ jiào Mǐn",
+      "speaker": "민",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǐ hǎo, wǒ jiào Mǐn"
-      },
-      "speaker": "민"
+      }
     },
     {
       "id": "zh-dialogues-intro-2",
@@ -28,11 +28,11 @@
       "text": "你好！我是李娜。",
       "translation": "안녕하세요! 저는 리나예요.",
       "pronunciation": "nǐ hǎo! wǒ shì Lǐ Nà",
+      "speaker": "리나",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǐ hǎo! wǒ shì Lǐ Nà"
-      },
-      "speaker": "리나"
+      }
     },
     {
       "id": "zh-dialogues-intro-3",
@@ -42,11 +42,11 @@
       "text": "我是韩国人。",
       "translation": "저는 한국 사람이에요.",
       "pronunciation": "wǒ shì Hánguó rén",
+      "speaker": "민",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǒ shì Hánguó rén"
-      },
-      "speaker": "민"
+      }
     },
     {
       "id": "zh-dialogues-intro-4",
@@ -56,11 +56,11 @@
       "text": "认识你很高兴！",
       "translation": "만나서 반가워요!",
       "pronunciation": "rènshi nǐ hěn gāoxìng",
+      "speaker": "리나",
       "details": {
         "locale": "zh-CN",
         "pinyin": "rènshi nǐ hěn gāoxìng"
-      },
-      "speaker": "리나"
+      }
     }
   ]
 }

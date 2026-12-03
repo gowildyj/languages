@@ -11,66 +11,66 @@
       "locale": "th-TH",
       "type": "dialogues",
       "level": "A1",
-      "speakerGender": "female",
       "text": "สวัสดีค่ะ รับอะไรดีคะ",
       "translation": "안녕하세요, 무엇을 드릴까요?",
       "pronunciation": "sa-wàt-dii khâ, ráp a-rai dii khá",
-      "speaker": "직원"
+      "speaker": "직원",
+      "speakerGender": "female"
     },
     {
       "id": "th-dialogues-cafe-2",
       "locale": "th-TH",
       "type": "dialogues",
       "level": "A1",
-      "speakerGender": "male",
       "text": "ขอกาแฟเย็นหนึ่งแก้วครับ",
       "translation": "아이스커피 한 잔 주세요.",
       "pronunciation": "khɔ̌ɔ kaa-fɛɛ yen nʉ̀ng kɛ̂ɛw khráp",
-      "speaker": "손님"
+      "speaker": "손님",
+      "speakerGender": "male"
     },
     {
       "id": "th-dialogues-cafe-3",
       "locale": "th-TH",
       "type": "dialogues",
       "level": "A1",
-      "speakerGender": "female",
       "text": "หวานปกติไหมคะ",
       "translation": "단맛은 보통으로 할까요?",
       "pronunciation": "wǎan pòk-ka-tì mǎi khá",
-      "speaker": "직원"
+      "speaker": "직원",
+      "speakerGender": "female"
     },
     {
       "id": "th-dialogues-cafe-4",
       "locale": "th-TH",
       "type": "dialogues",
       "level": "A1",
-      "speakerGender": "male",
       "text": "หวานน้อยครับ",
       "translation": "덜 달게 해 주세요.",
       "pronunciation": "wǎan nɔ́ɔi khráp",
-      "speaker": "손님"
+      "speaker": "손님",
+      "speakerGender": "male"
     },
     {
       "id": "th-dialogues-cafe-5",
       "locale": "th-TH",
       "type": "dialogues",
       "level": "A1",
-      "speakerGender": "female",
       "text": "ทั้งหมดหกสิบบาทค่ะ",
       "translation": "모두 60바트입니다.",
       "pronunciation": "tháng-mòt hòk-sìp bàat khâ",
-      "speaker": "직원"
+      "speaker": "직원",
+      "speakerGender": "female"
     },
     {
       "id": "th-dialogues-cafe-6",
       "locale": "th-TH",
       "type": "dialogues",
       "level": "A1",
-      "speakerGender": "male",
       "text": "ขอบคุณครับ",
       "translation": "감사합니다.",
       "pronunciation": "khɔ̀ɔp-khun khráp",
-      "speaker": "손님"
+      "speaker": "손님",
+      "speakerGender": "male"
     }
   ]
 }

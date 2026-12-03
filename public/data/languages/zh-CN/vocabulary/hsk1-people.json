@@ -155,11 +155,11 @@
       "text": "先生",
       "translation": "~씨(남성), 선생님",
       "pronunciation": "xiānsheng",
+      "note": "성 뒤에 붙이는 남성 존칭이에요. 남편이라는 뜻도 있어요.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiānsheng"
       },
-      "note": "성 뒤에 붙이는 남성 존칭이에요. 남편이라는 뜻도 있어요.",
       "examples": [
         {
           "text": "王先生，你好！",
@@ -176,11 +176,11 @@
       "text": "小姐",
       "translation": "~씨(젊은 여성)",
       "pronunciation": "xiǎojiě",
+      "note": "성 뒤에 붙이는 여성 존칭이에요.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiǎojiě"
       },
-      "note": "성 뒤에 붙이는 여성 존칭이에요.",
       "examples": [
         {
           "text": "李小姐是我的朋友。",

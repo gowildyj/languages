@@ -11,6 +11,7 @@ import { GOALS, prefsStore } from '../../core/storage/prefs.ts'
 import { usePrefs, useProgress } from '../../hooks/stores.ts'
 import { useCatalog } from '../../hooks/useLanguage.ts'
 import { AppVersion } from './AppVersion.tsx'
+import { ContentCsv } from './ContentCsv.tsx'
 import { SyncSettings } from './SyncSettings.tsx'
 import { Templates } from './Templates.tsx'
 import { VoiceStatus } from './VoiceStatus.tsx'
@@ -72,28 +73,36 @@ export function SettingsPage() {
     </Section>
 
 
-    <Section title="기기 동기화"><SyncSettings /></Section>
-
-    <Section title="데이터">
-      <p className="text-[15px] text-ink-2">학습 기록은 이 브라우저에 저장돼요(동기화를 켜면 GitHub에도). 즐겨찾기 {favorites.length}개 · 들은 항목 {heard.length}개</p>
-      <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
-        <button type="button" onClick={download} className="btn btn-ghost"><Download size={18} />백업 내보내기</button>
-        <button type="button" onClick={() => file.current?.click()} className="btn btn-ghost"><Upload size={18} />백업 불러오기</button>
-      </div>
-      <input ref={file} type="file" accept="application/json,.json" className="hidden" onChange={(event) => void upload(event.currentTarget)} />
-      {message && <p role="status" className={message.tone === 'ok' ? 'mt-3 text-sm font-bold text-success' : 'mt-3 text-sm font-bold text-danger'}>{message.text}</p>}
-      <button type="button" onClick={() => setConfirmReset(true)} className="mt-4 inline-flex min-h-11 items-center gap-1.5 rounded-full px-1 text-sm font-bold text-danger"><RotateCcw size={16} />학습 기록 초기화</button>
+    <Section title="기기 동기화">
+      <SyncSettings />
+      <details className="mt-4 border-t-2 border-line pt-3">
+        <summary className="flex min-h-11 cursor-pointer items-center text-sm font-bold text-ink-2">학습 기록 파일 백업 · 초기화</summary>
+        <p className="mt-1 text-sm text-ink-2">즐겨찾기 {favorites.length}개 · 들은 항목 {heard.length}개. 동기화를 쓰지 않을 때 파일로 옮길 수 있어요.</p>
+        <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
+          <button type="button" onClick={download} className="btn btn-ghost"><Download size={18} />백업 내보내기</button>
+          <button type="button" onClick={() => file.current?.click()} className="btn btn-ghost"><Upload size={18} />백업 불러오기</button>
+        </div>
+        <input ref={file} type="file" accept="application/json,.json" className="hidden" onChange={(event) => void upload(event.currentTarget)} />
+        {message && <p role="status" className={message.tone === 'ok' ? 'mt-3 text-sm font-bold text-success' : 'mt-3 text-sm font-bold text-danger'}>{message.text}</p>}
+        <button type="button" onClick={() => setConfirmReset(true)} className="mt-3 inline-flex min-h-11 items-center gap-1.5 rounded-full px-1 text-sm font-bold text-danger"><RotateCcw size={16} />학습 기록 초기화</button>
+      </details>
     </Section>
 
     <Sheet open={confirmReset} onClose={() => setConfirmReset(false)} title="학습 기록을 지울까요?">
-      <p className="text-[15px] leading-relaxed text-ink-2">즐겨찾기, 단어 상태, 듣기 기록, 연속 학습일이 모두 삭제돼요. 되돌릴 수 없으니 먼저 백업을 내보내 두세요.</p>
+      <p className="text-[15px] leading-relaxed text-ink-2">즐겨찾기, 단어 상태, 듣기 기록, 연속 학습일이 이 기기에서 모두 삭제돼요. 되돌릴 수 없으니 먼저 백업을 내보내 두세요. 동기화를 켜 두었다면 다음 동기화 때 다른 기기의 기록이 다시 합쳐져요.</p>
       <div className="mt-6 grid grid-cols-2 gap-3">
         <button type="button" onClick={() => setConfirmReset(false)} className="btn btn-ghost">취소</button>
         <button type="button" onClick={() => { void resetLearning().then(() => { setConfirmReset(false); setMessage({ tone: 'ok', text: '학습 기록을 초기화했어요.' }) }) }} className="btn btn-danger">지우기</button>
       </div>
     </Sheet>
 
-    <Section title="콘텐츠 등록 양식"><Templates /></Section>
+    <Section title="콘텐츠 데이터 (CSV)">
+      {catalog.value && <ContentCsv languages={catalog.value.languages} current={prefs.language} />}
+      <details className="mt-5 border-t-2 border-line pt-3">
+        <summary className="flex min-h-11 cursor-pointer items-center text-sm font-bold text-ink-2">JSON 등록 양식 (직접 편집용)</summary>
+        <div className="mt-2"><Templates /></div>
+      </details>
+    </Section>
 
     <Section title="앱 정보"><AppVersion /></Section>
   </>

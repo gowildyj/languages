@@ -26,12 +26,12 @@
       "text": "Le café est chaud.",
       "translation": "커피가 뜨거워요.",
       "pronunciation": "/lə ka.fe ɛ ʃo/",
+      "note": "남성 명사 → le",
       "details": {
         "locale": "fr-FR",
         "gender": "masculine",
         "article": "le"
-      },
-      "note": "남성 명사 → le"
+      }
     },
     {
       "id": "fr-grammar-articles-f",
@@ -41,12 +41,12 @@
       "text": "La maison est grande.",
       "translation": "집이 커요.",
       "pronunciation": "/la mɛ.zɔ̃ ɛ ɡʁɑ̃d/",
+      "note": "여성 명사 → la · 형용사도 여성형 grande",
       "details": {
         "locale": "fr-FR",
         "gender": "feminine",
         "article": "la"
-      },
-      "note": "여성 명사 → la · 형용사도 여성형 grande"
+      }
     },
     {
       "id": "fr-grammar-articles-elision",
@@ -56,12 +56,12 @@
       "text": "L’eau est froide.",
       "translation": "물이 차가워요.",
       "pronunciation": "/lo ɛ fʁwad/",
+      "note": "모음 앞 → l’ · froid의 여성형 froide",
       "details": {
         "locale": "fr-FR",
         "gender": "feminine",
         "article": "la"
-      },
-      "note": "모음 앞 → l’ · froid의 여성형 froide"
+      }
     },
     {
       "id": "fr-grammar-articles-plural",
@@ -71,11 +71,11 @@
       "text": "Les enfants sont contents.",
       "translation": "아이들이 즐거워해요.",
       "pronunciation": "/le.z‿ɑ̃.fɑ̃ sɔ̃ kɔ̃.tɑ̃/",
+      "note": "복수 → les · 뒤 모음과 연음 [z]",
       "details": {
         "locale": "fr-FR",
         "article": "les"
-      },
-      "note": "복수 → les · 뒤 모음과 연음 [z]"
+      }
     }
   ]
 }

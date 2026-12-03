@@ -14,11 +14,11 @@
       "text": "你好！",
       "translation": "안녕하세요.",
       "pronunciation": "nǐ hǎo",
+      "note": "가장 기본적인 인사예요. 3성이 연달아 오면 앞의 3성은 2성으로 읽어 ní hǎo처럼 들려요. 윗사람에게는 您好.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǐ hǎo"
-      },
-      "note": "가장 기본적인 인사예요. 3성이 연달아 오면 앞의 3성은 2성으로 읽어 ní hǎo처럼 들려요. 윗사람에게는 您好."
+      }
     },
     {
       "id": "zh-sentences-greetings-thanks",
@@ -28,11 +28,11 @@
       "text": "谢谢！",
       "translation": "감사합니다.",
       "pronunciation": "xièxie",
+      "note": "두 번째 谢는 경성으로 가볍게 읽어요.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xièxie"
-      },
-      "note": "두 번째 谢는 경성으로 가볍게 읽어요."
+      }
     },
     {
       "id": "zh-sentences-greetings-welcome",
@@ -42,11 +42,11 @@
       "text": "不客气。",
       "translation": "천만에요.",
       "pronunciation": "bú kèqi",
+      "note": "감사 인사에 대한 대답이에요. 不는 4성 앞에서 2성 bú로 읽어요.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bú kèqi"
-      },
-      "note": "감사 인사에 대한 대답이에요. 不는 4성 앞에서 2성 bú로 읽어요."
+      }
     },
     {
       "id": "zh-sentences-greetings-how-are-you",
@@ -56,11 +56,11 @@
       "text": "你最近怎么样？",
       "translation": "요즘 어떻게 지내요?",
       "pronunciation": "nǐ zuìjìn zěnmeyàng",
+      "note": "最近 = 요즘. 아는 사이의 안부 인사예요.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǐ zuìjìn zěnmeyàng"
-      },
-      "note": "最近 = 요즘. 아는 사이의 안부 인사예요."
+      }
     },
     {
       "id": "zh-sentences-greetings-nice-to-meet",
@@ -70,11 +70,11 @@
       "text": "认识你很高兴。",
       "translation": "만나서 반가워요.",
       "pronunciation": "rènshi nǐ hěn gāoxìng",
+      "note": "认识 = 알게 되다. 처음 만났을 때 써요.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "rènshi nǐ hěn gāoxìng"
-      },
-      "note": "认识 = 알게 되다. 처음 만났을 때 써요."
+      }
     },
     {
       "id": "zh-sentences-greetings-sorry",
@@ -84,11 +84,11 @@
       "text": "对不起。",
       "translation": "미안합니다.",
       "pronunciation": "duìbuqǐ",
+      "note": "사과할 때 써요. 가볍게 ‘실례해요’는 不好意思.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "duìbuqǐ"
-      },
-      "note": "사과할 때 써요. 가볍게 ‘실례해요’는 不好意思."
+      }
     }
   ]
 }

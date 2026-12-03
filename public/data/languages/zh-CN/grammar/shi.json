@@ -25,11 +25,11 @@
       "text": "我是学生。",
       "translation": "저는 학생이에요.",
       "pronunciation": "wǒ shì xuésheng",
+      "note": "주어 + 是 + 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǒ shì xuésheng"
-      },
-      "note": "주어 + 是 + 명사"
+      }
     },
     {
       "id": "zh-grammar-shi-friend",
@@ -39,11 +39,11 @@
       "text": "他是我的朋友。",
       "translation": "그는 제 친구예요.",
       "pronunciation": "tā shì wǒ de péngyou",
+      "note": "的 = ~의",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tā shì wǒ de péngyou"
-      },
-      "note": "的 = ~의"
+      }
     },
     {
       "id": "zh-grammar-shi-not",
@@ -53,11 +53,11 @@
       "text": "我不是老师。",
       "translation": "저는 선생님이 아니에요.",
       "pronunciation": "wǒ bú shì lǎoshī",
+      "note": "부정은 不是 · 不는 4성 앞에서 bú",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǒ bú shì lǎoshī"
-      },
-      "note": "부정은 不是 · 不는 4성 앞에서 bú"
+      }
     },
     {
       "id": "zh-grammar-shi-adjective",
@@ -67,11 +67,11 @@
       "text": "她很忙。",
       "translation": "그녀는 바빠요.",
       "pronunciation": "tā hěn máng",
+      "note": "형용사 앞에는 是 대신 很",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tā hěn máng"
-      },
-      "note": "형용사 앞에는 是 대신 很"
+      }
     }
   ]
 }
