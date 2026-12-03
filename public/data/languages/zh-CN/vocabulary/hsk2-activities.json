@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
   "id": "zh-vocabulary-hsk2-activities",
-  "title": "여가와 일상 활동",
+  "title": "여가와 운동 표현",
   "level": "A2",
-  "group": "HSK 2.0 · 2급",
   "topic": "활동",
-  "description": "취미와 하루 일과를 말하는 동사예요.",
+  "description": "HSK 1~4급 목록과 별도로 익히는 일상 활동 표현입니다.",
   "items": [
     {
       "id": "zh-vocabulary-hsk2-activities-changge",
@@ -24,106 +23,6 @@
           "text": "她很喜欢唱歌。",
           "translation": "그녀는 노래하는 걸 아주 좋아해요.",
           "pronunciation": "tā hěn xǐhuan chànggē"
-        }
-      ]
-    },
-    {
-      "id": "zh-vocabulary-hsk2-activities-tiaowu",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A2",
-      "text": "跳舞",
-      "translation": "춤추다",
-      "pronunciation": "tiàowǔ",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "tiàowǔ"
-      },
-      "examples": [
-        {
-          "text": "我们一起跳舞吧。",
-          "translation": "우리 같이 춤춰요.",
-          "pronunciation": "wǒmen yìqǐ tiàowǔ ba"
-        }
-      ]
-    },
-    {
-      "id": "zh-vocabulary-hsk2-activities-lvyou",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A2",
-      "text": "旅游",
-      "translation": "여행하다",
-      "pronunciation": "lǚyóu",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "lǚyóu"
-      },
-      "examples": [
-        {
-          "text": "我想去中国旅游。",
-          "translation": "중국으로 여행 가고 싶어요.",
-          "pronunciation": "wǒ xiǎng qù Zhōngguó lǚyóu"
-        }
-      ]
-    },
-    {
-      "id": "zh-vocabulary-hsk2-activities-yundong",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A2",
-      "text": "运动",
-      "translation": "운동(하다)",
-      "pronunciation": "yùndòng",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "yùndòng"
-      },
-      "examples": [
-        {
-          "text": "你每天运动吗？",
-          "translation": "매일 운동해요?",
-          "pronunciation": "nǐ měitiān yùndòng ma"
-        }
-      ]
-    },
-    {
-      "id": "zh-vocabulary-hsk2-activities-youyong",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A2",
-      "text": "游泳",
-      "translation": "수영하다",
-      "pronunciation": "yóuyǒng",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "yóuyǒng"
-      },
-      "examples": [
-        {
-          "text": "夏天我常常游泳。",
-          "translation": "여름에 저는 자주 수영해요.",
-          "pronunciation": "xiàtiān wǒ chángcháng yóuyǒng"
-        }
-      ]
-    },
-    {
-      "id": "zh-vocabulary-hsk2-activities-paobu",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A2",
-      "text": "跑步",
-      "translation": "달리다, 조깅하다",
-      "pronunciation": "pǎobù",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "pǎobù"
-      },
-      "examples": [
-        {
-          "text": "他早上跑步。",
-          "translation": "그는 아침에 달리기를 해요.",
-          "pronunciation": "tā zǎoshang pǎobù"
         }
       ]
     },
@@ -165,47 +64,6 @@
           "text": "我们下午打篮球。",
           "translation": "우리는 오후에 농구해요.",
           "pronunciation": "wǒmen xiàwǔ dǎ lánqiú"
-        }
-      ]
-    },
-    {
-      "id": "zh-vocabulary-hsk2-activities-qichuang",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A2",
-      "text": "起床",
-      "translation": "일어나다",
-      "pronunciation": "qǐchuáng",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "qǐchuáng"
-      },
-      "examples": [
-        {
-          "text": "你几点起床？",
-          "translation": "몇 시에 일어나요?",
-          "pronunciation": "nǐ jǐ diǎn qǐchuáng"
-        }
-      ]
-    },
-    {
-      "id": "zh-vocabulary-hsk2-activities-shangban",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A2",
-      "text": "上班",
-      "translation": "출근하다",
-      "pronunciation": "shàngbān",
-      "note": "퇴근은 下班(xiàbān).",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "shàngbān"
-      },
-      "examples": [
-        {
-          "text": "我坐公共汽车上班。",
-          "translation": "저는 버스를 타고 출근해요.",
-          "pronunciation": "wǒ zuò gōnggòng qìchē shàngbān"
         }
       ]
     }
