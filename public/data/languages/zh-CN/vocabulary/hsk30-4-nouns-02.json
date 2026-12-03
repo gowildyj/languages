@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-4-nouns-02",
+  "title": "명사 02",
+  "level": "B2",
+  "group": "HSK 3.0 · 4급",
+  "topic": "명사",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 4급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1095",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "窗",
+      "translation": "창",
+      "pronunciation": "chuāng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chuāng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1096",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "窗户",
+      "translation": "창문",
+      "pronunciation": "chuānghu",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chuānghu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1098",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "词语",
+      "translation": "단어, 어구",
+      "pronunciation": "cíyǔ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cíyǔ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1107",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "村",
+      "translation": "마을",
+      "pronunciation": "cūn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cūn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1113",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "答案",
+      "translation": "답, 정답",
+      "pronunciation": "dá’àn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dá’àn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1120",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "打印机",
+      "translation": "프린터",
+      "pronunciation": "dǎyìnjī",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dǎyìnjī"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1123",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "大巴",
+      "translation": "대형 버스",
+      "pronunciation": "dàbā",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàbā"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1125",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "大夫",
+      "translation": "의사",
+      "pronunciation": "dàifu",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàifu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1127",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "大赛",
+      "translation": "큰 대회",
+      "pronunciation": "dàsài",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàsài"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1128",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "大厅",
+      "translation": "로비, 홀",
+      "pronunciation": "dàtīng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàtīng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1130",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "大自然",
+      "translation": "대자연",
+      "pronunciation": "dàzìrán",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàzìrán"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1133",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "袋子",
+      "translation": "봉지, 자루",
+      "pronunciation": "dàizi",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàizi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1134",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "单位",
+      "translation": "단위, 직장",
+      "pronunciation": "dānwèi",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dānwèi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1136",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "当时",
+      "translation": "당시",
+      "pronunciation": "dāngshí",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dāngshí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1137",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "刀",
+      "translation": "칼",
+      "pronunciation": "dāo",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dāo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1140",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "道",
+      "translation": "길, 도리, 개(음식·문제 양사)",
+      "pronunciation": "dào",
+      "note": "품사: 명사 · 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1143",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "道路",
+      "translation": "도로",
+      "pronunciation": "dàolù",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàolù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1150",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "低价",
+      "translation": "저가, 낮은 가격",
+      "pronunciation": "dījià",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dījià"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1151",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "低温",
+      "translation": "낮은 온도",
+      "pronunciation": "dīwēn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dīwēn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1153",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "底",
+      "translation": "바닥, 밑",
+      "pronunciation": "dǐ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1154",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "底下",
+      "translation": "밑, 아래",
+      "pronunciation": "dǐxia",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dǐxia"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1155",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "地球",
+      "translation": "지구",
+      "pronunciation": "dìqiú",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dìqiú"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1156",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "地址",
+      "translation": "주소",
+      "pronunciation": "dìzhǐ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dìzhǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1159",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "电动车",
+      "translation": "전동차, 전기 자전거",
+      "pronunciation": "diàndòngchē",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "diàndòngchē"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1160",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "电视剧",
+      "translation": "텔레비전 드라마",
+      "pronunciation": "diànshìjù",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "diànshìjù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1165",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "东部",
+      "translation": "동부",
+      "pronunciation": "dōngbù",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dōngbù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1166",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "动车",
+      "translation": "동력 분산식 열차",
+      "pronunciation": "dòngchē",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dòngchē"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1167",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "动作",
+      "translation": "동작",
+      "pronunciation": "dòngzuò",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dòngzuò"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1168",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "读者",
+      "translation": "독자",
+      "pronunciation": "dúzhě",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dúzhě"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-02-1171",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "肚子",
+      "translation": "배, 복부",
+      "pronunciation": "dùzi",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dùzi"
+      }
+    }
+  ]
+}

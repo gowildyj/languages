@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-4-adjectives-05",
+  "title": "형용사 05",
+  "level": "B2",
+  "group": "HSK 3.0 · 4급",
+  "topic": "형용사",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 4급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-05-1937",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "正式",
+      "translation": "정식의, 공식적이다",
+      "pronunciation": "zhèngshì",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhèngshì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-05-1948",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "直接",
+      "translation": "직접적이다",
+      "pronunciation": "zhíjiē",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhíjiē"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-05-1967",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "著名",
+      "translation": "유명하다",
+      "pronunciation": "zhùmíng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhùmíng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-05-1975",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "准",
+      "translation": "정확하다, 틀림없이",
+      "pronunciation": "zhǔn",
+      "note": "품사: 형용사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhǔn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-05-1976",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "准确",
+      "translation": "정확하다",
+      "pronunciation": "zhǔnquè",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhǔnquè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-05-1977",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "准时",
+      "translation": "정시에, 시간을 지키다",
+      "pronunciation": "zhǔnshí",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhǔnshí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-05-1979",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "仔细",
+      "translation": "꼼꼼하다",
+      "pronunciation": "zǐxì",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zǐxì"
+      }
+    }
+  ]
+}

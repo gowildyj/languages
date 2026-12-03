@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-3-nouns-01",
+  "title": "명사 01",
+  "level": "B1",
+  "group": "HSK 3.0 · 3급",
+  "topic": "명사",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0501",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "阿姨",
+      "translation": "아주머니, 이모",
+      "pronunciation": "āyí",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "āyí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0503",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "爱人",
+      "translation": "배우자",
+      "pronunciation": "àiren",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "àiren"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0508",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "班级",
+      "translation": "학급",
+      "pronunciation": "bānjí",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bānjí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0511",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "办法",
+      "translation": "방법",
+      "pronunciation": "bànfǎ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bànfǎ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0512",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "办公室",
+      "translation": "사무실",
+      "pronunciation": "bàngōngshì",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bàngōngshì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0516",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "报纸",
+      "translation": "신문",
+      "pronunciation": "bàozhǐ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bàozhǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0517",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "北",
+      "translation": "북쪽",
+      "pronunciation": "běi",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "běi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0518",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "北方",
+      "translation": "북방",
+      "pronunciation": "běifāng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "běifāng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0520",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "笔记",
+      "translation": "필기, 메모",
+      "pronunciation": "bǐjì",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bǐjì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0522",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "笔记本",
+      "translation": "수첩, 노트북",
+      "pronunciation": "bǐjìběn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bǐjìběn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0533",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "宾馆",
+      "translation": "호텔, 숙박시설",
+      "pronunciation": "bīnguǎn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bīnguǎn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0534",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "冰",
+      "translation": "얼음, 차갑게 하다",
+      "pronunciation": "bīng",
+      "note": "품사: 명사 · 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bīng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0535",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "冰激凌",
+      "translation": "아이스크림",
+      "pronunciation": "bīngjīlíng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bīngjīlíng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0536",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "冰箱",
+      "translation": "냉장고",
+      "pronunciation": "bīngxiāng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bīngxiāng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0537",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "病人",
+      "translation": "환자",
+      "pronunciation": "bìngrén",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bìngrén"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0545",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "菜单",
+      "translation": "메뉴판",
+      "pronunciation": "càidān",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "càidān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0547",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "草",
+      "translation": "풀",
+      "pronunciation": "cǎo",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0548",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "草地",
+      "translation": "잔디밭",
+      "pronunciation": "cǎodì",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cǎodì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0558",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "衬衫",
+      "translation": "셔츠",
+      "pronunciation": "chènshān",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chènshān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0559",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "成绩",
+      "translation": "성적, 성과",
+      "pronunciation": "chéngjì",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chéngjì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0560",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "城市",
+      "translation": "도시",
+      "pronunciation": "chéngshì",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chéngshì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0565",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "初中",
+      "translation": "중학교",
+      "pronunciation": "chūzhōng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chūzhōng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0567",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "船",
+      "translation": "배, 선박",
+      "pronunciation": "chuán",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chuán"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0568",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "春天",
+      "translation": "봄",
+      "pronunciation": "chūntiān",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chūntiān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0569",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "词典",
+      "translation": "사전",
+      "pronunciation": "cídiǎn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cídiǎn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0574",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "大人",
+      "translation": "어른",
+      "pronunciation": "dàren",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàren"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0575",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "大小",
+      "translation": "크기",
+      "pronunciation": "dàxiǎo",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàxiǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0576",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "大熊猫",
+      "translation": "자이언트판다",
+      "pronunciation": "dàxióngmāo",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàxióngmāo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0577",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "大衣",
+      "translation": "코트",
+      "pronunciation": "dàyī",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàyī"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-01-0580",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "蛋糕",
+      "translation": "케이크",
+      "pronunciation": "dàngāo",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàngāo"
+      }
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-3-adjectives-02",
+  "title": "형용사 02",
+  "level": "B1",
+  "group": "HSK 3.0 · 3급",
+  "topic": "형용사",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0782",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "难听",
+      "translation": "듣기 거북하다",
+      "pronunciation": "nántīng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nántīng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0784",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "年轻",
+      "translation": "젊다",
+      "pronunciation": "niánqīng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "niánqīng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0793",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "胖",
+      "translation": "뚱뚱하다",
+      "pronunciation": "pàng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "pàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0798",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "奇怪",
+      "translation": "이상하다",
+      "pronunciation": "qíguài",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qíguài"
+      },
+      "examples": [
+        {
+          "text": "这件事很奇怪。",
+          "translation": "이 일은 참 이상해요.",
+          "pronunciation": "zhè jiàn shì hěn qíguài"
+        }
+      ],
+      "image": {
+        "path": "media/images/strange.webp",
+        "alt": "주전자 주둥이에서 식물이 자라는 이상한 모습"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0807",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "清楚",
+      "translation": "분명하다, 분명히 알다",
+      "pronunciation": "qīngchu",
+      "note": "품사: 형용사 · 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qīngchu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0814",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "热情",
+      "translation": "열정적이다, 친절하다",
+      "pronunciation": "rèqíng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rèqíng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0817",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "认真",
+      "translation": "진지하다, 성실하다",
+      "pronunciation": "rènzhēn",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rènzhēn"
+      },
+      "examples": [
+        {
+          "text": "他工作很认真。",
+          "translation": "그는 일을 아주 성실하게 해요.",
+          "pronunciation": "tā gōngzuò hěn rènzhēn"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0818",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "容易",
+      "translation": "쉽다",
+      "pronunciation": "róngyì",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "róngyì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0839",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "瘦",
+      "translation": "마르다",
+      "pronunciation": "shòu",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shòu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0851",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "特别",
+      "translation": "특별하다, 특히",
+      "pronunciation": "tèbié",
+      "note": "품사: 형용사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tèbié"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0855",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "甜",
+      "translation": "달다",
+      "pronunciation": "tián",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tián"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0862",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "突然",
+      "translation": "갑작스럽다",
+      "pronunciation": "tūrán",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tūrán"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0905",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "新鲜",
+      "translation": "신선하다",
+      "pronunciation": "xīnxiān",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xīnxiān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0922",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "一定",
+      "translation": "반드시, 일정하다",
+      "pronunciation": "yídìng",
+      "note": "품사: 형용사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yídìng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0925",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "一样",
+      "translation": "같다",
+      "pronunciation": "yíyàng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yíyàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0932",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "一般",
+      "translation": "일반적이다, 보통이다",
+      "pronunciation": "yìbān",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yìbān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0947",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "有名",
+      "translation": "유명하다",
+      "pronunciation": "yǒumíng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒumíng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0948",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "有用",
+      "translation": "유용하다",
+      "pronunciation": "yǒuyòng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒuyòng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0963",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "脏",
+      "translation": "더럽다",
+      "pronunciation": "zāng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zāng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0969",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "着急",
+      "translation": "초조하다",
+      "pronunciation": "zháojí",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zháojí"
+      },
+      "examples": [
+        {
+          "text": "不要着急，慢慢来。",
+          "translation": "서두르지 말고 천천히 해요.",
+          "pronunciation": "búyào zháojí, mànmàn lái"
+        }
+      ],
+      "image": {
+        "path": "media/images/anxious.webp",
+        "alt": "불안한 표정으로 손을 만지작거리는 사람"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0985",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "重要",
+      "translation": "중요하다",
+      "pronunciation": "zhòngyào",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhòngyào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-adjectives-02-0987",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "主要",
+      "translation": "주요하다",
+      "pronunciation": "zhǔyào",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhǔyào"
+      }
+    }
+  ]
+}

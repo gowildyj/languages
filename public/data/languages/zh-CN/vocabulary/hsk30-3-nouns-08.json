@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-3-nouns-08",
+  "title": "명사 08",
+  "level": "B1",
+  "group": "HSK 3.0 · 3급",
+  "topic": "명사",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-08-0955",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "园",
+      "translation": "정원, 공원",
+      "pronunciation": "yuán",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yuán"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-08-0959",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "月亮",
+      "translation": "달",
+      "pronunciation": "yuèliang",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yuèliang"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-08-0960",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "运动会",
+      "translation": "운동회",
+      "pronunciation": "yùndònghuì",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yùndònghuì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-08-0961",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "运动员",
+      "translation": "운동선수",
+      "pronunciation": "yùndòngyuán",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yùndòngyuán"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-08-0972",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "照片",
+      "translation": "사진",
+      "pronunciation": "zhàopiàn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhàopiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-08-0976",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "纸",
+      "translation": "종이",
+      "pronunciation": "zhǐ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-08-0981",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "中",
+      "translation": "가운데, 중간",
+      "pronunciation": "zhōng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhōng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-08-0982",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "中间",
+      "translation": "중간",
+      "pronunciation": "zhōngjiān",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhōngjiān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-08-0986",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "周末",
+      "translation": "주말",
+      "pronunciation": "zhōumò",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhōumò"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-08-0990",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "字典",
+      "translation": "자전",
+      "pronunciation": "zìdiǎn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zìdiǎn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-08-0991",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "自行车",
+      "translation": "자전거",
+      "pronunciation": "zìxíngchē",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zìxíngchē"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-08-0995",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "嘴",
+      "translation": "입",
+      "pronunciation": "zuǐ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zuǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-08-0997",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "最后",
+      "translation": "마지막",
+      "pronunciation": "zuìhòu",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zuìhòu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-08-0998",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "最近",
+      "translation": "최근",
+      "pronunciation": "zuìjìn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zuìjìn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-nouns-08-1000",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "作业",
+      "translation": "숙제",
+      "pronunciation": "zuòyè",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zuòyè"
+      }
+    }
+  ]
+}

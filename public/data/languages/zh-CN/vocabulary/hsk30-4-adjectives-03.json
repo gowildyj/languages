@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-4-adjectives-03",
+  "title": "형용사 03",
+  "level": "B2",
+  "group": "HSK 3.0 · 4급",
+  "topic": "형용사",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 4급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1500",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "美",
+      "translation": "아름답다",
+      "pronunciation": "měi",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "měi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1501",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "美好",
+      "translation": "아름답고 좋다",
+      "pronunciation": "měihǎo",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "měihǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1503",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "美丽",
+      "translation": "아름답다",
+      "pronunciation": "měilì",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "měilì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1521",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "耐心",
+      "translation": "인내심 있다, 인내심",
+      "pronunciation": "nàixīn",
+      "note": "품사: 형용사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nàixīn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1525",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "难受",
+      "translation": "괴롭다, 몸이 불편하다",
+      "pronunciation": "nánshòu",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nánshòu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1540",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "暖和",
+      "translation": "따뜻하다",
+      "pronunciation": "nuǎnhuo",
+      "note": "품사: 형용사 · 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nuǎnhuo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1557",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "平常",
+      "translation": "평상시, 보통이다",
+      "pronunciation": "píngcháng",
+      "note": "품사: 형용사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "píngcháng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1561",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "普遍",
+      "translation": "보편적이다, 널리 퍼지다",
+      "pronunciation": "pǔbiàn",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "pǔbiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1562",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "普通",
+      "translation": "보통이다, 일반적이다",
+      "pronunciation": "pǔtōng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "pǔtōng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1579",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "强",
+      "translation": "강하다",
+      "pronunciation": "qiáng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qiáng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1582",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "巧",
+      "translation": "교묘하다, 공교롭다",
+      "pronunciation": "qiǎo",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qiǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1586",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "轻",
+      "translation": "가볍다",
+      "pronunciation": "qīng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qīng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1588",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "轻松",
+      "translation": "홀가분하다, 수월하다",
+      "pronunciation": "qīngsōng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qīngsōng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1598",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "全",
+      "translation": "온전하다, 전부",
+      "pronunciation": "quán",
+      "note": "품사: 형용사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "quán"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1609",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "热闹",
+      "translation": "떠들썩하다, 활기차다",
+      "pronunciation": "rènao",
+      "note": "품사: 형용사 · 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rènao"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1618",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "日常",
+      "translation": "일상적인",
+      "pronunciation": "rìcháng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rìcháng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1631",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "伤心",
+      "translation": "상심하다, 슬프다",
+      "pronunciation": "shāngxīn",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shāngxīn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1635",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "少见",
+      "translation": "드물다",
+      "pronunciation": "shǎojiàn",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shǎojiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1636",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "少量",
+      "translation": "소량의",
+      "pronunciation": "shǎoliàng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shǎoliàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1642",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "深",
+      "translation": "깊다",
+      "pronunciation": "shēn",
+      "note": "품사: 형용사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shēn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1647",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "生",
+      "translation": "날것이다, 익숙하지 않다",
+      "pronunciation": "shēng",
+      "note": "품사: 형용사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shēng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1664",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "实在",
+      "translation": "실로, 정말로",
+      "pronunciation": "shízài",
+      "note": "품사: 형용사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shízài"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1688",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "熟",
+      "translation": "익다, 익숙하다",
+      "pronunciation": "shú/shóu",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shú/shóu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1695",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "帅",
+      "translation": "잘생기다",
+      "pronunciation": "shuài",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shuài"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1697",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "顺利",
+      "translation": "순조롭다",
+      "pronunciation": "shùnlì",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shùnlì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1706",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "酸",
+      "translation": "시다, 뻐근하다",
+      "pronunciation": "suān",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "suān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1713",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "所有",
+      "translation": "모든, 소유하다",
+      "pronunciation": "suǒyǒu",
+      "note": "품사: 형용사 · 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "suǒyǒu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1724",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "讨厌",
+      "translation": "싫어하다, 성가시다",
+      "pronunciation": "tǎoyàn",
+      "note": "품사: 형용사 · 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tǎoyàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1748",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "同样",
+      "translation": "같다, 동일하다",
+      "pronunciation": "tóngyàng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tóngyàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adjectives-03-1750",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "痛",
+      "translation": "아프다, 통증이 있다",
+      "pronunciation": "tòng",
+      "note": "품사: 형용사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tòng"
+      }
+    }
+  ]
+}

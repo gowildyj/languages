@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-4-nouns-03",
+  "title": "명사 03",
+  "level": "B2",
+  "group": "HSK 3.0 · 4급",
+  "topic": "명사",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 4급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1172",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "短信",
+      "translation": "문자 메시지",
+      "pronunciation": "duǎnxìn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duǎnxìn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1173",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "队",
+      "translation": "팀, 대열",
+      "pronunciation": "duì",
+      "note": "품사: 명사 · 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1174",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "对方",
+      "translation": "상대방",
+      "pronunciation": "duìfāng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duìfāng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1175",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "对面",
+      "translation": "맞은편",
+      "pronunciation": "duìmiàn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duìmiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1177",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "队员",
+      "translation": "팀원",
+      "pronunciation": "duìyuán",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duìyuán"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1178",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "队长",
+      "translation": "팀장, 대장",
+      "pronunciation": "duìzhǎng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duìzhǎng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1181",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "多数",
+      "translation": "다수, 대부분",
+      "pronunciation": "duōshù",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duōshù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1184",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "儿童",
+      "translation": "어린이",
+      "pronunciation": "értóng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "értóng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1187",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "法",
+      "translation": "법, 방법",
+      "pronunciation": "fǎ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fǎ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1188",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "法律",
+      "translation": "법률",
+      "pronunciation": "fǎlǜ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fǎlǜ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1193",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "方面",
+      "translation": "방면, 측면",
+      "pronunciation": "fāngmiàn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fāngmiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1194",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "方式",
+      "translation": "방식",
+      "pronunciation": "fāngshì",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fāngshì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1195",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "房东",
+      "translation": "집주인",
+      "pronunciation": "fángdōng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fángdōng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1196",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "房租",
+      "translation": "집세",
+      "pronunciation": "fángzū",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fángzū"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1199",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "费",
+      "translation": "비용, 소비하다",
+      "pronunciation": "fèi",
+      "note": "품사: 명사 · 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fèi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1200",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "费用",
+      "translation": "비용",
+      "pronunciation": "fèiyong",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fèiyong"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1201",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "分数",
+      "translation": "점수, 분수",
+      "pronunciation": "fēnshù",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fēnshù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1205",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "风景",
+      "translation": "풍경",
+      "pronunciation": "fēngjǐng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fēngjǐng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1210",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "父母",
+      "translation": "부모",
+      "pronunciation": "fùmǔ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fùmǔ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1211",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "父女",
+      "translation": "아버지와 딸",
+      "pronunciation": "fùnǚ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fùnǚ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1212",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "父亲",
+      "translation": "아버지",
+      "pronunciation": "fùqīn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fùqīn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1216",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "负责人",
+      "translation": "책임자",
+      "pronunciation": "fùzérén",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fùzérén"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1217",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "父子",
+      "translation": "아버지와 아들",
+      "pronunciation": "fùzǐ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fùzǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1227",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "感觉",
+      "translation": "느낌, 느끼다",
+      "pronunciation": "gǎnjué",
+      "note": "품사: 명사 · 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gǎnjué"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1229",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "感情",
+      "translation": "감정, 애정",
+      "pronunciation": "gǎnqíng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gǎnqíng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1235",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "钢琴",
+      "translation": "피아노",
+      "pronunciation": "gāngqín",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gāngqín"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1236",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "高价",
+      "translation": "높은 가격",
+      "pronunciation": "gāojià",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gāojià"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1237",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "高考",
+      "translation": "중국 대학입학시험",
+      "pronunciation": "gāokǎo",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gāokǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1239",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "高温",
+      "translation": "고온",
+      "pronunciation": "gāowēn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gāowēn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-03-1241",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "胳膊",
+      "translation": "팔",
+      "pronunciation": "gēbo",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gēbo"
+      }
+    }
+  ]
+}
