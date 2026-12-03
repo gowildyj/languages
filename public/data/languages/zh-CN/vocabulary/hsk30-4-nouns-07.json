@@ -160,6 +160,272 @@
         "locale": "zh-CN",
         "pinyin": "màozi"
       }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1502",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "美景",
+      "translation": "아름다운 경치",
+      "pronunciation": "měijǐng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "měijǐng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1504",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "美食",
+      "translation": "맛있는 음식, 미식",
+      "pronunciation": "měishí",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "měishí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1505",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "梦",
+      "translation": "꿈, 꿈꾸다",
+      "pronunciation": "mèng",
+      "note": "품사: 명사 · 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mèng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1507",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "密码",
+      "translation": "비밀번호",
+      "pronunciation": "mìmǎ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mìmǎ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1512",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "民族",
+      "translation": "민족",
+      "pronunciation": "mínzú",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mínzú"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1513",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "末",
+      "translation": "끝, 말(시기)",
+      "pronunciation": "mò",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mò"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1514",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "母女",
+      "translation": "어머니와 딸",
+      "pronunciation": "mǔnǚ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mǔnǚ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1515",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "母亲",
+      "translation": "어머니",
+      "pronunciation": "mǔqīn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mǔqīn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1516",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "母子",
+      "translation": "어머니와 아들",
+      "pronunciation": "mǔzǐ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mǔzǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1517",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "目标",
+      "translation": "목표",
+      "pronunciation": "mùbiāo",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mùbiāo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1518",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "目的",
+      "translation": "목적",
+      "pronunciation": "mùdì",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mùdì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1519",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "目的地",
+      "translation": "목적지",
+      "pronunciation": "mùdìdì",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mùdìdì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1520",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "目前",
+      "translation": "현재",
+      "pronunciation": "mùqián",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mùqián"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1522",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "南部",
+      "translation": "남부",
+      "pronunciation": "nánbù",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nánbù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1524",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "男士",
+      "translation": "남성, 신사",
+      "pronunciation": "nánshì",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nánshì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1527",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "男性",
+      "translation": "남성",
+      "pronunciation": "nánxìng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nánxìng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1528",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "内",
+      "translation": "안, 내부",
+      "pronunciation": "nèi",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nèi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1529",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "内容",
+      "translation": "내용",
+      "pronunciation": "nèiróng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nèiróng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-nouns-07-1530",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "内心",
+      "translation": "내면, 마음속",
+      "pronunciation": "nèixīn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nèixīn"
+      }
     }
   ]
 }

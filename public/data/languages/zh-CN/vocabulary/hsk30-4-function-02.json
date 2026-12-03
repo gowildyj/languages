@@ -258,6 +258,174 @@
         "locale": "zh-CN",
         "pinyin": "lián"
       }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-function-02-1523",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "难道",
+      "translation": "설마, 정말 ~란 말인가",
+      "pronunciation": "nándào",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nándào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-function-02-1541",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "偶尔",
+      "translation": "가끔",
+      "pronunciation": "ǒu’ěr",
+      "note": "품사: 부사 · 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ǒu’ěr"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-function-02-1575",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "千万",
+      "translation": "부디, 절대로(강조)",
+      "pronunciation": "qiānwàn",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qiānwàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-function-02-1600",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "全都",
+      "translation": "모두 다",
+      "pronunciation": "quándōu",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "quándōu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-function-02-1606",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "却",
+      "translation": "그런데, 오히려",
+      "pronunciation": "què",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "què"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-function-02-1607",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "确实",
+      "translation": "확실히, 정말로",
+      "pronunciation": "quèshí",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "quèshí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-function-02-1608",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "然而",
+      "translation": "그러나",
+      "pronunciation": "rán’ér",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rán’ér"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-function-02-1616",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "仍",
+      "translation": "여전히",
+      "pronunciation": "réng",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "réng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-function-02-1617",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "仍然",
+      "translation": "여전히",
+      "pronunciation": "réngrán",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "réngrán"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-function-02-1633",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "稍",
+      "translation": "조금, 약간",
+      "pronunciation": "shāo",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shāo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-function-02-1634",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "稍微",
+      "translation": "조금, 약간",
+      "pronunciation": "shāowēi",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shāowēi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-function-02-1645",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "甚至",
+      "translation": "심지어",
+      "pronunciation": "shènzhì",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shènzhì"
+      }
     }
   ]
 }

@@ -72,6 +72,46 @@
         "locale": "zh-CN",
         "pinyin": "líng xià"
       }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-expressions-01-1531",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "能否",
+      "translation": "~할 수 있는지",
+      "pronunciation": "néng fǒu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "néng fǒu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-expressions-01-1534",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "嗯",
+      "translation": "응, 음(감탄사)",
+      "pronunciation": "ǹg",
+      "note": "품사: 감탄사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ǹg"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-expressions-01-1665",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "十字路口",
+      "translation": "사거리, 십자로",
+      "pronunciation": "shízì lùkǒu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shízì lùkǒu"
+      }
     }
   ]
 }

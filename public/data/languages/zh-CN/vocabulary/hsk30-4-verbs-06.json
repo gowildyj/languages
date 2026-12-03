@@ -398,6 +398,34 @@
         "locale": "zh-CN",
         "pinyin": "luò"
       }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-06-1506",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "梦想",
+      "translation": "꿈꾸다, 꿈",
+      "pronunciation": "mèngxiǎng",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mèngxiǎng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-verbs-06-1508",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "免费",
+      "translation": "무료이다",
+      "pronunciation": "miǎnfèi",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "miǎnfèi"
+      }
     }
   ]
 }

@@ -146,6 +146,132 @@
         "locale": "zh-CN",
         "pinyin": "liǎng"
       }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-numbers-01-1511",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "秒",
+      "translation": "초(시간 단위)",
+      "pronunciation": "miǎo",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "miǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-numbers-01-1564",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "期",
+      "translation": "기, 회(기간·차수 양사)",
+      "pronunciation": "qī",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qī"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-numbers-01-1574",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "千克",
+      "translation": "킬로그램",
+      "pronunciation": "qiānkè",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qiānkè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-numbers-01-1640",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "摄氏度",
+      "translation": "섭씨 도",
+      "pronunciation": "shèshìdù",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shèshìdù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-numbers-01-1681",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "首",
+      "translation": "곡, 수(노래·시 양사)",
+      "pronunciation": "shǒu",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shǒu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-numbers-01-1714",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "台",
+      "translation": "대(기계 양사), 무대",
+      "pronunciation": "tái",
+      "note": "품사: 양사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tái"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-numbers-01-1722",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "趟",
+      "translation": "회(왕복·이동 양사)",
+      "pronunciation": "tàng",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-numbers-01-1810",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "项",
+      "translation": "항목(양사)",
+      "pronunciation": "xiàng",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-numbers-01-1836",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "许多",
+      "translation": "많은",
+      "pronunciation": "xǔduō",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xǔduō"
+      }
     }
   ]
 }

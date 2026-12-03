@@ -104,6 +104,48 @@
         "locale": "zh-CN",
         "pinyin": "lìngwài"
       }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-pronouns-01-1567",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "其次",
+      "translation": "그다음, 둘째",
+      "pronunciation": "qícì",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qícì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-pronouns-01-1613",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "任何",
+      "translation": "어떤 ~이든, 모든",
+      "pronunciation": "rènhé",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rènhé"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-pronouns-01-1865",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "一切",
+      "translation": "모든 것",
+      "pronunciation": "yíqiè",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yíqiè"
+      }
     }
   ]
 }
