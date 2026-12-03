@@ -51,6 +51,8 @@ npm run build
    - 이미지는 저장소 `public/media/images/`에 먼저 올리고 CSV에는 경로만 적습니다.
 3. **GitHub에 반영**: 저장소 쓰기 토큰(세분화된 토큰, 이 저장소만, Contents·Pull requests 읽기/쓰기)으로 `content/csv-…` 브랜치에 커밋하고 PR을 만듭니다. CI 검증이 통과한 뒤 병합하면 자동 배포됩니다. main에 바로 쓰지 않습니다.
 
+다른 AI에게 CSV를 만들게 할 때는 [AI 콘텐츠 프롬프트](docs/ai-content-prompt.md)를 복사해 쓰세요.
+
 로컬에서는 같은 변환기를 명령으로 씁니다.
 
 ```sh
