@@ -393,6 +393,206 @@
           "description": "2025년 11월 발표 HSK 3.0 시험 대강 2급 어휘. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-2-pronouns-01.json",
           "count": 6
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-nouns-01",
+          "title": "명사 01",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "명사",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-nouns-01.json",
+          "count": 30
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-nouns-02",
+          "title": "명사 02",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "명사",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-nouns-02.json",
+          "count": 30
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-nouns-03",
+          "title": "명사 03",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "명사",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-nouns-03.json",
+          "count": 30
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-nouns-04",
+          "title": "명사 04",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "명사",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-nouns-04.json",
+          "count": 30
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-nouns-05",
+          "title": "명사 05",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "명사",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-nouns-05.json",
+          "count": 30
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-nouns-06",
+          "title": "명사 06",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "명사",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-nouns-06.json",
+          "count": 30
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-nouns-07",
+          "title": "명사 07",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "명사",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-nouns-07.json",
+          "count": 30
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-nouns-08",
+          "title": "명사 08",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "명사",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-nouns-08.json",
+          "count": 15
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-adjectives-01",
+          "title": "형용사 01",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "형용사",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-adjectives-01.json",
+          "count": 30
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-adjectives-02",
+          "title": "형용사 02",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "형용사",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-adjectives-02.json",
+          "count": 22
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-numbers-01",
+          "title": "숫자·수량",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "숫자·수량",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-numbers-01.json",
+          "count": 19
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-verbs-01",
+          "title": "동사 01",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "동사",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-verbs-01.json",
+          "count": 30
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-verbs-02",
+          "title": "동사 02",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "동사",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-verbs-02.json",
+          "count": 30
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-verbs-03",
+          "title": "동사 03",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "동사",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-verbs-03.json",
+          "count": 30
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-verbs-04",
+          "title": "동사 04",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "동사",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-verbs-04.json",
+          "count": 30
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-verbs-05",
+          "title": "동사 05",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "동사",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-verbs-05.json",
+          "count": 28
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-function-01",
+          "title": "부사·기능어 01",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "부사·기능어",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-function-01.json",
+          "count": 30
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-function-02",
+          "title": "부사·기능어 02",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "부사·기능어",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-function-02.json",
+          "count": 15
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-pronouns-01",
+          "title": "대명사·의문사",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "대명사·의문사",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-pronouns-01.json",
+          "count": 5
+        },
+        {
+          "id": "zh-vocabulary-hsk30-3-expressions-01",
+          "title": "기본 표현",
+          "level": "B1",
+          "group": "HSK 3.0 · 3급",
+          "topic": "기본 표현",
+          "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+          "path": "data/languages/zh-CN/vocabulary/hsk30-3-expressions-01.json",
+          "count": 6
         }
       ]
     },

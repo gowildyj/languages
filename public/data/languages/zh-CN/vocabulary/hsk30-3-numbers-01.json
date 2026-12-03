@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-3-numbers-01",
+  "title": "숫자·수량",
+  "level": "B1",
+  "group": "HSK 3.0 · 3급",
+  "topic": "숫자·수량",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 3급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0506",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "把",
+      "translation": "손잡이 있는 물건의 양사, ~을(처치문)",
+      "pronunciation": "bǎ",
+      "note": "품사: 양사 · 개사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bǎ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0513",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "半天",
+      "translation": "반나절, 한참",
+      "pronunciation": "bàntiān",
+      "note": "품사: 수량 표현",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bàntiān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0527",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "遍",
+      "translation": "번(처음부터 끝까지)",
+      "pronunciation": "biàn",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "biàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0549",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "层",
+      "translation": "층",
+      "pronunciation": "céng",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "céng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0607",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "段",
+      "translation": "구간·단락을 세는 양사",
+      "pronunciation": "duàn",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0630",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "封",
+      "translation": "통(편지 양사), 봉하다",
+      "pronunciation": "fēng",
+      "note": "품사: 양사 · 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fēng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0647",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "公斤",
+      "translation": "킬로그램",
+      "pronunciation": "gōngjīn",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gōngjīn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0663",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "好多",
+      "translation": "아주 많다",
+      "pronunciation": "hǎoduō",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎoduō"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0704",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "角",
+      "translation": "자오(0.1위안)",
+      "pronunciation": "jiǎo",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0708",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "节",
+      "translation": "마디·절·수업을 세는 양사, 절기",
+      "pronunciation": "jié",
+      "note": "품사: 양사 · 명사 · 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jié"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0716",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "斤",
+      "translation": "근(500g)",
+      "pronunciation": "jīn",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jīn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0722",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "句",
+      "translation": "문장을 세는 양사",
+      "pronunciation": "jù",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0735",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "刻",
+      "translation": "15분, 새기다",
+      "pronunciation": "kè",
+      "note": "품사: 양사 · 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0754",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "辆",
+      "translation": "대(차량 양사)",
+      "pronunciation": "liàng",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "liàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0768",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "毛",
+      "translation": "마오(0.1위안), 털",
+      "pronunciation": "máo",
+      "note": "품사: 양사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "máo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0769",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "米",
+      "translation": "미터",
+      "pronunciation": "mǐ",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0845",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "双",
+      "translation": "쌍(양사)",
+      "pronunciation": "shuāng",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shuāng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0921",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "页",
+      "translation": "페이지(양사)",
+      "pronunciation": "yè",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-numbers-01-0984",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "种",
+      "translation": "종류(양사)",
+      "pronunciation": "zhǒng",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhǒng"
+      }
+    }
+  ]
+}
