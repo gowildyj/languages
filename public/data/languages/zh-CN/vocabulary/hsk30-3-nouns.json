@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "āyí"
-      }
+      },
+      "examples": [
+        {
+          "text": "那位阿姨住在我家附近。",
+          "translation": "저 아주머니는 우리 집 근처에 살아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0503",
@@ -33,7 +39,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "àiren"
-      }
+      },
+      "examples": [
+        {
+          "text": "我爱人在医院工作。",
+          "translation": "제 배우자는 병원에서 일해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0508",
@@ -47,7 +59,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bānjí"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个班级有二十名学生。",
+          "translation": "이 학급에는 학생이 스무 명 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0511",
@@ -61,7 +79,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bànfǎ"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个问题还有别的办法吗？",
+          "translation": "이 문제에 다른 방법이 있나요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0512",
@@ -75,7 +99,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bàngōngshì"
-      }
+      },
+      "examples": [
+        {
+          "text": "经理在办公室等你。",
+          "translation": "매니저가 사무실에서 기다리고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0516",
@@ -89,7 +119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bàozhǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "爷爷每天早上看报纸。",
+          "translation": "할아버지는 매일 아침 신문을 읽으세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0517",
@@ -103,7 +139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "běi"
-      }
+      },
+      "examples": [
+        {
+          "text": "学校在城市的北边。",
+          "translation": "학교는 도시의 북쪽에 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0518",
@@ -117,7 +159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "běifāng"
-      }
+      },
+      "examples": [
+        {
+          "text": "北方的冬天很冷。",
+          "translation": "북쪽 지방의 겨울은 아주 추워요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0520",
@@ -131,7 +179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bǐjì"
-      }
+      },
+      "examples": [
+        {
+          "text": "上课时要认真做笔记。",
+          "translation": "수업할 때 열심히 필기해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0522",
@@ -145,7 +199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bǐjìběn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我把地址记在笔记本上。",
+          "translation": "주소를 수첩에 적었어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0533",
@@ -159,7 +219,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bīnguǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这家宾馆离车站很近。",
+          "translation": "이 호텔은 역에서 가까워요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0534",
@@ -173,7 +239,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bīng"
-      }
+      },
+      "examples": [
+        {
+          "text": "请不要加冰。",
+          "translation": "얼음을 넣지 말아 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0535",
@@ -187,7 +259,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bīngjīlíng"
-      }
+      },
+      "examples": [
+        {
+          "text": "夏天我喜欢吃冰激凌。",
+          "translation": "여름에는 아이스크림 먹는 것을 좋아해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0536",
@@ -201,7 +279,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bīngxiāng"
-      }
+      },
+      "examples": [
+        {
+          "text": "牛奶在冰箱里。",
+          "translation": "우유는 냉장고에 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0537",
@@ -215,7 +299,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bìngrén"
-      }
+      },
+      "examples": [
+        {
+          "text": "医生正在给病人看病。",
+          "translation": "의사가 환자를 진료하고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0545",
@@ -229,7 +319,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "càidān"
-      }
+      },
+      "examples": [
+        {
+          "text": "请给我看一下菜单。",
+          "translation": "메뉴판 좀 보여 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0547",
@@ -243,7 +339,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "春天到了，草绿了。",
+          "translation": "봄이 와서 풀이 푸르게 변했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0548",
@@ -257,7 +359,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cǎodì"
-      }
+      },
+      "examples": [
+        {
+          "text": "孩子们在草地上玩。",
+          "translation": "아이들이 잔디밭에서 놀아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0558",
@@ -271,7 +379,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chènshān"
-      }
+      },
+      "examples": [
+        {
+          "text": "这件白衬衫很合适。",
+          "translation": "이 흰 셔츠는 잘 맞아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0559",
@@ -285,7 +399,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chéngjì"
-      }
+      },
+      "examples": [
+        {
+          "text": "他的汉语成绩比以前好多了。",
+          "translation": "그의 중국어 성적은 전보다 훨씬 좋아졌어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0560",
@@ -299,7 +419,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chéngshì"
-      }
+      },
+      "examples": [
+        {
+          "text": "我很喜欢这个城市的生活。",
+          "translation": "저는 이 도시에서의 생활이 마음에 들어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0565",
@@ -313,7 +439,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chūzhōng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我妹妹今年上初中。",
+          "translation": "제 여동생은 올해 중학교에 다녀요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0567",
@@ -327,7 +459,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chuán"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们坐船去那边。",
+          "translation": "배를 타고 저쪽으로 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0568",
@@ -341,7 +479,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chūntiān"
-      }
+      },
+      "examples": [
+        {
+          "text": "春天的天气很舒服。",
+          "translation": "봄 날씨는 쾌적해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0569",
@@ -355,7 +499,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cídiǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个词可以在词典里查到。",
+          "translation": "이 단어는 사전에서 찾을 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0574",
@@ -369,7 +519,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàren"
-      }
+      },
+      "examples": [
+        {
+          "text": "大人和孩子都喜欢这个节目。",
+          "translation": "어른과 아이 모두 이 프로그램을 좋아해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0575",
@@ -383,7 +539,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàxiǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "这两个房间的大小一样。",
+          "translation": "이 두 방의 크기가 같아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0576",
@@ -397,7 +559,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàxióngmāo"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们去动物园看大熊猫吧。",
+          "translation": "동물원에 판다를 보러 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0577",
@@ -411,7 +579,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàyī"
-      }
+      },
+      "examples": [
+        {
+          "text": "外面很冷，记得穿大衣。",
+          "translation": "밖이 추우니 코트 입는 것을 잊지 마세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0580",
@@ -425,7 +599,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàngāo"
-      }
+      },
+      "examples": [
+        {
+          "text": "我给妈妈买了一个生日蛋糕。",
+          "translation": "엄마에게 생일 케이크를 사 드렸어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0588",
@@ -439,7 +619,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dēng"
-      }
+      },
+      "examples": [
+        {
+          "text": "请把灯打开。",
+          "translation": "불을 켜 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0589",
@@ -453,7 +639,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dì"
-      }
+      },
+      "examples": [
+        {
+          "text": "孩子坐在地上玩。",
+          "translation": "아이가 바닥에 앉아 놀아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0590",
@@ -467,7 +659,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dìdiǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "请告诉我见面的地点。",
+          "translation": "만날 장소를 알려 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0591",
@@ -481,7 +679,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dìfang"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个地方很安静。",
+          "translation": "이곳은 아주 조용해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0592",
@@ -495,7 +699,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dìtú"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们先看看地图吧。",
+          "translation": "먼저 지도를 봐요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0593",
@@ -509,7 +719,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "diàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "手机快没电了。",
+          "translation": "휴대전화 배터리가 거의 다 됐어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0594",
@@ -523,7 +739,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "diàntī"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们坐电梯上六楼。",
+          "translation": "엘리베이터를 타고 6층에 올라가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0595",
@@ -537,7 +759,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "diànzǐshū"
-      }
+      },
+      "examples": [
+        {
+          "text": "我喜欢在手机上看电子书。",
+          "translation": "휴대전화로 전자책 읽는 것을 좋아해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0597",
@@ -551,7 +779,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dōng"
-      }
+      },
+      "examples": [
+        {
+          "text": "太阳从东边出来。",
+          "translation": "해는 동쪽에서 떠요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0598",
@@ -565,7 +799,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dōngběi"
-      }
+      },
+      "examples": [
+        {
+          "text": "他家在中国东北。",
+          "translation": "그의 집은 중국 동북 지역에 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0599",
@@ -579,7 +819,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dōngfāng"
-      }
+      },
+      "examples": [
+        {
+          "text": "太阳从东方出来。",
+          "translation": "해는 동쪽에서 떠요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0600",
@@ -593,7 +839,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dōngnán"
-      }
+      },
+      "examples": [
+        {
+          "text": "学校在公园的东南边。",
+          "translation": "학교는 공원 남동쪽에 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0601",
@@ -607,7 +859,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dōngtiān"
-      }
+      },
+      "examples": [
+        {
+          "text": "冬天这里常常下雪。",
+          "translation": "겨울에는 여기에 자주 눈이 와요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0603",
@@ -621,7 +879,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dòngwù"
-      }
+      },
+      "examples": [
+        {
+          "text": "你最喜欢什么动物？",
+          "translation": "어떤 동물을 가장 좋아해요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0604",
@@ -635,7 +899,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dòngwùyuán"
-      }
+      },
+      "examples": [
+        {
+          "text": "周末我们带孩子去动物园。",
+          "translation": "주말에 아이를 데리고 동물원에 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0606",
@@ -649,7 +919,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "duǎnkù"
-      }
+      },
+      "examples": [
+        {
+          "text": "夏天穿短裤比较凉快。",
+          "translation": "여름에 반바지를 입으면 비교적 시원해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0612",
@@ -663,7 +939,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "ěrduo"
-      }
+      },
+      "examples": [
+        {
+          "text": "我的耳朵有点儿疼。",
+          "translation": "귀가 조금 아파요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0613",
@@ -677,7 +959,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "ěrjī"
-      }
+      },
+      "examples": [
+        {
+          "text": "我用耳机听汉语。",
+          "translation": "이어폰으로 중국어를 들어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0620",
@@ -691,7 +979,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fāngbiànmiàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "家里没有饭，我吃了一包方便面。",
+          "translation": "집에 밥이 없어서 라면 한 봉지를 먹었어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0621",
@@ -705,7 +999,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fāngfǎ"
-      }
+      },
+      "examples": [
+        {
+          "text": "你有什么好的学习方法？",
+          "translation": "좋은 공부 방법이 있나요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0622",
@@ -719,7 +1019,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fāngxiàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "请告诉我车站在哪个方向。",
+          "translation": "역이 어느 방향에 있는지 알려 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0623",
@@ -733,7 +1039,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fángzi"
-      }
+      },
+      "examples": [
+        {
+          "text": "他们买了新房子。",
+          "translation": "그들은 새 집을 샀어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0629",
@@ -747,7 +1059,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fēng"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天风很大，外面有点儿冷。",
+          "translation": "오늘 바람이 많이 불어 밖이 조금 추워요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0631",
@@ -761,7 +1079,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fūqī"
-      }
+      },
+      "examples": [
+        {
+          "text": "这对夫妻在中国生活了十年。",
+          "translation": "이 부부는 중국에서 10년을 살았어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0633",
@@ -775,7 +1099,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fùjìn"
-      }
+      },
+      "examples": [
+        {
+          "text": "附近有药店吗？",
+          "translation": "근처에 약국이 있나요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0639",
@@ -789,7 +1119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gǎnmào"
-      }
+      },
+      "examples": [
+        {
+          "text": "我感冒了，想在家休息。",
+          "translation": "감기에 걸려 집에서 쉬고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0642",
@@ -803,7 +1139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gāngcái"
-      }
+      },
+      "examples": [
+        {
+          "text": "刚才是谁给我打电话？",
+          "translation": "방금 누가 제게 전화했어요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0644",
@@ -817,7 +1159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gāotiě"
-      }
+      },
+      "examples": [
+        {
+          "text": "坐高铁去比坐汽车快。",
+          "translation": "고속철도로 가는 것이 자동차로 가는 것보다 빨라요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0648",
@@ -831,7 +1179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gōngyuán"
-      }
+      },
+      "examples": [
+        {
+          "text": "我每天去公园锻炼。",
+          "translation": "매일 공원에 운동하러 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0649",
@@ -845,7 +1199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gōngzuòrì"
-      }
+      },
+      "examples": [
+        {
+          "text": "工作日我没有时间旅游。",
+          "translation": "평일에는 여행할 시간이 없어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0650",
@@ -859,7 +1219,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gùshi"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个故事很有意思。",
+          "translation": "이 이야기는 아주 재미있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0654",
@@ -873,7 +1239,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "guānxì"
-      }
+      },
+      "examples": [
+        {
+          "text": "这件事跟我没有关系。",
+          "translation": "이 일은 저와 관계없어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0658",
@@ -887,7 +1259,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "guójiā"
-      }
+      },
+      "examples": [
+        {
+          "text": "你去过几个国家？",
+          "translation": "몇 개의 나라에 가 봤어요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0660",
@@ -901,7 +1279,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "guòqù"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里过去是一个小城市。",
+          "translation": "여기는 예전에 작은 도시였어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0661",
@@ -915,7 +1299,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎi"
-      }
+      },
+      "examples": [
+        {
+          "text": "我喜欢在海边散步。",
+          "translation": "저는 바닷가에서 산책하는 것을 좋아해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0666",
@@ -929,7 +1319,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hàomǎ"
-      }
+      },
+      "examples": [
+        {
+          "text": "请告诉我你的电话号码。",
+          "translation": "전화번호를 알려 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0667",
@@ -943,7 +1339,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hé"
-      }
+      },
+      "examples": [
+        {
+          "text": "这条河很长。",
+          "translation": "이 강은 길어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0669",
@@ -957,7 +1359,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hēibǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "老师把句子写在黑板上。",
+          "translation": "선생님이 문장을 칠판에 적어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0670",
@@ -971,7 +1379,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hóng-lǜdēng"
-      }
+      },
+      "examples": [
+        {
+          "text": "前面有红绿灯，请小心。",
+          "translation": "앞에 신호등이 있으니 조심하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0671",
@@ -985,7 +1399,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hòulái"
-      }
+      },
+      "examples": [
+        {
+          "text": "我后来才知道这件事。",
+          "translation": "저는 나중에서야 이 일을 알았어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0672",
@@ -999,7 +1419,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hòunián"
-      }
+      },
+      "examples": [
+        {
+          "text": "我打算后年去中国留学。",
+          "translation": "내후년에 중국으로 유학 갈 계획이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0673",
@@ -1013,7 +1439,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hòutiān"
-      }
+      },
+      "examples": [
+        {
+          "text": "后天我们一起去看电影吧。",
+          "translation": "모레 같이 영화 보러 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0674",
@@ -1027,7 +1459,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hùzhào"
-      }
+      },
+      "examples": [
+        {
+          "text": "请把护照给我看一下。",
+          "translation": "여권을 좀 보여 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0675",
@@ -1041,7 +1479,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huāyuán"
-      }
+      },
+      "examples": [
+        {
+          "text": "花园里有很多漂亮的花。",
+          "translation": "정원에 예쁜 꽃이 많아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0676",
@@ -1055,7 +1499,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huàjiā"
-      }
+      },
+      "examples": [
+        {
+          "text": "她的爸爸是一位画家。",
+          "translation": "그녀의 아버지는 화가세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0679",
@@ -1069,7 +1519,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huánjìng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里的生活环境很好。",
+          "translation": "이곳 생활 환경은 좋아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0681",
@@ -1083,7 +1539,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huángsè"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想买一个黄色的书包。",
+          "translation": "노란색 책가방을 사고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0683",
@@ -1097,7 +1559,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huì"
-      }
+      },
+      "examples": [
+        {
+          "text": "下午我有一个会。",
+          "translation": "오후에 회의가 하나 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0684",
@@ -1111,7 +1579,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huìyì"
-      }
+      },
+      "examples": [
+        {
+          "text": "会议什么时候结束？",
+          "translation": "회의는 언제 끝나요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0687",
@@ -1125,7 +1599,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jī"
-      }
+      },
+      "examples": [
+        {
+          "text": "爷爷家养了很多鸡。",
+          "translation": "할아버지 댁에는 닭을 많이 키워요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0689",
@@ -1139,7 +1619,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jīhuì"
-      }
+      },
+      "examples": [
+        {
+          "text": "有机会我想再去中国。",
+          "translation": "기회가 있으면 다시 중국에 가고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0693",
@@ -1153,7 +1639,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jì"
-      }
+      },
+      "examples": [
+        {
+          "text": "我喜欢春季的天气。",
+          "translation": "저는 봄 날씨를 좋아해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0694",
@@ -1167,7 +1659,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jìjié"
-      }
+      },
+      "examples": [
+        {
+          "text": "你最喜欢哪个季节？",
+          "translation": "어느 계절을 가장 좋아해요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0696",
@@ -1181,7 +1679,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiàqī"
-      }
+      },
+      "examples": [
+        {
+          "text": "假期我们准备去南方旅游。",
+          "translation": "휴가에 남쪽으로 여행 갈 준비를 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0705",
@@ -1195,7 +1699,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "走了一天，我的脚很疼。",
+          "translation": "하루 종일 걸어서 발이 많이 아파요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0707",
@@ -1209,7 +1719,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiē"
-      }
+      },
+      "examples": [
+        {
+          "text": "这条街上有很多饭馆。",
+          "translation": "이 거리에는 식당이 많아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0710",
@@ -1223,7 +1739,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiémù"
-      }
+      },
+      "examples": [
+        {
+          "text": "你喜欢看什么电视节目？",
+          "translation": "어떤 TV 프로그램을 좋아해요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0711",
@@ -1237,7 +1759,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiérì"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们一起过这个节日吧。",
+          "translation": "우리 이 명절을 함께 보내요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0714",
@@ -1251,7 +1779,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiěmèi"
-      }
+      },
+      "examples": [
+        {
+          "text": "她们是姐妹，长得很像。",
+          "translation": "그녀들은 자매라서 생김새가 비슷해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0718",
@@ -1265,7 +1799,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jīnglǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "经理正在开会。",
+          "translation": "매니저는 회의 중이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0720",
@@ -1279,7 +1819,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiǔ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我不喝酒，只喝茶。",
+          "translation": "저는 술은 안 마시고 차만 마셔요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0723",
@@ -1293,7 +1839,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jùzi"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个句子是什么意思？",
+          "translation": "이 문장은 무슨 뜻이에요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0725",
@@ -1307,7 +1859,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kǎ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我可以用银行卡吗？",
+          "translation": "은행 카드를 사용할 수 있나요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0736",
@@ -1321,7 +1879,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kèběn"
-      }
+      },
+      "examples": [
+        {
+          "text": "请打开课本第十页。",
+          "translation": "교과서 10쪽을 펴세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0737",
@@ -1335,7 +1899,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kèrén"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天家里来了两位客人。",
+          "translation": "오늘 집에 손님 두 분이 왔어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0738",
@@ -1349,7 +1919,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kèwén"
-      }
+      },
+      "examples": [
+        {
+          "text": "请把课文读一遍。",
+          "translation": "본문을 한 번 읽어 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0739",
@@ -1363,7 +1939,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kōngtiáo"
-      }
+      },
+      "examples": [
+        {
+          "text": "房间太热了，请打开空调。",
+          "translation": "방이 너무 더워요. 에어컨을 켜 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0741",
@@ -1377,7 +1959,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kuàizi"
-      }
+      },
+      "examples": [
+        {
+          "text": "请给我一双筷子。",
+          "translation": "젓가락 한 벌 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0742",
@@ -1391,7 +1979,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kuàngquánshuǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我要两瓶矿泉水。",
+          "translation": "생수 두 병 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0746",
@@ -1405,7 +1999,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lǎorén"
-      }
+      },
+      "examples": [
+        {
+          "text": "那位老人每天在公园散步。",
+          "translation": "저 노인은 매일 공원에서 산책해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0748",
@@ -1419,7 +2019,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lǐwù"
-      }
+      },
+      "examples": [
+        {
+          "text": "这是朋友送给我的礼物。",
+          "translation": "친구가 제게 준 선물이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0749",
@@ -1433,7 +2039,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lìshǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我对中国历史很感兴趣。",
+          "translation": "저는 중국 역사에 관심이 많아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0750",
@@ -1447,7 +2059,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "liǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "她的脸有点儿红。",
+          "translation": "그녀의 얼굴이 조금 빨개요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0758",
@@ -1461,7 +2079,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "línjū"
-      }
+      },
+      "examples": [
+        {
+          "text": "我的邻居很热情。",
+          "translation": "제 이웃은 매우 친절해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0760",
@@ -1475,7 +2099,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "liúxuéshēng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们班有很多留学生。",
+          "translation": "우리 반에는 유학생이 많아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-nouns-0761",

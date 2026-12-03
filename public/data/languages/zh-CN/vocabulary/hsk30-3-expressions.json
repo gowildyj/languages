@@ -18,7 +18,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bù tóng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这两个词的意思不同。",
+          "translation": "이 두 단어의 뜻은 달라요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-expressions-0555",
@@ -31,7 +37,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cháng jiàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这种动物在这里很常见。",
+          "translation": "이런 동물은 여기서 흔히 볼 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-expressions-0556",
@@ -44,7 +56,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cháng yòng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这是我们常用的词。",
+          "translation": "이것은 우리가 자주 쓰는 단어예요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-expressions-0637",
@@ -57,7 +75,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gǎn xìngqù"
-      }
+      },
+      "examples": [
+        {
+          "text": "我对中国文化很感兴趣。",
+          "translation": "저는 중국 문화에 관심이 많아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-expressions-0964",

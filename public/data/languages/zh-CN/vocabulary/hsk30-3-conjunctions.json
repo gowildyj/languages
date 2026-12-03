@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "búdàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里不但安静，而且很干净。",
+          "translation": "이곳은 조용할 뿐 아니라 깨끗해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-conjunctions-0611",
@@ -33,7 +39,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "érqiě"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里不但安静，而且很方便。",
+          "translation": "이곳은 조용할 뿐 아니라 아주 편리해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-conjunctions-0685",
@@ -47,7 +59,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huò"
-      }
+      },
+      "examples": [
+        {
+          "text": "你可以坐高铁或飞机去。",
+          "translation": "고속철도나 비행기를 타고 갈 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-conjunctions-0686",
@@ -61,7 +79,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huòzhě"
-      }
+      },
+      "examples": [
+        {
+          "text": "周末我去游泳或者跑步。",
+          "translation": "주말에는 수영하거나 달리기를 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-conjunctions-0731",
@@ -75,7 +99,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kě"
-      }
+      },
+      "examples": [
+        {
+          "text": "我可不想去。",
+          "translation": "저는 정말 가고 싶지 않아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-conjunctions-0734",
@@ -89,7 +119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kěshì"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想买，可是太贵了。",
+          "translation": "사고 싶지만 너무 비싸요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-conjunctions-0813",

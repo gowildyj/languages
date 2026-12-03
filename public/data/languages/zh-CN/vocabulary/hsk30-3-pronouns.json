@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "biéde"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想看看别的衣服。",
+          "translation": "다른 옷도 보고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-pronouns-0532",
@@ -33,7 +39,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "biérén"
-      }
+      },
+      "examples": [
+        {
+          "text": "别人的东西不要随便拿。",
+          "translation": "다른 사람의 물건을 함부로 가져가지 마세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-pronouns-0800",

@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎoduō"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天公园里有好多人。",
+          "translation": "오늘 공원에 사람이 아주 많아요."
+        }
+      ]
     }
   ]
 }
