@@ -25,11 +25,7 @@
           "translation": "버스를 타고 가요.",
           "pronunciation": "ya yédu na aftóbuse"
         }
-      ],
-      "image": {
-        "path": "media/images/bus.webp",
-        "alt": "승객이 타고 있는 시내버스"
-      }
+      ]
     },
     {
       "id": "ru-vocabulary-transport-metro",
@@ -50,11 +46,7 @@
           "translation": "우리는 지하철을 타고 가요.",
           "pronunciation": "my yédim na mitró"
         }
-      ],
-      "image": {
-        "path": "media/images/subway.webp",
-        "alt": "지하철 열차에 탑승하는 승객"
-      }
+      ]
     },
     {
       "id": "ru-vocabulary-transport-taxi",
@@ -75,11 +67,7 @@
           "translation": "택시를 부를게요.",
           "pronunciation": "ya výzavu taksí"
         }
-      ],
-      "image": {
-        "path": "media/images/taxi.webp",
-        "alt": "승객이 자동차에 타도록 문을 열어 주는 택시 기사"
-      }
+      ]
     },
     {
       "id": "ru-vocabulary-transport-airport",
@@ -100,11 +88,7 @@
           "translation": "공항으로 가요.",
           "pronunciation": "ya yédu v aerapórt"
         }
-      ],
-      "image": {
-        "path": "media/images/airport.webp",
-        "alt": "비행기가 보이는 공항 터미널"
-      }
+      ]
     },
     {
       "id": "ru-vocabulary-transport-station",
@@ -125,11 +109,7 @@
           "translation": "역은 멀지 않아요.",
           "pronunciation": "vagzál nidalikó"
         }
-      ],
-      "image": {
-        "path": "media/images/station.webp",
-        "alt": "열차가 도착하는 기차역"
-      }
+      ]
     },
     {
       "id": "ru-vocabulary-transport-ticket",
@@ -150,11 +130,7 @@
           "translation": "표가 필요해요.",
           "pronunciation": "mnye núzhen bilét"
         }
-      ],
-      "image": {
-        "path": "media/images/ticket.webp",
-        "alt": "승무원에게 승차권을 건네는 승객"
-      }
+      ]
     },
     {
       "id": "ru-vocabulary-transport-platform",
@@ -175,11 +151,7 @@
           "translation": "기차는 두 번째 승강장에 있어요.",
           "pronunciation": "póyezd na ftaróy platfórme"
         }
-      ],
-      "image": {
-        "path": "media/images/platform.webp",
-        "alt": "열차 옆 승강장에서 기다리는 승객"
-      }
+      ]
     },
     {
       "id": "ru-vocabulary-transport-exit",
@@ -200,11 +172,7 @@
           "translation": "출구는 오른쪽이에요.",
           "pronunciation": "výkhad správa"
         }
-      ],
-      "image": {
-        "path": "media/images/exit.webp",
-        "alt": "사람들이 밖으로 나가는 열린 출구"
-      }
+      ]
     }
   ]
 }

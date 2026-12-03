@@ -1,4 +1,5 @@
 import { readRecord, writeRecord } from '../storage/idb.ts'
+import { migrateHskRecords } from './hsk-migration.ts'
 import type { Locale, ModuleType } from '../../types/content.ts'
 
 export type Recent = { locale: Locale; module: ModuleType; at: number }
@@ -47,7 +48,7 @@ export function sanitize(input: Partial<Record<keyof LearningRecords, unknown>>)
   const marks = isRecord(input.marks) ? Object.fromEntries(Object.entries(input.marks).filter(([, value]) => value === 'new' || value === 'review' || value === 'known')) as Record<string, Mark> : {}
   const days = isRecord(input.days) ? Object.fromEntries(Object.entries(input.days).filter(([key, value]) => /^\d{4}-\d{2}-\d{2}$/.test(key) && typeof value === 'number' && value >= 0)) as Record<string, number> : {}
   const stamps = isRecord(input.stamps) ? Object.fromEntries(Object.entries(input.stamps).filter(([key, value]) => /^(fav|mark):/.test(key) && typeof value === 'number' && value > 0)) as Record<string, number> : {}
-  return { favorites: strings(input.favorites), heard: strings(input.heard), marks, days, stamps, recent: validRecent(input.recent), listening: validRecent(input.listening) }
+  return migrateHskRecords({ favorites: strings(input.favorites), heard: strings(input.heard), marks, days, stamps, recent: validRecent(input.recent), listening: validRecent(input.listening) })
 }
 
 const KEYS = ['favorites', 'marks', 'heard', 'days', 'stamps', 'recent', 'listening'] as const

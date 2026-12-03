@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
   "id": "zh-vocabulary-hsk2-activities",
-  "title": "여가와 일상 활동",
+  "title": "여가와 운동 표현",
   "level": "A2",
-  "group": "HSK 2.0 · 2급",
   "topic": "활동",
-  "description": "취미와 하루 일과를 말하는 동사예요.",
+  "description": "HSK 1~4급 목록과 별도로 익히는 일상 활동 표현입니다.",
   "items": [
     {
       "id": "zh-vocabulary-hsk2-activities-changge",
@@ -25,131 +24,7 @@
           "translation": "그녀는 노래하는 걸 아주 좋아해요.",
           "pronunciation": "tā hěn xǐhuan chànggē"
         }
-      ],
-      "image": {
-        "path": "media/images/sing.webp",
-        "alt": "마이크로 노래하는 사람"
-      }
-    },
-    {
-      "id": "zh-vocabulary-hsk2-activities-tiaowu",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A2",
-      "text": "跳舞",
-      "translation": "춤추다",
-      "pronunciation": "tiàowǔ",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "tiàowǔ"
-      },
-      "examples": [
-        {
-          "text": "我们一起跳舞吧。",
-          "translation": "우리 같이 춤춰요.",
-          "pronunciation": "wǒmen yìqǐ tiàowǔ ba"
-        }
-      ],
-      "image": {
-        "path": "media/images/dance.webp",
-        "alt": "춤을 추는 두 사람"
-      }
-    },
-    {
-      "id": "zh-vocabulary-hsk2-activities-lvyou",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A2",
-      "text": "旅游",
-      "translation": "여행하다",
-      "pronunciation": "lǚyóu",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "lǚyóu"
-      },
-      "examples": [
-        {
-          "text": "我想去中国旅游。",
-          "translation": "중국으로 여행 가고 싶어요.",
-          "pronunciation": "wǒ xiǎng qù Zhōngguó lǚyóu"
-        }
-      ],
-      "image": {
-        "path": "media/images/travel.webp",
-        "alt": "배낭을 메고 여행 열차에 타는 사람"
-      }
-    },
-    {
-      "id": "zh-vocabulary-hsk2-activities-yundong",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A2",
-      "text": "运动",
-      "translation": "운동(하다)",
-      "pronunciation": "yùndòng",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "yùndòng"
-      },
-      "examples": [
-        {
-          "text": "你每天运动吗？",
-          "translation": "매일 운동해요?",
-          "pronunciation": "nǐ měitiān yùndòng ma"
-        }
-      ],
-      "image": {
-        "path": "media/images/exercise.webp",
-        "alt": "공원에서 운동하는 사람들"
-      }
-    },
-    {
-      "id": "zh-vocabulary-hsk2-activities-youyong",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A2",
-      "text": "游泳",
-      "translation": "수영하다",
-      "pronunciation": "yóuyǒng",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "yóuyǒng"
-      },
-      "examples": [
-        {
-          "text": "夏天我常常游泳。",
-          "translation": "여름에 저는 자주 수영해요.",
-          "pronunciation": "xiàtiān wǒ chángcháng yóuyǒng"
-        }
-      ],
-      "image": {
-        "path": "media/images/swim.webp",
-        "alt": "수영장에서 수영하는 사람"
-      }
-    },
-    {
-      "id": "zh-vocabulary-hsk2-activities-paobu",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A2",
-      "text": "跑步",
-      "translation": "달리다, 조깅하다",
-      "pronunciation": "pǎobù",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "pǎobù"
-      },
-      "examples": [
-        {
-          "text": "他早上跑步。",
-          "translation": "그는 아침에 달리기를 해요.",
-          "pronunciation": "tā zǎoshang pǎobù"
-        }
-      ],
-      "image": {
-        "path": "media/images/run.webp",
-        "alt": "달리기하는 사람"
-      }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk2-activities-zuqiu",
@@ -170,11 +45,7 @@
           "translation": "아이들이 축구를 하고 있어요.",
           "pronunciation": "háizimen zài tī zúqiú"
         }
-      ],
-      "image": {
-        "path": "media/images/football.webp",
-        "alt": "축구공을 차는 선수"
-      }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk2-activities-lanqiu",
@@ -194,60 +65,7 @@
           "translation": "우리는 오후에 농구해요.",
           "pronunciation": "wǒmen xiàwǔ dǎ lánqiú"
         }
-      ],
-      "image": {
-        "path": "media/images/basketball.webp",
-        "alt": "농구 골대에 슛을 하는 선수"
-      }
-    },
-    {
-      "id": "zh-vocabulary-hsk2-activities-qichuang",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A2",
-      "text": "起床",
-      "translation": "일어나다",
-      "pronunciation": "qǐchuáng",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "qǐchuáng"
-      },
-      "examples": [
-        {
-          "text": "你几点起床？",
-          "translation": "몇 시에 일어나요?",
-          "pronunciation": "nǐ jǐ diǎn qǐchuáng"
-        }
-      ],
-      "image": {
-        "path": "media/images/wake.webp",
-        "alt": "아침에 잠자리에서 몸을 일으키는 아이"
-      }
-    },
-    {
-      "id": "zh-vocabulary-hsk2-activities-shangban",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A2",
-      "text": "上班",
-      "translation": "출근하다",
-      "pronunciation": "shàngbān",
-      "note": "퇴근은 下班(xiàbān).",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "shàngbān"
-      },
-      "examples": [
-        {
-          "text": "我坐公共汽车上班。",
-          "translation": "저는 버스를 타고 출근해요.",
-          "pronunciation": "wǒ zuò gōnggòng qìchē shàngbān"
-        }
-      ],
-      "image": {
-        "path": "media/images/commute.webp",
-        "alt": "아침에 서류 가방을 들고 출근하는 사람들"
-      }
+      ]
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-4-numerals",
+  "title": "수사",
+  "level": "B2",
+  "group": "HSK 4급",
+  "topic": "수사",
+  "description": "HSK 3.0 시험 대강 4급 수사. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-4-numerals-1836",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "许多",
+      "translation": "많은",
+      "pronunciation": "xǔduō",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xǔduō"
+      }
+    }
+  ]
+}

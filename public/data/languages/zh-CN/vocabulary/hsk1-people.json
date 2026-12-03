@@ -1,201 +1,11 @@
 {
   "schemaVersion": 1,
   "id": "zh-vocabulary-hsk1-people",
-  "title": "가족과 사람",
+  "title": "사람을 부르는 표현",
   "level": "A1",
-  "group": "HSK 2.0 · 1급",
   "topic": "사람",
-  "description": "가족과 주변 사람을 부르는 기본 단어예요.",
+  "description": "HSK 1~4급 목록에 없는 일상 호칭 표현입니다.",
   "items": [
-    {
-      "id": "zh-vocabulary-hsk1-people-baba",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A1",
-      "text": "爸爸",
-      "translation": "아빠",
-      "pronunciation": "bàba",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "bàba"
-      },
-      "examples": [
-        {
-          "text": "我爸爸是医生。",
-          "translation": "우리 아빠는 의사예요.",
-          "pronunciation": "wǒ bàba shì yīshēng"
-        }
-      ],
-      "image": {
-        "path": "media/images/father.webp",
-        "alt": "아이에게 자전거 헬멧을 씌워 주는 아빠"
-      }
-    },
-    {
-      "id": "zh-vocabulary-hsk1-people-mama",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A1",
-      "text": "妈妈",
-      "translation": "엄마",
-      "pronunciation": "māma",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "māma"
-      },
-      "examples": [
-        {
-          "text": "妈妈在家。",
-          "translation": "엄마는 집에 계세요.",
-          "pronunciation": "māma zài jiā"
-        }
-      ],
-      "image": {
-        "path": "media/images/mother.webp",
-        "alt": "아이의 자전거를 잡아 주는 엄마"
-      }
-    },
-    {
-      "id": "zh-vocabulary-hsk1-people-erzi",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A1",
-      "text": "儿子",
-      "translation": "아들",
-      "pronunciation": "érzi",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "érzi"
-      },
-      "examples": [
-        {
-          "text": "他有一个儿子。",
-          "translation": "그는 아들이 하나 있어요.",
-          "pronunciation": "tā yǒu yí ge érzi"
-        }
-      ],
-      "image": {
-        "path": "media/images/son.webp",
-        "alt": "부모의 손을 잡고 걷는 아들"
-      }
-    },
-    {
-      "id": "zh-vocabulary-hsk1-people-nver",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A1",
-      "text": "女儿",
-      "translation": "딸",
-      "pronunciation": "nǚ’ér",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "nǚ’ér"
-      },
-      "examples": [
-        {
-          "text": "她女儿很漂亮。",
-          "translation": "그녀의 딸은 아주 예뻐요.",
-          "pronunciation": "tā nǚ’ér hěn piàoliang"
-        }
-      ],
-      "image": {
-        "path": "media/images/daughter.webp",
-        "alt": "부모 사이에 앉아 있는 딸"
-      }
-    },
-    {
-      "id": "zh-vocabulary-hsk1-people-xuesheng",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A1",
-      "text": "学生",
-      "translation": "학생",
-      "pronunciation": "xuésheng",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "xuésheng"
-      },
-      "examples": [
-        {
-          "text": "他们都是学生。",
-          "translation": "그들은 모두 학생이에요.",
-          "pronunciation": "tāmen dōu shì xuésheng"
-        }
-      ],
-      "image": {
-        "path": "media/images/student.webp",
-        "alt": "수업 중 손을 든 학생"
-      }
-    },
-    {
-      "id": "zh-vocabulary-hsk1-people-tongxue",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A1",
-      "text": "同学",
-      "translation": "학교 친구, 동급생",
-      "pronunciation": "tóngxué",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "tóngxué"
-      },
-      "examples": [
-        {
-          "text": "他是我的同学。",
-          "translation": "그는 제 반 친구예요.",
-          "pronunciation": "tā shì wǒ de tóngxué"
-        }
-      ],
-      "image": {
-        "path": "media/images/classmate.webp",
-        "alt": "같은 교실에 앉은 두 학생"
-      }
-    },
-    {
-      "id": "zh-vocabulary-hsk1-people-yisheng",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A1",
-      "text": "医生",
-      "translation": "의사",
-      "pronunciation": "yīshēng",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "yīshēng"
-      },
-      "examples": [
-        {
-          "text": "医生说我没事。",
-          "translation": "의사가 괜찮다고 했어요.",
-          "pronunciation": "yīshēng shuō wǒ méi shì"
-        }
-      ],
-      "image": {
-        "path": "media/images/doctor.webp",
-        "alt": "청진기로 환자를 진찰하는 의사"
-      }
-    },
-    {
-      "id": "zh-vocabulary-hsk1-people-xiansheng",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A1",
-      "text": "先生",
-      "translation": "~씨(남성), 선생님",
-      "pronunciation": "xiānsheng",
-      "note": "성 뒤에 붙이는 남성 존칭이에요. 남편이라는 뜻도 있어요.",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "xiānsheng"
-      },
-      "examples": [
-        {
-          "text": "王先生，你好！",
-          "translation": "왕 선생님, 안녕하세요!",
-          "pronunciation": "Wáng xiānsheng, nǐ hǎo"
-        }
-      ]
-    },
     {
       "id": "zh-vocabulary-hsk1-people-xiaojie",
       "locale": "zh-CN",
@@ -204,7 +14,7 @@
       "text": "小姐",
       "translation": "~씨(젊은 여성)",
       "pronunciation": "xiǎojiě",
-      "note": "성 뒤에 붙이는 여성 존칭이에요.",
+      "note": "성 뒤에 붙여 쓰는 여성 호칭입니다. 중국 본토에서는 단독으로 小姐라고 부르면 부적절하게 받아들여질 수 있으므로, 모르는 여성에게는 女士 또는 请问을 사용하는 편이 안전합니다.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiǎojiě"
@@ -214,26 +24,6 @@
           "text": "李小姐是我的朋友。",
           "translation": "리 씨는 제 친구예요.",
           "pronunciation": "Lǐ xiǎojiě shì wǒ de péngyou"
-        }
-      ]
-    },
-    {
-      "id": "zh-vocabulary-hsk1-people-ren",
-      "locale": "zh-CN",
-      "type": "vocabulary",
-      "level": "A1",
-      "text": "人",
-      "translation": "사람",
-      "pronunciation": "rén",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "rén"
-      },
-      "examples": [
-        {
-          "text": "这里人很多。",
-          "translation": "여기는 사람이 많아요.",
-          "pronunciation": "zhèlǐ rén hěn duō"
         }
       ]
     }

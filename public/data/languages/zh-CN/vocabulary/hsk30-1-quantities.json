@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-1-quantities",
+  "title": "수량 표현",
+  "level": "A1",
+  "group": "HSK 1급",
+  "topic": "수량 표현",
+  "description": "HSK 3.0 시험 대강 1급 수량 표현. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-1-quantities-0259",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "一下",
+      "translation": "잠깐, 한 번",
+      "pronunciation": "yíxià",
+      "note": "품사: 수량 표현 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yíxià"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-quantities-0261",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "一点儿",
+      "translation": "조금, 약간",
+      "pronunciation": "yìdiǎnr",
+      "note": "품사: 수량 표현",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yìdiǎnr"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-quantities-0262",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "一些",
+      "translation": "몇몇, 약간",
+      "pronunciation": "yìxiē",
+      "note": "품사: 수량 표현",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yìxiē"
+      }
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-2-adverbs",
+  "title": "부사",
+  "level": "A2",
+  "group": "HSK 2급",
+  "topic": "부사",
+  "description": "HSK 3.0 시험 대강 2급 부사. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-2-adverbs-0311",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "别",
+      "translation": "~하지 마라",
+      "pronunciation": "bié",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bié"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-adverbs-0325",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "从小",
+      "translation": "어릴 때부터",
+      "pronunciation": "cóngxiǎo",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cóngxiǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-adverbs-0352",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "还是",
+      "translation": "여전히, 아니면(선택 의문)",
+      "pronunciation": "háishi",
+      "note": "품사: 부사 · 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "háishi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-adverbs-0374",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "经常",
+      "translation": "자주",
+      "pronunciation": "jīngcháng",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jīngcháng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-adverbs-0376",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "就",
+      "translation": "곧, 바로, ~이면",
+      "pronunciation": "jiù",
+      "note": "품사: 부사 · 개사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-adverbs-0386",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "快要",
+      "translation": "곧 ~할 것이다",
+      "pronunciation": "kuàiyào",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kuàiyào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-adverbs-0472",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "已经",
+      "translation": "이미",
+      "pronunciation": "yǐjīng",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǐjīng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-adverbs-0473",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "一起",
+      "translation": "함께",
+      "pronunciation": "yìqǐ",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yìqǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-adverbs-0480",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "有时",
+      "translation": "때때로",
+      "pronunciation": "yǒushí",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒushí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-adverbs-0491",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "正",
+      "translation": "바로, 한창, 정확히",
+      "pronunciation": "zhèng",
+      "note": "품사: 부사 · 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhèng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-adverbs-0498",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "最",
+      "translation": "가장",
+      "pronunciation": "zuì",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zuì"
+      }
+    }
+  ]
+}

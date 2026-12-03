@@ -1,0 +1,767 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-4-adverbs",
+  "title": "부사",
+  "level": "B2",
+  "group": "HSK 4급",
+  "topic": "부사",
+  "description": "HSK 3.0 시험 대강 4급 부사. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1007",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "按时",
+      "translation": "제시간에",
+      "pronunciation": "ànshí",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ànshí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1043",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "不必",
+      "translation": "~할 필요 없다",
+      "pronunciation": "búbì",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "búbì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1051",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "不得不",
+      "translation": "~하지 않을 수 없다",
+      "pronunciation": "bùdébù",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bùdébù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1054",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "不光",
+      "translation": "~뿐만 아니라",
+      "pronunciation": "bùguāng",
+      "note": "품사: 부사 · 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bùguāng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1086",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "重",
+      "translation": "다시, 반복하다",
+      "pronunciation": "chóng",
+      "note": "품사: 부사 · 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chóng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1087",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "重新",
+      "translation": "다시, 새로",
+      "pronunciation": "chóngxīn",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chóngxīn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1102",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "从此",
+      "translation": "그때부터",
+      "pronunciation": "cóngcǐ",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cóngcǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1103",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "从来",
+      "translation": "여태껏, 원래부터",
+      "pronunciation": "cónglái",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cónglái"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1104",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "从中",
+      "translation": "그중에서",
+      "pronunciation": "cóngzhōng",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cóngzhōng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1124",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "大大",
+      "translation": "크게, 대폭",
+      "pronunciation": "dàdà",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàdà"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1129",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "大约",
+      "translation": "대략",
+      "pronunciation": "dàyuē",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàyuē"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1141",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "到底",
+      "translation": "도대체, 결국",
+      "pronunciation": "dàodǐ",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàodǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1180",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "多么",
+      "translation": "얼마나, 참으로",
+      "pronunciation": "duōme",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duōme"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1226",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "赶紧",
+      "translation": "서둘러",
+      "pronunciation": "gǎnjǐn",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gǎnjǐn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1228",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "赶快",
+      "translation": "빨리, 서둘러",
+      "pronunciation": "gǎnkuài",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gǎnkuài"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1249",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "更加",
+      "translation": "더욱",
+      "pronunciation": "gèngjiā",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gèngjiā"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1258",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "共",
+      "translation": "모두, 합하여",
+      "pronunciation": "gòng",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gòng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1267",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "故意",
+      "translation": "일부러",
+      "pronunciation": "gùyì",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gùyì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1298",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "忽然",
+      "translation": "갑자기",
+      "pronunciation": "hūrán",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hūrán"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1301",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "互相",
+      "translation": "서로",
+      "pronunciation": "hùxiāng",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hùxiāng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1320",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "基本上",
+      "translation": "기본적으로, 대체로",
+      "pronunciation": "jīběnshàng",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jīběnshàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1327",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "既",
+      "translation": "이미, ~이기도 하고",
+      "pronunciation": "jì",
+      "note": "품사: 부사 · 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1358",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "将要",
+      "translation": "곧 ~할 것이다",
+      "pronunciation": "jiāngyào",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiāngyào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1388",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "仅",
+      "translation": "겨우, 단지",
+      "pronunciation": "jǐn",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jǐn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1389",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "尽管",
+      "translation": "비록 ~하지만, 마음껏",
+      "pronunciation": "jǐnguǎn",
+      "note": "품사: 부사 · 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jǐnguǎn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1390",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "仅仅",
+      "translation": "단지, 겨우",
+      "pronunciation": "jǐnjǐn",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jǐnjǐn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1404",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "竟然",
+      "translation": "뜻밖에, 놀랍게도",
+      "pronunciation": "jìngrán",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jìngrán"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1407",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "究竟",
+      "translation": "도대체, 진상",
+      "pronunciation": "jiūjìng",
+      "note": "품사: 부사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiūjìng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1458",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "老是",
+      "translation": "항상, 자꾸",
+      "pronunciation": "lǎoshì",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lǎoshì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1523",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "难道",
+      "translation": "설마, 정말 ~란 말인가",
+      "pronunciation": "nándào",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nándào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1541",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "偶尔",
+      "translation": "가끔",
+      "pronunciation": "ǒu’ěr",
+      "note": "품사: 부사 · 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ǒu’ěr"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1575",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "千万",
+      "translation": "부디, 절대로(강조)",
+      "pronunciation": "qiānwàn",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qiānwàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1600",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "全都",
+      "translation": "모두 다",
+      "pronunciation": "quándōu",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "quándōu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1606",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "却",
+      "translation": "그런데, 오히려",
+      "pronunciation": "què",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "què"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1607",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "确实",
+      "translation": "확실히, 정말로",
+      "pronunciation": "quèshí",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "quèshí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1616",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "仍",
+      "translation": "여전히",
+      "pronunciation": "réng",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "réng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1617",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "仍然",
+      "translation": "여전히",
+      "pronunciation": "réngrán",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "réngrán"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1633",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "稍",
+      "translation": "조금, 약간",
+      "pronunciation": "shāo",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shāo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1634",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "稍微",
+      "translation": "조금, 약간",
+      "pronunciation": "shāowēi",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shāowēi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1657",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "十分",
+      "translation": "매우, 대단히",
+      "pronunciation": "shífēn",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shífēn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1660",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "实际上",
+      "translation": "실제로",
+      "pronunciation": "shíjìshàng",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shíjìshàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1670",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "是否",
+      "translation": "~인지 아닌지",
+      "pronunciation": "shìfǒu",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shìfǒu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1683",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "首先",
+      "translation": "우선, 첫째로",
+      "pronunciation": "shǒuxiān",
+      "note": "품사: 부사 · 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shǒuxiān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1696",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "顺便",
+      "translation": "가는 김에, 겸사겸사",
+      "pronunciation": "shùnbiàn",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shùnbiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1766",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "往往",
+      "translation": "흔히, 대개",
+      "pronunciation": "wǎngwǎng",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǎngwǎng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1805",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "相互",
+      "translation": "서로",
+      "pronunciation": "xiānghù",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiānghù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1861",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "也许",
+      "translation": "아마, 어쩌면",
+      "pronunciation": "yěxǔ",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yěxǔ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1866",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "已",
+      "translation": "이미",
+      "pronunciation": "yǐ",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1878",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "永远",
+      "translation": "영원히",
+      "pronunciation": "yǒngyuǎn",
+      "note": "품사: 부사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒngyuǎn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1886",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "尤其",
+      "translation": "특히",
+      "pronunciation": "yóuqí",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yóuqí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1914",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "再次",
+      "translation": "다시 한번",
+      "pronunciation": "zàicì",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zàicì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1953",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "只好",
+      "translation": "어쩔 수 없이 ~하다",
+      "pronunciation": "zhǐhǎo",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhǐhǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1956",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "至少",
+      "translation": "적어도",
+      "pronunciation": "zhìshǎo",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhìshǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-adverbs-1968",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "专门",
+      "translation": "특별히, 전용의",
+      "pronunciation": "zhuānmén",
+      "note": "품사: 부사 · 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhuānmén"
+      }
+    }
+  ]
+}

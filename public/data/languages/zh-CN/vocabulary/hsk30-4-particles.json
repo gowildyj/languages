@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-4-particles",
+  "title": "조사",
+  "level": "B2",
+  "group": "HSK 4급",
+  "topic": "조사",
+  "description": "HSK 3.0 시험 대강 4급 조사. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-4-particles-1147",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "等",
+      "translation": "~등",
+      "pronunciation": "děng",
+      "note": "품사: 조사 · 명사 · 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "děng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-particles-1408",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "就是",
+      "translation": "바로 ~이다, 비록 ~일지라도",
+      "pronunciation": "jiùshì",
+      "note": "품사: 조사 · 부사 · 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiùshì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-particles-1926",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "者",
+      "translation": "~하는 사람(조사)",
+      "pronunciation": "zhě",
+      "note": "품사: 조사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhě"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-particles-1938",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "之",
+      "translation": "~의(문어 조사)",
+      "pronunciation": "zhī",
+      "note": "품사: 조사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhī"
+      }
+    }
+  ]
+}

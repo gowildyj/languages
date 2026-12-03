@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-2-conjunctions",
+  "title": "접속사",
+  "level": "A2",
+  "group": "HSK 2급",
+  "topic": "접속사",
+  "description": "HSK 3.0 시험 대강 2급 접속사. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-2-conjunctions-0330",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "但",
+      "translation": "그러나",
+      "pronunciation": "dàn",
+      "note": "품사: 접속사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-conjunctions-0331",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "但是",
+      "translation": "하지만",
+      "pronunciation": "dànshì",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dànshì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-conjunctions-0438",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "虽然",
+      "translation": "비록 ~하지만",
+      "pronunciation": "suīrán",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "suīrán"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-conjunctions-0439",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "所以",
+      "translation": "그래서",
+      "pronunciation": "suǒyǐ",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "suǒyǐ"
+      }
+    }
+  ]
+}

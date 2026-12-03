@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-4-measure",
+  "title": "양사",
+  "level": "B2",
+  "group": "HSK 4급",
+  "topic": "양사",
+  "description": "HSK 3.0 시험 대강 4급 양사. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-4-measure-1023",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "倍",
+      "translation": "배(배수)",
+      "pronunciation": "bèi",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bèi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-measure-1073",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "场",
+      "translation": "회(행사·경기를 세는 양사)",
+      "pronunciation": "chǎng",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chǎng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-measure-1179",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "顿",
+      "translation": "끼(식사 양사), 잠시 멈추다",
+      "pronunciation": "dùn",
+      "note": "품사: 양사 · 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dùn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-measure-1203",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "份",
+      "translation": "부(서류·음식 양사)",
+      "pronunciation": "fèn",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fèn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-measure-1207",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "幅",
+      "translation": "폭(그림·사진 양사)",
+      "pronunciation": "fú",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fú"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-measure-1254",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "公里",
+      "translation": "킬로미터",
+      "pronunciation": "gōnglǐ",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gōnglǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-measure-1424",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "棵",
+      "translation": "그루(나무 양사)",
+      "pronunciation": "kē",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kē"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-measure-1430",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "克",
+      "translation": "그램",
+      "pronunciation": "kè",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-measure-1473",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "两",
+      "translation": "량(중량 단위, 중국에서 50g)",
+      "pronunciation": "liǎng",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "liǎng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-measure-1511",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "秒",
+      "translation": "초(시간 단위)",
+      "pronunciation": "miǎo",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "miǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-measure-1564",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "期",
+      "translation": "기, 회(기간·차수 양사)",
+      "pronunciation": "qī",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qī"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-measure-1574",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "千克",
+      "translation": "킬로그램",
+      "pronunciation": "qiānkè",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qiānkè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-measure-1640",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "摄氏度",
+      "translation": "섭씨 도",
+      "pronunciation": "shèshìdù",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shèshìdù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-measure-1681",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "首",
+      "translation": "곡, 수(노래·시 양사)",
+      "pronunciation": "shǒu",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shǒu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-measure-1714",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "台",
+      "translation": "대(기계 양사), 무대",
+      "pronunciation": "tái",
+      "note": "품사: 양사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tái"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-measure-1722",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "趟",
+      "translation": "회(왕복·이동 양사)",
+      "pronunciation": "tàng",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-measure-1810",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "项",
+      "translation": "항목(양사)",
+      "pronunciation": "xiàng",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiàng"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-3-numerals",
+  "title": "수사",
+  "level": "B1",
+  "group": "HSK 3급",
+  "topic": "수사",
+  "description": "HSK 3.0 시험 대강 3급 수사. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-3-numerals-0663",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "好多",
+      "translation": "아주 많다",
+      "pronunciation": "hǎoduō",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎoduō"
+      }
+    }
+  ]
+}

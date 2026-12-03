@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-3-particles",
+  "title": "조사",
+  "level": "B1",
+  "group": "HSK 3급",
+  "topic": "조사",
+  "description": "HSK 3.0 시험 대강 3급 조사. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-3-particles-0586",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "的话",
+      "translation": "~라면(조건 조사)",
+      "pronunciation": "dehuà",
+      "note": "품사: 조사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dehuà"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2111 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-3-verbs",
+  "title": "동사",
+  "level": "B1",
+  "group": "HSK 3급",
+  "topic": "동사",
+  "description": "HSK 3.0 시험 대강 3급 동사. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0507",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "搬",
+      "translation": "옮기다",
+      "pronunciation": "bān",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0509",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "搬家",
+      "translation": "이사하다",
+      "pronunciation": "bānjiā",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bānjiā"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0510",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "办",
+      "translation": "처리하다, 하다",
+      "pronunciation": "bàn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0514",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "帮助",
+      "translation": "돕다",
+      "pronunciation": "bāngzhù",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bāngzhù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0521",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "比较",
+      "translation": "비교하다, 비교적",
+      "pronunciation": "bǐjiào",
+      "note": "품사: 동사 · 개사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bǐjiào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0523",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "比如",
+      "translation": "예를 들다",
+      "pronunciation": "bǐrú",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bǐrú"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0524",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "比赛",
+      "translation": "경기하다, 경기",
+      "pronunciation": "bǐsài",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bǐsài"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0526",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "变",
+      "translation": "변하다",
+      "pronunciation": "biàn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "biàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0528",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "变成",
+      "translation": "~로 변하다",
+      "pronunciation": "biànchéng",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "biànchéng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0529",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "变化",
+      "translation": "변화하다, 변화",
+      "pronunciation": "biànhuà",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "biànhuà"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0530",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "表演",
+      "translation": "공연하다",
+      "pronunciation": "biǎoyǎn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "biǎoyǎn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0539",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "不见",
+      "translation": "사라지다, 보이지 않다",
+      "pronunciation": "bújiàn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bújiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0543",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "不行",
+      "translation": "안 되다",
+      "pronunciation": "bùxíng",
+      "note": "품사: 동사 · 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bùxíng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0546",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "参加",
+      "translation": "참가하다",
+      "pronunciation": "cānjiā",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cānjiā"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0550",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "查",
+      "translation": "조사하다, 찾아보다",
+      "pronunciation": "chá",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chá"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0553",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "尝",
+      "translation": "맛보다",
+      "pronunciation": "cháng",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cháng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0561",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "迟到",
+      "translation": "지각하다",
+      "pronunciation": "chídào",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chídào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0562",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "出发",
+      "translation": "출발하다",
+      "pronunciation": "chūfā",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chūfā"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0563",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "出生",
+      "translation": "태어나다",
+      "pronunciation": "chūshēng",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chūshēng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0564",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "出院",
+      "translation": "퇴원하다",
+      "pronunciation": "chūyuàn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chūyuàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0571",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "打扫",
+      "translation": "청소하다",
+      "pronunciation": "dǎsǎo",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dǎsǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0572",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "打算",
+      "translation": "계획하다, 계획",
+      "pronunciation": "dǎsuàn",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dǎsuàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0578",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "带",
+      "translation": "가지고 가다, 데리고 가다",
+      "pronunciation": "dài",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dài"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0579",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "担心",
+      "translation": "걱정하다",
+      "pronunciation": "dānxīn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dānxīn"
+      },
+      "examples": [
+        {
+          "text": "别担心，没问题。",
+          "translation": "걱정 마세요, 문제없어요.",
+          "pronunciation": "bié dānxīn, méi wèntí"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0583",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "得",
+      "translation": "얻다",
+      "pronunciation": "dé",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dé"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0584",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "得到",
+      "translation": "얻다, 받다",
+      "pronunciation": "dédào",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dédào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0585",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "得分",
+      "translation": "득점하다, 득점",
+      "pronunciation": "défēn",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "défēn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0587",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "得",
+      "translation": "~해야 한다",
+      "pronunciation": "děi",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "děi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0596",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "丢",
+      "translation": "잃어버리다, 버리다",
+      "pronunciation": "diū",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "diū"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0602",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "懂得",
+      "translation": "이해하다, 알다",
+      "pronunciation": "dǒngde",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dǒngde"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0608",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "锻炼",
+      "translation": "운동하다, 단련하다",
+      "pronunciation": "duànliàn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duànliàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0609",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "对话",
+      "translation": "대화하다",
+      "pronunciation": "duìhuà",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duìhuà"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0614",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "发",
+      "translation": "보내다, 내다",
+      "pronunciation": "fā",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fā"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0615",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "发烧",
+      "translation": "열이 나다",
+      "pronunciation": "fāshāo",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fāshāo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0616",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "发生",
+      "translation": "발생하다",
+      "pronunciation": "fāshēng",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fāshēng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0617",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "发现",
+      "translation": "발견하다",
+      "pronunciation": "fāxiàn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fāxiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0618",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "发展",
+      "translation": "발전하다",
+      "pronunciation": "fāzhǎn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fāzhǎn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0624",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "放",
+      "translation": "놓다, 풀어주다",
+      "pronunciation": "fàng",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0625",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "放假",
+      "translation": "방학·휴가를 맞다",
+      "pronunciation": "fàngjià",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fàngjià"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0626",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "放心",
+      "translation": "안심하다",
+      "pronunciation": "fàngxīn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fàngxīn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0627",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "放学",
+      "translation": "학교 수업이 끝나다",
+      "pronunciation": "fàngxué",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fàngxué"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0628",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "分开",
+      "translation": "나누다, 떨어지다",
+      "pronunciation": "fēnkāi",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fēnkāi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0632",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "服务",
+      "translation": "서비스를 제공하다",
+      "pronunciation": "fúwù",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fúwù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0634",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "复习",
+      "translation": "복습하다",
+      "pronunciation": "fùxí",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fùxí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0635",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "该",
+      "translation": "~해야 한다",
+      "pronunciation": "gāi",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gāi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0638",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "感到",
+      "translation": "느끼다",
+      "pronunciation": "gǎndào",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gǎndào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0640",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "干",
+      "translation": "일하다, 하다",
+      "pronunciation": "gàn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0645",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "根据",
+      "translation": "~에 근거하다, ~에 따라",
+      "pronunciation": "gēnjù",
+      "note": "품사: 동사 · 개사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gēnjù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0651",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "刮",
+      "translation": "긁다, (바람이) 불다",
+      "pronunciation": "guā",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "guā"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0652",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "关",
+      "translation": "닫다, 끄다",
+      "pronunciation": "guān",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "guān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0653",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "关机",
+      "translation": "전원을 끄다",
+      "pronunciation": "guānjī",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "guānjī"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0655",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "关心",
+      "translation": "관심을 갖다, 돌보다",
+      "pronunciation": "guānxīn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "guānxīn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0657",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "关注",
+      "translation": "관심을 기울이다",
+      "pronunciation": "guānzhù",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "guānzhù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0659",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "过节",
+      "translation": "명절을 보내다",
+      "pronunciation": "guòjié",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "guòjié"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0662",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "害怕",
+      "translation": "무서워하다",
+      "pronunciation": "hàipà",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hàipà"
+      },
+      "examples": [
+        {
+          "text": "我害怕狗。",
+          "translation": "저는 개가 무서워요.",
+          "pronunciation": "wǒ hàipà gǒu"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0665",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "好像",
+      "translation": "~인 것 같다",
+      "pronunciation": "hǎoxiàng",
+      "note": "품사: 동사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎoxiàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0677",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "欢迎",
+      "translation": "환영하다",
+      "pronunciation": "huānyíng",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "huānyíng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0678",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "还",
+      "translation": "돌려주다, 갚다",
+      "pronunciation": "huán",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "huán"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0680",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "换",
+      "translation": "바꾸다, 교환하다",
+      "pronunciation": "huàn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "huàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0682",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "回答",
+      "translation": "대답하다",
+      "pronunciation": "huídá",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "huídá"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0692",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "记",
+      "translation": "기억하다, 기록하다",
+      "pronunciation": "jì",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0695",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "加",
+      "translation": "더하다, 추가하다",
+      "pronunciation": "jiā",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiā"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0697",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "坚持",
+      "translation": "견지하다, 계속하다",
+      "pronunciation": "jiānchí",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiānchí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0698",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "检查",
+      "translation": "검사하다",
+      "pronunciation": "jiǎnchá",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiǎnchá"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0700",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "检票",
+      "translation": "표를 검사하다",
+      "pronunciation": "jiǎnpiào",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiǎnpiào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0702",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "见面",
+      "translation": "만나다",
+      "pronunciation": "jiànmiàn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiànmiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0703",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "讲",
+      "translation": "말하다, 설명하다",
+      "pronunciation": "jiǎng",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiǎng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0706",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "接",
+      "translation": "받다, 맞이하다",
+      "pronunciation": "jiē",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiē"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0709",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "结婚",
+      "translation": "결혼하다",
+      "pronunciation": "jiéhūn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiéhūn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0712",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "结束",
+      "translation": "끝나다, 끝내다",
+      "pronunciation": "jiéshù",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiéshù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0713",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "解决",
+      "translation": "해결하다",
+      "pronunciation": "jiějué",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiějué"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0715",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "借",
+      "translation": "빌리다, 빌려주다",
+      "pronunciation": "jiè",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0717",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "经过",
+      "translation": "지나가다, 경과",
+      "pronunciation": "jīngguò",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jīngguò"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0724",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "决定",
+      "translation": "결정하다, 결정",
+      "pronunciation": "juédìng",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "juédìng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0726",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "开花",
+      "translation": "꽃이 피다",
+      "pronunciation": "kāihuā",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kāihuā"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0727",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "开会",
+      "translation": "회의하다",
+      "pronunciation": "kāihuì",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kāihuì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0728",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "开机",
+      "translation": "전원을 켜다",
+      "pronunciation": "kāijī",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kāijī"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0730",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "看来",
+      "translation": "보아하니",
+      "pronunciation": "kànlái",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kànlái"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0740",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "哭",
+      "translation": "울다",
+      "pronunciation": "kū",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kū"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0743",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "来自",
+      "translation": "~에서 오다",
+      "pronunciation": "láizì",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "láizì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0747",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "离开",
+      "translation": "떠나다",
+      "pronunciation": "líkāi",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "líkāi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0751",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "练",
+      "translation": "연습하다",
+      "pronunciation": "liàn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "liàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0752",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "练习",
+      "translation": "연습하다, 연습",
+      "pronunciation": "liànxí",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "liànxí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0755",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "聊",
+      "translation": "이야기하다",
+      "pronunciation": "liáo",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "liáo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0756",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "聊天儿",
+      "translation": "잡담하다",
+      "pronunciation": "liáotiānr",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "liáotiānr"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0757",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "了解",
+      "translation": "이해하다, 파악하다",
+      "pronunciation": "liǎojiě",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "liǎojiě"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0759",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "留学",
+      "translation": "유학하다",
+      "pronunciation": "liúxué",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "liúxué"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0767",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "满意",
+      "translation": "만족하다",
+      "pronunciation": "mǎnyì",
+      "note": "품사: 동사\n对 + 대상 + 满意: ~에 만족하다",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mǎnyì"
+      },
+      "examples": [
+        {
+          "text": "我对这个房间很满意。",
+          "translation": "이 방이 아주 마음에 들어요.",
+          "pronunciation": "wǒ duì zhège fángjiān hěn mǎnyì"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0786",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "努力",
+      "translation": "노력하다, 열심이다",
+      "pronunciation": "nǔlì",
+      "note": "품사: 동사 · 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǔlì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0789",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "爬",
+      "translation": "기어오르다",
+      "pronunciation": "pá",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "pá"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0790",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "怕",
+      "translation": "두려워하다",
+      "pronunciation": "pà",
+      "note": "품사: 동사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "pà"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0791",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "拍照",
+      "translation": "사진을 찍다",
+      "pronunciation": "pāizhào",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "pāizhào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0797",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "骑",
+      "translation": "타다(자전거·말)",
+      "pronunciation": "qí",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0801",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "起",
+      "translation": "일어나다, 시작하다",
+      "pronunciation": "qǐ",
+      "note": "품사: 동사 · 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0802",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "起飞",
+      "translation": "이륙하다",
+      "pronunciation": "qǐfēi",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qǐfēi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0808",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "请假",
+      "translation": "휴가·결석을 신청하다",
+      "pronunciation": "qǐngjià",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qǐngjià"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0809",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "请客",
+      "translation": "한턱내다",
+      "pronunciation": "qǐngkè",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qǐngkè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0815",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "认得",
+      "translation": "알아보다, 알다",
+      "pronunciation": "rènde",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rènde"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0816",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "认为",
+      "translation": "~라고 생각하다",
+      "pronunciation": "rènwéi",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rènwéi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0821",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "扫",
+      "translation": "쓸다, 청소하다",
+      "pronunciation": "sǎo",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "sǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0830",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "生气",
+      "translation": "화내다",
+      "pronunciation": "shēngqì",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shēngqì"
+      },
+      "examples": [
+        {
+          "text": "别生气了。",
+          "translation": "화내지 마세요.",
+          "pronunciation": "bié shēngqì le"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0833",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "试",
+      "translation": "시험해 보다",
+      "pronunciation": "shì",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0836",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "收",
+      "translation": "받다, 거두다",
+      "pronunciation": "shōu",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shōu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0837",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "收到",
+      "translation": "받다, 수령하다",
+      "pronunciation": "shōudào",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shōudào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0838",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "受",
+      "translation": "받다, 겪다",
+      "pronunciation": "shòu",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shòu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0840",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "受到",
+      "translation": "받다, 영향을 받다",
+      "pronunciation": "shòudào",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shòudào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0844",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "刷",
+      "translation": "닦다, 솔질하다",
+      "pronunciation": "shuā",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shuā"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0852",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "提高",
+      "translation": "향상시키다",
+      "pronunciation": "tígāo",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tígāo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0856",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "跳",
+      "translation": "뛰다",
+      "pronunciation": "tiào",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tiào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0857",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "听说",
+      "translation": "~라고 듣다",
+      "pronunciation": "tīngshuō",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tīngshuō"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0860",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "同意",
+      "translation": "동의하다",
+      "pronunciation": "tóngyì",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tóngyì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0866",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "外卖",
+      "translation": "배달 음식, 음식을 배달하다",
+      "pronunciation": "wàimài",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wàimài"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0868",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "完成",
+      "translation": "완성하다",
+      "pronunciation": "wánchéng",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wánchéng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0870",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "晚点",
+      "translation": "연착하다",
+      "pronunciation": "wǎndiǎn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǎndiǎn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0874",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "忘记",
+      "translation": "잊다",
+      "pronunciation": "wàngjì",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wàngjì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0885",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "习惯",
+      "translation": "습관, 익숙하다",
+      "pronunciation": "xíguàn",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xíguàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0886",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "喜爱",
+      "translation": "좋아하다",
+      "pronunciation": "xǐ’ài",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xǐ’ài"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0888",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "洗澡",
+      "translation": "목욕하다, 샤워하다",
+      "pronunciation": "xǐzǎo",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xǐzǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0892",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "相信",
+      "translation": "믿다",
+      "pronunciation": "xiāngxìn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiāngxìn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0894",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "向",
+      "translation": "~을 향하다, ~쪽으로",
+      "pronunciation": "xiàng",
+      "note": "품사: 동사 · 개사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0895",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "像",
+      "translation": "닮다, ~처럼",
+      "pronunciation": "xiàng",
+      "note": "품사: 동사 · 부사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0898",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "小心",
+      "translation": "조심하다",
+      "pronunciation": "xiǎoxīn",
+      "note": "품사: 동사 · 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiǎoxīn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0906",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "信",
+      "translation": "믿다, 편지",
+      "pronunciation": "xìn",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xìn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0908",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "行",
+      "translation": "가능하다, 괜찮다",
+      "pronunciation": "xíng",
+      "note": "품사: 동사 · 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xíng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0911",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "休假",
+      "translation": "휴가를 내다",
+      "pronunciation": "xiūjià",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiūjià"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0912",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "需要",
+      "translation": "필요하다, 필요",
+      "pronunciation": "xūyào",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xūyào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0913",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "选",
+      "translation": "고르다",
+      "pronunciation": "xuǎn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xuǎn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0914",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "选择",
+      "translation": "선택하다",
+      "pronunciation": "xuǎnzé",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xuǎnzé"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0919",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "养",
+      "translation": "기르다",
+      "pronunciation": "yǎng",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǎng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0920",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "要求",
+      "translation": "요구하다, 요구",
+      "pronunciation": "yāoqiú",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yāoqiú"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0930",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "以为",
+      "translation": "~인 줄 알다",
+      "pronunciation": "yǐwéi",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǐwéi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0939",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "应该",
+      "translation": "~해야 한다",
+      "pronunciation": "yīnggāi",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yīnggāi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0940",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "影响",
+      "translation": "영향을 주다, 영향",
+      "pronunciation": "yǐngxiǎng",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǐngxiǎng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0941",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "用",
+      "translation": "사용하다",
+      "pronunciation": "yòng",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yòng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0946",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "有关",
+      "translation": "관련되다, ~에 관하여",
+      "pronunciation": "yǒuguān",
+      "note": "품사: 동사 · 개사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒuguān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0953",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "遇到",
+      "translation": "마주치다, 겪다",
+      "pronunciation": "yùdào",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yùdào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0954",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "遇见",
+      "translation": "만나다, 마주치다",
+      "pronunciation": "yùjiàn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yùjiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0957",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "愿意",
+      "translation": "기꺼이 ~하다",
+      "pronunciation": "yuànyì",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yuànyì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0966",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "站",
+      "translation": "서다",
+      "pronunciation": "zhàn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0967",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "张",
+      "translation": "펴다, 장(양사)",
+      "pronunciation": "zhāng",
+      "note": "품사: 동사 · 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhāng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0968",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "长",
+      "translation": "자라다, ~장(직책 접미사)",
+      "pronunciation": "zhǎng",
+      "note": "품사: 동사 · 접미사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhǎng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0970",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "照",
+      "translation": "비추다, 사진을 찍다",
+      "pronunciation": "zhào",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0971",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "照顾",
+      "translation": "돌보다",
+      "pronunciation": "zhàogù",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhàogù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0973",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "照相",
+      "translation": "사진을 찍다",
+      "pronunciation": "zhàoxiàng",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhàoxiàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0974",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "直到",
+      "translation": "~에 이르기까지",
+      "pronunciation": "zhídào",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhídào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0988",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "注意",
+      "translation": "주의하다",
+      "pronunciation": "zhùyì",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhùyì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0989",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "住院",
+      "translation": "입원하다",
+      "pronunciation": "zhùyuàn",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhùyuàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-verbs-0999",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "做客",
+      "translation": "손님으로 방문하다",
+      "pronunciation": "zuòkè",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zuòkè"
+      }
+    }
+  ]
+}

@@ -40,11 +40,7 @@
           "translation": "우리 집은 여기서 가까워요.",
           "pronunciation": "bâan chǎn yùu klâi thîi-nîi"
         }
-      ],
-      "image": {
-        "path": "media/images/house.webp",
-        "alt": "현관에 가족이 서 있는 집"
-      }
+      ]
     },
     {
       "id": "th-vocabulary-daily-school",
@@ -60,11 +56,7 @@
           "translation": "아이는 매일 학교에 가요.",
           "pronunciation": "lûuk pai roong-rian thúk wan"
         }
-      ],
-      "image": {
-        "path": "media/images/school.webp",
-        "alt": "교실에서 수업을 듣는 학생들"
-      }
+      ]
     },
     {
       "id": "th-vocabulary-daily-today",
