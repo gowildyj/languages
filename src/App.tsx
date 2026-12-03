@@ -1,4 +1,6 @@
+import { Suspense, lazy } from 'react'
 import { Navigate, Route, Routes } from 'react-router-dom'
+import { Loading } from './components/ui/Status.tsx'
 import { AppShell } from './components/layout/AppShell.tsx'
 import { UpdateNotice } from './components/layout/UpdateNotice.tsx'
 import { CoursePage } from './features/course/CoursePage.tsx'
@@ -11,8 +13,10 @@ import { QuizPlayPage } from './features/practice/QuizPlayPage.tsx'
 import { QuizScopePage } from './features/practice/QuizScopePage.tsx'
 import { QuizSetupPage } from './features/practice/QuizSetupPage.tsx'
 import { ReviewPage } from './features/review/ReviewPage.tsx'
-import { SettingsPage } from './features/settings/SettingsPage.tsx'
 import { usePrefs } from './hooks/stores.ts'
+
+/** Settings (voices, sync, CSV tools) is rarely opened, so it loads on demand. */
+const SettingsPage = lazy(() => import('./features/settings/SettingsPage.tsx').then((module) => ({ default: module.SettingsPage })))
 
 function Start() {
   const { language } = usePrefs()
@@ -36,7 +40,7 @@ export default function App() {
       <Route path="/practice/:locale/play" element={<QuizPlayPage />} />
       <Route path="/listen" element={<ListenPage />} />
       <Route path="/review" element={<ReviewPage />} />
-      <Route path="/settings" element={<SettingsPage />} />
+      <Route path="/settings" element={<Suspense fallback={<Loading />}><SettingsPage /></Suspense>} />
       <Route path="*" element={<Navigate replace to="/" />} />
     </Routes>
   </AppShell>

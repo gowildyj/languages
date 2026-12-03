@@ -14,12 +14,12 @@
       "text": "un ami",
       "translation": "친구",
       "pronunciation": "/œ̃.n‿a.mi/",
+      "note": "여성 친구는 une amie. 발음은 같아요.",
       "details": {
         "locale": "fr-FR",
         "gender": "masculine",
         "article": "un"
       },
-      "note": "여성 친구는 une amie. 발음은 같아요.",
       "examples": [
         {
           "text": "C’est mon ami Paul.",
@@ -36,12 +36,12 @@
       "text": "le professeur",
       "translation": "선생님",
       "pronunciation": "/lə pʁɔ.fɛ.sœʁ/",
+      "note": "구어로는 줄여서 le prof라고 해요.",
       "details": {
         "locale": "fr-FR",
         "gender": "masculine",
         "article": "le"
       },
-      "note": "구어로는 줄여서 le prof라고 해요.",
       "examples": [
         {
           "text": "Le professeur est sympa.",

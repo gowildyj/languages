@@ -15,11 +15,11 @@
       "text": "吃",
       "translation": "먹다",
       "pronunciation": "chī",
+      "note": "안부 인사처럼 자주 써요.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "chī"
       },
-      "note": "안부 인사처럼 자주 써요.",
       "examples": [
         {
           "text": "你吃饭了吗？",
@@ -196,11 +196,11 @@
       "text": "买",
       "translation": "사다",
       "pronunciation": "mǎi",
+      "note": "卖(mài, 팔다)와 성조만 달라요.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "mǎi"
       },
-      "note": "卖(mài, 팔다)와 성조만 달라요.",
       "examples": [
         {
           "text": "我想买一本书。",

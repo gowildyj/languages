@@ -11,44 +11,44 @@
       "locale": "th-TH",
       "type": "dialogues",
       "level": "A1",
-      "speakerGender": "male",
       "text": "สวัสดีครับ ผมชื่อมินครับ",
       "translation": "안녕하세요, 제 이름은 민이에요.",
       "pronunciation": "sa-wàt-dii khráp, phǒm chʉ̂ʉ min khráp",
-      "speaker": "민"
+      "speaker": "민",
+      "speakerGender": "male"
     },
     {
       "id": "th-dialogues-intro-2",
       "locale": "th-TH",
       "type": "dialogues",
       "level": "A1",
-      "speakerGender": "female",
       "text": "สวัสดีค่ะ ฉันชื่อนิดค่ะ",
       "translation": "안녕하세요, 저는 닛이에요.",
       "pronunciation": "sa-wàt-dii khâ, chǎn chʉ̂ʉ nít khâ",
-      "speaker": "닛"
+      "speaker": "닛",
+      "speakerGender": "female"
     },
     {
       "id": "th-dialogues-intro-3",
       "locale": "th-TH",
       "type": "dialogues",
       "level": "A1",
-      "speakerGender": "male",
       "text": "ผมมาจากเกาหลีครับ",
       "translation": "저는 한국에서 왔어요.",
       "pronunciation": "phǒm maa jàak kao-lǐi khráp",
-      "speaker": "민"
+      "speaker": "민",
+      "speakerGender": "male"
     },
     {
       "id": "th-dialogues-intro-4",
       "locale": "th-TH",
       "type": "dialogues",
       "level": "A1",
-      "speakerGender": "female",
       "text": "ยินดีที่ได้รู้จักค่ะ",
       "translation": "만나서 반가워요.",
       "pronunciation": "yin-dii thîi dâi rúu-jàk khâ",
-      "speaker": "닛"
+      "speaker": "닛",
+      "speakerGender": "female"
     }
   ]
 }

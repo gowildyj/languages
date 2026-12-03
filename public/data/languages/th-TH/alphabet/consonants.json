@@ -14,8 +14,8 @@
       "text": "ก",
       "translation": "닭",
       "pronunciation": "กอ ไก่",
-      "note": "중자음 · /k/",
       "speechText": "กอ ไก่",
+      "note": "중자음 · /k/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "middle"
@@ -29,8 +29,8 @@
       "text": "ข",
       "translation": "달걀",
       "pronunciation": "ขอ ไข่",
-      "note": "고자음 · /kʰ/",
       "speechText": "ขอ ไข่",
+      "note": "고자음 · /kʰ/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "high"
@@ -44,8 +44,8 @@
       "text": "ฃ",
       "translation": "병",
       "pronunciation": "ขอ ขวด",
-      "note": "고자음 · 현재 쓰지 않는 문자",
       "speechText": "ขอ ขวด",
+      "note": "고자음 · 현재 쓰지 않는 문자",
       "details": {
         "locale": "th-TH",
         "consonantClass": "high",
@@ -60,8 +60,8 @@
       "text": "ค",
       "translation": "물소",
       "pronunciation": "คอ ควาย",
-      "note": "저자음 · /kʰ/",
       "speechText": "คอ ควาย",
+      "note": "저자음 · /kʰ/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "low"
@@ -75,8 +75,8 @@
       "text": "ฅ",
       "translation": "사람",
       "pronunciation": "คอ คน",
-      "note": "저자음 · 현재 쓰지 않는 문자",
       "speechText": "คอ คน",
+      "note": "저자음 · 현재 쓰지 않는 문자",
       "details": {
         "locale": "th-TH",
         "consonantClass": "low",
@@ -91,8 +91,8 @@
       "text": "ง",
       "translation": "뱀",
       "pronunciation": "งอ งู",
-      "note": "저자음 · /ŋ/",
       "speechText": "งอ งู",
+      "note": "저자음 · /ŋ/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "low"
@@ -106,8 +106,8 @@
       "text": "จ",
       "translation": "접시",
       "pronunciation": "จอ จาน",
-      "note": "중자음 · /tɕ/",
       "speechText": "จอ จาน",
+      "note": "중자음 · /tɕ/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "middle"
@@ -121,8 +121,8 @@
       "text": "ฉ",
       "translation": "작은 심벌즈",
       "pronunciation": "ฉอ ฉิ่ง",
-      "note": "고자음 · /tɕʰ/",
       "speechText": "ฉอ ฉิ่ง",
+      "note": "고자음 · /tɕʰ/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "high"
@@ -136,8 +136,8 @@
       "text": "ช",
       "translation": "코끼리",
       "pronunciation": "ชอ ช้าง",
-      "note": "저자음 · /tɕʰ/",
       "speechText": "ชอ ช้าง",
+      "note": "저자음 · /tɕʰ/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "low"
@@ -151,8 +151,8 @@
       "text": "ด",
       "translation": "아이",
       "pronunciation": "ดอ เด็ก",
-      "note": "중자음 · /d/",
       "speechText": "ดอ เด็ก",
+      "note": "중자음 · /d/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "middle"
@@ -166,8 +166,8 @@
       "text": "ต",
       "translation": "거북이",
       "pronunciation": "ตอ เต่า",
-      "note": "중자음 · /t/",
       "speechText": "ตอ เต่า",
+      "note": "중자음 · /t/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "middle"
@@ -181,8 +181,8 @@
       "text": "ถ",
       "translation": "봉지",
       "pronunciation": "ถอ ถุง",
-      "note": "고자음 · /tʰ/",
       "speechText": "ถอ ถุง",
+      "note": "고자음 · /tʰ/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "high"
@@ -196,8 +196,8 @@
       "text": "ท",
       "translation": "군인",
       "pronunciation": "ทอ ทหาร",
-      "note": "저자음 · /tʰ/",
       "speechText": "ทอ ทหาร",
+      "note": "저자음 · /tʰ/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "low"
@@ -211,8 +211,8 @@
       "text": "น",
       "translation": "쥐",
       "pronunciation": "นอ หนู",
-      "note": "저자음 · /n/",
       "speechText": "นอ หนู",
+      "note": "저자음 · /n/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "low"
@@ -226,8 +226,8 @@
       "text": "บ",
       "translation": "나뭇잎",
       "pronunciation": "บอ ใบไม้",
-      "note": "중자음 · /b/",
       "speechText": "บอ ใบไม้",
+      "note": "중자음 · /b/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "middle"
@@ -241,8 +241,8 @@
       "text": "ป",
       "translation": "물고기",
       "pronunciation": "ปอ ปลา",
-      "note": "중자음 · /p/",
       "speechText": "ปอ ปลา",
+      "note": "중자음 · /p/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "middle"
@@ -256,8 +256,8 @@
       "text": "ม",
       "translation": "말",
       "pronunciation": "มอ ม้า",
-      "note": "저자음 · /m/",
       "speechText": "มอ ม้า",
+      "note": "저자음 · /m/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "low"
@@ -271,8 +271,8 @@
       "text": "ร",
       "translation": "배",
       "pronunciation": "รอ เรือ",
-      "note": "저자음 · /r/",
       "speechText": "รอ เรือ",
+      "note": "저자음 · /r/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "low"
@@ -286,8 +286,8 @@
       "text": "ส",
       "translation": "호랑이",
       "pronunciation": "สอ เสือ",
-      "note": "고자음 · /s/",
       "speechText": "สอ เสือ",
+      "note": "고자음 · /s/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "high"
@@ -301,8 +301,8 @@
       "text": "ห",
       "translation": "상자",
       "pronunciation": "หอ หีบ",
-      "note": "고자음 · /h/",
       "speechText": "หอ หีบ",
+      "note": "고자음 · /h/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "high"
@@ -316,8 +316,8 @@
       "text": "อ",
       "translation": "대야",
       "pronunciation": "ออ อ่าง",
-      "note": "중자음 · 무음 · 모음 자리",
       "speechText": "ออ อ่าง",
+      "note": "중자음 · 무음 · 모음 자리",
       "details": {
         "locale": "th-TH",
         "consonantClass": "middle"

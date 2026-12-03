@@ -14,8 +14,8 @@
       "text": "é",
       "translation": "입을 좁게 여는 에",
       "pronunciation": "/e/",
-      "note": "café · 커피",
-      "speechText": "café"
+      "speechText": "café",
+      "note": "café · 커피"
     },
     {
       "id": "fr-alphabet-sounds-e-grave",
@@ -25,8 +25,8 @@
       "text": "è",
       "translation": "입을 넓게 여는 에",
       "pronunciation": "/ɛ/",
-      "note": "mère · 어머니",
-      "speechText": "mère"
+      "speechText": "mère",
+      "note": "mère · 어머니"
     },
     {
       "id": "fr-alphabet-sounds-e-circonflexe",
@@ -36,8 +36,8 @@
       "text": "ê",
       "translation": "넓은 에 · 옛 s의 흔적",
       "pronunciation": "/ɛ/",
-      "note": "forêt · 숲",
-      "speechText": "forêt"
+      "speechText": "forêt",
+      "note": "forêt · 숲"
     },
     {
       "id": "fr-alphabet-sounds-c-cedille",
@@ -47,8 +47,8 @@
       "text": "ç",
       "translation": "a, o, u 앞에서 ㅅ 소리",
       "pronunciation": "/s/",
-      "note": "garçon · 소년",
-      "speechText": "garçon"
+      "speechText": "garçon",
+      "note": "garçon · 소년"
     },
     {
       "id": "fr-alphabet-sounds-ou",
@@ -58,8 +58,8 @@
       "text": "ou",
       "translation": "입술을 둥글게 모은 우",
       "pronunciation": "/u/",
-      "note": "vous · 당신",
-      "speechText": "vous"
+      "speechText": "vous",
+      "note": "vous · 당신"
     },
     {
       "id": "fr-alphabet-sounds-u",
@@ -69,8 +69,8 @@
       "text": "u",
       "translation": "입술은 우, 혀는 이",
       "pronunciation": "/y/",
-      "note": "tu · 너",
-      "speechText": "tu"
+      "speechText": "tu",
+      "note": "tu · 너"
     },
     {
       "id": "fr-alphabet-sounds-eu",
@@ -80,8 +80,8 @@
       "text": "eu",
       "translation": "입술을 둥글게 한 에",
       "pronunciation": "/ø/",
-      "note": "deux · 둘",
-      "speechText": "deux"
+      "speechText": "deux",
+      "note": "deux · 둘"
     },
     {
       "id": "fr-alphabet-sounds-oi",
@@ -91,8 +91,8 @@
       "text": "oi",
       "translation": "와",
       "pronunciation": "/wa/",
-      "note": "moi · 나",
-      "speechText": "moi"
+      "speechText": "moi",
+      "note": "moi · 나"
     },
     {
       "id": "fr-alphabet-sounds-on",
@@ -102,8 +102,8 @@
       "text": "on",
       "translation": "코로 울리는 옹",
       "pronunciation": "/ɔ̃/",
-      "note": "bonjour · 안녕하세요",
-      "speechText": "bonjour"
+      "speechText": "bonjour",
+      "note": "bonjour · 안녕하세요"
     },
     {
       "id": "fr-alphabet-sounds-an",
@@ -113,8 +113,8 @@
       "text": "an · en",
       "translation": "코로 울리는 앙",
       "pronunciation": "/ɑ̃/",
-      "note": "enfant · 아이",
-      "speechText": "enfant"
+      "speechText": "enfant",
+      "note": "enfant · 아이"
     },
     {
       "id": "fr-alphabet-sounds-in",
@@ -124,8 +124,8 @@
       "text": "in",
       "translation": "코로 울리는 앵",
       "pronunciation": "/ɛ̃/",
-      "note": "vin · 와인",
-      "speechText": "vin"
+      "speechText": "vin",
+      "note": "vin · 와인"
     },
     {
       "id": "fr-alphabet-sounds-ch",
@@ -135,8 +135,8 @@
       "text": "ch",
       "translation": "쉬",
       "pronunciation": "/ʃ/",
-      "note": "chat · 고양이",
-      "speechText": "chat"
+      "speechText": "chat",
+      "note": "chat · 고양이"
     },
     {
       "id": "fr-alphabet-sounds-gn",
@@ -146,8 +146,8 @@
       "text": "gn",
       "translation": "뉴에 가까운 소리",
       "pronunciation": "/ɲ/",
-      "note": "montagne · 산",
-      "speechText": "montagne"
+      "speechText": "montagne",
+      "note": "montagne · 산"
     },
     {
       "id": "fr-alphabet-sounds-r",
@@ -157,8 +157,8 @@
       "text": "r",
       "translation": "목 안쪽에서 긁는 소리",
       "pronunciation": "/ʁ/",
-      "note": "rouge · 빨간",
-      "speechText": "rouge"
+      "speechText": "rouge",
+      "note": "rouge · 빨간"
     },
     {
       "id": "fr-alphabet-sounds-h",
@@ -168,8 +168,8 @@
       "text": "h",
       "translation": "글자를 읽지 않음",
       "pronunciation": "무음",
-      "note": "hôtel · 호텔",
-      "speechText": "hôtel"
+      "speechText": "hôtel",
+      "note": "hôtel · 호텔"
     }
   ]
 }

@@ -14,11 +14,11 @@
       "text": "洗手间在哪儿？",
       "translation": "화장실이 어디예요?",
       "pronunciation": "xǐshǒujiān zài nǎr",
+      "note": "장소 + 在哪儿 = ~는 어디에 있어요? 哪儿은 북방식 발음이에요.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xǐshǒujiān zài nǎr"
-      },
-      "note": "장소 + 在哪儿 = ~는 어디에 있어요? 哪儿은 북방식 발음이에요."
+      }
     },
     {
       "id": "zh-sentences-travel-price",
@@ -28,11 +28,11 @@
       "text": "这个多少钱？",
       "translation": "이건 얼마예요?",
       "pronunciation": "zhège duōshao qián",
+      "note": "多少钱 = 얼마예요?",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhège duōshao qián"
-      },
-      "note": "多少钱 = 얼마예요?"
+      }
     },
     {
       "id": "zh-sentences-travel-water",
@@ -42,11 +42,11 @@
       "text": "请给我一杯水。",
       "translation": "물 한 잔 주세요.",
       "pronunciation": "qǐng gěi wǒ yì bēi shuǐ",
+      "note": "请 = 정중한 부탁. 一는 뒤 성조에 따라 yī / yí / yì로 바뀌어요.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "qǐng gěi wǒ yì bēi shuǐ"
-      },
-      "note": "请 = 정중한 부탁. 一는 뒤 성조에 따라 yī / yí / yì로 바뀌어요."
+      }
     },
     {
       "id": "zh-sentences-travel-not-understand",
@@ -56,11 +56,11 @@
       "text": "我听不懂。",
       "translation": "못 알아들었어요.",
       "pronunciation": "wǒ tīng bu dǒng",
+      "note": "听不懂 = 들어도 이해하지 못하다.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǒ tīng bu dǒng"
-      },
-      "note": "听不懂 = 들어도 이해하지 못하다."
+      }
     },
     {
       "id": "zh-sentences-travel-slowly",
@@ -70,11 +70,11 @@
       "text": "请说慢一点。",
       "translation": "조금 천천히 말해 주세요.",
       "pronunciation": "qǐng shuō màn yìdiǎn",
+      "note": "慢一点 = 조금 천천히.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "qǐng shuō màn yìdiǎn"
-      },
-      "note": "慢一点 = 조금 천천히."
+      }
     },
     {
       "id": "zh-sentences-travel-delicious",
@@ -84,11 +84,11 @@
       "text": "太好吃了！",
       "translation": "정말 맛있어요!",
       "pronunciation": "tài hǎochī le",
+      "note": "太…了 = 너무 ~하다(감탄).",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tài hǎochī le"
-      },
-      "note": "太…了 = 너무 ~하다(감탄)."
+      }
     }
   ]
 }

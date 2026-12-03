@@ -30,10 +30,10 @@
       "locale": "th-TH",
       "type": "grammar",
       "level": "A1",
-      "speakerGender": "female",
       "text": "ฉันไม่เข้าใจค่ะ",
       "translation": "저는 이해하지 못했어요.",
       "pronunciation": "chǎn mâi khâo-jai khâ",
+      "speakerGender": "female",
       "note": "동사 앞에 ไม่ · เข้าใจ = 이해하다"
     },
     {
@@ -41,10 +41,10 @@
       "locale": "th-TH",
       "type": "grammar",
       "level": "A1",
-      "speakerGender": "female",
       "text": "ไม่ใช่กาแฟค่ะ",
       "translation": "커피가 아니에요.",
       "pronunciation": "mâi châi kaa-fɛɛ khâ",
+      "speakerGender": "female",
       "note": "명사를 부정할 때는 ไม่ใช่"
     },
     {

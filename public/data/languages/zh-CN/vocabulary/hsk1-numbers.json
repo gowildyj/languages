@@ -15,11 +15,11 @@
       "text": "一",
       "translation": "하나, 1",
       "pronunciation": "yī",
+      "note": "뒤 글자의 성조에 따라 yí / yì로 바뀌어요.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yī"
       },
-      "note": "뒤 글자의 성조에 따라 yí / yì로 바뀌어요.",
       "examples": [
         {
           "text": "我要一杯咖啡。",
@@ -36,11 +36,11 @@
       "text": "二",
       "translation": "둘, 2",
       "pronunciation": "èr",
+      "note": "개수를 셀 때는 两(liǎng)을 써요: 两个人.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "èr"
       },
-      "note": "개수를 셀 때는 两(liǎng)을 써요: 两个人.",
       "examples": [
         {
           "text": "今天是二月二号。",
@@ -77,11 +77,11 @@
       "text": "四",
       "translation": "넷, 4",
       "pronunciation": "sì",
+      "note": "十(shí)와 헷갈리지 않게 혀끝 위치에 주의하세요.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "sì"
       },
-      "note": "十(shí)와 헷갈리지 않게 혀끝 위치에 주의하세요.",
       "examples": [
         {
           "text": "现在四点。",

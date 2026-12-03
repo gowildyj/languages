@@ -14,11 +14,11 @@
       "text": "你好，你要喝什么？",
       "translation": "안녕하세요, 뭐 드시겠어요?",
       "pronunciation": "nǐ hǎo, nǐ yào hē shénme",
+      "speaker": "직원",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǐ hǎo, nǐ yào hē shénme"
-      },
-      "speaker": "직원"
+      }
     },
     {
       "id": "zh-dialogues-cafe-2",
@@ -28,11 +28,11 @@
       "text": "我要一杯拿铁。",
       "translation": "라테 한 잔 주세요.",
       "pronunciation": "wǒ yào yì bēi nátiě",
+      "speaker": "손님",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǒ yào yì bēi nátiě"
-      },
-      "speaker": "손님"
+      }
     },
     {
       "id": "zh-dialogues-cafe-3",
@@ -42,11 +42,11 @@
       "text": "要热的还是冰的？",
       "translation": "따뜻한 걸로 드릴까요, 차가운 걸로 드릴까요?",
       "pronunciation": "yào rè de háishi bīng de",
+      "speaker": "직원",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yào rè de háishi bīng de"
-      },
-      "speaker": "직원"
+      }
     },
     {
       "id": "zh-dialogues-cafe-4",
@@ -56,11 +56,11 @@
       "text": "冰的，谢谢。",
       "translation": "차가운 걸로요, 고마워요.",
       "pronunciation": "bīng de, xièxie",
+      "speaker": "손님",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bīng de, xièxie"
-      },
-      "speaker": "손님"
+      }
     },
     {
       "id": "zh-dialogues-cafe-5",
@@ -70,11 +70,11 @@
       "text": "一共二十八块。",
       "translation": "모두 28위안입니다.",
       "pronunciation": "yígòng èrshíbā kuài",
+      "speaker": "직원",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yígòng èrshíbā kuài"
-      },
-      "speaker": "직원"
+      }
     },
     {
       "id": "zh-dialogues-cafe-6",
@@ -84,11 +84,11 @@
       "text": "好的，给你。",
       "translation": "네, 여기 있어요.",
       "pronunciation": "hǎo de, gěi nǐ",
+      "speaker": "손님",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎo de, gěi nǐ"
-      },
-      "speaker": "손님"
+      }
     }
   ]
 }

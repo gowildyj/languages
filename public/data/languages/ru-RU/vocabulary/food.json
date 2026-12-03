@@ -39,6 +39,7 @@
       "text": "кофе",
       "translation": "커피",
       "pronunciation": "kófe",
+      "note": "-е로 끝나지만 남성 명사예요.",
       "details": {
         "locale": "ru-RU",
         "stress": "ко́фе",
@@ -48,7 +49,6 @@
         "path": "media/images/coffee.webp",
         "alt": "커피 한 잔"
       },
-      "note": "-е로 끝나지만 남성 명사예요.",
       "examples": [
         {
           "text": "Я пью кофе каждое утро.",
@@ -90,12 +90,12 @@
       "text": "хлеб",
       "translation": "빵",
       "pronunciation": "khlep",
+      "note": "끝의 б는 [p]로 소리 나요.",
       "details": {
         "locale": "ru-RU",
         "stress": "хлеб",
         "gender": "masculine"
       },
-      "note": "끝의 б는 [p]로 소리 나요.",
       "examples": [
         {
           "text": "Я покупаю хлеб.",

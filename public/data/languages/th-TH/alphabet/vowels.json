@@ -14,8 +14,8 @@
       "text": "◌ะ",
       "translation": "짧은 아",
       "pronunciation": "สระอะ",
-      "note": "/a/ 짧게",
-      "speechText": "สระอะ"
+      "speechText": "สระอะ",
+      "note": "/a/ 짧게"
     },
     {
       "id": "th-alphabet-vowels-sara-aa",
@@ -25,8 +25,8 @@
       "text": "◌า",
       "translation": "긴 아",
       "pronunciation": "สระอา",
-      "note": "/aː/ 길게",
-      "speechText": "สระอา"
+      "speechText": "สระอา",
+      "note": "/aː/ 길게"
     },
     {
       "id": "th-alphabet-vowels-sara-i",
@@ -36,8 +36,8 @@
       "text": "◌ิ",
       "translation": "짧은 이",
       "pronunciation": "สระอิ",
-      "note": "/i/ 짧게",
-      "speechText": "สระอิ"
+      "speechText": "สระอิ",
+      "note": "/i/ 짧게"
     },
     {
       "id": "th-alphabet-vowels-sara-ii",
@@ -47,8 +47,8 @@
       "text": "◌ี",
       "translation": "긴 이",
       "pronunciation": "สระอี",
-      "note": "/iː/ 길게",
-      "speechText": "สระอี"
+      "speechText": "สระอี",
+      "note": "/iː/ 길게"
     },
     {
       "id": "th-alphabet-vowels-sara-u",
@@ -58,8 +58,8 @@
       "text": "◌ุ",
       "translation": "짧은 우",
       "pronunciation": "สระอุ",
-      "note": "/u/ 짧게",
-      "speechText": "สระอุ"
+      "speechText": "สระอุ",
+      "note": "/u/ 짧게"
     },
     {
       "id": "th-alphabet-vowels-sara-uu",
@@ -69,8 +69,8 @@
       "text": "◌ู",
       "translation": "긴 우",
       "pronunciation": "สระอู",
-      "note": "/uː/ 길게",
-      "speechText": "สระอู"
+      "speechText": "สระอู",
+      "note": "/uː/ 길게"
     },
     {
       "id": "th-alphabet-vowels-sara-e",
@@ -80,8 +80,8 @@
       "text": "เ◌",
       "translation": "에 · 자음 앞에 씀",
       "pronunciation": "สระเอ",
-      "note": "/eː/",
-      "speechText": "สระเอ"
+      "speechText": "สระเอ",
+      "note": "/eː/"
     },
     {
       "id": "th-alphabet-vowels-sara-ae",
@@ -91,8 +91,8 @@
       "text": "แ◌",
       "translation": "애 · 자음 앞에 씀",
       "pronunciation": "สระแอ",
-      "note": "/ɛː/",
-      "speechText": "สระแอ"
+      "speechText": "สระแอ",
+      "note": "/ɛː/"
     },
     {
       "id": "th-alphabet-vowels-sara-o",
@@ -102,8 +102,8 @@
       "text": "โ◌",
       "translation": "오 · 자음 앞에 씀",
       "pronunciation": "สระโอ",
-      "note": "/oː/",
-      "speechText": "สระโอ"
+      "speechText": "สระโอ",
+      "note": "/oː/"
     }
   ]
 }

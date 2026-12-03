@@ -14,8 +14,8 @@
       "text": "◌่",
       "translation": "마이 엑",
       "pronunciation": "ไม้เอก",
-      "note": "ก่า → 저성",
-      "speechText": "ไม้เอก"
+      "speechText": "ไม้เอก",
+      "note": "ก่า → 저성"
     },
     {
       "id": "th-alphabet-tones-mai-tho",
@@ -25,8 +25,8 @@
       "text": "◌้",
       "translation": "마이 토",
       "pronunciation": "ไม้โท",
-      "note": "ก้า → 하강조",
-      "speechText": "ไม้โท"
+      "speechText": "ไม้โท",
+      "note": "ก้า → 하강조"
     },
     {
       "id": "th-alphabet-tones-mai-tri",
@@ -36,8 +36,8 @@
       "text": "◌๊",
       "translation": "마이 뜨리",
       "pronunciation": "ไม้ตรี",
-      "note": "ก๊า → 고성",
-      "speechText": "ไม้ตรี"
+      "speechText": "ไม้ตรี",
+      "note": "ก๊า → 고성"
     },
     {
       "id": "th-alphabet-tones-mai-chattawa",
@@ -47,8 +47,8 @@
       "text": "◌๋",
       "translation": "마이 짯따와",
       "pronunciation": "ไม้จัตวา",
-      "note": "ก๋า → 상승조",
-      "speechText": "ไม้จัตวา"
+      "speechText": "ไม้จัตวา",
+      "note": "ก๋า → 상승조"
     }
   ]
 }

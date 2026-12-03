@@ -11,10 +11,10 @@
       "locale": "th-TH",
       "type": "sentences",
       "level": "A1",
-      "speakerGender": "female",
       "text": "ห้องน้ำอยู่ที่ไหนคะ",
       "translation": "화장실이 어디예요?",
       "pronunciation": "hɔ̂ng-náam yùu thîi-nǎi khá",
+      "speakerGender": "female",
       "note": "อยู่ที่ไหน = 어디에 있어요? 장소 이름 뒤에 붙여 길을 물어요."
     },
     {
@@ -22,10 +22,10 @@
       "locale": "th-TH",
       "type": "sentences",
       "level": "A1",
-      "speakerGender": "female",
       "text": "อันนี้เท่าไหร่คะ",
       "translation": "이거 얼마예요?",
       "pronunciation": "an-níi thâo-rài khá",
+      "speakerGender": "female",
       "note": "물건을 가리키며 가격을 묻는 표현이에요. อันนี้ = 이것."
     },
     {
@@ -33,10 +33,10 @@
       "locale": "th-TH",
       "type": "sentences",
       "level": "A1",
-      "speakerGender": "female",
       "text": "ขอน้ำเปล่าหนึ่งขวดค่ะ",
       "translation": "생수 한 병 주세요.",
       "pronunciation": "khɔ̌ɔ náam-plàao nʉ̀ng khùat khâ",
+      "speakerGender": "female",
       "note": "ขอ + 물건 = ~ 주세요. น้ำเปล่า는 맹물(생수)이에요."
     },
     {
@@ -44,10 +44,10 @@
       "locale": "th-TH",
       "type": "sentences",
       "level": "A1",
-      "speakerGender": "female",
       "text": "ไม่เผ็ดนะคะ",
       "translation": "안 맵게 해 주세요.",
       "pronunciation": "mâi phèt ná khá",
+      "speakerGender": "female",
       "note": "주문할 때 맵지 않게 해 달라는 부탁이에요. 조금만 맵게는 เผ็ดน้อย."
     },
     {
@@ -55,10 +55,10 @@
       "locale": "th-TH",
       "type": "sentences",
       "level": "A1",
-      "speakerGender": "female",
       "text": "อร่อยมากค่ะ",
       "translation": "정말 맛있어요.",
       "pronunciation": "a-rɔ̀i mâak khâ",
+      "speakerGender": "female",
       "note": "มาก = 아주. 음식을 칭찬할 때 가장 많이 써요."
     },
     {
@@ -66,10 +66,10 @@
       "locale": "th-TH",
       "type": "sentences",
       "level": "A1",
-      "speakerGender": "female",
       "text": "พูดช้าๆ หน่อยได้ไหมคะ",
       "translation": "천천히 말씀해 주시겠어요?",
       "pronunciation": "phûut cháa-cháa nɔ̀i dâi mǎi khá",
+      "speakerGender": "female",
       "note": "ช้าๆ = 천천히, ได้ไหม = ~해 줄 수 있어요?"
     }
   ]

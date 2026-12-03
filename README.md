@@ -40,6 +40,33 @@ npm run validate-content
 npm run build
 ```
 
+## CSV로 콘텐츠 등록
+
+설정 > 콘텐츠 데이터(CSV)에서 언어별 콘텐츠를 CSV로 내보내고, 엑셀·구글 시트에서 고치거나 줄을 추가한 뒤 다시 불러옵니다. 한 줄이 항목 하나이고, 단원 정보(unit_title 등)는 단원의 첫 줄에만 적어도 됩니다.
+
+1. **내보내기**: UTF-8(BOM) CSV라 엑셀에서도 한글이 깨지지 않습니다.
+2. **불러오기**: 브라우저에서 스키마 검증을 하고 단원별로 새 단원 / 변경(+추가 ~수정 −삭제)을 보여 줍니다. 오류가 하나라도 있으면 몇 번째 줄인지 알려 주고 아무것도 반영하지 않습니다.
+   - CSV에 있는 단원은 그 줄들로 통째로 바뀌고(지운 줄은 삭제), CSV에 없는 단원은 그대로입니다.
+   - `item_slug`를 비우면 같은 원문의 기존 항목 ID를 이어 쓰고, 새 항목은 `<단원ID>-n1`처럼 한 번도 쓰지 않은 ID를 받습니다(학습 기록이 엉뚱한 항목에 붙지 않도록).
+   - 이미지는 저장소 `public/media/images/`에 먼저 올리고 CSV에는 경로만 적습니다.
+3. **GitHub에 반영**: 저장소 쓰기 토큰(세분화된 토큰, 이 저장소만, Contents·Pull requests 읽기/쓰기)으로 `content/csv-…` 브랜치에 커밋하고 PR을 만듭니다. CI 검증이 통과한 뒤 병합하면 자동 배포됩니다. main에 바로 쓰지 않습니다.
+
+로컬에서는 같은 변환기를 명령으로 씁니다.
+
+```sh
+npm run export-csv -- fr-FR content-fr.csv
+```
+
+```sh
+npm run import-csv -- content-fr.csv --dry-run
+```
+
+```sh
+npm run format-content
+```
+
+내보낸 CSV를 그대로 불러오면 파일이 하나도 바뀌지 않습니다(왕복 테스트). `format-content`는 단원 파일의 키 순서를 표준으로 맞춥니다.
+
 ## 콘텐츠 추가
 
 ```
@@ -56,7 +83,7 @@ public/media/flags/<flag>.svg                     원형 국기 (flag-icons, MIT
 - 항목 ID는 반드시 `<단원 ID>-`로 시작합니다(진행률을 manifest만으로 계산). manifest의 `count`는 항목 수와 같아야 합니다.
 - 성별: 명사의 성은 `details.gender`, 말하는 사람에 따라 형태가 달라지는 문장은 남성형·여성형을 **각각 별도 항목**으로 만들고 `speakerGender: "male" | "female"`을 적습니다(예: Enchanté / Enchantée). 원문 뒤 작은 점으로 표시되고(파랑 남성, 분홍 여성, 회색 중성), `speakerGender`가 있는 문장은 설정에서 고른 음성이나 이름으로 성별을 알 수 있는 음성으로 읽고, 없으면 기본 음성으로 읽습니다. 번역문에 ‘(남성 화자)’ 같은 문구는 넣지 않습니다. 태국어는 생성 시 ครับ/ค่ะ로 자동 지정됩니다.
 - 항목: `text`, `translation`, `pronunciation?`, `note?`(펼치면 보이는 설명), `examples?`([{text, translation, pronunciation?}]), `image?`, `speechText?`(글자 이름처럼 읽을 텍스트가 다를 때), `speaker`(회화), 언어별 `details`.
-- 설정 화면의 **콘텐츠 등록 양식**에서 유형별 JSON을 복사할 수 있습니다. 등록 후 `npm run validate-content`가 스키마, 중복 ID, ID 접두사, manifest 일치, 이미지·국기 파일을 검사합니다.
+- 설정 > 콘텐츠 데이터의 **JSON 등록 양식**에서 유형별 JSON을 복사할 수 있습니다(CSV 대신 직접 편집할 때). 등록 후 `npm run validate-content`가 스키마, 중복 ID, ID 접두사, manifest 일치, 이미지·국기 파일을 검사합니다.
 - 이미지는 정사각형으로 준비해 `npm run optimize-image -- <원본 이미지> <이미지 ID>`로 800×800 WebP를 만든 뒤 경로와 대체 텍스트를 기록합니다. 비율과 잘리는 영역은 [이미지 준비](docs/images.md)를 보세요.
 
 ## 저장

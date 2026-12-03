@@ -22,10 +22,10 @@
       "locale": "th-TH",
       "type": "grammar",
       "level": "A1",
-      "speakerGender": "male",
       "text": "สวัสดีครับ",
       "translation": "안녕하세요.",
       "pronunciation": "sa-wàt-dii khráp",
+      "speakerGender": "male",
       "note": "남성은 평서문과 의문문 모두 ครับ으로 끝내요."
     },
     {
@@ -33,10 +33,10 @@
       "locale": "th-TH",
       "type": "grammar",
       "level": "A1",
-      "speakerGender": "female",
       "text": "สวัสดีค่ะ",
       "translation": "안녕하세요.",
       "pronunciation": "sa-wàt-dii khâ",
+      "speakerGender": "female",
       "note": "여성의 평서문은 하강조 ค่ะ로 끝내요."
     },
     {
@@ -44,10 +44,10 @@
       "locale": "th-TH",
       "type": "grammar",
       "level": "A1",
-      "speakerGender": "female",
       "text": "สบายดีไหมคะ",
       "translation": "잘 지내세요?",
       "pronunciation": "sa-baai dii mǎi khá",
+      "speakerGender": "female",
       "note": "여성의 의문문은 고성 คะ로 끝내요."
     },
     {
@@ -55,10 +55,10 @@
       "locale": "th-TH",
       "type": "grammar",
       "level": "A1",
-      "speakerGender": "male",
       "text": "ขอบคุณครับ",
       "translation": "감사합니다.",
       "pronunciation": "khɔ̀ɔp-khun khráp",
+      "speakerGender": "male",
       "note": "감사·사과 표현에도 똑같이 붙여요."
     }
   ]

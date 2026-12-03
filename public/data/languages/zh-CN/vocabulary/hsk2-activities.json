@@ -135,11 +135,11 @@
       "text": "踢足球",
       "translation": "축구하다",
       "pronunciation": "tī zúqiú",
+      "note": "축구는 ‘차다(踢)’, 농구는 ‘치다(打)’를 써요.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tī zúqiú"
       },
-      "note": "축구는 ‘차다(踢)’, 농구는 ‘치다(打)’를 써요.",
       "examples": [
         {
           "text": "孩子们在踢足球。",
@@ -196,11 +196,11 @@
       "text": "上班",
       "translation": "출근하다",
       "pronunciation": "shàngbān",
+      "note": "퇴근은 下班(xiàbān).",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shàngbān"
       },
-      "note": "퇴근은 下班(xiàbān).",
       "examples": [
         {
           "text": "我坐公共汽车上班。",
