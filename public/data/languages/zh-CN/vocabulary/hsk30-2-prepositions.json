@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cóng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我从家走到学校。",
+          "translation": "집에서 학교까지 걸어가요.",
+          "pronunciation": "wǒ cóng jiā zǒu dào xuéxiào"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-prepositions-0345",
@@ -33,7 +40,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gēn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我跟朋友一起去。",
+          "translation": "친구와 함께 가요.",
+          "pronunciation": "wǒ gēn péngyou yìqǐ qù"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-prepositions-0476",
@@ -47,7 +61,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yīnwèi"
-      }
+      },
+      "examples": [
+        {
+          "text": "因为下雨，我今天不出去。",
+          "translation": "비가 와서 오늘은 나가지 않아요.",
+          "pronunciation": "yīnwèi xiàyǔ, wǒ jīntiān bù chūqù"
+        }
+      ]
     }
   ]
 }

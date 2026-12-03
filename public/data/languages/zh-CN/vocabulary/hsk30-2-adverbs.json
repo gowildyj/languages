@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bié"
-      }
+      },
+      "examples": [
+        {
+          "text": "别说话。",
+          "translation": "말하지 마세요.",
+          "pronunciation": "bié shuōhuà"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adverbs-0325",
@@ -33,7 +40,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cóngxiǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "我从小就喜欢看书。",
+          "translation": "어릴 때부터 책 읽기를 좋아했어요.",
+          "pronunciation": "wǒ cóngxiǎo jiù xǐhuan kàn shū"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adverbs-0352",
@@ -47,7 +61,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "háishi"
-      }
+      },
+      "examples": [
+        {
+          "text": "你喝茶还是咖啡？",
+          "translation": "차를 마실래요, 커피를 마실래요?",
+          "pronunciation": "nǐ hē chá háishi kāfēi"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adverbs-0374",
@@ -61,7 +82,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jīngcháng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我经常坐地铁。",
+          "translation": "저는 지하철을 자주 타요.",
+          "pronunciation": "wǒ jīngcháng zuò dìtiě"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adverbs-0376",
@@ -75,7 +103,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiù"
-      }
+      },
+      "examples": [
+        {
+          "text": "我现在就去。",
+          "translation": "지금 바로 갈게요.",
+          "pronunciation": "wǒ xiànzài jiù qù"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adverbs-0386",
@@ -89,7 +124,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kuàiyào"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们快要下课了。",
+          "translation": "우리 곧 수업이 끝나요.",
+          "pronunciation": "wǒmen kuàiyào xiàkè le"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adverbs-0472",
@@ -103,7 +145,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǐjīng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我已经吃过饭了。",
+          "translation": "이미 밥을 먹었어요.",
+          "pronunciation": "wǒ yǐjīng chīguo fàn le"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adverbs-0473",
@@ -117,7 +166,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yìqǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们一起去旅游吧。",
+          "translation": "우리 같이 여행 가요.",
+          "pronunciation": "wǒmen yìqǐ qù lǚyóu ba"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adverbs-0480",
@@ -131,7 +187,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒushí"
-      }
+      },
+      "examples": [
+        {
+          "text": "我有时坐公交车上班。",
+          "translation": "저는 가끔 버스를 타고 출근해요.",
+          "pronunciation": "wǒ yǒushí zuò gōngjiāochē shàngbān"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adverbs-0491",
@@ -145,7 +208,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我正准备出门。",
+          "translation": "저는 막 외출 준비를 하고 있어요.",
+          "pronunciation": "wǒ zhèng zhǔnbèi chūmén"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adverbs-0498",
@@ -159,7 +229,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zuì"
-      }
+      },
+      "examples": [
+        {
+          "text": "我最喜欢喝茶。",
+          "translation": "저는 차 마시는 것을 가장 좋아해요.",
+          "pronunciation": "wǒ zuì xǐhuan hē chá"
+        }
+      ]
     }
   ]
 }

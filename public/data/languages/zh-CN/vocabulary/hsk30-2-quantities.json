@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yíhuìr"
-      }
+      },
+      "examples": [
+        {
+          "text": "请等一会儿。",
+          "translation": "잠깐 기다려 주세요.",
+          "pronunciation": "qǐng děng yíhuìr"
+        }
+      ]
     }
   ]
 }

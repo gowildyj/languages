@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "a"
-      }
+      },
+      "examples": [
+        {
+          "text": "好啊，我们一起去吧！",
+          "translation": "좋아요, 같이 가요!",
+          "pronunciation": "hǎo a, wǒmen yìqǐ qù ba"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-particles-0332",
@@ -33,7 +40,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "de"
-      }
+      },
+      "examples": [
+        {
+          "text": "他说得很快。",
+          "translation": "그는 말을 아주 빠르게 해요.",
+          "pronunciation": "tā shuō de hěn kuài"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-particles-0333",
@@ -47,7 +61,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "de"
-      }
+      },
+      "examples": [
+        {
+          "text": "她高兴地笑了。",
+          "translation": "그녀는 기쁘게 웃었어요.",
+          "pronunciation": "tā gāoxìng de xiào le"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-particles-0351",
@@ -61,7 +82,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "guo"
-      }
+      },
+      "examples": [
+        {
+          "text": "我去过中国。",
+          "translation": "중국에 가 본 적이 있어요.",
+          "pronunciation": "wǒ qùguo zhōngguó"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-particles-0490",
@@ -75,7 +103,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhe"
-      }
+      },
+      "examples": [
+        {
+          "text": "门开着。",
+          "translation": "문이 열려 있어요.",
+          "pronunciation": "mén kāizhe"
+        }
+      ]
     }
   ]
 }

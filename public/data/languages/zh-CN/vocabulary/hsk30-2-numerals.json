@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个车十万元。",
+          "translation": "이 차는 10만 위안이에요.",
+          "pronunciation": "zhè ge chē shí wàn yuán"
+        }
+      ]
     }
   ]
 }

@@ -18,7 +18,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bù hǎoyìsi"
-      }
+      },
+      "examples": [
+        {
+          "text": "不好意思，我来晚了。",
+          "translation": "죄송해요, 늦었어요.",
+          "pronunciation": "bù hǎoyìsi, wǒ lái wǎn le"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-expressions-0398",
@@ -31,7 +38,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "méi yìsi"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个电影没意思。",
+          "translation": "이 영화는 재미없어요.",
+          "pronunciation": "zhè ge diànyǐng méi yìsi"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-expressions-0454",
@@ -44,7 +58,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wèi shénme"
-      }
+      },
+      "examples": [
+        {
+          "text": "你为什么不高兴？",
+          "translation": "왜 기분이 안 좋아요?",
+          "pronunciation": "nǐ wèishénme bù gāoxìng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-expressions-0479",
@@ -57,7 +78,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒu yìsi"
-      }
+      },
+      "examples": [
+        {
+          "text": "这本书很有意思。",
+          "translation": "이 책은 재미있어요.",
+          "pronunciation": "zhè běn shū hěn yǒu yìsi"
+        }
+      ]
     }
   ]
 }

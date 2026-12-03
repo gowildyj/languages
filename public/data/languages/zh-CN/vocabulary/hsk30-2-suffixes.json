@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "miàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "书在桌子上面。",
+          "translation": "책은 책상 위에 있어요.",
+          "pronunciation": "shū zài zhuōzi shàngmian"
+        }
+      ]
     }
   ]
 }

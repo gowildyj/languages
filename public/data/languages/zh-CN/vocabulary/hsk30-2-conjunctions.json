@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想去，但今天没有时间。",
+          "translation": "가고 싶지만 오늘은 시간이 없어요.",
+          "pronunciation": "wǒ xiǎng qù, dàn jīntiān méiyǒu shíjiān"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-conjunctions-0331",
@@ -33,7 +40,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dànshì"
-      }
+      },
+      "examples": [
+        {
+          "text": "我喜欢喝咖啡，但是今天不喝。",
+          "translation": "커피를 좋아하지만 오늘은 마시지 않아요.",
+          "pronunciation": "wǒ xǐhuan hē kāfēi, dànshì jīntiān bù hē"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-conjunctions-0438",
@@ -47,7 +61,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "suīrán"
-      }
+      },
+      "examples": [
+        {
+          "text": "虽然很累，但是我很高兴。",
+          "translation": "피곤하지만 기뻐요.",
+          "pronunciation": "suīrán hěn lèi, dànshì wǒ hěn gāoxìng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-conjunctions-0439",
@@ -61,7 +82,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "suǒyǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天下雨，所以我不出去。",
+          "translation": "오늘 비가 와서 나가지 않아요.",
+          "pronunciation": "jīntiān xiàyǔ, suǒyǐ wǒ bù chūqù"
+        }
+      ]
     }
   ]
 }

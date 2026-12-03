@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "búcuò"
-      }
+      },
+      "examples": [
+        {
+          "text": "这家饭馆不错。",
+          "translation": "이 식당 괜찮네요.",
+          "pronunciation": "zhè jiā fànguǎn búcuò"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adjectives-0314",
@@ -33,7 +40,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cháng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这条路很长。",
+          "translation": "이 길은 길어요.",
+          "pronunciation": "zhè tiáo lù hěn cháng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adjectives-0326",
@@ -47,7 +61,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cuò"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个字写错了。",
+          "translation": "이 글자를 잘못 썼어요.",
+          "pronunciation": "zhè ge zì xiě cuò le"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adjectives-0341",
@@ -61,7 +82,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gāo"
-      }
+      },
+      "examples": [
+        {
+          "text": "那个楼很高。",
+          "translation": "저 건물은 높아요.",
+          "pronunciation": "nà ge lóu hěn gāo"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adjectives-0360",
@@ -75,7 +103,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huài"
-      }
+      },
+      "examples": [
+        {
+          "text": "我的手机坏了。",
+          "translation": "제 휴대전화가 고장 났어요.",
+          "pronunciation": "wǒ de shǒujī huài le"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adjectives-0371",
@@ -89,7 +124,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jìn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我家离公司很近。",
+          "translation": "우리 집은 회사에서 가까워요.",
+          "pronunciation": "wǒ jiā lí gōngsī hěn jìn"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adjectives-0382",
@@ -103,7 +145,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kěnéng"
-      }
+      },
+      "examples": [
+        {
+          "text": "他可能不来了。",
+          "translation": "그는 아마 안 올 거예요.",
+          "pronunciation": "tā kěnéng bù lái le"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adjectives-0384",
@@ -117,7 +166,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kuài"
-      }
+      },
+      "examples": [
+        {
+          "text": "他跑得很快。",
+          "translation": "그는 아주 빨리 달려요.",
+          "pronunciation": "tā pǎo de hěn kuài"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adjectives-0385",
@@ -131,7 +187,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kuàilè"
-      }
+      },
+      "examples": [
+        {
+          "text": "生日快乐！",
+          "translation": "생일 축하해요!",
+          "pronunciation": "shēngrì kuàilè"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adjectives-0388",
@@ -145,7 +208,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lèi"
-      }
+      },
+      "examples": [
+        {
+          "text": "我今天有点儿累。",
+          "translation": "오늘은 좀 피곤해요.",
+          "pronunciation": "wǒ jīntiān yǒudiǎnr lèi"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adjectives-0397",
@@ -159,7 +229,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "màn"
-      }
+      },
+      "examples": [
+        {
+          "text": "请说慢一点儿。",
+          "translation": "조금 천천히 말해 주세요.",
+          "pronunciation": "qǐng shuō màn yìdiǎnr"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adjectives-0420",
@@ -173,7 +250,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qíng"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天是晴天。",
+          "translation": "오늘은 맑은 날이에요.",
+          "pronunciation": "jīntiān shì qíngtiān"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adjectives-0436",
@@ -187,7 +271,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shūfu"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个房间很舒服。",
+          "translation": "이 방은 편안해요.",
+          "pronunciation": "zhè ge fángjiān hěn shūfu"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adjectives-0440",
@@ -201,7 +292,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "téng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我的头很疼。",
+          "translation": "머리가 많이 아파요.",
+          "pronunciation": "wǒ de tóu hěn téng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adjectives-0475",
@@ -215,7 +313,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yīn"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天是阴天。",
+          "translation": "오늘은 흐린 날이에요.",
+          "pronunciation": "jīntiān shì yīntiān"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-adjectives-0484",
@@ -229,7 +334,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yuǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "学校离家很远。",
+          "translation": "학교는 집에서 멀어요.",
+          "pronunciation": "xuéxiào lí jiā hěn yuǎn"
+        }
+      ]
     }
   ]
 }

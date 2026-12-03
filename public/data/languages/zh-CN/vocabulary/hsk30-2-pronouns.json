@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "měi"
-      }
+      },
+      "examples": [
+        {
+          "text": "我每天学汉语。",
+          "translation": "매일 중국어를 공부해요.",
+          "pronunciation": "wǒ měitiān xué hànyǔ"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-pronouns-0406",
@@ -33,7 +40,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nàme"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个不那么贵。",
+          "translation": "이건 그렇게 비싸지 않아요.",
+          "pronunciation": "zhè ge bù nàme guì"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-pronouns-0407",
@@ -47,7 +61,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nàyàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "别那样说。",
+          "translation": "그렇게 말하지 마세요.",
+          "pronunciation": "bié nàyàng shuō"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-pronouns-0488",
@@ -61,7 +82,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhème"
-      }
+      },
+      "examples": [
+        {
+          "text": "怎么这么贵？",
+          "translation": "왜 이렇게 비싸요?",
+          "pronunciation": "zěnme zhème guì"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-pronouns-0489",
@@ -75,7 +103,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèyàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这样可以吗？",
+          "translation": "이렇게 해도 돼요?",
+          "pronunciation": "zhèyàng kěyǐ ma"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-pronouns-0494",
@@ -89,7 +124,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zìjǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我自己做饭。",
+          "translation": "제가 직접 요리해요.",
+          "pronunciation": "wǒ zìjǐ zuòfàn"
+        }
+      ]
     }
   ]
 }
