@@ -43,7 +43,7 @@
       "text": "吃",
       "translation": "먹다",
       "pronunciation": "chī",
-      "note": "품사: 동사",
+      "note": "품사: 동사\n안부 인사처럼 자주 써요.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "chī"
@@ -372,7 +372,7 @@
       "text": "买",
       "translation": "사다",
       "pronunciation": "mǎi",
-      "note": "품사: 동사",
+      "note": "품사: 동사\n卖(mài, 팔다)와 성조만 달라요.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "mǎi"

@@ -92,7 +92,7 @@
       "text": "二",
       "translation": "둘",
       "pronunciation": "èr",
-      "note": "품사: 수사",
+      "note": "품사: 수사\n개수를 셀 때는 两(liǎng)을 써요: 两个人.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "èr"
@@ -344,7 +344,7 @@
       "text": "四",
       "translation": "넷",
       "pronunciation": "sì",
-      "note": "품사: 수사",
+      "note": "품사: 수사\n十(shí)와 헷갈리지 않게 혀끝 위치에 주의하세요.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "sì"
@@ -414,7 +414,7 @@
       "text": "一",
       "translation": "하나",
       "pronunciation": "yī",
-      "note": "품사: 수사",
+      "note": "품사: 수사\n뒤 글자의 성조에 따라 yí / yì로 바뀌어요.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yī"

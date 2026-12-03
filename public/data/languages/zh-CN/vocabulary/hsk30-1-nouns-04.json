@@ -29,7 +29,7 @@
       "text": "先生",
       "translation": "선생님, ~씨(남성)",
       "pronunciation": "xiānsheng",
-      "note": "품사: 명사",
+      "note": "품사: 명사\n성 뒤에 붙이는 남성 존칭이에요. 남편이라는 뜻도 있어요.",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiānsheng"
@@ -166,7 +166,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xuéshēng"
-      }
+      },
+      "examples": [
+        {
+          "text": "他们都是学生。",
+          "translation": "그들은 모두 학생이에요.",
+          "pronunciation": "tāmen dōu shì xuésheng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-nouns-04-0250",
