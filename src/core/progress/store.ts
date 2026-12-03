@@ -10,6 +10,8 @@ export type Progress = {
   marks: Record<string, Mark>
   /** IDs of items played at least once. */
   heard: string[]
+  /** Last submitted quiz answer per item, independent of listening and correctness. */
+  quizAnswered?: Record<string, number>
   /** Number of utterances played per local day (YYYY-MM-DD). */
   days: Record<string, number>
   recent?: Recent
@@ -48,10 +50,11 @@ export function sanitize(input: Partial<Record<keyof LearningRecords, unknown>>)
   const marks = isRecord(input.marks) ? Object.fromEntries(Object.entries(input.marks).filter(([, value]) => value === 'new' || value === 'review' || value === 'known')) as Record<string, Mark> : {}
   const days = isRecord(input.days) ? Object.fromEntries(Object.entries(input.days).filter(([key, value]) => /^\d{4}-\d{2}-\d{2}$/.test(key) && typeof value === 'number' && value >= 0)) as Record<string, number> : {}
   const stamps = isRecord(input.stamps) ? Object.fromEntries(Object.entries(input.stamps).filter(([key, value]) => /^(fav|mark):/.test(key) && typeof value === 'number' && value > 0)) as Record<string, number> : {}
-  return migrateHskRecords({ favorites: strings(input.favorites), heard: strings(input.heard), marks, days, stamps, recent: validRecent(input.recent), listening: validRecent(input.listening) })
+  const quizAnswered = isRecord(input.quizAnswered) ? Object.fromEntries(Object.entries(input.quizAnswered).filter(([, value]) => typeof value === 'number' && Number.isFinite(value) && value > 0)) as Record<string, number> : undefined
+  return migrateHskRecords({ quizAnswered, favorites: strings(input.favorites), heard: strings(input.heard), marks, days, stamps, recent: validRecent(input.recent), listening: validRecent(input.listening) })
 }
 
-const KEYS = ['favorites', 'marks', 'heard', 'days', 'stamps', 'recent', 'listening'] as const
+const KEYS = ['favorites', 'marks', 'heard', 'quizAnswered', 'days', 'stamps', 'recent', 'listening'] as const
 
 let hydrating: Promise<void> | undefined
 function hydrate() {
@@ -128,6 +131,13 @@ export const progress = {
     persistActivity()
     changed()
   },
+  recordQuiz(id: string) {
+    if (!state.ready) return
+    const quizAnswered = { ...state.quizAnswered, [id]: Date.now() }
+    set({ quizAnswered })
+    void writeRecord('quizAnswered', quizAnswered)
+    changed()
+  },
   onChange(listener: () => void) {
     changeListeners.add(listener)
     return () => { changeListeners.delete(listener) }
@@ -136,11 +146,11 @@ export const progress = {
   async replace(records: LearningRecords) {
     await hydrate()
     for (const key of KEYS) await writeRecord(key, records[key])
-    set({ ...records, ready: true })
+    set({ ...records, quizAnswered: records.quizAnswered, ready: true })
   },
   records: (): LearningRecords => {
-    const { favorites, marks, heard, days, stamps, recent, listening } = state
-    return { favorites, marks, heard, days, stamps, recent, listening }
+    const { favorites, marks, heard, quizAnswered, days, stamps, recent, listening } = state
+    return { favorites, marks, heard, quizAnswered, days, stamps, recent, listening }
   },
 }
 

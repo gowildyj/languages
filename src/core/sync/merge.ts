@@ -33,8 +33,10 @@ export function mergeRecords(a: LearningRecords, b: LearningRecords): LearningRe
   const days = { ...a.days }
   for (const [day, count] of Object.entries(b.days)) days[day] = Math.max(days[day] ?? 0, count)
 
+  const quizAnswered = { ...a.quizAnswered }
+  for (const [id, at] of Object.entries(b.quizAnswered ?? {})) quizAnswered[id] = Math.max(quizAnswered[id] ?? 0, at)
   return {
-    favorites, marks, days, stamps,
+    favorites, marks, days, stamps, quizAnswered,
     heard: [...new Set([...a.heard, ...b.heard])].sort(),
     recent: newer(a.recent, b.recent),
     listening: newer(a.listening, b.listening),
@@ -48,6 +50,7 @@ const normalize = (records: LearningRecords) => ({
   favorites: [...records.favorites].sort(),
   marks: Object.fromEntries(Object.entries(records.marks).sort()),
   heard: [...records.heard].sort(),
+  quizAnswered: Object.fromEntries(Object.entries(records.quizAnswered ?? {}).sort()),
   days: Object.fromEntries(Object.entries(records.days).sort()),
   stamps: Object.fromEntries(Object.entries(records.stamps).sort()),
   recent: records.recent ? { locale: records.recent.locale, module: records.recent.module, at: records.recent.at } : null,

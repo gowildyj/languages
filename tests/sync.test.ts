@@ -38,3 +38,11 @@ test('the most recent lesson wins', () => {
   const laptop = base({ recent: { locale: 'zh-CN', module: 'grammar', at: 20 } })
   assert.equal(mergeRecords(phone, laptop).recent?.locale, 'zh-CN')
 })
+
+test('quiz answer coverage syncs by the newest answer time per item', () => {
+  const a = base({ quizAnswered: { a: 100, b: 200 } })
+  const b = base({ quizAnswered: { a: 300, c: 400 } })
+  const merged = mergeRecords(a, b)
+  assert.deepEqual(merged.quizAnswered, { a: 300, b: 200, c: 400 })
+  assert.ok(sameRecords(mergeRecords(merged, a), merged))
+})

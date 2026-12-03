@@ -34,8 +34,11 @@ test('written questions have no options', () => {
   }
 })
 
-test('quiz needs enough distinct meanings and at least one mode', () => {
-  assert.deepEqual(buildQuiz(pool.slice(0, 3), ['read-meaning']), [])
+test('small pools use fewer choices; one item requires a written mode', () => {
+  assert.equal(buildQuiz(pool.slice(0, 3), ['read-meaning'], 'all').length, 3)
+  assert.equal(buildQuiz(pool.slice(0, 3), ['read-meaning'])[0].options.length, 3)
+  assert.deepEqual(buildQuiz(pool.slice(0, 1), ['read-meaning']), [])
+  assert.equal(buildQuiz(pool.slice(0, 1), ['meaning-write'], 'all').length, 1)
   assert.deepEqual(buildQuiz(pool, []), [])
 })
 
@@ -82,4 +85,30 @@ test('imported learning records are sanitised', () => {
   assert.deepEqual(records.days, { '2026-12-02': 4 })
   assert.deepEqual(records.heard, [])
   assert.equal(records.recent?.module, 'sentences')
+})
+
+test('unanswered items precede already answered ones, then oldest first; all includes every ID', () => {
+  const history = { w0: 200, w1: 100 }
+  const first = buildQuiz(pool, ['meaning-write'], 3, 4, () => 0.5, history)
+  assert.ok(first.every(q => !(q.item.id in history)))
+  const second = buildQuiz(pool, ['meaning-write'], 'all', 4, () => 0.5, history)
+  assert.equal(second.length, 6)
+  assert.deepEqual(second.slice(-2).map(q => q.item.id), ['w1', 'w0'])
+  assert.equal(new Set(second.map(q => q.item.id)).size, 6)
+  const sameMeaning = [...pool, item('w6', pool[0].translation)]
+  assert.equal(buildQuiz(sameMeaning, ['read-meaning'], 'all').length, 7)
+  const retry = buildQuiz(pool, ['read-meaning'], 'all', 4, () => 0.5, history, new Set(['w1']))
+  assert.equal(retry.length, 1)
+  assert.equal(retry[0].item.id, 'w1')
+  assert.equal(retry[0].options.length, 4)
+})
+
+test('Chinese answer mode is explicit and pinyin distinguishes u from ü', () => {
+  const green: LessonItem = { id: 'z', locale: 'zh-CN', type: 'vocabulary', text: '绿', translation: '초록색', level: 'A1', pronunciation: 'lǜ' }
+  assert.ok(isCorrectWritten(green, '绿', 'hanzi'))
+  assert.ok(!isCorrectWritten(green, 'lv', 'hanzi'))
+  assert.ok(isCorrectWritten(green, 'lv', 'either'))
+  assert.ok(isCorrectWritten(green, 'lü', 'either'))
+  assert.ok(isCorrectWritten(green, 'lv4', 'either'))
+  assert.ok(!isCorrectWritten(green, 'lu', 'either'))
 })

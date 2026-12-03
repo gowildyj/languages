@@ -1,5 +1,5 @@
 import { Check, Eye, Snail, Volume2 } from 'lucide-react'
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { Navigate, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { FocusFooter, FocusFrame } from '../../components/layout/FocusFrame.tsx'
 import { AudioButton, playTrack, useTrackState } from '../../components/learning/AudioButton.tsx'
@@ -13,7 +13,7 @@ import type { Question } from '../../core/practice/quiz.ts'
 import { loadQuizSetup } from '../../core/practice/prefs.ts'
 import { progress } from '../../core/progress/store.ts'
 import { settingsStore } from '../../core/storage/settings.ts'
-import { useView } from '../../hooks/stores.ts'
+import { useProgress, useView } from '../../hooks/stores.ts'
 import { useLanguage } from '../../hooks/useLanguage.ts'
 import { useResource } from '../../hooks/useResource.ts'
 import type { LessonItem } from '../../types/content.ts'
@@ -35,7 +35,7 @@ function AudioOption({ item, index, state, disabled, onChoose }: { item: LessonI
   </div>
 }
 
-/** Step 3: the quiz itself. Choices are graded on tap; typed answers as soon as they match. */
+/** Step 3: the quiz itself. Choices are graded on tap; Chinese written answers require explicit submission. */
 export function QuizPlayPage() {
   const { locale: param } = useParams()
   const [query] = useSearchParams()
@@ -50,15 +50,23 @@ export function QuizPlayPage() {
   const [answer, setAnswer] = useState<Answer>({ text: '', reveal: false })
   const [wrong, setWrong] = useState<string[]>([])
   const view = useView()
+  const { ready, quizAnswered } = useProgress()
+  const composing = useRef(false)
+  const graded = useRef(false)
+  const [isComposing, setIsComposing] = useState(false)
   const setupUrl = `/practice/${param}/setup?units=${ids.join(',')}`
 
-  const begin = useCallback((items: LessonItem[]) => {
-    setQuestions(buildQuiz(items, resolveModes(setup.prompt, setup.kinds), setup.count))
+  const begin = useCallback((items: LessonItem[], retry?: ReadonlySet<string>) => {
+    const count = retry ? 'all' : setup.count
+    setQuestions(buildQuiz(items, resolveModes(setup.prompt, setup.kinds), count, 4, Math.random, progress.get().quizAnswered, retry))
+    composing.current = false
+    graded.current = false
+    setIsComposing(false)
     setIndex(0)
     setWrong([])
     setAnswer({ text: '', reveal: false })
   }, [setup])
-  useEffect(() => { if (pool.value && !questions) begin(pool.value) }, [pool.value, questions, begin])
+  useEffect(() => { if (ready && pool.value && !questions) begin(pool.value) }, [ready, pool.value, questions, begin])
 
   if (invalid) return <Navigate replace to="/languages" />
   if (config.value && !paths?.length) return <Navigate replace to={`/practice/${param}`} />
@@ -72,17 +80,20 @@ export function QuizPlayPage() {
 
   if (index >= questions.length) {
     const score = questions.length - wrong.length
+    const total = pool.value?.length ?? 0
+    const answered = pool.value?.filter(item => Boolean(quizAnswered?.[item.id])).length ?? 0
     return <FocusFrame close={setupUrl}>
       <div className="flex flex-1 flex-col items-center justify-center text-center">
         <span className={cx('grid size-24 place-items-center rounded-full text-white', wrong.length ? 'bg-primary' : 'bg-success')}><Check size={52} strokeWidth={3} /></span>
         <h1 className="mt-6 text-[28px] font-extrabold">{wrong.length ? '퀴즈 완료!' : '완벽해요!'}</h1>
         <p className="mt-2 text-[17px] text-ink-2">{questions.length}문제 중 <b className="text-ink">{score}문제</b> 정답</p>
+        <p className="mt-2 text-sm text-ink-2">선택 범위 누적 응시 {answered}/{total}개</p>
         {wrong.length > 0 && <p className="mt-1 text-[15px] text-ink-3">틀린 {wrong.length}개는 ‘모르는 항목’으로 표시했어요.</p>}
       </div>
       <FocusFooter>
         <div className="grid gap-3">
-          <button type="button" onClick={() => begin(pool.value!)} className="btn btn-primary">한 번 더</button>
-          {wrong.length > 0 && <button type="button" onClick={() => begin(pool.value!.filter((item) => wrong.includes(item.id)).concat(pool.value!.filter((item) => !wrong.includes(item.id))).slice(0, Math.max(4, wrong.length)))} className="btn btn-ghost">틀린 문제 위주로 다시</button>}
+          <button type="button" onClick={() => begin(pool.value!)} className="btn btn-primary">다음 문제 풀기</button>
+          {wrong.length > 0 && <button type="button" onClick={() => begin(pool.value!, new Set(wrong))} className="btn btn-ghost">틀린 문제만 다시</button>}
           <button type="button" onClick={() => navigate(setupUrl)} className="btn btn-ghost">설정 바꾸기</button>
         </div>
       </FocusFooter>
@@ -92,9 +103,14 @@ export function QuizPlayPage() {
   const question = questions[index]
   const { item, mode } = question
   const written = isWritten(mode)
+  const chinese = item.locale.startsWith('zh')
+  const correctWritten = (text: string) => isCorrectWritten(item, text, setup.chineseAnswer)
   const checked = answer.result !== undefined
   const correct = answer.result === 'correct'
   const grade = (result: 'correct' | 'wrong', change: Partial<Answer> = {}) => {
+    if (graded.current) return
+    graded.current = true
+    progress.recordQuiz(item.id)
     if (result === 'wrong') { setWrong([...wrong, item.id]); progress.mark(item.id, 'review') }
     setAnswer({ ...answer, ...change, result, reveal: true })
     if (!promptIsAudio(mode)) playTrack(toTrack(item))
@@ -102,10 +118,16 @@ export function QuizPlayPage() {
   const choose = (optionIndex: number) => { if (!checked) grade(optionIndex === question.answer ? 'correct' : 'wrong', { choice: optionIndex }) }
   const type = (text: string) => {
     if (checked) return
-    if (isCorrectWritten(item, text)) grade('correct', { text })
+    if (!chinese && !composing.current && correctWritten(text)) grade('correct', { text })
     else setAnswer({ ...answer, text })
   }
+  const submit = () => {
+    if (!checked && !composing.current && answer.text.trim()) grade(correctWritten(answer.text) ? 'correct' : 'wrong')
+  }
   const next = () => {
+    composing.current = false
+    graded.current = false
+    setIsComposing(false)
     const following = questions[index + 1]
     setIndex(index + 1)
     setAnswer({ text: '', reveal: false })
@@ -116,7 +138,7 @@ export function QuizPlayPage() {
 
   return <FocusFrame close={setupUrl} top={<ProgressBar value={(index + (checked ? 1 : 0)) / questions.length} label="퀴즈 진행" tone="bg-success" className="flex-1" />}>
     <div className="flex-1 pt-1">
-      <p className="text-sm font-bold text-ink-3">{modeLabel(mode, language.name)}</p>
+      <p className="flex justify-between gap-2 text-sm font-bold text-ink-3"><span>{modeLabel(mode, language.name)}</span><span className="tabular-nums">{index + 1}/{questions.length}</span></p>
 
       <div className="mt-5 min-h-[96px]">
         {promptIsAudio(mode) ? <div className="flex items-center gap-4">
@@ -135,10 +157,15 @@ export function QuizPlayPage() {
 
       {written ? <div className="mt-5">
         <textarea value={answer.text} onChange={(event) => type(event.target.value)} disabled={checked}
-          lang={item.locale} rows={2} autoCapitalize="off" autoCorrect="off" spellCheck={false} placeholder={`${language.name}로 입력`}
-          onKeyDown={(event) => { if (event.key === 'Enter' && !event.shiftKey) { event.preventDefault(); if (checked) next(); else if (answer.text.trim()) grade('wrong') } }}
+          lang={item.locale} rows={2} autoCapitalize="off" autoCorrect="off" spellCheck={false} placeholder={chinese ? setup.chineseAnswer === 'hanzi' ? '한자로 입력' : '한자 또는 병음으로 입력' : `${language.name}로 입력`}
+          onCompositionStart={() => { composing.current = true; setIsComposing(true) }}
+          onCompositionEnd={(event) => { composing.current = false; setIsComposing(false); type(event.currentTarget.value) }}
+          onKeyDown={(event) => {
+            if (composing.current || event.nativeEvent.isComposing || event.keyCode === 229) return
+            if (event.key === 'Enter' && !event.shiftKey) { event.preventDefault(); submit() }
+          }}
           className="study-text w-full resize-none rounded-[20px] border-2 border-line bg-bg-2 px-4 py-3 text-[19px] font-semibold outline-none focus:border-primary focus:bg-surface disabled:opacity-80" />
-        <p className="mt-2 text-sm text-ink-3">띄어쓰기·문장부호·악센트는 채점하지 않아요.{item.locale.startsWith('zh') ? ' 한자나 병음으로 입력하세요.' : ''} 맞으면 바로 정답 처리돼요.</p>
+        <p className="mt-2 text-sm text-ink-3">{chinese ? (setup.chineseAnswer === 'hanzi' ? '한자로 입력한 뒤 확인을 누르세요.' : '한자 또는 병음으로 입력한 뒤 확인을 누르세요. 병음 성조는 생략할 수 있어요.') : '띄어쓰기·문장부호·악센트는 채점하지 않아요. 맞으면 바로 정답 처리돼요.'}</p>
       </div>
         : mode === 'meaning-audio-pick' ? <div className="mt-5 space-y-3">
           {question.options.map((option, optionIndex) => <AudioOption key={option.id} item={option} index={optionIndex} disabled={checked} onChoose={() => choose(optionIndex)}
@@ -173,8 +200,8 @@ export function QuizPlayPage() {
       </div>
       : <FocusFooter>
         {written ? <div className="grid grid-cols-2 gap-3">
-          <button type="button" onClick={() => grade('wrong')} className="btn btn-ghost">모르겠어요</button>
-          <button type="button" disabled={!answer.text.trim()} onClick={() => grade(isCorrectWritten(item, answer.text) ? 'correct' : 'wrong')} className="btn btn-success">확인</button>
+          <button type="button" disabled={isComposing} onClick={() => grade('wrong')} className="btn btn-ghost">모르겠어요</button>
+          <button type="button" disabled={isComposing || !answer.text.trim()} onClick={submit} className="btn btn-success">확인</button>
         </div>
           : <p className="py-3 text-center text-sm font-semibold text-ink-3">답을 누르면 바로 채점돼요</p>}
       </FocusFooter>}

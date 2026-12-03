@@ -5,7 +5,7 @@ import { TopBar } from '../../components/layout/TopBar.tsx'
 import { Segmented } from '../../components/ui/Segmented.tsx'
 import { LoadError, Loading } from '../../components/ui/Status.tsx'
 import { cx } from '../../components/ui/cx.ts'
-import { QUIZ_KINDS, modeLabel, resolveModes } from '../../core/practice/quiz.ts'
+import { QUIZ_KINDS, QUIZ_COUNTS, isWritten, modeLabel, resolveModes } from '../../core/practice/quiz.ts'
 import type { QuizKind } from '../../core/practice/quiz.ts'
 import { loadQuizSetup, saveQuizSetup } from '../../core/practice/prefs.ts'
 import type { QuizSetup } from '../../core/practice/prefs.ts'
@@ -29,6 +29,7 @@ export function QuizSetupPage() {
   if (!units.length) return <Navigate replace to={`/practice/${param}`} />
   const items = units.reduce((sum, unit) => sum + unit.count, 0)
   const modes = resolveModes(setup.prompt, setup.kinds)
+  const hasChineseWritten = language.locale.startsWith('zh') && modes.some(isWritten)
   const toggleKind = (kind: QuizKind) => setSetup({ ...setup, kinds: setup.kinds.includes(kind) ? setup.kinds.filter((value) => value !== kind) : [...setup.kinds, kind] })
   const start = () => {
     saveQuizSetup(setup)
@@ -67,10 +68,19 @@ export function QuizSetupPage() {
       </div>
     </section>
 
+    {hasChineseWritten && <section className="mb-7 space-y-2.5">
+      <h2 className="text-[15px] font-bold">중국어 답안 입력</h2>
+      <Segmented label="중국어 답안 입력" value={setup.chineseAnswer} onChange={(chineseAnswer) => setSetup({ ...setup, chineseAnswer })}
+        options={[{ value: 'hanzi', label: '한자만' }, { value: 'either', label: '한자·병음' }]} />
+      <p className="text-sm text-ink-2">확인 버튼 또는 Enter로 채점해요. 병음 허용 여부는 이 기기에 기억해요.</p>
+    </section>}
     <section className="mb-8 space-y-2.5">
       <h2 className="text-[15px] font-bold">문제 수</h2>
-      <Segmented label="문제 수" value={setup.count} onChange={(count) => setSetup({ ...setup, count })}
-        options={[{ value: 10, label: '10' }, { value: 20, label: '20' }, { value: 30, label: '30' }]} />
+      <div role="radiogroup" aria-label="문제 수" className="grid grid-cols-3 gap-2 rounded-2xl bg-bg-2 p-1">
+        {QUIZ_COUNTS.map(count => <button key={count} type="button" role="radio" aria-checked={setup.count === count} onClick={() => setSetup({ ...setup, count })}
+          className={cx('min-h-11 rounded-xl border-2 text-[15px] font-bold tabular-nums', setup.count === count ? 'border-line bg-surface text-primary' : 'border-transparent text-ink-2')}>{count === 'all' ? '전체' : count}</button>)}
+      </div>
+      <p className="text-sm text-ink-2">아직 풀지 않은 문제부터 출제해요. 전체는 선택한 범위의 모든 출제 가능한 항목이에요.</p>
     </section>
 
     <div className="sticky bottom-[calc(76px+env(safe-area-inset-bottom))] z-10 -mx-4 bg-bg/95 px-4 py-3 lg:bottom-0">
