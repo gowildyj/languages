@@ -50,7 +50,11 @@
           "translation": "우리 집은 가까워요.",
           "pronunciation": "moy dom ryádam"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/house.webp",
+        "alt": "현관에 가족이 서 있는 집"
+      }
     },
     {
       "id": "ru-vocabulary-daily-school",
@@ -71,7 +75,11 @@
           "translation": "아이들이 학교에 가요.",
           "pronunciation": "déti idút f shkólu"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/school.webp",
+        "alt": "교실에서 수업을 듣는 학생들"
+      }
     },
     {
       "id": "ru-vocabulary-daily-today",

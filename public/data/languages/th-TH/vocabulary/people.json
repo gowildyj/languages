@@ -20,7 +20,11 @@
           "translation": "그는 제 친구예요.",
           "pronunciation": "khǎo pen phʉ̂an khɔ̌ɔng chǎn"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/friend.webp",
+        "alt": "벤치에 앉아 이야기하는 두 친구"
+      }
     },
     {
       "id": "th-vocabulary-people-teacher",
@@ -36,7 +40,11 @@
           "translation": "선생님이 아주 친절해요.",
           "pronunciation": "khruu jai-dii mâak"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/teacher.webp",
+        "alt": "아이들에게 식물을 설명하는 선생님"
+      }
     },
     {
       "id": "th-vocabulary-people-cat",
@@ -52,7 +60,11 @@
           "translation": "이 고양이 귀여워요.",
           "pronunciation": "mɛɛw tua níi nâa-rák"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/cat.webp",
+        "alt": "쿠션에 누운 고양이"
+      }
     },
     {
       "id": "th-vocabulary-people-dog",
@@ -69,7 +81,11 @@
           "translation": "저는 개 한 마리가 있어요.",
           "pronunciation": "chǎn mii mǎa nʉ̀ng tua"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/dog.webp",
+        "alt": "목줄을 한 개"
+      }
     }
   ]
 }

@@ -25,7 +25,11 @@
           "translation": "우리 아빠는 의사예요.",
           "pronunciation": "wǒ bàba shì yīshēng"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/father.webp",
+        "alt": "아이에게 자전거 헬멧을 씌워 주는 아빠"
+      }
     },
     {
       "id": "zh-vocabulary-hsk1-people-mama",
@@ -45,7 +49,11 @@
           "translation": "엄마는 집에 계세요.",
           "pronunciation": "māma zài jiā"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/mother.webp",
+        "alt": "아이의 자전거를 잡아 주는 엄마"
+      }
     },
     {
       "id": "zh-vocabulary-hsk1-people-erzi",
@@ -65,7 +73,11 @@
           "translation": "그는 아들이 하나 있어요.",
           "pronunciation": "tā yǒu yí ge érzi"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/son.webp",
+        "alt": "부모의 손을 잡고 걷는 아들"
+      }
     },
     {
       "id": "zh-vocabulary-hsk1-people-nver",
@@ -85,7 +97,11 @@
           "translation": "그녀의 딸은 아주 예뻐요.",
           "pronunciation": "tā nǚ’ér hěn piàoliang"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/daughter.webp",
+        "alt": "부모 사이에 앉아 있는 딸"
+      }
     },
     {
       "id": "zh-vocabulary-hsk1-people-xuesheng",
@@ -105,7 +121,11 @@
           "translation": "그들은 모두 학생이에요.",
           "pronunciation": "tāmen dōu shì xuésheng"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/student.webp",
+        "alt": "수업 중 손을 든 학생"
+      }
     },
     {
       "id": "zh-vocabulary-hsk1-people-tongxue",
@@ -125,7 +145,11 @@
           "translation": "그는 제 반 친구예요.",
           "pronunciation": "tā shì wǒ de tóngxué"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/classmate.webp",
+        "alt": "같은 교실에 앉은 두 학생"
+      }
     },
     {
       "id": "zh-vocabulary-hsk1-people-yisheng",
@@ -145,7 +169,11 @@
           "translation": "의사가 괜찮다고 했어요.",
           "pronunciation": "yīshēng shuō wǒ méi shì"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/doctor.webp",
+        "alt": "청진기로 환자를 진찰하는 의사"
+      }
     },
     {
       "id": "zh-vocabulary-hsk1-people-xiansheng",

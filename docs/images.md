@@ -29,3 +29,7 @@ npm run optimize-image -- ~/Downloads/water.jpg water
 ```
 
 같은 이미지를 여러 언어의 같은 단어가 함께 씁니다(예: `water.webp`를 태국어·러시아어·프랑스어·중국어 ‘물’이 공유). `npm run validate-content`가 이미지 파일이 있는지 검사합니다.
+
+## 외부 이미지 출처
+
+공개 라이선스 이미지의 출처와 라이선스, 변경 여부는 [CREDITS.md](../public/media/images/CREDITS.md)에 기록합니다. 기존 800×800 이미지와 별도로 선명한 512×512 원본 삽화도 실제 표시 영역에서 활용할 수 있으며, 불필요한 업스케일은 하지 않습니다. 단어 뜻이 불명확한 그림은 등록하지 않습니다.

@@ -25,7 +25,11 @@
           "translation": "저는 버스를 타고 출근해요.",
           "pronunciation": "wǒ zuò gōngjiāochē qù shàngbān"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/bus.webp",
+        "alt": "승객이 타고 있는 시내버스"
+      }
     },
     {
       "id": "zh-vocabulary-transport-subway",
@@ -45,7 +49,11 @@
           "translation": "우리 지하철 타요.",
           "pronunciation": "wǒmen zuò dìtiě ba"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/subway.webp",
+        "alt": "지하철 열차에 탑승하는 승객"
+      }
     },
     {
       "id": "zh-vocabulary-transport-taxi",
@@ -67,7 +75,11 @@
           "pronunciation": "wǒ zuò chūzūchē qù jiǔdiàn"
         }
       ],
-      "note": "打车는 택시를 잡거나 호출해서 탄다는 뜻으로 일상에서 자주 써요."
+      "note": "打车는 택시를 잡거나 호출해서 탄다는 뜻으로 일상에서 자주 써요.",
+      "image": {
+        "path": "media/images/taxi.webp",
+        "alt": "승객이 자동차에 타도록 문을 열어 주는 택시 기사"
+      }
     },
     {
       "id": "zh-vocabulary-transport-airport",
@@ -88,7 +100,11 @@
           "translation": "저는 지금 공항에 가요.",
           "pronunciation": "wǒ xiànzài qù jīchǎng"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/airport.webp",
+        "alt": "비행기가 보이는 공항 터미널"
+      }
     },
     {
       "id": "zh-vocabulary-transport-station",
@@ -109,7 +125,11 @@
           "translation": "기차역은 여기서 아주 가까워요.",
           "pronunciation": "huǒchēzhàn lí zhèr hěn jìn"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/station.webp",
+        "alt": "열차가 도착하는 기차역"
+      }
     },
     {
       "id": "zh-vocabulary-transport-ticket",
@@ -130,7 +150,11 @@
           "translation": "승차권 두 장을 샀어요.",
           "pronunciation": "wǒ mǎi le liǎng zhāng chēpiào"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/ticket.webp",
+        "alt": "승무원에게 승차권을 건네는 승객"
+      }
     },
     {
       "id": "zh-vocabulary-transport-platform",
@@ -151,7 +175,11 @@
           "translation": "우리는 승강장에서 차를 기다려요.",
           "pronunciation": "wǒmen zài zhàntái děng chē"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/platform.webp",
+        "alt": "열차 옆 승강장에서 기다리는 승객"
+      }
     },
     {
       "id": "zh-vocabulary-transport-exit",
@@ -172,7 +200,11 @@
           "translation": "출구는 오른쪽에 있어요.",
           "pronunciation": "chūkǒu zài yòubiān"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/exit.webp",
+        "alt": "사람들이 밖으로 나가는 열린 출구"
+      }
     }
   ]
 }

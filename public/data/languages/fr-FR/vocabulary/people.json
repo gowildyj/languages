@@ -26,7 +26,11 @@
           "translation": "제 친구 폴이에요.",
           "pronunciation": "/sɛ mɔ̃.n‿a.mi pɔl/"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/friend.webp",
+        "alt": "벤치에 앉아 이야기하는 두 친구"
+      }
     },
     {
       "id": "fr-vocabulary-people-teacher",
@@ -48,7 +52,11 @@
           "translation": "선생님이 친절해요.",
           "pronunciation": "/lə pʁɔ.fɛ.sœʁ ɛ sɛ̃.pa/"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/teacher.webp",
+        "alt": "아이들에게 식물을 설명하는 선생님"
+      }
     },
     {
       "id": "fr-vocabulary-people-cat",
@@ -69,7 +77,11 @@
           "translation": "고양이가 자요.",
           "pronunciation": "/lə ʃa dɔʁ/"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/cat.webp",
+        "alt": "쿠션에 누운 고양이"
+      }
     },
     {
       "id": "fr-vocabulary-people-dog",
@@ -90,7 +102,11 @@
           "translation": "저는 개가 한 마리 있어요.",
           "pronunciation": "/ʒe œ̃ ʃjɛ̃/"
         }
-      ]
+      ],
+      "image": {
+        "path": "media/images/dog.webp",
+        "alt": "목줄을 한 개"
+      }
     }
   ]
 }
