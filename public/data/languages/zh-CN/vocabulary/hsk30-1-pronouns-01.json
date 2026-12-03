@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-1-pronouns-01",
+  "title": "대명사·의문사 01",
+  "level": "A1",
+  "group": "HSK 3.0 · 1급",
+  "topic": "대명사·의문사",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 1급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0026",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "大家",
+      "translation": "여러분, 모두",
+      "pronunciation": "dàjiā",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàjiā"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0047",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "多少",
+      "translation": "얼마, 얼마나 많이",
+      "pronunciation": "duōshao",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duōshao"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0085",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "几",
+      "translation": "몇",
+      "pronunciation": "jǐ",
+      "note": "품사: 대명사 · 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0131",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "哪",
+      "translation": "어느, 어떤",
+      "pronunciation": "nǎ",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǎ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0132",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "哪个",
+      "translation": "어느 것",
+      "pronunciation": "nǎge",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǎge"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0133",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "哪里",
+      "translation": "어디",
+      "pronunciation": "nǎlǐ",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǎlǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0134",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "哪儿",
+      "translation": "어디",
+      "pronunciation": "nǎr",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǎr"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0135",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "哪些",
+      "translation": "어떤 것들",
+      "pronunciation": "nǎxiē",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǎxiē"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0136",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "那",
+      "translation": "그, 저",
+      "pronunciation": "nà",
+      "note": "품사: 대명사 · 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0137",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "那边",
+      "translation": "그쪽, 저쪽",
+      "pronunciation": "nàbiān",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nàbiān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0138",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "那个",
+      "translation": "그것, 저것",
+      "pronunciation": "nàge",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nàge"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0139",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "那里",
+      "translation": "거기, 저기",
+      "pronunciation": "nàlǐ",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nàlǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0140",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "那儿",
+      "translation": "거기, 저기",
+      "pronunciation": "nàr",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nàr"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0141",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "那些",
+      "translation": "그것들, 저것들",
+      "pronunciation": "nàxiē",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nàxiē"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0146",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "你",
+      "translation": "너, 당신",
+      "pronunciation": "nǐ",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0148",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "你们",
+      "translation": "너희, 여러분",
+      "pronunciation": "nǐmen",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐmen"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0150",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "您",
+      "translation": "당신(존칭)",
+      "pronunciation": "nín",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0181",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "谁",
+      "translation": "누구",
+      "pronunciation": "shéi/shuí",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shéi/shuí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0182",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "什么",
+      "translation": "무엇, 무슨",
+      "pronunciation": "shénme",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shénme"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0200",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "他",
+      "translation": "그(남성)",
+      "pronunciation": "tā",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tā"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0201",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "它",
+      "translation": "그것(동물·사물)",
+      "pronunciation": "tā",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tā"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0202",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "她",
+      "translation": "그녀",
+      "pronunciation": "tā",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tā"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0203",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "他们",
+      "translation": "그들(남성 또는 혼성)",
+      "pronunciation": "tāmen",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tāmen"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0204",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "它们",
+      "translation": "그것들",
+      "pronunciation": "tāmen",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tāmen"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0205",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "她们",
+      "translation": "그녀들",
+      "pronunciation": "tāmen",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tāmen"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0221",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "我",
+      "translation": "나, 저",
+      "pronunciation": "wǒ",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0222",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "我们",
+      "translation": "우리",
+      "pronunciation": "wǒmen",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒmen"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0264",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "有的",
+      "translation": "어떤 것, 일부",
+      "pronunciation": "yǒude",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒude"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0266",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "有些",
+      "translation": "일부, 조금",
+      "pronunciation": "yǒuxiē",
+      "note": "품사: 대명사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒuxiē"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-pronouns-01-0276",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "怎么",
+      "translation": "어떻게, 왜",
+      "pronunciation": "zěnme",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zěnme"
+      }
+    }
+  ]
+}

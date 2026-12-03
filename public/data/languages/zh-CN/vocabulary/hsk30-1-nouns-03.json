@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-1-nouns-03",
+  "title": "명사 03",
+  "level": "A1",
+  "group": "HSK 3.0 · 1급",
+  "topic": "명사",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 1급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0153",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "女儿",
+      "translation": "딸",
+      "pronunciation": "nǚ’ér",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǚ’ér"
+      },
+      "examples": [
+        {
+          "text": "她女儿很漂亮。",
+          "translation": "그녀의 딸은 아주 예뻐요.",
+          "pronunciation": "tā nǚ’ér hěn piàoliang"
+        }
+      ],
+      "image": {
+        "path": "media/images/daughter.webp",
+        "alt": "부모 사이에 앉아 있는 딸"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0154",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "女朋友",
+      "translation": "여자 친구(연인)",
+      "pronunciation": "nǚpéngyou",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǚpéngyou"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0155",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "女士",
+      "translation": "여성, 여사",
+      "pronunciation": "nǚshì",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǚshì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0156",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "朋友",
+      "translation": "친구",
+      "pronunciation": "péngyou",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "péngyou",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "他是我的好朋友。",
+          "translation": "그는 제 좋은 친구예요.",
+          "pronunciation": "tā shì wǒ de hǎo péngyou"
+        }
+      ],
+      "image": {
+        "path": "media/images/friend.webp",
+        "alt": "벤치에 앉아 이야기하는 두 친구"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0159",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "苹果",
+      "translation": "사과",
+      "pronunciation": "píngguǒ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "píngguǒ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0163",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "前",
+      "translation": "앞, 이전",
+      "pronunciation": "qián",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qián"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0164",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "钱",
+      "translation": "돈",
+      "pronunciation": "qián",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qián"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0168",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "去年",
+      "translation": "작년",
+      "pronunciation": "qùnián",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qùnián"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0170",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "人",
+      "translation": "사람",
+      "pronunciation": "rén",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rén"
+      },
+      "examples": [
+        {
+          "text": "这里人很多。",
+          "translation": "여기는 사람이 많아요.",
+          "pronunciation": "zhèlǐ rén hěn duō"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0174",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "商店",
+      "translation": "상점",
+      "pronunciation": "shāngdiàn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shāngdiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0175",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "上",
+      "translation": "위, 오르다, 다니다",
+      "pronunciation": "shàng",
+      "note": "품사: 명사 · 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0178",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "上午",
+      "translation": "오전",
+      "pronunciation": "shàngwǔ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shàngwǔ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0185",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "时候",
+      "translation": "때, 시기",
+      "pronunciation": "shíhou",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shíhou"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0186",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "时间",
+      "translation": "시간",
+      "pronunciation": "shíjiān",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shíjiān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0187",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "事",
+      "translation": "일, 사건",
+      "pronunciation": "shì",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0189",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "手机",
+      "translation": "휴대전화",
+      "pronunciation": "shǒujī",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shǒujī"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0190",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "书",
+      "translation": "책",
+      "pronunciation": "shū",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shū",
+        "measureWord": "本"
+      },
+      "examples": [
+        {
+          "text": "这本书很有意思。",
+          "translation": "이 책은 아주 재미있어요.",
+          "pronunciation": "zhè běn shū hěn yǒuyìsi"
+        }
+      ],
+      "image": {
+        "path": "media/images/book.webp",
+        "alt": "펼친 책"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0191",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "书店",
+      "translation": "서점",
+      "pronunciation": "shūdiàn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shūdiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0192",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "水",
+      "translation": "물",
+      "pronunciation": "shuǐ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shuǐ",
+        "measureWord": "杯"
+      },
+      "examples": [
+        {
+          "text": "我想喝水。",
+          "translation": "물 마시고 싶어요.",
+          "pronunciation": "wǒ xiǎng hē shuǐ"
+        }
+      ],
+      "image": {
+        "path": "media/images/water.webp",
+        "alt": "유리잔에 담긴 물"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0193",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "水果",
+      "translation": "과일",
+      "pronunciation": "shuǐguǒ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shuǐguǒ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0207",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "天",
+      "translation": "하늘, 날, 일",
+      "pronunciation": "tiān",
+      "note": "품사: 명사 · 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tiān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0208",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "天气",
+      "translation": "날씨",
+      "pronunciation": "tiānqì",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tiānqì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0211",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "同学",
+      "translation": "학교 친구, 동급생",
+      "pronunciation": "tóngxué",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tóngxué"
+      },
+      "examples": [
+        {
+          "text": "他是我的同学。",
+          "translation": "그는 제 반 친구예요.",
+          "pronunciation": "tā shì wǒ de tóngxué"
+        }
+      ],
+      "image": {
+        "path": "media/images/classmate.webp",
+        "alt": "같은 교실에 앉은 두 학생"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0212",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "外",
+      "translation": "밖, 외부",
+      "pronunciation": "wài",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wài"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0213",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "外边",
+      "translation": "바깥",
+      "pronunciation": "wàibian",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wàibian"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0216",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "晚饭",
+      "translation": "저녁 식사",
+      "pronunciation": "wǎnfàn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǎnfàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0217",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "晚上",
+      "translation": "저녁, 밤",
+      "pronunciation": "wǎnshang",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǎnshang"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0220",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "问题",
+      "translation": "질문, 문제",
+      "pronunciation": "wèntí",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wèntí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0224",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "午饭",
+      "translation": "점심 식사",
+      "pronunciation": "wǔfàn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǔfàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-nouns-03-0226",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "下",
+      "translation": "아래, 내려가다, 횟수 양사",
+      "pronunciation": "xià",
+      "note": "품사: 명사 · 동사 · 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xià"
+      }
+    }
+  ]
+}

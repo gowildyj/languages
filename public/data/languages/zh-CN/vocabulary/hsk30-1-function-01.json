@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-1-function-01",
+  "title": "부사·기능어",
+  "level": "A1",
+  "group": "HSK 3.0 · 1급",
+  "topic": "부사·기능어",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 1급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0004",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "吧",
+      "translation": "~하자, ~겠지(조사)",
+      "pronunciation": "ba",
+      "note": "품사: 조사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ba"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0013",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "不",
+      "translation": "~하지 않다",
+      "pronunciation": "bù",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0015",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "不要",
+      "translation": "~하지 마세요",
+      "pronunciation": "búyào",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "búyào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0030",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "的",
+      "translation": "~의, 관형어를 잇는 조사",
+      "pronunciation": "de",
+      "note": "품사: 조사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "de"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0031",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "第",
+      "translation": "제~(서수 접두사)",
+      "pronunciation": "dì",
+      "note": "품사: 접두사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0041",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "都",
+      "translation": "모두, 다",
+      "pronunciation": "dōu",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dōu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0053",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "非常",
+      "translation": "매우",
+      "pronunciation": "fēicháng",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fēicháng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0067",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "还",
+      "translation": "아직, 또한",
+      "pronunciation": "hái",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hái"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0078",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "和",
+      "translation": "~와, 그리고",
+      "pronunciation": "hé",
+      "note": "품사: 개사 · 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hé"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0079",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "很",
+      "translation": "매우, 아주",
+      "pronunciation": "hěn",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hěn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0108",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "了",
+      "translation": "완료·변화를 나타내는 조사",
+      "pronunciation": "le",
+      "note": "품사: 조사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "le"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0115",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "吗",
+      "translation": "~인가요?(의문 조사)",
+      "pronunciation": "ma",
+      "note": "품사: 조사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ma"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0124",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "们",
+      "translation": "복수 접미사",
+      "pronunciation": "men",
+      "note": "품사: 접미사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "men"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0144",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "呢",
+      "translation": "~은요?, ~하는 중이야",
+      "pronunciation": "ne",
+      "note": "품사: 조사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ne"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0206",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "太",
+      "translation": "너무, 아주",
+      "pronunciation": "tài",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tài"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0253",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "也",
+      "translation": "~도, 또한",
+      "pronunciation": "yě",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yě"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0265",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "有点儿",
+      "translation": "조금 ~하다",
+      "pronunciation": "yǒudiǎnr",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒudiǎnr"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0270",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "再",
+      "translation": "다시, 그다음에",
+      "pronunciation": "zài",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zài"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0285",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "真",
+      "translation": "정말, 진짜",
+      "pronunciation": "zhēn",
+      "note": "품사: 부사 · 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhēn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-function-01-0286",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "正在",
+      "translation": "한창 ~하는 중이다",
+      "pronunciation": "zhèngzài",
+      "note": "품사: 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhèngzài"
+      }
+    }
+  ]
+}

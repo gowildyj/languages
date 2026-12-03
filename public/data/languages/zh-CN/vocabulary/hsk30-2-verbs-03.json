@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-2-verbs-03",
+  "title": "동사 03",
+  "level": "A2",
+  "group": "HSK 3.0 · 2급",
+  "topic": "동사",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 2급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-2-verbs-03-0485",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "运动",
+      "translation": "운동하다, 운동",
+      "pronunciation": "yùndòng",
+      "note": "품사: 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yùndòng"
+      },
+      "examples": [
+        {
+          "text": "你每天运动吗？",
+          "translation": "매일 운동해요?",
+          "pronunciation": "nǐ měitiān yùndòng ma"
+        }
+      ],
+      "image": {
+        "path": "media/images/exercise.webp",
+        "alt": "공원에서 운동하는 사람들"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-verbs-03-0493",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "准备",
+      "translation": "준비하다",
+      "pronunciation": "zhǔnbèi",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhǔnbèi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-verbs-03-0495",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "走",
+      "translation": "걷다, 떠나다",
+      "pronunciation": "zǒu",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zǒu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-verbs-03-0496",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "走路",
+      "translation": "걸어서 가다",
+      "pronunciation": "zǒulù",
+      "note": "품사: 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zǒulù"
+      }
+    }
+  ]
+}
