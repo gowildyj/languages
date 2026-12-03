@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-2-pronouns-01",
+  "title": "대명사·의문사",
+  "level": "A2",
+  "group": "HSK 3.0 · 2급",
+  "topic": "대명사·의문사",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 2급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-2-pronouns-01-0399",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "每",
+      "translation": "매~, ~마다",
+      "pronunciation": "měi",
+      "note": "품사: 대명사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "měi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-pronouns-01-0406",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "那么",
+      "translation": "그렇게, 그러면",
+      "pronunciation": "nàme",
+      "note": "품사: 대명사 · 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nàme"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-pronouns-01-0407",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "那样",
+      "translation": "그런, 그렇게",
+      "pronunciation": "nàyàng",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nàyàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-pronouns-01-0488",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "这么",
+      "translation": "이렇게, 이렇게나",
+      "pronunciation": "zhème",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhème"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-pronouns-01-0489",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "这样",
+      "translation": "이런, 이렇게",
+      "pronunciation": "zhèyàng",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhèyàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-pronouns-01-0494",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "自己",
+      "translation": "자기 자신",
+      "pronunciation": "zìjǐ",
+      "note": "품사: 대명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zìjǐ"
+      }
+    }
+  ]
+}

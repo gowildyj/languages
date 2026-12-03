@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-1-adjectives-01",
+  "title": "형용사",
+  "level": "A1",
+  "group": "HSK 3.0 · 1급",
+  "topic": "형용사",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 1급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0025",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "大",
+      "translation": "크다",
+      "pronunciation": "dà",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dà"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0044",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "对",
+      "translation": "맞다, ~에 대해",
+      "pronunciation": "duì",
+      "note": "품사: 형용사 · 개사 · 동사 · 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0046",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "多",
+      "translation": "많다",
+      "pronunciation": "duō",
+      "note": "품사: 형용사 · 동사 · 대명사 · 수사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duō"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0057",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "高兴",
+      "translation": "기쁘다",
+      "pronunciation": "gāoxìng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gāoxìng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0065",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "贵",
+      "translation": "비싸다",
+      "pronunciation": "guì",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "guì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0071",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "好",
+      "translation": "좋다",
+      "pronunciation": "hǎo",
+      "note": "품사: 형용사 · 부사 · 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0072",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "好吃",
+      "translation": "맛있다",
+      "pronunciation": "hǎochī",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎochī"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0073",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "好看",
+      "translation": "보기 좋다, 예쁘다",
+      "pronunciation": "hǎokàn",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎokàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0074",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "好听",
+      "translation": "듣기 좋다",
+      "pronunciation": "hǎotīng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎotīng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0075",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "好玩儿",
+      "translation": "재미있다",
+      "pronunciation": "hǎowánr",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎowánr"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0109",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "冷",
+      "translation": "춥다, 차갑다",
+      "pronunciation": "lěng",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lěng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0118",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "忙",
+      "translation": "바쁘다",
+      "pronunciation": "máng",
+      "note": "품사: 형용사 · 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "máng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0142",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "男",
+      "translation": "남성의",
+      "pronunciation": "nán",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nán"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0152",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "女",
+      "translation": "여성의",
+      "pronunciation": "nǚ",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǚ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0157",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "便宜",
+      "translation": "싸다, 저렴하다",
+      "pronunciation": "piányi",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "piányi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0158",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "漂亮",
+      "translation": "예쁘다",
+      "pronunciation": "piàoliang",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "piàoliang"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0169",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "热",
+      "translation": "덥다, 뜨겁다",
+      "pronunciation": "rè",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0180",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "少",
+      "translation": "적다",
+      "pronunciation": "shǎo",
+      "note": "품사: 형용사 · 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0215",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "晚",
+      "translation": "늦다",
+      "pronunciation": "wǎn",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǎn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0234",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "小",
+      "translation": "작다, 어리다",
+      "pronunciation": "xiǎo",
+      "note": "품사: 형용사 · 접두사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0242",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "新",
+      "translation": "새롭다",
+      "pronunciation": "xīn",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xīn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-adjectives-01-0273",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "早",
+      "translation": "이르다",
+      "pronunciation": "zǎo",
+      "note": "품사: 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zǎo"
+      }
+    }
+  ]
+}

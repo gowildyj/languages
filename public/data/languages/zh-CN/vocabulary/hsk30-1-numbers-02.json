@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-1-numbers-02",
+  "title": "숫자·수량 02",
+  "level": "A1",
+  "group": "HSK 3.0 · 1급",
+  "topic": "숫자·수량",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 1급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-02-0287",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "只",
+      "translation": "마리, 짝(양사)",
+      "pronunciation": "zhī",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhī"
+      }
+    }
+  ]
+}

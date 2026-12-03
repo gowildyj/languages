@@ -1,0 +1,541 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-1-numbers-01",
+  "title": "숫자·수량 01",
+  "level": "A1",
+  "group": "HSK 3.0 · 1급",
+  "topic": "숫자·수량",
+  "description": "2025년 11월 발표 HSK 3.0 시험 대강 1급 어휘. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0002",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "八",
+      "translation": "여덟",
+      "pronunciation": "bā",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bā"
+      },
+      "examples": [
+        {
+          "text": "他八岁了。",
+          "translation": "그는 여덟 살이에요.",
+          "pronunciation": "tā bā suì le"
+        }
+      ],
+      "image": {
+        "path": "media/images/number-8.svg",
+        "alt": "초록색 원 여덟 개"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0006",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "百",
+      "translation": "백",
+      "pronunciation": "bǎi",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bǎi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0007",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "半",
+      "translation": "반, 절반",
+      "pronunciation": "bàn",
+      "note": "품사: 수사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0010",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "本",
+      "translation": "책을 세는 양사",
+      "pronunciation": "běn",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "běn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0033",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "点",
+      "translation": "시(시각), 점",
+      "pronunciation": "diǎn",
+      "note": "품사: 양사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "diǎn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0049",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "二",
+      "translation": "둘",
+      "pronunciation": "èr",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "èr"
+      },
+      "examples": [
+        {
+          "text": "今天是二月二号。",
+          "translation": "오늘은 2월 2일이에요.",
+          "pronunciation": "jīntiān shì èr yuè èr hào"
+        }
+      ],
+      "image": {
+        "path": "media/images/number-2.svg",
+        "alt": "초록색 원 두 개"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0055",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "分",
+      "translation": "분, 점수, 나누다",
+      "pronunciation": "fēn",
+      "note": "품사: 양사 · 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fēn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0056",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "分钟",
+      "translation": "분(시간 단위)",
+      "pronunciation": "fēnzhōng",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fēnzhōng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0060",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "个",
+      "translation": "개(일반 양사)",
+      "pronunciation": "gè",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0089",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "件",
+      "translation": "건(일·옷을 세는 양사)",
+      "pronunciation": "jiàn",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0095",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "九",
+      "translation": "아홉",
+      "pronunciation": "jiǔ",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiǔ"
+      },
+      "examples": [
+        {
+          "text": "我九点上课。",
+          "translation": "저는 9시에 수업이 있어요.",
+          "pronunciation": "wǒ jiǔ diǎn shàngkè"
+        }
+      ],
+      "image": {
+        "path": "media/images/number-9.svg",
+        "alt": "초록색 원 아홉 개"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0105",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "块",
+      "translation": "덩어리를 세는 양사, 위안(구어)",
+      "pronunciation": "kuài",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kuài"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0111",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "两",
+      "translation": "둘(수량 앞)",
+      "pronunciation": "liǎng",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "liǎng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0112",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "零",
+      "translation": "영, 0",
+      "pronunciation": "líng",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "líng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0113",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "六",
+      "translation": "여섯",
+      "pronunciation": "liù",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "liù"
+      },
+      "examples": [
+        {
+          "text": "我六点起床。",
+          "translation": "저는 6시에 일어나요.",
+          "pronunciation": "wǒ liù diǎn qǐchuáng"
+        }
+      ],
+      "image": {
+        "path": "media/images/number-6.svg",
+        "alt": "초록색 원 여섯 개"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0160",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "七",
+      "translation": "일곱",
+      "pronunciation": "qī",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qī"
+      },
+      "examples": [
+        {
+          "text": "一个星期有七天。",
+          "translation": "일주일은 7일이에요.",
+          "pronunciation": "yí ge xīngqī yǒu qī tiān"
+        }
+      ],
+      "image": {
+        "path": "media/images/number-7.svg",
+        "alt": "초록색 원 일곱 개"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0162",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "千",
+      "translation": "천",
+      "pronunciation": "qiān",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qiān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0172",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "日",
+      "translation": "일(날짜), 날",
+      "pronunciation": "rì",
+      "note": "품사: 양사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0173",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "三",
+      "translation": "셋",
+      "pronunciation": "sān",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "sān"
+      },
+      "examples": [
+        {
+          "text": "我家有三口人。",
+          "translation": "우리 가족은 세 명이에요.",
+          "pronunciation": "wǒ jiā yǒu sān kǒu rén"
+        }
+      ],
+      "image": {
+        "path": "media/images/number-3.svg",
+        "alt": "초록색 원 세 개"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0184",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "十",
+      "translation": "열",
+      "pronunciation": "shí",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shí"
+      },
+      "examples": [
+        {
+          "text": "我们一共十个人。",
+          "translation": "우리는 모두 열 명이에요.",
+          "pronunciation": "wǒmen yígòng shí ge rén"
+        }
+      ],
+      "image": {
+        "path": "media/images/number-10.svg",
+        "alt": "초록색 원 열 개"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0198",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "四",
+      "translation": "넷",
+      "pronunciation": "sì",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "sì"
+      },
+      "examples": [
+        {
+          "text": "现在四点。",
+          "translation": "지금 4시예요.",
+          "pronunciation": "xiànzài sì diǎn"
+        }
+      ],
+      "image": {
+        "path": "media/images/number-4.svg",
+        "alt": "초록색 원 네 개"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0199",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "岁",
+      "translation": "세(나이 단위)",
+      "pronunciation": "suì",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "suì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0223",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "五",
+      "translation": "다섯",
+      "pronunciation": "wǔ",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǔ"
+      },
+      "examples": [
+        {
+          "text": "这个五块钱。",
+          "translation": "이건 5위안이에요.",
+          "pronunciation": "zhège wǔ kuài qián"
+        }
+      ],
+      "image": {
+        "path": "media/images/number-5.svg",
+        "alt": "초록색 원 다섯 개"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0239",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "些",
+      "translation": "몇몇, 약간(수량)",
+      "pronunciation": "xiē",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiē"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0254",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "一",
+      "translation": "하나",
+      "pronunciation": "yī",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yī"
+      },
+      "examples": [
+        {
+          "text": "我要一杯咖啡。",
+          "translation": "커피 한 잔 주세요.",
+          "pronunciation": "wǒ yào yì bēi kāfēi"
+        }
+      ],
+      "image": {
+        "path": "media/images/number-1.svg",
+        "alt": "초록색 원 한 개"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0258",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "一半",
+      "translation": "절반",
+      "pronunciation": "yíbàn",
+      "note": "품사: 수사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yíbàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0259",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "一下",
+      "translation": "잠깐, 한 번",
+      "pronunciation": "yíxià",
+      "note": "품사: 수량 표현 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yíxià"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0261",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "一点儿",
+      "translation": "조금, 약간",
+      "pronunciation": "yìdiǎnr",
+      "note": "품사: 수량 표현",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yìdiǎnr"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0262",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "一些",
+      "translation": "몇몇, 약간",
+      "pronunciation": "yìxiē",
+      "note": "품사: 수량 표현",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yìxiē"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-numbers-01-0268",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "元",
+      "translation": "위안(화폐 단위)",
+      "pronunciation": "yuán",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yuán"
+      }
+    }
+  ]
+}
