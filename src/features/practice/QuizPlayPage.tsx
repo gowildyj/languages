@@ -8,7 +8,7 @@ import { cx } from '../../components/ui/cx.ts'
 import { audio } from '../../core/audio/browser.ts'
 import { loadUnits } from '../../core/content/load.ts'
 import { toTrack } from '../../core/content/tracks.ts'
-import { buildQuiz, choosesOriginal, isCorrectWritten, isWritten, modeLabel, promptIsAudio, resolveModes } from '../../core/practice/quiz.ts'
+import { buildQuiz, choosesOriginal, isCorrectWritten, isWritten, modeLabel, promptIsAudio, resolveModes, shouldAutoGradeWritten } from '../../core/practice/quiz.ts'
 import type { Question } from '../../core/practice/quiz.ts'
 import { loadQuizSetup } from '../../core/practice/prefs.ts'
 import { progress } from '../../core/progress/store.ts'
@@ -35,7 +35,7 @@ function AudioOption({ item, index, state, disabled, onChoose }: { item: LessonI
   </div>
 }
 
-/** Step 3: the quiz itself. Choices are graded on tap; Chinese written answers require explicit submission. */
+/** Step 3: the quiz itself. Choices are graded on tap; matching written answers are graded after IME composition. */
 export function QuizPlayPage() {
   const { locale: param } = useParams()
   const [query] = useSearchParams()
@@ -116,9 +116,9 @@ export function QuizPlayPage() {
     if (!promptIsAudio(mode)) playTrack(toTrack(item))
   }
   const choose = (optionIndex: number) => { if (!checked) grade(optionIndex === question.answer ? 'correct' : 'wrong', { choice: optionIndex }) }
-  const type = (text: string) => {
-    if (checked) return
-    if (!chinese && !composing.current && correctWritten(text)) grade('correct', { text })
+  const type = (text: string, nativeComposing = false) => {
+    if (checked || graded.current) return
+    if (shouldAutoGradeWritten(item, text, setup.chineseAnswer, composing.current || nativeComposing)) grade('correct', { text })
     else setAnswer({ ...answer, text })
   }
   const submit = () => {
@@ -156,7 +156,7 @@ export function QuizPlayPage() {
       </div>
 
       {written ? <div className="mt-5">
-        <textarea value={answer.text} onChange={(event) => type(event.target.value)} disabled={checked}
+        <textarea value={answer.text} onChange={(event) => type(event.target.value, (event.nativeEvent as InputEvent).isComposing === true)} disabled={checked}
           lang={item.locale} rows={2} autoCapitalize="off" autoCorrect="off" spellCheck={false} placeholder={chinese ? setup.chineseAnswer === 'hanzi' ? '한자로 입력' : '한자 또는 병음으로 입력' : `${language.name}로 입력`}
           onCompositionStart={() => { composing.current = true; setIsComposing(true) }}
           onCompositionEnd={(event) => { composing.current = false; setIsComposing(false); type(event.currentTarget.value) }}
@@ -165,7 +165,7 @@ export function QuizPlayPage() {
             if (event.key === 'Enter' && !event.shiftKey) { event.preventDefault(); submit() }
           }}
           className="study-text w-full resize-none rounded-[20px] border-2 border-line bg-bg-2 px-4 py-3 text-[19px] font-semibold outline-none focus:border-primary focus:bg-surface disabled:opacity-80" />
-        <p className="mt-2 text-sm text-ink-3">{chinese ? (setup.chineseAnswer === 'hanzi' ? '한자로 입력한 뒤 확인을 누르세요.' : '한자 또는 병음으로 입력한 뒤 확인을 누르세요. 병음 성조는 생략할 수 있어요.') : '띄어쓰기·문장부호·악센트는 채점하지 않아요. 맞으면 바로 정답 처리돼요.'}</p>
+        <p className="mt-2 text-sm text-ink-3">{chinese ? (setup.chineseAnswer === 'hanzi' ? '한자가 맞으면 바로 정답 처리돼요.' : '한자나 병음이 맞으면 바로 정답 처리돼요. 병음 성조는 생략할 수 있어요.') : '띄어쓰기·문장부호·악센트는 채점하지 않아요. 맞으면 바로 정답 처리돼요.'}</p>
       </div>
         : mode === 'meaning-audio-pick' ? <div className="mt-5 space-y-3">
           {question.options.map((option, optionIndex) => <AudioOption key={option.id} item={option} index={optionIndex} disabled={checked} onChoose={() => choose(optionIndex)}

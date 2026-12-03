@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { buildQuiz, isCorrectWritten, resolveModes } from '../src/core/practice/quiz.ts'
+import { buildQuiz, isCorrectWritten, resolveModes, shouldAutoGradeWritten } from '../src/core/practice/quiz.ts'
 import { sanitize, streak } from '../src/core/progress/store.ts'
 import type { LessonItem } from '../src/types/content.ts'
 
@@ -111,4 +111,18 @@ test('Chinese answer mode is explicit and pinyin distinguishes u from ü', () =>
   assert.ok(isCorrectWritten(green, 'lü', 'either'))
   assert.ok(isCorrectWritten(green, 'lv4', 'either'))
   assert.ok(!isCorrectWritten(green, 'lu', 'either'))
+})
+
+test('Chinese auto grading respects answer mode and waits for IME composition to finish', () => {
+  const hello: LessonItem = { id: 'z', locale: 'zh-CN', type: 'vocabulary', text: '你好', translation: '안녕하세요', level: 'A1', pronunciation: 'nǐ hǎo' }
+  assert.ok(!shouldAutoGradeWritten(hello, 'nihao', 'hanzi', false))
+  assert.ok(shouldAutoGradeWritten(hello, '你好', 'hanzi', false))
+  assert.ok(shouldAutoGradeWritten(hello, 'nihao', 'either', false))
+  assert.ok(shouldAutoGradeWritten(hello, '你好', 'either', false))
+  for (const mode of ['hanzi', 'either'] as const) {
+    assert.ok(!shouldAutoGradeWritten(hello, 'nihao', mode, true))
+    assert.ok(!shouldAutoGradeWritten(hello, '你好', mode, true))
+    assert.ok(!shouldAutoGradeWritten(hello, 'ni', mode, false))
+  }
+  assert.ok(shouldAutoGradeWritten(item('g', '소년', 'vocabulary', 'garçon'), 'garcon', 'hanzi', false))
 })

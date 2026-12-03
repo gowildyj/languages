@@ -72,7 +72,7 @@ export function QuizSetupPage() {
       <h2 className="text-[15px] font-bold">중국어 답안 입력</h2>
       <Segmented label="중국어 답안 입력" value={setup.chineseAnswer} onChange={(chineseAnswer) => setSetup({ ...setup, chineseAnswer })}
         options={[{ value: 'hanzi', label: '한자만' }, { value: 'either', label: '한자·병음' }]} />
-      <p className="text-sm text-ink-2">확인 버튼 또는 Enter로 채점해요. 병음 허용 여부는 이 기기에 기억해요.</p>
+      <p className="text-sm text-ink-2">정답을 입력하면 자동 채점해요. 한자 선택 중에는 채점하지 않아요. 설정은 이 기기에 기억해요.</p>
     </section>}
     <section className="mb-8 space-y-2.5">
       <h2 className="text-[15px] font-bold">문제 수</h2>

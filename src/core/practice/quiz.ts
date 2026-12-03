@@ -136,3 +136,8 @@ export function isCorrectWritten(item: LessonItem, input: string, chineseAnswer:
   const roman = normalizePinyin(input)
   return Boolean(pinyin && /^[a-z]+$/.test(roman) && pinyin.split('/').some(value => normalizePinyin(value) === roman))
 }
+
+/** Never grade an unfinished IME composition, even when its temporary text matches. */
+export function shouldAutoGradeWritten(item: LessonItem, input: string, chineseAnswer: ChineseAnswer, composing: boolean) {
+  return !composing && isCorrectWritten(item, input, chineseAnswer)
+}
