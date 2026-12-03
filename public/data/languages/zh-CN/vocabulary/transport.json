@@ -62,11 +62,12 @@
       },
       "examples": [
         {
-          "text": "我想打车。",
-          "translation": "택시를 타고 싶어요.",
-          "pronunciation": "wǒ xiǎng dǎ chē"
+          "text": "我坐出租车去酒店。",
+          "translation": "저는 택시를 타고 호텔에 가요.",
+          "pronunciation": "wǒ zuò chūzūchē qù jiǔdiàn"
         }
-      ]
+      ],
+      "note": "打车는 택시를 잡거나 호출해서 탄다는 뜻으로 일상에서 자주 써요."
     },
     {
       "id": "zh-vocabulary-transport-airport",
