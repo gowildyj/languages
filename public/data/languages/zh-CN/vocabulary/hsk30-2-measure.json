@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-2-measure",
+  "title": "양사",
+  "level": "A2",
+  "group": "HSK 2급",
+  "topic": "양사",
+  "description": "HSK 3.0 시험 대강 2급 양사. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-2-measure-0323",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "次",
+      "translation": "번, 차례",
+      "pronunciation": "cì",
+      "note": "품사: 양사 · 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-measure-0366",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "间",
+      "translation": "칸, 방을 세는 양사",
+      "pronunciation": "jiān",
+      "note": "품사: 양사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-measure-0443",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "条",
+      "translation": "길쭉한 물건을 세는 양사, 조항",
+      "pronunciation": "tiáo",
+      "note": "품사: 양사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tiáo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-measure-0453",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "位",
+      "translation": "분(사람을 세는 존칭 양사)",
+      "pronunciation": "wèi",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wèi"
+      }
+    }
+  ]
+}

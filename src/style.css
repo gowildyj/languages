@@ -12,6 +12,8 @@
   --surface: #ffffff;
   --line: #e7e9ee;
   --edge: #d9dce3;
+  --conceal-fill: #c7ced8;
+  --conceal-edge: #778293;
   --ink: #15171c;
   --ink-2: #565c6b;
   --ink-3: #8b91a0;
@@ -49,6 +51,8 @@
     --surface: #161922;
     --line: #262a35;
     --edge: #2f3441;
+    --conceal-fill: #596579;
+    --conceal-edge: #a1adbf;
     --ink: #f2f4f8;
     --ink-2: #aab0bf;
     --ink-3: #7c8293;
@@ -137,9 +141,8 @@ button:disabled { cursor: default; }
   .btn-ghost:hover { background: var(--bg-2); }
 
   /* Covered text: keeps the exact size of the content, shows a flat grey block. */
-  .concealed { border-radius: 8px; background: var(--bg-2); color: transparent !important; user-select: none; }
-  .concealed * { color: transparent !important; visibility: visible; }
-  .concealed img { visibility: hidden; }
+  .concealed { border-radius: 8px; background: var(--conceal-fill); box-shadow: inset 0 0 0 1px var(--conceal-edge); user-select: none; }
+  .concealed > div, .concealed > div * { visibility: hidden !important; }
 
   .icon-btn { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; flex-shrink: 0; color: var(--ink-2); transition: background-color 120ms ease, color 120ms ease; }
   .icon-btn:hover { background: var(--bg-2); color: var(--ink); }

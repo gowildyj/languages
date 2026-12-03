@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-1-measure",
+  "title": "양사",
+  "level": "A1",
+  "group": "HSK 1급",
+  "topic": "양사",
+  "description": "HSK 3.0 시험 대강 1급 양사. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-1-measure-0010",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "本",
+      "translation": "책을 세는 양사",
+      "pronunciation": "běn",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "běn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-measure-0033",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "点",
+      "translation": "시(시각), 점",
+      "pronunciation": "diǎn",
+      "note": "품사: 양사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "diǎn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-measure-0055",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "分",
+      "translation": "분, 점수, 나누다",
+      "pronunciation": "fēn",
+      "note": "품사: 양사 · 동사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fēn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-measure-0056",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "分钟",
+      "translation": "분(시간 단위)",
+      "pronunciation": "fēnzhōng",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fēnzhōng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-measure-0060",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "个",
+      "translation": "개(일반 양사)",
+      "pronunciation": "gè",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-measure-0089",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "件",
+      "translation": "건(일·옷을 세는 양사)",
+      "pronunciation": "jiàn",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-measure-0105",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "块",
+      "translation": "덩어리를 세는 양사, 위안(구어)",
+      "pronunciation": "kuài",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kuài"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-measure-0172",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "日",
+      "translation": "일(날짜), 날",
+      "pronunciation": "rì",
+      "note": "품사: 양사 · 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-measure-0199",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "岁",
+      "translation": "세(나이 단위)",
+      "pronunciation": "suì",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "suì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-measure-0239",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "些",
+      "translation": "몇몇, 약간(수량)",
+      "pronunciation": "xiē",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiē"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-measure-0268",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "元",
+      "translation": "위안(화폐 단위)",
+      "pronunciation": "yuán",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yuán"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-1-measure-0287",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "只",
+      "translation": "마리, 짝(양사)",
+      "pronunciation": "zhī",
+      "note": "품사: 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhī"
+      }
+    }
+  ]
+}

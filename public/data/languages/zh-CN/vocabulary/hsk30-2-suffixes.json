@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-2-suffixes",
+  "title": "접미사",
+  "level": "A2",
+  "group": "HSK 2급",
+  "topic": "접미사",
+  "description": "HSK 3.0 시험 대강 2급 접미사. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-2-suffixes-0403",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "面",
+      "translation": "~쪽, 면, 표면",
+      "pronunciation": "miàn",
+      "note": "품사: 접미사 · 동사 · 명사 · 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "miàn"
+      }
+    }
+  ]
+}

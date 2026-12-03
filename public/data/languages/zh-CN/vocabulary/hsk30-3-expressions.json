@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-3-expressions",
+  "title": "기본 표현",
+  "level": "B1",
+  "group": "HSK 3급",
+  "topic": "기본 표현",
+  "description": "HSK 3.0 시험 대강 3급 기본 표현. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-3-expressions-0541",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "不同",
+      "translation": "다르다",
+      "pronunciation": "bù tóng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bù tóng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-expressions-0555",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "常见",
+      "translation": "흔히 볼 수 있다",
+      "pronunciation": "cháng jiàn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cháng jiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-expressions-0556",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "常用",
+      "translation": "자주 쓰다",
+      "pronunciation": "cháng yòng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cháng yòng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-expressions-0637",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "感兴趣",
+      "translation": "흥미를 느끼다",
+      "pronunciation": "gǎn xìngqù",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gǎn xìngqù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-expressions-0964",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "怎么办",
+      "translation": "어떡하지?",
+      "pronunciation": "zěnme bàn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zěnme bàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-3-expressions-0977",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "只能",
+      "translation": "~할 수밖에 없다",
+      "pronunciation": "zhǐ néng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhǐ néng"
+      }
+    }
+  ]
+}

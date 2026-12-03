@@ -1,0 +1,1166 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-2-nouns",
+  "title": "명사",
+  "level": "A2",
+  "group": "HSK 2급",
+  "topic": "명사",
+  "description": "HSK 3.0 시험 대강 2급 명사. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0303",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "白色",
+      "translation": "흰색",
+      "pronunciation": "báisè",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "báisè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0304",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "班",
+      "translation": "반, 근무조",
+      "pronunciation": "bān",
+      "note": "품사: 명사 · 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0308",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "本子",
+      "translation": "공책",
+      "pronunciation": "běnzi",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "běnzi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0310",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "笔",
+      "translation": "펜, 필기구",
+      "pronunciation": "bǐ",
+      "note": "품사: 명사 · 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0315",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "车站",
+      "translation": "정류장, 역",
+      "pronunciation": "chēzhàn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chēzhàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0321",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "床",
+      "translation": "침대",
+      "pronunciation": "chuáng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chuáng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0322",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "词",
+      "translation": "단어",
+      "pronunciation": "cí",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0335",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "地铁",
+      "translation": "지하철",
+      "pronunciation": "dìtiě",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dìtiě"
+      },
+      "examples": [
+        {
+          "text": "我们坐地铁吧。",
+          "translation": "우리 지하철 타요.",
+          "pronunciation": "wǒmen zuò dìtiě ba"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0339",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "饭馆",
+      "translation": "식당",
+      "pronunciation": "fànguǎn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fànguǎn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0342",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "高中",
+      "translation": "고등학교",
+      "pronunciation": "gāozhōng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gāozhōng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0344",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "个子",
+      "translation": "키, 체격",
+      "pronunciation": "gèzi",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gèzi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0346",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "公交车",
+      "translation": "시내버스",
+      "pronunciation": "gōngjiāochē",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gōngjiāochē",
+        "measureWord": "辆"
+      },
+      "examples": [
+        {
+          "text": "我坐公交车去上班。",
+          "translation": "저는 버스를 타고 출근해요.",
+          "pronunciation": "wǒ zuò gōngjiāochē qù shàngbān"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0353",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "黑色",
+      "translation": "검은색",
+      "pronunciation": "hēisè",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hēisè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0354",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "红茶",
+      "translation": "홍차",
+      "pronunciation": "hóngchá",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hóngchá"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0355",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "红色",
+      "translation": "빨간색",
+      "pronunciation": "hóngsè",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hóngsè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0356",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "后面",
+      "translation": "뒤쪽",
+      "pronunciation": "hòumiàn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hòumiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0358",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "花",
+      "translation": "꽃",
+      "pronunciation": "huā",
+      "note": "품사: 명사 · 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "huā"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0363",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "机场",
+      "translation": "공항",
+      "pronunciation": "jīchǎng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jīchǎng",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "我现在去机场。",
+          "translation": "저는 지금 공항에 가요.",
+          "pronunciation": "wǒ xiànzài qù jīchǎng"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0364",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "机票",
+      "translation": "비행기표",
+      "pronunciation": "jīpiào",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jīpiào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0368",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "教室",
+      "translation": "교실",
+      "pronunciation": "jiàoshì",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiàoshì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0375",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "酒店",
+      "translation": "호텔",
+      "pronunciation": "jiǔdiàn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiǔdiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0377",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "咖啡",
+      "translation": "커피",
+      "pronunciation": "kāfēi",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kāfēi",
+        "measureWord": "杯"
+      },
+      "examples": [
+        {
+          "text": "我每天早上喝咖啡。",
+          "translation": "저는 매일 아침 커피를 마셔요.",
+          "pronunciation": "wǒ měitiān zǎoshang hē kāfēi"
+        }
+      ],
+      "image": {
+        "path": "media/images/coffee.webp",
+        "alt": "커피 한 잔"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0383",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "裤子",
+      "translation": "바지",
+      "pronunciation": "kùzi",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kùzi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0387",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "篮球",
+      "translation": "농구, 농구공",
+      "pronunciation": "lánqiú",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lánqiú"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0390",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "里面",
+      "translation": "안쪽",
+      "pronunciation": "lǐmiàn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lǐmiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0391",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "楼",
+      "translation": "건물, 층",
+      "pronunciation": "lóu",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lóu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0392",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "路",
+      "translation": "길",
+      "pronunciation": "lù",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lù"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0393",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "路上",
+      "translation": "길에서, 도중에",
+      "pronunciation": "lùshang",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lùshang"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0395",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "绿茶",
+      "translation": "녹차",
+      "pronunciation": "lǜchá",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lǜchá"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0396",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "绿色",
+      "translation": "초록색",
+      "pronunciation": "lǜsè",
+      "note": "품사: 명사 · 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lǜsè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0400",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "门",
+      "translation": "문",
+      "pronunciation": "mén",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mén"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0401",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "门口",
+      "translation": "문 앞, 입구",
+      "pronunciation": "ménkǒu",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ménkǒu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0402",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "门票",
+      "translation": "입장권",
+      "pronunciation": "ménpiào",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ménpiào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0404",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "名",
+      "translation": "이름, 명(사람 양사)",
+      "pronunciation": "míng",
+      "note": "품사: 명사 · 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "míng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0408",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "奶茶",
+      "translation": "밀크티",
+      "pronunciation": "nǎichá",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǎichá"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0409",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "奶奶",
+      "translation": "친할머니",
+      "pronunciation": "nǎinai",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǎinai"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0410",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "男孩儿",
+      "translation": "남자아이",
+      "pronunciation": "nánháir",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nánháir"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0411",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "鸟",
+      "translation": "새",
+      "pronunciation": "niǎo",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "niǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0412",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "女孩儿",
+      "translation": "여자아이",
+      "pronunciation": "nǚháir",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǚháir"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0413",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "旁边",
+      "translation": "옆",
+      "pronunciation": "pángbiān",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "pángbiān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0416",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "票",
+      "translation": "표, 티켓",
+      "pronunciation": "piào",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "piào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0417",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "妻子",
+      "translation": "아내",
+      "pronunciation": "qīzi",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qīzi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0419",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "前面",
+      "translation": "앞쪽",
+      "pronunciation": "qiánmiàn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qiánmiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0421",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "球",
+      "translation": "공",
+      "pronunciation": "qiú",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qiú"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0423",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "肉",
+      "translation": "고기",
+      "pronunciation": "ròu",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ròu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0424",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "商场",
+      "translation": "쇼핑몰, 상가",
+      "pronunciation": "shāngchǎng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shāngchǎng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0426",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "上面",
+      "translation": "위쪽",
+      "pronunciation": "shàngmiàn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shàngmiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0429",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "身体",
+      "translation": "몸, 신체",
+      "pronunciation": "shēntǐ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shēntǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0430",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "生日",
+      "translation": "생일",
+      "pronunciation": "shēngrì",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shēngrì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0431",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "时",
+      "translation": "때, 시(시간)",
+      "pronunciation": "shí",
+      "note": "품사: 명사 · 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0432",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "事情",
+      "translation": "일, 사건",
+      "pronunciation": "shìqing",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shìqing"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0433",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "手",
+      "translation": "손",
+      "pronunciation": "shǒu",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shǒu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0434",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "手表",
+      "translation": "손목시계",
+      "pronunciation": "shǒubiǎo",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shǒubiǎo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0435",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "书包",
+      "translation": "책가방",
+      "pronunciation": "shūbāo",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shūbāo"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0442",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "题",
+      "translation": "문제, 문항",
+      "pronunciation": "tí",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tí"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0445",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "头",
+      "translation": "머리, 마리(가축 양사)",
+      "pronunciation": "tóu",
+      "note": "품사: 명사 · 양사 · 형용사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tóu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0446",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "外国",
+      "translation": "외국",
+      "pronunciation": "wàiguó",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wàiguó"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0447",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "外面",
+      "translation": "바깥쪽",
+      "pronunciation": "wàimiàn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wàimiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0451",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "网上",
+      "translation": "인터넷상, 온라인",
+      "pronunciation": "wǎngshang",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǎngshang"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0457",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "洗手间",
+      "translation": "화장실",
+      "pronunciation": "xǐshǒujiān",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xǐshǒujiān"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0459",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "下面",
+      "translation": "아래쪽",
+      "pronunciation": "xiàmiàn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiàmiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0461",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "小孩儿",
+      "translation": "어린아이",
+      "pronunciation": "xiǎoháir",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiǎoháir"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0462",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "小时候",
+      "translation": "어릴 때",
+      "pronunciation": "xiǎoshíhou",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiǎoshíhou"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0464",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "姓",
+      "translation": "성(姓), 성이 ~이다",
+      "pronunciation": "xìng",
+      "note": "품사: 명사 · 동사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xìng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0465",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "姓名",
+      "translation": "성명, 이름",
+      "pronunciation": "xìngmíng",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xìngmíng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0466",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "颜色",
+      "translation": "색깔",
+      "pronunciation": "yánsè",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yánsè"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0467",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "眼睛",
+      "translation": "눈",
+      "pronunciation": "yǎnjing",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǎnjing"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0468",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "药",
+      "translation": "약",
+      "pronunciation": "yào",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0469",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "药店",
+      "translation": "약국",
+      "pronunciation": "yàodiàn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yàodiàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0470",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "爷爷",
+      "translation": "친할아버지",
+      "pronunciation": "yéye",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yéye"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0474",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "意思",
+      "translation": "뜻, 의미",
+      "pronunciation": "yìsi",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yìsi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0481",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "右",
+      "translation": "오른쪽",
+      "pronunciation": "yòu",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yòu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0482",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "右边",
+      "translation": "오른쪽",
+      "pronunciation": "yòubian",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yòubian"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0483",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "鱼",
+      "translation": "물고기, 생선",
+      "pronunciation": "yú",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yú"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0486",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "站",
+      "translation": "역, 정류장",
+      "pronunciation": "zhàn",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhàn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0487",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "丈夫",
+      "translation": "남편",
+      "pronunciation": "zhàngfu",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhàngfu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0492",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "周",
+      "translation": "주(일주일)",
+      "pronunciation": "zhōu",
+      "note": "품사: 명사 · 양사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhōu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0497",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "足球",
+      "translation": "축구, 축구공",
+      "pronunciation": "zúqiú",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zúqiú"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0499",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "左",
+      "translation": "왼쪽",
+      "pronunciation": "zuǒ",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zuǒ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-2-nouns-0500",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "左边",
+      "translation": "왼쪽",
+      "pronunciation": "zuǒbian",
+      "note": "품사: 명사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zuǒbian"
+      }
+    }
+  ]
+}

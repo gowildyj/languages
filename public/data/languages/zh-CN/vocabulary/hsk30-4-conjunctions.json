@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-4-conjunctions",
+  "title": "접속사",
+  "level": "B2",
+  "group": "HSK 4급",
+  "topic": "접속사",
+  "description": "HSK 3.0 시험 대강 4급 접속사. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-4-conjunctions-1040",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "并且",
+      "translation": "그리고, 게다가",
+      "pronunciation": "bìngqiě",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bìngqiě"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-conjunctions-1047",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "不过",
+      "translation": "하지만, 단지",
+      "pronunciation": "búguò",
+      "note": "품사: 접속사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "búguò"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-conjunctions-1048",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "不论",
+      "translation": "~을 막론하고",
+      "pronunciation": "búlùn",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "búlùn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-conjunctions-1053",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "不管",
+      "translation": "~에 관계없이",
+      "pronunciation": "bùguǎn",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bùguǎn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-conjunctions-1055",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "不仅",
+      "translation": "~뿐만 아니라",
+      "pronunciation": "bùjǐn",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bùjǐn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-conjunctions-1101",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "此外",
+      "translation": "이 밖에, 또한",
+      "pronunciation": "cǐwài",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cǐwài"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-conjunctions-1183",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "而",
+      "translation": "그리고, 반면",
+      "pronunciation": "ér",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ér"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-conjunctions-1206",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "否则",
+      "translation": "그렇지 않으면",
+      "pronunciation": "fǒuzé",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fǒuzé"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-conjunctions-1326",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "即使",
+      "translation": "비록 ~하더라도",
+      "pronunciation": "jíshǐ",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jíshǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-conjunctions-1330",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "既然",
+      "translation": "~인 이상",
+      "pronunciation": "jìrán",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jìrán"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-conjunctions-1339",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "加上",
+      "translation": "게다가, 더하여",
+      "pronunciation": "jiāshàng",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiāshàng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-conjunctions-1608",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "然而",
+      "translation": "그러나",
+      "pronunciation": "rán’ér",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rán’ér"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-conjunctions-1645",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "甚至",
+      "translation": "심지어",
+      "pronunciation": "shènzhì",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shènzhì"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-conjunctions-1784",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "无论",
+      "translation": "~을 막론하고",
+      "pronunciation": "wúlùn",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wúlùn"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-conjunctions-1859",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "要是",
+      "translation": "만약 ~라면",
+      "pronunciation": "yàoshi",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yàoshi"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-conjunctions-1871",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "因此",
+      "translation": "그러므로",
+      "pronunciation": "yīncǐ",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yīncǐ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-conjunctions-1896",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "于是",
+      "translation": "그래서, 이에",
+      "pronunciation": "yúshì",
+      "note": "품사: 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yúshì"
+      }
+    }
+  ]
+}

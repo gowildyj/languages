@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-3-quantities",
+  "title": "수량 표현",
+  "level": "B1",
+  "group": "HSK 3급",
+  "topic": "수량 표현",
+  "description": "HSK 3.0 시험 대강 3급 수량 표현. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-3-quantities-0513",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B1",
+      "text": "半天",
+      "translation": "반나절, 한참",
+      "pronunciation": "bàntiān",
+      "note": "품사: 수량 표현",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bàntiān"
+      }
+    }
+  ]
+}

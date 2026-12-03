@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-hsk30-4-prepositions",
+  "title": "개사",
+  "level": "B2",
+  "group": "HSK 4급",
+  "topic": "개사",
+  "description": "HSK 3.0 시험 대강 4급 개사. 성조 병음과 한국어 학습용 뜻.",
+  "items": [
+    {
+      "id": "zh-vocabulary-hsk30-4-prepositions-1008",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "按照",
+      "translation": "~에 따라서",
+      "pronunciation": "ànzhào",
+      "note": "품사: 개사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ànzhào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-prepositions-1148",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "等到",
+      "translation": "~할 때까지",
+      "pronunciation": "děngdào",
+      "note": "품사: 개사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "děngdào"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-prepositions-1176",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "对于",
+      "translation": "~에 대하여",
+      "pronunciation": "duìyú",
+      "note": "품사: 개사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duìyú"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-prepositions-1356",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "将",
+      "translation": "~을, 장차",
+      "pronunciation": "jiāng",
+      "note": "품사: 개사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiāng"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-prepositions-1469",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "连",
+      "translation": "~조차, 잇다",
+      "pronunciation": "lián",
+      "note": "품사: 개사 · 동사 · 부사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lián"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-prepositions-1710",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "随着",
+      "translation": "~에 따라, ~와 함께",
+      "pronunciation": "suízhe",
+      "note": "품사: 개사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "suízhe"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-prepositions-1884",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "由",
+      "translation": "~에 의해, ~로부터",
+      "pronunciation": "yóu",
+      "note": "품사: 개사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yóu"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-prepositions-1888",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "由于",
+      "translation": "~로 인해, ~때문에",
+      "pronunciation": "yóuyú",
+      "note": "품사: 개사 · 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yóuyú"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-prepositions-1897",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "与",
+      "translation": "~와, 그리고",
+      "pronunciation": "yǔ",
+      "note": "품사: 개사 · 접속사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǔ"
+      }
+    },
+    {
+      "id": "zh-vocabulary-hsk30-4-prepositions-1980",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "B2",
+      "text": "自",
+      "translation": "~부터(문어)",
+      "pronunciation": "zì",
+      "note": "품사: 개사",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zì"
+      }
+    }
+  ]
+}
