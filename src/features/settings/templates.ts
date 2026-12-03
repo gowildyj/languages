@@ -19,8 +19,8 @@ export const TEMPLATES: { id: string; title: string; file: string; body: unknown
   {
     id: 'sentences', title: '문장 단원', file: 'public/data/languages/<locale>/sentences/<slug>.json',
     body: { schemaVersion: 1, id: 'pt-sentences-greetings', title: '인사', level: 'A1', topic: '인사', description: '매일 나누는 기본 인사예요.', items: [
-      { id: 'pt-sentences-greetings-hello', locale: 'pt-BR', type: 'sentences', level: 'A1', text: 'Bom dia!', translation: '좋은 아침이에요.', pronunciation: 'bõ ˈdʒi.ɐ',
-        note: '오전에 쓰는 인사예요. 오후에는 Boa tarde.' },
+      { id: 'pt-sentences-greetings-hello', locale: 'pt-BR', type: 'sentences', level: 'A1', text: 'Obrigado!', translation: '감사합니다.', pronunciation: 'o.bɾi.ˈɡa.du', speakerGender: 'male',
+        note: '말하는 사람이 여성이면 Obrigada!' },
     ] },
   },
   {

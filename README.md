@@ -54,6 +54,7 @@ public/media/flags/<flag>.svg                     원형 국기 (flag-icons, MIT
 - 단원의 `group`(예: `HSK 1급`)을 지정하면 모듈 화면에서 레벨 대신 그 이름으로 묶입니다. 중국어 단어에는 HSK 1~3급(HSK 2.0 목록 기준) 단원이 있습니다.
 - 단원은 manifest로만 목록을 만들고, 단원 파일은 열 때 하나씩 불러옵니다. 단원이 수천 개여도 목록 화면은 config.json만 읽습니다.
 - 항목 ID는 반드시 `<단원 ID>-`로 시작합니다(진행률을 manifest만으로 계산). manifest의 `count`는 항목 수와 같아야 합니다.
+- 성별: 명사의 성은 `details.gender`(단어 카드에 ‘남성/여성/중성’ 작은 표시), 화자에 따라 형태가 달라지는 문장은 `speakerGender: "male" | "female"`(♂/♀ 표시)로 적습니다. 번역문에 ‘(남성 화자)’ 같은 문구는 넣지 않습니다. 태국어는 생성 시 ครับ/ค่ะ로 자동 지정됩니다.
 - 항목: `text`, `translation`, `pronunciation?`, `note?`(펼치면 보이는 설명), `examples?`([{text, translation, pronunciation?}]), `image?`, `speechText?`(글자 이름처럼 읽을 텍스트가 다를 때), `speaker`(회화), 언어별 `details`.
 - 설정 화면의 **콘텐츠 등록 양식**에서 유형별 JSON을 복사할 수 있습니다. 등록 후 `npm run validate-content`가 스키마, 중복 ID, ID 접두사, manifest 일치, 이미지·국기 파일을 검사합니다.
 - 이미지는 정사각형으로 준비해 `npm run optimize-image -- <원본 이미지> <이미지 ID>`로 800×800 WebP를 만든 뒤 경로와 대체 텍스트를 기록합니다. 비율과 잘리는 영역은 [이미지 준비](docs/images.md)를 보세요.

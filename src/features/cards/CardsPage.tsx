@@ -1,10 +1,11 @@
-import { Check, ChevronLeft, ChevronRight, Pause, Play, RotateCcw } from 'lucide-react'
+import { Check, ChevronLeft, ChevronRight, CircleCheck, CircleX, Layers, Pause, Play, RotateCcw, Sparkles, Star } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { Navigate, useNavigate, useParams } from 'react-router-dom'
 import { FocusFooter, FocusFrame } from '../../components/layout/FocusFrame.tsx'
 import { useTrackState } from '../../components/learning/AudioButton.tsx'
 import { ExampleLine, playableProps } from '../../components/learning/StudyCard.tsx'
 import { FavoriteButton } from '../../components/learning/FavoriteButton.tsx'
+import { GenderMarks } from '../../components/learning/GenderMarks.tsx'
 import { Segmented } from '../../components/ui/Segmented.tsx'
 import { LoadError, Loading, ProgressBar } from '../../components/ui/Status.tsx'
 import { Switch } from '../../components/ui/Switch.tsx'
@@ -20,8 +21,12 @@ import { useLanguage, useUnit } from '../../hooks/useLanguage.ts'
 import type { LessonItem } from '../../types/content.ts'
 
 type Filter = 'favorites' | 'new' | 'review' | 'known'
-const FILTERS: { value: Filter; label: string }[] = [
-  { value: 'favorites', label: '즐겨찾기' }, { value: 'new', label: '아직 안 한' }, { value: 'review', label: '모르는' }, { value: 'known', label: '아는' },
+/** Same words as the rating buttons (몰라요 / 알아요), so the filter reads naturally. */
+const FILTERS: { value: Filter; label: string; Icon: typeof Star; tone: string }[] = [
+  { value: 'favorites', label: '즐겨찾기', Icon: Star, tone: 'text-[#f5a300]' },
+  { value: 'new', label: '새 카드', Icon: Sparkles, tone: 'text-primary' },
+  { value: 'review', label: '몰라요', Icon: CircleX, tone: 'text-danger' },
+  { value: 'known', label: '알아요', Icon: CircleCheck, tone: 'text-success' },
 ]
 type Setup = { filters: Filter[]; count: number; front: 'original' | 'meaning'; shuffle: boolean }
 
@@ -93,17 +98,18 @@ export function CardsPage() {
         <div><p className="text-sm font-bold text-mod">카드 보기</p><h1 className="text-[26px] font-extrabold">{unit.title}</h1></div>
         <section className="space-y-2.5">
           <h2 className="text-[15px] font-bold">어떤 카드를 볼까요?</h2>
-          <div className="flex flex-wrap gap-2">
-            <button type="button" aria-pressed={!setup.filters.length} onClick={() => setSetup({ ...setup, filters: [] })}
-              className={cx('min-h-11 rounded-full border-2 px-4 text-[15px] font-bold', !setup.filters.length ? 'border-primary bg-primary-soft text-primary' : 'border-line text-ink-2')}>
-              전체 <span className="tabular-nums opacity-70">{items.length}</span></button>
-            {FILTERS.map(({ value, label }) => {
-              const on = setup.filters.includes(value)
-              return <button key={value} type="button" aria-pressed={on} onClick={() => toggle(value)}
-                className={cx('min-h-11 rounded-full border-2 px-4 text-[15px] font-bold', on ? 'border-primary bg-primary-soft text-primary' : 'border-line text-ink-2')}>
-                {label} <span className="tabular-nums opacity-70">{countOf(value)}</span></button>
-            })}
+          <div className="grid grid-cols-5 gap-1.5">
+            {[{ value: 'all' as const, label: '전체', Icon: Layers, tone: 'text-ink-2', count: items.length, on: !setup.filters.length },
+              ...FILTERS.map((filter) => ({ ...filter, count: countOf(filter.value), on: setup.filters.includes(filter.value) }))].map(({ value, label, Icon, tone, count, on }) =>
+              <button key={value} type="button" aria-pressed={on} aria-label={`${label} ${count}장`}
+                onClick={() => value === 'all' ? setSetup({ ...setup, filters: [] }) : toggle(value)}
+                className={cx('press flex min-h-[78px] flex-col items-center justify-center gap-1 rounded-2xl px-1 py-2', on && '!border-primary !bg-primary-soft')}>
+                <Icon size={20} strokeWidth={2.3} className={tone} fill={value === 'favorites' && on ? 'currentColor' : 'none'} />
+                <span className={cx('text-[13px] leading-none font-bold whitespace-nowrap', on ? 'text-primary' : 'text-ink')}>{label}</span>
+                <span className="text-xs font-semibold text-ink-3 tabular-nums">{count}</span>
+              </button>)}
           </div>
+          <p className="text-sm text-ink-3">여러 개를 함께 고를 수 있어요.</p>
         </section>
         <section className="space-y-2.5">
           <h2 className="text-[15px] font-bold">카드 수</h2>
@@ -196,7 +202,7 @@ function Flashcard({ item, front, forceReveal }: { item: LessonItem; front: 'ori
   const state = useTrackState(item.id)
   const playing = state === 'active' || state === 'paused'
   const original = <div lang={item.locale} className="study-text">
-    <p className={cx('text-[clamp(24px,7vw,36px)] leading-tight font-extrabold transition-colors', playing && 'text-primary')}>{item.text}</p>
+    <p className={cx('text-[clamp(24px,7vw,36px)] leading-tight font-extrabold transition-colors', playing && 'text-primary')}>{item.text}<GenderMarks item={item} className="translate-y-[-0.3em]" /></p>
     {view.pronunciation && item.pronunciation && <p className="mt-1 text-base font-medium text-ink-3">{item.pronunciation}</p>}
   </div>
   const meaning = <p className="text-[clamp(20px,5.5vw,28px)] leading-snug font-bold">{item.translation}</p>

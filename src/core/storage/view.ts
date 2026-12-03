@@ -1,8 +1,8 @@
 import { readLocal, writeLocal } from './local.ts'
 
 /** Per-viewer display preferences. `original`/`translation` false = covered (tap to reveal one). */
-export type View = { original: boolean; translation: boolean; pronunciation: boolean }
-const fallback: View = { original: true, translation: true, pronunciation: true }
+export type View = { original: boolean; translation: boolean; pronunciation: boolean; gender: boolean }
+const fallback: View = { original: true, translation: true, pronunciation: true, gender: true }
 
 function load(): View {
   const saved = typeof localStorage === 'undefined' ? undefined : readLocal('view') as Partial<View> | undefined
@@ -11,6 +11,7 @@ function load(): View {
     original: saved.original !== false,
     translation: saved.translation !== false,
     pronunciation: saved.pronunciation !== false,
+    gender: saved.gender !== false,
   }
 }
 
@@ -29,7 +30,7 @@ export const viewStore = {
   get: () => current,
   subscribe: (listener: () => void) => { listeners.add(listener); return () => { listeners.delete(listener) } },
   set(key: keyof View, value: boolean) {
-    if (key !== 'pronunciation') generation += 1
+    if (key === 'original' || key === 'translation') generation += 1
     current = { ...current, [key]: value }
     writeLocal('view', current)
     for (const listener of listeners) listener()
