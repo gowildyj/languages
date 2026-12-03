@@ -39,7 +39,7 @@ export function PlaybackSettings({ display = true }: { display?: boolean }) {
       <div className="pb-2"><Switch label="목록 반복" description="전체 듣기가 끝나면 처음부터 다시 재생" checked={settings.loop} onChange={(loop) => change({ loop })} /></div>
       <div className="py-2"><Switch label="순서 랜덤" description="전체 듣기를 무작위 순서로 재생" checked={settings.shuffle} onChange={(shuffle) => change({ shuffle })} /></div>
       {display && <div className="py-2"><Switch label="발음 보기" description="원문 아래에 로마자·병음·발음 기호 표시" checked={view.pronunciation} onChange={(value) => viewStore.set('pronunciation', value)} /></div>}
-      {display && <div className="pt-2"><Switch label="성별 표시" description="명사의 성(남성·여성·중성)과 화자 성별(♂·♀) 표시" checked={view.gender} onChange={(value) => viewStore.set('gender', value)} /></div>}
+      {display && <div className="pt-2"><Switch label="성별 점 표시" description="원문 뒤 작은 점 · 파랑 남성, 분홍 여성, 회색 중성 (단어는 명사의 성, 문장은 말하는 사람)" checked={view.gender} onChange={(value) => viewStore.set('gender', value)} /></div>}
     </div>
   </div>
 }

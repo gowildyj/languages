@@ -40,7 +40,7 @@
           "topic": "동사",
           "description": "가장 많이 쓰는 불규칙 동사",
           "path": "data/languages/fr-FR/grammar/etre.json",
-          "count": 4
+          "count": 5
         }
       ]
     },
@@ -90,7 +90,7 @@
           "topic": "인사",
           "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
           "path": "data/languages/fr-FR/sentences/greetings.json",
-          "count": 6
+          "count": 7
         },
         {
           "id": "fr-sentences-travel",

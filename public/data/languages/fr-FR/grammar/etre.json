@@ -25,7 +25,18 @@
       "translation": "저는 한국인이에요.",
       "pronunciation": "/ʒə sɥi kɔ.ʁe.ɛ̃/",
       "speakerGender": "male",
-      "note": "여성 화자는 Je suis coréenne. (발음 /kɔ.ʁe.ɛn/)"
+      "note": "남성 화자 · coréen의 끝은 콧소리 /ɛ̃/"
+    },
+    {
+      "id": "fr-grammar-etre-je-f",
+      "locale": "fr-FR",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Je suis coréenne.",
+      "translation": "저는 한국인이에요.",
+      "pronunciation": "/ʒə sɥi kɔ.ʁe.ɛn/",
+      "speakerGender": "female",
+      "note": "여성 화자 · 여성형 coréenne은 끝의 n을 발음해요 /ɛn/"
     },
     {
       "id": "fr-grammar-etre-tu",

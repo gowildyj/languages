@@ -55,7 +55,18 @@
       "translation": "만나서 반가워요.",
       "pronunciation": "/ɑ̃.ʃɑ̃.te/",
       "speakerGender": "male",
-      "note": "여성 화자는 Enchantée로 써요. 발음은 같아요."
+      "note": "남성이 말할 때의 형태예요. 여성은 Enchantée — 철자만 다르고 발음은 같아요."
+    },
+    {
+      "id": "fr-sentences-greetings-nice-to-meet-f",
+      "locale": "fr-FR",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Enchantée.",
+      "translation": "만나서 반가워요.",
+      "pronunciation": "/ɑ̃.ʃɑ̃.te/",
+      "speakerGender": "female",
+      "note": "여성이 말할 때의 형태예요. 형용사가 말하는 사람의 성에 맞춰 -e가 붙어요."
     },
     {
       "id": "fr-sentences-greetings-excuse-me",

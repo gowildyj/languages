@@ -202,7 +202,7 @@ function Flashcard({ item, front, forceReveal }: { item: LessonItem; front: 'ori
   const state = useTrackState(item.id)
   const playing = state === 'active' || state === 'paused'
   const original = <div lang={item.locale} className="study-text">
-    <p className={cx('text-[clamp(24px,7vw,36px)] leading-tight font-extrabold transition-colors', playing && 'text-primary')}>{item.text}<GenderMarks item={item} className="translate-y-[-0.3em]" /></p>
+    <p className={cx('text-[clamp(24px,7vw,36px)] leading-tight font-extrabold transition-colors', playing && 'text-primary')}>{item.text}<GenderMarks item={item} className="size-2.5" /></p>
     {view.pronunciation && item.pronunciation && <p className="mt-1 text-base font-medium text-ink-3">{item.pronunciation}</p>}
   </div>
   const meaning = <p className="text-[clamp(20px,5.5vw,28px)] leading-snug font-bold">{item.translation}</p>
