@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-transport",
+  "title": "교통수단과 이동",
+  "level": "A1",
+  "topic": "교통",
+  "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
+  "items": [
+    {
+      "id": "th-vocabulary-transport-bus",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "รถเมล์",
+      "translation": "시내버스",
+      "pronunciation": "rót-mee",
+      "examples": [
+        {
+          "text": "ไปทำงานด้วยรถเมล์",
+          "translation": "버스로 출근해요.",
+          "pronunciation": "pai tham-ngaan dûai rót-mee"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-transport-subway",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "รถไฟใต้ดิน",
+      "translation": "지하철",
+      "pronunciation": "rót-fai tâi-din",
+      "examples": [
+        {
+          "text": "ไปด้วยรถไฟใต้ดินกันเถอะ",
+          "translation": "지하철 타고 가요.",
+          "pronunciation": "pai dûai rót-fai tâi-din kan thə̀"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-transport-taxi",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "แท็กซี่",
+      "translation": "택시",
+      "pronunciation": "thɛ́k-sîi",
+      "examples": [
+        {
+          "text": "เรียกแท็กซี่ให้หน่อย",
+          "translation": "택시 좀 불러 줘요.",
+          "pronunciation": "rîak thɛ́k-sîi hâi nɔ̀i"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-transport-airport",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "สนามบิน",
+      "translation": "공항",
+      "pronunciation": "sa-nǎam-bin",
+      "examples": [
+        {
+          "text": "กำลังไปสนามบิน",
+          "translation": "공항에 가는 중이에요.",
+          "pronunciation": "kam-lang pai sa-nǎam-bin"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-transport-station",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "สถานีรถไฟ",
+      "translation": "기차역",
+      "pronunciation": "sa-thǎa-nii rót-fai",
+      "examples": [
+        {
+          "text": "สถานีรถไฟอยู่ใกล้ๆ",
+          "translation": "기차역이 가까이 있어요.",
+          "pronunciation": "sa-thǎa-nii rót-fai yùu klâi-klâi"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-transport-ticket",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ตั๋ว",
+      "translation": "표, 승차권",
+      "pronunciation": "tǔa",
+      "examples": [
+        {
+          "text": "ซื้อตั๋วสองใบ",
+          "translation": "표 두 장을 사요.",
+          "pronunciation": "sʉ́ʉ tǔa sɔ̌ɔng bai"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-transport-platform",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ชานชาลา",
+      "translation": "승강장",
+      "pronunciation": "chaan-chaa-laa",
+      "examples": [
+        {
+          "text": "รอรถไฟที่ชานชาลา",
+          "translation": "승강장에서 기차를 기다려요.",
+          "pronunciation": "rɔɔ rót-fai thîi chaan-chaa-laa"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-transport-exit",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ทางออก",
+      "translation": "출구",
+      "pronunciation": "thaang-ɔ̀ɔk",
+      "examples": [
+        {
+          "text": "ทางออกอยู่ทางขวา",
+          "translation": "출구는 오른쪽에 있어요.",
+          "pronunciation": "thaang-ɔ̀ɔk yùu thaang khwǎa"
+        }
+      ]
+    }
+  ]
+}

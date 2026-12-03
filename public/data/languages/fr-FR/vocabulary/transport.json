@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-vocabulary-transport",
+  "title": "교통수단과 이동",
+  "level": "A1",
+  "topic": "교통",
+  "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
+  "items": [
+    {
+      "id": "fr-vocabulary-transport-bus",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le bus",
+      "translation": "버스",
+      "pronunciation": "/lə bys/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je prends le bus.",
+          "translation": "저는 버스를 타요.",
+          "pronunciation": "/ʒə pʁɑ̃ lə bys/"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-transport-metro",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le métro",
+      "translation": "지하철",
+      "pronunciation": "/lə me.tʁo/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "On prend le métro.",
+          "translation": "우리 지하철을 타요.",
+          "pronunciation": "/ɔ̃ pʁɑ̃ lə me.tʁo/"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-transport-taxi",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le taxi",
+      "translation": "택시",
+      "pronunciation": "/lə tak.si/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "J’attends un taxi.",
+          "translation": "택시를 기다리고 있어요.",
+          "pronunciation": "/ʒa.tɑ̃ œ̃ tak.si/"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-transport-airport",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’aéroport",
+      "translation": "공항",
+      "pronunciation": "/la.e.ʁɔ.pɔʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "l’"
+      },
+      "examples": [
+        {
+          "text": "Je vais à l’aéroport.",
+          "translation": "공항에 가요.",
+          "pronunciation": "/ʒə vɛ a la.e.ʁɔ.pɔʁ/"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-transport-station",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la gare",
+      "translation": "기차역",
+      "pronunciation": "/la ɡaʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "La gare est près d’ici.",
+          "translation": "기차역은 여기서 가까워요.",
+          "pronunciation": "/la ɡaʁ ɛ pʁɛ di.si/"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-transport-ticket",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le billet",
+      "translation": "표, 승차권",
+      "pronunciation": "/lə bi.jɛ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "J’ai un billet de train.",
+          "translation": "기차표가 한 장 있어요.",
+          "pronunciation": "/ʒe œ̃ bi.jɛ də tʁɛ̃/"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-transport-platform",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le quai",
+      "translation": "승강장",
+      "pronunciation": "/lə kɛ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Le train est au quai numéro deux.",
+          "translation": "기차는 2번 승강장에 있어요.",
+          "pronunciation": "/lə tʁɛ̃ ɛ.t‿o kɛ ny.me.ʁo dø/"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-transport-exit",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la sortie",
+      "translation": "출구",
+      "pronunciation": "/la sɔʁ.ti/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "La sortie est à droite.",
+          "translation": "출구는 오른쪽에 있어요.",
+          "pronunciation": "/la sɔʁ.ti ɛ.t‿a dʁwat/"
+        }
+      ]
+    }
+  ]
+}

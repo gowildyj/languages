@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-sentences-hotel-requests",
+  "title": "호텔에서 요청하기",
+  "level": "A2",
+  "topic": "숙소",
+  "description": "호텔 예약, 시설 이용, 짐 보관 등 숙소에서 필요한 요청을 익혀요.",
+  "items": [
+    {
+      "id": "zh-sentences-hotel-requests-booking",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A2",
+      "text": "我订了房间。",
+      "translation": "객실을 예약했어요.",
+      "pronunciation": "wǒ dìng le fángjiān",
+      "note": "订房间은 객실을 예약한다는 뜻이에요."
+    },
+    {
+      "id": "zh-sentences-hotel-requests-breakfast",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A2",
+      "text": "早餐几点开始？",
+      "translation": "아침 식사는 몇 시부터인가요?",
+      "pronunciation": "zǎocān jǐ diǎn kāishǐ",
+      "note": "几点은 시간을 묻는 표현이에요."
+    },
+    {
+      "id": "zh-sentences-hotel-requests-wifi",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A2",
+      "text": "无线网的密码是什么？",
+      "translation": "와이파이 비밀번호가 뭐예요?",
+      "pronunciation": "wúxiànwǎng de mìmǎ shì shénme",
+      "note": "Wi-Fi라고 말해도 자연스러워요."
+    },
+    {
+      "id": "zh-sentences-hotel-requests-checkout",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A2",
+      "text": "几点退房？",
+      "translation": "몇 시에 체크아웃해야 하나요?",
+      "pronunciation": "jǐ diǎn tuìfáng",
+      "note": "退房은 호텔 체크아웃을 뜻해요."
+    },
+    {
+      "id": "zh-sentences-hotel-requests-luggage",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A2",
+      "text": "可以寄存行李吗？",
+      "translation": "짐을 맡길 수 있나요?",
+      "pronunciation": "kěyǐ jìcún xíngli ma",
+      "note": "寄存은 물건을 일정 시간 맡겨 둔다는 뜻이에요."
+    },
+    {
+      "id": "zh-sentences-hotel-requests-towel",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A2",
+      "text": "能再给我一条毛巾吗？",
+      "translation": "수건 한 장 더 주실 수 있나요?",
+      "pronunciation": "néng zài gěi wǒ yì tiáo máojīn ma",
+      "note": "再는 추가 요청, 条는 수건의 양사예요."
+    },
+    {
+      "id": "zh-sentences-hotel-requests-quiet",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A2",
+      "text": "有安静一点的房间吗？",
+      "translation": "좀 더 조용한 객실이 있나요?",
+      "pronunciation": "yǒu ānjìng yìdiǎn de fángjiān ma",
+      "note": "형용사 + 一点으로 정도를 조절해요."
+    },
+    {
+      "id": "zh-sentences-hotel-requests-hot-water",
+      "locale": "zh-CN",
+      "type": "sentences",
+      "level": "A2",
+      "text": "房间里没有热水。",
+      "translation": "객실에 온수가 안 나와요.",
+      "pronunciation": "fángjiān lǐ méiyǒu rèshuǐ",
+      "note": "没有는 존재하지 않음을 나타내요."
+    }
+  ]
+}

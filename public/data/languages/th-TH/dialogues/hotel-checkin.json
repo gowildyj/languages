@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-hotel-checkin",
+  "title": "호텔 체크인",
+  "level": "A1",
+  "topic": "숙소",
+  "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
+  "items": [
+    {
+      "id": "th-dialogues-hotel-checkin-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "สวัสดีครับ จองห้องไว้หรือเปล่าครับ",
+      "translation": "안녕하세요, 객실을 예약하셨나요?",
+      "pronunciation": "sa-wàt-dii khráp, cɔɔng hɔ̂ng wái rʉ̌ʉ plào khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-checkin-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "จองไว้แล้วค่ะ ในนามคิม",
+      "translation": "네, 김이라는 이름으로 예약했어요.",
+      "pronunciation": "cɔɔng wái lɛ́ɛw khâ, nai naam khim",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-checkin-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ขอพาสปอร์ตหน่อยครับ",
+      "translation": "여권 부탁합니다.",
+      "pronunciation": "khɔ̌ɔ phaat-sa-pɔ̀ɔt nɔ̀i khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-checkin-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "นี่ค่ะ",
+      "translation": "여기 있습니다.",
+      "pronunciation": "nîi khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-checkin-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ห้องอยู่ชั้นสี่ครับ นี่คีย์การ์ดครับ",
+      "translation": "객실은 4층입니다. 여기 카드키입니다.",
+      "pronunciation": "hɔ̂ng yùu chán sìi khráp, nîi khii-kàat khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-checkin-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ขอบคุณค่ะ ลิฟต์อยู่ที่ไหนคะ",
+      "translation": "감사합니다. 엘리베이터는 어디에 있나요?",
+      "pronunciation": "khɔ̀ɔp-khun khâ, líp yùu thîi nǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-checkin-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "อยู่ทางขวาของเคาน์เตอร์ครับ",
+      "translation": "카운터 오른쪽에 있어요.",
+      "pronunciation": "yùu thaang khwǎa khɔ̌ɔng khao-tə̂ə khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-checkin-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "โอเคค่ะ ขอบคุณมากค่ะ",
+      "translation": "알겠습니다. 정말 감사합니다.",
+      "pronunciation": "oo-khee khâ, khɔ̀ɔp-khun mâak khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}
