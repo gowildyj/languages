@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "děng"
-      }
+      },
+      "examples": [
+        {
+          "text": "店里卖茶叶、饼干等食品。",
+          "translation": "가게에서는 찻잎, 비스킷 등의 식품을 팔아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-particles-1408",
@@ -33,7 +39,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiùshì"
-      }
+      },
+      "examples": [
+        {
+          "text": "这就是我想买的那本书。",
+          "translation": "이것이 바로 제가 사고 싶었던 책이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-particles-1926",
@@ -47,7 +59,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhě"
-      }
+      },
+      "examples": [
+        {
+          "text": "这本书适合汉语学习者。",
+          "translation": "이 책은 중국어 학습자에게 적합해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-particles-1938",
@@ -61,7 +79,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhī"
-      }
+      },
+      "examples": [
+        {
+          "text": "这是学习语言的有效方法之一。",
+          "translation": "이것은 언어를 배우는 효과적인 방법 중 하나예요."
+        }
+      ]
     }
   ]
 }

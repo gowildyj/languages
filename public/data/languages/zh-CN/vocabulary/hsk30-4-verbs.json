@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "ānjiǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "请提前到机场安检。",
+          "translation": "미리 공항에 도착해 보안 검색을 받으세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1005",
@@ -33,7 +39,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "ānpái"
-      }
+      },
+      "examples": [
+        {
+          "text": "我已经安排好了明天的旅行计划。",
+          "translation": "내일 여행 계획을 이미 정해 놓았어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1006",
@@ -47,7 +59,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "àn"
-      }
+      },
+      "examples": [
+        {
+          "text": "请按一下这里。",
+          "translation": "여기를 한 번 눌러 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1010",
@@ -61,7 +79,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bàngōng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我今天在家办公。",
+          "translation": "오늘은 집에서 업무를 봐요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1011",
@@ -75,7 +99,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bànlǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "请问在哪里办理入住？",
+          "translation": "실례합니다, 어디에서 체크인하나요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1012",
@@ -89,7 +119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bànshì"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个地方办事很方便。",
+          "translation": "이곳은 일을 처리하기 편리해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1014",
@@ -103,7 +139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bǎohù"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们应该保护环境。",
+          "translation": "우리는 환경을 보호해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1015",
@@ -117,7 +159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bǎozhèng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我不能保证明天一定晴天。",
+          "translation": "내일 꼭 맑을 거라고 보장할 수 없어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1016",
@@ -131,7 +179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bào"
-      }
+      },
+      "examples": [
+        {
+          "text": "孩子高兴地抱住了妈妈。",
+          "translation": "아이가 기뻐서 엄마를 꼭 안았어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1017",
@@ -145,7 +199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bàokǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "我打算明年报考大学。",
+          "translation": "내년에 대학 입학시험에 지원할 계획이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1018",
@@ -159,7 +219,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bàomíng"
-      }
+      },
+      "examples": [
+        {
+          "text": "请问在哪里报名？",
+          "translation": "어디서 신청하나요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1020",
@@ -173,7 +239,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bēi"
-      }
+      },
+      "examples": [
+        {
+          "text": "他背着书包去上学。",
+          "translation": "그는 책가방을 메고 학교에 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1028",
@@ -187,7 +259,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bǐshì"
-      }
+      },
+      "examples": [
+        {
+          "text": "我通过了笔试，明天要面试。",
+          "translation": "필기시험에 합격해서 내일 면접을 봐요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1029",
@@ -201,7 +279,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bìyè"
-      }
+      },
+      "examples": [
+        {
+          "text": "她大学毕业后去了北京工作。",
+          "translation": "그녀는 대학 졸업 후 베이징으로 일하러 갔어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1031",
@@ -215,7 +299,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "biànyú"
-      }
+      },
+      "examples": [
+        {
+          "text": "把资料整理好，便于查找。",
+          "translation": "자료를 정리해 두면 찾기 편리해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1035",
@@ -229,7 +319,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "biǎoshì"
-      }
+      },
+      "examples": [
+        {
+          "text": "他表示同意我们的建议。",
+          "translation": "그는 우리의 제안에 동의한다는 뜻을 나타냈어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1036",
@@ -243,7 +339,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "biǎoxiàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "她在比赛中的表现很好。",
+          "translation": "그녀는 경기에서 좋은 활약을 했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1037",
@@ -257,7 +359,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "biǎoyáng"
-      }
+      },
+      "examples": [
+        {
+          "text": "老师表扬了认真学习的学生。",
+          "translation": "선생님이 열심히 공부한 학생을 칭찬했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1039",
@@ -271,7 +379,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bìng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我并不觉得这个问题很难。",
+          "translation": "저는 이 문제가 딱히 어렵다고 생각하지 않아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1041",
@@ -285,7 +399,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bōfàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "请播放下一段对话。",
+          "translation": "다음 대화를 재생해 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1045",
@@ -299,7 +419,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "búduàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "他通过不断练习提高了口语水平。",
+          "translation": "그는 꾸준한 연습으로 회화 실력을 높였어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1046",
@@ -313,7 +439,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "búgòu"
-      }
+      },
+      "examples": [
+        {
+          "text": "时间不够，我们先做重要的事。",
+          "translation": "시간이 부족하니 중요한 일부터 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1058",
@@ -327,7 +459,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bùrú"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天的天气不如昨天好。",
+          "translation": "오늘 날씨는 어제만큼 좋지 않아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1059",
@@ -341,7 +479,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cā"
-      }
+      },
+      "examples": [
+        {
+          "text": "请用毛巾擦一下桌子。",
+          "translation": "수건으로 책상을 좀 닦아 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1060",
@@ -355,7 +499,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cāi"
-      }
+      },
+      "examples": [
+        {
+          "text": "你猜我昨天遇见了谁？",
+          "translation": "제가 어제 누구를 만났는지 맞혀 보세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1062",
@@ -369,7 +519,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cānguān"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们上午参观了当地的学校。",
+          "translation": "우리는 오전에 현지 학교를 견학했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1063",
@@ -383,7 +539,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cānsài"
-      }
+      },
+      "examples": [
+        {
+          "text": "今年有二十个队参赛。",
+          "translation": "올해 스무 팀이 경기에 참가해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1067",
@@ -397,7 +559,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chákàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "您可以在网上查看考试结果。",
+          "translation": "온라인에서 시험 결과를 확인할 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1069",
@@ -411,7 +579,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cházhǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "我在网上查找有关旅游的资料。",
+          "translation": "인터넷에서 여행 관련 자료를 찾아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1071",
@@ -425,7 +599,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chǎnshēng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这次变化产生了很大的影响。",
+          "translation": "이번 변화는 큰 영향을 일으켰어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1074",
@@ -439,7 +619,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chāoguò"
-      }
+      },
+      "examples": [
+        {
+          "text": "行李重量不能超过二十公斤。",
+          "translation": "수하물 무게는 20kg을 초과하면 안 돼요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1078",
@@ -453,7 +639,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chéng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们乘高铁去上海。",
+          "translation": "고속철도를 타고 상하이에 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1079",
@@ -467,7 +659,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chénggōng"
-      }
+      },
+      "examples": [
+        {
+          "text": "只要坚持，就有机会成功。",
+          "translation": "꾸준히 노력하면 성공할 기회가 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1082",
@@ -481,7 +679,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chéngwéi"
-      }
+      },
+      "examples": [
+        {
+          "text": "她希望将来成为一名医生。",
+          "translation": "그녀는 장차 의사가 되기를 바라요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1083",
@@ -495,7 +699,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chéngzuò"
-      }
+      },
+      "examples": [
+        {
+          "text": "您可以乘坐地铁到市中心。",
+          "translation": "지하철을 타고 시내 중심으로 갈 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1084",
@@ -509,7 +719,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chījīng"
-      }
+      },
+      "examples": [
+        {
+          "text": "听到这个消息，我非常吃惊。",
+          "translation": "이 소식을 듣고 무척 놀랐어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1088",
@@ -523,7 +739,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chūchāi"
-      }
+      },
+      "examples": [
+        {
+          "text": "我下周要去上海出差。",
+          "translation": "다음 주 상하이로 출장을 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1090",
@@ -537,7 +759,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chūxiàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "电脑突然出现了问题。",
+          "translation": "컴퓨터에 갑자기 문제가 생겼어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1091",
@@ -551,7 +779,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chūxíng"
-      }
+      },
+      "examples": [
+        {
+          "text": "坐地铁出行既方便又环保。",
+          "translation": "지하철로 이동하면 편리하고 친환경적이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1092",
@@ -565,7 +799,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chūzū"
-      }
+      },
+      "examples": [
+        {
+          "text": "这间房子正在出租。",
+          "translation": "이 집은 임대 중이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1097",
@@ -579,7 +819,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chuī"
-      }
+      },
+      "examples": [
+        {
+          "text": "外面吹着很冷的风。",
+          "translation": "밖에 차가운 바람이 불고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1108",
@@ -593,7 +839,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cún"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想把钱存在银行里。",
+          "translation": "돈을 은행에 저축하고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1109",
@@ -607,7 +859,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cuòguò"
-      }
+      },
+      "examples": [
+        {
+          "text": "别错过这次学习的机会。",
+          "translation": "이번 학습 기회를 놓치지 마세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1111",
@@ -621,7 +879,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dāying"
-      }
+      },
+      "examples": [
+        {
+          "text": "他答应周末来帮我搬家。",
+          "translation": "그는 주말에 이사를 도와주겠다고 약속했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1112",
@@ -635,7 +899,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dá"
-      }
+      },
+      "examples": [
+        {
+          "text": "请认真答题，不要着急。",
+          "translation": "서두르지 말고 문제에 답하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1114",
@@ -649,7 +919,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dádào"
-      }
+      },
+      "examples": [
+        {
+          "text": "他的汉语已经达到了很高的水平。",
+          "translation": "그의 중국어는 이미 높은 수준에 도달했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1116",
@@ -663,7 +939,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dǎbài"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们队打败了对方，获得了第一名。",
+          "translation": "우리 팀은 상대 팀을 이겨 1등을 했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1117",
@@ -677,7 +959,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dǎgōng"
-      }
+      },
+      "examples": [
+        {
+          "text": "他一边读书一边打工。",
+          "translation": "그는 공부하면서 아르바이트해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1118",
@@ -691,7 +979,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dǎrǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "不好意思，打扰您一下。",
+          "translation": "실례합니다, 잠시 방해할게요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1119",
@@ -705,7 +999,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dǎyìn"
-      }
+      },
+      "examples": [
+        {
+          "text": "请帮我打印这份材料。",
+          "translation": "이 자료를 출력해 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1121",
@@ -719,7 +1019,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dǎzhé"
-      }
+      },
+      "examples": [
+        {
+          "text": "这件衣服今天打折吗？",
+          "translation": "이 옷은 오늘 할인하나요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1122",
@@ -733,7 +1039,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dǎzhēn"
-      }
+      },
+      "examples": [
+        {
+          "text": "医生说我不需要打针。",
+          "translation": "의사가 주사를 맞을 필요 없다고 했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1131",
@@ -747,7 +1059,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dāi"
-      }
+      },
+      "examples": [
+        {
+          "text": "我打算在上海待三天。",
+          "translation": "상하이에 사흘 머물 계획이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1132",
@@ -761,7 +1079,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dài"
-      }
+      },
+      "examples": [
+        {
+          "text": "他出门时总是戴着帽子。",
+          "translation": "그는 외출할 때 항상 모자를 써요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1135",
@@ -775,7 +1099,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dāng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我小时候想当一名教师。",
+          "translation": "어릴 때 교사가 되고 싶었어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1138",
@@ -789,7 +1119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dǎoyóu"
-      }
+      },
+      "examples": [
+        {
+          "text": "导游正在介绍这里的历史。",
+          "translation": "가이드가 이곳의 역사를 소개하고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1139",
@@ -803,7 +1139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dào"
-      }
+      },
+      "examples": [
+        {
+          "text": "请帮我倒一杯水。",
+          "translation": "물 한 잔 따라 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1142",
@@ -817,7 +1159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàolái"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们正在等待春天的到来。",
+          "translation": "우리는 봄이 오기를 기다리고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1144",
@@ -831,7 +1179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàoqiàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "如果做错了事，就应该道歉。",
+          "translation": "잘못한 일이 있으면 사과해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1146",
@@ -845,7 +1199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dēngjī"
-      }
+      },
+      "examples": [
+        {
+          "text": "请准备好护照，马上就要登机了。",
+          "translation": "여권을 준비하세요. 곧 탑승해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1152",
@@ -859,7 +1219,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dīyú"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天的气温低于零摄氏度。",
+          "translation": "오늘 기온은 섭씨 0도보다 낮아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1157",
@@ -873,7 +1239,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "diǎnmíng"
-      }
+      },
+      "examples": [
+        {
+          "text": "上课前老师先点名。",
+          "translation": "수업 전에 선생님이 먼저 출석을 불러요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1158",
@@ -887,7 +1259,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "diǎntóu"
-      }
+      },
+      "examples": [
+        {
+          "text": "他点头表示同意。",
+          "translation": "그는 고개를 끄덕여 동의를 나타냈어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1161",
@@ -901,7 +1279,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "diào"
-      }
+      },
+      "examples": [
+        {
+          "text": "我的手机不小心掉在地上了。",
+          "translation": "실수로 휴대전화를 바닥에 떨어뜨렸어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1162",
@@ -915,7 +1299,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "diàochá"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们需要调查问题发生的原因。",
+          "translation": "문제가 일어난 원인을 조사해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1163",
@@ -929,7 +1319,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dìng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我已经订好了明天的机票。",
+          "translation": "내일 비행기표를 이미 예약했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1164",
@@ -943,7 +1339,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dìng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们先定个见面的时间吧。",
+          "translation": "먼저 만날 시간을 정해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1169",
@@ -957,7 +1359,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dǔchē"
-      }
+      },
+      "examples": [
+        {
+          "text": "因为路上堵车，我迟到了。",
+          "translation": "길이 막혀서 지각했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1170",
@@ -971,7 +1379,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dùjià"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们计划去海边度假。",
+          "translation": "바닷가로 휴가를 갈 계획이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1185",
@@ -985,7 +1399,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fāchū"
-      }
+      },
+      "examples": [
+        {
+          "text": "老师发出了通知。",
+          "translation": "선생님이 공지를 발송했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1186",
@@ -999,7 +1419,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fāsòng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我已经发送了邮件。",
+          "translation": "이메일을 이미 전송했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1189",
@@ -1013,7 +1439,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fānyì"
-      }
+      },
+      "examples": [
+        {
+          "text": "请把这个句子翻译成中文。",
+          "translation": "이 문장을 중국어로 번역해 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1192",
@@ -1027,7 +1459,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fǎnduì"
-      }
+      },
+      "examples": [
+        {
+          "text": "我不反对你出国留学。",
+          "translation": "당신이 해외 유학을 가는 것에 반대하지 않아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1197",
@@ -1041,7 +1479,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fàngqì"
-      }
+      },
+      "examples": [
+        {
+          "text": "遇到困难时不要放弃。",
+          "translation": "어려움을 만났을 때 포기하지 마세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1198",
@@ -1055,7 +1499,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fàngsōng"
-      }
+      },
+      "examples": [
+        {
+          "text": "周末我想好好放松一下。",
+          "translation": "주말에 편히 쉬고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1202",
@@ -1069,7 +1519,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fēnwéi"
-      }
+      },
+      "examples": [
+        {
+          "text": "这门课程分为三个部分。",
+          "translation": "이 과정은 세 부분으로 나뉘어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1208",
@@ -1083,7 +1539,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fúhé"
-      }
+      },
+      "examples": [
+        {
+          "text": "你的情况符合报名条件。",
+          "translation": "당신의 상황은 신청 조건에 부합해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1209",
@@ -1097,7 +1559,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fù"
-      }
+      },
+      "examples": [
+        {
+          "text": "我可以用现金付钱吗？",
+          "translation": "현금으로 돈을 내도 되나요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1213",
@@ -1111,7 +1579,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fùyìn"
-      }
+      },
+      "examples": [
+        {
+          "text": "请帮我复印一下护照。",
+          "translation": "여권을 복사해 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1215",
@@ -1125,7 +1599,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fùzé"
-      }
+      },
+      "examples": [
+        {
+          "text": "谁负责安排这次活动？",
+          "translation": "누가 이번 활동의 준비를 담당하나요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1218",
@@ -1139,7 +1619,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gǎi"
-      }
+      },
+      "examples": [
+        {
+          "text": "请把错误的地方改一下。",
+          "translation": "틀린 곳을 고쳐 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1219",
@@ -1153,7 +1639,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gǎibiàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这次旅行改变了我的想法。",
+          "translation": "이번 여행은 제 생각을 바꿨어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1221",
@@ -1167,7 +1659,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gānbēi"
-      }
+      },
+      "examples": [
+        {
+          "text": "为我们的成功干杯！",
+          "translation": "우리의 성공을 위해 건배!"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1222",
@@ -1181,7 +1679,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我得赶最后一班地铁。",
+          "translation": "마지막 지하철을 타야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1223",
@@ -1195,7 +1699,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我以前不敢一个人旅行。",
+          "translation": "저는 예전에 감히 혼자 여행하지 못했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1231",
@@ -1209,7 +1719,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gǎnshàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们终于赶上了最后一班车。",
+          "translation": "우리는 마침내 막차를 탔어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1232",
@@ -1223,7 +1739,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gǎnshòu"
-      }
+      },
+      "examples": [
+        {
+          "text": "这次旅行让我感受到了当地人的热情。",
+          "translation": "이번 여행에서 현지인들의 친절함을 느꼈어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1233",
@@ -1237,7 +1759,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gǎnxiè"
-      }
+      },
+      "examples": [
+        {
+          "text": "非常感谢您的帮助。",
+          "translation": "도움에 정말 감사드립니다."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1234",
@@ -1251,7 +1779,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gànhuór"
-      }
+      },
+      "examples": [
+        {
+          "text": "他每天都要在家干活儿。",
+          "translation": "그는 매일 집에서 일을 해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1240",
@@ -1265,7 +1799,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gāoyú"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个价格高于去年的价格。",
+          "translation": "이 가격은 작년 가격보다 높아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1260",
@@ -1279,7 +1819,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gòu"
-      }
+      },
+      "examples": [
+        {
+          "text": "这些钱够买两张票吗？",
+          "translation": "이 돈으로 표 두 장을 사기에 충분한가요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1261",
@@ -1293,7 +1839,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gòumǎi"
-      }
+      },
+      "examples": [
+        {
+          "text": "您可以在网上购买门票。",
+          "translation": "온라인에서 입장권을 구매할 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1262",
@@ -1307,7 +1859,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gòuwù"
-      }
+      },
+      "examples": [
+        {
+          "text": "我喜欢在当地的商场购物。",
+          "translation": "현지 쇼핑몰에서 쇼핑하는 것을 좋아해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1263",
@@ -1321,7 +1879,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gūjì"
-      }
+      },
+      "examples": [
+        {
+          "text": "我估计他还需要半个小时。",
+          "translation": "그는 아직 30분 정도 더 필요할 것 같아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1265",
@@ -1335,7 +1899,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gǔlì"
-      }
+      },
+      "examples": [
+        {
+          "text": "老师经常鼓励我们多说汉语。",
+          "translation": "선생님은 자주 우리가 중국어를 많이 말하도록 격려하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1268",
@@ -1349,7 +1919,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "guà"
-      }
+      },
+      "examples": [
+        {
+          "text": "请把外套挂在门后。",
+          "translation": "외투를 문 뒤에 걸어 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1270",
@@ -1363,7 +1939,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "guānkàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们在网上观看了比赛。",
+          "translation": "우리는 온라인에서 경기를 관람했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1272",
@@ -1377,7 +1959,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "guǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这件事由谁来管？",
+          "translation": "이 일은 누가 관리하나요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1273",
@@ -1391,7 +1979,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "guǎnlǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "他负责管理这个部门。",
+          "translation": "그는 이 부서의 관리를 담당해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1275",
@@ -1405,7 +1999,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "guǎngbō"
-      }
+      },
+      "examples": [
+        {
+          "text": "我在广播里听到了这个消息。",
+          "translation": "라디오 방송에서 이 소식을 들었어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1277",
@@ -1419,7 +2019,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "guàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们下午去逛商场吧。",
+          "translation": "오후에 쇼핑몰을 둘러보러 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1278",
@@ -1433,7 +2039,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "guīdìng"
-      }
+      },
+      "examples": [
+        {
+          "text": "请按照学校的规定按时上课。",
+          "translation": "학교 규정에 따라 제시간에 수업에 오세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1287",
@@ -1447,7 +2059,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "他在门口喊我的名字。",
+          "translation": "그가 문 앞에서 제 이름을 외쳤어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1297",
@@ -1461,7 +2079,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hòuhuǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我后悔没有早点儿学汉语。",
+          "translation": "중국어를 더 일찍 배우지 않은 것을 후회해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1303",
@@ -1475,7 +2099,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huáiyí"
-      }
+      },
+      "examples": [
+        {
+          "text": "我怀疑这个消息不是真的。",
+          "translation": "이 소식이 사실이 아닌 것 같아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1306",
@@ -1489,7 +2119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huànchéng"
-      }
+      },
+      "examples": [
+        {
+          "text": "请在下一站换乘二号线。",
+          "translation": "다음 역에서 2호선으로 환승하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1307",
@@ -1503,7 +2139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huífù"
-      }
+      },
+      "examples": [
+        {
+          "text": "收到邮件后请及时回复。",
+          "translation": "이메일을 받은 후 제때 회신하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1308",
@@ -1517,7 +2159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huíxìn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我已经给朋友回信了。",
+          "translation": "친구에게 이미 답장을 썼어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1309",
@@ -1531,7 +2179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huíyì"
-      }
+      },
+      "examples": [
+        {
+          "text": "看到这些照片，我回忆起了过去的生活。",
+          "translation": "이 사진들을 보니 지난 생활이 떠올랐어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1311",
@@ -1545,7 +2199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huó"
-      }
+      },
+      "examples": [
+        {
+          "text": "这些活我一个人做不完。",
+          "translation": "이 일들을 저 혼자 다 할 수 없어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1312",
@@ -1559,7 +2219,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huódòng"
-      }
+      },
+      "examples": [
+        {
+          "text": "学校经常举办文化活动。",
+          "translation": "학교는 자주 문화 활동을 개최해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1316",
@@ -1573,7 +2239,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huòdé"
-      }
+      },
+      "examples": [
+        {
+          "text": "她通过努力获得了奖学金。",
+          "translation": "그녀는 노력해서 장학금을 받았어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1317",
@@ -1587,7 +2259,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huòjiǎng"
-      }
+      },
+      "examples": [
+        {
+          "text": "他在比赛中获奖了。",
+          "translation": "그는 경기에서 수상했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1318",
@@ -1601,7 +2279,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huòqǔ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们可以从网上获取资料。",
+          "translation": "인터넷에서 자료를 얻을 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1324",
@@ -1615,7 +2299,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jīlěi"
-      }
+      },
+      "examples": [
+        {
+          "text": "多阅读可以积累知识。",
+          "translation": "많이 읽으면 지식을 쌓을 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1328",
@@ -1629,7 +2319,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jì"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想给家人寄一些礼物。",
+          "translation": "가족에게 선물을 좀 보내고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1332",
@@ -1643,7 +2339,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jìxù"
-      }
+      },
+      "examples": [
+        {
+          "text": "休息一会儿，我们继续学习。",
+          "translation": "잠깐 쉬었다가 공부를 계속해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1334",
@@ -1657,7 +2359,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiābān"
-      }
+      },
+      "examples": [
+        {
+          "text": "我今天需要加班。",
+          "translation": "오늘 야근해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1336",
@@ -1671,7 +2379,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiākuài"
-      }
+      },
+      "examples": [
+        {
+          "text": "请加快速度，否则会迟到。",
+          "translation": "속도를 높이세요. 그렇지 않으면 늦어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1337",
@@ -1685,7 +2399,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiāqiáng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们需要加强口语练习。",
+          "translation": "회화 연습을 강화해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1338",
@@ -1699,7 +2419,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiārù"
-      }
+      },
+      "examples": [
+        {
+          "text": "欢迎你加入我们的学习小组。",
+          "translation": "우리 학습 그룹에 가입한 것을 환영해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1342",
@@ -1713,7 +2439,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiāyóu"
-      }
+      },
+      "examples": [
+        {
+          "text": "明天考试，加油！",
+          "translation": "내일 시험, 힘내요!"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1349",
@@ -1727,7 +2459,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "请从这个价格里减去十元。",
+          "translation": "이 가격에서 10위안을 빼 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1350",
@@ -1741,7 +2479,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiǎnqīng"
-      }
+      },
+      "examples": [
+        {
+          "text": "运动可以减轻压力。",
+          "translation": "운동은 스트레스를 줄일 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1351",
@@ -1755,7 +2499,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiǎnshǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们应该减少浪费。",
+          "translation": "낭비를 줄여야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1352",
@@ -1769,7 +2519,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiànshēn"
-      }
+      },
+      "examples": [
+        {
+          "text": "他下班后经常去健身。",
+          "translation": "그는 퇴근 후 자주 운동하러 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1354",
@@ -1783,7 +2539,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiànyì"
-      }
+      },
+      "examples": [
+        {
+          "text": "我建议你先休息一下。",
+          "translation": "먼저 잠깐 쉬는 것을 권해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1362",
@@ -1797,7 +2559,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "最近气温降得很快。",
+          "translation": "최근 기온이 빠르게 떨어져요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1363",
@@ -1811,7 +2579,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiàngdī"
-      }
+      },
+      "examples": [
+        {
+          "text": "请把空调的温度降低一点儿。",
+          "translation": "에어컨 온도를 조금 낮춰 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1364",
@@ -1825,7 +2599,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiàngjià"
-      }
+      },
+      "examples": [
+        {
+          "text": "这件衣服已经降价了。",
+          "translation": "이 옷은 이미 가격이 내렸어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1365",
@@ -1839,7 +2619,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiàngluò"
-      }
+      },
+      "examples": [
+        {
+          "text": "飞机已经安全降落了。",
+          "translation": "비행기는 이미 안전하게 착륙했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1366",
@@ -1853,7 +2639,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiàngwēn"
-      }
+      },
+      "examples": [
+        {
+          "text": "明天会降温，记得多穿衣服。",
+          "translation": "내일 기온이 내려가니 옷을 더 입는 것을 잊지 마세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1367",
@@ -1867,7 +2659,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiāo"
-      }
+      },
+      "examples": [
+        {
+          "text": "请在星期五以前交作业。",
+          "translation": "금요일 전에 숙제를 제출하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1370",
@@ -1881,7 +2679,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiāoliú"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们经常用汉语交流。",
+          "translation": "우리는 자주 중국어로 대화해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1378",
@@ -1895,7 +2699,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiàozuò"
-      }
+      },
+      "examples": [
+        {
+          "text": "这种运动叫作网球。",
+          "translation": "이 운동은 테니스라고 불려요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1380",
@@ -1909,7 +2719,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiēshòu"
-      }
+      },
+      "examples": [
+        {
+          "text": "我愿意接受你的建议。",
+          "translation": "당신의 제안을 기꺼이 받아들일게요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1381",
@@ -1923,7 +2739,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiēzhe"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们先复习词语，接着练习对话。",
+          "translation": "먼저 단어를 복습하고 이어서 대화를 연습해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1384",
@@ -1937,7 +2759,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiéyuē"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们应该节约用水。",
+          "translation": "물을 절약해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1385",
@@ -1951,7 +2779,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiézhàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "服务员，请帮我结账。",
+          "translation": "직원분, 계산해 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1386",
@@ -1965,7 +2799,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiěshì"
-      }
+      },
+      "examples": [
+        {
+          "text": "请解释一下这个词的意思。",
+          "translation": "이 단어의 뜻을 설명해 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1392",
@@ -1979,7 +2819,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jìnrù"
-      }
+      },
+      "examples": [
+        {
+          "text": "请从这个门进入大厅。",
+          "translation": "이 문으로 로비에 들어가세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1393",
@@ -1993,7 +2839,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jìnxíng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们正在进行最后的检查。",
+          "translation": "우리는 마지막 검사를 진행하고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1394",
@@ -2007,7 +2859,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jìnzhǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里禁止停车。",
+          "translation": "여기는 주차 금지예요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1398",
@@ -2021,7 +2879,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jīnglì"
-      }
+      },
+      "examples": [
+        {
+          "text": "这次旅行是一段特别的经历。",
+          "translation": "이번 여행은 특별한 경험이었어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1405",
@@ -2035,7 +2899,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jìngzhēng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这些公司之间的竞争很大。",
+          "translation": "이 회사들 사이의 경쟁은 치열해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1409",
@@ -2049,7 +2919,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jǔ"
-      }
+      },
+      "examples": [
+        {
+          "text": "如果有问题，请举手。",
+          "translation": "질문이 있으면 손을 들어 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1410",
@@ -2063,7 +2939,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jǔbàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "学校下个月将举办运动会。",
+          "translation": "학교는 다음 달 운동회를 개최할 예정이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1411",
@@ -2077,7 +2959,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jǔlì"
-      }
+      },
+      "examples": [
+        {
+          "text": "老师举例说明了这个问题。",
+          "translation": "선생님이 예를 들어 이 문제를 설명했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1412",
@@ -2091,7 +2979,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jǔxíng"
-      }
+      },
+      "examples": [
+        {
+          "text": "会议将在下午三点举行。",
+          "translation": "회의는 오후 세 시에 열릴 예정이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1413",
@@ -2105,7 +2999,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jù"
-      }
+      },
+      "examples": [
+        {
+          "text": "周末我们找个地方聚一聚吧。",
+          "translation": "주말에 어디 모여서 만나요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1414",
@@ -2119,7 +3019,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jùcān"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们部门今天晚上要一起聚餐。",
+          "translation": "우리 부서는 오늘 저녁 함께 회식해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1415",
@@ -2133,7 +3039,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jùhuì"
-      }
+      },
+      "examples": [
+        {
+          "text": "我明天要参加朋友的聚会。",
+          "translation": "내일 친구 모임에 참석해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1416",
@@ -2147,7 +3059,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jùjué"
-      }
+      },
+      "examples": [
+        {
+          "text": "他拒绝了我的邀请。",
+          "translation": "그는 제 초대를 거절했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1417",
@@ -2161,7 +3079,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jùlí"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里距离机场还有十公里。",
+          "translation": "여기서 공항까지 아직 10킬로미터 남았어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1421",
@@ -2175,7 +3099,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "妈妈正在厨房烤面包。",
+          "translation": "엄마가 주방에서 빵을 굽고 계세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1422",
@@ -2189,7 +3119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kǎolǜ"
-      }
+      },
+      "examples": [
+        {
+          "text": "这件事需要认真考虑。",
+          "translation": "이 일은 진지하게 고려해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1427",
@@ -2203,7 +3139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "ké"
-      }
+      },
+      "examples": [
+        {
+          "text": "他咳了几声就停下来了。",
+          "translation": "그는 몇 번 기침하고 멈췄어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1428",
@@ -2217,7 +3159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "késou"
-      }
+      },
+      "examples": [
+        {
+          "text": "我最近一直咳嗽，需要看医生。",
+          "translation": "요즘 계속 기침해서 진료를 받아야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1435",
@@ -2231,7 +3179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kěndìng"
-      }
+      },
+      "examples": [
+        {
+          "text": "只要坚持练习，肯定能提高水平。",
+          "translation": "꾸준히 연습하면 분명 실력이 향상될 거예요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1438",
@@ -2245,7 +3199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kǒngpà"
-      }
+      },
+      "examples": [
+        {
+          "text": "恐怕我今天不能按时到了。",
+          "translation": "아마 오늘 제시간에 도착하지 못할 것 같아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1439",
@@ -2259,7 +3219,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kòng"
-      }
+      },
+      "examples": [
+        {
+          "text": "你明天下午有空吗？",
+          "translation": "내일 오후에 시간이 있나요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1447",
@@ -2273,7 +3239,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lā"
-      }
+      },
+      "examples": [
+        {
+          "text": "请拉一下门，不要推。",
+          "translation": "문을 밀지 말고 당겨 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1450",
@@ -2287,7 +3259,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "láibují"
-      }
+      },
+      "examples": [
+        {
+          "text": "现在出发，恐怕来不及登机了。",
+          "translation": "지금 출발하면 탑승하기 어려울 것 같아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1451",
@@ -2301,7 +3279,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "láidejí"
-      }
+      },
+      "examples": [
+        {
+          "text": "还有半个小时，我们来得及。",
+          "translation": "아직 30분 있으니 제때 갈 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1453",
@@ -2315,7 +3299,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "làngfèi"
-      }
+      },
+      "examples": [
+        {
+          "text": "不要浪费时间，赶紧开始吧。",
+          "translation": "시간을 낭비하지 말고 서둘러 시작해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1460",
@@ -2329,7 +3319,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lǐfà"
-      }
+      },
+      "examples": [
+        {
+          "text": "我周末打算去理发。",
+          "translation": "주말에 머리를 자르러 갈 계획이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1461",
@@ -2343,7 +3339,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lǐjiě"
-      }
+      },
+      "examples": [
+        {
+          "text": "我完全理解你的心情。",
+          "translation": "당신의 마음을 충분히 이해해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1466",
@@ -2357,7 +3359,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lìrú"
-      }
+      },
+      "examples": [
+        {
+          "text": "例如，我们可以选择坐地铁。",
+          "translation": "예를 들어 지하철을 타는 것을 선택할 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1470",
@@ -2371,7 +3379,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "liánxì"
-      }
+      },
+      "examples": [
+        {
+          "text": "有问题请及时联系我。",
+          "translation": "문제가 있으면 바로 연락하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1472",
@@ -2385,7 +3399,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "liáng"
-      }
+      },
+      "examples": [
+        {
+          "text": "护士正在给病人量体温。",
+          "translation": "간호사가 환자의 체온을 재고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1475",
@@ -2399,7 +3419,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "liè"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们坐这一列火车去北京。",
+          "translation": "우리는 이 열차를 타고 베이징에 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1482",
@@ -2413,7 +3439,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "liú"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想在这里多留几天。",
+          "translation": "여기에서 며칠 더 머물고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1483",
@@ -2427,7 +3459,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "liú"
-      }
+      },
+      "examples": [
+        {
+          "text": "这条河流向大海。",
+          "translation": "이 강은 바다로 흘러가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1485",
@@ -2441,7 +3479,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "liúxia"
-      }
+      },
+      "examples": [
+        {
+          "text": "请留下你的电话号码。",
+          "translation": "전화번호를 남겨 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1486",
@@ -2455,7 +3499,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "liúxíng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这种衣服最近很流行。",
+          "translation": "이런 옷이 요즘 유행이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1487",
@@ -2469,7 +3519,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lùguò"
-      }
+      },
+      "examples": [
+        {
+          "text": "我下班时路过这家商店。",
+          "translation": "퇴근할 때 이 가게를 지나가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1490",
@@ -2483,7 +3539,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lǚxíng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我喜欢和朋友一起旅行。",
+          "translation": "친구와 함께 여행하는 것을 좋아해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1493",
@@ -2497,7 +3559,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "luò"
-      }
+      },
+      "examples": [
+        {
+          "text": "秋天树上的叶子落了下来。",
+          "translation": "가을에 나뭇잎이 떨어졌어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1506",
@@ -2511,7 +3579,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "mèngxiǎng"
-      }
+      },
+      "examples": [
+        {
+          "text": "她的梦想是成为一名教师。",
+          "translation": "그녀의 꿈은 교사가 되는 것이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1508",
@@ -2525,7 +3599,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "miǎnfèi"
-      }
+      },
+      "examples": [
+        {
+          "text": "儿童可以免费入场。",
+          "translation": "어린이는 무료로 입장할 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1509",
@@ -2539,7 +3619,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "miànduì"
-      }
+      },
+      "examples": [
+        {
+          "text": "面对困难，我们应该勇敢一点儿。",
+          "translation": "어려움에 직면했을 때 좀 더 용기를 내야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1510",
@@ -2553,7 +3639,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "miànshì"
-      }
+      },
+      "examples": [
+        {
+          "text": "我明天要去一家公司面试。",
+          "translation": "내일 회사에 면접을 보러 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1526",
@@ -2567,7 +3659,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nánwàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这是一段难忘的旅行经历。",
+          "translation": "이것은 잊기 어려운 여행 경험이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1532",
@@ -2581,7 +3679,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nénggòu"
-      }
+      },
+      "examples": [
+        {
+          "text": "我相信你能够完成这个任务。",
+          "translation": "당신이 이 과제를 마칠 수 있다고 믿어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1538",
@@ -2595,7 +3699,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nòng"
-      }
+      },
+      "examples": [
+        {
+          "text": "你能帮我把电脑弄好吗？",
+          "translation": "컴퓨터를 제대로 작동하게 해 줄 수 있나요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1542",
@@ -2609,7 +3719,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "pāi"
-      }
+      },
+      "examples": [
+        {
+          "text": "请帮我拍一张照片。",
+          "translation": "사진 한 장 찍어 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1543",
@@ -2623,7 +3739,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "pái"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们坐在第一排。",
+          "translation": "우리는 첫 번째 줄에 앉아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1545",
@@ -2637,7 +3759,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "páiduì"
-      }
+      },
+      "examples": [
+        {
+          "text": "买门票的人正在排队。",
+          "translation": "입장권을 사는 사람들이 줄을 서고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1548",
@@ -2651,7 +3779,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "pànduàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们需要根据实际情况判断。",
+          "translation": "실제 상황을 바탕으로 판단해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1549",
@@ -2665,7 +3799,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "péi"
-      }
+      },
+      "examples": [
+        {
+          "text": "周末我陪妈妈去医院。",
+          "translation": "주말에 엄마와 함께 병원에 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1550",
@@ -2679,7 +3819,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "pīpíng"
-      }
+      },
+      "examples": [
+        {
+          "text": "老师批评了没有完成作业的学生。",
+          "translation": "선생님은 숙제를 끝내지 않은 학생을 꾸짖었어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1558",
@@ -2693,7 +3839,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "pò"
-      }
+      },
+      "examples": [
+        {
+          "text": "我的书包破了，需要买一个新的。",
+          "translation": "책가방이 찢어져서 새것을 사야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1569",
@@ -2707,7 +3859,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qǐdào"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个方法起到了很大的作用。",
+          "translation": "이 방법은 큰 역할을 했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1576",
@@ -2721,7 +3879,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qiānzhèng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我正在申请旅游签证。",
+          "translation": "관광 비자를 신청하고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1580",
@@ -2735,7 +3899,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qiāo"
-      }
+      },
+      "examples": [
+        {
+          "text": "进办公室前请先敲门。",
+          "translation": "사무실에 들어가기 전에 먼저 노크하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1590",
@@ -2749,7 +3919,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qìngzhù"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们一起庆祝她的生日。",
+          "translation": "우리는 함께 그녀의 생일을 축하해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1594",
@@ -2763,7 +3939,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qūbié"
-      }
+      },
+      "examples": [
+        {
+          "text": "这两个词有什么区别？",
+          "translation": "이 두 단어는 어떤 차이가 있나요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1595",
@@ -2777,7 +3959,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qǔ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我去银行取一点儿现金。",
+          "translation": "은행에 현금을 좀 찾으러 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1596",
@@ -2791,7 +3979,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qǔdé"
-      }
+      },
+      "examples": [
+        {
+          "text": "经过努力，她取得了好成绩。",
+          "translation": "노력 끝에 그녀는 좋은 성적을 얻었어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1597",
@@ -2805,7 +3999,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qǔxiāo"
-      }
+      },
+      "examples": [
+        {
+          "text": "因为天气不好，航班取消了。",
+          "translation": "날씨가 나빠 항공편이 취소됐어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1603",
@@ -2819,7 +4019,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "quē"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个计划还缺一些资料。",
+          "translation": "이 계획에는 아직 자료가 좀 부족해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1605",
@@ -2833,7 +4039,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "quēshǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "如果缺少练习，水平就很难提高。",
+          "translation": "연습이 부족하면 실력이 향상되기 어려워요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1615",
@@ -2847,7 +4059,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "rēng"
-      }
+      },
+      "examples": [
+        {
+          "text": "不要把垃圾扔在地上。",
+          "translation": "쓰레기를 바닥에 버리지 마세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1622",
@@ -2861,7 +4079,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "rù"
-      }
+      },
+      "examples": [
+        {
+          "text": "请勿入内。",
+          "translation": "들어가지 마세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1624",
@@ -2875,7 +4099,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "rùxué"
-      }
+      },
+      "examples": [
+        {
+          "text": "孩子今年九月入学。",
+          "translation": "아이가 올해 9월에 입학해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1625",
@@ -2889,7 +4119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "rùzhù"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们下午三点可以入住。",
+          "translation": "우리는 오후 세 시에 체크인할 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1626",
@@ -2903,7 +4139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "sànbù"
-      }
+      },
+      "examples": [
+        {
+          "text": "吃完晚饭后，我们经常去散步。",
+          "translation": "저녁 식사 후 자주 산책하러 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1627",
@@ -2917,7 +4159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "sǎomǎ"
-      }
+      },
+      "examples": [
+        {
+          "text": "您可以扫码支付。",
+          "translation": "QR 코드를 스캔해서 결제할 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1629",
@@ -2931,7 +4179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shāngliang"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个问题需要和家人商量一下。",
+          "translation": "이 문제는 가족과 좀 상의해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1632",
@@ -2945,7 +4199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shàngmén"
-      }
+      },
+      "examples": [
+        {
+          "text": "这家公司可以上门修理洗衣机。",
+          "translation": "이 회사는 방문해서 세탁기를 수리해 줘요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1644",
@@ -2959,7 +4219,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shēnqǐng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想申请一份奖学金。",
+          "translation": "장학금을 신청하고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1646",
@@ -2973,7 +4239,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shēng"
-      }
+      },
+      "examples": [
+        {
+          "text": "她去年生了一个孩子。",
+          "translation": "그녀는 작년에 아이를 낳았어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1651",
@@ -2987,7 +4259,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shèng"
-      }
+      },
+      "examples": [
+        {
+          "text": "冰箱里还剩两个苹果。",
+          "translation": "냉장고에 사과가 두 개 남아 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1652",
@@ -3001,7 +4279,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shībài"
-      }
+      },
+      "examples": [
+        {
+          "text": "失败以后，他没有放弃。",
+          "translation": "실패한 후에도 그는 포기하지 않았어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1654",
@@ -3015,7 +4299,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shīqù"
-      }
+      },
+      "examples": [
+        {
+          "text": "我不想失去这次机会。",
+          "translation": "이번 기회를 잃고 싶지 않아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1656",
@@ -3029,7 +4319,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shīwàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这次考试的结果让我很失望。",
+          "translation": "이번 시험 결과가 저를 많이 실망시켰어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1666",
@@ -3043,7 +4339,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个消息使我很高兴。",
+          "translation": "이 소식은 저를 기쁘게 했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1668",
@@ -3057,7 +4359,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shǐyòng"
-      }
+      },
+      "examples": [
+        {
+          "text": "请按照说明书使用电脑。",
+          "translation": "설명서에 따라 컴퓨터를 사용하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1671",
@@ -3071,7 +4379,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shìhé"
-      }
+      },
+      "examples": [
+        {
+          "text": "这门课程很适合我。",
+          "translation": "이 과정은 저에게 잘 맞아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1676",
@@ -3085,7 +4399,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shìyìng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我已经适应这里的生活了。",
+          "translation": "저는 이곳 생활에 이미 적응했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1677",
@@ -3099,7 +4419,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shōufèi"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个停车场按小时收费。",
+          "translation": "이 주차장은 시간 단위로 요금을 받아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1678",
@@ -3113,7 +4439,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shōurù"
-      }
+      },
+      "examples": [
+        {
+          "text": "他的收入比以前高了。",
+          "translation": "그의 수입은 전보다 높아졌어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1679",
@@ -3127,7 +4459,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shōushi"
-      }
+      },
+      "examples": [
+        {
+          "text": "出发前请收拾好行李。",
+          "translation": "출발 전에 짐을 잘 정리하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1680",
@@ -3141,7 +4479,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shōutīng"
-      }
+      },
+      "examples": [
+        {
+          "text": "爷爷喜欢收听广播。",
+          "translation": "할아버지는 라디오 방송을 듣는 것을 좋아하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1684",
@@ -3155,7 +4499,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shòubuliǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个房间太热，我受不了。",
+          "translation": "이 방은 너무 더워서 견딜 수 없어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1686",
@@ -3169,7 +4519,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shòushāng"
-      }
+      },
+      "examples": [
+        {
+          "text": "他在比赛中受伤了。",
+          "translation": "그는 경기 중 다쳤어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1687",
@@ -3183,7 +4539,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shū"
-      }
+      },
+      "examples": [
+        {
+          "text": "虽然输了比赛，我们也没有放弃。",
+          "translation": "경기에서 졌지만 포기하지 않았어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1689",
@@ -3197,7 +4559,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shúxi"
-      }
+      },
+      "examples": [
+        {
+          "text": "我对这里的环境还不太熟悉。",
+          "translation": "이곳 환경에 아직 그다지 익숙하지 않아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1700",
@@ -3211,7 +4579,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shuōmíng"
-      }
+      },
+      "examples": [
+        {
+          "text": "请说明你迟到的原因。",
+          "translation": "지각한 이유를 설명하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1703",
@@ -3225,7 +4599,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "sǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "这棵树已经死了。",
+          "translation": "이 나무는 이미 죽었어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1708",
@@ -3239,7 +4619,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "suàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "请帮我算一下一共多少钱。",
+          "translation": "모두 얼마인지 좀 계산해 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1709",
@@ -3253,7 +4639,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "suíbiàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "你可以随便坐。",
+          "translation": "편한 곳에 앉으세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1715",
@@ -3267,7 +4659,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tái"
-      }
+      },
+      "examples": [
+        {
+          "text": "请帮我抬一下这个箱子。",
+          "translation": "이 상자를 들어 올리는 것 좀 도와주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1716",
@@ -3281,7 +4679,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "táitóu"
-      }
+      },
+      "examples": [
+        {
+          "text": "他抬头看了看天空。",
+          "translation": "그는 고개를 들어 하늘을 보았어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1718",
@@ -3295,7 +4699,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tán"
-      }
+      },
+      "examples": [
+        {
+          "text": "她很喜欢弹钢琴。",
+          "translation": "그녀는 피아노 연주를 좋아해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1719",
@@ -3309,7 +4719,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tán"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们谈一谈明天的计划吧。",
+          "translation": "내일 계획에 대해 이야기해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1721",
@@ -3323,7 +4739,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tǎng"
-      }
+      },
+      "examples": [
+        {
+          "text": "他累得只想躺在床上。",
+          "translation": "그는 너무 피곤해서 침대에 눕고만 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1723",
@@ -3337,7 +4759,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tǎolùn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们正在讨论这个问题。",
+          "translation": "우리는 이 문제를 토론하고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1726",
@@ -3351,7 +4779,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tí"
-      }
+      },
+      "examples": [
+        {
+          "text": "我帮你提这个袋子吧。",
+          "translation": "제가 이 봉지를 들어 드릴게요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1727",
@@ -3365,7 +4799,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tíchū"
-      }
+      },
+      "examples": [
+        {
+          "text": "她提出了一个很好的建议。",
+          "translation": "그녀는 아주 좋은 제안을 했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1728",
@@ -3379,7 +4819,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tídào"
-      }
+      },
+      "examples": [
+        {
+          "text": "老师在课堂上提到了这个问题。",
+          "translation": "선생님이 수업 시간에 이 문제를 언급했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1729",
@@ -3393,7 +4839,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tígōng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这家酒店提供免费早餐。",
+          "translation": "이 호텔은 무료 조식을 제공해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1730",
@@ -3407,7 +4859,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tíqián"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们需要提前订机票。",
+          "translation": "미리 비행기표를 예약해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1731",
@@ -3421,7 +4879,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tíxǐng"
-      }
+      },
+      "examples": [
+        {
+          "text": "谢谢你提醒我带护照。",
+          "translation": "여권을 챙기라고 알려 줘서 고마워요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1732",
@@ -3435,7 +4899,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tǐjiǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我明天早上要去医院体检。",
+          "translation": "내일 아침 병원에 건강검진을 받으러 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1735",
@@ -3449,7 +4919,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tiánxiě"
-      }
+      },
+      "examples": [
+        {
+          "text": "请填写这张申请表。",
+          "translation": "이 신청서를 작성하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1739",
@@ -3463,7 +4939,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tíng"
-      }
+      },
+      "examples": [
+        {
+          "text": "雨停了，我们可以出门了。",
+          "translation": "비가 그쳐서 이제 외출할 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1740",
@@ -3477,7 +4959,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tíngchē"
-      }
+      },
+      "examples": [
+        {
+          "text": "师傅，请在这里停车。",
+          "translation": "기사님, 여기에 차를 세워 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1742",
@@ -3491,7 +4979,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tíngzhǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "请停止播放这个视频。",
+          "translation": "이 영상 재생을 중지하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1743",
@@ -3505,7 +4999,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tōng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这条路通向市区。",
+          "translation": "이 길은 시내로 이어져요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1744",
@@ -3519,7 +5019,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tōngguò"
-      }
+      },
+      "examples": [
+        {
+          "text": "我通过了汉语考试。",
+          "translation": "중국어 시험에 합격했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1745",
@@ -3533,7 +5039,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tōngzhī"
-      }
+      },
+      "examples": [
+        {
+          "text": "如果时间有变化，请及时通知我。",
+          "translation": "시간이 바뀌면 바로 알려 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1755",
@@ -3547,7 +5059,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tuī"
-      }
+      },
+      "examples": [
+        {
+          "text": "请不要推门，要拉门。",
+          "translation": "문을 밀지 말고 당기세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1756",
@@ -3561,7 +5079,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tuīchí"
-      }
+      },
+      "examples": [
+        {
+          "text": "因为天气不好，会议推迟了。",
+          "translation": "날씨가 좋지 않아 회의가 미뤄졌어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1757",
@@ -3575,7 +5099,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tuīchū"
-      }
+      },
+      "examples": [
+        {
+          "text": "这家公司推出了新的商品。",
+          "translation": "이 회사가 새 상품을 출시했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1758",
@@ -3589,7 +5119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tuō"
-      }
+      },
+      "examples": [
+        {
+          "text": "进门前请脱鞋。",
+          "translation": "들어오기 전에 신발을 벗으세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1760",
@@ -3603,7 +5139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wàichū"
-      }
+      },
+      "examples": [
+        {
+          "text": "外出时请注意安全。",
+          "translation": "외출할 때 안전에 주의하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1763",
@@ -3617,7 +5159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǎn’ān"
-      }
+      },
+      "examples": [
+        {
+          "text": "晚安，明天见！",
+          "translation": "잘 자요, 내일 봐요!"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1765",
@@ -3631,7 +5179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǎnggòu"
-      }
+      },
+      "examples": [
+        {
+          "text": "网购给我们的生活带来了方便。",
+          "translation": "온라인 쇼핑은 생활에 편리함을 가져왔어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1771",
@@ -3645,7 +5199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wéi"
-      }
+      },
+      "examples": [
+        {
+          "text": "这次考试的满分为一百分。",
+          "translation": "이번 시험의 만점은 100점이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1776",
@@ -3659,7 +5219,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wén"
-      }
+      },
+      "examples": [
+        {
+          "text": "我闻到了面包的香味。",
+          "translation": "빵 냄새를 맡았어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1780",
@@ -3673,7 +5239,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wūrǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "垃圾会污染水和空气。",
+          "translation": "쓰레기는 물과 공기를 오염시켜요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1781",
@@ -3687,7 +5259,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wú"
-      }
+      },
+      "examples": [
+        {
+          "text": "酒店无空房。",
+          "translation": "호텔에 빈 객실이 없어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1782",
@@ -3701,7 +5279,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wúfǎ"
-      }
+      },
+      "examples": [
+        {
+          "text": "因为手机出了问题，我无法支付。",
+          "translation": "휴대전화에 문제가 생겨 결제할 수 없어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1786",
@@ -3715,7 +5299,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wùhuì"
-      }
+      },
+      "examples": [
+        {
+          "text": "你误会我的意思了。",
+          "translation": "제 뜻을 오해했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1787",
@@ -3729,7 +5319,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xī"
-      }
+      },
+      "examples": [
+        {
+          "text": "请慢慢吸气。",
+          "translation": "천천히 숨을 들이마시세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1790",
@@ -3743,7 +5339,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīyǐn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里的美景吸引了很多游客。",
+          "translation": "이곳의 아름다운 경치가 많은 관광객을 끌어들였어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1793",
@@ -3757,7 +5359,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiàjiàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "最近的气温下降了。",
+          "translation": "최근 기온이 내려갔어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1798",
@@ -3771,7 +5379,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiànmù"
-      }
+      },
+      "examples": [
+        {
+          "text": "我很羡慕你的汉语水平。",
+          "translation": "당신의 중국어 실력이 부러워요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1801",
@@ -3785,7 +5399,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiànyǒu"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们可以先使用现有的资料。",
+          "translation": "먼저 기존 자료를 사용할 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1803",
@@ -3799,7 +5419,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiāngbǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "与去年相比，今年的游客更多。",
+          "translation": "작년과 비교하면 올해 관광객이 더 많아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1808",
@@ -3813,7 +5439,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiǎng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我的手机突然响了。",
+          "translation": "휴대전화가 갑자기 울렸어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1827",
@@ -3827,7 +5459,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xǐng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我今天早上六点就醒了。",
+          "translation": "오늘 아침 여섯 시에 이미 잠에서 깼어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1834",
@@ -3841,7 +5479,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiū"
-      }
+      },
+      "examples": [
+        {
+          "text": "我的电脑坏了，需要修一下。",
+          "translation": "컴퓨터가 고장 나서 좀 고쳐야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1835",
@@ -3855,7 +5499,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiūlǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "这台洗衣机需要修理。",
+          "translation": "이 세탁기는 수리해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1839",
@@ -3869,7 +5519,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yā"
-      }
+      },
+      "examples": [
+        {
+          "text": "不要把重的东西压在书上。",
+          "translation": "무거운 물건을 책 위에 눌러 놓지 마세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1846",
@@ -3883,7 +5539,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yánjiū"
-      }
+      },
+      "examples": [
+        {
+          "text": "他正在研究中国的历史。",
+          "translation": "그는 중국의 역사를 연구하고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1849",
@@ -3897,7 +5559,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "他在这部电影里演一位医生。",
+          "translation": "그는 이 영화에서 의사 역할을 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1850",
@@ -3911,7 +5579,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǎnchàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "她将在晚会上演唱一首歌。",
+          "translation": "그녀는 저녁 행사에서 노래 한 곡을 부를 예정이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1851",
@@ -3925,7 +5599,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǎnchū"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们去剧院看演出吧。",
+          "translation": "극장에 공연 보러 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1856",
@@ -3939,7 +5619,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǎngchéng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我养成了每天读书的习惯。",
+          "translation": "매일 책을 읽는 습관을 들였어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1858",
@@ -3953,7 +5639,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yāoqǐng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想邀请你参加我的生日聚会。",
+          "translation": "제 생일 모임에 당신을 초대하고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1872",
@@ -3967,7 +5659,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǐnqǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个消息引起了大家的关注。",
+          "translation": "이 소식은 모두의 관심을 불러일으켰어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1874",
@@ -3981,7 +5679,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yíng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们队终于赢了比赛。",
+          "translation": "우리 팀이 마침내 경기에서 이겼어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1875",
@@ -3995,7 +5699,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yíngdé"
-      }
+      },
+      "examples": [
+        {
+          "text": "他赢得了大家的尊重。",
+          "translation": "그는 모두의 존중을 얻었어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1876",
@@ -4009,7 +5719,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yìngpìn"
-      }
+      },
+      "examples": [
+        {
+          "text": "她打算去这家公司应聘。",
+          "translation": "그녀는 이 회사에 취업 지원할 계획이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1879",
@@ -4023,7 +5739,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yònglái"
-      }
+      },
+      "examples": [
+        {
+          "text": "这台电脑是用来办公的。",
+          "translation": "이 컴퓨터는 업무용이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1880",
@@ -4037,7 +5759,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yòngyú"
-      }
+      },
+      "examples": [
+        {
+          "text": "这些资料主要用于教学。",
+          "translation": "이 자료들은 주로 교육에 사용돼요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1887",
@@ -4051,7 +5779,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yóuwán"
-      }
+      },
+      "examples": [
+        {
+          "text": "假期我们去海边游玩。",
+          "translation": "휴가에 바닷가에 놀러 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1892",
@@ -4065,7 +5799,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒuxiào"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个办法对提高听力很有效。",
+          "translation": "이 방법은 청취력 향상에 효과적이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1894",
@@ -4079,7 +5819,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒuzhe"
-      }
+      },
+      "examples": [
+        {
+          "text": "这座城市有着丰富的文化。",
+          "translation": "이 도시는 풍부한 문화를 가지고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1899",
@@ -4093,7 +5839,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yùxí"
-      }
+      },
+      "examples": [
+        {
+          "text": "上课前请预习下一课。",
+          "translation": "수업 전에 다음 과를 예습하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1901",
@@ -4107,7 +5859,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yuánliàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "对不起，请原谅我的错误。",
+          "translation": "죄송해요, 제 실수를 용서해 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1903",
@@ -4121,7 +5879,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yuǎnlí"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想住在远离市中心的地方。",
+          "translation": "시내 중심에서 멀리 떨어진 곳에 살고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1906",
@@ -4135,7 +5899,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yuē"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们约在下午三点见面。",
+          "translation": "우리는 오후 세 시에 만나기로 약속했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1907",
@@ -4149,7 +5919,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yuēhuì"
-      }
+      },
+      "examples": [
+        {
+          "text": "我晚上有一个约会。",
+          "translation": "저녁에 약속이 하나 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1909",
@@ -4163,7 +5939,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yuèdú"
-      }
+      },
+      "examples": [
+        {
+          "text": "每天阅读可以提高汉语水平。",
+          "translation": "매일 독서하면 중국어 실력을 높일 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1912",
@@ -4177,7 +5959,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǔnxǔ"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里不允许停车。",
+          "translation": "여기서는 주차가 허용되지 않아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1915",
@@ -4191,7 +5979,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zàishuō"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天太晚了，这件事明天再说吧。",
+          "translation": "오늘은 너무 늦었으니 이 일은 내일 다시 이야기해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1917",
@@ -4205,7 +5999,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zàntíng"
-      }
+      },
+      "examples": [
+        {
+          "text": "请暂停播放这个视频。",
+          "translation": "이 영상 재생을 잠시 중지하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1921",
@@ -4219,7 +6019,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zēngjiā"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想增加每天的学习时间。",
+          "translation": "매일 공부하는 시간을 늘리고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1922",
@@ -4233,7 +6039,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zēngzhǎng"
-      }
+      },
+      "examples": [
+        {
+          "text": "近年来游客人数不断增长。",
+          "translation": "최근 몇 년간 관광객 수가 계속 증가하고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1923",
@@ -4247,7 +6059,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhāopìn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这家公司正在招聘教师。",
+          "translation": "이 회사는 교사를 채용하고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1924",
@@ -4261,7 +6079,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zháo"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个地方太高，我够不着。",
+          "translation": "이곳은 너무 높아서 손이 닿지 않아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1925",
@@ -4275,7 +6099,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zháohuǒ"
-      }
+      },
+      "examples": [
+        {
+          "text": "厨房着火了，快离开房间！",
+          "translation": "주방에 불이 났으니 빨리 방에서 나가세요!"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1930",
@@ -4289,7 +6119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhěnglǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我正在整理旅行时拍的照片。",
+          "translation": "여행 때 찍은 사진을 정리하고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1935",
@@ -4303,7 +6139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèngmíng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个结果证明了你的看法是对的。",
+          "translation": "이 결과는 당신의 견해가 맞다는 것을 증명해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1939",
@@ -4317,7 +6159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhīchí"
-      }
+      },
+      "examples": [
+        {
+          "text": "谢谢家人一直支持我。",
+          "translation": "항상 저를 응원해 준 가족에게 감사해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1940",
@@ -4331,7 +6179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhīfù"
-      }
+      },
+      "examples": [
+        {
+          "text": "请问可以扫码支付吗？",
+          "translation": "QR 코드를 스캔해서 결제해도 되나요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1946",
@@ -4345,7 +6199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhí"
-      }
+      },
+      "examples": [
+        {
+          "text": "这幅画值多少钱？",
+          "translation": "이 그림은 얼마의 가치가 있나요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1947",
@@ -4359,7 +6219,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhídé"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个地方很值得去看看。",
+          "translation": "이곳은 가 볼 가치가 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1951",
@@ -4373,7 +6239,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "他指着地图给我看。",
+          "translation": "그가 지도를 가리키며 제게 보여 줬어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1952",
@@ -4387,7 +6259,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǐchū"
-      }
+      },
+      "examples": [
+        {
+          "text": "老师指出了我作文中的错误。",
+          "translation": "선생님이 제 작문의 오류를 지적하셨어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1959",
@@ -4401,7 +6279,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhòng"
-      }
+      },
+      "examples": [
+        {
+          "text": "爷爷喜欢在院子里种菜。",
+          "translation": "할아버지는 마당에서 채소를 재배하는 것을 좋아하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1962",
@@ -4415,7 +6299,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhòngshì"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们应该重视孩子的健康。",
+          "translation": "아이들의 건강을 중요하게 생각해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1965",
@@ -4429,7 +6319,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhù"
-      }
+      },
+      "examples": [
+        {
+          "text": "祝你考试顺利！",
+          "translation": "시험 잘 보기를 바라요!"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1966",
@@ -4443,7 +6339,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhùhè"
-      }
+      },
+      "examples": [
+        {
+          "text": "祝贺你取得了好成绩！",
+          "translation": "좋은 성적을 얻은 것을 축하해요!"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1970",
@@ -4457,7 +6359,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhuǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "请在前面的路口右转。",
+          "translation": "앞 교차로에서 우회전하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1971",
@@ -4471,7 +6379,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhuǎnfā"
-      }
+      },
+      "examples": [
+        {
+          "text": "请把这条消息转发给大家。",
+          "translation": "이 소식을 모두에게 전달해 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1972",
@@ -4485,7 +6399,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhuǎnjī"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们需要在北京转机。",
+          "translation": "베이징에서 비행기를 갈아타야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1973",
@@ -4499,7 +6419,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhuàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "他通过打工赚了一些钱。",
+          "translation": "그는 아르바이트로 돈을 좀 벌었어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1974",
@@ -4513,7 +6439,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhuāng"
-      }
+      },
+      "examples": [
+        {
+          "text": "请把这些东西装进箱子里。",
+          "translation": "이 물건들을 상자에 담아 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1982",
@@ -4527,7 +6459,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zìxí"
-      }
+      },
+      "examples": [
+        {
+          "text": "晚上我在图书馆自习。",
+          "translation": "저녁에 도서관에서 자습해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1983",
@@ -4541,7 +6479,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zìxìn"
-      }
+      },
+      "examples": [
+        {
+          "text": "多练习以后，她变得更自信了。",
+          "translation": "많이 연습한 후 그녀는 더 자신감을 갖게 됐어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1984",
@@ -4555,7 +6499,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zìxué"
-      }
+      },
+      "examples": [
+        {
+          "text": "我在网上自学汉语。",
+          "translation": "인터넷에서 중국어를 독학해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1985",
@@ -4569,7 +6519,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zǒngjié"
-      }
+      },
+      "examples": [
+        {
+          "text": "请总结一下今天学到的内容。",
+          "translation": "오늘 배운 내용을 정리해 보세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1986",
@@ -4583,7 +6539,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zū"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想在公司附近租一个房间。",
+          "translation": "회사 근처에 방 하나를 빌리고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1989",
@@ -4597,7 +6559,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zūnzhòng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们应该尊重不同的文化。",
+          "translation": "서로 다른 문화를 존중해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1994",
@@ -4611,7 +6579,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zuòmèng"
-      }
+      },
+      "examples": [
+        {
+          "text": "昨天晚上我又做梦了。",
+          "translation": "어제 저녁에 또 꿈을 꿨어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1996",
@@ -4625,7 +6599,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zuòwéi"
-      }
+      },
+      "examples": [
+        {
+          "text": "作为一名教师，他很重视学生的进步。",
+          "translation": "교사로서 그는 학생의 발전을 중요하게 생각해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-verbs-1998",
@@ -4639,7 +6619,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zuòwén"
-      }
+      },
+      "examples": [
+        {
+          "text": "我正在写汉语作文。",
+          "translation": "중국어 작문을 하고 있어요."
+        }
+      ]
     }
   ]
 }

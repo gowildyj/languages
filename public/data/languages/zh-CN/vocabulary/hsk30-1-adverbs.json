@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bù"
-      }
+      },
+      "examples": [
+        {
+          "text": "我不喝茶。",
+          "translation": "저는 차를 마시지 않아요.",
+          "pronunciation": "wǒ bù hē chá"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adverbs-0015",
@@ -33,7 +40,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "búyào"
-      }
+      },
+      "examples": [
+        {
+          "text": "不要说话。",
+          "translation": "말하지 마세요.",
+          "pronunciation": "bú yào shuōhuà"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adverbs-0041",
@@ -47,7 +61,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dōu"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们都是学生。",
+          "translation": "우리는 모두 학생이에요.",
+          "pronunciation": "wǒmen dōu shì xuésheng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adverbs-0053",
@@ -61,7 +82,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fēicháng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我非常高兴。",
+          "translation": "저는 정말 기뻐요.",
+          "pronunciation": "wǒ fēicháng gāoxìng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adverbs-0067",
@@ -75,7 +103,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hái"
-      }
+      },
+      "examples": [
+        {
+          "text": "我还想喝茶。",
+          "translation": "차를 더 마시고 싶어요.",
+          "pronunciation": "wǒ hái xiǎng hē chá"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adverbs-0079",
@@ -89,7 +124,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hěn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我很喜欢中国。",
+          "translation": "저는 중국을 무척 좋아해요.",
+          "pronunciation": "wǒ hěn xǐhuan zhōngguó"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adverbs-0206",
@@ -103,7 +145,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tài"
-      }
+      },
+      "examples": [
+        {
+          "text": "太好了！",
+          "translation": "정말 좋아요!",
+          "pronunciation": "tài hǎo le"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adverbs-0253",
@@ -117,7 +166,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yě"
-      }
+      },
+      "examples": [
+        {
+          "text": "我也喜欢猫。",
+          "translation": "저도 고양이를 좋아해요.",
+          "pronunciation": "wǒ yě xǐhuan māo"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adverbs-0265",
@@ -131,7 +187,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒudiǎnr"
-      }
+      },
+      "examples": [
+        {
+          "text": "我有点儿冷。",
+          "translation": "저는 조금 추워요.",
+          "pronunciation": "wǒ yǒudiǎnr lěng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adverbs-0270",
@@ -145,7 +208,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zài"
-      }
+      },
+      "examples": [
+        {
+          "text": "请再说一下。",
+          "translation": "다시 한번 말씀해 주세요.",
+          "pronunciation": "qǐng zài shuō yíxià"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adverbs-0285",
@@ -159,7 +229,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhēn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个菜真好吃。",
+          "translation": "이 요리는 정말 맛있어요.",
+          "pronunciation": "zhè ge cài zhēn hǎochī"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adverbs-0286",
@@ -173,7 +250,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèngzài"
-      }
+      },
+      "examples": [
+        {
+          "text": "他正在看书。",
+          "translation": "그는 지금 책을 읽고 있어요.",
+          "pronunciation": "tā zhèngzài kàn shū"
+        }
+      ]
     }
   ]
 }

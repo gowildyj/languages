@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "ànzhào"
-      }
+      },
+      "examples": [
+        {
+          "text": "请按照时间表安排活动。",
+          "translation": "시간표에 따라 활동을 준비하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-prepositions-1148",
@@ -33,7 +39,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "děngdào"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们等到雨停了再出门。",
+          "translation": "비가 그칠 때까지 기다렸다가 나가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-prepositions-1176",
@@ -47,7 +59,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "duìyú"
-      }
+      },
+      "examples": [
+        {
+          "text": "对于这个问题，我有不同的看法。",
+          "translation": "이 문제에 대해서 저는 다른 견해를 갖고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-prepositions-1356",
@@ -61,7 +79,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiāng"
-      }
+      },
+      "examples": [
+        {
+          "text": "会议将在明天上午举行。",
+          "translation": "회의는 내일 오전에 열릴 예정이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-prepositions-1469",
@@ -75,7 +99,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lián"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个字连老师都不认识。",
+          "translation": "이 글자는 선생님조차 모르세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-prepositions-1710",
@@ -89,7 +119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "suízhe"
-      }
+      },
+      "examples": [
+        {
+          "text": "随着天气变冷，游客越来越少。",
+          "translation": "날씨가 추워짐에 따라 관광객이 점점 줄어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-prepositions-1884",
@@ -103,7 +139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yóu"
-      }
+      },
+      "examples": [
+        {
+          "text": "这次活动由学校负责安排。",
+          "translation": "이번 활동은 학교가 준비를 담당해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-prepositions-1888",
@@ -117,7 +159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yóuyú"
-      }
+      },
+      "examples": [
+        {
+          "text": "由于交通不便，我们改变了计划。",
+          "translation": "교통이 불편해서 계획을 바꿨어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-prepositions-1897",
@@ -131,7 +179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǔ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想与不同国家的人交流。",
+          "translation": "다양한 나라 사람들과 교류하고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-prepositions-1980",
@@ -145,7 +199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zì"
-      }
+      },
+      "examples": [
+        {
+          "text": "活动自下周一开始。",
+          "translation": "활동은 다음 주 월요일부터 시작해요."
+        }
+      ]
     }
   ]
 }

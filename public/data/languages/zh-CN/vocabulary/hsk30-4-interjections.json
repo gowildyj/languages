@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "ā"
-      }
+      },
+      "examples": [
+        {
+          "text": "啊，原来你也在这里！",
+          "translation": "아, 너도 여기에 있었구나!"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-interjections-1534",
@@ -33,7 +39,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "ǹg"
-      }
+      },
+      "examples": [
+        {
+          "text": "嗯，我同意你的看法。",
+          "translation": "음, 당신의 견해에 동의해요."
+        }
+      ]
     }
   ]
 }

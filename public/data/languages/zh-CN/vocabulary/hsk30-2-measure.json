@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cì"
-      }
+      },
+      "examples": [
+        {
+          "text": "请再说一次。",
+          "translation": "다시 한번 말씀해 주세요.",
+          "pronunciation": "qǐng zài shuō yí cì"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-measure-0366",
@@ -33,7 +40,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiān"
-      }
+      },
+      "examples": [
+        {
+          "text": "我要一间房间。",
+          "translation": "객실 하나 주세요.",
+          "pronunciation": "wǒ yào yì jiān fángjiān"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-measure-0443",
@@ -47,7 +61,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tiáo"
-      }
+      },
+      "examples": [
+        {
+          "text": "我买了一条裤子。",
+          "translation": "바지 한 벌을 샀어요.",
+          "pronunciation": "wǒ mǎi le yì tiáo kùzi"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-2-measure-0453",
@@ -61,7 +82,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wèi"
-      }
+      },
+      "examples": [
+        {
+          "text": "您好，几位？",
+          "translation": "안녕하세요, 몇 분이세요?",
+          "pronunciation": "nín hǎo, jǐ wèi"
+        }
+      ]
     }
   ]
 }

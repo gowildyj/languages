@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wèi"
-      }
+      },
+      "examples": [
+        {
+          "text": "喂，你好！",
+          "translation": "여보세요, 안녕하세요!",
+          "pronunciation": "wéi, nǐ hǎo"
+        }
+      ]
     }
   ]
 }

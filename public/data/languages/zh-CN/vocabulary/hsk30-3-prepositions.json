@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bèi"
-      }
+      },
+      "examples": [
+        {
+          "text": "我的自行车被别人骑走了。",
+          "translation": "제 자전거를 다른 사람이 타고 갔어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-prepositions-0566",
@@ -33,7 +39,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chúle"
-      }
+      },
+      "examples": [
+        {
+          "text": "除了周末，我每天都工作。",
+          "translation": "주말을 제외하고 매일 일해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-prepositions-0656",
@@ -47,7 +59,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "guānyú"
-      }
+      },
+      "examples": [
+        {
+          "text": "这是一本关于中国历史的书。",
+          "translation": "이것은 중국 역사에 관한 책이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-prepositions-0875",
@@ -61,7 +79,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wèi"
-      }
+      },
+      "examples": [
+        {
+          "text": "妈妈为我做了晚饭。",
+          "translation": "엄마가 저를 위해 저녁을 만들어 주셨어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-prepositions-0876",
@@ -75,7 +99,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wèile"
-      }
+      },
+      "examples": [
+        {
+          "text": "为了学好汉语，我每天都练习。",
+          "translation": "중국어를 잘 배우기 위해 매일 연습해요."
+        }
+      ]
     }
   ]
 }

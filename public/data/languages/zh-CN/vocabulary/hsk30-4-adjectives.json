@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "你的表现真棒！",
+          "translation": "당신의 활약이 정말 훌륭해요!"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1019",
@@ -33,7 +39,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bàoqiàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "很抱歉，让您久等了。",
+          "translation": "오래 기다리시게 해서 정말 죄송합니다."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1025",
@@ -47,7 +59,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "běnlái"
-      }
+      },
+      "examples": [
+        {
+          "text": "我本来想坐飞机，后来改了计划。",
+          "translation": "원래 비행기를 타려다가 나중에 계획을 바꿨어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1026",
@@ -61,7 +79,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bèn"
-      }
+      },
+      "examples": [
+        {
+          "text": "别觉得自己笨，多练习就好了。",
+          "translation": "자신이 어리석다고 생각하지 마세요. 많이 연습하면 돼요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1044",
@@ -75,7 +99,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "búbiàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "给您带来不便，我们很抱歉。",
+          "translation": "불편을 드려 죄송합니다."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1056",
@@ -89,7 +119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bùmǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "顾客对这次服务表示不满。",
+          "translation": "고객이 이번 서비스에 불만을 나타냈어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1070",
@@ -103,7 +139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chàdiǎnr"
-      }
+      },
+      "examples": [
+        {
+          "text": "我差点儿错过了最后一班车。",
+          "translation": "하마터면 막차를 놓칠 뻔했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1081",
@@ -117,7 +159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chéngshí"
-      }
+      },
+      "examples": [
+        {
+          "text": "做人应该诚实。",
+          "translation": "사람은 정직해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1085",
@@ -131,7 +179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chí"
-      }
+      },
+      "examples": [
+        {
+          "text": "现在出发还不迟。",
+          "translation": "지금 출발해도 늦지 않아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1105",
@@ -145,7 +199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cū"
-      }
+      },
+      "examples": [
+        {
+          "text": "这棵树的树干很粗。",
+          "translation": "이 나무의 줄기는 아주 굵어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1106",
@@ -159,7 +219,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cūxīn"
-      }
+      },
+      "examples": [
+        {
+          "text": "他因为粗心写错了答案。",
+          "translation": "그는 부주의해서 답을 잘못 썼어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1110",
@@ -173,7 +239,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cuòwù"
-      }
+      },
+      "examples": [
+        {
+          "text": "请检查答案中有没有错误。",
+          "translation": "답안에 오류가 있는지 확인하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1126",
@@ -187,7 +259,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàliàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "图书馆里有大量的学习资料。",
+          "translation": "도서관에는 많은 학습 자료가 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1145",
@@ -201,7 +279,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "déyì"
-      }
+      },
+      "examples": [
+        {
+          "text": "他考了第一名，心里很得意。",
+          "translation": "그는 1등을 해서 마음속으로 뿌듯해했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1149",
@@ -215,7 +299,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dī"
-      }
+      },
+      "examples": [
+        {
+          "text": "这家店的价格比较低。",
+          "translation": "이 가게는 가격이 비교적 낮아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1182",
@@ -229,7 +319,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "duōyàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里的文化丰富多样。",
+          "translation": "이곳의 문화는 풍부하고 다양해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1190",
@@ -243,7 +339,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fán"
-      }
+      },
+      "examples": [
+        {
+          "text": "最近事情太多，我觉得很烦。",
+          "translation": "요즘 일이 너무 많아서 짜증이 나요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1191",
@@ -257,7 +359,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fánnǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "她正在为工作的事情烦恼。",
+          "translation": "그녀는 일 때문에 고민하고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1204",
@@ -271,7 +379,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fēngfù"
-      }
+      },
+      "examples": [
+        {
+          "text": "这位教师有丰富的教学经验。",
+          "translation": "이 교사는 풍부한 교육 경험이 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1214",
@@ -285,7 +399,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fùzá"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个问题比我想的复杂。",
+          "translation": "이 문제는 제가 생각한 것보다 복잡해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1220",
@@ -299,7 +419,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gān"
-      }
+      },
+      "examples": [
+        {
+          "text": "衣服已经干了，可以收起来了。",
+          "translation": "옷이 이미 말라서 거둘 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1225",
@@ -313,7 +439,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gǎndòng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个故事让我很感动。",
+          "translation": "이 이야기는 저를 감동시켰어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1230",
@@ -327,7 +459,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gǎnrén"
-      }
+      },
+      "examples": [
+        {
+          "text": "这是一个非常感人的故事。",
+          "translation": "이것은 매우 감동적인 이야기예요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1238",
@@ -341,7 +479,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gāosù"
-      }
+      },
+      "examples": [
+        {
+          "text": "请在高速公路上小心开车。",
+          "translation": "고속도로에서 조심해서 운전하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1252",
@@ -355,7 +499,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gōnggòng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里有很多公共设施。",
+          "translation": "이곳에는 공공시설이 많아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1259",
@@ -369,7 +519,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gòngtóng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们有一个共同的目标。",
+          "translation": "우리는 공통된 목표가 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1280",
@@ -383,7 +539,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "guójì"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们参加了一次国际会议。",
+          "translation": "우리는 국제 회의에 참가했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1284",
@@ -397,7 +559,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hàixiū"
-      }
+      },
+      "examples": [
+        {
+          "text": "她见到新朋友时有点儿害羞。",
+          "translation": "그녀는 새 친구를 만날 때 조금 부끄러워해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1286",
@@ -411,7 +579,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hánlěng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里的冬天非常寒冷。",
+          "translation": "이곳의 겨울은 아주 추워요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1291",
@@ -425,7 +599,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎohǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "你最近太累了，应该好好休息。",
+          "translation": "요즘 너무 피곤하니 푹 쉬어야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1292",
@@ -439,7 +619,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎoxiào"
-      }
+      },
+      "examples": [
+        {
+          "text": "他讲的故事很好笑。",
+          "translation": "그가 한 이야기는 웃겨요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1293",
@@ -453,7 +639,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hégé"
-      }
+      },
+      "examples": [
+        {
+          "text": "这次考试的成绩合格了。",
+          "translation": "이번 시험 성적은 기준을 충족했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1296",
@@ -467,7 +659,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hòu"
-      }
+      },
+      "examples": [
+        {
+          "text": "冬天要穿厚一点儿的衣服。",
+          "translation": "겨울에는 조금 더 두꺼운 옷을 입어야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1313",
@@ -481,7 +679,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "huópō"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个孩子性格很活泼。",
+          "translation": "이 아이는 성격이 활발해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1319",
@@ -495,7 +699,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jīběn"
-      }
+      },
+      "examples": [
+        {
+          "text": "学习汉语要先学基本的词语。",
+          "translation": "중국어를 공부하려면 먼저 기본 단어를 배워야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1322",
@@ -509,7 +719,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jīdòng"
-      }
+      },
+      "examples": [
+        {
+          "text": "听到获奖的消息，她非常激动。",
+          "translation": "수상 소식을 듣고 그녀는 무척 감격했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1323",
@@ -523,7 +739,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jījí"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们应该积极参加学校活动。",
+          "translation": "학교 활동에 적극적으로 참가해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1325",
@@ -537,7 +759,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jíshí"
-      }
+      },
+      "examples": [
+        {
+          "text": "遇到问题请及时联系我。",
+          "translation": "문제가 생기면 바로 연락하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1345",
@@ -551,7 +779,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiǎ"
-      }
+      },
+      "examples": [
+        {
+          "text": "这条消息是假的。",
+          "translation": "이 소식은 가짜예요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1368",
@@ -565,7 +799,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiāo’ào"
-      }
+      },
+      "examples": [
+        {
+          "text": "我为你的成功感到骄傲。",
+          "translation": "당신의 성공이 자랑스러워요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1391",
@@ -579,7 +819,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jǐnzhāng"
-      }
+      },
+      "examples": [
+        {
+          "text": "面试前不要太紧张。",
+          "translation": "면접 전에 너무 긴장하지 마세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1395",
@@ -593,7 +839,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jīngcǎi"
-      }
+      },
+      "examples": [
+        {
+          "text": "昨天晚上的演出非常精彩。",
+          "translation": "어제 저녁 공연은 아주 멋졌어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1429",
@@ -607,7 +859,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kěxī"
-      }
+      },
+      "examples": [
+        {
+          "text": "可惜今天不能和你一起去。",
+          "translation": "아쉽게도 오늘 함께 갈 수 없어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1432",
@@ -621,7 +879,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kèqi"
-      }
+      },
+      "examples": [
+        {
+          "text": "你太客气了，不用送礼物。",
+          "translation": "너무 격식을 차리시네요, 선물을 주실 필요 없어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1436",
@@ -635,7 +899,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kōng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个房间还是空的。",
+          "translation": "이 방은 아직 비어 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1441",
@@ -649,7 +919,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kǔ"
-      }
+      },
+      "examples": [
+        {
+          "text": "这种药的味道有点儿苦。",
+          "translation": "이 약은 맛이 조금 써요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1444",
@@ -663,7 +939,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kuàisù"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个方法能帮助你快速记住新词。",
+          "translation": "이 방법은 새 단어를 빠르게 기억하는 데 도움을 줘요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1445",
@@ -677,7 +959,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kùn"
-      }
+      },
+      "examples": [
+        {
+          "text": "昨天晚上没有睡好，今天很困。",
+          "translation": "어제 저녁에 잘 못 자서 오늘 졸려요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1446",
@@ -691,7 +979,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kùnnan"
-      }
+      },
+      "examples": [
+        {
+          "text": "遇到困难时可以请别人帮忙。",
+          "translation": "어려움이 생기면 다른 사람에게 도움을 청할 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1449",
@@ -705,7 +999,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "là"
-      }
+      },
+      "examples": [
+        {
+          "text": "这道菜太辣了，我吃不了。",
+          "translation": "이 요리는 너무 매워서 못 먹겠어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1452",
@@ -719,7 +1019,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "别太懒，每天都要练习。",
+          "translation": "너무 게으르지 말고 매일 연습하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1454",
@@ -733,7 +1039,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "làngmàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "他们的旅行很浪漫。",
+          "translation": "그들의 여행은 낭만적이었어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1459",
@@ -747,7 +1059,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lěngjìng"
-      }
+      },
+      "examples": [
+        {
+          "text": "遇到问题时一定要冷静。",
+          "translation": "문제가 생기면 반드시 침착해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1464",
@@ -761,7 +1079,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lìhai"
-      }
+      },
+      "examples": [
+        {
+          "text": "他的汉语说得真厉害。",
+          "translation": "그의 중국어 실력은 정말 대단해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1471",
@@ -775,7 +1099,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "liáng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这几天早晚比较凉。",
+          "translation": "요 며칠 아침저녁은 비교적 서늘해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1474",
@@ -789,7 +1119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "liàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "天还没有亮，他就起床了。",
+          "translation": "날이 밝기도 전에 그는 일어났어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1484",
@@ -803,7 +1139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "liúlì"
-      }
+      },
+      "examples": [
+        {
+          "text": "她的汉语说得很流利。",
+          "translation": "그녀는 중국어를 아주 유창하게 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1492",
@@ -817,7 +1159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "luàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "请不要乱放自己的东西。",
+          "translation": "자기 물건을 아무 데나 놓지 마세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1494",
@@ -831,7 +1179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "máfan"
-      }
+      },
+      "examples": [
+        {
+          "text": "麻烦您帮我看一下这张票。",
+          "translation": "번거로우시겠지만 이 표를 좀 봐 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1496",
@@ -845,7 +1199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "mǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这家餐厅已经坐满了人。",
+          "translation": "이 식당은 이미 손님으로 가득 찼어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1500",
@@ -859,7 +1219,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "měi"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里的风景真美。",
+          "translation": "이곳 경치는 정말 아름다워요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1501",
@@ -873,7 +1239,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "měihǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们一起过了一个美好的周末。",
+          "translation": "우리는 함께 즐거운 주말을 보냈어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1503",
@@ -887,7 +1259,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "měilì"
-      }
+      },
+      "examples": [
+        {
+          "text": "这是一个美丽的海边城市。",
+          "translation": "이곳은 아름다운 해변 도시예요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1521",
@@ -901,7 +1279,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nàixīn"
-      }
+      },
+      "examples": [
+        {
+          "text": "学习语言需要耐心。",
+          "translation": "언어를 배우려면 인내심이 필요해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1525",
@@ -915,7 +1299,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nánshòu"
-      }
+      },
+      "examples": [
+        {
+          "text": "我今天身体很难受。",
+          "translation": "오늘 몸이 너무 불편해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1540",
@@ -929,7 +1319,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nuǎnhuo"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里的冬天比较暖和。",
+          "translation": "이곳의 겨울은 비교적 따뜻해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1557",
@@ -943,7 +1339,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "píngcháng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我平常坐地铁上班。",
+          "translation": "저는 평소 지하철을 타고 출근해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1561",
@@ -957,7 +1359,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "pǔbiàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这种支付方式在中国很普遍。",
+          "translation": "이 결제 방식은 중국에서 아주 보편적이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1562",
@@ -971,7 +1379,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "pǔtōng"
-      }
+      },
+      "examples": [
+        {
+          "text": "他只是一个普通的学生。",
+          "translation": "그는 그저 평범한 학생이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1579",
@@ -985,7 +1399,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qiáng"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天的阳光很强。",
+          "translation": "오늘 햇빛이 강해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1582",
@@ -999,7 +1419,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qiǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "真巧，我们坐的是同一班车。",
+          "translation": "정말 공교롭네요, 같은 차를 타네요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1586",
@@ -1013,7 +1439,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qīng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个背包很轻，适合旅行。",
+          "translation": "이 배낭은 가벼워 여행에 적합해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1588",
@@ -1027,7 +1459,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qīngsōng"
-      }
+      },
+      "examples": [
+        {
+          "text": "完成任务以后，我感觉轻松多了。",
+          "translation": "과제를 끝내고 나니 훨씬 마음이 가벼워졌어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1598",
@@ -1041,7 +1479,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "quán"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们全家都喜欢旅行。",
+          "translation": "우리 가족 모두 여행을 좋아해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1609",
@@ -1055,7 +1499,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "rènao"
-      }
+      },
+      "examples": [
+        {
+          "text": "晚上这条街特别热闹。",
+          "translation": "저녁에 이 거리는 특히 활기차요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1618",
@@ -1069,7 +1519,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "rìcháng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想学习日常生活中常用的汉语。",
+          "translation": "일상생활에서 자주 쓰는 중국어를 배우고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1631",
@@ -1083,7 +1539,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shāngxīn"
-      }
+      },
+      "examples": [
+        {
+          "text": "别伤心，还有下一次机会。",
+          "translation": "슬퍼하지 마세요, 다음 기회가 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1635",
@@ -1097,7 +1559,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shǎojiàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这种动物在这里很少见。",
+          "translation": "이런 동물은 여기서 보기 드물어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1636",
@@ -1111,7 +1579,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shǎoliàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "做汤时加入少量的盐。",
+          "translation": "국을 만들 때 소량의 소금을 넣으세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1642",
@@ -1125,7 +1599,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shēn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这条河很深，不要下水。",
+          "translation": "이 강은 깊으니 물에 들어가지 마세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1647",
@@ -1139,7 +1619,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shēng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这块肉还是生的，不能吃。",
+          "translation": "이 고기는 아직 날것이라 먹으면 안 돼요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1664",
@@ -1153,7 +1639,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shízài"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天实在太热了。",
+          "translation": "오늘은 정말 너무 더워요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1688",
@@ -1167,7 +1659,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shú/shóu"
-      }
+      },
+      "examples": [
+        {
+          "text": "饭已经熟了，可以吃了。",
+          "translation": "밥이 다 익어서 먹을 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1695",
@@ -1181,7 +1679,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shuài"
-      }
+      },
+      "examples": [
+        {
+          "text": "他今天穿得很帅。",
+          "translation": "그는 오늘 멋있게 입었어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1697",
@@ -1195,7 +1699,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shùnlì"
-      }
+      },
+      "examples": [
+        {
+          "text": "祝你一路顺利！",
+          "translation": "가는 길이 순조롭기를 바라요!"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1706",
@@ -1209,7 +1719,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "suān"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个苹果有点儿酸。",
+          "translation": "이 사과는 조금 셔요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1713",
@@ -1223,7 +1739,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "suǒyǒu"
-      }
+      },
+      "examples": [
+        {
+          "text": "请关上所有的窗户。",
+          "translation": "모든 창문을 닫아 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1724",
@@ -1237,7 +1759,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tǎoyàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我讨厌别人乱扔垃圾。",
+          "translation": "다른 사람이 쓰레기를 함부로 버리는 것이 싫어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1748",
@@ -1251,7 +1779,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tóngyàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们遇到了同样的问题。",
+          "translation": "우리는 같은 문제에 부딪혔어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1750",
@@ -1265,7 +1799,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tòng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我的腿还有点儿痛。",
+          "translation": "다리가 아직 좀 아파요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1751",
@@ -1279,7 +1819,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tóutòng"
-      }
+      },
+      "examples": [
+        {
+          "text": "昨天晚上没有睡好，今天有点儿头痛。",
+          "translation": "어제 저녁에 잘 못 자서 오늘 머리가 조금 아파요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1762",
@@ -1293,7 +1839,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wánquán"
-      }
+      },
+      "examples": [
+        {
+          "text": "我完全同意你的意见。",
+          "translation": "당신의 의견에 전적으로 동의해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1770",
@@ -1307,7 +1859,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wēixiǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "在这个地方游泳很危险。",
+          "translation": "이곳에서 수영하는 것은 위험해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1774",
@@ -1321,7 +1879,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wèishēng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这家餐厅很注意食品卫生。",
+          "translation": "이 식당은 식품 위생에 신경을 많이 써요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1783",
@@ -1335,7 +1899,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wúliáo"
-      }
+      },
+      "examples": [
+        {
+          "text": "一个人在家有时候很无聊。",
+          "translation": "혼자 집에 있으면 가끔 지루해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1791",
@@ -1349,7 +1919,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xì"
-      }
+      },
+      "examples": [
+        {
+          "text": "这条绳子很细。",
+          "translation": "이 줄은 아주 가늘어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1792",
@@ -1363,7 +1939,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xìxīn"
-      }
+      },
+      "examples": [
+        {
+          "text": "她工作很细心，很少出错。",
+          "translation": "그녀는 일을 세심하게 해서 실수가 거의 없어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1794",
@@ -1377,7 +1959,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiān"
-      }
+      },
+      "examples": [
+        {
+          "text": "这鱼很鲜。",
+          "translation": "이 생선은 신선하고 맛있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1796",
@@ -1391,7 +1979,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xián"
-      }
+      },
+      "examples": [
+        {
+          "text": "这碗汤有点儿咸。",
+          "translation": "이 국은 조금 짜요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1802",
@@ -1405,7 +1999,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiāng"
-      }
+      },
+      "examples": [
+        {
+          "text": "厨房里好香啊！",
+          "translation": "주방에서 좋은 냄새가 나네요!"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1804",
@@ -1419,7 +2019,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiāngfǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "他的意见和我的正好相反。",
+          "translation": "그의 의견은 제 의견과 정반대예요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1806",
@@ -1433,7 +2039,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiāngtóng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这两个词的意思基本相同。",
+          "translation": "이 두 단어의 뜻은 기본적으로 같아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1807",
@@ -1447,7 +2059,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiángxì"
-      }
+      },
+      "examples": [
+        {
+          "text": "请详细介绍一下旅游计划。",
+          "translation": "여행 계획을 자세히 소개해 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1820",
@@ -1461,7 +2079,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīnkǔ"
-      }
+      },
+      "examples": [
+        {
+          "text": "您辛苦了，请休息一下。",
+          "translation": "수고하셨어요, 잠깐 쉬세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1825",
@@ -1475,7 +2099,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīngfèn"
-      }
+      },
+      "examples": [
+        {
+          "text": "孩子们听到这个消息非常兴奋。",
+          "translation": "아이들은 이 소식을 듣고 매우 신이 났어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1845",
@@ -1489,7 +2119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yángé"
-      }
+      },
+      "examples": [
+        {
+          "text": "老师对我们的要求很严格。",
+          "translation": "선생님은 우리에게 엄격하게 요구하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1848",
@@ -1503,7 +2139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yánzhòng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这次交通问题比以前更严重。",
+          "translation": "이번 교통 문제는 전보다 심각해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1877",
@@ -1517,7 +2159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒnggǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "遇到困难时，我们要勇敢一点儿。",
+          "translation": "어려움에 직면했을 때 좀 더 용기를 내야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1882",
@@ -1531,7 +2179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yōumò"
-      }
+      },
+      "examples": [
+        {
+          "text": "这位老师说话很幽默。",
+          "translation": "이 선생님은 말씀이 유머러스해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1883",
@@ -1545,7 +2199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yōuxiù"
-      }
+      },
+      "examples": [
+        {
+          "text": "她是一名优秀的运动员。",
+          "translation": "그녀는 뛰어난 운동선수예요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1889",
@@ -1559,7 +2219,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒuhǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里的人对游客很友好。",
+          "translation": "이곳 사람들은 관광객에게 친절해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1891",
@@ -1573,7 +2239,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒuqù"
-      }
+      },
+      "examples": [
+        {
+          "text": "这本小说的内容很有趣。",
+          "translation": "이 소설의 내용은 재미있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1895",
@@ -1587,7 +2259,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yúkuài"
-      }
+      },
+      "examples": [
+        {
+          "text": "祝你假期愉快！",
+          "translation": "즐거운 휴가 되세요!"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1916",
@@ -1601,7 +2279,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zànshí"
-      }
+      },
+      "examples": [
+        {
+          "text": "我暂时不能回答这个问题。",
+          "translation": "지금은 이 질문에 답할 수 없어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1927",
@@ -1615,7 +2299,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhēnzhèng"
-      }
+      },
+      "examples": [
+        {
+          "text": "真正的朋友会互相帮助。",
+          "translation": "진정한 친구는 서로 도와요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1928",
@@ -1629,7 +2319,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhěng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我整天都在忙工作的事。",
+          "translation": "하루 종일 일 때문에 바빴어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1929",
@@ -1643,7 +2339,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhěnggè"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们花了整个下午讨论这个问题。",
+          "translation": "오후 내내 이 문제를 토론했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1932",
@@ -1657,7 +2359,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèngcháng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这台电脑现在可以正常使用。",
+          "translation": "이 컴퓨터는 이제 정상적으로 사용할 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1933",
@@ -1671,7 +2379,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhènghǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "我正好也要去机场。",
+          "translation": "저도 마침 공항에 가려던 참이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1936",
@@ -1685,7 +2399,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèngquè"
-      }
+      },
+      "examples": [
+        {
+          "text": "请选择正确的答案。",
+          "translation": "올바른 답을 선택하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1937",
@@ -1699,7 +2419,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèngshì"
-      }
+      },
+      "examples": [
+        {
+          "text": "新课程下周正式开始。",
+          "translation": "새 과정은 다음 주 정식으로 시작해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1948",
@@ -1713,7 +2439,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhíjiē"
-      }
+      },
+      "examples": [
+        {
+          "text": "你可以直接坐地铁到机场。",
+          "translation": "지하철을 타고 공항에 바로 갈 수 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1967",
@@ -1727,7 +2459,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhùmíng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们参观了一个著名景点。",
+          "translation": "유명한 관광 명소를 하나 방문했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1975",
@@ -1741,7 +2479,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǔn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这块表走得很准。",
+          "translation": "이 시계는 아주 정확하게 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1976",
@@ -1755,7 +2499,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǔnquè"
-      }
+      },
+      "examples": [
+        {
+          "text": "请提供准确的地址。",
+          "translation": "정확한 주소를 알려 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1977",
@@ -1769,7 +2519,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǔnshí"
-      }
+      },
+      "examples": [
+        {
+          "text": "明天请准时到机场。",
+          "translation": "내일 정시에 공항에 도착하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adjectives-1979",
@@ -1783,7 +2539,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zǐxì"
-      }
+      },
+      "examples": [
+        {
+          "text": "请仔细检查你的答案。",
+          "translation": "답안을 꼼꼼하게 확인하세요."
+        }
+      ]
     }
   ]
 }

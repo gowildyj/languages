@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hé"
-      }
+      },
+      "examples": [
+        {
+          "text": "我和她是朋友。",
+          "translation": "저와 그녀는 친구예요.",
+          "pronunciation": "wǒ hé tā shì péngyou"
+        }
+      ]
     }
   ]
 }

@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "běn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我买了三本书。",
+          "translation": "책 세 권을 샀어요.",
+          "pronunciation": "wǒ mǎi le sān běn shū"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-measure-0033",
@@ -33,7 +40,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "diǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "现在几点？",
+          "translation": "지금 몇 시예요?",
+          "pronunciation": "xiànzài jǐ diǎn"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-measure-0055",
@@ -47,7 +61,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fēn"
-      }
+      },
+      "examples": [
+        {
+          "text": "现在七点十分。",
+          "translation": "지금은 일곱 시 십 분이에요.",
+          "pronunciation": "xiànzài qī diǎn shí fēn"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-measure-0056",
@@ -61,7 +82,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fēnzhōng"
-      }
+      },
+      "examples": [
+        {
+          "text": "请休息五分钟。",
+          "translation": "5분 쉬세요.",
+          "pronunciation": "qǐng xiūxi wǔ fēnzhōng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-measure-0060",
@@ -75,7 +103,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gè"
-      }
+      },
+      "examples": [
+        {
+          "text": "我有一个苹果。",
+          "translation": "사과 한 개가 있어요.",
+          "pronunciation": "wǒ yǒu yí ge píngguǒ"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-measure-0089",
@@ -89,7 +124,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我要买一件衣服。",
+          "translation": "옷 한 벌을 사고 싶어요.",
+          "pronunciation": "wǒ yào mǎi yí jiàn yīfu"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-measure-0105",
@@ -103,7 +145,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kuài"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个五块钱。",
+          "translation": "이건 5위안이에요.",
+          "pronunciation": "zhè ge wǔ kuài qián"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-measure-0172",
@@ -117,7 +166,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "rì"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天五月三日。",
+          "translation": "오늘은 5월 3일이에요.",
+          "pronunciation": "jīntiān wǔ yuè sān rì"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-measure-0199",
@@ -131,7 +187,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "suì"
-      }
+      },
+      "examples": [
+        {
+          "text": "你几岁了？",
+          "translation": "몇 살이에요?",
+          "pronunciation": "nǐ jǐ suì le"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-measure-0239",
@@ -145,7 +208,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiē"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想买些水果。",
+          "translation": "과일을 좀 사고 싶어요.",
+          "pronunciation": "wǒ xiǎng mǎi xiē shuǐguǒ"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-measure-0268",
@@ -159,7 +229,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yuán"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个十元。",
+          "translation": "이건 10위안이에요.",
+          "pronunciation": "zhè ge shí yuán"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-measure-0287",
@@ -173,7 +250,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhī"
-      }
+      },
+      "examples": [
+        {
+          "text": "我有一只猫。",
+          "translation": "고양이 한 마리가 있어요.",
+          "pronunciation": "wǒ yǒu yì zhī māo"
+        }
+      ]
     }
   ]
 }

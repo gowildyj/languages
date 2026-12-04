@@ -18,7 +18,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bú kèqi"
-      }
+      },
+      "examples": [
+        {
+          "text": "不客气！",
+          "translation": "천만에요!",
+          "pronunciation": "bú kèqi"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-expressions-0024",
@@ -31,7 +38,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dǎ diànhuà"
-      }
+      },
+      "examples": [
+        {
+          "text": "我给妈妈打电话。",
+          "translation": "엄마에게 전화해요.",
+          "pronunciation": "wǒ gěi māma dǎ diànhuà"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-expressions-0120",
@@ -44,7 +58,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "méi guānxi"
-      }
+      },
+      "examples": [
+        {
+          "text": "没关系，你坐吧。",
+          "translation": "괜찮아요, 앉으세요.",
+          "pronunciation": "méi guānxi, nǐ zuò ba"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-expressions-0147",
@@ -57,7 +78,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǐ hǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "你好，我叫小王。",
+          "translation": "안녕하세요, 저는 샤오왕이에요.",
+          "pronunciation": "nǐ hǎo, wǒ jiào xiǎo wáng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-expressions-0227",
@@ -70,7 +98,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xià yǔ"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天下雨了。",
+          "translation": "오늘 비가 와요.",
+          "pronunciation": "jīntiān xiàyǔ le"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-expressions-0300",
@@ -83,7 +118,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zuò fàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我爸爸会做饭。",
+          "translation": "아빠는 요리할 줄 아세요.",
+          "pronunciation": "wǒ bàba huì zuòfàn"
+        }
+      ]
     }
   ]
 }

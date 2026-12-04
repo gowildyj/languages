@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dà"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个房间很大。",
+          "translation": "이 방은 커요.",
+          "pronunciation": "zhè ge fángjiān hěn dà"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0044",
@@ -33,7 +40,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "duì"
-      }
+      },
+      "examples": [
+        {
+          "text": "对，是我的。",
+          "translation": "네, 제 것이에요.",
+          "pronunciation": "duì, shì wǒ de"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0046",
@@ -47,7 +61,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "duō"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里人很多。",
+          "translation": "여기는 사람이 많아요.",
+          "pronunciation": "zhèlǐ rén hěn duō"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0057",
@@ -61,7 +82,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gāoxìng"
-      }
+      },
+      "examples": [
+        {
+          "text": "见到你很高兴。",
+          "translation": "만나서 반가워요.",
+          "pronunciation": "jiàn dào nǐ hěn gāoxìng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0065",
@@ -75,7 +103,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "guì"
-      }
+      },
+      "examples": [
+        {
+          "text": "这件衣服太贵了。",
+          "translation": "이 옷은 너무 비싸요.",
+          "pronunciation": "zhè jiàn yīfu tài guì le"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0071",
@@ -89,7 +124,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天天气很好。",
+          "translation": "오늘 날씨가 좋아요.",
+          "pronunciation": "jīntiān tiānqì hěn hǎo"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0072",
@@ -103,7 +145,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎochī"
-      }
+      },
+      "examples": [
+        {
+          "text": "包子很好吃。",
+          "translation": "찐빵이 맛있어요.",
+          "pronunciation": "bāozi hěn hǎochī"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0073",
@@ -117,7 +166,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎokàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这件衣服很好看。",
+          "translation": "이 옷은 예뻐요.",
+          "pronunciation": "zhè jiàn yīfu hěn hǎokàn"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0074",
@@ -131,7 +187,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎotīng"
-      }
+      },
+      "examples": [
+        {
+          "text": "她的歌很好听。",
+          "translation": "그녀의 노래는 듣기 좋아요.",
+          "pronunciation": "tā de gē hěn hǎotīng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0075",
@@ -145,7 +208,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎowánr"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里真好玩儿。",
+          "translation": "여기는 정말 재미있어요.",
+          "pronunciation": "zhèlǐ zhēn hǎowánr"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0109",
@@ -159,7 +229,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lěng"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天很冷。",
+          "translation": "오늘은 추워요.",
+          "pronunciation": "jīntiān hěn lěng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0118",
@@ -173,7 +250,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "máng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我今天很忙。",
+          "translation": "저는 오늘 바빠요.",
+          "pronunciation": "wǒ jīntiān hěn máng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0142",
@@ -187,7 +271,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nán"
-      }
+      },
+      "examples": [
+        {
+          "text": "他是男老师。",
+          "translation": "그는 남자 선생님이에요.",
+          "pronunciation": "tā shì nán lǎoshī"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0152",
@@ -201,7 +292,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǚ"
-      }
+      },
+      "examples": [
+        {
+          "text": "她是女医生。",
+          "translation": "그녀는 여자 의사예요.",
+          "pronunciation": "tā shì nǚ yīshēng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0157",
@@ -215,7 +313,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "piányi"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个很便宜。",
+          "translation": "이건 저렴해요.",
+          "pronunciation": "zhè ge hěn piányi"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0158",
@@ -229,7 +334,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "piàoliang"
-      }
+      },
+      "examples": [
+        {
+          "text": "她的衣服很漂亮。",
+          "translation": "그녀의 옷은 예뻐요.",
+          "pronunciation": "tā de yīfu hěn piàoliang"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0169",
@@ -243,7 +355,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "rè"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天太热了。",
+          "translation": "오늘은 너무 더워요.",
+          "pronunciation": "jīntiān tài rè le"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0180",
@@ -257,7 +376,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里人很少。",
+          "translation": "여기는 사람이 적어요.",
+          "pronunciation": "zhèlǐ rén hěn shǎo"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0215",
@@ -271,7 +397,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我今天回家很晚。",
+          "translation": "오늘은 집에 아주 늦게 돌아가요.",
+          "pronunciation": "wǒ jīntiān huí jiā hěn wǎn"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0234",
@@ -285,7 +418,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "这只猫很小。",
+          "translation": "이 고양이는 작아요.",
+          "pronunciation": "zhè zhī māo hěn xiǎo"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0242",
@@ -299,7 +439,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这是我的新手机。",
+          "translation": "이건 제 새 휴대전화예요.",
+          "pronunciation": "zhè shì wǒ de xīn shǒujī"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-adjectives-0273",
@@ -313,7 +460,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天我起床很早。",
+          "translation": "오늘은 일찍 일어났어요.",
+          "pronunciation": "jīntiān wǒ qǐchuáng hěn zǎo"
+        }
+      ]
     }
   ]
 }

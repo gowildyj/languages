@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bìxū"
-      }
+      },
+      "examples": [
+        {
+          "text": "坐飞机必须带护照。",
+          "translation": "비행기를 탈 때는 반드시 여권을 가져가야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0540",
@@ -33,7 +39,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "búyòng"
-      }
+      },
+      "examples": [
+        {
+          "text": "不用等我，你先走吧。",
+          "translation": "저를 기다릴 필요 없어요. 먼저 가세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0544",
@@ -47,7 +59,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cái"
-      }
+      },
+      "examples": [
+        {
+          "text": "他晚上十点才回家。",
+          "translation": "그는 밤 열 시가 되어서야 집에 왔어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0554",
@@ -61,7 +79,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cháng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我常去附近的公园玩。",
+          "translation": "저는 근처 공원에 자주 놀러 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0557",
@@ -75,7 +99,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chángcháng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我常常和同事一起吃饭。",
+          "translation": "저는 동료들과 자주 밥을 먹어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0581",
@@ -89,7 +119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dāngrán"
-      }
+      },
+      "examples": [
+        {
+          "text": "当然可以，你坐吧。",
+          "translation": "물론이죠, 앉으세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0582",
@@ -103,7 +139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàochù"
-      }
+      },
+      "examples": [
+        {
+          "text": "春天到了，到处都是花。",
+          "translation": "봄이 와서 곳곳에 꽃이 피었어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0641",
@@ -117,7 +159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gāng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我刚到车站。",
+          "translation": "저는 막 역에 도착했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0643",
@@ -131,7 +179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gānggāng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我刚刚吃完饭。",
+          "translation": "저는 방금 식사를 마쳤어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0646",
@@ -145,7 +199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gèng"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天比昨天更冷。",
+          "translation": "오늘은 어제보다 더 추워요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0688",
@@ -159,7 +219,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jīhū"
-      }
+      },
+      "examples": [
+        {
+          "text": "我几乎每天都学汉语。",
+          "translation": "거의 매일 중국어를 공부해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0690",
@@ -173,7 +239,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jí"
-      }
+      },
+      "examples": [
+        {
+          "text": "这几天的天气好极了。",
+          "translation": "요 며칠 날씨가 아주 좋아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0766",
@@ -187,7 +259,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "mǎshàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "请等一下，我马上就来。",
+          "translation": "잠시 기다려 주세요, 곧 갈게요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0799",
@@ -201,7 +279,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qíshí"
-      }
+      },
+      "examples": [
+        {
+          "text": "其实我没有去过那里。",
+          "translation": "사실 저는 거기에 가 본 적이 없어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0858",
@@ -215,7 +299,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tǐng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这家饭馆的菜挺好吃的。",
+          "translation": "이 식당의 음식은 꽤 맛있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0890",
@@ -229,7 +319,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiān"
-      }
+      },
+      "examples": [
+        {
+          "text": "你先吃饭，我一会儿就来。",
+          "translation": "먼저 식사하세요, 저는 곧 갈게요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0923",
@@ -243,7 +339,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yígòng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这些水果一共多少钱？",
+          "translation": "이 과일들은 전부 얼마예요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0933",
@@ -257,7 +359,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yìbiān"
-      }
+      },
+      "examples": [
+        {
+          "text": "她一边听音乐一边做饭。",
+          "translation": "그녀는 음악을 들으면서 요리해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0934",
@@ -271,7 +379,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yìzhí"
-      }
+      },
+      "examples": [
+        {
+          "text": "我一直在这里等你。",
+          "translation": "저는 계속 여기서 기다리고 있었어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0949",
@@ -285,7 +399,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yòu"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天又下雨了。",
+          "translation": "오늘 또 비가 와요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0958",
@@ -299,7 +419,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yuè"
-      }
+      },
+      "examples": [
+        {
+          "text": "我的汉语越来越好了。",
+          "translation": "제 중국어가 점점 좋아져요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0975",
@@ -313,7 +439,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我只想喝水。",
+          "translation": "저는 물만 마시고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0978",
@@ -327,7 +459,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǐshì"
-      }
+      },
+      "examples": [
+        {
+          "text": "我只是有点儿累。",
+          "translation": "저는 단지 조금 피곤할 뿐이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0983",
@@ -341,7 +479,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhōngyú"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们终于到了机场。",
+          "translation": "우리는 마침내 공항에 도착했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0993",
@@ -355,7 +499,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zǒng"
-      }
+      },
+      "examples": [
+        {
+          "text": "他总说自己没有时间。",
+          "translation": "그는 늘 시간이 없다고 말해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0994",
@@ -369,7 +519,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zǒngshì"
-      }
+      },
+      "examples": [
+        {
+          "text": "她总是比我早到。",
+          "translation": "그녀는 항상 저보다 먼저 도착해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adverbs-0996",
@@ -383,7 +539,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zuìhǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "你最好早点儿休息。",
+          "translation": "일찍 쉬는 것이 가장 좋아요."
+        }
+      ]
     }
   ]
 }

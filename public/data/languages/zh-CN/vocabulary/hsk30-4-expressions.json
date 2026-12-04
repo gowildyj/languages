@@ -18,7 +18,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cǐ cì"
-      }
+      },
+      "examples": [
+        {
+          "text": "此次活动吸引了很多人参加。",
+          "translation": "이번 활동은 많은 사람의 참여를 이끌었어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-expressions-1115",
@@ -31,7 +37,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dǎ zhāohu"
-      }
+      },
+      "examples": [
+        {
+          "text": "见到邻居时，我都会打招呼。",
+          "translation": "이웃을 만나면 늘 인사해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-expressions-1419",
@@ -44,7 +56,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kāi wánxiào"
-      }
+      },
+      "examples": [
+        {
+          "text": "别开玩笑了，我是认真的。",
+          "translation": "농담하지 마세요, 저는 진지해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-expressions-1476",
@@ -57,7 +75,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "líng xià"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天的气温是零下五摄氏度。",
+          "translation": "오늘 기온은 영하 5도예요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-expressions-1531",
@@ -70,7 +94,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "néng fǒu"
-      }
+      },
+      "examples": [
+        {
+          "text": "请告诉我您能否参加会议。",
+          "translation": "회의에 참석하실 수 있는지 알려 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-expressions-1665",
@@ -83,7 +113,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shízì lùkǒu"
-      }
+      },
+      "examples": [
+        {
+          "text": "在前面的十字路口向左转。",
+          "translation": "앞 사거리에서 왼쪽으로 도세요."
+        }
+      ]
     }
   ]
 }

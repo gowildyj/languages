@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bèi"
-      }
+      },
+      "examples": [
+        {
+          "text": "这家酒店的价格是那家的两倍。",
+          "translation": "이 호텔 가격은 저 호텔의 두 배예요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1073",
@@ -33,7 +39,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chǎng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们看了一场精彩的比赛。",
+          "translation": "우리는 멋진 경기 한 번을 관람했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1179",
@@ -47,7 +59,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dùn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想请你吃顿饭。",
+          "translation": "식사 한 끼 대접하고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1203",
@@ -61,7 +79,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fèn"
-      }
+      },
+      "examples": [
+        {
+          "text": "请给我一份菜单。",
+          "translation": "메뉴판 한 부 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1207",
@@ -75,7 +99,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fú"
-      }
+      },
+      "examples": [
+        {
+          "text": "这是一幅很有名的画。",
+          "translation": "이것은 매우 유명한 그림이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1254",
@@ -89,7 +119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gōnglǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "酒店离机场大约十公里。",
+          "translation": "호텔은 공항에서 약 10킬로미터 떨어져 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1424",
@@ -103,7 +139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kē"
-      }
+      },
+      "examples": [
+        {
+          "text": "院子里种着两棵树。",
+          "translation": "마당에는 나무 두 그루가 심어져 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1430",
@@ -117,7 +159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kè"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想买五百克茶叶。",
+          "translation": "찻잎 500그램을 사고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1473",
@@ -131,7 +179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "liǎng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想买二两茶叶。",
+          "translation": "찻잎 100그램을 사고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1511",
@@ -145,7 +199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "miǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "请再等十秒。",
+          "translation": "10초만 더 기다려 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1564",
@@ -159,7 +219,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qī"
-      }
+      },
+      "examples": [
+        {
+          "text": "我报名参加了第一期课程。",
+          "translation": "첫 번째 과정에 신청했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1574",
@@ -173,7 +239,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qiānkè"
-      }
+      },
+      "examples": [
+        {
+          "text": "这箱行李重二十千克。",
+          "translation": "이 수하물은 20킬로그램이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1640",
@@ -187,7 +259,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shèshìdù"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天最高气温是三十摄氏度。",
+          "translation": "오늘 최고 기온은 섭씨 30도예요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1681",
@@ -201,7 +279,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shǒu"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想给你唱一首歌。",
+          "translation": "당신에게 노래 한 곡을 불러 주고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1714",
@@ -215,7 +299,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tái"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想买一台新电脑。",
+          "translation": "새 컴퓨터 한 대를 사고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1722",
@@ -229,7 +319,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我下午还要去一趟银行。",
+          "translation": "오후에 은행에 한 번 더 다녀와야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1810",
@@ -243,7 +339,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们还有三项任务没有完成。",
+          "translation": "아직 과제 세 가지를 마치지 못했어요."
+        }
+      ]
     }
   ]
 }

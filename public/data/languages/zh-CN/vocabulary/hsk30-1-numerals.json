@@ -40,7 +40,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bǎi"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个一百元。",
+          "translation": "이것은 100위안이에요.",
+          "pronunciation": "zhè ge yì bǎi yuán"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-numerals-0007",
@@ -54,7 +61,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "现在三点半。",
+          "translation": "지금은 세 시 반이에요.",
+          "pronunciation": "xiànzài sān diǎn bàn"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-numerals-0049",
@@ -110,7 +124,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "liǎng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我有两本书。",
+          "translation": "책 두 권이 있어요.",
+          "pronunciation": "wǒ yǒu liǎng běn shū"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-numerals-0112",
@@ -124,7 +145,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "líng"
-      }
+      },
+      "examples": [
+        {
+          "text": "现在是八点零五分。",
+          "translation": "지금은 여덟 시 오 분이에요.",
+          "pronunciation": "xiànzài shì bā diǎn líng wǔ fēn"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-numerals-0113",
@@ -180,7 +208,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qiān"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个电脑三千元。",
+          "translation": "이 컴퓨터는 3,000위안이에요.",
+          "pronunciation": "zhè ge diànnǎo sān qiān yuán"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-numerals-0173",
@@ -218,9 +253,9 @@
       },
       "examples": [
         {
-          "text": "我们一共十个人。",
-          "translation": "우리는 모두 열 명이에요.",
-          "pronunciation": "wǒmen yígòng shí ge rén"
+          "text": "这里有十个人。",
+          "translation": "여기에는 열 명이 있어요.",
+          "pronunciation": "zhèlǐ yǒu shí ge rén"
         }
       ]
     },
@@ -281,9 +316,9 @@
       },
       "examples": [
         {
-          "text": "我要一杯咖啡。",
-          "translation": "커피 한 잔 주세요.",
-          "pronunciation": "wǒ yào yì bēi kāfēi"
+          "text": "我有一本书。",
+          "translation": "책 한 권이 있어요.",
+          "pronunciation": "wǒ yǒu yì běn shū"
         }
       ]
     },
@@ -299,7 +334,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yíbàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我吃了一半。",
+          "translation": "절반을 먹었어요.",
+          "pronunciation": "wǒ chī le yíbàn"
+        }
+      ]
     }
   ]
 }

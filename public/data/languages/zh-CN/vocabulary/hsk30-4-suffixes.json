@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里给我一种安全感。",
+          "translation": "이곳은 저에게 안정감을 줘요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-suffixes-1828",
@@ -33,7 +39,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xìng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们应该注意食品的安全性。",
+          "translation": "식품의 안전성에 주의해야 해요."
+        }
+      ]
     }
   ]
 }

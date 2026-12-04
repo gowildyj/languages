@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "cǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "请在此处填写姓名。",
+          "translation": "이곳에 성명을 기입하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-pronouns-1244",
@@ -33,7 +39,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gè"
-      }
+      },
+      "examples": [
+        {
+          "text": "各位老师都有自己的教学方法。",
+          "translation": "선생님마다 자신만의 교수법이 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-pronouns-1246",
@@ -47,7 +59,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gègè"
-      }
+      },
+      "examples": [
+        {
+          "text": "各个班级都有自己的活动。",
+          "translation": "각 학급마다 자체 활동이 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-pronouns-1247",
@@ -61,7 +79,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gèwèi"
-      }
+      },
+      "examples": [
+        {
+          "text": "各位乘客，请注意安全。",
+          "translation": "승객 여러분, 안전에 주의하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-pronouns-1248",
@@ -75,7 +99,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gèzhǒng"
-      }
+      },
+      "examples": [
+        {
+          "text": "商场里有各种商品。",
+          "translation": "쇼핑몰에는 여러 종류의 상품이 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-pronouns-1480",
@@ -89,7 +119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lìng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个房间太小了，我想另找一个。",
+          "translation": "이 방은 너무 작아서 다른 것을 찾고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-pronouns-1481",
@@ -103,7 +139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lìngwài"
-      }
+      },
+      "examples": [
+        {
+          "text": "我还需要另外一张门票。",
+          "translation": "입장권 한 장이 더 필요해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-pronouns-1567",
@@ -117,7 +159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qícì"
-      }
+      },
+      "examples": [
+        {
+          "text": "首先要考虑安全，其次是费用。",
+          "translation": "먼저 안전을 고려하고 다음으로 비용을 고려해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-pronouns-1613",
@@ -131,7 +179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "rènhé"
-      }
+      },
+      "examples": [
+        {
+          "text": "如果有任何问题，请告诉我。",
+          "translation": "어떤 문제든 있으면 알려 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-pronouns-1865",
@@ -145,7 +199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yíqiè"
-      }
+      },
+      "examples": [
+        {
+          "text": "希望你的一切都顺利。",
+          "translation": "당신의 모든 일이 순조롭기를 바라요."
+        }
+      ]
     }
   ]
 }

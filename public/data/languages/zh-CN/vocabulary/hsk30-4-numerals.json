@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xǔduō"
-      }
+      },
+      "examples": [
+        {
+          "text": "许多游客喜欢来这里度假。",
+          "translation": "많은 관광객이 여기에 휴가를 오는 것을 좋아해요."
+        }
+      ]
     }
   ]
 }

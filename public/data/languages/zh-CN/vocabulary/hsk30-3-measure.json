@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bǎ"
-      }
+      },
+      "examples": [
+        {
+          "text": "请把门关上。",
+          "translation": "문을 닫아 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0527",
@@ -33,7 +39,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "biàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "请再读一遍这个句子。",
+          "translation": "이 문장을 다시 한번 읽어 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0549",
@@ -47,7 +59,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "céng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们的房间在第六层。",
+          "translation": "우리 객실은 6층에 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0607",
@@ -61,7 +79,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "duàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "请读一下这段课文。",
+          "translation": "이 본문 단락을 읽어 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0630",
@@ -75,7 +99,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fēng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我给朋友写了一封信。",
+          "translation": "친구에게 편지를 한 통 썼어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0647",
@@ -89,7 +119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gōngjīn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想买两公斤苹果。",
+          "translation": "사과 2킬로그램을 사고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0704",
@@ -103,7 +139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个包子五角钱。",
+          "translation": "이 찐빵은 0.5위안이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0708",
@@ -117,7 +159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jié"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天上午有三节汉语课。",
+          "translation": "오늘 오전에는 중국어 수업이 세 시간 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0716",
@@ -131,7 +179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jīn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想买一斤苹果。",
+          "translation": "사과 500g을 사고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0722",
@@ -145,7 +199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jù"
-      }
+      },
+      "examples": [
+        {
+          "text": "请再说一句汉语。",
+          "translation": "중국어로 한 문장 더 말해 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0735",
@@ -159,7 +219,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kè"
-      }
+      },
+      "examples": [
+        {
+          "text": "现在是八点一刻。",
+          "translation": "지금은 여덟 시 십오 분이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0754",
@@ -173,7 +239,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "liàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "门口有一辆出租车。",
+          "translation": "입구에 택시 한 대가 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0768",
@@ -187,7 +259,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "máo"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个包子一块五毛钱。",
+          "translation": "이 찐빵은 1위안 5마오예요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0769",
@@ -201,7 +279,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "mǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "离车站还有五百米。",
+          "translation": "역까지 500미터 남았어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0845",
@@ -215,7 +299,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shuāng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想买一双新鞋。",
+          "translation": "새 신발 한 켤레를 사고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0921",
@@ -229,7 +319,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yè"
-      }
+      },
+      "examples": [
+        {
+          "text": "请打开课本第二十页。",
+          "translation": "교과서 20쪽을 펴세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0984",
@@ -243,7 +339,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǒng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里有三种茶。",
+          "translation": "여기에는 차가 세 종류 있어요."
+        }
+      ]
     }
   ]
 }

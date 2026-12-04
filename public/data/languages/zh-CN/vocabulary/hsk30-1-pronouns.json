@@ -19,7 +19,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàjiā"
-      }
+      },
+      "examples": [
+        {
+          "text": "大家好！",
+          "translation": "여러분 안녕하세요!",
+          "pronunciation": "dàjiā hǎo"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0047",
@@ -33,7 +40,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "duōshao"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个多少钱？",
+          "translation": "이건 얼마예요?",
+          "pronunciation": "zhè ge duōshao qián"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0085",
@@ -47,7 +61,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "你有几个孩子？",
+          "translation": "자녀가 몇 명이에요?",
+          "pronunciation": "nǐ yǒu jǐ ge háizi"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0131",
@@ -61,7 +82,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǎ"
-      }
+      },
+      "examples": [
+        {
+          "text": "你是哪国人？",
+          "translation": "어느 나라 사람이에요?",
+          "pronunciation": "nǐ shì nǎ guó rén"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0132",
@@ -75,7 +103,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǎge"
-      }
+      },
+      "examples": [
+        {
+          "text": "你要哪个？",
+          "translation": "어느 걸 원해요?",
+          "pronunciation": "nǐ yào nǎge"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0133",
@@ -89,7 +124,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǎlǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "你住在哪里？",
+          "translation": "어디에 살아요?",
+          "pronunciation": "nǐ zhù zài nǎlǐ"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0134",
@@ -103,7 +145,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǎr"
-      }
+      },
+      "examples": [
+        {
+          "text": "你去哪儿？",
+          "translation": "어디에 가요?",
+          "pronunciation": "nǐ qù nǎr"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0135",
@@ -117,7 +166,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǎxiē"
-      }
+      },
+      "examples": [
+        {
+          "text": "哪些书是你的？",
+          "translation": "어떤 책들이 당신 거예요?",
+          "pronunciation": "nǎxiē shū shì nǐ de"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0136",
@@ -131,7 +187,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nà"
-      }
+      },
+      "examples": [
+        {
+          "text": "那是我的学校。",
+          "translation": "저것은 제 학교예요.",
+          "pronunciation": "nà shì wǒ de xuéxiào"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0137",
@@ -145,7 +208,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nàbiān"
-      }
+      },
+      "examples": [
+        {
+          "text": "他在那边。",
+          "translation": "그는 저쪽에 있어요.",
+          "pronunciation": "tā zài nàbiān"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0138",
@@ -159,7 +229,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nàge"
-      }
+      },
+      "examples": [
+        {
+          "text": "那个多少钱？",
+          "translation": "저건 얼마예요?",
+          "pronunciation": "nàge duōshao qián"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0139",
@@ -173,7 +250,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nàlǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我妈妈在那里。",
+          "translation": "엄마는 저기에 계세요.",
+          "pronunciation": "wǒ māma zài nàlǐ"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0140",
@@ -187,7 +271,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nàr"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想坐那儿。",
+          "translation": "저기에 앉고 싶어요.",
+          "pronunciation": "wǒ xiǎng zuò nàr"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0141",
@@ -201,7 +292,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nàxiē"
-      }
+      },
+      "examples": [
+        {
+          "text": "那些都是我的书。",
+          "translation": "저것들은 모두 제 책이에요.",
+          "pronunciation": "nàxiē dōu shì wǒ de shū"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0146",
@@ -215,7 +313,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "你好吗？",
+          "translation": "잘 지내세요?",
+          "pronunciation": "nǐ hǎo ma"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0148",
@@ -229,7 +334,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǐmen"
-      }
+      },
+      "examples": [
+        {
+          "text": "你们都是老师吗？",
+          "translation": "여러분은 모두 선생님인가요?",
+          "pronunciation": "nǐmen dōu shì lǎoshī ma"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0150",
@@ -243,7 +355,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nín"
-      }
+      },
+      "examples": [
+        {
+          "text": "您好，请坐。",
+          "translation": "안녕하세요, 앉으세요.",
+          "pronunciation": "nín hǎo, qǐng zuò"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0181",
@@ -257,7 +376,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shéi/shuí"
-      }
+      },
+      "examples": [
+        {
+          "text": "他是谁？",
+          "translation": "그는 누구예요?",
+          "pronunciation": "tā shì shéi"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0182",
@@ -271,7 +397,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shénme"
-      }
+      },
+      "examples": [
+        {
+          "text": "你想吃什么？",
+          "translation": "무엇을 먹고 싶어요?",
+          "pronunciation": "nǐ xiǎng chī shénme"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0200",
@@ -285,7 +418,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tā"
-      }
+      },
+      "examples": [
+        {
+          "text": "他是我的哥哥。",
+          "translation": "그는 제 오빠예요.",
+          "pronunciation": "tā shì wǒ de gēge"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0201",
@@ -299,7 +439,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tā"
-      }
+      },
+      "examples": [
+        {
+          "text": "它是我的猫。",
+          "translation": "제 고양이예요.",
+          "pronunciation": "tā shì wǒ de māo"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0202",
@@ -313,7 +460,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tā"
-      }
+      },
+      "examples": [
+        {
+          "text": "她在学校。",
+          "translation": "그녀는 학교에 있어요.",
+          "pronunciation": "tā zài xuéxiào"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0203",
@@ -327,7 +481,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tāmen"
-      }
+      },
+      "examples": [
+        {
+          "text": "他们在工作。",
+          "translation": "그들은 일하고 있어요.",
+          "pronunciation": "tāmen zài gōngzuò"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0204",
@@ -341,7 +502,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tāmen"
-      }
+      },
+      "examples": [
+        {
+          "text": "它们在睡觉。",
+          "translation": "그것들은 자고 있어요.",
+          "pronunciation": "tāmen zài shuìjiào"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0205",
@@ -355,7 +523,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tāmen"
-      }
+      },
+      "examples": [
+        {
+          "text": "她们是大学生。",
+          "translation": "그녀들은 대학생이에요.",
+          "pronunciation": "tāmen shì dàxuéshēng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0221",
@@ -369,7 +544,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǒ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我是学生。",
+          "translation": "저는 학생이에요.",
+          "pronunciation": "wǒ shì xuésheng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0222",
@@ -383,7 +565,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǒmen"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们去吃饭吧。",
+          "translation": "우리 밥 먹으러 가요.",
+          "pronunciation": "wǒmen qù chīfàn ba"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0264",
@@ -397,7 +586,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒude"
-      }
+      },
+      "examples": [
+        {
+          "text": "有的人喜欢茶。",
+          "translation": "어떤 사람들은 차를 좋아해요.",
+          "pronunciation": "yǒu de rén xǐhuan chá"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0266",
@@ -411,7 +607,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒuxiē"
-      }
+      },
+      "examples": [
+        {
+          "text": "有些书很好看。",
+          "translation": "어떤 책들은 재미있어요.",
+          "pronunciation": "yǒuxiē shū hěn hǎokàn"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0276",
@@ -425,7 +628,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zěnme"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个字怎么读？",
+          "translation": "이 글자는 어떻게 읽어요?",
+          "pronunciation": "zhè ge zì zěnme dú"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0277",
@@ -439,7 +649,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zěnmeyàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个菜怎么样？",
+          "translation": "이 요리는 어때요?",
+          "pronunciation": "zhè ge cài zěnmeyàng"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0279",
@@ -453,7 +670,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhè"
-      }
+      },
+      "examples": [
+        {
+          "text": "这是我的书。",
+          "translation": "이것은 제 책이에요.",
+          "pronunciation": "zhè shì wǒ de shū"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0280",
@@ -467,7 +691,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèbiān"
-      }
+      },
+      "examples": [
+        {
+          "text": "请坐这边。",
+          "translation": "이쪽에 앉으세요.",
+          "pronunciation": "qǐng zuò zhèbiān"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0281",
@@ -481,7 +712,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhège"
-      }
+      },
+      "examples": [
+        {
+          "text": "我要这个。",
+          "translation": "이것으로 주세요.",
+          "pronunciation": "wǒ yào zhège"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0282",
@@ -495,7 +733,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèlǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里是学校。",
+          "translation": "여기는 학교예요.",
+          "pronunciation": "zhèlǐ shì xuéxiào"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0283",
@@ -509,7 +754,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèr"
-      }
+      },
+      "examples": [
+        {
+          "text": "我住在这儿。",
+          "translation": "저는 여기에 살아요.",
+          "pronunciation": "wǒ zhù zài zhèr"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-1-pronouns-0284",
@@ -523,7 +775,14 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèxiē"
-      }
+      },
+      "examples": [
+        {
+          "text": "这些书是我的。",
+          "translation": "이 책들은 제 거예요.",
+          "pronunciation": "zhèxiē shū shì wǒ de"
+        }
+      ]
     }
   ]
 }
