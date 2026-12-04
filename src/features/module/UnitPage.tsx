@@ -1,5 +1,5 @@
 import { ArrowRight, GalleryHorizontal, Lightbulb, Target } from 'lucide-react'
-import { useEffect, useMemo } from 'react'
+import { Fragment, useEffect, useMemo } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { TopBar } from '../../components/layout/TopBar.tsx'
 import { PlayAllButton } from '../../components/learning/PlayAllButton.tsx'
@@ -35,13 +35,17 @@ export function UnitPage() {
   const listen = <PlayAllButton tracks={tracks} queueId={unit.id} ordered={module.type === 'dialogues'} onStart={() => progress.listened(locale, module.type)}
     label={module.type === 'dialogues' ? '대화 듣기' : module.type === 'grammar' ? '예문 듣기' : '전체 듣기'} className="w-full" />
 
+  // The title carries the group (HSK 1급 명사), so the line above only adds what it doesn't repeat.
+  const title = unitLabel(unit)
+  const group = unit.derived ? (unit.derived.kind === 'examples' ? '단어 예문' : '문법 예문') : unit.group ?? `${unit.level} ${LEVEL_LABELS[unit.level]}`
+  const kicker = [group, unit.topic].filter((part): part is string => Boolean(part) && !title.includes(part!))
   return <div data-module={module.type}>
     {top}
-    <header className="pt-1 pb-5">
-      <p className="flex items-center gap-2 text-sm font-bold text-mod-ink">
-        <span>{unit.group ?? `${unit.level} ${LEVEL_LABELS[unit.level]}`}</span>{unit.topic && <><span className="text-ink-3">·</span><span>{unit.topic}</span></>}
-      </p>
-      <h1 className="mt-1 text-[26px] leading-tight font-extrabold tracking-tight">{unit.title}</h1>
+    <header className={kicker.length ? "pt-1 pb-5" : "pt-4 pb-5"}>
+      {kicker.length > 0 && <p className="mb-1 flex items-center gap-2 text-sm font-bold text-mod-ink">
+        {kicker.map((part, index) => <Fragment key={part}>{index > 0 && <span className="text-ink-3">·</span>}<span>{part}</span></Fragment>)}
+      </p>}
+      <h1 className="text-[26px] leading-tight font-extrabold tracking-tight">{title}</h1>
       {unit.description && <p className="mt-1.5 text-[15px] leading-relaxed text-ink-2">{unit.description}</p>}
     </header>
 
