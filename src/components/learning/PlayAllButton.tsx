@@ -32,7 +32,7 @@ export function PlayAllButton({ tracks, queueId, onStart, variant = 'mod', label
   const Icon = state === 'active' ? Pause : Play
   const text = state === 'active' ? '일시정지' : state === 'paused' ? '이어 듣기' : label
   if (variant === 'link') return <button type="button" onClick={start} disabled={!tracks.length}
-    className={cx('inline-flex min-h-11 items-center gap-1.5 rounded-full px-3 text-sm font-bold text-mod hover:bg-mod-soft disabled:opacity-40', className)}>
+    className={cx('inline-flex min-h-11 items-center gap-1.5 rounded-full px-3 text-sm font-bold text-mod-ink hover:bg-mod-soft disabled:opacity-40', className)}>
     <Icon size={15} fill="currentColor" strokeWidth={0} />{text}
   </button>
   return <button type="button" onClick={start} disabled={!tracks.length} className={cx('btn', variant === 'mod' ? 'btn-mod' : 'btn-primary', className)}>

@@ -2,68 +2,132 @@
 @import "tailwindcss";
 
 /*
- * Design language: flat, bright and tactile.
- * No blurred shadows — depth comes from 2px borders and a solid "edge" under pressable
- * elements that collapses when pressed.
+ * Design language: flat and tactile. No blurred shadows — depth comes from 2px borders and a
+ * solid "edge" under pressable elements.
+ *
+ * Three themes, chosen in Settings and set as data-theme on <html> (any element may set it to
+ * preview a theme): vivid (default), pastel (soft "cotton candy"), mono (black & white).
+ * Every colour in the UI comes from these tokens:
+ *   --on-color  text/icons on primary, success, danger and streak fills
+ *   --on-mod    text/icons on module tiles
+ *   --mod-ink   module colour used as text on light surfaces
  */
-:root {
-  --bg: #ffffff;
-  --bg-2: #f4f5f8;
-  --surface: #ffffff;
-  --line: #e7e9ee;
-  --edge: #d9dce3;
-  --conceal-fill: #c7ced8;
-  --ink: #15171c;
-  --ink-2: #565c6b;
-  --ink-3: #8b91a0;
-
-  --primary: #5b4bff;
-  --primary-edge: #4334d6;
-  --success: #1fae6a;
-  --success-edge: #178a53;
-  --success-soft: #e6f7ee;
-  --danger: #ea3f55;
-  --danger-edge: #c22d42;
-  --danger-soft: #fdecef;
-  --streak: #ff8a00;
-
+:root, [data-theme="vivid"] {
+  --bg: #ffffff; --bg-2: #f5f5f9; --surface: #ffffff; --line: #e8e8f0; --edge: #d9d9e5; --conceal-fill: #c7cbd8;
+  --ink: #16161d; --ink-2: #575a68; --ink-3: #8c8f9e;
+  --primary: #5b51e8; --primary-edge: #463cc4;
+  --success: #1ea672; --success-edge: #16855a; --success-soft: #e7f7ef;
+  --danger: #e5484d; --danger-edge: #c03539; --danger-soft: #fdecec;
+  --streak: #ff8a1f;
+  --on-color: #ffffff; --on-mod: #ffffff;
+  --m-sentences: #ef5a44; --m-sentences-edge: #c8442f;
+  --m-vocabulary: #d9770b; --m-vocabulary-edge: #b05f05;
+  --m-alphabet: #7b5cf0; --m-alphabet-edge: #5e41cc;
+  --m-grammar: #3870f0; --m-grammar-edge: #2a56c8;
+  --m-dialogues: #109488; --m-dialogues-edge: #0b6f66;
+  --m-listening: #e04f86; --m-listening-edge: #ba396b;
+  --m-practice: #1ea672; --m-practice-edge: #16855a;
   --accent: var(--primary);
   color-scheme: light;
 }
 
-/* Module colours (tiles, play-all buttons). Each keeps ≥3:1 against white for large bold text. */
-[data-module="sentences"] { --mod: #f0533a; --mod-edge: #c63e28; }
-[data-module="vocabulary"] { --mod: #e07a00; --mod-edge: #b35f00; }
-[data-module="alphabet"] { --mod: #7a55f0; --mod-edge: #5d3dcc; }
-[data-module="dialogues"] { --mod: #0f9488; --mod-edge: #0b7068; }
-[data-module="grammar"] { --mod: #2f6bff; --mod-edge: #1f4fd1; }
-[data-module="listening"] { --mod: #e5487f; --mod-edge: #bf3464; }
-[data-module="practice"] { --mod: #1fae6a; --mod-edge: #178a53; }
-[data-module] { --mod-soft: color-mix(in oklab, var(--mod) 12%, var(--surface)); }
-:root, [data-lang] { --accent-soft: color-mix(in oklab, var(--accent) 12%, var(--surface)); }
-:root { --primary-soft: color-mix(in oklab, var(--primary) 11%, var(--surface)); }
+[data-theme="pastel"] {
+  --bg: #fffbfe; --bg-2: #f8f1fa; --surface: #ffffff; --line: #f0e4f3; --edge: #e5d3ec; --conceal-fill: #e4d3ec;
+  --ink: #3d3452; --ink-2: #6e6486; --ink-3: #a196b6;
+  --primary: #b7a3ff; --primary-edge: #9e86f5; --primary-ink: #7a5fe0;
+  --success: #8fdcb4; --success-edge: #6cc99b; --success-soft: #eafaf1; --success-ink: #2c9a68;
+  --danger: #ffa3b3; --danger-edge: #f2869a; --danger-soft: #fff0f3; --danger-ink: #d94f6c;
+  --streak: #ffb86b;
+  --on-color: #33294a; --on-mod: #3d3452;
+  --m-sentences: #ffb9a8; --m-sentences-edge: #f59a85;
+  --m-vocabulary: #ffd98f; --m-vocabulary-edge: #f2c15e;
+  --m-alphabet: #cfbaff; --m-alphabet-edge: #b49cf5;
+  --m-grammar: #a9cfff; --m-grammar-edge: #86b6f5;
+  --m-dialogues: #a5e6d2; --m-dialogues-edge: #7fd3ba;
+  --m-listening: #ffb7d3; --m-listening-edge: #f596be;
+  --m-practice: #aee6a3; --m-practice-edge: #8fd683;
+  color-scheme: light;
+}
+
+[data-theme="mono"] {
+  --bg: #ffffff; --bg-2: #f4f4f5; --surface: #ffffff; --line: #e4e4e7; --edge: #d4d4d8; --conceal-fill: #d4d4d8;
+  --ink: #0a0a0a; --ink-2: #52525b; --ink-3: #8a8a93;
+  --primary: #0a0a0a; --primary-edge: #3f3f46;
+  --success: #15803d; --success-edge: #0f5f2d; --success-soft: #f0f7f2;
+  --danger: #dc2626; --danger-edge: #a91d1d; --danger-soft: #fdf1f1;
+  --streak: #0a0a0a;
+  --on-color: #ffffff; --on-mod: #ffffff;
+  --m-sentences: #18181b; --m-sentences-edge: #52525b;
+  --m-vocabulary: #27272a; --m-vocabulary-edge: #52525b;
+  --m-alphabet: #3f3f46; --m-alphabet-edge: #71717a;
+  --m-grammar: #18181b; --m-grammar-edge: #52525b;
+  --m-dialogues: #27272a; --m-dialogues-edge: #52525b;
+  --m-listening: #18181b; --m-listening-edge: #52525b;
+  --m-practice: #27272a; --m-practice-edge: #52525b;
+  color-scheme: light;
+}
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0e1015;
-    --bg-2: #161922;
-    --surface: #161922;
-    --line: #262a35;
-    --edge: #2f3441;
-    --conceal-fill: #596579;
-    --ink: #f2f4f8;
-    --ink-2: #aab0bf;
-    --ink-3: #7c8293;
-    --primary: #7d70ff;
-    --primary-edge: #5546e0;
-    --success-soft: #0f2a1e;
-    --danger-soft: #2f141a;
+  :root, [data-theme="vivid"] {
+    --bg: #0e0f14; --bg-2: #171922; --surface: #171922; --line: #272a35; --edge: #303443; --conceal-fill: #596579;
+    --ink: #f2f3f7; --ink-2: #a9adbb; --ink-3: #7c8091;
+    --primary: #7d74ff; --primary-edge: #574ee0;
+    --success-soft: #10291e; --danger-soft: #2e1517;
     color-scheme: dark;
   }
-  :root { --primary-soft: color-mix(in oklab, var(--primary) 18%, var(--surface)); }
+  [data-theme="pastel"] {
+    --bg: #1c1726; --bg-2: #251f33; --surface: #251f33; --line: #352d47; --edge: #403657; --conceal-fill: #5a4f73;
+    --ink: #f4effa; --ink-2: #c3b8d6; --ink-3: #8f84a6;
+    --primary-ink: #c4b3ff; --success-ink: #9be3bf; --danger-ink: #ffadbd;
+    --success-soft: #1e3a2e; --danger-soft: #3d2230;
+    color-scheme: dark;
+  }
+  [data-theme="mono"] {
+    --bg: #0a0a0a; --bg-2: #161616; --surface: #161616; --line: #262626; --edge: #333333; --conceal-fill: #525252;
+    --ink: #fafafa; --ink-2: #a3a3a3; --ink-3: #737373;
+    --primary: #fafafa; --primary-edge: #a3a3a3; --on-color: #0a0a0a; --on-mod: #0a0a0a;
+    --success: #22c55e; --success-edge: #15803d; --success-soft: #10241a;
+    --danger: #ef4444; --danger-edge: #b91c1c; --danger-soft: #2a1212;
+    --streak: #fafafa;
+    --m-sentences: #f4f4f5; --m-sentences-edge: #a1a1aa;
+    --m-vocabulary: #e4e4e7; --m-vocabulary-edge: #a1a1aa;
+    --m-alphabet: #d4d4d8; --m-alphabet-edge: #8a8a93;
+    --m-grammar: #f4f4f5; --m-grammar-edge: #a1a1aa;
+    --m-dialogues: #e4e4e7; --m-dialogues-edge: #a1a1aa;
+    --m-listening: #f4f4f5; --m-listening-edge: #a1a1aa;
+    --m-practice: #e4e4e7; --m-practice-edge: #a1a1aa;
+    color-scheme: dark;
+  }
+}
+
+/* Module colours come from the active theme. */
+[data-module="sentences"] { --mod: var(--m-sentences); --mod-edge: var(--m-sentences-edge); }
+[data-module="vocabulary"] { --mod: var(--m-vocabulary); --mod-edge: var(--m-vocabulary-edge); }
+[data-module="alphabet"] { --mod: var(--m-alphabet); --mod-edge: var(--m-alphabet-edge); }
+[data-module="dialogues"] { --mod: var(--m-dialogues); --mod-edge: var(--m-dialogues-edge); }
+[data-module="grammar"] { --mod: var(--m-grammar); --mod-edge: var(--m-grammar-edge); }
+[data-module="listening"] { --mod: var(--m-listening); --mod-edge: var(--m-listening-edge); }
+[data-module="practice"] { --mod: var(--m-practice); --mod-edge: var(--m-practice-edge); }
+:root { --mod-ink: var(--primary); }
+[data-module] { --mod-soft: color-mix(in oklab, var(--mod) 12%, var(--surface)); --mod-ink: var(--mod); }
+[data-theme="pastel"] [data-module], [data-theme="pastel"][data-module] { --mod-soft: color-mix(in oklab, var(--mod) 30%, var(--surface)); --mod-ink: color-mix(in oklab, var(--mod-edge) 55%, var(--ink)); }
+[data-theme="mono"] [data-module], [data-theme="mono"][data-module] { --mod-ink: var(--ink); --mod-soft: var(--bg-2); }
+:root, [data-lang] { --accent-soft: color-mix(in oklab, var(--accent) 12%, var(--surface)); }
+:root, [data-theme] { --primary-soft: color-mix(in oklab, var(--primary) 11%, var(--surface)); }
+[data-theme="pastel"] { --primary-soft: color-mix(in oklab, var(--primary) 22%, var(--surface)); }
+@media (prefers-color-scheme: dark) {
+  :root, [data-theme] { --primary-soft: color-mix(in oklab, var(--primary) 18%, var(--surface)); }
   :root, [data-lang] { --accent-soft: color-mix(in oklab, var(--accent) 20%, var(--surface)); }
   [data-module] { --mod-soft: color-mix(in oklab, var(--mod) 20%, var(--surface)); }
+  [data-theme="pastel"] [data-module], [data-theme="pastel"][data-module] { --mod-ink: var(--mod); }
+  [data-theme="mono"] { --primary-soft: var(--bg-2); }
 }
+
+/* Pastel fills are too light for text, so text uses deeper "ink" shades of the same hue. */
+[data-theme="pastel"] .text-primary, [data-theme="pastel"] .\!text-primary { color: var(--primary-ink) !important; }
+[data-theme="pastel"] .text-success { color: var(--success-ink); }
+[data-theme="pastel"] .text-danger, [data-theme="pastel"] .\!text-danger { color: var(--danger-ink) !important; }
+[data-theme="pastel"] .border-primary, [data-theme="pastel"] .\!border-primary { border-color: var(--primary-edge) !important; }
 
 @theme inline {
   --color-bg: var(--bg);
@@ -85,6 +149,9 @@
   --color-accent-soft: var(--accent-soft);
   --color-mod: var(--mod);
   --color-mod-soft: var(--mod-soft);
+  --color-mod-ink: var(--mod-ink);
+  --color-on-color: var(--on-color);
+  --color-on-mod: var(--on-mod);
   --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
 }
 
@@ -156,10 +223,10 @@ button:disabled { cursor: default; }
   }
   .btn:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 0 0 0 transparent !important; }
   .btn:disabled { opacity: 0.45; }
-  .btn-primary { background: var(--primary); color: #fff; box-shadow: 0 3px 0 0 var(--primary-edge); }
-  .btn-mod { background: var(--mod); color: #fff; box-shadow: 0 3px 0 0 var(--mod-edge); }
-  .btn-success { background: var(--success); color: #fff; box-shadow: 0 3px 0 0 var(--success-edge); }
-  .btn-danger { background: var(--danger); color: #fff; box-shadow: 0 3px 0 0 var(--danger-edge); }
+  .btn-primary { background: var(--primary); color: var(--on-color); box-shadow: 0 3px 0 0 var(--primary-edge); }
+  .btn-mod { background: var(--mod); color: var(--on-mod); box-shadow: 0 3px 0 0 var(--mod-edge); }
+  .btn-success { background: var(--success); color: var(--on-color); box-shadow: 0 3px 0 0 var(--success-edge); }
+  .btn-danger { background: var(--danger); color: var(--on-color); box-shadow: 0 3px 0 0 var(--danger-edge); }
   .btn-ghost { background: var(--surface); color: var(--ink); border: 2px solid var(--line); box-shadow: 0 3px 0 0 var(--line); }
   .btn-primary:hover, .btn-mod:hover, .btn-success:hover, .btn-danger:hover { filter: brightness(1.06); }
   .btn-ghost:hover { background: var(--bg-2); }

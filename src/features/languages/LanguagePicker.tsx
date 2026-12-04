@@ -28,7 +28,7 @@ export function LanguagePicker() {
                 <span lang={language.locale} className="study-text block truncate text-lg font-extrabold">{language.nativeName}</span>
                 <span className="block text-[15px] font-medium text-ink-2">{language.name}</span>
               </span>
-              {selected ? <span className="grid size-8 place-items-center rounded-full bg-primary text-white"><Check size={18} strokeWidth={3} /></span>
+              {selected ? <span className="grid size-8 place-items-center rounded-full bg-primary text-on-color"><Check size={18} strokeWidth={3} /></span>
                 : <ChevronRight size={22} className="text-ink-3" />}
             </button>
           </li>

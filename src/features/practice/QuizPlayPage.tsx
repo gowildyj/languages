@@ -29,7 +29,7 @@ function AudioOption({ item, index, state, disabled, onChoose }: { item: LessonI
   return <div className={cx('press flex min-h-[64px] items-center gap-2 pr-2 pl-2',
     state === 'right' ? '!border-success !bg-success-soft' : state === 'wrong' ? '!border-danger !bg-danger-soft' : '')}>
     <button type="button" onClick={() => playTrack(track)} aria-label={`보기 ${index + 1} 듣기`}
-      className={cx('grid size-12 shrink-0 place-items-center rounded-full', playing === 'active' ? 'bg-primary text-white' : 'bg-primary-soft text-primary')}><Volume2 size={22} /></button>
+      className={cx('grid size-12 shrink-0 place-items-center rounded-full', playing === 'active' ? 'bg-primary text-on-color' : 'bg-primary-soft text-primary')}><Volume2 size={22} /></button>
     <button type="button" disabled={disabled} onClick={onChoose} className="flex min-h-12 flex-1 items-center justify-between rounded-xl px-2 text-left text-[17px] font-bold">
       <span>{index + 1}번</span>
       {disabled ? <span lang={item.locale} className="study-text text-[15px] font-semibold text-ink-2">{item.text}</span> : <span className="text-sm font-bold text-ink-3">이걸로 선택</span>}
@@ -92,7 +92,7 @@ export function QuizPlayPage() {
     const answered = pool.value?.filter(item => Boolean(quizAnswered?.[item.id])).length ?? 0
     return <FocusFrame close={setupUrl}>
       <div className="flex flex-1 flex-col items-center justify-center text-center">
-        <span className={cx('grid size-24 place-items-center rounded-full text-white', wrong.length ? 'bg-primary' : 'bg-success')}><Check size={52} strokeWidth={3} /></span>
+        <span className={cx('grid size-24 place-items-center rounded-full text-on-color', wrong.length ? 'bg-primary' : 'bg-success')}><Check size={52} strokeWidth={3} /></span>
         <h1 className="mt-6 text-[28px] font-extrabold">{wrong.length ? '퀴즈 완료!' : '완벽해요!'}</h1>
         <p className="mt-2 text-[17px] text-ink-2">{questions.length}문제 중 <b className="text-ink">{score}문제</b> 정답</p>
         <p className="mt-2 text-sm text-ink-2">선택 범위 누적 응시 {answered}/{total}개</p>
@@ -152,7 +152,7 @@ export function QuizPlayPage() {
         {promptIsAudio(mode) ? <div className="flex items-center gap-4">
           <AudioButton track={toTrack(item)} size="xl" />
           <button type="button" aria-label="느리게 듣기" onClick={() => playSlow(item)}
-            className="grid size-14 place-items-center rounded-full bg-primary-soft text-primary hover:bg-primary hover:text-white"><Snail size={26} strokeWidth={2.2} /></button>
+            className="grid size-14 place-items-center rounded-full bg-primary-soft text-primary hover:bg-primary hover:text-on-color"><Snail size={26} strokeWidth={2.2} /></button>
           {mode === 'listen-meaning' && !answer.reveal && <button type="button" onClick={() => setAnswer({ ...answer, reveal: true })} className="inline-flex min-h-11 items-center gap-1.5 rounded-full px-3 text-sm font-bold text-ink-3 hover:bg-bg-2"><Eye size={17} />글자 보기</button>}
           {mode === 'listen-meaning' && answer.reveal && <p lang={item.locale} className="study-text min-w-0 flex-1 text-xl font-bold">{item.text}</p>}
         </div>

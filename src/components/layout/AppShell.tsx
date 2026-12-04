@@ -19,7 +19,7 @@ function useRouteLocale() {
 
 export function Brand() {
   return <span className="flex items-center gap-2.5">
-    <span aria-hidden className="grid size-9 place-items-center rounded-xl bg-primary text-white"><AudioLines size={20} strokeWidth={2.6} /></span>
+    <span aria-hidden className="grid size-9 place-items-center rounded-xl bg-primary text-on-color"><AudioLines size={20} strokeWidth={2.6} /></span>
     <span className="text-[19px] font-extrabold tracking-tight">Languages</span>
   </span>
 }
@@ -54,7 +54,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   if (immersive) return <div data-lang={routeLocale} className="min-h-dvh bg-bg text-ink">{children}</div>
 
   return <div data-lang={routeLocale} className="min-h-dvh bg-bg text-ink lg:flex">
-    <a href="#content" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-xl focus:bg-primary focus:px-4 focus:py-2 focus:text-white">본문으로 건너뛰기</a>
+    <a href="#content" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-xl focus:bg-primary focus:px-4 focus:py-2 focus:text-on-color">본문으로 건너뛰기</a>
 
     <aside className="sticky top-0 hidden h-dvh w-[248px] shrink-0 flex-col border-r-2 border-line px-4 py-7 lg:flex">
       <NavLink to={nav[0].to} className="mb-9 px-3"><Brand /></NavLink>

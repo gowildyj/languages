@@ -29,8 +29,8 @@ export function AudioButton({ track, size = 'md', className }: { track: Track; s
   const icon = { sm: 18, md: 20, lg: 26, xl: 34 }[size]
   return <button type="button" onClick={() => playTrack(track)} aria-label={`${track.text} ${label}`}
     className={cx('grid shrink-0 place-items-center rounded-full transition-colors', dims,
-      state === 'active' ? 'bg-primary text-white' :
-        state === 'error' ? 'bg-danger-soft text-danger' : 'bg-primary-soft text-primary hover:bg-primary hover:text-white',
+      state === 'active' ? 'bg-primary text-on-color' :
+        state === 'error' ? 'bg-danger-soft text-danger' : 'bg-primary-soft text-primary hover:bg-primary hover:text-on-color',
       className)}>
     <Icon size={icon} strokeWidth={2.2} fill={state === 'active' || state === 'paused' ? 'currentColor' : 'none'} />
   </button>

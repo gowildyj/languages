@@ -9,7 +9,7 @@ function Ring({ value }: { value: number }) {
   const radius = 30
   const length = 2 * Math.PI * radius
   return <svg viewBox="0 0 72 72" className="size-[76px] -rotate-90" aria-hidden>
-    <circle cx="36" cy="36" r={radius} fill="none" strokeWidth="8" className="stroke-bg-2" />
+    <circle cx="36" cy="36" r={radius} fill="none" strokeWidth="8" className="stroke-line" />
     <circle cx="36" cy="36" r={radius} fill="none" strokeWidth="8" strokeLinecap="round" className={value >= 1 ? 'stroke-success' : 'stroke-primary'}
       strokeDasharray={length} strokeDashoffset={length * (1 - Math.min(1, value))} style={{ transition: 'stroke-dashoffset 0.6s ease' }} />
   </svg>
@@ -46,7 +46,7 @@ export function DailyGoal() {
       {week.map((day, index) => <li key={index} className="flex flex-col items-center gap-1.5">
         <span className={cx('text-xs font-bold', day.today ? 'text-ink' : 'text-ink-3')}>{day.label}</span>
         <span aria-label={day.active ? '학습함' : '학습 안 함'}
-          className={cx('grid size-7 place-items-center rounded-full', day.active ? 'bg-streak text-white' : 'bg-bg-2', day.today && !day.active && 'ring-2 ring-edge')}>
+          className={cx('grid size-7 place-items-center rounded-full', day.active ? 'bg-streak text-on-color' : 'bg-line', day.today && !day.active && 'ring-2 ring-edge')}>
           {day.active && <Flame size={14} fill="currentColor" strokeWidth={0} />}
         </span>
       </li>)}

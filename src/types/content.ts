@@ -17,7 +17,7 @@ export const catalogSchema = z.object({
     nativeName: label,
     /** ISO 3166-1 alpha-2 country code of the flag at media/flags/<flag>.svg */
     flag: z.string().regex(/^[a-z]{2}(?:-[a-z]+)?$/),
-    /** Optional identity colour; otherwise derived from the locale. */
+    /** Optional; currently unused (all flags share one neutral ring). */
     color: z.string().regex(/^#[0-9a-fA-F]{6}$/).optional(),
     greeting: z.object({ text: label, translation: label, pronunciation: label.optional() }),
   })).min(1),

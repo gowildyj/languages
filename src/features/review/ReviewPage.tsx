@@ -41,6 +41,7 @@ export function ReviewPage() {
 
   return <div data-module="practice">
     <TopBar pinned title="복습" right={language && items.value?.some(({ id }) => wanted.has(id)) && <StudyControls languageName={language.name} expandable />} />
+    <div className="h-4" aria-hidden />
     <Segmented label="복습 목록" value={tab} onChange={setTab} options={[{ value: 'favorites', label: '즐겨찾기' }, { value: 'review', label: '모르는 항목' }]} />
     <div className="h-3" />
     {items.error ? <LoadError retry={items.retry} /> : !ready || !items.value || !language ? <Loading /> : !list.length

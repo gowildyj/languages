@@ -44,14 +44,14 @@ export function CoursePage() {
     {top}
     <div className="space-y-4 pt-1">
       <Link to={`/learn/${locale}/${next.type}`} data-module={next.type}
-        className="group relative block overflow-hidden rounded-[24px] bg-mod p-5 text-white tile-press">
-        <NextIcon aria-hidden size={88} strokeWidth={1.8} className="absolute top-5 right-5 text-white/20" />
-        <p className="text-sm font-bold text-white/80">{resume ? '이어서 학습' : '다음 학습'}</p>
+        className="group relative block overflow-hidden rounded-[24px] bg-mod p-5 text-on-mod tile-press">
+        <NextIcon aria-hidden size={88} strokeWidth={1.8} className="absolute top-5 right-5 text-on-mod/20" />
+        <p className="text-sm font-bold text-on-mod/80">{resume ? '이어서 학습' : '다음 학습'}</p>
         <p className="mt-1 text-[26px] leading-tight font-extrabold">{next.title}</p>
-        <p className="mt-1 text-[15px] text-white/85">{next.description}</p>
+        <p className="mt-1 text-[15px] text-on-mod/85">{next.description}</p>
         <div className="mt-5 flex items-center gap-3">
-          <span className="inline-flex min-h-11 items-center rounded-2xl bg-white px-5 text-[15px] font-extrabold text-mod">{resume ? '계속하기' : '시작하기'}</span>
-          {nextStats.total > 0 && <span className="text-sm font-semibold text-white/85 tabular-nums">{nextStats.heard} / {nextStats.total} 들음</span>}
+          <span className="inline-flex min-h-11 items-center rounded-2xl bg-surface px-5 text-[15px] font-extrabold text-mod-ink">{resume ? '계속하기' : '시작하기'}</span>
+          {nextStats.total > 0 && <span className="text-sm font-semibold text-on-mod/85 tabular-nums">{nextStats.heard} / {nextStats.total} 들음</span>}
         </div>
       </Link>
 
@@ -65,27 +65,27 @@ export function CoursePage() {
         const s = stats(module.type)
         return <li key={module.type} data-module={module.type}>
           <Link to={`/learn/${locale}/${module.type}`}
-            className="flex h-full min-h-[140px] flex-col rounded-[22px] bg-mod p-4 text-white tile-press">
-            <span className="grid size-11 place-items-center rounded-2xl bg-white/20"><Icon size={23} strokeWidth={2.3} /></span>
+            className="flex h-full min-h-[140px] flex-col rounded-[22px] bg-mod p-4 text-on-mod tile-press">
+            <span className="grid size-11 place-items-center rounded-2xl bg-on-mod/20"><Icon size={23} strokeWidth={2.3} /></span>
             <span className="mt-auto pt-4 text-[18px] leading-tight font-extrabold">{module.title}</span>
             <span className="mt-2 flex items-center gap-2">
-              <span className="h-2 flex-1 overflow-hidden rounded-full bg-black/15"><span className="block h-full rounded-full bg-white" style={{ width: `${s.total ? (s.heard / s.total) * 100 : 0}%` }} /></span>
-              <span className="text-xs font-bold text-white/90 tabular-nums">{s.heard}/{s.total || '–'}</span>
+              <span className="h-2 flex-1 overflow-hidden rounded-full bg-black/15"><span className="block h-full rounded-full bg-on-mod" style={{ width: `${s.total ? (s.heard / s.total) * 100 : 0}%` }} /></span>
+              <span className="text-xs font-bold text-on-mod/90 tabular-nums">{s.heard}/{s.total || '–'}</span>
             </span>
           </Link>
         </li>
       })}
       <li data-module="practice">
-        <Link to={`/practice/${locale}`} className="flex h-full min-h-[140px] flex-col rounded-[22px] bg-mod p-4 text-white tile-press">
-          <span className="grid size-11 place-items-center rounded-2xl bg-white/20"><QuizIcon size={23} strokeWidth={2.3} /></span>
+        <Link to={`/practice/${locale}`} className="flex h-full min-h-[140px] flex-col rounded-[22px] bg-mod p-4 text-on-mod tile-press">
+          <span className="grid size-11 place-items-center rounded-2xl bg-on-mod/20"><QuizIcon size={23} strokeWidth={2.3} /></span>
           <span className="mt-auto pt-4 text-[18px] leading-tight font-extrabold">퀴즈</span>
-          <span className="mt-2 text-xs font-bold text-white/90">듣기 · 읽기 · 쓰기</span>
+          <span className="mt-2 text-xs font-bold text-on-mod/90">듣기 · 읽기 · 쓰기</span>
         </Link>
       </li>
     </ul>
 
     <Link to={`/listen?locale=${locale}`} data-module="listening" className="press mt-6 flex items-center gap-4 p-4">
-      <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-mod text-white"><ListenIcon size={24} strokeWidth={2.3} /></span>
+      <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-mod text-on-mod"><ListenIcon size={24} strokeWidth={2.3} /></span>
       <span className="min-w-0 flex-1"><span className="block text-[17px] font-extrabold">집중 듣기</span><span className="block text-sm text-ink-2">단원 전체를 원하는 만큼 반복해서 듣기</span></span>
       <ChevronRight size={22} className="text-ink-3" />
     </Link>

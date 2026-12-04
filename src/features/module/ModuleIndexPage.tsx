@@ -39,7 +39,7 @@ export function ModuleIndexPage() {
   return <div data-module={module.type}>
     {top}
     <header className="flex items-start gap-4 pt-1 pb-5">
-      <span className="grid size-14 shrink-0 place-items-center rounded-[18px] border-b-4 border-[var(--mod-edge)] bg-mod text-white"><Icon size={28} strokeWidth={2.3} /></span>
+      <span className="grid size-14 shrink-0 place-items-center rounded-[18px] border-b-4 border-[var(--mod-edge)] bg-mod text-on-mod"><Icon size={28} strokeWidth={2.3} /></span>
       <div className="min-w-0 flex-1">
         <h1 className="text-[26px] leading-tight font-extrabold tracking-tight">{module.title}</h1>
         <p className="mt-0.5 text-[15px] text-ink-2">단원 {module.units.length}개 · 항목 {total}개</p>
@@ -68,7 +68,7 @@ export function ModuleIndexPage() {
           return <li key={unit.id}>
             <Link to={`/learn/${locale}/${module.type}/${unit.id}`} className="press flex items-center gap-3.5 p-4">
               <span className={cx('grid size-11 shrink-0 place-items-center rounded-full border-2 text-sm font-extrabold tabular-nums',
-                complete ? 'border-transparent bg-success text-white' : 'border-line text-ink-2')}>
+                complete ? 'border-transparent bg-success text-on-color' : 'border-line text-ink-2')}>
                 {complete ? <Check size={20} strokeWidth={3} /> : module.units.indexOf(unit) + 1}
               </span>
               <span className="min-w-0 flex-1">
