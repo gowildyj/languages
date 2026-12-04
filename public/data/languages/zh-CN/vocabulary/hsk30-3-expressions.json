@@ -94,7 +94,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zěnme bàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "护照不见了，怎么办？",
+          "translation": "여권이 없어졌는데 어떡하죠?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-expressions-0977",
@@ -107,7 +113,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǐ néng"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天没有车，我只能走路。",
+          "translation": "오늘은 차가 없어서 걸어갈 수밖에 없어요."
+        }
+      ]
     }
   ]
 }

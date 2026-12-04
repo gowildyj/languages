@@ -79,7 +79,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wèi"
-      }
+      },
+      "examples": [
+        {
+          "text": "妈妈为我做了晚饭。",
+          "translation": "엄마가 저를 위해 저녁을 만들어 주셨어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-prepositions-0876",
@@ -93,7 +99,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wèile"
-      }
+      },
+      "examples": [
+        {
+          "text": "为了学好汉语，我每天都练习。",
+          "translation": "중국어를 잘 배우기 위해 매일 연습해요."
+        }
+      ]
     }
   ]
 }

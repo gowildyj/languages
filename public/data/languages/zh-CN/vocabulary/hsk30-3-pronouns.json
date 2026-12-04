@@ -59,7 +59,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qítā"
-      }
+      },
+      "examples": [
+        {
+          "text": "其他同学都已经到了。",
+          "translation": "다른 반 친구들은 모두 이미 도착했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-pronouns-0962",
@@ -73,7 +79,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zánmen"
-      }
+      },
+      "examples": [
+        {
+          "text": "咱们先去吃午饭吧。",
+          "translation": "우리 먼저 점심 먹으러 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-pronouns-0965",
@@ -87,7 +99,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zěnyàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "你平时怎样练习汉语？",
+          "translation": "평소 어떻게 중국어를 연습해요?"
+        }
+      ]
     }
   ]
 }

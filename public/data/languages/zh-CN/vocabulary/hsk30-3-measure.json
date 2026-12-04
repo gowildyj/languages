@@ -259,7 +259,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "máo"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个包子一块五毛钱。",
+          "translation": "이 찐빵은 1위안 5마오예요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0769",
@@ -273,7 +279,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "mǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "离车站还有五百米。",
+          "translation": "역까지 500미터 남았어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0845",
@@ -287,7 +299,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shuāng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想买一双新鞋。",
+          "translation": "새 신발 한 켤레를 사고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0921",
@@ -301,7 +319,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yè"
-      }
+      },
+      "examples": [
+        {
+          "text": "请打开课本第二十页。",
+          "translation": "교과서 20쪽을 펴세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-measure-0984",
@@ -315,7 +339,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǒng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里有三种茶。",
+          "translation": "여기에는 차가 세 종류 있어요."
+        }
+      ]
     }
   ]
 }

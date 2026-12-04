@@ -541,7 +541,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "míngbai"
-      }
+      },
+      "examples": [
+        {
+          "text": "老师说的话你明白了吗？",
+          "translation": "선생님이 하신 말을 이해했어요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0775",
@@ -555,7 +561,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nán"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个问题比那个难。",
+          "translation": "이 문제는 저 문제보다 어려워요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0777",
@@ -590,7 +602,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nánkàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这件衣服太难看了。",
+          "translation": "이 옷은 너무 보기 안 좋아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0782",
@@ -604,7 +622,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nántīng"
-      }
+      },
+      "examples": [
+        {
+          "text": "他说的话太难听了。",
+          "translation": "그가 한 말은 너무 듣기 거북했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0784",
@@ -618,7 +642,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "niánqīng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这位老师看起来很年轻。",
+          "translation": "이 선생님은 젊어 보여요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0793",
@@ -632,7 +662,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "pàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我最近胖了一点儿。",
+          "translation": "저는 요즘 살이 조금 쪘어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0798",
@@ -667,7 +703,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qīngchu"
-      }
+      },
+      "examples": [
+        {
+          "text": "你听清楚了吗？",
+          "translation": "똑똑히 들었어요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0814",
@@ -681,7 +723,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "rèqíng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里的人都很热情。",
+          "translation": "이곳 사람들은 모두 친절해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0817",
@@ -716,7 +764,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "róngyì"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个字很容易写。",
+          "translation": "이 글자는 쓰기 쉬워요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0839",
@@ -730,7 +784,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shòu"
-      }
+      },
+      "examples": [
+        {
+          "text": "他最近瘦了很多。",
+          "translation": "그는 최근에 살이 많이 빠졌어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0851",
@@ -744,7 +804,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tèbié"
-      }
+      },
+      "examples": [
+        {
+          "text": "我特别喜欢中国菜。",
+          "translation": "저는 중국 요리를 특히 좋아해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0855",
@@ -758,7 +824,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tián"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个西瓜真甜。",
+          "translation": "이 수박은 정말 달아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0862",
@@ -772,7 +844,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "tūrán"
-      }
+      },
+      "examples": [
+        {
+          "text": "刚才突然下起雨来了。",
+          "translation": "방금 갑자기 비가 오기 시작했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0905",
@@ -786,7 +864,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīnxiān"
-      }
+      },
+      "examples": [
+        {
+          "text": "这些水果都很新鲜。",
+          "translation": "이 과일들은 모두 신선해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0922",
@@ -800,7 +884,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yídìng"
-      }
+      },
+      "examples": [
+        {
+          "text": "明天你一定要来。",
+          "translation": "내일 꼭 와야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0925",
@@ -814,7 +904,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yíyàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这两件衣服的大小一样。",
+          "translation": "이 두 옷의 크기는 같아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0932",
@@ -828,7 +924,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yìbān"
-      }
+      },
+      "examples": [
+        {
+          "text": "我一般晚上十点睡觉。",
+          "translation": "저는 보통 밤 열 시에 자요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0947",
@@ -842,7 +944,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒumíng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这家饭馆在这里很有名。",
+          "translation": "이 식당은 이곳에서 유명해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0948",
@@ -856,7 +964,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒuyòng"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个词在生活中很有用。",
+          "translation": "이 단어는 일상생활에서 아주 유용해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0963",
@@ -870,7 +984,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zāng"
-      }
+      },
+      "examples": [
+        {
+          "text": "你的鞋太脏了。",
+          "translation": "당신의 신발이 너무 더러워요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0969",
@@ -905,7 +1025,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhòngyào"
-      }
+      },
+      "examples": [
+        {
+          "text": "身体健康比什么都重要。",
+          "translation": "건강은 무엇보다 중요해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-adjectives-0987",
@@ -919,7 +1045,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǔyào"
-      }
+      },
+      "examples": [
+        {
+          "text": "我的工作主要是教汉语。",
+          "translation": "제 일은 주로 중국어를 가르치는 것이에요."
+        }
+      ]
     }
   ]
 }

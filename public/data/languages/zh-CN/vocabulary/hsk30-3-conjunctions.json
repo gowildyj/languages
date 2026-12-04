@@ -139,7 +139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "ránhòu"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们先吃饭，然后去看电影。",
+          "translation": "먼저 밥을 먹고 나서 영화를 봐요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-conjunctions-0819",
@@ -153,7 +159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "rúguǒ"
-      }
+      },
+      "examples": [
+        {
+          "text": "如果明天下雨，我们就不去了。",
+          "translation": "내일 비가 오면 우리는 안 갈 거예요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-conjunctions-0979",
@@ -167,7 +179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǐyào"
-      }
+      },
+      "examples": [
+        {
+          "text": "只要有时间，我就去锻炼。",
+          "translation": "시간만 있으면 운동하러 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-3-conjunctions-0980",
@@ -181,7 +199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǐyǒu"
-      }
+      },
+      "examples": [
+        {
+          "text": "只有认真学习，才能学好汉语。",
+          "translation": "열심히 공부해야만 중국어를 잘 배울 수 있어요."
+        }
+      ]
     }
   ]
 }
