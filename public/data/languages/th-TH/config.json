@@ -74,7 +74,8 @@
           "topic": "음식",
           "description": "식당과 카페에서 바로 쓰는 기본 단어예요.",
           "path": "data/languages/th-TH/vocabulary/food.json",
-          "count": 4
+          "count": 4,
+          "examples": 4
         },
         {
           "id": "th-vocabulary-people",
@@ -83,7 +84,8 @@
           "topic": "사람",
           "description": "주변 사람과 동물을 가리키는 단어예요.",
           "path": "data/languages/th-TH/vocabulary/people.json",
-          "count": 4
+          "count": 4,
+          "examples": 4
         },
         {
           "id": "th-vocabulary-daily",
@@ -92,7 +94,8 @@
           "topic": "일상",
           "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
           "path": "data/languages/th-TH/vocabulary/daily.json",
-          "count": 5
+          "count": 5,
+          "examples": 5
         },
         {
           "id": "th-vocabulary-transport",
@@ -101,7 +104,8 @@
           "topic": "교통",
           "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
           "path": "data/languages/th-TH/vocabulary/transport.json",
-          "count": 8
+          "count": 8,
+          "examples": 8
         }
       ]
     },

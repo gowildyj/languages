@@ -4,7 +4,7 @@ import { LanguageFlag } from '../../components/ui/LanguageFlag.tsx'
 import { cx } from '../../components/ui/cx.ts'
 import { CSV_GUIDE, contentToRows, csvToRows, planImport, toCsv } from '../../core/content/csv.ts'
 import type { ImportPlan } from '../../core/content/csv.ts'
-import { loadLanguage, loadUnits } from '../../core/content/load.ts'
+import { loadLanguageFile, loadUnits } from '../../core/content/load.ts'
 import { CONTENT_REPO, PublishError, createPublisher } from '../../core/content/publish.ts'
 import { readLocal, writeLocal } from '../../core/storage/local.ts'
 import type { Collection, Language, LanguageConfig } from '../../types/content.ts'
@@ -13,7 +13,7 @@ async function loadAll(locales: string[]) {
   const configs = new Map<string, LanguageConfig>()
   const units = new Map<string, Collection>()
   for (const locale of locales) {
-    const config = await loadLanguage(locale)
+    const config = await loadLanguageFile(locale)
     configs.set(locale, config)
     const paths = config.modules.flatMap((module) => module.units.map((unit) => unit.path))
     ;(await loadUnits(paths)).forEach((unit, index) => units.set(paths[index], unit))

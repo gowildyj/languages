@@ -47,7 +47,7 @@ export function QuizPlayPage() {
   const reviewKind = isReviewKind(query.get('review')) ? query.get('review') as ReviewKind : undefined
   const ids = reviewKind ? [] : (query.get('units') ?? '').split(',').filter(Boolean)
   const paths = config.value?.modules.flatMap((module) => module.units).filter((unit) => ids.includes(unit.id)).map((unit) => unit.path)
-  const unitPool = useResource(paths?.length ? paths.join('|') : undefined, useCallback((key: string) => loadUnits(key.split('|')).then((units) => units.flatMap((unit) => unit.items)), []))
+  const unitPool = useResource(paths?.length ? paths.join('|') : undefined, useCallback((key: string) => loadUnits(key.split('|')).then((units) => [...new Map(units.flatMap((unit) => unit.items).map((item) => [item.id, item])).values()]), []))
   const review = useReviewItems(reviewKind ? param : undefined, reviewKind)
   // Review quizzes ask only saved items but draw wrong options from their whole units.
   const pool = reviewKind ? { value: review.value?.related, error: review.error, retry: review.retry } : unitPool

@@ -1,6 +1,6 @@
 import { loadCatalog, loadLanguage, loadUnit } from '../core/content/load.ts'
 import { localeSchema } from '../types/content.ts'
-import type { LanguageConfig } from '../types/content.ts'
+import type { AppConfig, Unit } from '../types/content.ts'
 import { useResource } from './useResource.ts'
 
 const catalogLoader = () => loadCatalog()
@@ -16,16 +16,27 @@ export function useLanguage(param: string | undefined) {
 }
 
 /** Resolves module and unit from the manifest and lazily loads only that unit's file. */
-export function useUnit(config: LanguageConfig | undefined, type: string | undefined, unitId: string | undefined) {
+export function useUnit(config: AppConfig | undefined, type: string | undefined, unitId: string | undefined) {
   const module = config?.modules.find((entry) => entry.type === type)
   const unit = module?.units.find((entry) => entry.id === unitId)
   return { module, unit, collection: useResource(unit?.path, loadUnit) }
 }
 
-/** Heard count for a unit, from the manifest and heard IDs (item IDs start with the unit ID). */
-export function unitProgress(unitId: string, count: number, heard: Set<string> | string[]) {
-  const prefix = `${unitId}-`
+/**
+ * Which item IDs belong to a unit (item IDs start with the unit ID). A word's example sentences
+ * (`<word>~ex<n>`) belong to the derived example unit, not to the word's own unit.
+ */
+export function unitMatcher(unit: Pick<Unit, 'id' | 'derived'>) {
+  const prefix = `${unit.derived?.unit ?? unit.id}-`
+  return unit.derived?.kind === 'examples'
+    ? (id: string) => id.startsWith(prefix) && id.includes('~ex')
+    : (id: string) => id.startsWith(prefix) && !id.includes('~')
+}
+
+/** Learned count for a unit, from the manifest and learned (studied) IDs. */
+export function unitProgress(unit: Pick<Unit, 'id' | 'count' | 'derived'>, learned: Set<string> | string[]) {
+  const matches = unitMatcher(unit)
   let done = 0
-  for (const id of heard) if (id.startsWith(prefix)) done += 1
-  return { heard: Math.min(done, count), total: count }
+  for (const id of learned) if (matches(id)) done += 1
+  return { learned: Math.min(done, unit.count), total: unit.count }
 }

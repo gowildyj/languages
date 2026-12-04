@@ -214,7 +214,11 @@ function Flashcard({ item, front, forceReveal }: { item: LessonItem; front: 'ori
   </div>
   const meaning = <p className="text-[clamp(20px,5.5vw,28px)] leading-snug font-bold">{item.translation}</p>
   const back = front === 'original' ? meaning : original
-  const reveal = (event: React.SyntheticEvent) => { event.stopPropagation(); setRevealed(!revealedByTap) }
+  const reveal = (event: React.SyntheticEvent) => {
+    event.stopPropagation()
+    if (!revealedByTap) progress.recordStudy(item.id)
+    setRevealed(!revealedByTap)
+  }
   return <div className="card relative flex min-h-0 flex-1 flex-col overflow-hidden">
     {/* Fixed frame: 4:3, at most 40% of the screen height, centre-cropped (see docs/images.md). */}
     {item.image && <img src={asset(item.image.path)} alt={item.image.alt} className="aspect-[4/3] max-h-[40dvh] w-full shrink-0 bg-bg-2 object-cover object-center" />}

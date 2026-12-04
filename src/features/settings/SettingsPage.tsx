@@ -60,9 +60,9 @@ export function SettingsPage() {
         <ChevronRight size={22} className="text-ink-3" />
       </Link>
       <div className="mt-4 border-t-2 border-line pt-4">
-        <p className="mb-2.5 text-[15px] font-bold">하루 듣기 목표</p>
-        <Segmented label="하루 듣기 목표" value={prefs.dailyGoal} onChange={(dailyGoal) => prefsStore.set({ dailyGoal })}
-          options={GOALS.map((goal) => ({ value: goal, label: `${goal}회` }))} />
+        <p className="mb-2.5 text-[15px] font-bold">하루 학습 목표</p>
+        <Segmented label="하루 학습 목표" value={prefs.dailyGoal} onChange={(dailyGoal) => prefsStore.set({ dailyGoal })}
+          options={GOALS.map((goal) => ({ value: goal, label: `${goal}개` }))} />
       </div>
     </Section>
 
@@ -80,7 +80,7 @@ export function SettingsPage() {
       <SyncSettings />
       <details className="mt-4 border-t-2 border-line pt-3">
         <summary className="flex min-h-11 cursor-pointer items-center text-sm font-bold text-ink-2">학습 기록 파일 백업 · 초기화</summary>
-        <p className="mt-1 text-sm text-ink-2">즐겨찾기 {favorites.length}개 · 들은 항목 {heard.length}개. 동기화를 쓰지 않을 때 파일로 옮길 수 있어요.</p>
+        <p className="mt-1 text-sm text-ink-2">즐겨찾기 {favorites.length}개 · 학습한 항목 {heard.length}개. 동기화를 쓰지 않을 때 파일로 옮길 수 있어요.</p>
         <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
           <button type="button" onClick={download} className="btn btn-ghost"><Download size={18} />백업 내보내기</button>
           <button type="button" onClick={() => file.current?.click()} className="btn btn-ghost"><Upload size={18} />백업 불러오기</button>

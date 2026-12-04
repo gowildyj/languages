@@ -160,6 +160,9 @@ function buildDetails(locale: string, row: CsvRow): LessonItem['details'] | unde
  * rows (rows removed from the CSV are deleted from that unit); units not in the CSV are untouched.
  * `existing` must hold every current unit of the affected languages (for IDs and the diff).
  */
+/** Example sentences of a vocabulary unit (listed again as sentences, see withDerivedUnits). */
+const exampleCount = (items: LessonItem[]) => items.reduce((sum, item) => sum + (item.examples?.length ?? 0), 0)
+
 export function planImport(rows: CsvRow[], configs: Map<string, LanguageConfig>, existing: Map<string, Collection>): ImportPlan {
   const errors: ImportIssue[] = []
   const warnings: ImportIssue[] = []
@@ -238,7 +241,8 @@ export function planImport(rows: CsvRow[], configs: Map<string, LanguageConfig>,
       continue
     }
     const path = previousEntry?.path ?? `data/languages/${draft.locale}/${draft.module}/${draft.id.replace(new RegExp(`^[a-z]+-${draft.module}-`), '') || draft.id}.json`
-    const entry = unitSchema.parse({ id: draft.id, title, level, ...optional2('group', first('unit_group')), ...optional2('topic', first('unit_topic')), ...optional2('description', first('unit_description')), path, count: parsed.data.items.length })
+    const entry = unitSchema.parse({ id: draft.id, title, level, ...optional2('group', first('unit_group')), ...optional2('topic', first('unit_topic')), ...optional2('description', first('unit_description')), path, count: parsed.data.items.length,
+      ...(draft.module === 'vocabulary' && exampleCount(parsed.data.items) ? { examples: exampleCount(parsed.data.items) } : {}) })
     if (!module) {
       module = { type: draft.module, ...MODULE_META[draft.module], units: [] }
       config.modules.push(module)

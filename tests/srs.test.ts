@@ -66,3 +66,40 @@ test('today’s review lists due items first by due time, plus legacy unknown it
   const ids = dueIds({ marks: { legacy: 'review', later: 'known' }, srs: { b: { level: 1, due: day2, at: 0 }, a: { level: 0, due: day1, at: 0 }, later: { level: 2, due: day5, at: 0 } } }, day2)
   assert.deepEqual(ids, ['a', 'b', 'legacy'])
 })
+
+test('derived example units list a word’s examples as sentences with IDs matching their audio', async () => {
+  const { exampleItems, withDerivedUnits } = await import('../src/core/content/load.ts')
+  const { unitMatcher, unitProgress } = await import('../src/hooks/useLanguage.ts')
+  const word = { id: 'fr-vocabulary-food-water', locale: 'fr-FR', type: 'vocabulary' as const, level: 'A1' as const, text: 'l’eau', translation: '물', examples: [{ text: 'Une bouteille d’eau.', translation: '물 한 병.' }] }
+  assert.deepEqual(exampleItems([word]).map((item) => [item.id, item.type, item.text]), [['fr-vocabulary-food-water~ex0', 'sentences', 'Une bouteille d’eau.']])
+  const unit = { id: 'fr-vocabulary-food', title: '음식', level: 'A1' as const, path: 'data/languages/fr-FR/vocabulary/food.json', count: 4, examples: 4 }
+  const grammar = { id: 'fr-grammar-articles', title: '관사', level: 'A1' as const, path: 'data/languages/fr-FR/grammar/articles.json', count: 3 }
+  const sentences = { id: 'fr-sentences-cafe', title: '카페', level: 'A1' as const, path: 'data/languages/fr-FR/sentences/cafe.json', count: 5 }
+  const config = withDerivedUnits({ schemaVersion: 1, locale: 'fr-FR', direction: 'ltr', modules: [
+    { type: 'vocabulary', title: '단어', description: '-', units: [unit] },
+    { type: 'grammar', title: '문법', description: '-', units: [grammar] },
+    { type: 'sentences', title: '문장', description: '-', units: [sentences] }] })
+  const derived = config.modules[2].units
+  assert.deepEqual(derived.map((entry) => [entry.id, entry.path, entry.count, entry.group]), [
+    ['fr-sentences-cafe', sentences.path, 5, undefined],
+    ['fr-vocabulary-food~ex', `${unit.path}#examples`, 4, '단어 예문'],
+    ['fr-grammar-articles~ref', `${grammar.path}#sentences`, 3, '문법 예문']])
+  // Examples count for the example unit only, not for the word's own unit (no false "complete").
+  const learned = ['fr-vocabulary-food-water~ex0', 'fr-vocabulary-food-bread~ex0', 'fr-grammar-articles-le']
+  assert.equal(unitProgress(unit, learned).learned, 0)
+  assert.equal(unitProgress(derived[1], learned).learned, 2)
+  assert.equal(unitProgress(derived[2], learned).learned, 1)
+  assert.ok(unitMatcher(grammar)('fr-grammar-articles-le'))
+})
+
+test('items studied per day: union on merge, unique IDs, only recent days kept', async () => {
+  const { mergeStudied, sanitizeStudied, isLetterId } = await import('../src/core/progress/studied.ts')
+  assert.deepEqual(mergeStudied({ '2026-12-01': ['a', 'b'] }, { '2026-12-01': ['b', 'c'], '2026-12-02': ['d'] }), { '2026-12-02': ['d'], '2026-12-01': ['a', 'b', 'c'] })
+  const many = Object.fromEntries(Array.from({ length: 40 }, (_, index) => [`2026-10-${String(index + 1).padStart(2, '0')}`.replace(/-(3[2-9]|4\d)$/, '-01'), ['x', 'x']]))
+  const kept = sanitizeStudied(many)!
+  assert.ok(Object.keys(kept).length <= 30)
+  assert.ok(Object.values(kept).every((ids) => ids.length === 1))
+  assert.equal(sanitizeStudied({ bad: ['a'], '2026-12-01': 'a' } as unknown)?.['2026-12-01'], undefined)
+  assert.ok(isLetterId('th-alphabet-consonants-ko-kai'))
+  assert.ok(!isLetterId('th-vocabulary-food-water'))
+})

@@ -17,13 +17,13 @@ function Ring({ value }: { value: number }) {
   </svg>
 }
 
-/** Today's plays against the goal, the current streak and the last seven days — all from real playback records. */
+/** Items studied today against the goal (letters excluded), the current streak and the last seven days. */
 export function DailyGoal() {
   const progressState = useProgress()
-  const { days } = progressState
+  const { days, studied } = progressState
   const { language, dailyGoal } = usePrefs()
   const due = language ? dueIds(progressState).filter((id) => id.startsWith(`${language.split('-')[0]}-`)).length : 0
-  const today = days[dayKey()] ?? 0
+  const today = studied?.[dayKey()]?.length ?? 0
   const run = streak(days)
   const week = Array.from({ length: 7 }, (_, index) => {
     const date = new Date()
@@ -38,8 +38,8 @@ export function DailyGoal() {
         <span className="absolute inset-0 grid place-items-center text-lg font-extrabold tabular-nums">{today}</span>
       </div>
       <div className="min-w-0 flex-1">
-        <p className="text-[17px] font-extrabold">{done ? '오늘 목표 달성!' : '오늘의 듣기 목표'}</p>
-        <p className="mt-0.5 text-sm text-ink-2 tabular-nums">{done ? `${today}번 들었어요. 내일도 이어가요.` : `${dailyGoal}번 중 ${today}번 들었어요`}</p>
+        <p className="text-[17px] font-extrabold">{done ? '오늘 목표 달성!' : '오늘의 학습 목표'}</p>
+        <p className="mt-0.5 text-sm text-ink-2 tabular-nums">{done ? `${today}개 학습했어요. 내일도 이어가요.` : `${dailyGoal}개 중 ${today}개 학습했어요`}</p>
       </div>
       <div className={cx('flex shrink-0 flex-col items-center rounded-2xl px-3 py-2', run ? 'text-streak' : 'text-ink-3')} aria-label={`연속 학습 ${run}일`}>
         <Flame size={26} strokeWidth={2.4} fill={run ? 'currentColor' : 'none'} />

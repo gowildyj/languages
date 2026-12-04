@@ -6,7 +6,7 @@ import { LanguageFlag } from '../../components/ui/LanguageFlag.tsx'
 import { LoadError, Loading } from '../../components/ui/Status.tsx'
 import { prefsStore } from '../../core/storage/prefs.ts'
 import { useProgress } from '../../hooks/stores.ts'
-import { unitProgress, useLanguage } from '../../hooks/useLanguage.ts'
+import { unitMatcher, unitProgress, useLanguage } from '../../hooks/useLanguage.ts'
 import type { ModuleType } from '../../types/content.ts'
 import { MODULE_ICONS } from '../module/meta.ts'
 import { DailyGoal } from './DailyGoal.tsx'
@@ -14,7 +14,7 @@ import { DailyGoal } from './DailyGoal.tsx'
 export function CoursePage() {
   const { locale: param } = useParams()
   const { locale, config, language, invalid } = useLanguage(param)
-  const { recent, heard } = useProgress()
+  const { recent, heard, marks } = useProgress()
 
   useEffect(() => { if (locale && !invalid) prefsStore.set({ language: locale }) }, [locale, invalid])
 
@@ -30,11 +30,16 @@ export function CoursePage() {
 
   const heardSet = new Set(heard)
   const stats = (type: ModuleType) => (config.value?.modules.find((module) => module.type === type)?.units ?? [])
-    .map((unit) => unitProgress(unit.id, unit.count, heardSet))
-    .reduce((sum, value) => ({ heard: sum.heard + value.heard, total: sum.total + value.total }), { heard: 0, total: 0 })
+    .map((unit) => unitProgress(unit, heardSet))
+    .reduce((sum, value) => ({ learned: sum.learned + value.learned, total: sum.total + value.total }), { learned: 0, total: 0 })
+  // Everything except letters; grammar examples listed again under sentences count once.
+  const counted = config.value.modules.filter((module) => module.type !== 'alphabet').flatMap((module) => module.units).filter((unit) => unit.derived?.kind !== 'grammar')
+  const overall = counted.map((unit) => unitProgress(unit, heardSet)).reduce((sum, value) => ({ learned: sum.learned + value.learned, total: sum.total + value.total }), { learned: 0, total: 0 })
+  const matchers = counted.map(unitMatcher)
+  const known = Object.keys(marks).filter((id) => marks[id] === 'known' && matchers.some((matches) => matches(id))).length
   const modules = config.value.modules
   const resume = modules.find((module) => recent?.locale === locale && module.type === recent.module)
-  const next = resume ?? modules.find((module) => module.type !== 'alphabet' && stats(module.type).heard < stats(module.type).total) ?? modules[0]
+  const next = resume ?? modules.find((module) => module.type !== 'alphabet' && stats(module.type).learned < stats(module.type).total) ?? modules[0]
   const nextStats = stats(next.type)
   const NextIcon = MODULE_ICONS[next.type]
   const QuizIcon = MODULE_ICONS.practice
@@ -51,14 +56,19 @@ export function CoursePage() {
         <p className="mt-1 text-[15px] text-on-mod/85">{next.description}</p>
         <div className="mt-5 flex items-center gap-3">
           <span className="inline-flex min-h-11 items-center rounded-2xl bg-surface px-5 text-[15px] font-extrabold text-mod-ink">{resume ? '계속하기' : '시작하기'}</span>
-          {nextStats.total > 0 && <span className="text-sm font-semibold text-on-mod/85 tabular-nums">{nextStats.heard} / {nextStats.total} 들음</span>}
+          {nextStats.total > 0 && <span className="text-sm font-semibold text-on-mod/85 tabular-nums">{nextStats.learned} / {nextStats.total} 학습</span>}
         </div>
       </Link>
 
       <DailyGoal />
     </div>
 
-    <h2 className="mt-9 mb-3 text-xl font-extrabold">학습</h2>
+    <div className="mt-9 mb-3 flex items-baseline gap-3">
+      <h2 className="flex-1 text-xl font-extrabold">학습</h2>
+      <p className="text-sm font-bold text-ink-2 tabular-nums" aria-label={`전체 ${overall.total}개 중 ${overall.learned}개 학습, ${known}개 알아요`}>
+        학습 <span className="text-ink">{overall.learned.toLocaleString()}</span> / {overall.total.toLocaleString()} · 알아요 <span className="text-success">{known.toLocaleString()}</span>
+      </p>
+    </div>
     <ul className="grid grid-cols-2 gap-3">
       {modules.map((module) => {
         const Icon = MODULE_ICONS[module.type]
@@ -69,8 +79,8 @@ export function CoursePage() {
             <span className="grid size-11 place-items-center rounded-2xl bg-on-mod/20"><Icon size={23} strokeWidth={2.3} /></span>
             <span className="mt-auto pt-4 text-[18px] leading-tight font-extrabold">{module.title}</span>
             <span className="mt-2 flex items-center gap-2">
-              <span className="h-2 flex-1 overflow-hidden rounded-full bg-black/15"><span className="block h-full rounded-full bg-on-mod" style={{ width: `${s.total ? (s.heard / s.total) * 100 : 0}%` }} /></span>
-              <span className="text-xs font-bold text-on-mod/90 tabular-nums">{s.heard}/{s.total || '–'}</span>
+              <span className="h-2 flex-1 overflow-hidden rounded-full bg-black/15"><span className="block h-full rounded-full bg-on-mod" style={{ width: `${s.total ? (s.learned / s.total) * 100 : 0}%` }} /></span>
+              <span className="text-xs font-bold text-on-mod/90 tabular-nums">{s.learned}/{s.total || '–'}</span>
             </span>
           </Link>
         </li>
