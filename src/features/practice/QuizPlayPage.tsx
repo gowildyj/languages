@@ -1,5 +1,5 @@
 import { Check, Eye, Snail, Volume2 } from 'lucide-react'
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Navigate, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { FocusFooter, FocusFrame } from '../../components/layout/FocusFrame.tsx'
 import { AudioButton, playTrack, useTrackState } from '../../components/learning/AudioButton.tsx'
@@ -15,6 +15,8 @@ import { progress } from '../../core/progress/store.ts'
 import { settingsStore } from '../../core/storage/settings.ts'
 import { useProgress, useView } from '../../hooks/stores.ts'
 import { useLanguage } from '../../hooks/useLanguage.ts'
+import { isReviewKind, useReviewItems } from '../../hooks/useReview.ts'
+import type { ReviewKind } from '../../hooks/useReview.ts'
 import { useResource } from '../../hooks/useResource.ts'
 import type { LessonItem } from '../../types/content.ts'
 
@@ -41,9 +43,15 @@ export function QuizPlayPage() {
   const [query] = useSearchParams()
   const navigate = useNavigate()
   const { config, language, invalid } = useLanguage(param)
-  const ids = (query.get('units') ?? '').split(',').filter(Boolean)
+  // Source: chosen units (?units=…) or the review list (?review=favorites|review|both).
+  const reviewKind = isReviewKind(query.get('review')) ? query.get('review') as ReviewKind : undefined
+  const ids = reviewKind ? [] : (query.get('units') ?? '').split(',').filter(Boolean)
   const paths = config.value?.modules.flatMap((module) => module.units).filter((unit) => ids.includes(unit.id)).map((unit) => unit.path)
-  const pool = useResource(paths?.length ? paths.join('|') : undefined, useCallback((key: string) => loadUnits(key.split('|')).then((units) => units.flatMap((unit) => unit.items)), []))
+  const unitPool = useResource(paths?.length ? paths.join('|') : undefined, useCallback((key: string) => loadUnits(key.split('|')).then((units) => units.flatMap((unit) => unit.items)), []))
+  const review = useReviewItems(reviewKind ? param : undefined, reviewKind)
+  // Review quizzes ask only saved items but draw wrong options from their whole units.
+  const pool = reviewKind ? { value: review.value?.related, error: review.error, retry: review.retry } : unitPool
+  const scope = useMemo(() => review.value ? new Set(review.value.items.map((item) => item.id)) : undefined, [review.value])
   const [setup] = useState(loadQuizSetup)
   const [questions, setQuestions] = useState<Question[]>()
   const [index, setIndex] = useState(0)
@@ -54,27 +62,27 @@ export function QuizPlayPage() {
   const composing = useRef(false)
   const graded = useRef(false)
   const [isComposing, setIsComposing] = useState(false)
-  const setupUrl = `/practice/${param}/setup?units=${ids.join(',')}`
+  const setupUrl = reviewKind ? `/practice/${param}/setup?review=${reviewKind}` : `/practice/${param}/setup?units=${ids.join(',')}`
 
   const begin = useCallback((items: LessonItem[], retry?: ReadonlySet<string>) => {
     const count = retry ? 'all' : setup.count
-    setQuestions(buildQuiz(items, resolveModes(setup.prompt, setup.kinds), count, 4, Math.random, progress.get().quizAnswered, retry))
+    setQuestions(buildQuiz(items, resolveModes(setup.prompt, setup.kinds), count, 4, Math.random, progress.get().quizAnswered, retry ?? scope))
     composing.current = false
     graded.current = false
     setIsComposing(false)
     setIndex(0)
     setWrong([])
     setAnswer({ text: '', reveal: false })
-  }, [setup])
+  }, [setup, scope])
   useEffect(() => { if (ready && pool.value && !questions) begin(pool.value) }, [ready, pool.value, questions, begin])
 
   if (invalid) return <Navigate replace to="/languages" />
-  if (config.value && !paths?.length) return <Navigate replace to={`/practice/${param}`} />
+  if (!reviewKind && config.value && !paths?.length) return <Navigate replace to={`/practice/${param}`} />
   if (pool.error) return <FocusFrame close={setupUrl}><LoadError retry={pool.retry} /></FocusFrame>
   if (!questions || !language) return <FocusFrame close={setupUrl}><Loading /></FocusFrame>
 
   if (!questions.length) return <FocusFrame close={setupUrl}>
-    <p className="py-16 text-center text-ink-2">문제를 만들 항목이 부족해요. 범위를 넓혀 주세요.</p>
+    <p className="py-16 text-center text-ink-2">{reviewKind && !scope?.size ? '복습 목록이 비어 있어요. 학습 중에 별을 누르거나 ‘몰라요’로 표시해 보세요.' : '문제를 만들 항목이 부족해요. 범위를 넓혀 주세요.'}</p>
     <FocusFooter><button type="button" onClick={() => navigate(setupUrl)} className="btn btn-ghost w-full">설정으로</button></FocusFooter>
   </FocusFrame>
 

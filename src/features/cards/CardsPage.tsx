@@ -18,6 +18,7 @@ import type { Mark } from '../../core/progress/store.ts'
 import { settingsStore } from '../../core/storage/settings.ts'
 import { usePlayback, useProgress, useView } from '../../hooks/stores.ts'
 import { useLanguage, useUnit } from '../../hooks/useLanguage.ts'
+import { REVIEW_TITLES, isReviewKind, useReviewItems } from '../../hooks/useReview.ts'
 import type { LessonItem } from '../../types/content.ts'
 
 type Filter = 'favorites' | 'new' | 'review' | 'known'
@@ -43,13 +44,19 @@ export function CardsPage() {
   const { locale: param, module: type, unit: unitId } = useParams()
   const navigate = useNavigate()
   const { config, invalid } = useLanguage(param)
-  const { unit, collection } = useUnit(config.value, type, unitId)
+  // Either one unit, or the learner's review list (/cards/<locale>/review/<favorites|review|both>).
+  const reviewKind = type === 'review' && isReviewKind(unitId) ? unitId : undefined
+  const { unit, collection } = useUnit(config.value, reviewKind ? undefined : type, reviewKind ? undefined : unitId)
+  const review = useReviewItems(reviewKind ? param : undefined, reviewKind)
+  const source = reviewKind
+    ? { items: review.value?.items, title: REVIEW_TITLES[reviewKind], error: review.error, retry: review.retry }
+    : { items: collection.value?.items, title: unit?.title, error: collection.error, retry: collection.retry }
   const { favorites, marks } = useProgress()
   const [setup, setSetup] = useState<Setup>({ filters: [], count: 20, front: 'original', shuffle: true })
   const [deck, setDeck] = useState<LessonItem[]>()
   const [index, setIndex] = useState(0)
   const [results, setResults] = useState<Record<string, Mark>>({})
-  const close = `/learn/${param}/${type}/${unitId}`
+  const close = reviewKind ? '/review' : `/learn/${param}/${type}/${unitId}`
   const playback = usePlayback()
   const queueId = `cards:${unitId}`
   const autoplay = playback.mode === 'queue' && playback.queueId === queueId
@@ -72,11 +79,11 @@ export function CardsPage() {
   }, [queueId])
 
   if (invalid) return <Navigate replace to="/languages" />
-  if (config.value && !unit) return <Navigate replace to={`/learn/${param}`} />
-  if (collection.error) return <FocusFrame close={close}><LoadError retry={collection.retry} /></FocusFrame>
-  if (!collection.value || !unit) return <FocusFrame close={close}><Loading /></FocusFrame>
+  if (!reviewKind && config.value && !unit) return <Navigate replace to={`/learn/${param}`} />
+  if (source.error) return <FocusFrame close={close}><LoadError retry={source.retry} /></FocusFrame>
+  if (!source.items) return <FocusFrame close={close}><Loading /></FocusFrame>
 
-  const items = collection.value.items
+  const items = source.items
   const statusOf = (item: LessonItem): Mark => marks[item.id] ?? 'new'
   const matches = (item: LessonItem) => !setup.filters.length || setup.filters.some((filter) =>
     filter === 'favorites' ? favorites.includes(item.id) : statusOf(item) === filter)
@@ -94,8 +101,8 @@ export function CardsPage() {
     const countOf = (filter: Filter) => items.filter((item) => filter === 'favorites' ? favorites.includes(item.id) : statusOf(item) === filter).length
     const size = Math.min(setup.count || available.length, available.length)
     return <FocusFrame close={close}>
-      <div data-module={type} className="flex-1 space-y-7 pt-2">
-        <div><p className="text-sm font-bold text-mod">카드 보기</p><h1 className="text-[26px] font-extrabold">{unit.title}</h1></div>
+      <div data-module={reviewKind ? 'practice' : type} className="flex-1 space-y-7 pt-2">
+        <div><p className="text-sm font-bold text-mod">카드 보기</p><h1 className="text-[26px] font-extrabold">{source.title}</h1></div>
         <section className="space-y-2.5">
           <h2 className="text-[15px] font-bold">어떤 카드를 볼까요?</h2>
           <div className="grid grid-cols-5 gap-1.5">

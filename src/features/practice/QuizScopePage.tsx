@@ -1,11 +1,13 @@
-import { Check, ChevronDown, Minus } from 'lucide-react'
+import { Check, ChevronDown, ChevronRight, CircleX, Minus, Star } from 'lucide-react'
 import { useState } from 'react'
 import { Navigate, useNavigate, useParams } from 'react-router-dom'
 import { PageTitle, TopBar } from '../../components/layout/TopBar.tsx'
 import { LoadError, Loading } from '../../components/ui/Status.tsx'
 import { cx } from '../../components/ui/cx.ts'
 import { readLocal, writeLocal } from '../../core/storage/local.ts'
-import { usePrefs } from '../../hooks/stores.ts'
+import { usePrefs, useProgress } from '../../hooks/stores.ts'
+import { REVIEW_TITLES, reviewIdsIn } from '../../hooks/useReview.ts'
+import type { ReviewKind } from '../../hooks/useReview.ts'
 import { useLanguage } from '../../hooks/useLanguage.ts'
 import type { Unit } from '../../types/content.ts'
 import { MODULE_ICONS, unitGroup } from '../module/meta.ts'
@@ -35,6 +37,7 @@ export function QuizScopePage() {
   })
   const [tab, setTab] = useState<string>()
   const [folded, setFolded] = useState<Record<string, boolean>>({})
+  const progress = useProgress()
 
   if (!param && preferred) return <Navigate replace to={`/practice/${preferred}`} />
   if (invalid) return <Navigate replace to="/languages" />
@@ -66,6 +69,19 @@ export function QuizScopePage() {
   return <div data-module="practice">
     {top}
     <div className="hidden lg:block"><PageTitle title="퀴즈" /></div>
+    {/* Review: quiz straight from saved items. */}
+    <div className="mb-6 grid grid-cols-2 gap-2.5">
+      {([['favorites', Star, 'text-[#f5a300]'], ['review', CircleX, 'text-danger']] as const).map(([kind, Icon, tone]) => {
+        const count = reviewIdsIn(config.value!, progress, kind as ReviewKind).length
+        return <button key={kind} type="button" disabled={!count} onClick={() => navigate(`/practice/${locale}/setup?review=${kind}`)}
+          className="press flex min-h-16 items-center gap-2.5 px-3.5 text-left disabled:opacity-50">
+          <Icon size={22} strokeWidth={2.3} className={tone} />
+          <span className="min-w-0 flex-1"><span className="block text-[15px] font-extrabold">{REVIEW_TITLES[kind as ReviewKind]}</span><span className="text-xs font-bold text-ink-3 tabular-nums">{count}개 복습</span></span>
+          <ChevronRight size={18} className="text-ink-3" />
+        </button>
+      })}
+    </div>
+
     <p className="mb-4 text-[17px] font-bold">어떤 단원으로 풀어 볼까요? <span className="block text-sm font-medium text-ink-2">단어와 문장을 섞어서 골라도 돼요.</span></p>
 
     <div role="tablist" aria-label="모듈" className="sticky top-[60px] z-20 -mx-4 mb-4 flex gap-2 border-b-2 border-line bg-bg px-4 py-2.5 lg:top-0 lg:-mx-8 lg:px-8">
