@@ -57,6 +57,7 @@ export function QuizPlayPage() {
   const [index, setIndex] = useState(0)
   const [answer, setAnswer] = useState<Answer>({ text: '', reveal: false })
   const [wrong, setWrong] = useState<string[]>([])
+  const [learned, setLearned] = useState<string[]>([])
   const view = useView()
   const { ready, quizAnswered } = useProgress()
   const composing = useRef(false)
@@ -72,6 +73,7 @@ export function QuizPlayPage() {
     setIsComposing(false)
     setIndex(0)
     setWrong([])
+    setLearned([])
     setAnswer({ text: '', reveal: false })
   }, [setup, scope])
   useEffect(() => { if (ready && pool.value && !questions) begin(pool.value) }, [ready, pool.value, questions, begin])
@@ -97,6 +99,7 @@ export function QuizPlayPage() {
         <p className="mt-2 text-[17px] text-ink-2">{questions.length}문제 중 <b className="text-ink">{score}문제</b> 정답</p>
         <p className="mt-2 text-sm text-ink-2">선택 범위 누적 응시 {answered}/{total}개</p>
         {wrong.length > 0 && <p className="mt-1 text-[15px] text-ink-3">틀린 {wrong.length}개는 ‘모르는 항목’으로 표시했어요.</p>}
+        {learned.length > 0 && <p className="mt-1 text-[15px] font-bold text-success">{learned.length}개를 ‘알아요’로 옮겼어요.</p>}
       </div>
       <FocusFooter>
         <div className="grid gap-3">
@@ -120,6 +123,8 @@ export function QuizPlayPage() {
     graded.current = true
     progress.recordQuiz(item.id)
     if (result === 'wrong') { setWrong([...wrong, item.id]); progress.mark(item.id, 'review') }
+    // Correct answers advance the review schedule; typed answers can't be guessed, so they count double.
+    else if (progress.quizCorrect(item.id, written ? 2 : 1)) setLearned((list) => [...list, item.id])
     setAnswer({ ...answer, ...change, result, reveal: true })
     if (!promptIsAudio(mode)) playTrack(toTrack(item))
   }

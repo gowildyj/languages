@@ -1,4 +1,4 @@
-import { Check, ChevronDown, ChevronRight, CircleX, Minus, Star } from 'lucide-react'
+import { CalendarCheck, Check, ChevronDown, CircleX, Minus, Star } from 'lucide-react'
 import { useState } from 'react'
 import { Navigate, useNavigate, useParams } from 'react-router-dom'
 import { PageTitle, TopBar } from '../../components/layout/TopBar.tsx'
@@ -69,15 +69,15 @@ export function QuizScopePage() {
   return <div data-module="practice">
     {top}
     <div className="hidden lg:block"><PageTitle title="퀴즈" /></div>
-    {/* Review: quiz straight from saved items. */}
-    <div className="mb-6 grid grid-cols-2 gap-2.5">
-      {([['favorites', Star, 'text-[#f5a300]'], ['review', CircleX, 'text-danger']] as const).map(([kind, Icon, tone]) => {
+    {/* Review: quiz straight from today's due items or saved lists. */}
+    <div className="mb-6 grid grid-cols-3 gap-2">
+      {([['due', CalendarCheck, 'text-primary'], ['favorites', Star, 'text-[#f5a300]'], ['review', CircleX, 'text-danger']] as const).map(([kind, Icon, tone]) => {
         const count = reviewIdsIn(config.value!, progress, kind as ReviewKind).length
         return <button key={kind} type="button" disabled={!count} onClick={() => navigate(`/practice/${locale}/setup?review=${kind}`)}
-          className="press flex min-h-16 items-center gap-2.5 px-3.5 text-left disabled:opacity-50">
+          className="press flex min-h-[84px] flex-col items-center justify-center gap-1 px-1.5 py-2 text-center disabled:opacity-50">
           <Icon size={22} strokeWidth={2.3} className={tone} />
-          <span className="min-w-0 flex-1"><span className="block text-[15px] font-extrabold">{REVIEW_TITLES[kind as ReviewKind]}</span><span className="text-xs font-bold text-ink-3 tabular-nums">{count}개 복습</span></span>
-          <ChevronRight size={18} className="text-ink-3" />
+          <span className="text-[14px] leading-tight font-extrabold">{REVIEW_TITLES[kind as ReviewKind]}</span>
+          <span className="text-xs font-bold text-ink-3 tabular-nums">{count}개</span>
         </button>
       })}
     </div>

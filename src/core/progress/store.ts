@@ -1,5 +1,7 @@
 import { readRecord, writeRecord } from '../storage/idb.ts'
-import { migrateHskRecords } from './hsk-migration.ts'
+import { canonicalHskId, migrateHskRecords } from './hsk-migration.ts'
+import { answer, mergeSrs, onMark, sanitizeSrs } from './srs.ts'
+import type { SrsEntry } from './srs.ts'
 import type { Locale, ModuleType } from '../../types/content.ts'
 
 export type Recent = { locale: Locale; module: ModuleType; at: number }
@@ -21,6 +23,8 @@ export type Progress = {
    * syncing devices can tell an un-favourite from a favourite the other device never had.
    */
   stamps: Record<string, number>
+  /** Spaced-repetition schedule per item (see srs.ts). */
+  srs?: Record<string, SrsEntry>
 }
 export type LearningRecords = Omit<Progress, 'ready'>
 
@@ -51,10 +55,14 @@ export function sanitize(input: Partial<Record<keyof LearningRecords, unknown>>)
   const days = isRecord(input.days) ? Object.fromEntries(Object.entries(input.days).filter(([key, value]) => /^\d{4}-\d{2}-\d{2}$/.test(key) && typeof value === 'number' && value >= 0)) as Record<string, number> : {}
   const stamps = isRecord(input.stamps) ? Object.fromEntries(Object.entries(input.stamps).filter(([key, value]) => /^(fav|mark):/.test(key) && typeof value === 'number' && value > 0)) as Record<string, number> : {}
   const quizAnswered = isRecord(input.quizAnswered) ? Object.fromEntries(Object.entries(input.quizAnswered).filter(([, value]) => typeof value === 'number' && Number.isFinite(value) && value > 0)) as Record<string, number> : undefined
-  return migrateHskRecords({ quizAnswered, favorites: strings(input.favorites), heard: strings(input.heard), marks, days, stamps, recent: validRecent(input.recent), listening: validRecent(input.listening) })
+  const migrated = migrateHskRecords({ quizAnswered, favorites: strings(input.favorites), heard: strings(input.heard), marks, days, stamps, recent: validRecent(input.recent), listening: validRecent(input.listening) })
+  // SRS entries follow the same HSK ID migration; when two old IDs map to one, the newest wins.
+  const srsInput = sanitizeSrs(input.srs)
+  const srs = srsInput && Object.entries(srsInput).reduce<Record<string, SrsEntry>>((all, [id, entry]) => mergeSrs(all, { [canonicalHskId(id)]: entry })!, {})
+  return srs ? { ...migrated, srs } : migrated
 }
 
-const KEYS = ['favorites', 'marks', 'heard', 'quizAnswered', 'days', 'stamps', 'recent', 'listening'] as const
+const KEYS = ['favorites', 'marks', 'heard', 'quizAnswered', 'days', 'stamps', 'srs', 'recent', 'listening'] as const
 
 let hydrating: Promise<void> | undefined
 function hydrate() {
@@ -66,11 +74,19 @@ function hydrate() {
       heard: [...new Set([...stored.heard, ...state.heard])],
       days: Object.fromEntries([...new Set([...Object.keys(stored.days), ...Object.keys(state.days)])].map((key) => [key, (stored.days[key] ?? 0) + (state.days[key] ?? 0)])),
       stamps: { ...stored.stamps, ...state.stamps },
+      srs: mergeSrs(stored.srs, state.srs),
       recent: state.recent ?? stored.recent,
       listening: state.listening ?? stored.listening,
     })
   })
   return hydrating
+}
+
+function withSrs(id: string, entry: SrsEntry | undefined) {
+  const srs = { ...state.srs }
+  if (entry) srs[id] = entry
+  else delete srs[id]
+  return srs
 }
 
 let flush: ReturnType<typeof setTimeout> | undefined
@@ -103,10 +119,32 @@ export const progress = {
     if (!state.ready) return
     const marks = { ...state.marks, [id]: value }
     const stamps = { ...state.stamps, [`mark:${id}`]: Date.now() }
-    set({ marks, stamps })
+    const srs = withSrs(id, onMark(state.srs?.[id], value))
+    set({ marks, stamps, srs })
     void writeRecord('marks', marks)
     void writeRecord('stamps', stamps)
+    void writeRecord('srs', srs)
     changed()
+  },
+  /**
+   * A correct quiz answer. Moves a due review item up the schedule (typed answers count double);
+   * an unknown item that reaches the known level becomes 알아요. Returns true when that happened.
+   */
+  quizCorrect(id: string, weight: 1 | 2): boolean {
+    if (!state.ready) return false
+    // Items marked unknown before SRS existed have no schedule yet: they are due today.
+    const current = state.srs?.[id] ?? (state.marks[id] === 'review' ? { level: 0, due: 0, at: 0 } : undefined)
+    const result = answer(current, true, weight)
+    if (result.entry === current) return false
+    const srs = withSrs(id, result.entry)
+    const becameKnown = result.known && state.marks[id] === 'review'
+    const marks = becameKnown ? { ...state.marks, [id]: 'known' as Mark } : state.marks
+    const stamps = becameKnown ? { ...state.stamps, [`mark:${id}`]: Date.now() } : state.stamps
+    set({ srs, marks, stamps })
+    void writeRecord('srs', srs)
+    if (becameKnown) { void writeRecord('marks', marks); void writeRecord('stamps', stamps) }
+    changed()
+    return becameKnown
   },
   visit(locale: Locale, module: ModuleType) {
     if (state.recent?.locale === locale && state.recent.module === module) return
@@ -149,8 +187,8 @@ export const progress = {
     set({ ...records, quizAnswered: records.quizAnswered, ready: true })
   },
   records: (): LearningRecords => {
-    const { favorites, marks, heard, quizAnswered, days, stamps, recent, listening } = state
-    return { favorites, marks, heard, quizAnswered, days, stamps, recent, listening }
+    const { favorites, marks, heard, quizAnswered, days, stamps, srs, recent, listening } = state
+    return { favorites, marks, heard, quizAnswered, days, stamps, srs, recent, listening }
   },
 }
 

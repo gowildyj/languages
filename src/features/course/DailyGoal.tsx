@@ -1,4 +1,6 @@
-import { Flame } from 'lucide-react'
+import { CalendarCheck, ChevronRight, Flame } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import { dueIds } from '../../hooks/useReview.ts'
 import { dayKey, streak } from '../../core/progress/store.ts'
 import { usePrefs, useProgress } from '../../hooks/stores.ts'
 import { cx } from '../../components/ui/cx.ts'
@@ -17,8 +19,10 @@ function Ring({ value }: { value: number }) {
 
 /** Today's plays against the goal, the current streak and the last seven days — all from real playback records. */
 export function DailyGoal() {
-  const { days } = useProgress()
-  const { dailyGoal } = usePrefs()
+  const progressState = useProgress()
+  const { days } = progressState
+  const { language, dailyGoal } = usePrefs()
+  const due = language ? dueIds(progressState).filter((id) => id.startsWith(`${language.split('-')[0]}-`)).length : 0
   const today = days[dayKey()] ?? 0
   const run = streak(days)
   const week = Array.from({ length: 7 }, (_, index) => {
@@ -51,5 +55,10 @@ export function DailyGoal() {
         </span>
       </li>)}
     </ol>
+    {due > 0 && <Link to="/review" className="mt-4 -mb-2 flex min-h-12 items-center gap-3 border-t-2 border-line pt-2">
+      <CalendarCheck size={22} strokeWidth={2.3} className="text-primary" />
+      <span className="flex-1 font-bold">오늘 복습할 항목 <span className="text-primary tabular-nums">{due}개</span></span>
+      <ChevronRight size={20} className="text-ink-3" />
+    </Link>}
   </section>
 }
