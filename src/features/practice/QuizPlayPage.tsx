@@ -204,7 +204,8 @@ export function QuizPlayPage() {
           {item.pronunciation && <span className="block text-sm text-ink-2">{item.pronunciation}</span>}
           <span className="block text-[15px] font-semibold text-ink-2">{item.translation}</span>
         </button>
-        <button type="button" autoFocus onClick={next} className={cx('btn mt-4 w-full', correct ? 'btn-success' : 'btn-danger')}>계속</button>
+        {/* Focused for Enter-to-continue; no focus outline (it framed the un-pressed size and looked off). */}
+        <button type="button" autoFocus onClick={next} className={cx('btn mt-4 w-full focus-visible:outline-none', correct ? 'btn-success' : 'btn-danger')}>계속</button>
       </div>
       : <FocusFooter>
         {written ? <div className="grid grid-cols-2 gap-3">
