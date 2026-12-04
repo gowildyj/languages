@@ -1,6 +1,6 @@
 import { readRecord, writeRecord } from '../storage/idb.ts'
 import { canonicalHskId, migrateHskRecords } from './hsk-migration.ts'
-import { answer, mergeSrs, onMark, sanitizeSrs } from './srs.ts'
+import { mergeSrs, onMark, quizAnswer, sanitizeSrs } from './srs.ts'
 import type { SrsEntry } from './srs.ts'
 import { isLetterId, mergeStudied, sanitizeStudied } from './studied.ts'
 export { isLetterId }
@@ -151,24 +151,22 @@ export const progress = {
     changed()
   },
   /**
-   * A correct quiz answer. Moves a due review item up the schedule (typed answers count double);
-   * an unknown item that reaches the known level becomes 알아요. Returns true when that happened.
+   * A correct quiz answer (see quizAnswer in srs.ts): moves a due item up the schedule; typed
+   * answers count double. Returns true when the item just became 알아요.
    */
   quizCorrect(id: string, weight: 1 | 2): boolean {
     if (!state.ready) return false
-    // Items marked unknown before SRS existed have no schedule yet: they are due today.
-    const current = state.srs?.[id] ?? (state.marks[id] === 'review' ? { level: 0, due: 0, at: 0 } : undefined)
-    const result = answer(current, true, weight)
+    const current = state.srs?.[id]
+    const result = quizAnswer(current, state.marks[id], weight)
     if (result.entry === current) return false
     const srs = withSrs(id, result.entry)
-    const becameKnown = result.known && state.marks[id] === 'review'
-    const marks = becameKnown ? { ...state.marks, [id]: 'known' as Mark } : state.marks
-    const stamps = becameKnown ? { ...state.stamps, [`mark:${id}`]: Date.now() } : state.stamps
+    const marks = result.known ? { ...state.marks, [id]: 'known' as Mark } : state.marks
+    const stamps = result.known ? { ...state.stamps, [`mark:${id}`]: Date.now() } : state.stamps
     set({ srs, marks, stamps })
     void writeRecord('srs', srs)
-    if (becameKnown) { void writeRecord('marks', marks); void writeRecord('stamps', stamps) }
+    if (result.known) { void writeRecord('marks', marks); void writeRecord('stamps', stamps) }
     changed()
-    return becameKnown
+    return result.known
   },
   visit(locale: Locale, module: ModuleType) {
     if (state.recent?.locale === locale && state.recent.module === module) return

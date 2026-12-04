@@ -8,20 +8,23 @@ export type ReviewKind = 'due' | 'favorites' | 'review' | 'both'
 export const REVIEW_TITLES: Record<ReviewKind, string> = { due: '오늘 복습', favorites: '즐겨찾기', review: '모르는 항목', both: '즐겨찾기 + 모르는 항목' }
 export const isReviewKind = (value: string | null | undefined): value is ReviewKind => value === 'due' || value === 'favorites' || value === 'review' || value === 'both'
 
+/** Scheduled items that belong in today's review: marked 알아요 or 몰라요 (not quiet quiz-only schedules). */
+const reviewed = (progress: Pick<Progress, 'marks'>, id: string) => progress.marks[id] === 'review' || progress.marks[id] === 'known'
+
 /**
  * Items whose spaced-repetition review is due now, earliest first. Items marked unknown before
  * SRS existed (no schedule yet) count as due today.
  */
 export function dueIds(progress: Pick<Progress, 'marks' | 'srs'>, now = Date.now()) {
   const srs = progress.srs ?? {}
-  const scheduled = Object.entries(srs).filter(([, entry]) => entry.due <= now).sort(([, a], [, b]) => a.due - b.due).map(([id]) => id)
+  const scheduled = Object.entries(srs).filter(([id, entry]) => entry.due <= now && reviewed(progress, id)).sort(([, a], [, b]) => a.due - b.due).map(([id]) => id)
   const legacy = Object.keys(progress.marks).filter((id) => progress.marks[id] === 'review' && !srs[id])
   return [...new Set([...scheduled, ...legacy])]
 }
 
 /** When the next not-yet-due review is, and how many items it holds. */
-export function nextReview(progress: Pick<Progress, 'srs'>, ids: (id: string) => boolean, now = Date.now()) {
-  const upcoming = Object.entries(progress.srs ?? {}).filter(([id, entry]) => entry.due > now && ids(id)).map(([, entry]) => entry.due)
+export function nextReview(progress: Pick<Progress, 'marks' | 'srs'>, ids: (id: string) => boolean, now = Date.now()) {
+  const upcoming = Object.entries(progress.srs ?? {}).filter(([id, entry]) => entry.due > now && ids(id) && reviewed(progress, id)).map(([, entry]) => entry.due)
   if (!upcoming.length) return undefined
   const first = Math.min(...upcoming)
   const day = new Date(first).toDateString()
