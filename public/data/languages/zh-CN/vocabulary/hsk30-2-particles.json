@@ -15,7 +15,6 @@
       "text": "啊",
       "translation": "~아, ~네요(어기 조사)",
       "pronunciation": "a",
-      "note": "품사: 조사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "a"
@@ -36,7 +35,6 @@
       "text": "得",
       "translation": "동사·형용사 뒤 보어를 잇는 조사",
       "pronunciation": "de",
-      "note": "품사: 조사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "de"
@@ -57,7 +55,6 @@
       "text": "地",
       "translation": "부사어를 잇는 조사",
       "pronunciation": "de",
-      "note": "품사: 조사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "de"
@@ -78,7 +75,6 @@
       "text": "过",
       "translation": "경험을 나타내는 조사",
       "pronunciation": "guo",
-      "note": "품사: 조사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "guo"
@@ -99,7 +95,6 @@
       "text": "着",
       "translation": "동작·상태의 지속을 나타내는 조사",
       "pronunciation": "zhe",
-      "note": "품사: 조사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhe"

@@ -15,7 +15,6 @@
       "text": "本",
       "translation": "책을 세는 양사",
       "pronunciation": "běn",
-      "note": "품사: 양사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "běn"
@@ -36,7 +35,6 @@
       "text": "点",
       "translation": "시(시각), 점",
       "pronunciation": "diǎn",
-      "note": "품사: 양사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "diǎn"
@@ -57,7 +55,6 @@
       "text": "分",
       "translation": "분, 점수, 나누다",
       "pronunciation": "fēn",
-      "note": "품사: 양사 · 동사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "fēn"
@@ -78,7 +75,6 @@
       "text": "分钟",
       "translation": "분(시간 단위)",
       "pronunciation": "fēnzhōng",
-      "note": "품사: 양사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "fēnzhōng"
@@ -99,7 +95,6 @@
       "text": "个",
       "translation": "개(일반 양사)",
       "pronunciation": "gè",
-      "note": "품사: 양사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gè"
@@ -120,7 +115,6 @@
       "text": "件",
       "translation": "건(일·옷을 세는 양사)",
       "pronunciation": "jiàn",
-      "note": "품사: 양사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiàn"
@@ -141,7 +135,6 @@
       "text": "块",
       "translation": "덩어리를 세는 양사, 위안(구어)",
       "pronunciation": "kuài",
-      "note": "품사: 양사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kuài"
@@ -162,7 +155,6 @@
       "text": "日",
       "translation": "일(날짜), 날",
       "pronunciation": "rì",
-      "note": "품사: 양사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "rì"
@@ -183,7 +175,6 @@
       "text": "岁",
       "translation": "세(나이 단위)",
       "pronunciation": "suì",
-      "note": "품사: 양사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "suì"
@@ -204,7 +195,6 @@
       "text": "些",
       "translation": "몇몇, 약간(수량)",
       "pronunciation": "xiē",
-      "note": "품사: 양사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiē"
@@ -225,7 +215,6 @@
       "text": "元",
       "translation": "위안(화폐 단위)",
       "pronunciation": "yuán",
-      "note": "품사: 양사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yuán"
@@ -246,7 +235,6 @@
       "text": "只",
       "translation": "마리, 짝(양사)",
       "pronunciation": "zhī",
-      "note": "품사: 양사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhī"

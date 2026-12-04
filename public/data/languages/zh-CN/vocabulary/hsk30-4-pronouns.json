@@ -15,7 +15,6 @@
       "text": "此",
       "translation": "이, 이것(문어)",
       "pronunciation": "cǐ",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "cǐ"
@@ -36,7 +35,6 @@
       "text": "各",
       "translation": "각각, 각~",
       "pronunciation": "gè",
-      "note": "품사: 대명사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gè"
@@ -57,7 +55,6 @@
       "text": "各个",
       "translation": "각각, 하나하나",
       "pronunciation": "gègè",
-      "note": "품사: 대명사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gègè"
@@ -78,7 +75,6 @@
       "text": "各位",
       "translation": "여러분, 각 분",
       "pronunciation": "gèwèi",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gèwèi"
@@ -99,7 +95,6 @@
       "text": "各种",
       "translation": "각종",
       "pronunciation": "gèzhǒng",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gèzhǒng"
@@ -120,7 +115,6 @@
       "text": "另",
       "translation": "다른, 별도의",
       "pronunciation": "lìng",
-      "note": "품사: 대명사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "lìng"
@@ -141,7 +135,6 @@
       "text": "另外",
       "translation": "그 밖의, 또한",
       "pronunciation": "lìngwài",
-      "note": "품사: 대명사 · 부사 · 접속사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "lìngwài"
@@ -162,7 +155,6 @@
       "text": "其次",
       "translation": "그다음, 둘째",
       "pronunciation": "qícì",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "qícì"
@@ -183,7 +175,6 @@
       "text": "任何",
       "translation": "어떤 ~이든, 모든",
       "pronunciation": "rènhé",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "rènhé"
@@ -204,7 +195,6 @@
       "text": "一切",
       "translation": "모든 것",
       "pronunciation": "yíqiè",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yíqiè"

@@ -1,10 +1,10 @@
 import { GalleryHorizontal, Star, Target } from 'lucide-react'
 import { useCallback, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { PageTitle, TopBar } from '../../components/layout/TopBar.tsx'
+import { TopBar } from '../../components/layout/TopBar.tsx'
 import { PlayAllButton } from '../../components/learning/PlayAllButton.tsx'
 import { CardList, StudyCard } from '../../components/learning/StudyCard.tsx'
-import { StudyToolbar } from '../../components/learning/StudyToolbar.tsx'
+import { StudyControls } from '../../components/learning/StudyToolbar.tsx'
 import { Segmented } from '../../components/ui/Segmented.tsx'
 import { Empty, LoadError, Loading } from '../../components/ui/Status.tsx'
 import { loadItemsByIds } from '../../core/content/load.ts'
@@ -40,8 +40,7 @@ export function ReviewPage() {
   const list = (items.value ?? []).filter(({ id }) => wanted.has(id))
 
   return <div data-module="practice">
-    <TopBar title={<span className="lg:hidden">복습</span>} />
-    <div className="hidden lg:block"><PageTitle title="복습" /></div>
+    <TopBar pinned title="복습" right={language && items.value?.some(({ id }) => wanted.has(id)) && <StudyControls languageName={language.name} expandable />} />
     <Segmented label="복습 목록" value={tab} onChange={setTab} options={[{ value: 'favorites', label: '즐겨찾기' }, { value: 'review', label: '모르는 항목' }]} />
     <div className="h-3" />
     {items.error ? <LoadError retry={items.retry} /> : !ready || !items.value || !language ? <Loading /> : !list.length
@@ -60,7 +59,6 @@ export function ReviewPage() {
           <h2 className="flex-1 text-lg font-extrabold">{language.name}<span className="ml-2 text-[15px] text-ink-3">{list.length}</span></h2>
           <PlayAllButton variant="link" tracks={list.map((item) => toTrack(item))} queueId={`review/${tab}/${language.locale}`} />
         </div>
-        <StudyToolbar languageName={language.name} />
         <CardList>{list.map((item) => <StudyCard key={item.id} item={item} showMark />)}</CardList>
       </>}
   </div>

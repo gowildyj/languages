@@ -15,7 +15,6 @@
       "text": "爱好",
       "translation": "좋아하다, 취미",
       "pronunciation": "àihào",
-      "note": "품사: 동사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "àihào"
@@ -36,7 +35,6 @@
       "text": "帮",
       "translation": "돕다",
       "pronunciation": "bāng",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bāng"
@@ -57,7 +55,6 @@
       "text": "帮忙",
       "translation": "도와주다",
       "pronunciation": "bāngmáng",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bāngmáng"
@@ -78,7 +75,6 @@
       "text": "包",
       "translation": "싸다, 가방, 꾸러미(양사)",
       "pronunciation": "bāo",
-      "note": "품사: 동사 · 명사 · 양사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bāo"
@@ -99,7 +95,6 @@
       "text": "比",
       "translation": "비교하다, ~보다",
       "pronunciation": "bǐ",
-      "note": "품사: 동사 · 개사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bǐ"
@@ -120,7 +115,6 @@
       "text": "出",
       "translation": "나가다, 나오다",
       "pronunciation": "chū",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "chū"
@@ -141,7 +135,6 @@
       "text": "出国",
       "translation": "출국하다, 외국에 가다",
       "pronunciation": "chūguó",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "chūguó"
@@ -162,7 +155,6 @@
       "text": "出来",
       "translation": "나오다",
       "pronunciation": "chūlái",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "chūlái"
@@ -183,7 +175,6 @@
       "text": "出门",
       "translation": "외출하다",
       "pronunciation": "chūmén",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "chūmén"
@@ -204,7 +195,6 @@
       "text": "出去",
       "translation": "나가다",
       "pronunciation": "chūqù",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "chūqù"
@@ -225,7 +215,6 @@
       "text": "打",
       "translation": "치다, (전화·교통 등을) 이용하다",
       "pronunciation": "dǎ",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dǎ"
@@ -246,7 +235,6 @@
       "text": "打车",
       "translation": "택시를 타다, 잡다",
       "pronunciation": "dǎchē",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dǎchē"
@@ -267,7 +255,6 @@
       "text": "打开",
       "translation": "열다, 켜다",
       "pronunciation": "dǎkāi",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dǎkāi"
@@ -288,7 +275,6 @@
       "text": "等",
       "translation": "기다리다",
       "pronunciation": "děng",
-      "note": "품사: 동사 · 개사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "děng"
@@ -309,7 +295,6 @@
       "text": "点",
       "translation": "주문하다, 점을 찍다, 가리키다",
       "pronunciation": "diǎn",
-      "note": "품사: 동사 · 명사 · 양사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "diǎn"
@@ -330,7 +315,6 @@
       "text": "懂",
       "translation": "이해하다",
       "pronunciation": "dǒng",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dǒng"
@@ -351,7 +335,6 @@
       "text": "动",
       "translation": "움직이다",
       "pronunciation": "dòng",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dòng"
@@ -372,7 +355,6 @@
       "text": "飞",
       "translation": "날다",
       "pronunciation": "fēi",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "fēi"
@@ -393,7 +375,6 @@
       "text": "告诉",
       "translation": "알려 주다",
       "pronunciation": "gàosu",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gàosu"
@@ -414,7 +395,6 @@
       "text": "过",
       "translation": "지나다, 보내다",
       "pronunciation": "guò",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "guò"
@@ -435,7 +415,6 @@
       "text": "过来",
       "translation": "건너오다, 이쪽으로 오다",
       "pronunciation": "guòlái",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "guòlái"
@@ -456,7 +435,6 @@
       "text": "过年",
       "translation": "설을 쇠다",
       "pronunciation": "guònián",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "guònián"
@@ -477,7 +455,6 @@
       "text": "过去",
       "translation": "건너가다, 저쪽으로 가다",
       "pronunciation": "guòqù",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "guòqù"
@@ -498,7 +475,6 @@
       "text": "花",
       "translation": "쓰다(돈·시간)",
       "pronunciation": "huā",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "huā"
@@ -519,7 +495,6 @@
       "text": "画",
       "translation": "그리다, 그림",
       "pronunciation": "huà",
-      "note": "품사: 동사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "huà"
@@ -540,7 +515,6 @@
       "text": "回来",
       "translation": "돌아오다",
       "pronunciation": "huílái",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "huílái"
@@ -561,7 +535,6 @@
       "text": "回去",
       "translation": "돌아가다",
       "pronunciation": "huíqù",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "huíqù"
@@ -582,7 +555,6 @@
       "text": "记得",
       "translation": "기억하다",
       "pronunciation": "jìde",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jìde"
@@ -603,7 +575,6 @@
       "text": "教",
       "translation": "가르치다",
       "pronunciation": "jiāo",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiāo"
@@ -624,7 +595,6 @@
       "text": "介绍",
       "translation": "소개하다",
       "pronunciation": "jièshào",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jièshào"
@@ -645,7 +615,6 @@
       "text": "进",
       "translation": "들어가다",
       "pronunciation": "jìn",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jìn"
@@ -666,7 +635,6 @@
       "text": "进来",
       "translation": "들어오다",
       "pronunciation": "jìnlái",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jìnlái"
@@ -687,7 +655,6 @@
       "text": "进去",
       "translation": "들어가다",
       "pronunciation": "jìnqù",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jìnqù"
@@ -708,7 +675,6 @@
       "text": "开始",
       "translation": "시작하다, 시작",
       "pronunciation": "kāishǐ",
-      "note": "품사: 동사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kāishǐ"
@@ -729,7 +695,6 @@
       "text": "开学",
       "translation": "개학하다",
       "pronunciation": "kāixué",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kāixué"
@@ -750,7 +715,6 @@
       "text": "考",
       "translation": "시험을 보다",
       "pronunciation": "kǎo",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kǎo"
@@ -771,7 +735,6 @@
       "text": "考试",
       "translation": "시험을 보다, 시험",
       "pronunciation": "kǎoshì",
-      "note": "품사: 동사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kǎoshì"
@@ -792,7 +755,6 @@
       "text": "离",
       "translation": "~에서 떨어져 있다, 떠나다",
       "pronunciation": "lí",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "lí"
@@ -813,7 +775,6 @@
       "text": "旅游",
       "translation": "여행하다",
       "pronunciation": "lǚyóu",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "lǚyóu"
@@ -834,7 +795,6 @@
       "text": "拿",
       "translation": "들다, 가지다, 가져오다",
       "pronunciation": "ná",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "ná"
@@ -855,7 +815,6 @@
       "text": "跑",
       "translation": "달리다",
       "pronunciation": "pǎo",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "pǎo"
@@ -876,7 +835,6 @@
       "text": "跑步",
       "translation": "달리기하다, 조깅하다",
       "pronunciation": "pǎobù",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "pǎobù"
@@ -897,7 +855,6 @@
       "text": "起来",
       "translation": "일어나다, ~하기 시작하다",
       "pronunciation": "qǐlái",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "qǐlái"
@@ -918,7 +875,6 @@
       "text": "让",
       "translation": "~하게 하다, 양보하다",
       "pronunciation": "ràng",
-      "note": "품사: 동사 · 개사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "ràng"
@@ -939,7 +895,6 @@
       "text": "上来",
       "translation": "올라오다",
       "pronunciation": "shànglái",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shànglái"
@@ -960,7 +915,6 @@
       "text": "上去",
       "translation": "올라가다",
       "pronunciation": "shàngqù",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shàngqù"
@@ -981,7 +935,6 @@
       "text": "上网",
       "translation": "인터넷을 하다",
       "pronunciation": "shàngwǎng",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shàngwǎng"
@@ -1002,7 +955,6 @@
       "text": "送",
       "translation": "보내다, 데려다주다, 선물하다",
       "pronunciation": "sòng",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "sòng"
@@ -1023,7 +975,6 @@
       "text": "踢",
       "translation": "차다(발로)",
       "pronunciation": "tī",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tī"
@@ -1044,7 +995,6 @@
       "text": "跳舞",
       "translation": "춤추다",
       "pronunciation": "tiàowǔ",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tiàowǔ"
@@ -1065,7 +1015,6 @@
       "text": "完",
       "translation": "끝내다, 끝나다",
       "pronunciation": "wán",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wán"
@@ -1086,7 +1035,6 @@
       "text": "往",
       "translation": "~쪽으로, 향하다",
       "pronunciation": "wǎng",
-      "note": "품사: 동사 · 개사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǎng"
@@ -1107,7 +1055,6 @@
       "text": "忘",
       "translation": "잊다",
       "pronunciation": "wàng",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wàng"
@@ -1128,7 +1075,6 @@
       "text": "希望",
       "translation": "바라다, 희망하다",
       "pronunciation": "xīwàng",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīwàng"
@@ -1149,7 +1095,6 @@
       "text": "洗",
       "translation": "씻다, 빨다",
       "pronunciation": "xǐ",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xǐ"
@@ -1170,7 +1115,6 @@
       "text": "下来",
       "translation": "내려오다",
       "pronunciation": "xiàlái",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiàlái"
@@ -1191,7 +1135,6 @@
       "text": "下去",
       "translation": "내려가다",
       "pronunciation": "xiàqù",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiàqù"
@@ -1212,7 +1155,6 @@
       "text": "笑",
       "translation": "웃다",
       "pronunciation": "xiào",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiào"
@@ -1233,7 +1175,6 @@
       "text": "游",
       "translation": "헤엄치다, 돌아다니다",
       "pronunciation": "yóu",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yóu"
@@ -1254,7 +1195,6 @@
       "text": "游泳",
       "translation": "수영하다",
       "pronunciation": "yóuyǒng",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yóuyǒng"
@@ -1275,7 +1215,6 @@
       "text": "运动",
       "translation": "운동하다, 운동",
       "pronunciation": "yùndòng",
-      "note": "품사: 동사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yùndòng"
@@ -1296,7 +1235,6 @@
       "text": "准备",
       "translation": "준비하다",
       "pronunciation": "zhǔnbèi",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǔnbèi"
@@ -1317,7 +1255,6 @@
       "text": "走",
       "translation": "걷다, 떠나다",
       "pronunciation": "zǒu",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zǒu"
@@ -1338,7 +1275,6 @@
       "text": "走路",
       "translation": "걸어서 가다",
       "pronunciation": "zǒulù",
-      "note": "품사: 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zǒulù"

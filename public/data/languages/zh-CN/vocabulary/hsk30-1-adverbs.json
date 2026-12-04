@@ -15,7 +15,6 @@
       "text": "不",
       "translation": "~하지 않다",
       "pronunciation": "bù",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bù"
@@ -36,7 +35,6 @@
       "text": "不要",
       "translation": "~하지 마세요",
       "pronunciation": "búyào",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "búyào"
@@ -57,7 +55,6 @@
       "text": "都",
       "translation": "모두, 다",
       "pronunciation": "dōu",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dōu"
@@ -78,7 +75,6 @@
       "text": "非常",
       "translation": "매우",
       "pronunciation": "fēicháng",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "fēicháng"
@@ -99,7 +95,6 @@
       "text": "还",
       "translation": "아직, 또한",
       "pronunciation": "hái",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hái"
@@ -120,7 +115,6 @@
       "text": "很",
       "translation": "매우, 아주",
       "pronunciation": "hěn",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hěn"
@@ -141,7 +135,6 @@
       "text": "太",
       "translation": "너무, 아주",
       "pronunciation": "tài",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tài"
@@ -162,7 +155,6 @@
       "text": "也",
       "translation": "~도, 또한",
       "pronunciation": "yě",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yě"
@@ -183,7 +175,6 @@
       "text": "有点儿",
       "translation": "조금 ~하다",
       "pronunciation": "yǒudiǎnr",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒudiǎnr"
@@ -204,7 +195,6 @@
       "text": "再",
       "translation": "다시, 그다음에",
       "pronunciation": "zài",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zài"
@@ -225,7 +215,6 @@
       "text": "真",
       "translation": "정말, 진짜",
       "pronunciation": "zhēn",
-      "note": "품사: 부사 · 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhēn"
@@ -246,7 +235,6 @@
       "text": "正在",
       "translation": "한창 ~하는 중이다",
       "pronunciation": "zhèngzài",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèngzài"

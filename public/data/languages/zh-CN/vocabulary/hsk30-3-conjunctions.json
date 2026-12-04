@@ -15,7 +15,6 @@
       "text": "不但",
       "translation": "~뿐만 아니라",
       "pronunciation": "búdàn",
-      "note": "품사: 접속사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "búdàn"
@@ -36,7 +35,6 @@
       "text": "而且",
       "translation": "게다가",
       "pronunciation": "érqiě",
-      "note": "품사: 접속사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "érqiě"
@@ -57,7 +55,6 @@
       "text": "或",
       "translation": "또는, 혹은",
       "pronunciation": "huò",
-      "note": "품사: 접속사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "huò"
@@ -78,7 +75,6 @@
       "text": "或者",
       "translation": "또는",
       "pronunciation": "huòzhě",
-      "note": "품사: 접속사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "huòzhě"
@@ -99,7 +95,6 @@
       "text": "可",
       "translation": "하지만, 정말",
       "pronunciation": "kě",
-      "note": "품사: 접속사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kě"
@@ -120,7 +115,6 @@
       "text": "可是",
       "translation": "하지만",
       "pronunciation": "kěshì",
-      "note": "품사: 접속사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kěshì"
@@ -141,7 +135,6 @@
       "text": "然后",
       "translation": "그런 다음",
       "pronunciation": "ránhòu",
-      "note": "품사: 접속사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "ránhòu"
@@ -162,7 +155,6 @@
       "text": "如果",
       "translation": "만약",
       "pronunciation": "rúguǒ",
-      "note": "품사: 접속사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "rúguǒ"
@@ -183,7 +175,6 @@
       "text": "只要",
       "translation": "~하기만 하면",
       "pronunciation": "zhǐyào",
-      "note": "품사: 접속사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǐyào"
@@ -204,7 +195,6 @@
       "text": "只有",
       "translation": "오직 ~해야",
       "pronunciation": "zhǐyǒu",
-      "note": "품사: 접속사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǐyǒu"

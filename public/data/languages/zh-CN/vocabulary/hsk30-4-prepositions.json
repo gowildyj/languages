@@ -15,7 +15,6 @@
       "text": "按照",
       "translation": "~에 따라서",
       "pronunciation": "ànzhào",
-      "note": "품사: 개사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "ànzhào"
@@ -36,7 +35,6 @@
       "text": "等到",
       "translation": "~할 때까지",
       "pronunciation": "děngdào",
-      "note": "품사: 개사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "děngdào"
@@ -57,7 +55,6 @@
       "text": "对于",
       "translation": "~에 대하여",
       "pronunciation": "duìyú",
-      "note": "품사: 개사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "duìyú"
@@ -78,7 +75,6 @@
       "text": "将",
       "translation": "~을, 장차",
       "pronunciation": "jiāng",
-      "note": "품사: 개사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiāng"
@@ -99,7 +95,6 @@
       "text": "连",
       "translation": "~조차, 잇다",
       "pronunciation": "lián",
-      "note": "품사: 개사 · 동사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "lián"
@@ -120,7 +115,6 @@
       "text": "随着",
       "translation": "~에 따라, ~와 함께",
       "pronunciation": "suízhe",
-      "note": "품사: 개사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "suízhe"
@@ -141,7 +135,6 @@
       "text": "由",
       "translation": "~에 의해, ~로부터",
       "pronunciation": "yóu",
-      "note": "품사: 개사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yóu"
@@ -162,7 +155,6 @@
       "text": "由于",
       "translation": "~로 인해, ~때문에",
       "pronunciation": "yóuyú",
-      "note": "품사: 개사 · 접속사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yóuyú"
@@ -183,7 +175,6 @@
       "text": "与",
       "translation": "~와, 그리고",
       "pronunciation": "yǔ",
-      "note": "품사: 개사 · 접속사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǔ"
@@ -204,7 +195,6 @@
       "text": "自",
       "translation": "~부터(문어)",
       "pronunciation": "zì",
-      "note": "품사: 개사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zì"
