@@ -14,19 +14,21 @@ export function useQueueState(queueId: string) {
 }
 
 /** Starts, pauses or resumes "play all" for one list. `variant="mod"` uses the surrounding module colour. */
-export function PlayAllButton({ tracks, queueId, onStart, variant = 'mod', label = '전체 듣기', className }: {
+export function PlayAllButton({ tracks, queueId, onStart, variant = 'mod', label = '전체 듣기', className, ordered = false }: {
   tracks: Track[]
   queueId: string
   onStart?: () => void
   variant?: 'mod' | 'primary' | 'link'
   label?: string
   className?: string
+  /** Keep this list's order even when shuffle is on (dialogues). */
+  ordered?: boolean
 }) {
   const state = useQueueState(queueId)
   const start = () => {
     if (state === 'active') return audio.pause()
     if (state === 'paused') return audio.resume()
-    audio.playQueue(tracks, settingsStore.get(), queueId)
+    audio.playQueue(tracks, settingsStore.get(), queueId, 0, { ordered })
     onStart?.()
   }
   const Icon = state === 'active' ? Pause : Play

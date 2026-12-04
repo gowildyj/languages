@@ -200,3 +200,22 @@ test('play all reads example sentences after the item when enabled; never for si
   ends.at(-1)!(); t.mock.timers.tick(5000)
   assert.deepEqual(spoken, ['水'])
 })
+
+test('ordered lists (dialogues) never shuffle, even with shuffle on or switched on mid-play', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] })
+  const spoken: string[] = []
+  const ends: (() => void)[] = []
+  const lines = ['a', 'b', 'c', 'd'].map((id) => ({ id, locale: 'fr-FR', text: id }))
+  // A "random" source that would reverse the order if shuffling were applied.
+  const engine = new AudioEngine((track, _rate, ready, end) => { spoken.push(track.text); ends.push(end); ready(); return { pause() {}, resume() {}, stop() {} } }, () => 0)
+  engine.playQueue(lines, { ...settings, gap: 0, shuffle: true, loop: true }, 'dialogue', 0, { ordered: true })
+  engine.updateSettings({ ...settings, gap: 0, shuffle: true, loop: true })
+  for (let index = 0; index < 8; index += 1) { ends[index](); t.mock.timers.tick(0) }
+  assert.deepEqual(spoken.slice(0, 8), ['a', 'b', 'c', 'd', 'a', 'b', 'c', 'd'])
+  engine.stop()
+
+  spoken.length = 0
+  engine.playQueue(lines, { ...settings, gap: 0, shuffle: true }, 'words', 0)
+  for (let index = 0; index < 4; index += 1) { ends.at(-1)!(); t.mock.timers.tick(0) }
+  assert.notDeepEqual(spoken, ['a', 'b', 'c', 'd'])
+})
