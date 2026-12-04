@@ -8,7 +8,7 @@ import { cx } from '../../components/ui/cx.ts'
 import { useProgress } from '../../hooks/stores.ts'
 import { unitProgress, useLanguage } from '../../hooks/useLanguage.ts'
 import { AlphabetModule } from '../alphabet/AlphabetModule.tsx'
-import { MODULE_ICONS, unitGroup } from './meta.ts'
+import { MODULE_ICONS, unitGroup, unitLabel } from './meta.ts'
 
 /** Module home: its units grouped by level, filterable by level and searchable by title or topic. */
 export function ModuleIndexPage() {
@@ -72,10 +72,10 @@ export function ModuleIndexPage() {
                 {complete ? <Check size={20} strokeWidth={3} aria-label="모두 학습함" /> : module.units.indexOf(unit) + 1}
               </span>
               <span className="min-w-0 flex-1">
-                <span className="block truncate text-[17px] font-extrabold">{unit.title}</span>
+                <span className="block truncate text-[17px] font-extrabold">{unitLabel(unit)}</span>
                 {unit.description && <span className="line-clamp-1 text-sm text-ink-2">{unit.description}</span>}
                 <span className="mt-1.5 flex items-center gap-2 text-xs font-bold text-ink-3">
-                  {unit.topic && <span className="rounded-md bg-bg-2 px-1.5 py-0.5">{unit.topic}</span>}
+                  {unit.topic && unit.topic !== unit.title && <span className="rounded-md bg-bg-2 px-1.5 py-0.5">{unit.topic}</span>}
                   <span className="tabular-nums">{progress.learned}/{progress.total}</span>
                 </span>
               </span>

@@ -10,7 +10,7 @@ import { REVIEW_TITLES, reviewIdsIn } from '../../hooks/useReview.ts'
 import type { ReviewKind } from '../../hooks/useReview.ts'
 import { useLanguage } from '../../hooks/useLanguage.ts'
 import type { Unit } from '../../types/content.ts'
-import { MODULE_ICONS, unitGroup } from '../module/meta.ts'
+import { MODULE_ICONS, unitGroup, unitLabel } from '../module/meta.ts'
 
 export const QUIZ_MODULES = ['vocabulary', 'sentences'] as const
 
@@ -127,8 +127,8 @@ export function QuizScopePage() {
                 <button type="button" role="checkbox" aria-checked={on} onClick={() => toggle([unit], !on)}
                   className={cx('flex min-h-14 w-full items-center gap-3.5 px-4 py-2.5 text-left transition-colors', on ? 'bg-primary-soft' : 'hover:bg-bg-2')}>
                   <Tick state={on ? 'all' : 'none'} />
-                  <span className="min-w-0 flex-1"><span className="block truncate font-bold">{unit.title}</span>
-                    {unit.topic && <span className="text-xs font-bold text-ink-3">{unit.topic}</span>}</span>
+                  <span className="min-w-0 flex-1"><span className="block truncate font-bold">{unitLabel(unit)}</span>
+                    {unit.topic && unit.topic !== unit.title && <span className="text-xs font-bold text-ink-3">{unit.topic}</span>}</span>
                   <span className="text-sm font-semibold text-ink-3 tabular-nums">{unit.count}개</span>
                 </button>
               </li>
