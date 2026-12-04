@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { answer, DAY, isDue, KNOWN_LEVEL, mergeSrs, onMark, sanitizeSrs, schedule, startOfDay } from '../src/core/progress/srs.ts'
+import { answer, DAY, isDue, KNOWN_LEVEL, mergeSrs, onMark, quizAnswer, sanitizeSrs, schedule, startOfDay } from '../src/core/progress/srs.ts'
 import { mergeRecords } from '../src/core/sync/merge.ts'
 import { dueIds } from '../src/hooks/useReview.ts'
 import type { LearningRecords } from '../src/core/progress/store.ts'
@@ -63,8 +63,8 @@ test('sanitize drops malformed entries; merge keeps the newest per item, also th
 })
 
 test('today’s review lists due items first by due time, plus legacy unknown items without a schedule', () => {
-  const ids = dueIds({ marks: { legacy: 'review', later: 'known' }, srs: { b: { level: 1, due: day2, at: 0 }, a: { level: 0, due: day1, at: 0 }, later: { level: 2, due: day5, at: 0 } } }, day2)
-  assert.deepEqual(ids, ['a', 'b', 'legacy'])
+  const ids = dueIds({ marks: { a: 'review', b: 'known', legacy: 'review', later: 'known' }, srs: { b: { level: 1, due: day2, at: 0 }, a: { level: 0, due: day1, at: 0 }, later: { level: 2, due: day5, at: 0 }, quiet: { level: 1, due: day1, at: 0 } } }, day2)
+  assert.deepEqual(ids, ['a', 'b', 'legacy']) // 'quiet' (unmarked, quiz-only schedule) stays out of today's review
 })
 
 test('derived example units list a word’s examples as sentences with IDs matching their audio', async () => {
@@ -102,4 +102,32 @@ test('items studied per day: union on merge, unique IDs, only recent days kept',
   assert.equal(sanitizeStudied({ bad: ['a'], '2026-12-01': 'a' } as unknown)?.['2026-12-01'], undefined)
   assert.ok(isLetterId('th-alphabet-consonants-ko-kai'))
   assert.ok(!isLetterId('th-vocabulary-food-water'))
+})
+
+test('unmarked items: a typed answer makes them known at once; multiple choice needs two different days', () => {
+  const typed = quizAnswer(undefined, undefined, 2, day1)
+  assert.equal(typed.known, true)
+  assert.deepEqual(typed.entry, { level: KNOWN_LEVEL, due: schedule(KNOWN_LEVEL, day1), at: day1 })
+  const first = quizAnswer(undefined, 'new', 1, day1)
+  assert.equal(first.known, false)
+  assert.deepEqual(first.entry, { level: 1, due: startOfDay(day2), at: day1 })
+  // Same day again: nothing changes.
+  assert.equal(quizAnswer(first.entry, undefined, 1, day1 + 1000).entry, first.entry)
+  const second = quizAnswer(first.entry, undefined, 1, day2)
+  assert.equal(second.known, true)
+  assert.equal(second.entry!.level, KNOWN_LEVEL)
+  // A typed answer the same day as a choice answer also promotes at once.
+  assert.equal(quizAnswer(first.entry, undefined, 2, day1 + 1000).known, true)
+})
+
+test('marked items follow the review schedule; known items stay known without reporting again', () => {
+  const unknown = { level: 0, due: startOfDay(day1), at: day1 }
+  assert.equal(quizAnswer(unknown, 'review', 1, day1).entry!.level, 1)
+  assert.equal(quizAnswer(undefined, 'review', 2, day1).known, true) // legacy 몰라요 without schedule
+  const notDue = { level: 1, due: startOfDay(day5), at: day1 }
+  assert.equal(quizAnswer(notDue, 'review', 2, day2).entry, notDue)
+  const known = { level: 2, due: startOfDay(day2), at: day1 }
+  const result = quizAnswer(known, 'known', 1, day2)
+  assert.equal(result.entry!.level, 3)
+  assert.equal(result.known, false)
 })

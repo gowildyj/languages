@@ -8,6 +8,10 @@
  *
  * Reaching level 2 means "answered correctly on two separate reviews" → it becomes 알아요.
  * A typed answer can't be guessed, so it counts as two levels at once.
+ *
+ * Items not marked yet (새 항목) work the same way from a correct quiz answer: a typed answer makes
+ * them 알아요 at once, a multiple-choice answer starts a quiet schedule (level 1) and a second correct
+ * answer on another day makes them 알아요. Unmarked items never appear in today's review.
  */
 export type SrsEntry = { level: number; due: number; at: number }
 
@@ -26,6 +30,20 @@ export function answer(entry: SrsEntry | undefined, correct: boolean, weight: 1 
   if (!entry || !isDue(entry, now)) return { entry, known: false }
   const level = entry.level + weight
   return { entry: { level, due: schedule(level, now), at: now }, known: entry.level < KNOWN_LEVEL && level >= KNOWN_LEVEL }
+}
+
+/**
+ * A correct quiz answer for an item with the given mark. Returns the new entry (the same object
+ * when nothing changes) and whether the item should now be 알아요.
+ */
+export function quizAnswer(entry: SrsEntry | undefined, mark: 'new' | 'review' | 'known' | undefined, weight: 1 | 2, now = Date.now()): { entry?: SrsEntry; known: boolean } {
+  const fresh = mark !== 'review' && mark !== 'known'
+  if (fresh && weight === 2) return { entry: onMark(undefined, 'known', now), known: true }
+  if (fresh && !entry) return { entry: { level: 1, due: schedule(1, now), at: now }, known: false }
+  // Items marked unknown before SRS existed have no schedule yet: they are due today.
+  const result = answer(entry ?? (mark === 'review' ? { level: 0, due: 0, at: 0 } : undefined), true, weight, now)
+  if (!result.entry || result.entry.at !== now) return { entry, known: false }
+  return { entry: result.entry, known: result.known && mark !== 'known' }
 }
 
 /** Explicit marks from cards: 몰라요 restarts, 알아요 counts as a correct review (or enters at the known level). */
