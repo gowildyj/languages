@@ -23,7 +23,8 @@
       "examples": [
         {
           "text": "这里给我一种安全感。",
-          "translation": "이곳은 저에게 안정감을 줘요."
+          "translation": "이곳은 저에게 안정감을 줘요.",
+          "pronunciation": "zhèlǐ gěi wǒ yì zhǒng ānquángǎn"
         }
       ]
     },
@@ -43,7 +44,8 @@
       "examples": [
         {
           "text": "我们应该注意食品的安全性。",
-          "translation": "식품의 안전성에 주의해야 해요."
+          "translation": "식품의 안전성에 주의해야 해요.",
+          "pronunciation": "wǒmen yīnggāi zhùyì shípǐn de ānquánxìng"
         }
       ]
     }

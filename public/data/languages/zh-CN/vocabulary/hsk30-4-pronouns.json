@@ -23,7 +23,8 @@
       "examples": [
         {
           "text": "请在此处填写姓名。",
-          "translation": "이곳에 성명을 기입하세요."
+          "translation": "이곳에 성명을 기입하세요.",
+          "pronunciation": "qǐng zài cǐchù tiánxiě xìngmíng"
         }
       ]
     },
@@ -43,7 +44,8 @@
       "examples": [
         {
           "text": "各位老师都有自己的教学方法。",
-          "translation": "선생님마다 자신만의 교수법이 있어요."
+          "translation": "선생님마다 자신만의 교수법이 있어요.",
+          "pronunciation": "gèwèi lǎoshī dōu yǒu zìjǐ de jiàoxué fāngfǎ"
         }
       ]
     },
@@ -63,7 +65,8 @@
       "examples": [
         {
           "text": "各个班级都有自己的活动。",
-          "translation": "각 학급마다 자체 활동이 있어요."
+          "translation": "각 학급마다 자체 활동이 있어요.",
+          "pronunciation": "gègè bānjí dōu yǒu zìjǐ de huódòng"
         }
       ]
     },
@@ -83,7 +86,8 @@
       "examples": [
         {
           "text": "各位乘客，请注意安全。",
-          "translation": "승객 여러분, 안전에 주의하세요."
+          "translation": "승객 여러분, 안전에 주의하세요.",
+          "pronunciation": "gèwèi chéngkè, qǐng zhùyì ānquán"
         }
       ]
     },
@@ -103,7 +107,8 @@
       "examples": [
         {
           "text": "商场里有各种商品。",
-          "translation": "쇼핑몰에는 여러 종류의 상품이 있어요."
+          "translation": "쇼핑몰에는 여러 종류의 상품이 있어요.",
+          "pronunciation": "shāngchǎng lǐ yǒu gèzhǒng shāngpǐn"
         }
       ]
     },
@@ -123,7 +128,8 @@
       "examples": [
         {
           "text": "这个房间太小了，我想另找一个。",
-          "translation": "이 방은 너무 작아서 다른 것을 찾고 싶어요."
+          "translation": "이 방은 너무 작아서 다른 것을 찾고 싶어요.",
+          "pronunciation": "zhè ge fángjiān tài xiǎo le, wǒ xiǎng lìng zhǎo yí ge"
         }
       ]
     },
@@ -143,7 +149,8 @@
       "examples": [
         {
           "text": "我还需要另外一张门票。",
-          "translation": "입장권 한 장이 더 필요해요."
+          "translation": "입장권 한 장이 더 필요해요.",
+          "pronunciation": "wǒ hái xūyào lìngwài yì zhāng ménpiào"
         }
       ]
     },
@@ -163,7 +170,8 @@
       "examples": [
         {
           "text": "首先要考虑安全，其次是费用。",
-          "translation": "먼저 안전을 고려하고 다음으로 비용을 고려해야 해요."
+          "translation": "먼저 안전을 고려하고 다음으로 비용을 고려해야 해요.",
+          "pronunciation": "shǒuxiān yào kǎolǜ ānquán, qícì shì fèiyòng"
         }
       ]
     },
@@ -183,7 +191,8 @@
       "examples": [
         {
           "text": "如果有任何问题，请告诉我。",
-          "translation": "어떤 문제든 있으면 알려 주세요."
+          "translation": "어떤 문제든 있으면 알려 주세요.",
+          "pronunciation": "rúguǒ yǒu rènhé wèntí, qǐng gàosu wǒ"
         }
       ]
     },
@@ -203,7 +212,8 @@
       "examples": [
         {
           "text": "希望你的一切都顺利。",
-          "translation": "당신의 모든 일이 순조롭기를 바라요."
+          "translation": "당신의 모든 일이 순조롭기를 바라요.",
+          "pronunciation": "xīwàng nǐ de yíqiè dōu shùnlì"
         }
       ]
     }
