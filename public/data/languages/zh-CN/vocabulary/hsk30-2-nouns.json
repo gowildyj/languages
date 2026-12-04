@@ -296,9 +296,9 @@
       },
       "examples": [
         {
-          "text": "我要一杯红茶。",
-          "translation": "홍차 한 잔 주세요.",
-          "pronunciation": "wǒ yào yì bēi hóngchá"
+          "text": "我想喝红茶。",
+          "translation": "홍차를 마시고 싶어요.",
+          "pronunciation": "wǒ xiǎng hē hóngchá"
         }
       ]
     },
@@ -617,9 +617,9 @@
       },
       "examples": [
         {
-          "text": "我要一杯绿茶。",
-          "translation": "녹차 한 잔 주세요.",
-          "pronunciation": "wǒ yào yì bēi lǜchá"
+          "text": "我想喝绿茶。",
+          "translation": "녹차를 마시고 싶어요.",
+          "pronunciation": "wǒ xiǎng hē lǜchá"
         }
       ]
     },
@@ -869,9 +869,9 @@
       },
       "examples": [
         {
-          "text": "我买了两张票。",
-          "translation": "표 두 장을 샀어요.",
-          "pronunciation": "wǒ mǎi le liǎng zhāng piào"
+          "text": "我的票在哪儿？",
+          "translation": "제 표는 어디에 있나요?",
+          "pronunciation": "wǒ de piào zài nǎr"
         }
       ]
     },
