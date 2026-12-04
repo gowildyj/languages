@@ -5,10 +5,8 @@ import { PageTitle, TopBar } from '../../components/layout/TopBar.tsx'
 import { PlayAllButton } from '../../components/learning/PlayAllButton.tsx'
 import { CardList, StudyCard } from '../../components/learning/StudyCard.tsx'
 import { StudyToolbar } from '../../components/learning/StudyToolbar.tsx'
-import { LanguageFlag } from '../../components/ui/LanguageFlag.tsx'
 import { Segmented } from '../../components/ui/Segmented.tsx'
 import { Empty, LoadError, Loading } from '../../components/ui/Status.tsx'
-import { cx } from '../../components/ui/cx.ts'
 import { loadItemsByIds } from '../../core/content/load.ts'
 import { toTrack } from '../../core/content/tracks.ts'
 import { usePrefs, useProgress } from '../../hooks/stores.ts'
@@ -23,14 +21,14 @@ const savedItems = async (key: string) => {
   return (await loadItemsByIds(locale, joined ? joined.split(',') : [])).items
 }
 
-/** Saved items of the language being studied; other languages are one tap away. */
+/** Saved items of the language being studied. */
 export function ReviewPage() {
   const { favorites, marks, ready } = useProgress()
   const prefs = usePrefs()
   const catalog = useCatalog()
   const [tab, setTab] = useState<Tab>('favorites')
-  const [chosen, setChosen] = useState<string>()
-  const locale = chosen ?? prefs.language ?? catalog.value?.languages[0].locale
+  // Only the language being studied (chosen on the home screen).
+  const locale = prefs.language ?? catalog.value?.languages[0].locale
   const language = catalog.value?.languages.find((entry) => entry.locale === locale)
   const savedKey = ready && locale ? `${locale}|${[...new Set([...favorites, ...Object.keys(marks).filter((id) => marks[id] === 'review')])].sort().join(',')}` : undefined
   const loaded = useResource(savedKey, useCallback(savedItems, []))
@@ -44,11 +42,6 @@ export function ReviewPage() {
   return <div data-module="practice">
     <TopBar title={<span className="lg:hidden">복습</span>} />
     <div className="hidden lg:block"><PageTitle title="복습" /></div>
-    {catalog.value && catalog.value.languages.length > 1 && <nav aria-label="언어" className="no-scrollbar -mx-4 mb-4 flex gap-2 overflow-x-auto px-4 lg:-mx-8 lg:px-8">
-      {catalog.value.languages.map((entry) => <button key={entry.locale} type="button" onClick={() => setChosen(entry.locale)} aria-pressed={entry.locale === locale}
-        className={cx('inline-flex min-h-11 shrink-0 items-center gap-2 rounded-full border-2 px-3.5 text-[15px] font-bold', entry.locale === locale ? 'border-ink bg-ink text-bg' : 'border-line text-ink-2')}>
-        <LanguageFlag language={entry} size="sm" />{entry.name}</button>)}
-    </nav>}
     <Segmented label="복습 목록" value={tab} onChange={setTab} options={[{ value: 'favorites', label: '즐겨찾기' }, { value: 'review', label: '모르는 항목' }]} />
     <div className="h-3" />
     {items.error ? <LoadError retry={items.retry} /> : !ready || !items.value || !language ? <Loading /> : !list.length

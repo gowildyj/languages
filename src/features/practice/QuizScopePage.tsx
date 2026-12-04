@@ -138,7 +138,7 @@ export function QuizScopePage() {
       })}
     </section>}
 
-    <div className="sticky bottom-[calc(76px+env(safe-area-inset-bottom))] z-10 -mx-4 mt-4 bg-bg/95 px-4 py-3 lg:bottom-0">
+    <div className="sticky bottom-[calc(60px+env(safe-area-inset-bottom))] z-10 -mx-4 mt-4 border-t-2 border-line bg-bg px-4 py-3 lg:bottom-0 lg:-mx-8 lg:px-8">
       <p className="mb-2 text-center text-sm font-semibold text-ink-2 tabular-nums">
         {modules.map((module) => `${module.title} ${module.units.filter((unit) => valid.includes(unit.id)).length}단원`).join(' · ')}
         {valid.length > 0 && <button type="button" onClick={() => setSelected([])} className="ml-2 font-bold text-primary">모두 해제</button>}

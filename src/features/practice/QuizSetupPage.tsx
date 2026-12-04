@@ -89,7 +89,7 @@ export function QuizSetupPage() {
       <p className="text-sm text-ink-2">아직 풀지 않은 문제부터 출제해요. 전체는 선택한 범위의 모든 출제 가능한 항목이에요.</p>
     </section>
 
-    <div className="sticky bottom-[calc(76px+env(safe-area-inset-bottom))] z-10 -mx-4 bg-bg/95 px-4 py-3 lg:bottom-0">
+    <div className="sticky bottom-[calc(60px+env(safe-area-inset-bottom))] z-10 -mx-4 border-t-2 border-line bg-bg px-4 py-3 lg:bottom-0 lg:-mx-8 lg:px-8">
       <button type="button" disabled={!modes.length || !items} onClick={start} className="btn btn-success w-full">{items ? "시작하기" : "복습할 항목이 없어요"}</button>
     </div>
   </div>
