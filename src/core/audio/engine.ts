@@ -56,6 +56,7 @@ export class AudioEngine {
   private tracks: Track[] = []
   private settings = defaultSettings
   private listeners = new Set<() => void>()
+  private finishedListeners = new Set<(id: string) => void>()
   private playback?: Playback
   private timer?: ReturnType<typeof setTimeout>
   private token = 0
@@ -84,6 +85,15 @@ export class AudioEngine {
 
   snapshot = () => this.state
   queue = () => this.tracks
+  /**
+   * Called when a learning-language utterance has been spoken to the end: the item's ID, or
+   * `<item>~ex<n>` for an example sentence. Korean meanings are not reported.
+   */
+  onFinished = (listener: (id: string) => void) => {
+    this.finishedListeners.add(listener)
+    return () => { this.finishedListeners.delete(listener) }
+  }
+
   subscribe = (listener: () => void) => {
     this.listeners.add(listener)
     return () => { this.listeners.delete(listener) }
@@ -199,7 +209,9 @@ export class AudioEngine {
       const playback = this.start(spoken, this.settings.rate, () => {
         if (this.token === token && this.state.phase === 'loading') this.update({ phase: 'playing' })
       }, () => {
-        if (this.token === token && this.state.phase !== 'paused') this.advance()
+        if (this.token !== token) return
+        if (part === 'original' || sentence) for (const listener of this.finishedListeners) listener(spoken.id)
+        if (this.state.phase !== 'paused') this.advance()
       }, fail)
       if (this.token !== token) {
         playback.stop()

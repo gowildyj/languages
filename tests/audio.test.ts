@@ -219,3 +219,23 @@ test('ordered lists (dialogues) never shuffle, even with shuffle on or switched 
   for (let index = 0; index < 4; index += 1) { ends.at(-1)!(); t.mock.timers.tick(0) }
   assert.notDeepEqual(spoken, ['a', 'b', 'c', 'd'])
 })
+
+test('finished utterances are reported for originals and examples, never for meanings, skips or failures', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] })
+  const ends: (() => void)[] = []
+  const fails: ((message: string) => void)[] = []
+  const engine = new AudioEngine((_track, _rate, ready, end, fail) => { ends.push(end); fails.push(fail); ready(); return { pause() {}, resume() {}, stop() {} } }, () => 0)
+  const finished: string[] = []
+  engine.onFinished((id) => finished.push(id))
+  const word = { id: 'w', locale: 'fr-FR', text: 'l’eau', translation: '물', examples: [{ text: 'Une bouteille d’eau.', translation: '물 한 병.' }] }
+  engine.playQueue([word, { id: 'x', locale: 'fr-FR', text: 'le pain' }], { ...settings, gap: 0, meaning: 'after', examples: true }, 'q')
+  ends[0](); t.mock.timers.tick(0) // original
+  ends[1](); t.mock.timers.tick(0) // Korean meaning
+  ends[2](); t.mock.timers.tick(0) // example
+  assert.deepEqual(finished, ['w', 'w~ex0'])
+  fails[3]('오류') // second item fails → not studied
+  engine.playItem(a, settings)
+  engine.playItem(b, settings) // a was interrupted before its end
+  ends.at(-1)!()
+  assert.deepEqual(finished, ['w', 'w~ex0', 'b'])
+})

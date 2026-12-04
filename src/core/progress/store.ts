@@ -2,6 +2,8 @@ import { readRecord, writeRecord } from '../storage/idb.ts'
 import { canonicalHskId, migrateHskRecords } from './hsk-migration.ts'
 import { answer, mergeSrs, onMark, sanitizeSrs } from './srs.ts'
 import type { SrsEntry } from './srs.ts'
+import { isLetterId, mergeStudied, sanitizeStudied } from './studied.ts'
+export { isLetterId }
 import type { Locale, ModuleType } from '../../types/content.ts'
 
 export type Recent = { locale: Locale; module: ModuleType; at: number }
@@ -10,12 +12,14 @@ export type Progress = {
   ready: boolean
   favorites: string[]
   marks: Record<string, Mark>
-  /** IDs of items played at least once. */
+  /** IDs of items studied at least once (heard to the end, flipped/rated on a card, or answered in a quiz). */
   heard: string[]
   /** Last submitted quiz answer per item, independent of listening and correctness. */
   quizAnswered?: Record<string, number>
-  /** Number of utterances played per local day (YYYY-MM-DD). */
+  /** Activity per local day (YYYY-MM-DD): any value > 0 marks a study day (streak, week dots). */
   days: Record<string, number>
+  /** Distinct items (letters excluded) studied per day, for the daily goal. Only recent days are kept. */
+  studied?: Record<string, string[]>
   recent?: Recent
   listening?: Recent
   /**
@@ -57,12 +61,14 @@ export function sanitize(input: Partial<Record<keyof LearningRecords, unknown>>)
   const quizAnswered = isRecord(input.quizAnswered) ? Object.fromEntries(Object.entries(input.quizAnswered).filter(([, value]) => typeof value === 'number' && Number.isFinite(value) && value > 0)) as Record<string, number> : undefined
   const migrated = migrateHskRecords({ quizAnswered, favorites: strings(input.favorites), heard: strings(input.heard), marks, days, stamps, recent: validRecent(input.recent), listening: validRecent(input.listening) })
   // SRS entries follow the same HSK ID migration; when two old IDs map to one, the newest wins.
+  const studied = sanitizeStudied(input.studied)
   const srsInput = sanitizeSrs(input.srs)
   const srs = srsInput && Object.entries(srsInput).reduce<Record<string, SrsEntry>>((all, [id, entry]) => mergeSrs(all, { [canonicalHskId(id)]: entry })!, {})
-  return srs ? { ...migrated, srs } : migrated
+  return { ...migrated, ...(srs ? { srs } : {}), ...(studied ? { studied } : {}) }
 }
 
-const KEYS = ['favorites', 'marks', 'heard', 'quizAnswered', 'days', 'stamps', 'srs', 'recent', 'listening'] as const
+
+const KEYS = ['favorites', 'marks', 'heard', 'quizAnswered', 'days', 'studied', 'stamps', 'srs', 'recent', 'listening'] as const
 
 let hydrating: Promise<void> | undefined
 function hydrate() {
@@ -72,7 +78,8 @@ function hydrate() {
     set({
       ...stored, ready: true,
       heard: [...new Set([...stored.heard, ...state.heard])],
-      days: Object.fromEntries([...new Set([...Object.keys(stored.days), ...Object.keys(state.days)])].map((key) => [key, (stored.days[key] ?? 0) + (state.days[key] ?? 0)])),
+      days: Object.fromEntries([...new Set([...Object.keys(stored.days), ...Object.keys(state.days)])].map((key) => [key, Math.max(stored.days[key] ?? 0, state.days[key] ?? 0)])),
+      studied: mergeStudied(stored.studied, state.studied),
       stamps: { ...stored.stamps, ...state.stamps },
       srs: mergeSrs(stored.srs, state.srs),
       recent: state.recent ?? stored.recent,
@@ -96,7 +103,23 @@ function persistActivity() {
     if (!state.ready) return persistActivity()
     void writeRecord('heard', state.heard)
     void writeRecord('days', state.days)
+    void writeRecord('studied', state.studied)
   }, 800)
+}
+
+/** Records that an item was studied today: learned once and for all, and counted toward today's goal. */
+function study(id: string) {
+  const today = dayKey()
+  const todays = state.studied?.[today] ?? []
+  const counted = isLetterId(id) || todays.includes(id) ? todays : [...todays, id]
+  if (state.heard.includes(id) && counted === todays && state.days[today]) return
+  set({
+    heard: state.heard.includes(id) ? state.heard : [...state.heard, id],
+    studied: counted === todays ? state.studied : { ...state.studied, [today]: counted },
+    days: { ...state.days, [today]: Math.max(state.days[today] ?? 0, counted.length, 1) },
+  })
+  persistActivity()
+  changed()
 }
 
 export const progress = {
@@ -121,6 +144,7 @@ export const progress = {
     const stamps = { ...state.stamps, [`mark:${id}`]: Date.now() }
     const srs = withSrs(id, onMark(state.srs?.[id], value))
     set({ marks, stamps, srs })
+    if (value !== 'new') study(id)
     void writeRecord('marks', marks)
     void writeRecord('stamps', stamps)
     void writeRecord('srs', srs)
@@ -159,22 +183,14 @@ export const progress = {
     void writeRecord('listening', listening)
     changed()
   },
-  /** Counts one played utterance toward today's goal and marks the item as heard. */
-  recordPlay(id: string) {
-    const today = dayKey()
-    set({
-      days: { ...state.days, [today]: (state.days[today] ?? 0) + 1 },
-      heard: state.heard.includes(id) ? state.heard : [...state.heard, id],
-    })
-    persistActivity()
-    changed()
-  },
+  /** An item was heard to the end, flipped on a card, etc. (see study()). */
+  recordStudy: study,
   recordQuiz(id: string) {
     if (!state.ready) return
     const quizAnswered = { ...state.quizAnswered, [id]: Date.now() }
     set({ quizAnswered })
     void writeRecord('quizAnswered', quizAnswered)
-    changed()
+    study(id)
   },
   onChange(listener: () => void) {
     changeListeners.add(listener)
@@ -187,8 +203,8 @@ export const progress = {
     set({ ...records, quizAnswered: records.quizAnswered, ready: true })
   },
   records: (): LearningRecords => {
-    const { favorites, marks, heard, quizAnswered, days, stamps, srs, recent, listening } = state
-    return { favorites, marks, heard, quizAnswered, days, stamps, srs, recent, listening }
+    const { favorites, marks, heard, quizAnswered, days, studied, stamps, srs, recent, listening } = state
+    return { favorites, marks, heard, quizAnswered, days, studied, stamps, srs, recent, listening }
   },
 }
 

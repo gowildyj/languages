@@ -65,7 +65,8 @@
           "topic": "음식",
           "description": "식당과 카페에서 바로 쓰는 기본 단어예요. 양사도 함께 익혀요.",
           "path": "data/languages/zh-CN/vocabulary/food.json",
-          "count": 4
+          "count": 4,
+          "examples": 4
         },
         {
           "id": "zh-vocabulary-people",
@@ -74,7 +75,8 @@
           "topic": "사람",
           "description": "주변 사람과 동물을 가리키는 단어예요.",
           "path": "data/languages/zh-CN/vocabulary/people.json",
-          "count": 4
+          "count": 4,
+          "examples": 4
         },
         {
           "id": "zh-vocabulary-daily",
@@ -83,7 +85,8 @@
           "topic": "일상",
           "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
           "path": "data/languages/zh-CN/vocabulary/daily.json",
-          "count": 5
+          "count": 5,
+          "examples": 5
         },
         {
           "id": "zh-vocabulary-hsk1-people",
@@ -92,7 +95,8 @@
           "topic": "사람",
           "description": "HSK 1~4급 목록에 없는 일상 호칭 표현입니다.",
           "path": "data/languages/zh-CN/vocabulary/hsk1-people.json",
-          "count": 1
+          "count": 1,
+          "examples": 1
         },
         {
           "id": "zh-vocabulary-hsk2-activities",
@@ -101,7 +105,8 @@
           "topic": "활동",
           "description": "HSK 1~4급 목록과 별도로 익히는 일상 활동 표현입니다.",
           "path": "data/languages/zh-CN/vocabulary/hsk2-activities.json",
-          "count": 3
+          "count": 3,
+          "examples": 3
         },
         {
           "id": "zh-vocabulary-transport",
@@ -110,7 +115,8 @@
           "topic": "교통",
           "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
           "path": "data/languages/zh-CN/vocabulary/transport.json",
-          "count": 8
+          "count": 8,
+          "examples": 8
         },
         {
           "id": "zh-vocabulary-hsk30-1-nouns",
@@ -120,7 +126,8 @@
           "topic": "명사",
           "description": "HSK 3.0 시험 대강 1급 명사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-1-nouns.json",
-          "count": 119
+          "count": 119,
+          "examples": 119
         },
         {
           "id": "zh-vocabulary-hsk30-1-verbs",
@@ -130,7 +137,8 @@
           "topic": "동사",
           "description": "HSK 3.0 시험 대강 1급 동사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-1-verbs.json",
-          "count": 64
+          "count": 64,
+          "examples": 64
         },
         {
           "id": "zh-vocabulary-hsk30-1-adjectives",
@@ -140,7 +148,8 @@
           "topic": "형용사",
           "description": "HSK 3.0 시험 대강 1급 형용사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-1-adjectives.json",
-          "count": 22
+          "count": 22,
+          "examples": 22
         },
         {
           "id": "zh-vocabulary-hsk30-1-pronouns",
@@ -150,7 +159,8 @@
           "topic": "대명사",
           "description": "HSK 3.0 시험 대강 1급 대명사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-1-pronouns.json",
-          "count": 37
+          "count": 37,
+          "examples": 37
         },
         {
           "id": "zh-vocabulary-hsk30-1-numerals",
@@ -160,7 +170,8 @@
           "topic": "수사",
           "description": "HSK 3.0 시험 대강 1급 수사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-1-numerals.json",
-          "count": 16
+          "count": 16,
+          "examples": 16
         },
         {
           "id": "zh-vocabulary-hsk30-1-measure",
@@ -170,7 +181,8 @@
           "topic": "양사",
           "description": "HSK 3.0 시험 대강 1급 양사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-1-measure.json",
-          "count": 12
+          "count": 12,
+          "examples": 12
         },
         {
           "id": "zh-vocabulary-hsk30-1-quantities",
@@ -180,7 +192,8 @@
           "topic": "수량 표현",
           "description": "HSK 3.0 시험 대강 1급 수량 표현. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-1-quantities.json",
-          "count": 3
+          "count": 3,
+          "examples": 3
         },
         {
           "id": "zh-vocabulary-hsk30-1-adverbs",
@@ -190,7 +203,8 @@
           "topic": "부사",
           "description": "HSK 3.0 시험 대강 1급 부사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-1-adverbs.json",
-          "count": 12
+          "count": 12,
+          "examples": 12
         },
         {
           "id": "zh-vocabulary-hsk30-1-particles",
@@ -200,7 +214,8 @@
           "topic": "조사",
           "description": "HSK 3.0 시험 대강 1급 조사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-1-particles.json",
-          "count": 5
+          "count": 5,
+          "examples": 5
         },
         {
           "id": "zh-vocabulary-hsk30-1-prepositions",
@@ -210,7 +225,8 @@
           "topic": "개사",
           "description": "HSK 3.0 시험 대강 1급 개사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-1-prepositions.json",
-          "count": 1
+          "count": 1,
+          "examples": 1
         },
         {
           "id": "zh-vocabulary-hsk30-1-prefixes",
@@ -220,7 +236,8 @@
           "topic": "접두사",
           "description": "HSK 3.0 시험 대강 1급 접두사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-1-prefixes.json",
-          "count": 1
+          "count": 1,
+          "examples": 1
         },
         {
           "id": "zh-vocabulary-hsk30-1-suffixes",
@@ -230,7 +247,8 @@
           "topic": "접미사",
           "description": "HSK 3.0 시험 대강 1급 접미사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-1-suffixes.json",
-          "count": 1
+          "count": 1,
+          "examples": 1
         },
         {
           "id": "zh-vocabulary-hsk30-1-interjections",
@@ -240,7 +258,8 @@
           "topic": "감탄사",
           "description": "HSK 3.0 시험 대강 1급 감탄사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-1-interjections.json",
-          "count": 1
+          "count": 1,
+          "examples": 1
         },
         {
           "id": "zh-vocabulary-hsk30-1-expressions",
@@ -250,7 +269,8 @@
           "topic": "기본 표현",
           "description": "HSK 3.0 시험 대강 1급 기본 표현. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-1-expressions.json",
-          "count": 6
+          "count": 6,
+          "examples": 6
         },
         {
           "id": "zh-vocabulary-hsk30-2-nouns",
@@ -260,7 +280,8 @@
           "topic": "명사",
           "description": "HSK 3.0 시험 대강 2급 명사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-2-nouns.json",
-          "count": 80
+          "count": 80,
+          "examples": 80
         },
         {
           "id": "zh-vocabulary-hsk30-2-verbs",
@@ -270,7 +291,8 @@
           "topic": "동사",
           "description": "HSK 3.0 시험 대강 2급 동사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-2-verbs.json",
-          "count": 64
+          "count": 64,
+          "examples": 64
         },
         {
           "id": "zh-vocabulary-hsk30-2-adjectives",
@@ -280,7 +302,8 @@
           "topic": "형용사",
           "description": "HSK 3.0 시험 대강 2급 형용사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-2-adjectives.json",
-          "count": 16
+          "count": 16,
+          "examples": 16
         },
         {
           "id": "zh-vocabulary-hsk30-2-pronouns",
@@ -290,7 +313,8 @@
           "topic": "대명사",
           "description": "HSK 3.0 시험 대강 2급 대명사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-2-pronouns.json",
-          "count": 6
+          "count": 6,
+          "examples": 6
         },
         {
           "id": "zh-vocabulary-hsk30-2-numerals",
@@ -300,7 +324,8 @@
           "topic": "수사",
           "description": "HSK 3.0 시험 대강 2급 수사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-2-numerals.json",
-          "count": 1
+          "count": 1,
+          "examples": 1
         },
         {
           "id": "zh-vocabulary-hsk30-2-measure",
@@ -310,7 +335,8 @@
           "topic": "양사",
           "description": "HSK 3.0 시험 대강 2급 양사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-2-measure.json",
-          "count": 4
+          "count": 4,
+          "examples": 4
         },
         {
           "id": "zh-vocabulary-hsk30-2-quantities",
@@ -320,7 +346,8 @@
           "topic": "수량 표현",
           "description": "HSK 3.0 시험 대강 2급 수량 표현. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-2-quantities.json",
-          "count": 1
+          "count": 1,
+          "examples": 1
         },
         {
           "id": "zh-vocabulary-hsk30-2-adverbs",
@@ -330,7 +357,8 @@
           "topic": "부사",
           "description": "HSK 3.0 시험 대강 2급 부사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-2-adverbs.json",
-          "count": 11
+          "count": 11,
+          "examples": 11
         },
         {
           "id": "zh-vocabulary-hsk30-2-particles",
@@ -340,7 +368,8 @@
           "topic": "조사",
           "description": "HSK 3.0 시험 대강 2급 조사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-2-particles.json",
-          "count": 5
+          "count": 5,
+          "examples": 5
         },
         {
           "id": "zh-vocabulary-hsk30-2-prepositions",
@@ -350,7 +379,8 @@
           "topic": "개사",
           "description": "HSK 3.0 시험 대강 2급 개사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-2-prepositions.json",
-          "count": 3
+          "count": 3,
+          "examples": 3
         },
         {
           "id": "zh-vocabulary-hsk30-2-conjunctions",
@@ -360,7 +390,8 @@
           "topic": "접속사",
           "description": "HSK 3.0 시험 대강 2급 접속사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-2-conjunctions.json",
-          "count": 4
+          "count": 4,
+          "examples": 4
         },
         {
           "id": "zh-vocabulary-hsk30-2-suffixes",
@@ -370,7 +401,8 @@
           "topic": "접미사",
           "description": "HSK 3.0 시험 대강 2급 접미사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-2-suffixes.json",
-          "count": 1
+          "count": 1,
+          "examples": 1
         },
         {
           "id": "zh-vocabulary-hsk30-2-expressions",
@@ -380,7 +412,8 @@
           "topic": "기본 표현",
           "description": "HSK 3.0 시험 대강 2급 기본 표현. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-2-expressions.json",
-          "count": 4
+          "count": 4,
+          "examples": 4
         },
         {
           "id": "zh-vocabulary-hsk30-3-nouns",
@@ -390,7 +423,8 @@
           "topic": "명사",
           "description": "HSK 3.0 시험 대강 3급 명사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-3-nouns.json",
-          "count": 225
+          "count": 225,
+          "examples": 225
         },
         {
           "id": "zh-vocabulary-hsk30-3-verbs",
@@ -400,7 +434,8 @@
           "topic": "동사",
           "description": "HSK 3.0 시험 대강 3급 동사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-3-verbs.json",
-          "count": 148
+          "count": 148,
+          "examples": 148
         },
         {
           "id": "zh-vocabulary-hsk30-3-adjectives",
@@ -410,7 +445,8 @@
           "topic": "형용사",
           "description": "HSK 3.0 시험 대강 3급 형용사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-3-adjectives.json",
-          "count": 52
+          "count": 52,
+          "examples": 52
         },
         {
           "id": "zh-vocabulary-hsk30-3-pronouns",
@@ -420,7 +456,8 @@
           "topic": "대명사",
           "description": "HSK 3.0 시험 대강 3급 대명사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-3-pronouns.json",
-          "count": 5
+          "count": 5,
+          "examples": 5
         },
         {
           "id": "zh-vocabulary-hsk30-3-numerals",
@@ -430,7 +467,8 @@
           "topic": "수사",
           "description": "HSK 3.0 시험 대강 3급 수사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-3-numerals.json",
-          "count": 1
+          "count": 1,
+          "examples": 1
         },
         {
           "id": "zh-vocabulary-hsk30-3-measure",
@@ -440,7 +478,8 @@
           "topic": "양사",
           "description": "HSK 3.0 시험 대강 3급 양사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-3-measure.json",
-          "count": 17
+          "count": 17,
+          "examples": 17
         },
         {
           "id": "zh-vocabulary-hsk30-3-quantities",
@@ -450,7 +489,8 @@
           "topic": "수량 표현",
           "description": "HSK 3.0 시험 대강 3급 수량 표현. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-3-quantities.json",
-          "count": 1
+          "count": 1,
+          "examples": 1
         },
         {
           "id": "zh-vocabulary-hsk30-3-adverbs",
@@ -460,7 +500,8 @@
           "topic": "부사",
           "description": "HSK 3.0 시험 대강 3급 부사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-3-adverbs.json",
-          "count": 27
+          "count": 27,
+          "examples": 27
         },
         {
           "id": "zh-vocabulary-hsk30-3-particles",
@@ -470,7 +511,8 @@
           "topic": "조사",
           "description": "HSK 3.0 시험 대강 3급 조사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-3-particles.json",
-          "count": 1
+          "count": 1,
+          "examples": 1
         },
         {
           "id": "zh-vocabulary-hsk30-3-prepositions",
@@ -480,7 +522,8 @@
           "topic": "개사",
           "description": "HSK 3.0 시험 대강 3급 개사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-3-prepositions.json",
-          "count": 5
+          "count": 5,
+          "examples": 5
         },
         {
           "id": "zh-vocabulary-hsk30-3-conjunctions",
@@ -490,7 +533,8 @@
           "topic": "접속사",
           "description": "HSK 3.0 시험 대강 3급 접속사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-3-conjunctions.json",
-          "count": 10
+          "count": 10,
+          "examples": 10
         },
         {
           "id": "zh-vocabulary-hsk30-3-suffixes",
@@ -500,7 +544,8 @@
           "topic": "접미사",
           "description": "HSK 3.0 시험 대강 3급 접미사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-3-suffixes.json",
-          "count": 2
+          "count": 2,
+          "examples": 2
         },
         {
           "id": "zh-vocabulary-hsk30-3-expressions",
@@ -510,7 +555,8 @@
           "topic": "기본 표현",
           "description": "HSK 3.0 시험 대강 3급 기본 표현. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-3-expressions.json",
-          "count": 6
+          "count": 6,
+          "examples": 6
         },
         {
           "id": "zh-vocabulary-hsk30-4-nouns",
@@ -520,7 +566,8 @@
           "topic": "명사",
           "description": "HSK 3.0 시험 대강 4급 명사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-4-nouns.json",
-          "count": 418
+          "count": 418,
+          "examples": 418
         },
         {
           "id": "zh-vocabulary-hsk30-4-verbs",
@@ -530,7 +577,8 @@
           "topic": "동사",
           "description": "HSK 3.0 시험 대강 4급 동사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-4-verbs.json",
-          "count": 331
+          "count": 331,
+          "examples": 331
         },
         {
           "id": "zh-vocabulary-hsk30-4-adjectives",
@@ -540,7 +588,8 @@
           "topic": "형용사",
           "description": "HSK 3.0 시험 대강 4급 형용사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-4-adjectives.json",
-          "count": 127
+          "count": 127,
+          "examples": 127
         },
         {
           "id": "zh-vocabulary-hsk30-4-pronouns",
@@ -550,7 +599,8 @@
           "topic": "대명사",
           "description": "HSK 3.0 시험 대강 4급 대명사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-4-pronouns.json",
-          "count": 10
+          "count": 10,
+          "examples": 10
         },
         {
           "id": "zh-vocabulary-hsk30-4-numerals",
@@ -560,7 +610,8 @@
           "topic": "수사",
           "description": "HSK 3.0 시험 대강 4급 수사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-4-numerals.json",
-          "count": 1
+          "count": 1,
+          "examples": 1
         },
         {
           "id": "zh-vocabulary-hsk30-4-measure",
@@ -570,7 +621,8 @@
           "topic": "양사",
           "description": "HSK 3.0 시험 대강 4급 양사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-4-measure.json",
-          "count": 17
+          "count": 17,
+          "examples": 17
         },
         {
           "id": "zh-vocabulary-hsk30-4-quantities",
@@ -580,7 +632,8 @@
           "topic": "수량 표현",
           "description": "HSK 3.0 시험 대강 4급 수량 표현. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-4-quantities.json",
-          "count": 1
+          "count": 1,
+          "examples": 1
         },
         {
           "id": "zh-vocabulary-hsk30-4-adverbs",
@@ -590,7 +643,8 @@
           "topic": "부사",
           "description": "HSK 3.0 시험 대강 4급 부사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-4-adverbs.json",
-          "count": 54
+          "count": 54,
+          "examples": 54
         },
         {
           "id": "zh-vocabulary-hsk30-4-particles",
@@ -600,7 +654,8 @@
           "topic": "조사",
           "description": "HSK 3.0 시험 대강 4급 조사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-4-particles.json",
-          "count": 4
+          "count": 4,
+          "examples": 4
         },
         {
           "id": "zh-vocabulary-hsk30-4-prepositions",
@@ -610,7 +665,8 @@
           "topic": "개사",
           "description": "HSK 3.0 시험 대강 4급 개사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-4-prepositions.json",
-          "count": 10
+          "count": 10,
+          "examples": 10
         },
         {
           "id": "zh-vocabulary-hsk30-4-conjunctions",
@@ -620,7 +676,8 @@
           "topic": "접속사",
           "description": "HSK 3.0 시험 대강 4급 접속사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-4-conjunctions.json",
-          "count": 17
+          "count": 17,
+          "examples": 17
         },
         {
           "id": "zh-vocabulary-hsk30-4-suffixes",
@@ -630,7 +687,8 @@
           "topic": "접미사",
           "description": "HSK 3.0 시험 대강 4급 접미사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-4-suffixes.json",
-          "count": 2
+          "count": 2,
+          "examples": 2
         },
         {
           "id": "zh-vocabulary-hsk30-4-interjections",
@@ -640,7 +698,8 @@
           "topic": "감탄사",
           "description": "HSK 3.0 시험 대강 4급 감탄사. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-4-interjections.json",
-          "count": 2
+          "count": 2,
+          "examples": 2
         },
         {
           "id": "zh-vocabulary-hsk30-4-expressions",
@@ -650,7 +709,8 @@
           "topic": "기본 표현",
           "description": "HSK 3.0 시험 대강 4급 기본 표현. 성조 병음과 한국어 학습용 뜻.",
           "path": "data/languages/zh-CN/vocabulary/hsk30-4-expressions.json",
-          "count": 6
+          "count": 6,
+          "examples": 6
         }
       ]
     },

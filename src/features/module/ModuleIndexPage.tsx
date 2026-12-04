@@ -34,7 +34,7 @@ export function ModuleIndexPage() {
   const units = module.units.filter((unit) => (level === 'all' || groupOf(unit) === level) &&
     (!query || [unit.title, unit.topic, unit.description].some((value) => value?.toLocaleLowerCase().includes(query))))
   const total = module.units.reduce((sum, unit) => sum + unit.count, 0)
-  const done = module.units.reduce((sum, unit) => sum + unitProgress(unit.id, unit.count, heardSet).heard, 0)
+  const done = module.units.reduce((sum, unit) => sum + unitProgress(unit, heardSet).learned, 0)
 
   return <div data-module={module.type}>
     {top}
@@ -44,7 +44,7 @@ export function ModuleIndexPage() {
         <h1 className="text-[26px] leading-tight font-extrabold tracking-tight">{module.title}</h1>
         <p className="mt-0.5 text-[15px] text-ink-2">단원 {module.units.length}개 · 항목 {total}개</p>
         <div className="mt-3 flex items-center gap-3">
-          <ProgressBar value={total ? done / total : 0} label="들은 항목 비율" tone="bg-mod" className="h-2.5 flex-1" />
+          <ProgressBar value={total ? done / total : 0} label="학습한 항목 비율" tone="bg-mod" className="h-2.5 flex-1" />
           <span className="text-sm font-bold text-ink-2 tabular-nums">{done}/{total}</span>
         </div>
       </div>
@@ -63,20 +63,20 @@ export function ModuleIndexPage() {
       <h2 id={`group-${groupIndex}`} className="mb-3 text-lg font-extrabold">{entry}</h2>
       <ol className="space-y-2.5">
         {units.filter((unit) => groupOf(unit) === entry).map((unit) => {
-          const progress = unitProgress(unit.id, unit.count, heardSet)
-          const complete = progress.heard === progress.total
+          const progress = unitProgress(unit, heardSet)
+          const complete = progress.learned === progress.total
           return <li key={unit.id}>
             <Link to={`/learn/${locale}/${module.type}/${unit.id}`} className="press flex items-center gap-3.5 p-4">
               <span className={cx('grid size-11 shrink-0 place-items-center rounded-full border-2 text-sm font-extrabold tabular-nums',
                 complete ? 'border-transparent bg-success text-on-color' : 'border-line text-ink-2')}>
-                {complete ? <Check size={20} strokeWidth={3} /> : module.units.indexOf(unit) + 1}
+                {complete ? <Check size={20} strokeWidth={3} aria-label="모두 학습함" /> : module.units.indexOf(unit) + 1}
               </span>
               <span className="min-w-0 flex-1">
                 <span className="block truncate text-[17px] font-extrabold">{unit.title}</span>
                 {unit.description && <span className="line-clamp-1 text-sm text-ink-2">{unit.description}</span>}
                 <span className="mt-1.5 flex items-center gap-2 text-xs font-bold text-ink-3">
                   {unit.topic && <span className="rounded-md bg-bg-2 px-1.5 py-0.5">{unit.topic}</span>}
-                  <span className="tabular-nums">{progress.heard}/{progress.total}</span>
+                  <span className="tabular-nums">{progress.learned}/{progress.total}</span>
                 </span>
               </span>
               <ChevronRight size={22} className="text-ink-3" />

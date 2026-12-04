@@ -27,6 +27,8 @@ export const unitSchema = z.object({
   id, title: label, level: levelSchema,
   /** Optional grouping label used instead of the CEFR level on the module page (e.g. "HSK 1급"). */
   group: label.optional(), topic: label.optional(), description: label.optional(), path, count: z.number().int().positive(),
+  /** Vocabulary units: how many example sentences the items carry (they also appear as sentences). */
+  examples: z.number().int().positive().optional(),
 })
 export const configSchema = z.object({
   schemaVersion: z.literal(1), locale: localeSchema, direction: z.enum(['ltr', 'rtl']),
@@ -78,5 +80,12 @@ export type Collection = z.infer<typeof collectionSchema>
 export type Catalog = z.infer<typeof catalogSchema>
 export type Language = Catalog['languages'][number]
 export type LanguageConfig = z.infer<typeof configSchema>
-export type ModuleConfig = LanguageConfig['modules'][number]
-export type Unit = z.infer<typeof unitSchema>
+export type ModuleConfig = Omit<LanguageConfig['modules'][number], 'units'> & { units: Unit[] }
+/** The manifest plus derived sentence units (see Unit). */
+export type AppConfig = Omit<LanguageConfig, 'modules'> & { modules: ModuleConfig[] }
+/**
+ * A unit as the app sees it. Sentence units can be derived at runtime from other units instead
+ * of a file of their own: the example sentences of a vocabulary unit, or a grammar unit's examples.
+ * Their items keep stable IDs (`<word>~ex<n>`, or the grammar item's own ID) so records are shared.
+ */
+export type Unit = z.infer<typeof unitSchema> & { derived?: { kind: 'examples' | 'grammar'; unit: string } }

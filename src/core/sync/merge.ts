@@ -1,11 +1,12 @@
 import type { LearningRecords, Mark, Recent } from '../progress/store.ts'
 import { mergeSrs } from '../progress/srs.ts'
+import { mergeStudied } from '../progress/studied.ts'
 
 const newer = (a?: Recent, b?: Recent) => (!a ? b : !b ? a : (b.at > a.at ? b : a))
 
 /**
  * Merges learning records from two devices without losing work on either:
- * - heard: union; daily play counts: the larger count per day (never double-counted on re-sync)
+ * - heard: union; daily activity: the larger value per day; items studied per day: union
  * - favourites and marks: per item, the side that changed it most recently wins (so removing
  *   a favourite on one device is not undone by the other); unstamped (older data) → union
  * - last lesson / last listening: the more recent one
@@ -39,6 +40,7 @@ export function mergeRecords(a: LearningRecords, b: LearningRecords): LearningRe
   return {
     favorites, marks, days, stamps, quizAnswered,
     ...(a.srs || b.srs ? { srs: mergeSrs(a.srs, b.srs) } : {}),
+    ...(a.studied || b.studied ? { studied: mergeStudied(a.studied, b.studied) } : {}),
     heard: [...new Set([...a.heard, ...b.heard])].sort(),
     recent: newer(a.recent, b.recent),
     listening: newer(a.listening, b.listening),
@@ -55,6 +57,7 @@ const normalize = (records: LearningRecords) => ({
   quizAnswered: Object.fromEntries(Object.entries(records.quizAnswered ?? {}).sort()),
   srs: Object.fromEntries(Object.entries(records.srs ?? {}).sort()),
   days: Object.fromEntries(Object.entries(records.days).sort()),
+  studied: Object.fromEntries(Object.entries(records.studied ?? {}).sort()),
   stamps: Object.fromEntries(Object.entries(records.stamps).sort()),
   recent: records.recent ? { locale: records.recent.locale, module: records.recent.module, at: records.recent.at } : null,
   listening: records.listening ? { locale: records.listening.locale, module: records.listening.module, at: records.listening.at } : null,

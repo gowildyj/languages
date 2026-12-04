@@ -42,6 +42,8 @@ export async function contentFiles() {
         if (collection.id !== unit.id) throw new Error(`단원 ID 불일치: manifest ${unit.id} ≠ 파일 ${collection.id}`)
         if (collection.title !== unit.title || collection.level !== unit.level) throw new Error(`단원 제목/레벨 불일치: ${unit.id}`)
         if (collection.items.length !== unit.count) throw new Error(`단원 항목 수 불일치: ${unit.id} manifest ${unit.count} ≠ 파일 ${collection.items.length}`)
+        const examples = collection.items.reduce((sum, item) => sum + (item.examples?.length ?? 0), 0)
+        if (module.type === 'vocabulary' ? (unit.examples ?? 0) !== examples : unit.examples !== undefined) throw new Error(`단원 예문 수 불일치: ${unit.id} manifest ${unit.examples ?? 0} ≠ 파일 ${examples}`)
         register(collection.id, where)
         for (const item of collection.items) {
           register(item.id, where)
