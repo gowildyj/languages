@@ -48,7 +48,15 @@ export function rankVoices<T extends VoiceLike>(voices: T[], locale: string): T[
 }
 
 /** The voice to use: the learner's saved choice if still installed, else the best ranked one. */
+/**
+ * Saved as the preferred voice to leave the choice to the browser/OS: the utterance gets only
+ * a language, so the device's own default voice for that language is used (e.g. the voice picked
+ * in iOS Settings > Accessibility > Spoken Content > Voices).
+ */
+export const SYSTEM_VOICE = 'system'
+
 export function chooseVoice<T extends VoiceLike>(voices: T[], locale: string, preferredURI?: string, alternate = false): T | undefined {
+  if (preferredURI === SYSTEM_VOICE) return undefined
   const ranked = rankVoices(voices, locale)
   const preferred = preferredURI ? ranked.find((voice) => (voice.voiceURI ?? voice.name) === preferredURI) : undefined
   const primary = preferred ?? ranked[0]
@@ -99,6 +107,7 @@ export function pickVoice<T extends VoiceLike>(voices: T[], locale: string, opti
   const chosen = options.genderPreferred?.[gender]
   const explicit = chosen ? ranked.find((voice) => key(voice) === chosen) : undefined
   if (explicit) return explicit
+  if (options.preferred === SYSTEM_VOICE) return undefined
   const best = ranked[0]
   const sameLocale = ranked.filter((voice) => best && normalize(voice.lang) === normalize(best.lang))
   return sameLocale.find((voice) => voiceGender(voice.name) === gender) ?? ranked.find((voice) => voiceGender(voice.name) === gender)
