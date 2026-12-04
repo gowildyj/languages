@@ -49,8 +49,9 @@ export function ListenPage() {
   const running = mine && (state.phase === 'playing' || state.phase === 'loading' || state.phase === 'waiting')
   const current = mine && state.part === 'example' && state.spoken ? state.spoken : mine && state.track ? state.track : tracks[0]
   const start = (index = 0) => {
-    // Dialogues are conversations: their lines always play in order.
-    audio.playQueue(tracks, settingsStore.get(), queueId, index, { ordered: module.type === 'dialogues' })
+    // Focused listening follows the shuffle setting for every module, dialogues included;
+    // only the dialogue page's "대화 듣기" keeps a conversation in order.
+    audio.playQueue(tracks, settingsStore.get(), queueId, index)
     progress.listened(locale, module.type)
   }
   const toggle = () => mine && state.phase !== 'error' ? audio.toggle() : start()
