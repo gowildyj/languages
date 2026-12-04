@@ -35,11 +35,14 @@ export function DailyGoal() {
     <div className="flex items-center gap-4">
       <div className="relative shrink-0">
         <Ring value={today / dailyGoal} />
-        <span className="absolute inset-0 grid place-items-center text-lg font-extrabold tabular-nums">{today}</span>
+        <span className="absolute inset-0 flex flex-col items-center justify-center leading-none tabular-nums" aria-label={`오늘 ${today}개 학습, 목표 ${dailyGoal}개`}>
+          <span className={cx('text-lg font-extrabold', done && 'text-success')}>{today}</span>
+          <span className="mt-0.5 text-[11px] font-bold text-ink-3">/{dailyGoal}</span>
+        </span>
       </div>
       <div className="min-w-0 flex-1">
         <p className="text-[17px] font-extrabold">{done ? '오늘 목표 달성!' : '오늘의 학습 목표'}</p>
-        <p className="mt-0.5 text-sm text-ink-2 tabular-nums">{done ? `${today}개 학습했어요. 내일도 이어가요.` : `${dailyGoal}개 중 ${today}개 학습했어요`}</p>
+        <p className="mt-0.5 text-sm text-ink-2 tabular-nums">{!done ? `${dailyGoal}개 중 ${today}개 학습했어요` : today > dailyGoal ? `목표보다 ${today - dailyGoal}개 더 학습했어요` : `오늘 ${today}개 학습했어요. 더 해도 계속 세요.`}</p>
       </div>
       <div className={cx('flex shrink-0 flex-col items-center rounded-2xl px-3 py-2', run ? 'text-streak' : 'text-ink-3')} aria-label={`연속 학습 ${run}일`}>
         <Flame size={26} strokeWidth={2.4} fill={run ? 'currentColor' : 'none'} />
