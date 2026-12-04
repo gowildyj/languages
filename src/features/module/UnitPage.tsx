@@ -10,7 +10,7 @@ import { toTracks } from '../../core/content/tracks.ts'
 import { progress } from '../../core/progress/store.ts'
 import { useLanguage, useUnit } from '../../hooks/useLanguage.ts'
 import { DialogueView } from '../dialogues/DialogueView.tsx'
-import { CARD_MODULES, LEVEL_LABELS } from './meta.ts'
+import { CARD_MODULES, LEVEL_LABELS, unitLabel } from './meta.ts'
 
 export function UnitPage() {
   const { locale: param, module: type, unit: unitId } = useParams()
@@ -68,7 +68,7 @@ export function UnitPage() {
       {/* Navigation, not content: a solid module-coloured block so it never reads as another study card. */}
       {next ? <Link to={`/learn/${locale}/${module.type}/${next.id}`}
         className="mt-10 flex items-center gap-4 rounded-[22px] bg-mod px-5 py-4 text-on-mod tile-press">
-        <span className="min-w-0 flex-1"><span className="block text-sm font-bold text-on-mod/80">다음 단원</span><span className="block truncate text-lg font-extrabold">{next.title}</span></span>
+        <span className="min-w-0 flex-1"><span className="block text-sm font-bold text-on-mod/80">다음 단원</span><span className="block truncate text-lg font-extrabold">{unitLabel(next)}</span></span>
         <span className="grid size-11 shrink-0 place-items-center rounded-full bg-surface text-mod-ink"><ArrowRight size={22} strokeWidth={2.6} /></span>
       </Link> : <Link to={`/learn/${locale}/${module.type}`}
         className="mt-10 flex items-center gap-4 rounded-[22px] border-2 border-dashed border-mod/50 bg-mod-soft px-5 py-4 text-mod-ink">

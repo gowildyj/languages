@@ -20,6 +20,7 @@ import { usePlayback, useProgress, useView } from '../../hooks/stores.ts'
 import { useLanguage, useUnit } from '../../hooks/useLanguage.ts'
 import { REVIEW_TITLES, isReviewKind, useReviewItems } from '../../hooks/useReview.ts'
 import type { LessonItem } from '../../types/content.ts'
+import { unitLabel } from '../module/meta.ts'
 
 type Filter = 'favorites' | 'new' | 'review' | 'known'
 /** Same words as the rating buttons (몰라요 / 알아요), so the filter reads naturally. */
@@ -50,7 +51,7 @@ export function CardsPage() {
   const review = useReviewItems(reviewKind ? param : undefined, reviewKind)
   const source = reviewKind
     ? { items: review.value?.items, title: REVIEW_TITLES[reviewKind], error: review.error, retry: review.retry }
-    : { items: collection.value?.items, title: unit?.title, error: collection.error, retry: collection.retry }
+    : { items: collection.value?.items, title: unit && unitLabel(unit), error: collection.error, retry: collection.retry }
   const { favorites, marks } = useProgress()
   const [setup, setSetup] = useState<Setup>({ filters: [], count: 20, front: 'original', shuffle: true })
   const [deck, setDeck] = useState<LessonItem[]>()
