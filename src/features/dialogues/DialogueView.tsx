@@ -12,7 +12,7 @@ function Bubble({ item, track }: { item: LessonItem; track: Track }) {
     <div {...playableProps(track)}
       className={cx('max-w-[86%] cursor-pointer rounded-[22px] border-2 px-4 py-3 transition-colors',
         right ? 'rounded-br-md border-transparent bg-mod-soft' : 'rounded-bl-md border-line bg-surface', playing && '!border-primary/50')}>
-      <p className={cx('mb-1 text-xs font-extrabold', right ? 'text-mod' : 'text-ink-3')}>{item.speaker}</p>
+      <p className={cx('mb-1 text-xs font-extrabold', right ? 'text-mod-ink' : 'text-ink-3')}>{item.speaker}</p>
       <OriginalBlock item={item} playing={playing} />
       <TranslationBlock text={item.translation} />
     </div>

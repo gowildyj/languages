@@ -102,7 +102,7 @@ export function CardsPage() {
     const size = Math.min(setup.count || available.length, available.length)
     return <FocusFrame close={close}>
       <div data-module={reviewKind ? 'practice' : type} className="flex-1 space-y-7 pt-2">
-        <div><p className="text-sm font-bold text-mod">카드 보기</p><h1 className="text-[26px] font-extrabold">{source.title}</h1></div>
+        <div><p className="text-sm font-bold text-mod-ink">카드 보기</p><h1 className="text-[26px] font-extrabold">{source.title}</h1></div>
         <section className="space-y-2.5">
           <h2 className="text-[15px] font-bold">어떤 카드를 볼까요?</h2>
           <div className="grid grid-cols-5 gap-1.5">
@@ -142,7 +142,7 @@ export function CardsPage() {
     const known = deck.filter((item) => results[item.id] === 'known').length
     return <FocusFrame close={close}>
       <div className="flex flex-1 flex-col items-center justify-center text-center">
-        <span className="grid size-20 place-items-center rounded-full bg-success text-white"><Check size={44} strokeWidth={3} /></span>
+        <span className="grid size-20 place-items-center rounded-full bg-success text-on-color"><Check size={44} strokeWidth={3} /></span>
         <h1 className="mt-5 text-[26px] font-extrabold">카드를 모두 봤어요</h1>
         <p className="mt-2 text-[17px] text-ink-2">알아요 <b className="text-success">{known}</b> · 몰라요 <b className="text-danger">{unknown.length}</b></p>
       </div>
@@ -178,7 +178,7 @@ export function CardsPage() {
     <ProgressBar value={(index + 1) / deck.length} label="카드 진행" tone="bg-success" className="flex-1" />
     <span className="text-sm font-bold text-ink-2 tabular-nums">{index + 1}/{deck.length}</span>
     <button type="button" onClick={toggleAuto} aria-pressed={autoplay} aria-label={autoplay ? '자동 재생 멈추기' : '자동 재생'}
-      className={cx('inline-flex min-h-10 items-center gap-1.5 rounded-full px-3 text-sm font-bold', autoplay ? 'bg-primary text-white' : 'bg-primary-soft text-primary')}>
+      className={cx('inline-flex min-h-10 items-center gap-1.5 rounded-full px-3 text-sm font-bold', autoplay ? 'bg-primary text-on-color' : 'bg-primary-soft text-primary')}>
       {autoplay ? <Pause size={15} fill="currentColor" strokeWidth={0} /> : <Play size={15} fill="currentColor" strokeWidth={0} />}자동
     </button>
   </>}>

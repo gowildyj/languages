@@ -86,7 +86,7 @@ export function ListenPage() {
             const now = mine && state.track?.id === track.id
             return <li key={track.id} className={cx('flex items-center gap-1 pr-2', now && 'bg-mod-soft')}>
               <button type="button" onClick={() => mine ? audio.jump(audio.queue().indexOf(audio.queue().find((entry) => entry.id === track.id)!)) : start(index)} className="flex min-h-16 min-w-0 flex-1 items-center gap-3 py-2.5 pl-4 text-left">
-                <span className={cx('w-6 shrink-0 text-center text-sm font-bold tabular-nums', now ? 'text-mod' : 'text-ink-3')}>{index + 1}</span>
+                <span className={cx('w-6 shrink-0 text-center text-sm font-bold tabular-nums', now ? 'text-mod-ink' : 'text-ink-3')}>{index + 1}</span>
                 <span className="min-w-0">
                   <span lang={locale} className="study-text block truncate text-[17px] font-semibold">{track.text}</span>
                   <span className="block truncate text-sm text-ink-2">{track.translation}</span>

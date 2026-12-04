@@ -31,7 +31,7 @@ function LetterTile({ item, selected, onSelect }: { item: LessonItem; selected: 
     className={cx('press relative flex aspect-square w-full flex-col items-center justify-center p-2',
       (playing || selected) && '!border-mod !bg-mod-soft', obsolete(item) && 'opacity-50')}>
     {consonantClass && <span aria-hidden className={cx('absolute top-2.5 left-2.5 size-2.5 rounded-full', THAI_CLASS[consonantClass].dot)} />}
-    <span lang={item.locale} className={cx('study-text text-[34px] leading-none font-bold lg:text-[38px]', playing && 'text-mod')}>{item.text}</span>
+    <span lang={item.locale} className={cx('study-text text-[34px] leading-none font-bold lg:text-[38px]', playing && 'text-mod-ink')}>{item.text}</span>
     {view.pronunciation && item.pronunciation && <span lang={item.locale} className="study-text mt-2 max-w-full truncate text-xs font-medium text-ink-2">{item.pronunciation}</span>}
     {obsolete(item) && <span className="mt-0.5 text-[11px] font-bold text-ink-3">현재 미사용</span>}
   </button>
@@ -40,7 +40,7 @@ function LetterTile({ item, selected, onSelect }: { item: LessonItem; selected: 
 function Detail({ item }: { item: LessonItem }) {
   const consonantClass = classOf(item)
   return <div aria-live="polite" className="card mb-3 flex min-h-[84px] items-center gap-4 !border-mod/40 bg-mod-soft px-5 py-3">
-    <span lang={item.locale} className="study-text text-[40px] leading-none font-bold text-mod">{item.text}</span>
+    <span lang={item.locale} className="study-text text-[40px] leading-none font-bold text-mod-ink">{item.text}</span>
     <div className="min-w-0 flex-1">
       <p className="text-[17px] font-extrabold">{item.translation}</p>
       <p className="text-sm text-ink-2">
@@ -60,7 +60,7 @@ export function AlphabetModule({ language, module }: { language: Language; modul
   return <div data-module="alphabet">
     <TopBar back={`/learn/${language.locale}`} title={language.name} right={<SettingsButton />} />
     <header className="flex items-start gap-4 pt-1 pb-4">
-      <span className="grid size-14 shrink-0 place-items-center rounded-[18px] border-b-4 border-[var(--mod-edge)] bg-mod text-white"><Icon size={28} strokeWidth={2.3} /></span>
+      <span className="grid size-14 shrink-0 place-items-center rounded-[18px] border-b-4 border-[var(--mod-edge)] bg-mod text-on-mod"><Icon size={28} strokeWidth={2.3} /></span>
       <div><h1 className="text-[26px] leading-tight font-extrabold tracking-tight">{module.title}</h1><p className="mt-0.5 text-[15px] text-ink-2">{module.description}</p></div>
     </header>
     {language.locale === 'th-TH' && <p className="flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold text-ink-2">

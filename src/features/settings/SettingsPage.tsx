@@ -11,6 +11,7 @@ import { GOALS, prefsStore } from '../../core/storage/prefs.ts'
 import { usePrefs, useProgress } from '../../hooks/stores.ts'
 import { useCatalog } from '../../hooks/useLanguage.ts'
 import { AppVersion } from './AppVersion.tsx'
+import { ThemePicker } from './ThemePicker.tsx'
 import { ContentCsv } from './ContentCsv.tsx'
 import { SyncSettings } from './SyncSettings.tsx'
 import { Templates } from './Templates.tsx'
@@ -64,6 +65,8 @@ export function SettingsPage() {
           options={GOALS.map((goal) => ({ value: goal, label: `${goal}회` }))} />
       </div>
     </Section>
+
+    <Section title="테마"><ThemePicker /></Section>
 
     <Section title="재생"><div className="py-1"><PlaybackSettings /></div></Section>
 

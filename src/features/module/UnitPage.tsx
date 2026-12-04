@@ -38,7 +38,7 @@ export function UnitPage() {
   return <div data-module={module.type}>
     {top}
     <header className="pt-1 pb-5">
-      <p className="flex items-center gap-2 text-sm font-bold text-mod">
+      <p className="flex items-center gap-2 text-sm font-bold text-mod-ink">
         <span>{unit.group ?? `${unit.level} ${LEVEL_LABELS[unit.level]}`}</span>{unit.topic && <><span className="text-ink-3">·</span><span>{unit.topic}</span></>}
       </p>
       <h1 className="mt-1 text-[26px] leading-tight font-extrabold tracking-tight">{unit.title}</h1>
@@ -49,7 +49,7 @@ export function UnitPage() {
       {module.type === 'grammar' && (data.explanation?.length || data.points?.length) ? <section aria-label="설명" className="mb-7">
         <div className="space-y-3.5 text-[16px] leading-[1.8]">{data.explanation?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
         {data.points && <div className="mt-5 rounded-[20px] bg-mod-soft p-5">
-          <p className="mb-2 flex items-center gap-2 text-sm font-extrabold text-mod"><Lightbulb size={17} strokeWidth={2.4} />핵심 정리</p>
+          <p className="mb-2 flex items-center gap-2 text-sm font-extrabold text-mod-ink"><Lightbulb size={17} strokeWidth={2.4} />핵심 정리</p>
           <ul className="space-y-1.5">{data.points.map((point) => <li key={point} className="flex gap-2.5 text-[15px] leading-relaxed font-semibold">
             <span aria-hidden className="mt-[0.6em] size-1.5 shrink-0 rounded-full bg-mod" />{point}</li>)}</ul>
         </div>}
@@ -67,13 +67,13 @@ export function UnitPage() {
 
       {/* Navigation, not content: a solid module-coloured block so it never reads as another study card. */}
       {next ? <Link to={`/learn/${locale}/${module.type}/${next.id}`}
-        className="mt-10 flex items-center gap-4 rounded-[22px] bg-mod px-5 py-4 text-white tile-press">
-        <span className="min-w-0 flex-1"><span className="block text-sm font-bold text-white/80">다음 단원</span><span className="block truncate text-lg font-extrabold">{next.title}</span></span>
-        <span className="grid size-11 shrink-0 place-items-center rounded-full bg-white text-mod"><ArrowRight size={22} strokeWidth={2.6} /></span>
+        className="mt-10 flex items-center gap-4 rounded-[22px] bg-mod px-5 py-4 text-on-mod tile-press">
+        <span className="min-w-0 flex-1"><span className="block text-sm font-bold text-on-mod/80">다음 단원</span><span className="block truncate text-lg font-extrabold">{next.title}</span></span>
+        <span className="grid size-11 shrink-0 place-items-center rounded-full bg-surface text-mod-ink"><ArrowRight size={22} strokeWidth={2.6} /></span>
       </Link> : <Link to={`/learn/${locale}/${module.type}`}
-        className="mt-10 flex items-center gap-4 rounded-[22px] border-2 border-dashed border-mod/50 bg-mod-soft px-5 py-4 text-mod">
+        className="mt-10 flex items-center gap-4 rounded-[22px] border-2 border-dashed border-mod/50 bg-mod-soft px-5 py-4 text-mod-ink">
         <span className="min-w-0 flex-1"><span className="block text-sm font-bold">마지막 단원이에요</span><span className="block text-lg font-extrabold">{module.title} 목록으로</span></span>
-        <span className="grid size-11 shrink-0 place-items-center rounded-full bg-mod text-white"><ArrowRight size={22} strokeWidth={2.6} /></span>
+        <span className="grid size-11 shrink-0 place-items-center rounded-full bg-mod text-on-mod"><ArrowRight size={22} strokeWidth={2.6} /></span>
       </Link>}
     </>}
   </div>

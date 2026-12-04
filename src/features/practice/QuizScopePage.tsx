@@ -16,7 +16,7 @@ export const QUIZ_MODULES = ['vocabulary', 'sentences'] as const
 
 /** Checkbox that can also show "some selected". */
 function Tick({ state }: { state: 'all' | 'some' | 'none' }) {
-  return <span aria-hidden className={cx('grid size-6 shrink-0 place-items-center rounded-md border-2', state === 'none' ? 'border-edge' : 'border-primary bg-primary text-white')}>
+  return <span aria-hidden className={cx('grid size-6 shrink-0 place-items-center rounded-md border-2', state === 'none' ? 'border-edge' : 'border-primary bg-primary text-on-color')}>
     {state === 'all' ? <Check size={15} strokeWidth={3.5} /> : state === 'some' ? <Minus size={15} strokeWidth={3.5} /> : null}
   </span>
 }
@@ -91,7 +91,7 @@ export function QuizScopePage() {
         const current = module === active
         return <button key={module.type} type="button" role="tab" aria-selected={current} onClick={() => setTab(module.type)} data-module={module.type}
           className={cx('inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-full border-2 px-4 text-[15px] font-bold', current ? 'border-ink bg-ink text-bg' : 'border-line text-ink-2')}>
-          <Icon size={18} strokeWidth={2.4} className={current ? undefined : 'text-mod'} />{module.title}
+          <Icon size={18} strokeWidth={2.4} className={current ? undefined : 'text-mod-ink'} />{module.title}
           {picked > 0 && <span className={cx('rounded-full px-2 text-xs tabular-nums', current ? 'bg-bg/20' : 'bg-primary-soft text-primary')}>{picked}</span>}
         </button>
       })}

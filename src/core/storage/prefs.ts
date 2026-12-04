@@ -3,13 +3,19 @@ import type { Locale } from '../../types/content.ts'
 import { readLocal, writeLocal } from './local.ts'
 
 /** Active course, daily goal and per-language preferred device voice (voiceURI). */
+export type Theme = 'vivid' | 'pastel' | 'mono'
+export const THEMES: { value: Theme; label: string; description: string }[] = [
+  { value: 'vivid', label: '비비드', description: '선명한 색' },
+  { value: 'pastel', label: '파스텔', description: '솜사탕 색' },
+  { value: 'mono', label: '모노', description: '흑백 위주' },
+]
 export type Prefs = {
-  language?: Locale; dailyGoal: number; voices: Record<string, string>
+  language?: Locale; dailyGoal: number; voices: Record<string, string>; theme: Theme
   /** Per language, the voice used for lines spoken by a man / a woman (voiceURI). */
   genderVoices: Record<string, { male?: string; female?: string }>
 }
 export const GOALS = [10, 20, 40, 80] as const
-const fallback: Prefs = { dailyGoal: 20, voices: {}, genderVoices: {} }
+const fallback: Prefs = { dailyGoal: 20, voices: {}, genderVoices: {}, theme: 'vivid' }
 
 export function parsePrefs(saved: unknown): Prefs {
   const value = (saved && typeof saved === 'object' ? saved : {}) as Partial<Prefs>
@@ -24,6 +30,7 @@ export function parsePrefs(saved: unknown): Prefs {
       }]))
     : {}
   return {
+    theme: THEMES.some((entry) => entry.value === value.theme) ? value.theme as Theme : 'vivid',
     genderVoices,
     language: language.success ? language.data : undefined,
     dailyGoal: (GOALS as readonly number[]).includes(value.dailyGoal as number) ? value.dailyGoal as number : fallback.dailyGoal,

@@ -63,7 +63,7 @@ export function QuizSetupPage() {
           const on = setup.kinds.includes(kind)
           return <button key={kind} type="button" role="checkbox" aria-checked={on} onClick={() => toggleKind(kind)}
             className={cx('press flex min-h-14 items-center gap-2.5 px-3.5 text-left text-[15px] font-bold', on && '!border-primary !bg-primary-soft text-primary')}>
-            <span className={cx('grid size-6 shrink-0 place-items-center rounded-md border-2', on ? 'border-primary bg-primary text-white' : 'border-edge')}>{on && <Check size={15} strokeWidth={3.5} />}</span>{label}
+            <span className={cx('grid size-6 shrink-0 place-items-center rounded-md border-2', on ? 'border-primary bg-primary text-on-color' : 'border-edge')}>{on && <Check size={15} strokeWidth={3.5} />}</span>{label}
           </button>
         })}
       </div>
