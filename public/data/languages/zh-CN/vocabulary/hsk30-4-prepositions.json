@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "ànzhào"
-      }
+      },
+      "examples": [
+        {
+          "text": "请按照说明书操作。",
+          "translation": "설명서에 따라 조작해 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-prepositions-1148",
@@ -33,7 +39,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "děngdào"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们等到雨停了再出门。",
+          "translation": "비가 그칠 때까지 기다렸다가 나가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-prepositions-1176",
@@ -47,7 +59,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "duìyú"
-      }
+      },
+      "examples": [
+        {
+          "text": "对于这个问题，我有不同的看法。",
+          "translation": "이 문제에 대해서 저는 다른 견해를 갖고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-prepositions-1356",
@@ -61,7 +79,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiāng"
-      }
+      },
+      "examples": [
+        {
+          "text": "会议将于明天上午举行。",
+          "translation": "회의는 내일 오전에 열릴 예정이에요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-prepositions-1469",
@@ -75,7 +99,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "lián"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个字连老师都不认识。",
+          "translation": "이 글자는 선생님조차 모르세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-prepositions-1710",

@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "这里给我一种安全感。",
+          "translation": "이곳은 저에게 안정감을 줘요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-suffixes-1828",

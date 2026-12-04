@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "bèi"
-      }
+      },
+      "examples": [
+        {
+          "text": "这家酒店的价格是那家的两倍。",
+          "translation": "이 호텔 가격은 저 호텔의 두 배예요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1073",
@@ -33,7 +39,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "chǎng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们看了一场精彩的比赛。",
+          "translation": "우리는 멋진 경기 한 번을 관람했어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1179",
@@ -47,7 +59,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "dùn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想请你吃顿饭。",
+          "translation": "식사 한 끼 대접하고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1203",
@@ -61,7 +79,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fèn"
-      }
+      },
+      "examples": [
+        {
+          "text": "请给我一份菜单。",
+          "translation": "메뉴판 한 부 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1207",
@@ -75,7 +99,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "fú"
-      }
+      },
+      "examples": [
+        {
+          "text": "墙上挂着一幅画。",
+          "translation": "벽에 그림 한 점이 걸려 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1254",
@@ -89,7 +119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "gōnglǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "酒店离机场大约十公里。",
+          "translation": "호텔은 공항에서 약 10킬로미터 떨어져 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1424",
@@ -103,7 +139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kē"
-      }
+      },
+      "examples": [
+        {
+          "text": "院子里种着两棵树。",
+          "translation": "마당에는 나무 두 그루가 심어져 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1430",
@@ -117,7 +159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "kè"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想买五百克茶叶。",
+          "translation": "찻잎 500그램을 사고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1473",
@@ -131,7 +179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "liǎng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想买二两茶叶。",
+          "translation": "찻잎 100그램을 사고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-measure-1511",

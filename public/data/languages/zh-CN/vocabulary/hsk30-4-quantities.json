@@ -19,7 +19,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "liǎ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们俩是大学同学。",
+          "translation": "우리 둘은 대학 동창이에요."
+        }
+      ]
     }
   ]
 }
