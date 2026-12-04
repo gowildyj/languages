@@ -169,7 +169,7 @@ export function CardsPage() {
   }
   const toggleAuto = () => {
     if (autoplay) return audio.stop()
-    audio.playQueue(deck.map((entry) => toTrack(entry)), { ...settingsStore.get(), shuffle: false, loop: false }, queueId, index)
+    audio.playQueue(deck.map((entry) => toTrack(entry)), { ...settingsStore.get(), loop: false }, queueId, index, { ordered: true })
   }
   // In auto mode the answer appears once the card has been heard (after the first utterance or during the meaning).
   const autoReveal = heard.includes(item.id) ||

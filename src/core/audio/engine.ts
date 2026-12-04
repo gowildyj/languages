@@ -62,6 +62,7 @@ export class AudioEngine {
   private deadline = 0
   private remaining = 0
   private next?: Step
+  private ordered = false
 
   private readonly start: StartTrack
   private readonly random: () => number
@@ -121,11 +122,20 @@ export class AudioEngine {
     this.begin([track], 'single', settings)
   }
 
-  playQueue(tracks: Track[], settings: Settings, queueId = 'queue', startIndex = 0) {
+  /**
+   * `ordered`: the list's order is its meaning (a dialogue, a prepared card deck) — it is never
+   * shuffled, even if the shuffle setting is on or switched on during playback.
+   */
+  playQueue(tracks: Track[], settings: Settings, queueId = 'queue', startIndex = 0, options: { ordered?: boolean } = {}) {
     if (!tracks.length) return
+    this.ordered = options.ordered === true
     const index = Math.min(Math.max(0, startIndex), tracks.length - 1)
-    if (settings.shuffle) this.begin(this.shuffled(tracks, tracks[index]), 'queue', settings, queueId, 0)
+    if (this.shuffleOn(settings)) this.begin(this.shuffled(tracks, tracks[index]), 'queue', settings, queueId, 0)
     else this.begin(tracks, 'queue', settings, queueId, index)
+  }
+
+  private shuffleOn(settings: Settings = this.settings) {
+    return settings.shuffle && !this.ordered
   }
 
   /** Applies new settings to the following utterances and gaps of the running session. */
@@ -206,7 +216,7 @@ export class AudioEngine {
     if (mode !== 'queue') return undefined
     if (index + 1 < this.tracks.length) return this.firstStep(index + 1)
     if (!this.settings.loop) return undefined
-    if (this.settings.shuffle) this.tracks = this.shuffled(this.tracks)
+    if (this.shuffleOn()) this.tracks = this.shuffled(this.tracks)
     return this.firstStep(0)
   }
 

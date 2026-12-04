@@ -32,7 +32,7 @@ export function UnitPage() {
   const cards = CARD_MODULES.includes(module.type)
   const position = module.units.indexOf(unit)
   const next = module.units[position + 1]
-  const listen = <PlayAllButton tracks={tracks} queueId={unit.id} onStart={() => progress.listened(locale, module.type)}
+  const listen = <PlayAllButton tracks={tracks} queueId={unit.id} ordered={module.type === 'dialogues'} onStart={() => progress.listened(locale, module.type)}
     label={module.type === 'dialogues' ? '대화 듣기' : module.type === 'grammar' ? '예문 듣기' : '전체 듣기'} className="w-full" />
 
   return <div data-module={module.type}>
