@@ -126,3 +126,4 @@ test('Chinese auto grading respects answer mode and waits for IME composition to
   }
   assert.ok(shouldAutoGradeWritten(item('g', '소년', 'vocabulary', 'garçon'), 'garcon', 'hanzi', false))
 })
+

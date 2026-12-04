@@ -10,6 +10,9 @@ import type { QuizKind } from '../../core/practice/quiz.ts'
 import { loadQuizSetup, saveQuizSetup } from '../../core/practice/prefs.ts'
 import type { QuizSetup } from '../../core/practice/prefs.ts'
 import { useLanguage } from '../../hooks/useLanguage.ts'
+import { useProgress } from '../../hooks/stores.ts'
+import { REVIEW_TITLES, isReviewKind, reviewIdsIn } from '../../hooks/useReview.ts'
+import type { ReviewKind } from '../../hooks/useReview.ts'
 
 /** Step 2: question language, question types (remembered) and length. */
 export function QuizSetupPage() {
@@ -18,29 +21,32 @@ export function QuizSetupPage() {
   const navigate = useNavigate()
   const { config, language, invalid } = useLanguage(param)
   const [setup, setSetup] = useState<QuizSetup>(loadQuizSetup)
+  const progress = useProgress()
 
   if (invalid) return <Navigate replace to="/languages" />
   const top = <TopBar back={`/practice/${param}`} title="퀴즈" />
   if (config.error) return <>{top}<LoadError retry={config.retry} /></>
   if (!config.value || !language) return <>{top}<Loading /></>
 
-  const ids = (query.get('units') ?? '').split(',').filter(Boolean)
+  const reviewKind = isReviewKind(query.get('review')) ? query.get('review') as ReviewKind : undefined
+  const ids = reviewKind ? [] : (query.get('units') ?? '').split(',').filter(Boolean)
   const units = config.value.modules.flatMap((module) => module.units).filter((unit) => ids.includes(unit.id))
-  if (!units.length) return <Navigate replace to={`/practice/${param}`} />
-  const items = units.reduce((sum, unit) => sum + unit.count, 0)
+  if (!reviewKind && !units.length) return <Navigate replace to={`/practice/${param}`} />
+  const items = reviewKind ? reviewIdsIn(config.value, progress, reviewKind).length : units.reduce((sum, unit) => sum + unit.count, 0)
+  const scopeTitle = reviewKind ? `복습 · ${REVIEW_TITLES[reviewKind]}` : units.length === 1 ? units[0].title : `${units[0].title} 외 ${units.length - 1}개`
   const modes = resolveModes(setup.prompt, setup.kinds)
   const hasChineseWritten = language.locale.startsWith('zh') && modes.some(isWritten)
   const toggleKind = (kind: QuizKind) => setSetup({ ...setup, kinds: setup.kinds.includes(kind) ? setup.kinds.filter((value) => value !== kind) : [...setup.kinds, kind] })
   const start = () => {
     saveQuizSetup(setup)
-    navigate(`/practice/${param}/play?units=${ids.join(',')}`)
+    navigate(reviewKind ? `/practice/${param}/play?review=${reviewKind}` : `/practice/${param}/play?units=${ids.join(',')}`)
   }
 
   return <div data-module="practice">
     {top}
     <div className="card mb-7 flex items-center gap-3 px-4 py-3">
       <span className="min-w-0 flex-1"><span className="block text-sm text-ink-2">범위 · {items}개 항목</span>
-        <span className="block truncate font-bold">{units.length === 1 ? units[0].title : `${units[0].title} 외 ${units.length - 1}개`}</span></span>
+        <span className="block truncate font-bold">{scopeTitle}</span></span>
       <Link to={`/practice/${param}`} className="inline-flex min-h-10 items-center rounded-full px-3 text-sm font-bold text-primary hover:bg-primary-soft">변경</Link>
     </div>
 
@@ -84,7 +90,7 @@ export function QuizSetupPage() {
     </section>
 
     <div className="sticky bottom-[calc(76px+env(safe-area-inset-bottom))] z-10 -mx-4 bg-bg/95 px-4 py-3 lg:bottom-0">
-      <button type="button" disabled={!modes.length} onClick={start} className="btn btn-success w-full">시작하기</button>
+      <button type="button" disabled={!modes.length || !items} onClick={start} className="btn btn-success w-full">{items ? "시작하기" : "복습할 항목이 없어요"}</button>
     </div>
   </div>
 }

@@ -39,3 +39,15 @@ export async function loadModuleItems(config: LanguageConfig, types: string[]) {
   const units = config.modules.filter((module) => types.includes(module.type)).flatMap((module) => module.units)
   return (await loadUnits(units.map((unit) => unit.path))).flatMap((collection) => collection.items)
 }
+
+/**
+ * Loads only the units that contain the given item IDs (item IDs start with their unit ID).
+ * Returns the matching items in the given order, plus every item of those units for quiz options.
+ */
+export async function loadItemsByIds(locale: Locale, ids: string[]) {
+  const config = await loadLanguage(locale)
+  const units = config.modules.flatMap((module) => module.units).filter((unit) => ids.some((id) => id.startsWith(`${unit.id}-`)))
+  const related = (await loadUnits(units.map((unit) => unit.path))).flatMap((unit) => unit.items)
+  const byId = new Map(related.map((item) => [item.id, item]))
+  return { items: ids.map((id) => byId.get(id)).filter((item): item is NonNullable<typeof item> => Boolean(item)), related }
+}
