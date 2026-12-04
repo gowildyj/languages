@@ -21,10 +21,11 @@ export function MiniPlayer({ hideQueue }: { hideQueue: boolean }) {
   </div>
   if (hideQueue || state.mode !== 'queue' || !state.track || state.phase === 'idle') return null
   const playing = state.phase !== 'paused'
-  const meaning = state.part !== 'original'
+  const meaning = state.part.startsWith('meaning')
 
   if (expanded) return <div className="animate-pop">
-    <PlayerCard label="전체 듣기" counter={`${state.index + 1} / ${state.total}`} text={state.track.text} translation={state.track.translation}
+    <PlayerCard label="전체 듣기" counter={`${state.index + 1} / ${state.total}`} text={state.part === 'example' && state.spoken ? state.spoken.text : state.track.text}
+      translation={state.part === 'example' && state.spoken ? state.spoken.translation : state.track.translation} example={state.part === 'example'}
       locale={state.track.locale} running={playing} active repeat={playerRepeat(state.repetition, settings.repeats)} speakingMeaning={meaning}
       onToggle={audio.toggle} onPrev={() => audio.skip(-1)} onNext={() => audio.skip(1)} onStop={audio.stop} onCollapse={() => setExpanded(false)} />
   </div>

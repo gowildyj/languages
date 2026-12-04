@@ -6,13 +6,17 @@
  * events from a previous utterance or timer are ignored.
  *
  * In a queue, each item is a sequence of parts: optional Korean meaning before,
- * the original × repeats, optional Korean meaning after. Individual playback only
+ * the original × repeats, optional Korean meaning after, then its example sentences (setting). Individual playback only
  * plays the original (× repeats).
  */
 /** `gender`: the line is spoken by a man or a woman (e.g. Enchanté / Enchantée); picks a matching voice. */
-export type Track = { id: string; locale: string; text: string; speechText?: string; voice?: number; translation?: string; gender?: 'male' | 'female' }
+export type Track = {
+  id: string; locale: string; text: string; speechText?: string; voice?: number; translation?: string; gender?: 'male' | 'female'
+  /** Example sentences read after the item in play-all when the `examples` setting is on. */
+  examples?: { text: string; translation?: string }[]
+}
 export type Meaning = 'off' | 'before' | 'after'
-export type Settings = { rate: number; repeats: number; gap: number; loop: boolean; shuffle: boolean; meaning: Meaning }
+export type Settings = { rate: number; repeats: number; gap: number; loop: boolean; shuffle: boolean; meaning: Meaning; examples: boolean }
 export type Playback = { pause(): void; resume(): void; stop(): void }
 export type StartTrack = (
   track: Track, rate: number, ready: () => void, ended: () => void, error: (message: string) => void,
@@ -20,7 +24,7 @@ export type StartTrack = (
 
 export type Phase = 'idle' | 'loading' | 'playing' | 'waiting' | 'paused' | 'error'
 /** Which part of the current item is (or was last) spoken. */
-export type Part = 'original' | 'meaning-before' | 'meaning-after'
+export type Part = 'original' | 'meaning-before' | 'meaning-after' | 'example'
 export type Snapshot = {
   phase: Phase
   mode?: 'single' | 'queue'
@@ -31,16 +35,20 @@ export type Snapshot = {
   total: number
   repetition: number
   part: Part
+  /** Index of the example being read when part is 'example'. */
+  example?: number
+  /** What is being read right now (the item, its Korean meaning or an example). */
+  spoken?: { text: string; translation?: string; locale: string }
   /** Increments for every utterance started, so listeners can count plays without double-counting resumes. */
   utterance: number
   error?: string
 }
 
-type Step = { index: number; repetition: number; part: Part }
+type Step = { index: number; repetition: number; part: Part; example?: number }
 
 export const MEANING_LOCALE = 'ko-KR'
 const idle: Snapshot = { phase: 'idle', index: 0, total: 0, repetition: 0, part: 'original', utterance: 0 }
-export const defaultSettings: Settings = { rate: 1, repeats: 1, gap: 1, loop: false, shuffle: false, meaning: 'off' }
+export const defaultSettings: Settings = { rate: 1, repeats: 1, gap: 1, loop: false, shuffle: false, meaning: 'off', examples: false }
 export const isActive = (phase: Phase) => phase === 'playing' || phase === 'loading' || phase === 'waiting'
 
 export class AudioEngine {
@@ -160,13 +168,18 @@ export class AudioEngine {
     this.play(this.firstStep(index))
   }
 
-  private play({ index, repetition, part }: Step) {
+  private play({ index, repetition, part, example }: Step) {
     this.cancel()
     const token = this.token
     const track = this.tracks[index]
-    this.update({ phase: 'loading', track, index, repetition, part, utterance: this.state.utterance + 1, error: undefined })
+    const sentence = part === 'example' && example !== undefined ? track.examples?.[example] : undefined
     const spoken: Track = part === 'original' ? track
-      : { id: `${track.id}~meaning`, locale: MEANING_LOCALE, text: track.translation ?? '' }
+      : sentence ? { id: `${track.id}~ex${example}`, locale: track.locale, text: sentence.text, translation: sentence.translation, voice: track.voice }
+        : { id: `${track.id}~meaning`, locale: MEANING_LOCALE, text: track.translation ?? '' }
+    this.update({
+      phase: 'loading', track, index, repetition, part, example, utterance: this.state.utterance + 1, error: undefined,
+      spoken: { text: spoken.text, translation: sentence ? sentence.translation : track.translation, locale: spoken.locale },
+    })
     const fail = (error: string) => {
       if (this.token !== token) return
       this.cancel()
@@ -202,9 +215,13 @@ export class AudioEngine {
     const track = this.tracks[index]
     this.cancel()
     let next: Step | undefined
+    const examples = this.state.mode === 'queue' && this.settings.examples ? track?.examples?.length ?? 0 : 0
+    const example = this.state.example ?? 0
     if (part === 'meaning-before') next = { index, repetition: 1, part: 'original' }
     else if (part === 'original' && repetition < this.settings.repeats) next = { index, repetition: repetition + 1, part: 'original' }
     else if (part === 'original' && this.meaning() === 'after' && track?.translation) next = { index, repetition, part: 'meaning-after' }
+    else if ((part === 'original' || part === 'meaning-after') && examples) next = { index, repetition, part: 'example', example: 0 }
+    else if (part === 'example' && example + 1 < examples) next = { index, repetition, part: 'example', example: example + 1 }
     else next = this.nextItem()
     if (!next) {
       this.stop()
@@ -252,7 +269,7 @@ export class AudioEngine {
   }
 
   retry = () => {
-    const { phase, track, index, repetition, part } = this.state
-    if (phase === 'error' && track) this.play({ index, repetition, part })
+    const { phase, track, index, repetition, part, example } = this.state
+    if (phase === 'error' && track) this.play({ index, repetition, part, example })
   }
 }
