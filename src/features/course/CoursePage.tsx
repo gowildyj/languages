@@ -44,7 +44,7 @@ export function CoursePage() {
     {top}
     <div className="space-y-4 pt-1">
       <Link to={`/learn/${locale}/${next.type}`} data-module={next.type}
-        className="group relative block overflow-hidden rounded-[24px] border-b-[5px] border-[var(--mod-edge)] bg-mod p-5 text-white transition-transform active:translate-y-0.5 active:border-b-[3px]">
+        className="group relative block overflow-hidden rounded-[24px] bg-mod p-5 text-white tile-press">
         <NextIcon aria-hidden size={88} strokeWidth={1.8} className="absolute top-5 right-5 text-white/20" />
         <p className="text-sm font-bold text-white/80">{resume ? '이어서 학습' : '다음 학습'}</p>
         <p className="mt-1 text-[26px] leading-tight font-extrabold">{next.title}</p>
@@ -65,7 +65,7 @@ export function CoursePage() {
         const s = stats(module.type)
         return <li key={module.type} data-module={module.type}>
           <Link to={`/learn/${locale}/${module.type}`}
-            className="flex h-full min-h-[140px] flex-col rounded-[22px] border-b-[5px] border-[var(--mod-edge)] bg-mod p-4 text-white transition-transform active:translate-y-0.5 active:border-b-[3px]">
+            className="flex h-full min-h-[140px] flex-col rounded-[22px] bg-mod p-4 text-white tile-press">
             <span className="grid size-11 place-items-center rounded-2xl bg-white/20"><Icon size={23} strokeWidth={2.3} /></span>
             <span className="mt-auto pt-4 text-[18px] leading-tight font-extrabold">{module.title}</span>
             <span className="mt-2 flex items-center gap-2">
@@ -76,7 +76,7 @@ export function CoursePage() {
         </li>
       })}
       <li data-module="practice">
-        <Link to={`/practice/${locale}`} className="flex h-full min-h-[140px] flex-col rounded-[22px] border-b-[5px] border-[var(--mod-edge)] bg-mod p-4 text-white transition-transform active:translate-y-0.5 active:border-b-[3px]">
+        <Link to={`/practice/${locale}`} className="flex h-full min-h-[140px] flex-col rounded-[22px] bg-mod p-4 text-white tile-press">
           <span className="grid size-11 place-items-center rounded-2xl bg-white/20"><QuizIcon size={23} strokeWidth={2.3} /></span>
           <span className="mt-auto pt-4 text-[18px] leading-tight font-extrabold">퀴즈</span>
           <span className="mt-2 text-xs font-bold text-white/90">듣기 · 읽기 · 쓰기</span>
