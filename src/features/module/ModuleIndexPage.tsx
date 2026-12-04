@@ -7,9 +7,8 @@ import { LoadError, Loading, ProgressBar } from '../../components/ui/Status.tsx'
 import { cx } from '../../components/ui/cx.ts'
 import { useProgress } from '../../hooks/stores.ts'
 import { unitProgress, useLanguage } from '../../hooks/useLanguage.ts'
-import type { Unit } from '../../types/content.ts'
 import { AlphabetModule } from '../alphabet/AlphabetModule.tsx'
-import { LEVEL_LABELS, MODULE_ICONS } from './meta.ts'
+import { MODULE_ICONS, unitGroup } from './meta.ts'
 
 /** Module home: its units grouped by level, filterable by level and searchable by title or topic. */
 export function ModuleIndexPage() {
@@ -29,7 +28,7 @@ export function ModuleIndexPage() {
   if (module.type === 'alphabet') return <AlphabetModule language={language} module={module} />
 
   const Icon = MODULE_ICONS[module.type]
-  const groupOf = (unit: Unit) => unit.group ?? `${unit.level} ${LEVEL_LABELS[unit.level]}`
+  const groupOf = unitGroup
   const levels = [...new Set(module.units.map(groupOf))]
   const query = search.trim().toLocaleLowerCase()
   const units = module.units.filter((unit) => (level === 'all' || groupOf(unit) === level) &&
