@@ -23,7 +23,8 @@
       "examples": [
         {
           "text": "她是一名运动员。",
-          "translation": "그녀는 운동선수예요."
+          "translation": "그녀는 운동선수예요.",
+          "pronunciation": "tā shì yì míng yùndòngyuán"
         }
       ]
     },
@@ -43,7 +44,8 @@
       "examples": [
         {
           "text": "桌子上有两本书。",
-          "translation": "책상 위에 책 두 권이 있어요."
+          "translation": "책상 위에 책 두 권이 있어요.",
+          "pronunciation": "zhuōzi shàng yǒu liǎng běn shū"
         }
       ]
     }

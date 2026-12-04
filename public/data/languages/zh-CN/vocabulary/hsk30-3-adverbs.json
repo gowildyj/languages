@@ -23,7 +23,8 @@
       "examples": [
         {
           "text": "坐飞机必须带护照。",
-          "translation": "비행기를 탈 때는 반드시 여권을 가져가야 해요."
+          "translation": "비행기를 탈 때는 반드시 여권을 가져가야 해요.",
+          "pronunciation": "zuòfēijī bìxū dài hùzhào"
         }
       ]
     },
@@ -43,7 +44,8 @@
       "examples": [
         {
           "text": "不用等我，你先走吧。",
-          "translation": "저를 기다릴 필요 없어요. 먼저 가세요."
+          "translation": "저를 기다릴 필요 없어요. 먼저 가세요.",
+          "pronunciation": "bú yòng děng wǒ, nǐ xiān zǒu ba"
         }
       ]
     },
@@ -63,7 +65,8 @@
       "examples": [
         {
           "text": "他晚上十点才回家。",
-          "translation": "그는 밤 열 시가 되어서야 집에 왔어요."
+          "translation": "그는 밤 열 시가 되어서야 집에 왔어요.",
+          "pronunciation": "tā wǎnshang shí diǎn cái huíjiā"
         }
       ]
     },
@@ -83,7 +86,8 @@
       "examples": [
         {
           "text": "我常去附近的公园玩。",
-          "translation": "저는 근처 공원에 자주 놀러 가요."
+          "translation": "저는 근처 공원에 자주 놀러 가요.",
+          "pronunciation": "wǒ cháng qù fùjìn de gōngyuán wán"
         }
       ]
     },
@@ -103,7 +107,8 @@
       "examples": [
         {
           "text": "我常常和同事一起吃饭。",
-          "translation": "저는 동료들과 자주 밥을 먹어요."
+          "translation": "저는 동료들과 자주 밥을 먹어요.",
+          "pronunciation": "wǒ chángcháng hé tóngshì yìqǐ chī fàn"
         }
       ]
     },
@@ -123,7 +128,8 @@
       "examples": [
         {
           "text": "当然可以，你坐吧。",
-          "translation": "물론이죠, 앉으세요."
+          "translation": "물론이죠, 앉으세요.",
+          "pronunciation": "dāngrán kěyǐ, nǐ zuò ba"
         }
       ]
     },
@@ -143,7 +149,8 @@
       "examples": [
         {
           "text": "春天到了，到处都是花。",
-          "translation": "봄이 와서 곳곳에 꽃이 피었어요."
+          "translation": "봄이 와서 곳곳에 꽃이 피었어요.",
+          "pronunciation": "chūntiān dào le, dàochù dōu shì huā"
         }
       ]
     },
@@ -163,7 +170,8 @@
       "examples": [
         {
           "text": "我刚到车站。",
-          "translation": "저는 막 역에 도착했어요."
+          "translation": "저는 막 역에 도착했어요.",
+          "pronunciation": "wǒ gāng dào chēzhàn"
         }
       ]
     },
@@ -183,7 +191,8 @@
       "examples": [
         {
           "text": "我刚刚吃完饭。",
-          "translation": "저는 방금 식사를 마쳤어요."
+          "translation": "저는 방금 식사를 마쳤어요.",
+          "pronunciation": "wǒ gānggāng chī wán fàn"
         }
       ]
     },
@@ -203,7 +212,8 @@
       "examples": [
         {
           "text": "今天比昨天更冷。",
-          "translation": "오늘은 어제보다 더 추워요."
+          "translation": "오늘은 어제보다 더 추워요.",
+          "pronunciation": "jīntiān bǐ zuótiān gèng lěng"
         }
       ]
     },
@@ -223,7 +233,8 @@
       "examples": [
         {
           "text": "我几乎每天都学汉语。",
-          "translation": "거의 매일 중국어를 공부해요."
+          "translation": "거의 매일 중국어를 공부해요.",
+          "pronunciation": "wǒ jīhū měitiān dōu xué hànyǔ"
         }
       ]
     },
@@ -243,7 +254,8 @@
       "examples": [
         {
           "text": "这几天的天气好极了。",
-          "translation": "요 며칠 날씨가 아주 좋아요."
+          "translation": "요 며칠 날씨가 아주 좋아요.",
+          "pronunciation": "zhè jǐtiān de tiānqì hǎojíle"
         }
       ]
     },
@@ -263,7 +275,8 @@
       "examples": [
         {
           "text": "请等一下，我马上就来。",
-          "translation": "잠시 기다려 주세요, 곧 갈게요."
+          "translation": "잠시 기다려 주세요, 곧 갈게요.",
+          "pronunciation": "qǐng děng yíxià, wǒ mǎshàng jiù lái"
         }
       ]
     },
@@ -283,7 +296,8 @@
       "examples": [
         {
           "text": "其实我没有去过那里。",
-          "translation": "사실 저는 거기에 가 본 적이 없어요."
+          "translation": "사실 저는 거기에 가 본 적이 없어요.",
+          "pronunciation": "qíshí wǒ méiyǒu qù guò nàlǐ"
         }
       ]
     },
@@ -303,7 +317,8 @@
       "examples": [
         {
           "text": "这家饭馆的菜挺好吃的。",
-          "translation": "이 식당의 음식은 꽤 맛있어요."
+          "translation": "이 식당의 음식은 꽤 맛있어요.",
+          "pronunciation": "zhè jiā fànguǎn de cài tǐng hǎochī de"
         }
       ]
     },
@@ -323,7 +338,8 @@
       "examples": [
         {
           "text": "你先吃饭，我一会儿就来。",
-          "translation": "먼저 식사하세요, 저는 곧 갈게요."
+          "translation": "먼저 식사하세요, 저는 곧 갈게요.",
+          "pronunciation": "nǐ xiān chī fàn, wǒ yíhuìr jiù lái"
         }
       ]
     },
@@ -343,7 +359,8 @@
       "examples": [
         {
           "text": "这些水果一共多少钱？",
-          "translation": "이 과일들은 전부 얼마예요?"
+          "translation": "이 과일들은 전부 얼마예요?",
+          "pronunciation": "zhèxiē shuǐguǒ yígòng duōshǎo qián"
         }
       ]
     },
@@ -363,7 +380,8 @@
       "examples": [
         {
           "text": "她一边听音乐一边做饭。",
-          "translation": "그녀는 음악을 들으면서 요리해요."
+          "translation": "그녀는 음악을 들으면서 요리해요.",
+          "pronunciation": "tā yìbiān tīng yīnyuè yìbiān zuòfàn"
         }
       ]
     },
@@ -383,7 +401,8 @@
       "examples": [
         {
           "text": "我一直在这里等你。",
-          "translation": "저는 계속 여기서 기다리고 있었어요."
+          "translation": "저는 계속 여기서 기다리고 있었어요.",
+          "pronunciation": "wǒ yìzhí zài zhèlǐ děng nǐ"
         }
       ]
     },
@@ -403,7 +422,8 @@
       "examples": [
         {
           "text": "今天又下雨了。",
-          "translation": "오늘 또 비가 와요."
+          "translation": "오늘 또 비가 와요.",
+          "pronunciation": "jīntiān yòu xià yǔ le"
         }
       ]
     },
@@ -423,7 +443,8 @@
       "examples": [
         {
           "text": "我的汉语越来越好了。",
-          "translation": "제 중국어가 점점 좋아져요."
+          "translation": "제 중국어가 점점 좋아져요.",
+          "pronunciation": "wǒ de hànyǔ yuèláiyuè hǎo le"
         }
       ]
     },
@@ -443,7 +464,8 @@
       "examples": [
         {
           "text": "我只想喝水。",
-          "translation": "저는 물만 마시고 싶어요."
+          "translation": "저는 물만 마시고 싶어요.",
+          "pronunciation": "wǒ zhǐ xiǎng hēshuǐ"
         }
       ]
     },
@@ -463,7 +485,8 @@
       "examples": [
         {
           "text": "我只是有点儿累。",
-          "translation": "저는 단지 조금 피곤할 뿐이에요."
+          "translation": "저는 단지 조금 피곤할 뿐이에요.",
+          "pronunciation": "wǒ zhǐshì yǒudiǎnr lèi"
         }
       ]
     },
@@ -483,7 +506,8 @@
       "examples": [
         {
           "text": "我们终于到了机场。",
-          "translation": "우리는 마침내 공항에 도착했어요."
+          "translation": "우리는 마침내 공항에 도착했어요.",
+          "pronunciation": "wǒmen zhōngyú dào le jīchǎng"
         }
       ]
     },
@@ -503,7 +527,8 @@
       "examples": [
         {
           "text": "他总说自己没有时间。",
-          "translation": "그는 늘 시간이 없다고 말해요."
+          "translation": "그는 늘 시간이 없다고 말해요.",
+          "pronunciation": "tā zǒng shuō zìjǐ méiyǒu shíjiān"
         }
       ]
     },
@@ -523,7 +548,8 @@
       "examples": [
         {
           "text": "她总是比我早到。",
-          "translation": "그녀는 항상 저보다 먼저 도착해요."
+          "translation": "그녀는 항상 저보다 먼저 도착해요.",
+          "pronunciation": "tā zǒngshì bǐ wǒ zǎo dào"
         }
       ]
     },
@@ -543,7 +569,8 @@
       "examples": [
         {
           "text": "你最好早点儿休息。",
-          "translation": "일찍 쉬는 것이 가장 좋아요."
+          "translation": "일찍 쉬는 것이 가장 좋아요.",
+          "pronunciation": "nǐ zuìhǎo zǎodiǎnr xiūxi"
         }
       ]
     }
