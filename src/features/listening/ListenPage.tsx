@@ -14,6 +14,7 @@ import { settingsStore } from '../../core/storage/settings.ts'
 import { usePlayback, usePrefs, useSettings } from '../../hooks/stores.ts'
 import { useCatalog, useLanguage } from '../../hooks/useLanguage.ts'
 import { useResource } from '../../hooks/useResource.ts'
+import { unitLabel } from '../module/meta.ts'
 
 function Chip({ to, current, children }: { to: string; current: boolean; children: React.ReactNode }) {
   return <Link to={to} replace aria-current={current ? 'page' : undefined}
@@ -65,11 +66,11 @@ export function ListenPage() {
     </nav>
     {module.units.length > 1 && <nav aria-label="단원" className="no-scrollbar -mx-4 mt-2 flex gap-2 overflow-x-auto px-4 pb-1 lg:-mx-8 lg:px-8">
       <Chip to={`/listen?locale=${locale}&module=${module.type}`} current={!unit}>{module.title} 전체</Chip>
-      {module.units.map((entry) => <Chip key={entry.id} to={`/listen?locale=${locale}&module=${module.type}&unit=${entry.id}`} current={entry.id === unit?.id}>{entry.title}</Chip>)}
+      {module.units.map((entry) => <Chip key={entry.id} to={`/listen?locale=${locale}&module=${module.type}&unit=${entry.id}`} current={entry.id === unit?.id}>{unitLabel(entry)}</Chip>)}
     </nav>}
 
     <div className="mt-4">
-      <PlayerCard label={`${module.title} · ${unit ? unit.title : '전체'}`} counter={mine ? `${state.index + 1} / ${state.total}` : `${tracks.length}개`}
+      <PlayerCard label={`${module.title} · ${unit ? unitLabel(unit) : '전체'}`} counter={mine ? `${state.index + 1} / ${state.total}` : `${tracks.length}개`}
         text={current?.text} translation={current?.translation} locale={locale} running={running} active={mine} example={mine && state.part === 'example'}
         repeat={mine ? playerRepeat(state.repetition, settings.repeats) : undefined} speakingMeaning={mine && state.part.startsWith('meaning')}
         onToggle={toggle} onPrev={() => audio.skip(-1)} onNext={() => audio.skip(1)} onStop={audio.stop} />

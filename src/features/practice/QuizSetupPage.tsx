@@ -13,6 +13,7 @@ import { useLanguage } from '../../hooks/useLanguage.ts'
 import { useProgress } from '../../hooks/stores.ts'
 import { REVIEW_TITLES, isReviewKind, reviewIdsIn } from '../../hooks/useReview.ts'
 import type { ReviewKind } from '../../hooks/useReview.ts'
+import { unitLabel } from '../module/meta.ts'
 
 /** Step 2: question language, question types (remembered) and length. */
 export function QuizSetupPage() {
@@ -33,7 +34,7 @@ export function QuizSetupPage() {
   const units = config.value.modules.flatMap((module) => module.units).filter((unit) => ids.includes(unit.id))
   if (!reviewKind && !units.length) return <Navigate replace to={`/practice/${param}`} />
   const items = reviewKind ? reviewIdsIn(config.value, progress, reviewKind).length : units.reduce((sum, unit) => sum + unit.count, 0)
-  const scopeTitle = reviewKind ? `복습 · ${REVIEW_TITLES[reviewKind]}` : units.length === 1 ? units[0].title : `${units[0].title} 외 ${units.length - 1}개`
+  const scopeTitle = reviewKind ? `복습 · ${REVIEW_TITLES[reviewKind]}` : units.length === 1 ? unitLabel(units[0]) : `${unitLabel(units[0])} 외 ${units.length - 1}개`
   const modes = resolveModes(setup.prompt, setup.kinds)
   const hasChineseWritten = language.locale.startsWith('zh') && modes.some(isWritten)
   const toggleKind = (kind: QuizKind) => setSetup({ ...setup, kinds: setup.kinds.includes(kind) ? setup.kinds.filter((value) => value !== kind) : [...setup.kinds, kind] })
