@@ -2,7 +2,7 @@ import { CircleAlert, CircleCheck } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { playTrack } from '../../components/learning/AudioButton.tsx'
 import { LanguageFlag } from '../../components/ui/LanguageFlag.tsx'
-import { chooseVoice, pickVoice, rankVoices, voiceGender, voiceQuality } from '../../core/audio/voices.ts'
+import { SYSTEM_VOICE, chooseVoice, pickVoice, rankVoices, voiceGender, voiceQuality } from '../../core/audio/voices.ts'
 import type { Gender } from '../../core/audio/voices.ts'
 import { prefsStore } from '../../core/storage/prefs.ts'
 import { usePrefs } from '../../hooks/stores.ts'
@@ -29,6 +29,7 @@ export function VoiceStatus({ languages }: { languages: Language[] }) {
     {languages.map((language) => {
       const ranked = rankVoices(voices, language.locale)
       const current = chooseVoice(voices, language.locale, prefs.voices[language.locale])
+      const system = prefs.voices[language.locale] === SYSTEM_VOICE
       const key = (voice: SpeechSynthesisVoice) => voice.voiceURI || voice.name
       return <li key={language.locale} className="py-3.5 first:pt-1 last:pb-1">
         <div className="flex items-center gap-3">
@@ -45,13 +46,13 @@ export function VoiceStatus({ languages }: { languages: Language[] }) {
           <button type="button" onClick={() => playTrack({ id: `voice-test-${language.locale}`, locale: language.locale, text: language.greeting.text })}
             className="inline-flex min-h-11 items-center rounded-full px-3.5 text-sm font-bold text-primary hover:bg-primary-soft">들어보기</button>
         </div>
-        {ranked.length > 1 && <div className="mt-2.5 space-y-2">
-          <VoiceSelect label="기본 음성" voices={ranked} value={current ? key(current) : ''}
-            onChange={(value) => prefsStore.set({ voices: { ...prefs.voices, [language.locale]: value } })} />
+        {ranked.length > 0 && <div className="mt-2.5 space-y-2">
+          <VoiceSelect label="기본 음성" voices={ranked} value={system ? SYSTEM_VOICE : current ? key(current) : ''}
+            systemOption onChange={(value) => prefsStore.set({ voices: { ...prefs.voices, [language.locale]: value } })} />
           {(['male', 'female'] as const).map((gender) => {
-            const auto = pickVoice(voices, language.locale, { gender })
+            const auto = pickVoice(voices, language.locale, { gender, preferred: prefs.voices[language.locale] })
             const matched = auto && voiceGender(auto.name) === gender
-            const autoLabel = auto ? `자동: ${auto.name}${matched ? '' : ' (기본 음성)'}` : '자동'
+            const autoLabel = auto ? `자동: ${auto.name}${matched ? '' : ' (기본 음성)'}` : '자동: 기기 기본 음성'
             return <VoiceSelect key={gender} label={gender === 'male' ? '남성 문장' : '여성 문장'} voices={ranked} autoLabel={autoLabel}
               value={prefs.genderVoices[language.locale]?.[gender] ?? ''} dot={gender}
               onChange={(value) => prefsStore.set({ genderVoices: { ...prefs.genderVoices, [language.locale]: { ...prefs.genderVoices[language.locale], [gender]: value || undefined } } })} />
@@ -62,8 +63,8 @@ export function VoiceStatus({ languages }: { languages: Language[] }) {
   </ul>
 }
 
-function VoiceSelect({ label, voices, value, onChange, autoLabel, dot }: {
-  label: string; voices: SpeechSynthesisVoice[]; value: string; onChange: (value: string) => void; autoLabel?: string; dot?: Gender
+function VoiceSelect({ label, voices, value, onChange, autoLabel, dot, systemOption }: {
+  label: string; voices: SpeechSynthesisVoice[]; value: string; onChange: (value: string) => void; autoLabel?: string; dot?: Gender; systemOption?: boolean
 }) {
   const key = (voice: SpeechSynthesisVoice) => voice.voiceURI || voice.name
   const guess = (voice: SpeechSynthesisVoice) => {
@@ -76,6 +77,7 @@ function VoiceSelect({ label, voices, value, onChange, autoLabel, dot }: {
     <select value={value} onChange={(event) => onChange(event.target.value)}
       className="min-h-11 min-w-0 flex-1 rounded-xl border-2 border-line bg-bg-2 px-3 text-base font-medium">
       {autoLabel !== undefined && <option value="">{autoLabel}</option>}
+      {systemOption && <option value={SYSTEM_VOICE}>기기 기본 음성 (손쉬운 사용 설정)</option>}
       {voices.map((voice) => <option key={key(voice)} value={key(voice)}>{voice.name} ({voice.lang}){guess(voice)}{voiceQuality(voice) >= 2 ? ' · 고음질' : ''}</option>)}
     </select>
   </label>

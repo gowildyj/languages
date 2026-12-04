@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { chooseVoice, pickVoice, rankVoices, voiceGender } from '../src/core/audio/voices.ts'
+import { SYSTEM_VOICE, chooseVoice, pickVoice, rankVoices, voiceGender } from '../src/core/audio/voices.ts'
 
 const v = (name: string, lang: string) => ({ name, lang, voiceURI: name })
 
@@ -62,4 +62,11 @@ test('the same voice listed twice (compact + enhanced) counts once, keeping the 
 test("the learner's own choice for a gender wins", () => {
   const voices = [v('Google français', 'fr-FR'), v('Thomas', 'fr-FR')]
   assert.equal(pickVoice(voices, 'fr-FR', { gender: 'male', genderPreferred: { male: 'Google français' } })?.name, 'Google français')
+})
+
+test('"device default" leaves the voice to the OS unless a gendered voice was chosen explicitly', () => {
+  const voices = [v('Amélie', 'fr-FR'), v('Thomas', 'fr-FR')]
+  assert.equal(chooseVoice(voices, 'fr-FR', SYSTEM_VOICE), undefined)
+  assert.equal(pickVoice(voices, 'fr-FR', { preferred: SYSTEM_VOICE, gender: 'male' }), undefined)
+  assert.equal(pickVoice(voices, 'fr-FR', { preferred: SYSTEM_VOICE, gender: 'male', genderPreferred: { male: 'Thomas' } })?.name, 'Thomas')
 })
