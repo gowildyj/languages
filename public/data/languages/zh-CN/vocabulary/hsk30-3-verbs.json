@@ -142,7 +142,7 @@
       },
       "examples": [
         {
-          "text": "明天我们有一场篮球比赛。",
+          "text": "明天我们有篮球比赛。",
           "translation": "내일 농구 경기가 있어요."
         }
       ]
@@ -182,8 +182,8 @@
       },
       "examples": [
         {
-          "text": "水冷了会变成冰吗？",
-          "translation": "물이 차가워지면 얼음으로 변하나요?"
+          "text": "水变成冰了。",
+          "translation": "물이 얼음으로 변했어요."
         }
       ]
     },
@@ -242,8 +242,8 @@
       },
       "examples": [
         {
-          "text": "我的钥匙不见了。",
-          "translation": "제 열쇠가 없어졌어요."
+          "text": "我的手机不见了。",
+          "translation": "제 휴대전화가 없어졌어요."
         }
       ]
     },
@@ -482,9 +482,9 @@
       },
       "examples": [
         {
-          "text": "别担心，没问题。",
-          "translation": "걱정 마세요, 문제없어요.",
-          "pronunciation": "bié dānxīn, méi wèntí"
+          "text": "别担心，我会帮助你的。",
+          "translation": "걱정하지 마세요, 제가 도와줄게요.",
+          "pronunciation": "bié dānxīn, wǒ huì bāngzhù nǐ de"
         }
       ]
     },
@@ -543,8 +543,8 @@
       },
       "examples": [
         {
-          "text": "我们队得分比他们多。",
-          "translation": "우리 팀의 득점이 그들보다 많아요."
+          "text": "我们得分比他们多。",
+          "translation": "우리 쪽의 득점이 그들보다 많아요."
         }
       ]
     },
@@ -803,8 +803,8 @@
       },
       "examples": [
         {
-          "text": "你放心，我会准时到。",
-          "translation": "안심하세요, 제시간에 도착할게요."
+          "text": "你放心，我会早点儿到。",
+          "translation": "안심하세요, 일찍 도착할게요."
         }
       ]
     },
@@ -2686,8 +2686,8 @@
       },
       "examples": [
         {
-          "text": "请用这个词说一句话。",
-          "translation": "이 단어를 사용해서 문장 하나를 말해 보세요."
+          "text": "请用这个词写一个句子。",
+          "translation": "이 단어를 사용해서 문장 하나를 쓰세요."
         }
       ]
     },

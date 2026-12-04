@@ -142,8 +142,8 @@
       },
       "examples": [
         {
-          "text": "这两件衣服差不多贵。",
-          "translation": "이 두 옷은 가격이 거의 같아요."
+          "text": "这两件衣服的大小差不多。",
+          "translation": "이 두 옷의 크기는 거의 같아요."
         }
       ]
     },
@@ -282,8 +282,8 @@
       },
       "examples": [
         {
-          "text": "好久没见，你还好吗？",
-          "translation": "오랜만이에요, 잘 지냈어요?"
+          "text": "我们好久没有见面了。",
+          "translation": "우리는 오랫동안 만나지 못했어요."
         }
       ]
     },
@@ -363,9 +363,9 @@
       },
       "examples": [
         {
-          "text": "祝你身体健康！",
-          "translation": "건강하세요!",
-          "pronunciation": "zhù nǐ shēntǐ jiànkāng"
+          "text": "每天锻炼对健康很重要。",
+          "translation": "매일 운동하는 것은 건강에 아주 중요해요.",
+          "pronunciation": "měitiān duànliàn duì jiànkāng hěn zhòngyào"
         }
       ]
     },
@@ -484,8 +484,8 @@
       },
       "examples": [
         {
-          "text": "今天的天空很蓝。",
-          "translation": "오늘 하늘은 아주 파래요."
+          "text": "我喜欢蓝色。",
+          "translation": "저는 파란색을 좋아해요."
         }
       ]
     },
@@ -584,9 +584,9 @@
       },
       "examples": [
         {
-          "text": "听到这个消息，我很难过。",
-          "translation": "그 소식을 듣고 많이 슬펐어요.",
-          "pronunciation": "tīngdào zhège xiāoxi, wǒ hěn nánguò"
+          "text": "朋友要离开了，我很难过。",
+          "translation": "친구가 떠나게 되어 슬퍼요.",
+          "pronunciation": "péngyou yào líkāi le, wǒ hěn nánguò"
         }
       ]
     },
