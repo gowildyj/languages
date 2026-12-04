@@ -23,7 +23,8 @@
       "examples": [
         {
           "text": "那位阿姨住在我家附近。",
-          "translation": "저 아주머니는 우리 집 근처에 살아요."
+          "translation": "저 아주머니는 우리 집 근처에 살아요.",
+          "pronunciation": "nà wèi āyí zhù zài wǒjiā fùjìn"
         }
       ]
     },
@@ -43,7 +44,8 @@
       "examples": [
         {
           "text": "我爱人在医院工作。",
-          "translation": "제 배우자는 병원에서 일해요."
+          "translation": "제 배우자는 병원에서 일해요.",
+          "pronunciation": "wǒ àiren zài yīyuàn gōngzuò"
         }
       ]
     },
@@ -63,7 +65,8 @@
       "examples": [
         {
           "text": "这个班级有二十名学生。",
-          "translation": "이 학급에는 학생이 스무 명 있어요."
+          "translation": "이 학급에는 학생이 스무 명 있어요.",
+          "pronunciation": "zhè ge bānjí yǒu èr shí míng xuésheng"
         }
       ]
     },
@@ -83,7 +86,8 @@
       "examples": [
         {
           "text": "这个问题还有别的办法吗？",
-          "translation": "이 문제에 다른 방법이 있나요?"
+          "translation": "이 문제에 다른 방법이 있나요?",
+          "pronunciation": "zhè ge wèntí hái yǒu bié de bànfǎ ma"
         }
       ]
     },
@@ -103,7 +107,8 @@
       "examples": [
         {
           "text": "经理在办公室等你。",
-          "translation": "매니저가 사무실에서 기다리고 있어요."
+          "translation": "매니저가 사무실에서 기다리고 있어요.",
+          "pronunciation": "jīnglǐ zài bàngōngshì děng nǐ"
         }
       ]
     },
@@ -123,7 +128,8 @@
       "examples": [
         {
           "text": "爷爷每天早上看报纸。",
-          "translation": "할아버지는 매일 아침 신문을 읽으세요."
+          "translation": "할아버지는 매일 아침 신문을 읽으세요.",
+          "pronunciation": "yéye měitiān zǎoshang kàn bàozhǐ"
         }
       ]
     },
@@ -143,7 +149,8 @@
       "examples": [
         {
           "text": "学校在城市的北边。",
-          "translation": "학교는 도시의 북쪽에 있어요."
+          "translation": "학교는 도시의 북쪽에 있어요.",
+          "pronunciation": "xuéxiào zài chéngshì de běibiān"
         }
       ]
     },
@@ -163,7 +170,8 @@
       "examples": [
         {
           "text": "北方的冬天很冷。",
-          "translation": "북쪽 지방의 겨울은 아주 추워요."
+          "translation": "북쪽 지방의 겨울은 아주 추워요.",
+          "pronunciation": "běifāng de dōngtiān hěn lěng"
         }
       ]
     },
@@ -183,7 +191,8 @@
       "examples": [
         {
           "text": "上课时要认真做笔记。",
-          "translation": "수업할 때 열심히 필기해야 해요."
+          "translation": "수업할 때 열심히 필기해야 해요.",
+          "pronunciation": "shàngkè shí yào rènzhēn zuò bǐjì"
         }
       ]
     },
@@ -203,7 +212,8 @@
       "examples": [
         {
           "text": "我把新词写在笔记本上。",
-          "translation": "새 단어를 수첩에 적었어요."
+          "translation": "새 단어를 수첩에 적었어요.",
+          "pronunciation": "wǒ bǎ xīncí xiě zài bǐjìběn shàng"
         }
       ]
     },
@@ -223,7 +233,8 @@
       "examples": [
         {
           "text": "这家宾馆离车站很近。",
-          "translation": "이 호텔은 역에서 가까워요."
+          "translation": "이 호텔은 역에서 가까워요.",
+          "pronunciation": "zhè jiā bīnguǎn lí chēzhàn hěn jìn"
         }
       ]
     },
@@ -243,7 +254,8 @@
       "examples": [
         {
           "text": "请不要加冰。",
-          "translation": "얼음을 넣지 말아 주세요."
+          "translation": "얼음을 넣지 말아 주세요.",
+          "pronunciation": "qǐng bú yào jiābīng"
         }
       ]
     },
@@ -263,7 +275,8 @@
       "examples": [
         {
           "text": "夏天我喜欢吃冰激凌。",
-          "translation": "여름에는 아이스크림 먹는 것을 좋아해요."
+          "translation": "여름에는 아이스크림 먹는 것을 좋아해요.",
+          "pronunciation": "xiàtiān wǒ xǐhuan chī bīngjīlíng"
         }
       ]
     },
@@ -283,7 +296,8 @@
       "examples": [
         {
           "text": "牛奶在冰箱里。",
-          "translation": "우유는 냉장고에 있어요."
+          "translation": "우유는 냉장고에 있어요.",
+          "pronunciation": "niúnǎi zài bīngxiāng lǐ"
         }
       ]
     },
@@ -303,7 +317,8 @@
       "examples": [
         {
           "text": "医生正在给病人看病。",
-          "translation": "의사가 환자를 진료하고 있어요."
+          "translation": "의사가 환자를 진료하고 있어요.",
+          "pronunciation": "yīshēng zhèngzài gěi bìngrén kàn bìng"
         }
       ]
     },
@@ -323,7 +338,8 @@
       "examples": [
         {
           "text": "请给我看一下菜单。",
-          "translation": "메뉴판 좀 보여 주세요."
+          "translation": "메뉴판 좀 보여 주세요.",
+          "pronunciation": "qǐng gěi wǒ kàn yíxià càidān"
         }
       ]
     },
@@ -343,7 +359,8 @@
       "examples": [
         {
           "text": "草地上长着很多草。",
-          "translation": "잔디밭에 풀이 많이 자라고 있어요."
+          "translation": "잔디밭에 풀이 많이 자라고 있어요.",
+          "pronunciation": "cǎodì shàng zhǎng zhe hěn duō cǎo"
         }
       ]
     },
@@ -363,7 +380,8 @@
       "examples": [
         {
           "text": "孩子们在草地上玩。",
-          "translation": "아이들이 잔디밭에서 놀아요."
+          "translation": "아이들이 잔디밭에서 놀아요.",
+          "pronunciation": "háizi men zài cǎodì shàng wán"
         }
       ]
     },
@@ -383,7 +401,8 @@
       "examples": [
         {
           "text": "这件衬衫很合适。",
-          "translation": "이 셔츠는 잘 맞아요."
+          "translation": "이 셔츠는 잘 맞아요.",
+          "pronunciation": "zhè jiàn chènshān hěn héshì"
         }
       ]
     },
@@ -403,7 +422,8 @@
       "examples": [
         {
           "text": "他的汉语成绩比以前好多了。",
-          "translation": "그의 중국어 성적은 전보다 훨씬 좋아졌어요."
+          "translation": "그의 중국어 성적은 전보다 훨씬 좋아졌어요.",
+          "pronunciation": "tā de hànyǔ chéngjì bǐ yǐqián hǎo duō le"
         }
       ]
     },
@@ -423,7 +443,8 @@
       "examples": [
         {
           "text": "我很喜欢这个城市的生活。",
-          "translation": "저는 이 도시에서의 생활이 마음에 들어요."
+          "translation": "저는 이 도시에서의 생활이 마음에 들어요.",
+          "pronunciation": "wǒ hěn xǐhuan zhè ge chéngshì de shēnghuó"
         }
       ]
     },
@@ -443,7 +464,8 @@
       "examples": [
         {
           "text": "我妹妹今年上初中。",
-          "translation": "제 여동생은 올해 중학교에 다녀요."
+          "translation": "제 여동생은 올해 중학교에 다녀요.",
+          "pronunciation": "wǒ mèimei jīnnián shàng chūzhōng"
         }
       ]
     },
@@ -463,7 +485,8 @@
       "examples": [
         {
           "text": "我们坐船去那边。",
-          "translation": "배를 타고 저쪽으로 가요."
+          "translation": "배를 타고 저쪽으로 가요.",
+          "pronunciation": "wǒmen zuò chuán qù nàbiān"
         }
       ]
     },
@@ -483,7 +506,8 @@
       "examples": [
         {
           "text": "春天的天气很舒服。",
-          "translation": "봄 날씨는 쾌적해요."
+          "translation": "봄 날씨는 쾌적해요.",
+          "pronunciation": "chūntiān de tiānqì hěn shūfu"
         }
       ]
     },
@@ -503,7 +527,8 @@
       "examples": [
         {
           "text": "这个词可以在词典里查到。",
-          "translation": "이 단어는 사전에서 찾을 수 있어요."
+          "translation": "이 단어는 사전에서 찾을 수 있어요.",
+          "pronunciation": "zhè ge cí kěyǐ zài cídiǎn lǐ chádào"
         }
       ]
     },
@@ -523,7 +548,8 @@
       "examples": [
         {
           "text": "大人和孩子都喜欢这个节目。",
-          "translation": "어른과 아이 모두 이 프로그램을 좋아해요."
+          "translation": "어른과 아이 모두 이 프로그램을 좋아해요.",
+          "pronunciation": "dàren hé háizi dōu xǐhuan zhè ge jiémù"
         }
       ]
     },
@@ -543,7 +569,8 @@
       "examples": [
         {
           "text": "这两个房间的大小一样。",
-          "translation": "이 두 방의 크기가 같아요."
+          "translation": "이 두 방의 크기가 같아요.",
+          "pronunciation": "zhè liǎng ge fángjiān de dàxiǎo yíyàng"
         }
       ]
     },
@@ -563,7 +590,8 @@
       "examples": [
         {
           "text": "我们去动物园看大熊猫吧。",
-          "translation": "동물원에 판다를 보러 가요."
+          "translation": "동물원에 판다를 보러 가요.",
+          "pronunciation": "wǒmen qù dòngwùyuán kàn dàxióngmāo ba"
         }
       ]
     },
@@ -583,7 +611,8 @@
       "examples": [
         {
           "text": "外面很冷，记得穿大衣。",
-          "translation": "밖이 추우니 코트 입는 것을 잊지 마세요."
+          "translation": "밖이 추우니 코트 입는 것을 잊지 마세요.",
+          "pronunciation": "wàimiàn hěn lěng, jìde chuān dàyī"
         }
       ]
     },
@@ -603,7 +632,8 @@
       "examples": [
         {
           "text": "我给妈妈买了一个生日蛋糕。",
-          "translation": "엄마에게 생일 케이크를 사 드렸어요."
+          "translation": "엄마에게 생일 케이크를 사 드렸어요.",
+          "pronunciation": "wǒ gěi māma mǎi le yí ge shēngrì dàngāo"
         }
       ]
     },
@@ -623,7 +653,8 @@
       "examples": [
         {
           "text": "请把灯打开。",
-          "translation": "불을 켜 주세요."
+          "translation": "불을 켜 주세요.",
+          "pronunciation": "qǐng bǎ dēng dǎkāi"
         }
       ]
     },
@@ -643,7 +674,8 @@
       "examples": [
         {
           "text": "孩子坐在地上玩。",
-          "translation": "아이가 바닥에 앉아 놀아요."
+          "translation": "아이가 바닥에 앉아 놀아요.",
+          "pronunciation": "háizi zuò zài dìshàng wán"
         }
       ]
     },
@@ -663,7 +695,8 @@
       "examples": [
         {
           "text": "请告诉我见面的地点。",
-          "translation": "만날 장소를 알려 주세요."
+          "translation": "만날 장소를 알려 주세요.",
+          "pronunciation": "qǐng gàosu wǒ jiànmiàn de dìdiǎn"
         }
       ]
     },
@@ -683,7 +716,8 @@
       "examples": [
         {
           "text": "这个地方很安静。",
-          "translation": "이곳은 아주 조용해요."
+          "translation": "이곳은 아주 조용해요.",
+          "pronunciation": "zhè ge dìfang hěn ānjìng"
         }
       ]
     },
@@ -703,7 +737,8 @@
       "examples": [
         {
           "text": "我们先看看地图吧。",
-          "translation": "먼저 지도를 봐요."
+          "translation": "먼저 지도를 봐요.",
+          "pronunciation": "wǒmen xiān kànkàn dìtú ba"
         }
       ]
     },
@@ -723,7 +758,8 @@
       "examples": [
         {
           "text": "手机快没有电了。",
-          "translation": "휴대전화 배터리가 거의 다 됐어요."
+          "translation": "휴대전화 배터리가 거의 다 됐어요.",
+          "pronunciation": "shǒujī kuài méiyǒu diàn le"
         }
       ]
     },
@@ -743,7 +779,8 @@
       "examples": [
         {
           "text": "我们坐电梯上六楼。",
-          "translation": "엘리베이터를 타고 6층에 올라가요."
+          "translation": "엘리베이터를 타고 6층에 올라가요.",
+          "pronunciation": "wǒmen zuò diàntī shàng liù lóu"
         }
       ]
     },
@@ -763,7 +800,8 @@
       "examples": [
         {
           "text": "我喜欢在手机上看电子书。",
-          "translation": "휴대전화로 전자책 읽는 것을 좋아해요."
+          "translation": "휴대전화로 전자책 읽는 것을 좋아해요.",
+          "pronunciation": "wǒ xǐhuan zài shǒujī shàng kàn diànzǐshū"
         }
       ]
     },
@@ -783,7 +821,8 @@
       "examples": [
         {
           "text": "太阳从东边出来。",
-          "translation": "해는 동쪽에서 떠요."
+          "translation": "해는 동쪽에서 떠요.",
+          "pronunciation": "tàiyang cóng dōngbian chūlái"
         }
       ]
     },
@@ -803,7 +842,8 @@
       "examples": [
         {
           "text": "他家在中国东北。",
-          "translation": "그의 집은 중국 동북 지역에 있어요."
+          "translation": "그의 집은 중국 동북 지역에 있어요.",
+          "pronunciation": "tājiā zài zhōngguó dōngběi"
         }
       ]
     },
@@ -823,7 +863,8 @@
       "examples": [
         {
           "text": "太阳从东方出来。",
-          "translation": "해는 동쪽에서 떠요."
+          "translation": "해는 동쪽에서 떠요.",
+          "pronunciation": "tàiyang cóng dōngfāng chūlái"
         }
       ]
     },
@@ -843,7 +884,8 @@
       "examples": [
         {
           "text": "学校在公园的东南边。",
-          "translation": "학교는 공원 남동쪽에 있어요."
+          "translation": "학교는 공원 남동쪽에 있어요.",
+          "pronunciation": "xuéxiào zài gōngyuán de dōngnán biān"
         }
       ]
     },
@@ -863,7 +905,8 @@
       "examples": [
         {
           "text": "冬天这里常常下雪。",
-          "translation": "겨울에는 여기에 자주 눈이 와요."
+          "translation": "겨울에는 여기에 자주 눈이 와요.",
+          "pronunciation": "dōngtiān zhèlǐ chángcháng xiàxuě"
         }
       ]
     },
@@ -883,7 +926,8 @@
       "examples": [
         {
           "text": "你最喜欢什么动物？",
-          "translation": "어떤 동물을 가장 좋아해요?"
+          "translation": "어떤 동물을 가장 좋아해요?",
+          "pronunciation": "nǐ zuì xǐhuan shénme dòngwù"
         }
       ]
     },
@@ -903,7 +947,8 @@
       "examples": [
         {
           "text": "周末我们带孩子去动物园。",
-          "translation": "주말에 아이를 데리고 동물원에 가요."
+          "translation": "주말에 아이를 데리고 동물원에 가요.",
+          "pronunciation": "zhōumò wǒmen dài háizi qù dòngwùyuán"
         }
       ]
     },
@@ -923,7 +968,8 @@
       "examples": [
         {
           "text": "夏天穿短裤比较凉快。",
-          "translation": "여름에 반바지를 입으면 비교적 시원해요."
+          "translation": "여름에 반바지를 입으면 비교적 시원해요.",
+          "pronunciation": "xiàtiān chuān duǎnkù bǐjiào liángkuài"
         }
       ]
     },
@@ -943,7 +989,8 @@
       "examples": [
         {
           "text": "我的耳朵有点儿疼。",
-          "translation": "귀가 조금 아파요."
+          "translation": "귀가 조금 아파요.",
+          "pronunciation": "wǒ de ěrduo yǒudiǎnr téng"
         }
       ]
     },
@@ -963,7 +1010,8 @@
       "examples": [
         {
           "text": "我用耳机听汉语。",
-          "translation": "이어폰으로 중국어를 들어요."
+          "translation": "이어폰으로 중국어를 들어요.",
+          "pronunciation": "wǒ yòng ěrjī tīng hànyǔ"
         }
       ]
     },
@@ -983,7 +1031,8 @@
       "examples": [
         {
           "text": "家里没有饭，我吃了一包方便面。",
-          "translation": "집에 밥이 없어서 라면 한 봉지를 먹었어요."
+          "translation": "집에 밥이 없어서 라면 한 봉지를 먹었어요.",
+          "pronunciation": "jiālǐ méiyǒu fàn, wǒ chī le yì bāo fāngbiànmiàn"
         }
       ]
     },
@@ -1003,7 +1052,8 @@
       "examples": [
         {
           "text": "你有什么好的学习方法？",
-          "translation": "좋은 공부 방법이 있나요?"
+          "translation": "좋은 공부 방법이 있나요?",
+          "pronunciation": "nǐ yǒu shénme hǎo de xuéxí fāngfǎ"
         }
       ]
     },
@@ -1023,7 +1073,8 @@
       "examples": [
         {
           "text": "请告诉我车站在哪个方向。",
-          "translation": "역이 어느 방향에 있는지 알려 주세요."
+          "translation": "역이 어느 방향에 있는지 알려 주세요.",
+          "pronunciation": "qǐng gàosu wǒ chēzhàn zài nǎ ge fāngxiàng"
         }
       ]
     },
@@ -1043,7 +1094,8 @@
       "examples": [
         {
           "text": "他们买了新房子。",
-          "translation": "그들은 새 집을 샀어요."
+          "translation": "그들은 새 집을 샀어요.",
+          "pronunciation": "tāmen mǎi le xīn fángzi"
         }
       ]
     },
@@ -1063,7 +1115,8 @@
       "examples": [
         {
           "text": "今天风很大，外面有点儿冷。",
-          "translation": "오늘 바람이 많이 불어 밖이 조금 추워요."
+          "translation": "오늘 바람이 많이 불어 밖이 조금 추워요.",
+          "pronunciation": "jīntiān fēng hěn dà, wàimiàn yǒudiǎnr lěng"
         }
       ]
     },
@@ -1083,7 +1136,8 @@
       "examples": [
         {
           "text": "这对夫妻在中国生活了十年。",
-          "translation": "이 부부는 중국에서 10년을 살았어요."
+          "translation": "이 부부는 중국에서 10년을 살았어요.",
+          "pronunciation": "zhè duì fūqī zài zhōngguó shēnghuó le shínián"
         }
       ]
     },
@@ -1103,7 +1157,8 @@
       "examples": [
         {
           "text": "附近有药店吗？",
-          "translation": "근처에 약국이 있나요?"
+          "translation": "근처에 약국이 있나요?",
+          "pronunciation": "fùjìn yǒu yàodiàn ma"
         }
       ]
     },
@@ -1123,7 +1178,8 @@
       "examples": [
         {
           "text": "我感冒了，想在家休息。",
-          "translation": "감기에 걸려 집에서 쉬고 싶어요."
+          "translation": "감기에 걸려 집에서 쉬고 싶어요.",
+          "pronunciation": "wǒ gǎnmào le, xiǎng zài jiā xiūxi"
         }
       ]
     },
@@ -1143,7 +1199,8 @@
       "examples": [
         {
           "text": "刚才是谁给我打电话？",
-          "translation": "방금 누가 제게 전화했어요?"
+          "translation": "방금 누가 제게 전화했어요?",
+          "pronunciation": "gāngcái shì shuí gěi wǒ dǎ diànhuà"
         }
       ]
     },
@@ -1163,7 +1220,8 @@
       "examples": [
         {
           "text": "坐高铁去比坐汽车快。",
-          "translation": "고속철도로 가는 것이 자동차로 가는 것보다 빨라요."
+          "translation": "고속철도로 가는 것이 자동차로 가는 것보다 빨라요.",
+          "pronunciation": "zuò gāotiě qù bǐ zuò qìchē kuài"
         }
       ]
     },
@@ -1183,7 +1241,8 @@
       "examples": [
         {
           "text": "我每天去公园锻炼。",
-          "translation": "매일 공원에 운동하러 가요."
+          "translation": "매일 공원에 운동하러 가요.",
+          "pronunciation": "wǒ měitiān qù gōngyuán duànliàn"
         }
       ]
     },
@@ -1203,7 +1262,8 @@
       "examples": [
         {
           "text": "工作日我没有时间旅游。",
-          "translation": "평일에는 여행할 시간이 없어요."
+          "translation": "평일에는 여행할 시간이 없어요.",
+          "pronunciation": "gōngzuòrì wǒ méiyǒu shíjiān lǚyóu"
         }
       ]
     },
@@ -1223,7 +1283,8 @@
       "examples": [
         {
           "text": "这个故事很有意思。",
-          "translation": "이 이야기는 아주 재미있어요."
+          "translation": "이 이야기는 아주 재미있어요.",
+          "pronunciation": "zhè ge gùshi hěn yǒuyìsi"
         }
       ]
     },
@@ -1243,7 +1304,8 @@
       "examples": [
         {
           "text": "这件事跟我没有关系。",
-          "translation": "이 일은 저와 관계없어요."
+          "translation": "이 일은 저와 관계없어요.",
+          "pronunciation": "zhè jiàn shì gēn wǒ méiyǒu guānxi"
         }
       ]
     },
@@ -1263,7 +1325,8 @@
       "examples": [
         {
           "text": "你去过几个国家？",
-          "translation": "몇 개의 나라에 가 봤어요?"
+          "translation": "몇 개의 나라에 가 봤어요?",
+          "pronunciation": "nǐ qù guo jǐ ge guójiā"
         }
       ]
     },
@@ -1283,7 +1346,8 @@
       "examples": [
         {
           "text": "这里过去是一个小城市。",
-          "translation": "여기는 예전에 작은 도시였어요."
+          "translation": "여기는 예전에 작은 도시였어요.",
+          "pronunciation": "zhèlǐ guòqù shì yí ge xiǎo chéngshì"
         }
       ]
     },
@@ -1303,7 +1367,8 @@
       "examples": [
         {
           "text": "我喜欢去海边玩儿。",
-          "translation": "저는 바닷가에 놀러 가는 것을 좋아해요."
+          "translation": "저는 바닷가에 놀러 가는 것을 좋아해요.",
+          "pronunciation": "wǒ xǐhuan qù hǎibiān wánr"
         }
       ]
     },
@@ -1323,7 +1388,8 @@
       "examples": [
         {
           "text": "请告诉我你的电话号码。",
-          "translation": "전화번호를 알려 주세요."
+          "translation": "전화번호를 알려 주세요.",
+          "pronunciation": "qǐng gàosu wǒ nǐ de diànhuà hàomǎ"
         }
       ]
     },
@@ -1343,7 +1409,8 @@
       "examples": [
         {
           "text": "这条河很长。",
-          "translation": "이 강은 길어요."
+          "translation": "이 강은 길어요.",
+          "pronunciation": "zhè tiáo hé hěn cháng"
         }
       ]
     },
@@ -1363,7 +1430,8 @@
       "examples": [
         {
           "text": "老师把句子写在黑板上。",
-          "translation": "선생님이 문장을 칠판에 적어요."
+          "translation": "선생님이 문장을 칠판에 적어요.",
+          "pronunciation": "lǎoshī bǎ jùzi xiě zài hēibǎn shàng"
         }
       ]
     },
@@ -1383,7 +1451,8 @@
       "examples": [
         {
           "text": "前面有红绿灯，请小心。",
-          "translation": "앞에 신호등이 있으니 조심하세요."
+          "translation": "앞에 신호등이 있으니 조심하세요.",
+          "pronunciation": "qiánmiàn yǒu hóng-lǜdēng, qǐng xiǎoxīn"
         }
       ]
     },
@@ -1403,7 +1472,8 @@
       "examples": [
         {
           "text": "我后来才知道这件事。",
-          "translation": "저는 나중에서야 이 일을 알았어요."
+          "translation": "저는 나중에서야 이 일을 알았어요.",
+          "pronunciation": "wǒ hòulái cái zhīdào zhè jiàn shì"
         }
       ]
     },
@@ -1423,7 +1493,8 @@
       "examples": [
         {
           "text": "我打算后年去中国留学。",
-          "translation": "내후년에 중국으로 유학 갈 계획이에요."
+          "translation": "내후년에 중국으로 유학 갈 계획이에요.",
+          "pronunciation": "wǒ dǎsuàn hòunián qù zhōngguó liúxué"
         }
       ]
     },
@@ -1443,7 +1514,8 @@
       "examples": [
         {
           "text": "后天我们一起去看电影吧。",
-          "translation": "모레 같이 영화 보러 가요."
+          "translation": "모레 같이 영화 보러 가요.",
+          "pronunciation": "hòutiān wǒmen yìqǐ qù kàn diànyǐng ba"
         }
       ]
     },
@@ -1463,7 +1535,8 @@
       "examples": [
         {
           "text": "请把护照给我看一下。",
-          "translation": "여권을 좀 보여 주세요."
+          "translation": "여권을 좀 보여 주세요.",
+          "pronunciation": "qǐng bǎ hùzhào gěi wǒ kàn yíxià"
         }
       ]
     },
@@ -1483,7 +1556,8 @@
       "examples": [
         {
           "text": "花园里有很多漂亮的花。",
-          "translation": "정원에 예쁜 꽃이 많아요."
+          "translation": "정원에 예쁜 꽃이 많아요.",
+          "pronunciation": "huāyuán lǐ yǒu hěn duō piàoliang de huā"
         }
       ]
     },
@@ -1503,7 +1577,8 @@
       "examples": [
         {
           "text": "她的爸爸是一位画家。",
-          "translation": "그녀의 아버지는 화가세요."
+          "translation": "그녀의 아버지는 화가세요.",
+          "pronunciation": "tā de bàba shì yí wèi huàjiā"
         }
       ]
     },
@@ -1523,7 +1598,8 @@
       "examples": [
         {
           "text": "这里的生活环境很好。",
-          "translation": "이곳 생활 환경은 좋아요."
+          "translation": "이곳 생활 환경은 좋아요.",
+          "pronunciation": "zhèlǐ de shēnghuó huánjìng hěn hǎo"
         }
       ]
     },
@@ -1543,7 +1619,8 @@
       "examples": [
         {
           "text": "我想买一个黄色的书包。",
-          "translation": "노란색 책가방을 사고 싶어요."
+          "translation": "노란색 책가방을 사고 싶어요.",
+          "pronunciation": "wǒ xiǎng mǎi yí ge huángsè de shūbāo"
         }
       ]
     },
@@ -1563,7 +1640,8 @@
       "examples": [
         {
           "text": "下午我有一个会。",
-          "translation": "오후에 회의가 하나 있어요."
+          "translation": "오후에 회의가 하나 있어요.",
+          "pronunciation": "xiàwǔ wǒ yǒu yí ge huì"
         }
       ]
     },
@@ -1583,7 +1661,8 @@
       "examples": [
         {
           "text": "会议什么时候结束？",
-          "translation": "회의는 언제 끝나요?"
+          "translation": "회의는 언제 끝나요?",
+          "pronunciation": "huìyì shénme shíhou jiéshù"
         }
       ]
     },
@@ -1603,7 +1682,8 @@
       "examples": [
         {
           "text": "爷爷家养了很多鸡。",
-          "translation": "할아버지 댁에는 닭을 많이 키워요."
+          "translation": "할아버지 댁에는 닭을 많이 키워요.",
+          "pronunciation": "yéye jiāyǎng le hěn duō jī"
         }
       ]
     },
@@ -1623,7 +1703,8 @@
       "examples": [
         {
           "text": "有机会我想再去中国。",
-          "translation": "기회가 있으면 다시 중국에 가고 싶어요."
+          "translation": "기회가 있으면 다시 중국에 가고 싶어요.",
+          "pronunciation": "yǒu jīhuì wǒ xiǎng zài qù zhōngguó"
         }
       ]
     },
@@ -1643,7 +1724,8 @@
       "examples": [
         {
           "text": "我喜欢春季的天气。",
-          "translation": "저는 봄 날씨를 좋아해요."
+          "translation": "저는 봄 날씨를 좋아해요.",
+          "pronunciation": "wǒ xǐhuan chūnjì de tiānqì"
         }
       ]
     },
@@ -1663,7 +1745,8 @@
       "examples": [
         {
           "text": "你最喜欢哪个季节？",
-          "translation": "어느 계절을 가장 좋아해요?"
+          "translation": "어느 계절을 가장 좋아해요?",
+          "pronunciation": "nǐ zuì xǐhuan nǎ ge jìjié"
         }
       ]
     },
@@ -1683,7 +1766,8 @@
       "examples": [
         {
           "text": "假期我们准备去南方旅游。",
-          "translation": "휴가에 남쪽으로 여행 갈 준비를 해요."
+          "translation": "휴가에 남쪽으로 여행 갈 준비를 해요.",
+          "pronunciation": "jiàqī wǒmen zhǔnbèi qù nánfāng lǚyóu"
         }
       ]
     },
@@ -1703,7 +1787,8 @@
       "examples": [
         {
           "text": "走了一天，我的脚很疼。",
-          "translation": "하루 종일 걸어서 발이 많이 아파요."
+          "translation": "하루 종일 걸어서 발이 많이 아파요.",
+          "pronunciation": "zǒu le yìtiān, wǒ de jiǎo hěn téng"
         }
       ]
     },
@@ -1723,7 +1808,8 @@
       "examples": [
         {
           "text": "这条街上有很多饭馆。",
-          "translation": "이 거리에는 식당이 많아요."
+          "translation": "이 거리에는 식당이 많아요.",
+          "pronunciation": "zhè tiáo jiēshàng yǒu hěn duō fànguǎn"
         }
       ]
     },
@@ -1743,7 +1829,8 @@
       "examples": [
         {
           "text": "你喜欢看什么电视节目？",
-          "translation": "어떤 TV 프로그램을 좋아해요?"
+          "translation": "어떤 TV 프로그램을 좋아해요?",
+          "pronunciation": "nǐ xǐhuan kàn shénme diànshì jiémù"
         }
       ]
     },
@@ -1763,7 +1850,8 @@
       "examples": [
         {
           "text": "我们一起过这个节日吧。",
-          "translation": "우리 이 명절을 함께 보내요."
+          "translation": "우리 이 명절을 함께 보내요.",
+          "pronunciation": "wǒmen yìqǐ guò zhè ge jiérì ba"
         }
       ]
     },
@@ -1783,7 +1871,8 @@
       "examples": [
         {
           "text": "她们是姐妹，长得很像。",
-          "translation": "그녀들은 자매라서 생김새가 비슷해요."
+          "translation": "그녀들은 자매라서 생김새가 비슷해요.",
+          "pronunciation": "tāmen shì jiěmèi, zhǎng de hěn xiàng"
         }
       ]
     },
@@ -1803,7 +1892,8 @@
       "examples": [
         {
           "text": "经理正在开会。",
-          "translation": "매니저는 회의 중이에요."
+          "translation": "매니저는 회의 중이에요.",
+          "pronunciation": "jīnglǐ zhèngzài kāihuì"
         }
       ]
     },
@@ -1823,7 +1913,8 @@
       "examples": [
         {
           "text": "我不喝酒，只喝茶。",
-          "translation": "저는 술은 안 마시고 차만 마셔요."
+          "translation": "저는 술은 안 마시고 차만 마셔요.",
+          "pronunciation": "wǒ bù hē jiǔ, zhǐ hē chá"
         }
       ]
     },
@@ -1843,7 +1934,8 @@
       "examples": [
         {
           "text": "这个句子是什么意思？",
-          "translation": "이 문장은 무슨 뜻이에요?"
+          "translation": "이 문장은 무슨 뜻이에요?",
+          "pronunciation": "zhè ge jùzi shì shénme yìsi"
         }
       ]
     },
@@ -1863,7 +1955,8 @@
       "examples": [
         {
           "text": "我可以用银行卡吗？",
-          "translation": "은행 카드를 사용할 수 있나요?"
+          "translation": "은행 카드를 사용할 수 있나요?",
+          "pronunciation": "wǒ kěyǐ yòng yínhángkǎ ma"
         }
       ]
     },
@@ -1883,7 +1976,8 @@
       "examples": [
         {
           "text": "请打开课本第十页。",
-          "translation": "교과서 10쪽을 펴세요."
+          "translation": "교과서 10쪽을 펴세요.",
+          "pronunciation": "qǐng dǎkāi kèběn dì shí yè"
         }
       ]
     },
@@ -1903,7 +1997,8 @@
       "examples": [
         {
           "text": "今天家里来了两位客人。",
-          "translation": "오늘 집에 손님 두 분이 왔어요."
+          "translation": "오늘 집에 손님 두 분이 왔어요.",
+          "pronunciation": "jīntiān jiālǐ lái le liǎng wèi kèrén"
         }
       ]
     },
@@ -1923,7 +2018,8 @@
       "examples": [
         {
           "text": "请把课文读一遍。",
-          "translation": "본문을 한 번 읽어 주세요."
+          "translation": "본문을 한 번 읽어 주세요.",
+          "pronunciation": "qǐng bǎ kèwén dú yí biàn"
         }
       ]
     },
@@ -1943,7 +2039,8 @@
       "examples": [
         {
           "text": "房间太热了，请打开空调。",
-          "translation": "방이 너무 더워요. 에어컨을 켜 주세요."
+          "translation": "방이 너무 더워요. 에어컨을 켜 주세요.",
+          "pronunciation": "fángjiān tài rè le, qǐng dǎkāi kōngtiáo"
         }
       ]
     },
@@ -1963,7 +2060,8 @@
       "examples": [
         {
           "text": "请给我一双筷子。",
-          "translation": "젓가락 한 벌 주세요."
+          "translation": "젓가락 한 벌 주세요.",
+          "pronunciation": "qǐng gěi wǒ yì shuāng kuàizi"
         }
       ]
     },
@@ -1983,7 +2081,8 @@
       "examples": [
         {
           "text": "我想买两瓶矿泉水。",
-          "translation": "생수 두 병을 사고 싶어요."
+          "translation": "생수 두 병을 사고 싶어요.",
+          "pronunciation": "wǒ xiǎng mǎi liǎng píng kuàngquánshuǐ"
         }
       ]
     },
@@ -2003,7 +2102,8 @@
       "examples": [
         {
           "text": "那位老人每天在公园锻炼。",
-          "translation": "저 노인은 매일 공원에서 운동하세요."
+          "translation": "저 노인은 매일 공원에서 운동하세요.",
+          "pronunciation": "nà wèi lǎorén měitiān zài gōngyuán duànliàn"
         }
       ]
     },
@@ -2023,7 +2123,8 @@
       "examples": [
         {
           "text": "这是朋友送给我的礼物。",
-          "translation": "친구가 제게 준 선물이에요."
+          "translation": "친구가 제게 준 선물이에요.",
+          "pronunciation": "zhè shì péngyou sònggěi wǒ de lǐwù"
         }
       ]
     },
@@ -2043,7 +2144,8 @@
       "examples": [
         {
           "text": "我对中国历史很感兴趣。",
-          "translation": "저는 중국 역사에 관심이 많아요."
+          "translation": "저는 중국 역사에 관심이 많아요.",
+          "pronunciation": "wǒ duì zhōngguó lìshǐ hěn gǎnxìngqù"
         }
       ]
     },
@@ -2063,7 +2165,8 @@
       "examples": [
         {
           "text": "请先洗脸，再吃早饭。",
-          "translation": "먼저 세수하고 아침을 드세요."
+          "translation": "먼저 세수하고 아침을 드세요.",
+          "pronunciation": "qǐng xiān xǐliǎn, zài chī zǎofàn"
         }
       ]
     },
@@ -2083,7 +2186,8 @@
       "examples": [
         {
           "text": "我的邻居很热情。",
-          "translation": "제 이웃은 매우 친절해요."
+          "translation": "제 이웃은 매우 친절해요.",
+          "pronunciation": "wǒ de línjū hěn rèqíng"
         }
       ]
     },
@@ -2103,7 +2207,8 @@
       "examples": [
         {
           "text": "我们班有很多留学生。",
-          "translation": "우리 반에는 유학생이 많아요."
+          "translation": "우리 반에는 유학생이 많아요.",
+          "pronunciation": "wǒmen bān yǒu hěn duō liúxuéshēng"
         }
       ]
     },
@@ -2123,7 +2228,8 @@
       "examples": [
         {
           "text": "电梯坏了，我们走楼梯吧。",
-          "translation": "엘리베이터가 고장 났으니 계단으로 가요."
+          "translation": "엘리베이터가 고장 났으니 계단으로 가요.",
+          "pronunciation": "diàntī huài le, wǒmen zǒu lóutī ba"
         }
       ]
     },
@@ -2143,7 +2249,8 @@
       "examples": [
         {
           "text": "路边有一家小饭馆。",
-          "translation": "길가에 작은 식당이 하나 있어요."
+          "translation": "길가에 작은 식당이 하나 있어요.",
+          "pronunciation": "lùbiān yǒu yì jiā xiǎo fànguǎn"
         }
       ]
     },
@@ -2163,7 +2270,8 @@
       "examples": [
         {
           "text": "到了路口往左走。",
-          "translation": "교차로에 도착하면 왼쪽으로 가세요."
+          "translation": "교차로에 도착하면 왼쪽으로 가세요.",
+          "pronunciation": "dào le lùkǒu wǎng zuǒ zǒu"
         }
       ]
     },
@@ -2183,7 +2291,8 @@
       "examples": [
         {
           "text": "我小时候学过骑马。",
-          "translation": "저는 어릴 때 승마를 배운 적이 있어요."
+          "translation": "저는 어릴 때 승마를 배운 적이 있어요.",
+          "pronunciation": "wǒ xiǎo shíhou xué guo qímǎ"
         }
       ]
     },
@@ -2203,7 +2312,8 @@
       "examples": [
         {
           "text": "过马路时一定要小心。",
-          "translation": "길을 건널 때 반드시 조심해야 해요."
+          "translation": "길을 건널 때 반드시 조심해야 해요.",
+          "pronunciation": "guò mǎlù shí yídìng yào xiǎoxīn"
         }
       ]
     },
@@ -2223,7 +2333,8 @@
       "examples": [
         {
           "text": "他站在我面前。",
-          "translation": "그가 제 앞에 서 있어요."
+          "translation": "그가 제 앞에 서 있어요.",
+          "pronunciation": "tā zhàn zài wǒ miànqián"
         }
       ]
     },
@@ -2243,7 +2354,8 @@
       "examples": [
         {
           "text": "请把名字写在名单上。",
-          "translation": "명단에 이름을 써 주세요."
+          "translation": "명단에 이름을 써 주세요.",
+          "pronunciation": "qǐng bǎ míngzi xiě zài míngdān shàng"
         }
       ]
     },
@@ -2263,7 +2375,8 @@
       "examples": [
         {
           "text": "这位画家是一位名人。",
-          "translation": "이 화가는 유명인이에요."
+          "translation": "이 화가는 유명인이에요.",
+          "pronunciation": "zhè wèi huàjiā shì yí wèi míngrén"
         }
       ]
     },
@@ -2283,7 +2396,8 @@
       "examples": [
         {
           "text": "学校在公园南边。",
-          "translation": "학교는 공원 남쪽에 있어요."
+          "translation": "학교는 공원 남쪽에 있어요.",
+          "pronunciation": "xuéxiào zài gōngyuán nánbiān"
         }
       ]
     },
@@ -2303,7 +2417,8 @@
       "examples": [
         {
           "text": "南方的冬天没有那么冷。",
-          "translation": "남쪽 지방의 겨울은 그렇게 춥지 않아요."
+          "translation": "남쪽 지방의 겨울은 그렇게 춥지 않아요.",
+          "pronunciation": "nánfāng de dōngtiān méiyǒu nàme lěng"
         }
       ]
     },
@@ -2323,7 +2438,8 @@
       "examples": [
         {
           "text": "那个男人是我的邻居。",
-          "translation": "저 남자는 제 이웃이에요."
+          "translation": "저 남자는 제 이웃이에요.",
+          "pronunciation": "nà ge nánrén shì wǒ de línjū"
         }
       ]
     },
@@ -2343,7 +2459,8 @@
       "examples": [
         {
           "text": "我们班有十个男生。",
-          "translation": "우리 반에는 남학생이 열 명 있어요."
+          "translation": "우리 반에는 남학생이 열 명 있어요.",
+          "pronunciation": "wǒmen bān yǒu shí ge nánshēng"
         }
       ]
     },
@@ -2363,7 +2480,8 @@
       "examples": [
         {
           "text": "我们终于解决了这个难题。",
-          "translation": "우리는 마침내 이 어려운 문제를 해결했어요."
+          "translation": "우리는 마침내 이 어려운 문제를 해결했어요.",
+          "pronunciation": "wǒmen zhōngyú jiějué le zhè ge nántí"
         }
       ]
     },
@@ -2383,7 +2501,8 @@
       "examples": [
         {
           "text": "你上几年级？",
-          "translation": "몇 학년이에요?"
+          "translation": "몇 학년이에요?",
+          "pronunciation": "nǐ shàng jǐ niánjí"
         }
       ]
     },
@@ -2403,7 +2522,8 @@
       "examples": [
         {
           "text": "我爷爷家养了两头牛。",
-          "translation": "할아버지 댁에서 소 두 마리를 키워요."
+          "translation": "할아버지 댁에서 소 두 마리를 키워요.",
+          "pronunciation": "wǒ yéye jiāyǎng le liǎng tóu niú"
         }
       ]
     },
@@ -2423,7 +2543,8 @@
       "examples": [
         {
           "text": "那个女人是我的同事。",
-          "translation": "저 여자는 제 동료예요."
+          "translation": "저 여자는 제 동료예요.",
+          "pronunciation": "nà ge nǚrén shì wǒ de tóngshì"
         }
       ]
     },
@@ -2443,7 +2564,8 @@
       "examples": [
         {
           "text": "我们班的女生都喜欢运动。",
-          "translation": "우리 반 여학생들은 모두 운동을 좋아해요."
+          "translation": "우리 반 여학생들은 모두 운동을 좋아해요.",
+          "pronunciation": "wǒmen bān de nǚshēng dōu xǐhuan yùndòng"
         }
       ]
     },
@@ -2463,7 +2585,8 @@
       "examples": [
         {
           "text": "请把水果放在盘子里。",
-          "translation": "과일을 접시에 담아 주세요."
+          "translation": "과일을 접시에 담아 주세요.",
+          "pronunciation": "qǐng bǎ shuǐguǒ fàng zài pánzi lǐ"
         }
       ]
     },
@@ -2483,7 +2606,8 @@
       "examples": [
         {
           "text": "你喝啤酒还是茶？",
-          "translation": "맥주를 마실래요, 차를 마실래요?"
+          "translation": "맥주를 마실래요, 차를 마실래요?",
+          "pronunciation": "nǐ hē píjiǔ háishi chá"
         }
       ]
     },
@@ -2503,7 +2627,8 @@
       "examples": [
         {
           "text": "你平时怎么学习汉语？",
-          "translation": "평소에 중국어를 어떻게 공부해요?"
+          "translation": "평소에 중국어를 어떻게 공부해요?",
+          "pronunciation": "nǐ píngshí zěnme xuéxí hànyǔ"
         }
       ]
     },
@@ -2523,7 +2648,8 @@
       "examples": [
         {
           "text": "瓶子里还有一点儿水。",
-          "translation": "병에 물이 조금 남아 있어요."
+          "translation": "병에 물이 조금 남아 있어요.",
+          "pronunciation": "píngzi lǐ hái yǒu yìdiǎnr shuǐ"
         }
       ]
     },
@@ -2543,7 +2669,8 @@
       "examples": [
         {
           "text": "路上的汽车越来越多。",
-          "translation": "도로의 자동차가 점점 많아져요."
+          "translation": "도로의 자동차가 점점 많아져요.",
+          "pronunciation": "lùshàng de qìchē yuèláiyuè duō"
         }
       ]
     },
@@ -2563,7 +2690,8 @@
       "examples": [
         {
           "text": "请用铅笔写你的名字。",
-          "translation": "연필로 이름을 써 주세요."
+          "translation": "연필로 이름을 써 주세요.",
+          "pronunciation": "qǐng yòng qiānbǐ xiě nǐ de míngzi"
         }
       ]
     },
@@ -2583,7 +2711,8 @@
       "examples": [
         {
           "text": "我前年去过中国旅游。",
-          "translation": "저는 재작년에 중국으로 여행 간 적이 있어요."
+          "translation": "저는 재작년에 중국으로 여행 간 적이 있어요.",
+          "pronunciation": "wǒ qiánnián qù guo zhōngguó lǚyóu"
         }
       ]
     },
@@ -2603,7 +2732,8 @@
       "examples": [
         {
           "text": "前天我和朋友一起吃饭了。",
-          "translation": "그저께 친구와 같이 밥을 먹었어요."
+          "translation": "그저께 친구와 같이 밥을 먹었어요.",
+          "pronunciation": "qiántiān wǒ hé péngyou yìqǐ chī fàn le"
         }
       ]
     },
@@ -2623,7 +2753,8 @@
       "examples": [
         {
           "text": "秋天的天气不冷也不热。",
-          "translation": "가을 날씨는 춥지도 덥지도 않아요."
+          "translation": "가을 날씨는 춥지도 덥지도 않아요.",
+          "pronunciation": "qiūtiān de tiānqì bù lěng yě bú rè"
         }
       ]
     },
@@ -2643,7 +2774,8 @@
       "examples": [
         {
           "text": "学生们在球场上打篮球。",
-          "translation": "학생들이 경기장에서 농구를 해요."
+          "translation": "학생들이 경기장에서 농구를 해요.",
+          "pronunciation": "xuésheng men zài qiúchǎng shàng dǎ lánqiú"
         }
       ]
     },
@@ -2663,7 +2795,8 @@
       "examples": [
         {
           "text": "这条裙子比那条好看。",
-          "translation": "이 치마가 저 치마보다 예뻐요."
+          "translation": "이 치마가 저 치마보다 예뻐요.",
+          "pronunciation": "zhè tiáo qúnzi bǐ nà tiáo hǎokàn"
         }
       ]
     },
@@ -2683,7 +2816,8 @@
       "examples": [
         {
           "text": "外面下雨了，记得带伞。",
-          "translation": "밖에 비가 오니 우산을 챙기세요."
+          "translation": "밖에 비가 오니 우산을 챙기세요.",
+          "pronunciation": "wàimiàn xià yǔ le, jìde dài sǎn"
         }
       ]
     },
@@ -2703,7 +2837,8 @@
       "examples": [
         {
           "text": "爸爸坐在沙发上看报纸。",
-          "translation": "아빠가 소파에 앉아 신문을 읽으세요."
+          "translation": "아빠가 소파에 앉아 신문을 읽으세요.",
+          "pronunciation": "bàba zuò zài shāfā shàng kàn bàozhǐ"
         }
       ]
     },
@@ -2723,7 +2858,8 @@
       "examples": [
         {
           "text": "我们周末去山上玩儿吧。",
-          "translation": "주말에 산에 놀러 가요."
+          "translation": "주말에 산에 놀러 가요.",
+          "pronunciation": "wǒmen zhōumò qù shān shàng wánr ba"
         }
       ]
     },
@@ -2743,7 +2879,8 @@
       "examples": [
         {
           "text": "这件上衣有点儿大。",
-          "translation": "이 상의는 조금 커요."
+          "translation": "이 상의는 조금 커요.",
+          "pronunciation": "zhè jiàn shàngyī yǒudiǎnr dà"
         }
       ]
     },
@@ -2763,7 +2900,8 @@
       "examples": [
         {
           "text": "请给我一个勺子。",
-          "translation": "숟가락 하나 주세요."
+          "translation": "숟가락 하나 주세요.",
+          "pronunciation": "qǐng gěi wǒ yí ge sháozi"
         }
       ]
     },
@@ -2783,7 +2921,8 @@
       "examples": [
         {
           "text": "朋友一直在我身边。",
-          "translation": "친구는 계속 제 곁에 있었어요."
+          "translation": "친구는 계속 제 곁에 있었어요.",
+          "pronunciation": "péngyou yìzhí zài wǒ shēnbiān"
         }
       ]
     },
@@ -2803,7 +2942,8 @@
       "examples": [
         {
           "text": "你的身高是多少？",
-          "translation": "키가 얼마나 돼요?"
+          "translation": "키가 얼마나 돼요?",
+          "pronunciation": "nǐ de shēngāo shì duōshǎo"
         }
       ]
     },
@@ -2823,7 +2963,8 @@
       "examples": [
         {
           "text": "他大声地叫了我的名字。",
-          "translation": "그는 큰 소리로 제 이름을 불렀어요."
+          "translation": "그는 큰 소리로 제 이름을 불렀어요.",
+          "pronunciation": "tā dàshēng de jiào le wǒ de míngzi"
         }
       ]
     },
@@ -2843,7 +2984,8 @@
       "examples": [
         {
           "text": "我很喜欢在这里的生活。",
-          "translation": "이곳에서의 생활이 마음에 들어요."
+          "translation": "이곳에서의 생활이 마음에 들어요.",
+          "pronunciation": "wǒ hěn xǐhuan zài zhèlǐ de shēnghuó"
         }
       ]
     },
@@ -2863,7 +3005,8 @@
       "examples": [
         {
           "text": "你的声音很好听。",
-          "translation": "당신의 목소리는 듣기 좋아요."
+          "translation": "당신의 목소리는 듣기 좋아요.",
+          "pronunciation": "nǐ de shēngyīn hěn hǎotīng"
         }
       ]
     },
@@ -2883,7 +3026,8 @@
       "examples": [
         {
           "text": "我住在北京市。",
-          "translation": "저는 베이징시에 살아요."
+          "translation": "저는 베이징시에 살아요.",
+          "pronunciation": "wǒ zhù zài běijīngshì"
         }
       ]
     },
@@ -2903,7 +3047,8 @@
       "examples": [
         {
           "text": "会议室在哪里？",
-          "translation": "회의실은 어디에 있나요?"
+          "translation": "회의실은 어디에 있나요?",
+          "pronunciation": "huìyìshì zài nǎlǐ"
         }
       ]
     },
@@ -2923,7 +3068,8 @@
       "examples": [
         {
           "text": "我想去世界上很多地方旅游。",
-          "translation": "세계 여러 곳으로 여행 가고 싶어요."
+          "translation": "세계 여러 곳으로 여행 가고 싶어요.",
+          "pronunciation": "wǒ xiǎng qù shìjiè shàng hěn duō dìfang lǚyóu"
         }
       ]
     },
@@ -2943,7 +3089,8 @@
       "examples": [
         {
           "text": "叔叔每天去公园运动。",
-          "translation": "삼촌은 매일 공원에 운동하러 가요."
+          "translation": "삼촌은 매일 공원에 운동하러 가요.",
+          "pronunciation": "shūshu měitiān qù gōngyuán yùndòng"
         }
       ]
     },
@@ -2963,7 +3110,8 @@
       "examples": [
         {
           "text": "公园里有很多树。",
-          "translation": "공원에는 나무가 많아요."
+          "translation": "공원에는 나무가 많아요.",
+          "pronunciation": "gōngyuán lǐ yǒu hěn duō shù"
         }
       ]
     },
@@ -2983,7 +3131,8 @@
       "examples": [
         {
           "text": "我小时候最喜欢数学。",
-          "translation": "저는 어릴 때 수학을 가장 좋아했어요."
+          "translation": "저는 어릴 때 수학을 가장 좋아했어요.",
+          "pronunciation": "wǒ xiǎo shíhou zuì xǐhuan shùxué"
         }
       ]
     },
@@ -3003,7 +3152,8 @@
       "examples": [
         {
           "text": "他的汉语水平提高了。",
-          "translation": "그의 중국어 수준이 향상되었어요."
+          "translation": "그의 중국어 수준이 향상되었어요.",
+          "pronunciation": "tā de hànyǔ shuǐpíng tígāo le"
         }
       ]
     },
@@ -3023,7 +3173,8 @@
       "examples": [
         {
           "text": "请问司机，这里离机场远吗？",
-          "translation": "기사님, 여기서 공항까지 멀어요?"
+          "translation": "기사님, 여기서 공항까지 멀어요?",
+          "pronunciation": "qǐngwèn sījī, zhèlǐ lí jīchǎng yuǎn ma"
         }
       ]
     },
@@ -3043,7 +3194,8 @@
       "examples": [
         {
           "text": "这里四季的天气都很好。",
-          "translation": "이곳은 사계절 날씨가 모두 좋아요."
+          "translation": "이곳은 사계절 날씨가 모두 좋아요.",
+          "pronunciation": "zhèlǐ sìjì de tiānqì dōu hěn hǎo"
         }
       ]
     },
@@ -3063,7 +3215,8 @@
       "examples": [
         {
           "text": "今天太阳出来了。",
-          "translation": "오늘 해가 나왔어요."
+          "translation": "오늘 해가 나왔어요.",
+          "pronunciation": "jīntiān tàiyang chūlái le"
         }
       ]
     },
@@ -3083,7 +3236,8 @@
       "examples": [
         {
           "text": "咖啡里加一点儿糖吧。",
-          "translation": "커피에 설탕을 조금 넣어요."
+          "translation": "커피에 설탕을 조금 넣어요.",
+          "pronunciation": "kāfēi lǐ jiā yìdiǎnr táng ba"
         }
       ]
     },
@@ -3103,7 +3257,8 @@
       "examples": [
         {
           "text": "我最喜欢上体育课。",
-          "translation": "저는 체육 수업을 가장 좋아해요."
+          "translation": "저는 체육 수업을 가장 좋아해요.",
+          "pronunciation": "wǒ zuì xǐhuan shàng tǐyù kè"
         }
       ]
     },
@@ -3123,7 +3278,8 @@
       "examples": [
         {
           "text": "我们在体育馆打篮球。",
-          "translation": "우리는 체육관에서 농구를 해요."
+          "translation": "우리는 체육관에서 농구를 해요.",
+          "pronunciation": "wǒmen zài tǐyùguǎn dǎ lánqiú"
         }
       ]
     },
@@ -3143,7 +3299,8 @@
       "examples": [
         {
           "text": "我和同事一起去吃午饭。",
-          "translation": "동료와 함께 점심을 먹으러 가요."
+          "translation": "동료와 함께 점심을 먹으러 가요.",
+          "pronunciation": "wǒ hé tóngshì yìqǐ qù chī wǔfàn"
         }
       ]
     },
@@ -3163,7 +3320,8 @@
       "examples": [
         {
           "text": "她的头发很长。",
-          "translation": "그녀는 머리카락이 길어요."
+          "translation": "그녀는 머리카락이 길어요.",
+          "pronunciation": "tā de tóufa hěn cháng"
         }
       ]
     },
@@ -3183,7 +3341,8 @@
       "examples": [
         {
           "text": "图书馆几点关门？",
-          "translation": "도서관은 몇 시에 문을 닫나요?"
+          "translation": "도서관은 몇 시에 문을 닫나요?",
+          "pronunciation": "túshūguǎn jǐ diǎn guānmén"
         }
       ]
     },
@@ -3203,7 +3362,8 @@
       "examples": [
         {
           "text": "我走了很久，腿有点儿疼。",
-          "translation": "오래 걸어서 다리가 조금 아파요."
+          "translation": "오래 걸어서 다리가 조금 아파요.",
+          "pronunciation": "wǒ zǒu le hěn jiǔ, tuǐ yǒudiǎnr téng"
         }
       ]
     },
@@ -3223,7 +3383,8 @@
       "examples": [
         {
           "text": "他在外地工作，周末才回家。",
-          "translation": "그는 다른 지역에서 일해서 주말에야 집에 돌아와요."
+          "translation": "그는 다른 지역에서 일해서 주말에야 집에 돌아와요.",
+          "pronunciation": "tā zài wàidì gōngzuò, zhōumò cái huíjiā"
         }
       ]
     },
@@ -3243,7 +3404,8 @@
       "examples": [
         {
           "text": "学好一门外语不容易。",
-          "translation": "외국어 하나를 잘 배우기는 쉽지 않아요."
+          "translation": "외국어 하나를 잘 배우기는 쉽지 않아요.",
+          "pronunciation": "xuéhǎo yì mén wàiyǔ bù róngyì"
         }
       ]
     },
@@ -3263,7 +3425,8 @@
       "examples": [
         {
           "text": "我要一碗面条儿。",
-          "translation": "국수 한 그릇 주세요."
+          "translation": "국수 한 그릇 주세요.",
+          "pronunciation": "wǒ yào yì wǎn miàntiáor"
         }
       ]
     },
@@ -3283,7 +3446,8 @@
       "examples": [
         {
           "text": "学校晚上有一个晚会。",
-          "translation": "학교에서 저녁에 행사가 있어요."
+          "translation": "학교에서 저녁에 행사가 있어요.",
+          "pronunciation": "xuéxiào wǎnshang yǒu yí ge wǎnhuì"
         }
       ]
     },
@@ -3303,7 +3467,8 @@
       "examples": [
         {
           "text": "你会打网球吗？",
-          "translation": "테니스를 칠 줄 알아요?"
+          "translation": "테니스를 칠 줄 알아요?",
+          "pronunciation": "nǐ huì dǎ wǎngqiú ma"
         }
       ]
     },
@@ -3323,7 +3488,8 @@
       "examples": [
         {
           "text": "这个网站可以学汉语。",
-          "translation": "이 웹사이트에서 중국어를 공부할 수 있어요."
+          "translation": "이 웹사이트에서 중국어를 공부할 수 있어요.",
+          "pronunciation": "zhè ge wǎngzhàn kěyǐ xué hànyǔ"
         }
       ]
     },
@@ -3343,7 +3509,8 @@
       "examples": [
         {
           "text": "请问，卫生间在哪里？",
-          "translation": "실례합니다, 화장실은 어디에 있나요?"
+          "translation": "실례합니다, 화장실은 어디에 있나요?",
+          "pronunciation": "qǐngwèn, wèishēngjiān zài nǎlǐ"
         }
       ]
     },
@@ -3363,7 +3530,8 @@
       "examples": [
         {
           "text": "我想了解中国的文化。",
-          "translation": "중국 문화를 알고 싶어요."
+          "translation": "중국 문화를 알고 싶어요.",
+          "pronunciation": "wǒ xiǎng liǎojiě zhōngguó de wénhuà"
         }
       ]
     },
@@ -3383,7 +3551,8 @@
       "examples": [
         {
           "text": "这个屋子又小又冷。",
-          "translation": "이 방은 작고 추워요."
+          "translation": "이 방은 작고 추워요.",
+          "pronunciation": "zhè ge wūzi yòu xiǎo yòu lěng"
         }
       ]
     },
@@ -3403,7 +3572,8 @@
       "examples": [
         {
           "text": "太阳从西边下去了。",
-          "translation": "해가 서쪽으로 졌어요."
+          "translation": "해가 서쪽으로 졌어요.",
+          "pronunciation": "tàiyang cóng xībiān xiàqù le"
         }
       ]
     },
@@ -3423,7 +3593,8 @@
       "examples": [
         {
           "text": "他家在中国西北。",
-          "translation": "그의 집은 중국 서북 지역에 있어요."
+          "translation": "그의 집은 중국 서북 지역에 있어요.",
+          "pronunciation": "tājiā zài zhōngguó xīběi"
         }
       ]
     },
@@ -3443,7 +3614,8 @@
       "examples": [
         {
           "text": "他对西方文化很感兴趣。",
-          "translation": "그는 서양 문화에 관심이 많아요."
+          "translation": "그는 서양 문화에 관심이 많아요.",
+          "pronunciation": "tā duì xīfāng wénhuà hěn gǎnxìngqù"
         }
       ]
     },
@@ -3463,7 +3635,8 @@
       "examples": [
         {
           "text": "夏天吃西瓜很舒服。",
-          "translation": "여름에 수박을 먹으면 시원해요."
+          "translation": "여름에 수박을 먹으면 시원해요.",
+          "pronunciation": "xiàtiān chī xīguā hěn shūfu"
         }
       ]
     },
@@ -3483,7 +3656,8 @@
       "examples": [
         {
           "text": "这个城市在中国西南。",
-          "translation": "이 도시는 중국 서남부에 있어요."
+          "translation": "이 도시는 중국 서남부에 있어요.",
+          "pronunciation": "zhè ge chéngshì zài zhōngguó xīnán"
         }
       ]
     },
@@ -3503,7 +3677,8 @@
       "examples": [
         {
           "text": "家里的洗衣机坏了。",
-          "translation": "집 세탁기가 고장 났어요."
+          "translation": "집 세탁기가 고장 났어요.",
+          "pronunciation": "jiālǐ de xǐyījī huài le"
         }
       ]
     },
@@ -3523,7 +3698,8 @@
       "examples": [
         {
           "text": "夏天我们常去海边游泳。",
-          "translation": "여름에는 바닷가에 자주 수영하러 가요."
+          "translation": "여름에는 바닷가에 자주 수영하러 가요.",
+          "pronunciation": "xiàtiān wǒmen cháng qù hǎibiān yóuyǒng"
         }
       ]
     },
@@ -3543,7 +3719,8 @@
       "examples": [
         {
           "text": "我买了一些香蕉。",
-          "translation": "바나나를 좀 샀어요."
+          "translation": "바나나를 좀 샀어요.",
+          "pronunciation": "wǒ mǎi le yìxiē xiāngjiāo"
         }
       ]
     },
@@ -3563,7 +3740,8 @@
       "examples": [
         {
           "text": "请把这些书放进箱子里。",
-          "translation": "이 책들을 상자 안에 넣어 주세요."
+          "translation": "이 책들을 상자 안에 넣어 주세요.",
+          "pronunciation": "qǐng bǎ zhèxiē shū fàngjìn xiāngzi lǐ"
         }
       ]
     },
@@ -3583,7 +3761,8 @@
       "examples": [
         {
           "text": "我忘记带相机了。",
-          "translation": "카메라 가져오는 것을 잊었어요."
+          "translation": "카메라 가져오는 것을 잊었어요.",
+          "pronunciation": "wǒ wàngjì dài xiàngjī le"
         }
       ]
     },
@@ -3603,7 +3782,8 @@
       "examples": [
         {
           "text": "我们小区附近有一个公园。",
-          "translation": "우리 아파트 단지 근처에는 공원이 있어요."
+          "translation": "우리 아파트 단지 근처에는 공원이 있어요.",
+          "pronunciation": "wǒmen xiǎoqū fùjìn yǒu yí ge gōngyuán"
         }
       ]
     },
@@ -3623,7 +3803,8 @@
       "examples": [
         {
           "text": "我们的校园很漂亮。",
-          "translation": "우리 학교 캠퍼스는 아름다워요."
+          "translation": "우리 학교 캠퍼스는 아름다워요.",
+          "pronunciation": "wǒmen de xiàoyuán hěn piàoliang"
         }
       ]
     },
@@ -3643,7 +3824,8 @@
       "examples": [
         {
           "text": "校长正在和老师们开会。",
-          "translation": "교장 선생님이 선생님들과 회의하고 계세요."
+          "translation": "교장 선생님이 선생님들과 회의하고 계세요.",
+          "pronunciation": "xiàozhǎng zhèngzài hé lǎoshīmen kāihuì"
         }
       ]
     },
@@ -3663,7 +3845,8 @@
       "examples": [
         {
           "text": "这双鞋穿起来很舒服。",
-          "translation": "이 신발은 신으면 편안해요."
+          "translation": "이 신발은 신으면 편안해요.",
+          "pronunciation": "zhè shuāng xié chuān qǐlai hěn shūfu"
         }
       ]
     },
@@ -3683,7 +3866,8 @@
       "examples": [
         {
           "text": "看到家人，我心里很高兴。",
-          "translation": "가족을 보고 마음이 기뻤어요."
+          "translation": "가족을 보고 마음이 기뻤어요.",
+          "pronunciation": "kàndào jiārén, wǒ xīnlǐ hěn gāoxìng"
         }
       ]
     },
@@ -3703,7 +3887,8 @@
       "examples": [
         {
           "text": "新年快乐！",
-          "translation": "새해 복 많이 받으세요!"
+          "translation": "새해 복 많이 받으세요!",
+          "pronunciation": "xīnnián kuàilè"
         }
       ]
     },
@@ -3723,7 +3908,8 @@
       "examples": [
         {
           "text": "我每天早上看新闻。",
-          "translation": "매일 아침 뉴스를 봐요."
+          "translation": "매일 아침 뉴스를 봐요.",
+          "pronunciation": "wǒ měitiān zǎoshang kàn xīnwén"
         }
       ]
     },
@@ -3743,7 +3929,8 @@
       "examples": [
         {
           "text": "这里可以用信用卡吗？",
-          "translation": "여기서 신용카드를 사용할 수 있나요?"
+          "translation": "여기서 신용카드를 사용할 수 있나요?",
+          "pronunciation": "zhèlǐ kěyǐ yòng xìnyòngkǎ ma"
         }
       ]
     },
@@ -3763,7 +3950,8 @@
       "examples": [
         {
           "text": "请帮我拿一下行李。",
-          "translation": "짐을 좀 들어 주세요."
+          "translation": "짐을 좀 들어 주세요.",
+          "pronunciation": "qǐng bāng wǒ ná yíxià xíngli"
         }
       ]
     },
@@ -3783,7 +3971,8 @@
       "examples": [
         {
           "text": "我对历史很有兴趣。",
-          "translation": "저는 역사에 흥미가 많아요."
+          "translation": "저는 역사에 흥미가 많아요.",
+          "pronunciation": "wǒ duì lìshǐ hěn yǒu xìngqù"
         }
       ]
     },
@@ -3803,7 +3992,8 @@
       "examples": [
         {
           "text": "这个学期我开始学汉语。",
-          "translation": "이번 학기에 중국어 공부를 시작했어요."
+          "translation": "이번 학기에 중국어 공부를 시작했어요.",
+          "pronunciation": "zhè ge xuéqī wǒ kāishǐ xué hànyǔ"
         }
       ]
     },
@@ -3823,7 +4013,8 @@
       "examples": [
         {
           "text": "我的牙有点儿疼。",
-          "translation": "이가 조금 아파요."
+          "translation": "이가 조금 아파요.",
+          "pronunciation": "wǒ de yá yǒudiǎnr téng"
         }
       ]
     },
@@ -3843,7 +4034,8 @@
       "examples": [
         {
           "text": "房间里有牙刷吗？",
-          "translation": "객실에 칫솔이 있나요?"
+          "translation": "객실에 칫솔이 있나요?",
+          "pronunciation": "fángjiān lǐ yǒu yáshuā ma"
         }
       ]
     },
@@ -3863,7 +4055,8 @@
       "examples": [
         {
           "text": "山上有很多羊。",
-          "translation": "산에 양이 많이 있어요."
+          "translation": "산에 양이 많이 있어요.",
+          "pronunciation": "shān shàng yǒu hěn duō yáng"
         }
       ]
     },
@@ -3883,7 +4076,8 @@
       "examples": [
         {
           "text": "咱们一块儿去吃饭吧。",
-          "translation": "우리 같이 밥 먹으러 가요."
+          "translation": "우리 같이 밥 먹으러 가요.",
+          "pronunciation": "zánmen yíkuàir qù chī fàn ba"
         }
       ]
     },
@@ -3903,7 +4097,8 @@
       "examples": [
         {
           "text": "下班以后我去锻炼。",
-          "translation": "퇴근 후에 운동하러 가요."
+          "translation": "퇴근 후에 운동하러 가요.",
+          "pronunciation": "xiàbān yǐhòu wǒ qù duànliàn"
         }
       ]
     },
@@ -3923,7 +4118,8 @@
       "examples": [
         {
           "text": "我以前住在北方。",
-          "translation": "저는 예전에 북쪽 지방에 살았어요."
+          "translation": "저는 예전에 북쪽 지방에 살았어요.",
+          "pronunciation": "wǒ yǐqián zhù zài běifāng"
         }
       ]
     },
@@ -3943,7 +4139,8 @@
       "examples": [
         {
           "text": "十八岁以上的人可以参加。",
-          "translation": "18세 이상인 사람이 참가할 수 있어요."
+          "translation": "18세 이상인 사람이 참가할 수 있어요.",
+          "pronunciation": "shí bā suì yǐshàng de rén kěyǐ cānjiā"
         }
       ]
     },
@@ -3963,7 +4160,8 @@
       "examples": [
         {
           "text": "除了汉语以外，他还学别的语言。",
-          "translation": "그는 중국어 외에도 다른 언어를 배워요."
+          "translation": "그는 중국어 외에도 다른 언어를 배워요.",
+          "pronunciation": "chúle hànyǔ yǐwài, tā hái xué bié de yǔyán"
         }
       ]
     },
@@ -3983,7 +4181,8 @@
       "examples": [
         {
           "text": "六岁以下的孩子不用买票。",
-          "translation": "여섯 살 이하의 아이는 표를 살 필요 없어요."
+          "translation": "여섯 살 이하의 아이는 표를 살 필요 없어요.",
+          "pronunciation": "liù suì yǐxià de háizi bú yòng mǎipiào"
         }
       ]
     },
@@ -4003,7 +4202,8 @@
       "examples": [
         {
           "text": "我喜欢听中国音乐。",
-          "translation": "중국 음악을 듣는 것을 좋아해요."
+          "translation": "중국 음악을 듣는 것을 좋아해요.",
+          "pronunciation": "wǒ xǐhuan tīng zhōngguó yīnyuè"
         }
       ]
     },
@@ -4023,7 +4223,8 @@
       "examples": [
         {
           "text": "银行在车站旁边。",
-          "translation": "은행은 역 옆에 있어요."
+          "translation": "은행은 역 옆에 있어요.",
+          "pronunciation": "yínháng zài chēzhàn pángbiān"
         }
       ]
     },
@@ -4043,7 +4244,8 @@
       "examples": [
         {
           "text": "我可以用银行卡吗？",
-          "translation": "은행 카드를 사용할 수 있나요?"
+          "translation": "은행 카드를 사용할 수 있나요?",
+          "pronunciation": "wǒ kěyǐ yòng yínhángkǎ ma"
         }
       ]
     },
@@ -4063,7 +4265,8 @@
       "examples": [
         {
           "text": "你想喝什么饮料？",
-          "translation": "어떤 음료를 마시고 싶어요?"
+          "translation": "어떤 음료를 마시고 싶어요?",
+          "pronunciation": "nǐ xiǎng hē shénme yǐnliào"
         }
       ]
     },
@@ -4083,7 +4286,8 @@
       "examples": [
         {
           "text": "我给你发了一封邮件。",
-          "translation": "이메일 한 통을 보냈어요."
+          "translation": "이메일 한 통을 보냈어요.",
+          "pronunciation": "wǒ gěi nǐ fā le yì fēng yóujiàn"
         }
       ]
     },
@@ -4103,7 +4307,8 @@
       "examples": [
         {
           "text": "这里每天都有很多游客。",
-          "translation": "이곳에는 매일 관광객이 많아요."
+          "translation": "이곳에는 매일 관광객이 많아요.",
+          "pronunciation": "zhèlǐ měitiān dōu yǒu hěn duō yóukè"
         }
       ]
     },
@@ -4123,7 +4328,8 @@
       "examples": [
         {
           "text": "孩子们在一起玩游戏。",
-          "translation": "아이들이 함께 게임을 하고 있어요."
+          "translation": "아이들이 함께 게임을 하고 있어요.",
+          "pronunciation": "háizi men zài yìqǐ wán yóuxì"
         }
       ]
     },
@@ -4143,7 +4349,8 @@
       "examples": [
         {
           "text": "请告诉我你的邮箱。",
-          "translation": "이메일 주소를 알려 주세요."
+          "translation": "이메일 주소를 알려 주세요.",
+          "pronunciation": "qǐng gàosu wǒ nǐ de yóuxiāng"
         }
       ]
     },
@@ -4163,7 +4370,8 @@
       "examples": [
         {
           "text": "周末我们一起打羽毛球吧。",
-          "translation": "주말에 함께 배드민턴을 쳐요."
+          "translation": "주말에 함께 배드민턴을 쳐요.",
+          "pronunciation": "zhōumò wǒmen yìqǐ dǎ yǔmáoqiú ba"
         }
       ]
     },
@@ -4183,7 +4391,8 @@
       "examples": [
         {
           "text": "学习一门新语言很有意思。",
-          "translation": "새 언어 하나를 배우는 것은 재미있어요."
+          "translation": "새 언어 하나를 배우는 것은 재미있어요.",
+          "pronunciation": "xuéxí yì mén xīn yǔyán hěn yǒuyìsi"
         }
       ]
     },
@@ -4203,7 +4412,8 @@
       "examples": [
         {
           "text": "下雨时我喜欢穿雨衣。",
-          "translation": "비가 올 때 우비를 입는 것을 좋아해요."
+          "translation": "비가 올 때 우비를 입는 것을 좋아해요.",
+          "pronunciation": "xià yǔ shí wǒ xǐhuan chuān yǔyī"
         }
       ]
     },
@@ -4223,7 +4433,8 @@
       "examples": [
         {
           "text": "我们下午去公园玩吧。",
-          "translation": "오후에 공원에 놀러 가요."
+          "translation": "오후에 공원에 놀러 가요.",
+          "pronunciation": "wǒmen xiàwǔ qù gōngyuán wán ba"
         }
       ]
     },
@@ -4243,7 +4454,8 @@
       "examples": [
         {
           "text": "今天晚上的月亮真漂亮。",
-          "translation": "오늘 밤 달은 정말 아름다워요."
+          "translation": "오늘 밤 달은 정말 아름다워요.",
+          "pronunciation": "jīntiān wǎnshang de yuèliang zhēn piàoliang"
         }
       ]
     },
@@ -4263,7 +4475,8 @@
       "examples": [
         {
           "text": "我们学校下周开运动会。",
-          "translation": "우리 학교는 다음 주에 운동회를 열어요."
+          "translation": "우리 학교는 다음 주에 운동회를 열어요.",
+          "pronunciation": "wǒmen xuéxiào xiàzhōu kāi yùndònghuì"
         }
       ]
     },
@@ -4283,7 +4496,8 @@
       "examples": [
         {
           "text": "他是一名篮球运动员。",
-          "translation": "그는 농구 선수예요."
+          "translation": "그는 농구 선수예요.",
+          "pronunciation": "tā shì yì míng lánqiú yùndòngyuán"
         }
       ]
     },
@@ -4303,7 +4517,8 @@
       "examples": [
         {
           "text": "这是我在中国的照片。",
-          "translation": "이것은 제가 중국에 있을 때의 사진이에요."
+          "translation": "이것은 제가 중국에 있을 때의 사진이에요.",
+          "pronunciation": "zhè shì wǒ zài zhōngguó de zhàopiàn"
         }
       ]
     },
@@ -4323,7 +4538,8 @@
       "examples": [
         {
           "text": "请给我一张纸。",
-          "translation": "종이 한 장 주세요."
+          "translation": "종이 한 장 주세요.",
+          "pronunciation": "qǐng gěi wǒ yì zhāng zhǐ"
         }
       ]
     },
@@ -4343,7 +4559,8 @@
       "examples": [
         {
           "text": "我在学习中认识了很多朋友。",
-          "translation": "공부하면서 많은 친구를 사귀었어요."
+          "translation": "공부하면서 많은 친구를 사귀었어요.",
+          "pronunciation": "wǒ zài xuéxí zhōng rènshi le hěn duō péngyou"
         }
       ]
     },
@@ -4363,7 +4580,8 @@
       "examples": [
         {
           "text": "我坐在他们中间。",
-          "translation": "저는 그들 사이에 앉아 있어요."
+          "translation": "저는 그들 사이에 앉아 있어요.",
+          "pronunciation": "wǒ zuò zài tāmen zhōngjiān"
         }
       ]
     },
@@ -4383,7 +4601,8 @@
       "examples": [
         {
           "text": "周末你有什么打算？",
-          "translation": "주말에 무슨 계획이 있어요?"
+          "translation": "주말에 무슨 계획이 있어요?",
+          "pronunciation": "zhōumò nǐ yǒu shénme dǎsuàn"
         }
       ]
     },
@@ -4403,7 +4622,8 @@
       "examples": [
         {
           "text": "我用字典查这个汉字。",
-          "translation": "자전에서 이 한자를 찾아요."
+          "translation": "자전에서 이 한자를 찾아요.",
+          "pronunciation": "wǒ yòng zìdiǎn chá zhè ge hànzì"
         }
       ]
     },
@@ -4423,7 +4643,8 @@
       "examples": [
         {
           "text": "我每天骑自行车去学校。",
-          "translation": "매일 자전거를 타고 학교에 가요."
+          "translation": "매일 자전거를 타고 학교에 가요.",
+          "pronunciation": "wǒ měitiān qí zìxíngchē qù xuéxiào"
         }
       ]
     },
@@ -4443,7 +4664,8 @@
       "examples": [
         {
           "text": "请张开嘴。",
-          "translation": "입을 벌려 주세요."
+          "translation": "입을 벌려 주세요.",
+          "pronunciation": "qǐng zhāngkāi zuǐ"
         }
       ]
     },
@@ -4463,7 +4685,8 @@
       "examples": [
         {
           "text": "我们最后一个到。",
-          "translation": "우리가 마지막으로 도착했어요."
+          "translation": "우리가 마지막으로 도착했어요.",
+          "pronunciation": "wǒmen zuìhòu yí ge dào"
         }
       ]
     },
@@ -4483,7 +4706,8 @@
       "examples": [
         {
           "text": "最近你在忙什么？",
-          "translation": "요즘 뭐 하느라 바빠요?"
+          "translation": "요즘 뭐 하느라 바빠요?",
+          "pronunciation": "zuìjìn nǐ zài máng shénme"
         }
       ]
     },
@@ -4503,7 +4727,8 @@
       "examples": [
         {
           "text": "我做完作业就去睡觉。",
-          "translation": "숙제를 마치고 바로 자요."
+          "translation": "숙제를 마치고 바로 자요.",
+          "pronunciation": "wǒ zuò wán zuòyè jiù qù shuìjiào"
         }
       ]
     }

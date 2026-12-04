@@ -23,7 +23,8 @@
       "examples": [
         {
           "text": "我的自行车被别人骑走了。",
-          "translation": "제 자전거를 다른 사람이 타고 갔어요."
+          "translation": "제 자전거를 다른 사람이 타고 갔어요.",
+          "pronunciation": "wǒ de zìxíngchē bèi biérén qí zǒu le"
         }
       ]
     },
@@ -43,7 +44,8 @@
       "examples": [
         {
           "text": "除了周末，我每天都工作。",
-          "translation": "주말을 제외하고 매일 일해요."
+          "translation": "주말을 제외하고 매일 일해요.",
+          "pronunciation": "chúle zhōumò, wǒ měitiān dōu gōngzuò"
         }
       ]
     },
@@ -63,7 +65,8 @@
       "examples": [
         {
           "text": "这是一本关于中国历史的书。",
-          "translation": "이것은 중국 역사에 관한 책이에요."
+          "translation": "이것은 중국 역사에 관한 책이에요.",
+          "pronunciation": "zhè shì yì běn guānyú zhōngguó lìshǐ de shū"
         }
       ]
     },
@@ -83,7 +86,8 @@
       "examples": [
         {
           "text": "妈妈为我做了晚饭。",
-          "translation": "엄마가 저를 위해 저녁을 만들어 주셨어요."
+          "translation": "엄마가 저를 위해 저녁을 만들어 주셨어요.",
+          "pronunciation": "māma wèi wǒ zuò le wǎnfàn"
         }
       ]
     },
@@ -103,7 +107,8 @@
       "examples": [
         {
           "text": "为了学好汉语，我每天都练习。",
-          "translation": "중국어를 잘 배우기 위해 매일 연습해요."
+          "translation": "중국어를 잘 배우기 위해 매일 연습해요.",
+          "pronunciation": "wèile xuéhǎo hànyǔ, wǒ měitiān dōu liànxí"
         }
       ]
     }

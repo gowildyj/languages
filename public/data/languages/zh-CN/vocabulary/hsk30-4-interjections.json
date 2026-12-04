@@ -23,7 +23,8 @@
       "examples": [
         {
           "text": "啊，原来你也在这里！",
-          "translation": "아, 너도 여기에 있었구나!"
+          "translation": "아, 너도 여기에 있었구나!",
+          "pronunciation": "ā, yuánlái nǐ yě zài zhèlǐ"
         }
       ]
     },
@@ -43,7 +44,8 @@
       "examples": [
         {
           "text": "嗯，我同意你的看法。",
-          "translation": "음, 당신의 견해에 동의해요."
+          "translation": "음, 당신의 견해에 동의해요.",
+          "pronunciation": "ǹg, wǒ tóngyì nǐ de kànfǎ"
         }
       ]
     }

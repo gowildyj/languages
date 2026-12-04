@@ -23,7 +23,8 @@
       "examples": [
         {
           "text": "我想看看别的衣服。",
-          "translation": "다른 옷도 보고 싶어요."
+          "translation": "다른 옷도 보고 싶어요.",
+          "pronunciation": "wǒ xiǎng kànkàn bié de yīfu"
         }
       ]
     },
@@ -43,7 +44,8 @@
       "examples": [
         {
           "text": "不要拿别人的东西。",
-          "translation": "다른 사람의 물건을 가져가지 마세요."
+          "translation": "다른 사람의 물건을 가져가지 마세요.",
+          "pronunciation": "bú yào ná biérén de dōngxi"
         }
       ]
     },
@@ -63,7 +65,8 @@
       "examples": [
         {
           "text": "其他同学都已经到了。",
-          "translation": "다른 반 친구들은 모두 이미 도착했어요."
+          "translation": "다른 반 친구들은 모두 이미 도착했어요.",
+          "pronunciation": "qítā tóngxué dōu yǐjīng dào le"
         }
       ]
     },
@@ -83,7 +86,8 @@
       "examples": [
         {
           "text": "咱们先去吃午饭吧。",
-          "translation": "우리 먼저 점심 먹으러 가요."
+          "translation": "우리 먼저 점심 먹으러 가요.",
+          "pronunciation": "zánmen xiān qù chī wǔfàn ba"
         }
       ]
     },
@@ -103,7 +107,8 @@
       "examples": [
         {
           "text": "你平时怎样练习汉语？",
-          "translation": "평소 어떻게 중국어를 연습해요?"
+          "translation": "평소 어떻게 중국어를 연습해요?",
+          "pronunciation": "nǐ píngshí zěnyàng liànxí hànyǔ"
         }
       ]
     }

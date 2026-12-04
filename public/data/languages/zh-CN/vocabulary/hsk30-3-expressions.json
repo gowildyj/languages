@@ -22,7 +22,8 @@
       "examples": [
         {
           "text": "这两个词的意思不同。",
-          "translation": "이 두 단어의 뜻은 달라요."
+          "translation": "이 두 단어의 뜻은 달라요.",
+          "pronunciation": "zhè liǎng ge cí de yìsi bù tóng"
         }
       ]
     },
@@ -41,7 +42,8 @@
       "examples": [
         {
           "text": "这种动物在这里很常见。",
-          "translation": "이런 동물은 여기서 흔히 볼 수 있어요."
+          "translation": "이런 동물은 여기서 흔히 볼 수 있어요.",
+          "pronunciation": "zhè zhǒng dòngwù zài zhèlǐ hěn cháng jiàn"
         }
       ]
     },
@@ -60,7 +62,8 @@
       "examples": [
         {
           "text": "这是我们常用的词。",
-          "translation": "이것은 우리가 자주 쓰는 단어예요."
+          "translation": "이것은 우리가 자주 쓰는 단어예요.",
+          "pronunciation": "zhè shì wǒmen cháng yòng de cí"
         }
       ]
     },
@@ -79,7 +82,8 @@
       "examples": [
         {
           "text": "我对中国文化很感兴趣。",
-          "translation": "저는 중국 문화에 관심이 많아요."
+          "translation": "저는 중국 문화에 관심이 많아요.",
+          "pronunciation": "wǒ duì zhōngguó wénhuà hěn gǎn xìngqù"
         }
       ]
     },
@@ -98,7 +102,8 @@
       "examples": [
         {
           "text": "护照不见了，怎么办？",
-          "translation": "여권이 없어졌는데 어떡하죠?"
+          "translation": "여권이 없어졌는데 어떡하죠?",
+          "pronunciation": "hùzhào bújiàn le, zěnme bàn"
         }
       ]
     },
@@ -117,7 +122,8 @@
       "examples": [
         {
           "text": "今天没有车，我只能走路。",
-          "translation": "오늘은 차가 없어서 걸어갈 수밖에 없어요."
+          "translation": "오늘은 차가 없어서 걸어갈 수밖에 없어요.",
+          "pronunciation": "jīntiān méiyǒu chē, wǒ zhǐ néng zǒulù"
         }
       ]
     }
