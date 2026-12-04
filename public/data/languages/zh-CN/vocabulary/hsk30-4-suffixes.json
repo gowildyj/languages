@@ -39,7 +39,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xìng"
-      }
+      },
+      "examples": [
+        {
+          "text": "我们应该注意食品的安全性。",
+          "translation": "식품의 안전성에 주의해야 해요."
+        }
+      ]
     }
   ]
 }

@@ -94,7 +94,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "néng fǒu"
-      }
+      },
+      "examples": [
+        {
+          "text": "请告诉我您能否参加会议。",
+          "translation": "회의에 참석하실 수 있는지 알려 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-expressions-1665",
@@ -107,7 +113,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shízì lùkǒu"
-      }
+      },
+      "examples": [
+        {
+          "text": "在前面的十字路口向左转。",
+          "translation": "앞 사거리에서 왼쪽으로 도세요."
+        }
+      ]
     }
   ]
 }

@@ -119,7 +119,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "suízhe"
-      }
+      },
+      "examples": [
+        {
+          "text": "随着天气变冷，游客越来越少。",
+          "translation": "날씨가 추워짐에 따라 관광객이 점점 줄어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-prepositions-1884",
@@ -133,7 +139,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yóu"
-      }
+      },
+      "examples": [
+        {
+          "text": "这次活动由学校负责安排。",
+          "translation": "이번 활동은 학교가 준비를 담당해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-prepositions-1888",
@@ -147,7 +159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yóuyú"
-      }
+      },
+      "examples": [
+        {
+          "text": "由于交通不便，我们改变了计划。",
+          "translation": "교통이 불편해서 계획을 바꿨어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-prepositions-1897",
@@ -161,7 +179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǔ"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想与不同国家的人交流。",
+          "translation": "다양한 나라 사람들과 교류하고 싶어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-prepositions-1980",
@@ -175,7 +199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zì"
-      }
+      },
+      "examples": [
+        {
+          "text": "活动自下周一开始。",
+          "translation": "활동은 다음 주 월요일부터 시작해요."
+        }
+      ]
     }
   ]
 }

@@ -59,7 +59,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhě"
-      }
+      },
+      "examples": [
+        {
+          "text": "这本书适合汉语学习者。",
+          "translation": "이 책은 중국어 학습자에게 적합해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-particles-1938",
@@ -73,7 +79,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhī"
-      }
+      },
+      "examples": [
+        {
+          "text": "这是学习语言的有效方法之一。",
+          "translation": "이것은 언어를 배우는 효과적인 방법 중 하나예요."
+        }
+      ]
     }
   ]
 }

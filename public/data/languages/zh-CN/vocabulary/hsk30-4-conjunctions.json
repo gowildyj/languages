@@ -239,7 +239,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "rán’ér"
-      }
+      },
+      "examples": [
+        {
+          "text": "我想参加活动，然而时间不够。",
+          "translation": "활동에 참가하고 싶지만 시간이 부족해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-conjunctions-1645",
@@ -253,7 +259,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shènzhì"
-      }
+      },
+      "examples": [
+        {
+          "text": "他每天都学习，甚至周末也不休息。",
+          "translation": "그는 매일 공부하고 심지어 주말에도 쉬지 않아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-conjunctions-1784",
@@ -267,7 +279,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wúlùn"
-      }
+      },
+      "examples": [
+        {
+          "text": "无论遇到什么困难，都不要放弃。",
+          "translation": "어떤 어려움을 만나든 포기하지 마세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-conjunctions-1859",
@@ -281,7 +299,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yàoshi"
-      }
+      },
+      "examples": [
+        {
+          "text": "要是明天下雨，我们就改计划。",
+          "translation": "내일 비가 오면 계획을 바꿔요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-conjunctions-1871",
@@ -295,7 +319,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yīncǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "今天下大雪，因此航班取消了。",
+          "translation": "오늘 폭설이 와서 항공편이 취소됐어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-conjunctions-1896",
@@ -309,7 +339,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yúshì"
-      }
+      },
+      "examples": [
+        {
+          "text": "外面下雨了，于是我们决定打车。",
+          "translation": "밖에 비가 와서 택시를 타기로 했어요."
+        }
+      ]
     }
   ]
 }

@@ -39,7 +39,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "ǹg"
-      }
+      },
+      "examples": [
+        {
+          "text": "嗯，我同意你的看法。",
+          "translation": "음, 당신의 견해에 동의해요."
+        }
+      ]
     }
   ]
 }

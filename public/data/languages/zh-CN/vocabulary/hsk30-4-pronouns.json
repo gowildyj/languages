@@ -159,7 +159,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qícì"
-      }
+      },
+      "examples": [
+        {
+          "text": "首先要考虑安全，其次是费用。",
+          "translation": "먼저 안전을 고려하고 다음으로 비용을 고려해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-pronouns-1613",
@@ -173,7 +179,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "rènhé"
-      }
+      },
+      "examples": [
+        {
+          "text": "如果有任何问题，请告诉我。",
+          "translation": "어떤 문제든 있으면 알려 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-pronouns-1865",
@@ -187,7 +199,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yíqiè"
-      }
+      },
+      "examples": [
+        {
+          "text": "希望你的一切都顺利。",
+          "translation": "당신의 모든 일이 순조롭기를 바라요."
+        }
+      ]
     }
   ]
 }

@@ -599,7 +599,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "nándào"
-      }
+      },
+      "examples": [
+        {
+          "text": "难道你忘了我们的约会吗？",
+          "translation": "설마 우리 약속을 잊었나요?"
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1541",
@@ -613,7 +619,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "ǒu’ěr"
-      }
+      },
+      "examples": [
+        {
+          "text": "我偶尔和朋友一起去看电影。",
+          "translation": "가끔 친구와 영화를 보러 가요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1575",
@@ -627,7 +639,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "qiānwàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "出门前千万别忘了护照。",
+          "translation": "외출 전에 여권을 절대 잊지 마세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1600",
@@ -641,7 +659,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "quándōu"
-      }
+      },
+      "examples": [
+        {
+          "text": "这些问题我全都做完了。",
+          "translation": "이 문제들을 모두 풀었어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1606",
@@ -655,7 +679,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "què"
-      }
+      },
+      "examples": [
+        {
+          "text": "他很累，却还是坚持学习。",
+          "translation": "그는 피곤하지만 그래도 꾸준히 공부해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1607",
@@ -669,7 +699,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "quèshí"
-      }
+      },
+      "examples": [
+        {
+          "text": "这个办法确实很有效。",
+          "translation": "이 방법은 확실히 효과가 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1616",
@@ -683,7 +719,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "réng"
-      }
+      },
+      "examples": [
+        {
+          "text": "尽管已经很晚，他仍在工作。",
+          "translation": "이미 늦었지만 그는 여전히 일하고 있어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1617",
@@ -697,7 +739,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "réngrán"
-      }
+      },
+      "examples": [
+        {
+          "text": "多年以后，他们仍然是好朋友。",
+          "translation": "여러 해가 지난 뒤에도 그들은 여전히 좋은 친구예요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1633",
@@ -711,7 +759,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shāo"
-      }
+      },
+      "examples": [
+        {
+          "text": "请稍等，我马上回来。",
+          "translation": "잠시만 기다리세요, 바로 돌아올게요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1634",
@@ -725,7 +779,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shāowēi"
-      }
+      },
+      "examples": [
+        {
+          "text": "请把声音稍微放低一点儿。",
+          "translation": "목소리를 조금 낮춰 주세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1657",
@@ -739,7 +799,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shífēn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我对这次旅行十分满意。",
+          "translation": "이번 여행에 매우 만족해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1660",
@@ -753,7 +819,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shíjìshàng"
-      }
+      },
+      "examples": [
+        {
+          "text": "实际上，这个问题并不难。",
+          "translation": "실제로 이 문제는 그리 어렵지 않아요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1670",
@@ -767,7 +839,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shìfǒu"
-      }
+      },
+      "examples": [
+        {
+          "text": "请确认日期是否正确。",
+          "translation": "날짜가 맞는지 확인하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1683",
@@ -781,7 +859,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shǒuxiān"
-      }
+      },
+      "examples": [
+        {
+          "text": "首先，我们要确定学习目标。",
+          "translation": "우선 학습 목표를 정해야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1696",
@@ -795,7 +879,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "shùnbiàn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我去超市，顺便给你买水果。",
+          "translation": "슈퍼마켓에 가는 김에 과일을 사 줄게요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1766",
@@ -809,7 +899,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǎngwǎng"
-      }
+      },
+      "examples": [
+        {
+          "text": "越是紧张，往往越容易出错。",
+          "translation": "긴장할수록 흔히 실수하기 쉬워요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1805",
@@ -823,7 +919,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiānghù"
-      }
+      },
+      "examples": [
+        {
+          "text": "同事之间应该相互帮助。",
+          "translation": "동료들끼리 서로 도와야 해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1861",
@@ -837,7 +939,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yěxǔ"
-      }
+      },
+      "examples": [
+        {
+          "text": "也许他还没有收到我的邮件。",
+          "translation": "아마 그는 제 이메일을 아직 받지 못했을 거예요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1866",
@@ -851,7 +959,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǐ"
-      }
+      },
+      "examples": [
+        {
+          "text": "会议已结束。",
+          "translation": "회의가 이미 끝났어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1878",
@@ -865,7 +979,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒngyuǎn"
-      }
+      },
+      "examples": [
+        {
+          "text": "我永远不会忘记这次经历。",
+          "translation": "저는 이 경험을 영원히 잊지 않을 거예요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1886",
@@ -879,7 +999,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "yóuqí"
-      }
+      },
+      "examples": [
+        {
+          "text": "我喜欢中国菜，尤其喜欢饺子。",
+          "translation": "중국 요리를 좋아하고 특히 만두를 좋아해요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1914",
@@ -893,7 +1019,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zàicì"
-      }
+      },
+      "examples": [
+        {
+          "text": "感谢您再次来到这里。",
+          "translation": "다시 이곳을 찾아 주셔서 감사합니다."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1953",
@@ -907,7 +1039,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǐhǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "没有车了，我们只好走路回家。",
+          "translation": "차가 없어서 어쩔 수 없이 걸어서 집에 갔어요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1956",
@@ -921,7 +1059,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhìshǎo"
-      }
+      },
+      "examples": [
+        {
+          "text": "每天至少学习半个小时。",
+          "translation": "매일 적어도 30분 공부하세요."
+        }
+      ]
     },
     {
       "id": "zh-vocabulary-hsk30-4-adverbs-1968",
@@ -935,7 +1079,13 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhuānmén"
-      }
+      },
+      "examples": [
+        {
+          "text": "我专门来这里品尝当地美食。",
+          "translation": "현지 음식을 맛보려고 특별히 이곳에 왔어요."
+        }
+      ]
     }
   ]
 }
