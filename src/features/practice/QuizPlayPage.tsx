@@ -1,5 +1,5 @@
 import { Check, Eye, Snail, Volume2 } from 'lucide-react'
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { Navigate, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { FocusFooter, FocusFrame } from '../../components/layout/FocusFrame.tsx'
 import { AudioButton, playTrack, useTrackState } from '../../components/learning/AudioButton.tsx'
@@ -15,7 +15,7 @@ import { progress } from '../../core/progress/store.ts'
 import { settingsStore } from '../../core/storage/settings.ts'
 import { useProgress, useView } from '../../hooks/stores.ts'
 import { useLanguage } from '../../hooks/useLanguage.ts'
-import { isReviewKind, useReviewItems } from '../../hooks/useReview.ts'
+import { isReviewKind, reviewIds, useReviewItems } from '../../hooks/useReview.ts'
 import type { ReviewKind } from '../../hooks/useReview.ts'
 import { useResource } from '../../hooks/useResource.ts'
 import type { LessonItem } from '../../types/content.ts'
@@ -51,7 +51,10 @@ export function QuizPlayPage() {
   const review = useReviewItems(reviewKind ? param : undefined, reviewKind)
   // Review quizzes ask only saved items but draw wrong options from their whole units.
   const pool = reviewKind ? { value: review.value?.related, error: review.error, retry: review.retry } : unitPool
-  const scope = useMemo(() => review.value ? new Set(review.value.items.map((item) => item.id)) : undefined, [review.value])
+  // Review quizzes re-read the list for every round: items answered correctly in today's review leave it.
+  const reviewScope = useCallback(() => reviewKind && review.value
+    ? new Set(reviewIds(progress.get(), reviewKind).filter((id) => review.value!.related.some((item) => item.id === id)))
+    : undefined, [reviewKind, review.value])
   const [setup] = useState(loadQuizSetup)
   const [questions, setQuestions] = useState<Question[]>()
   const [index, setIndex] = useState(0)
@@ -67,7 +70,7 @@ export function QuizPlayPage() {
 
   const begin = useCallback((items: LessonItem[], retry?: ReadonlySet<string>) => {
     const count = retry ? 'all' : setup.count
-    setQuestions(buildQuiz(items, resolveModes(setup.prompt, setup.kinds), count, 4, Math.random, progress.get().quizAnswered, retry ?? scope))
+    setQuestions(buildQuiz(items, resolveModes(setup.prompt, setup.kinds), count, 4, Math.random, progress.get().quizAnswered, retry ?? reviewScope()))
     composing.current = false
     graded.current = false
     setIsComposing(false)
@@ -75,7 +78,7 @@ export function QuizPlayPage() {
     setWrong([])
     setLearned([])
     setAnswer({ text: '', reveal: false })
-  }, [setup, scope])
+  }, [setup, reviewScope])
   useEffect(() => { if (ready && pool.value && !questions) begin(pool.value) }, [ready, pool.value, questions, begin])
 
   if (invalid) return <Navigate replace to="/languages" />
@@ -84,7 +87,7 @@ export function QuizPlayPage() {
   if (!questions || !language) return <FocusFrame close={setupUrl}><Loading /></FocusFrame>
 
   if (!questions.length) return <FocusFrame close={setupUrl}>
-    <p className="py-16 text-center text-ink-2">{reviewKind && !scope?.size ? '복습 목록이 비어 있어요. 학습 중에 별을 누르거나 ‘몰라요’로 표시해 보세요.' : '문제를 만들 항목이 부족해요. 범위를 넓혀 주세요.'}</p>
+    <p className="py-16 text-center text-ink-2">{reviewKind && !reviewScope()?.size ? '복습 목록이 비어 있어요. 학습 중에 별을 누르거나 ‘몰라요’로 표시해 보세요.' : '문제를 만들 항목이 부족해요. 범위를 넓혀 주세요.'}</p>
     <FocusFooter><button type="button" onClick={() => navigate(setupUrl)} className="btn btn-ghost w-full">설정으로</button></FocusFooter>
   </FocusFrame>
 
@@ -92,6 +95,13 @@ export function QuizPlayPage() {
     const score = questions.length - wrong.length
     const total = pool.value?.length ?? 0
     const answered = pool.value?.filter(item => Boolean(quizAnswered?.[item.id])).length ?? 0
+    // Where the quiz came from: the review list, the single unit, or the quiz tab.
+    const sourceModule = ids.length === 1 ? config.value?.modules.find((module) => module.units.some((unit) => unit.id === ids[0])) : undefined
+    const exit = reviewKind ? { to: '/review', label: '복습 목록으로' }
+      : sourceModule ? { to: `/learn/${param}/${sourceModule.type}/${ids[0]}`, label: '단원으로 돌아가기' }
+        : { to: `/practice/${param}`, label: '퀴즈 목록으로' }
+    // How many items the next round can draw from (the review list as it is now, or the chosen units).
+    const remaining = reviewKind ? reviewScope()?.size ?? 0 : total
     return <FocusFrame close={setupUrl}>
       <div className="flex flex-1 flex-col items-center justify-center text-center">
         <span className={cx('grid size-24 place-items-center rounded-full text-on-color', wrong.length ? 'bg-primary' : 'bg-success')}><Check size={52} strokeWidth={3} /></span>
@@ -100,12 +110,15 @@ export function QuizPlayPage() {
         <p className="mt-2 text-sm text-ink-2">선택 범위 누적 응시 {answered}/{total}개</p>
         {wrong.length > 0 && <p className="mt-1 text-[15px] text-ink-3">틀린 {wrong.length}개는 ‘모르는 항목’으로 표시했어요.</p>}
         {learned.length > 0 && <p className="mt-1 text-[15px] font-bold text-success">{learned.length}개를 ‘알아요’로 옮겼어요.</p>}
+        {reviewKind === 'due' && <p className="mt-1 text-[15px] text-ink-2">{remaining ? `오늘 복습이 ${remaining}개 남았어요.` : '오늘 복습을 모두 마쳤어요.'}</p>}
       </div>
       <FocusFooter>
         <div className="grid gap-3">
-          <button type="button" onClick={() => begin(pool.value!)} className="btn btn-primary">다음 문제 풀기</button>
-          {wrong.length > 0 && <button type="button" onClick={() => begin(pool.value!, new Set(wrong))} className="btn btn-ghost">틀린 문제만 다시</button>}
+          {remaining > 0 && <button type="button" onClick={() => begin(pool.value!)} className="btn btn-primary">{remaining > questions.length ? '다음 문제 풀기' : '한 번 더 풀기'}</button>}
+          {/* In today's review the next round already is exactly the wrong ones. */}
+          {wrong.length > 0 && reviewKind !== 'due' && <button type="button" onClick={() => begin(pool.value!, new Set(wrong))} className="btn btn-ghost">틀린 문제만 다시</button>}
           <button type="button" onClick={() => navigate(setupUrl)} className="btn btn-ghost">설정 바꾸기</button>
+          <button type="button" onClick={() => navigate(exit.to)} className="btn btn-ghost">{exit.label}</button>
         </div>
       </FocusFooter>
     </FocusFrame>
