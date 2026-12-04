@@ -15,7 +15,6 @@
       "text": "从",
       "translation": "~부터, ~에서",
       "pronunciation": "cóng",
-      "note": "품사: 개사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "cóng"
@@ -36,7 +35,6 @@
       "text": "跟",
       "translation": "~와 함께, ~을 따라",
       "pronunciation": "gēn",
-      "note": "품사: 개사 · 접속사 · 명사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gēn"
@@ -57,7 +55,6 @@
       "text": "因为",
       "translation": "~때문에, 왜냐하면",
       "pronunciation": "yīnwèi",
-      "note": "품사: 개사 · 접속사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yīnwèi"

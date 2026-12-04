@@ -15,7 +15,6 @@
       "text": "必须",
       "translation": "반드시",
       "pronunciation": "bìxū",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bìxū"
@@ -36,7 +35,6 @@
       "text": "不用",
       "translation": "~할 필요 없다",
       "pronunciation": "búyòng",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "búyòng"
@@ -57,7 +55,6 @@
       "text": "才",
       "translation": "비로소, 겨우",
       "pronunciation": "cái",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "cái"
@@ -78,7 +75,6 @@
       "text": "常",
       "translation": "자주",
       "pronunciation": "cháng",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "cháng"
@@ -99,7 +95,6 @@
       "text": "常常",
       "translation": "자주",
       "pronunciation": "chángcháng",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "chángcháng"
@@ -120,7 +115,6 @@
       "text": "当然",
       "translation": "당연히",
       "pronunciation": "dāngrán",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dāngrán"
@@ -141,7 +135,6 @@
       "text": "到处",
       "translation": "곳곳에",
       "pronunciation": "dàochù",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàochù"
@@ -162,7 +155,6 @@
       "text": "刚",
       "translation": "막, 방금",
       "pronunciation": "gāng",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gāng"
@@ -183,7 +175,6 @@
       "text": "刚刚",
       "translation": "방금",
       "pronunciation": "gānggāng",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gānggāng"
@@ -204,7 +195,6 @@
       "text": "更",
       "translation": "더",
       "pronunciation": "gèng",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gèng"
@@ -225,7 +215,6 @@
       "text": "几乎",
       "translation": "거의",
       "pronunciation": "jīhū",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jīhū"
@@ -246,7 +235,6 @@
       "text": "极",
       "translation": "극히",
       "pronunciation": "jí",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jí"
@@ -267,7 +255,6 @@
       "text": "马上",
       "translation": "곧바로",
       "pronunciation": "mǎshàng",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "mǎshàng"
@@ -288,7 +275,6 @@
       "text": "其实",
       "translation": "사실은",
       "pronunciation": "qíshí",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "qíshí"
@@ -309,7 +295,6 @@
       "text": "挺",
       "translation": "꽤, 상당히",
       "pronunciation": "tǐng",
-      "note": "품사: 부사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tǐng"
@@ -330,7 +315,6 @@
       "text": "先",
       "translation": "먼저",
       "pronunciation": "xiān",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiān"
@@ -351,7 +335,6 @@
       "text": "一共",
       "translation": "모두 합해서",
       "pronunciation": "yígòng",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yígòng"
@@ -372,7 +355,6 @@
       "text": "一边",
       "translation": "~하면서",
       "pronunciation": "yìbiān",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yìbiān"
@@ -393,7 +375,6 @@
       "text": "一直",
       "translation": "계속, 줄곧",
       "pronunciation": "yìzhí",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yìzhí"
@@ -414,7 +395,6 @@
       "text": "又",
       "translation": "또, 다시",
       "pronunciation": "yòu",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yòu"
@@ -435,7 +415,6 @@
       "text": "越",
       "translation": "더욱, ~할수록",
       "pronunciation": "yuè",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yuè"
@@ -456,7 +435,6 @@
       "text": "只",
       "translation": "오직, 단지",
       "pronunciation": "zhǐ",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǐ"
@@ -477,7 +455,6 @@
       "text": "只是",
       "translation": "단지, 다만",
       "pronunciation": "zhǐshì",
-      "note": "품사: 부사 · 접속사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǐshì"
@@ -498,7 +475,6 @@
       "text": "终于",
       "translation": "마침내",
       "pronunciation": "zhōngyú",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhōngyú"
@@ -519,7 +495,6 @@
       "text": "总",
       "translation": "항상, 총, 총괄하다",
       "pronunciation": "zǒng",
-      "note": "품사: 부사 · 동사 · 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zǒng"
@@ -540,7 +515,6 @@
       "text": "总是",
       "translation": "항상",
       "pronunciation": "zǒngshì",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zǒngshì"
@@ -561,7 +535,6 @@
       "text": "最好",
       "translation": "~하는 것이 가장 좋다",
       "pronunciation": "zuìhǎo",
-      "note": "품사: 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zuìhǎo"

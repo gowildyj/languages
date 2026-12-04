@@ -15,7 +15,6 @@
       "text": "大家",
       "translation": "여러분, 모두",
       "pronunciation": "dàjiā",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàjiā"
@@ -36,7 +35,6 @@
       "text": "多少",
       "translation": "얼마, 얼마나 많이",
       "pronunciation": "duōshao",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "duōshao"
@@ -57,7 +55,6 @@
       "text": "几",
       "translation": "몇",
       "pronunciation": "jǐ",
-      "note": "품사: 대명사 · 수사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jǐ"
@@ -78,7 +75,6 @@
       "text": "哪",
       "translation": "어느, 어떤",
       "pronunciation": "nǎ",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǎ"
@@ -99,7 +95,6 @@
       "text": "哪个",
       "translation": "어느 것",
       "pronunciation": "nǎge",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǎge"
@@ -120,7 +115,6 @@
       "text": "哪里",
       "translation": "어디",
       "pronunciation": "nǎlǐ",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǎlǐ"
@@ -141,7 +135,6 @@
       "text": "哪儿",
       "translation": "어디",
       "pronunciation": "nǎr",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǎr"
@@ -162,7 +155,6 @@
       "text": "哪些",
       "translation": "어떤 것들",
       "pronunciation": "nǎxiē",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǎxiē"
@@ -183,7 +175,6 @@
       "text": "那",
       "translation": "그, 저",
       "pronunciation": "nà",
-      "note": "품사: 대명사 · 접속사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nà"
@@ -204,7 +195,6 @@
       "text": "那边",
       "translation": "그쪽, 저쪽",
       "pronunciation": "nàbiān",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nàbiān"
@@ -225,7 +215,6 @@
       "text": "那个",
       "translation": "그것, 저것",
       "pronunciation": "nàge",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nàge"
@@ -246,7 +235,6 @@
       "text": "那里",
       "translation": "거기, 저기",
       "pronunciation": "nàlǐ",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nàlǐ"
@@ -267,7 +255,6 @@
       "text": "那儿",
       "translation": "거기, 저기",
       "pronunciation": "nàr",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nàr"
@@ -288,7 +275,6 @@
       "text": "那些",
       "translation": "그것들, 저것들",
       "pronunciation": "nàxiē",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nàxiē"
@@ -309,7 +295,6 @@
       "text": "你",
       "translation": "너, 당신",
       "pronunciation": "nǐ",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǐ"
@@ -330,7 +315,6 @@
       "text": "你们",
       "translation": "너희, 여러분",
       "pronunciation": "nǐmen",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǐmen"
@@ -351,7 +335,6 @@
       "text": "您",
       "translation": "당신(존칭)",
       "pronunciation": "nín",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nín"
@@ -372,7 +355,6 @@
       "text": "谁",
       "translation": "누구",
       "pronunciation": "shéi/shuí",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shéi/shuí"
@@ -393,7 +375,6 @@
       "text": "什么",
       "translation": "무엇, 무슨",
       "pronunciation": "shénme",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shénme"
@@ -414,7 +395,6 @@
       "text": "他",
       "translation": "그(남성)",
       "pronunciation": "tā",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tā"
@@ -435,7 +415,6 @@
       "text": "它",
       "translation": "그것(동물·사물)",
       "pronunciation": "tā",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tā"
@@ -456,7 +435,6 @@
       "text": "她",
       "translation": "그녀",
       "pronunciation": "tā",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tā"
@@ -477,7 +455,6 @@
       "text": "他们",
       "translation": "그들(남성 또는 혼성)",
       "pronunciation": "tāmen",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tāmen"
@@ -498,7 +475,6 @@
       "text": "它们",
       "translation": "그것들",
       "pronunciation": "tāmen",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tāmen"
@@ -519,7 +495,6 @@
       "text": "她们",
       "translation": "그녀들",
       "pronunciation": "tāmen",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tāmen"
@@ -540,7 +515,6 @@
       "text": "我",
       "translation": "나, 저",
       "pronunciation": "wǒ",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǒ"
@@ -561,7 +535,6 @@
       "text": "我们",
       "translation": "우리",
       "pronunciation": "wǒmen",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǒmen"
@@ -582,7 +555,6 @@
       "text": "有的",
       "translation": "어떤 것, 일부",
       "pronunciation": "yǒude",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒude"
@@ -603,7 +575,6 @@
       "text": "有些",
       "translation": "일부, 조금",
       "pronunciation": "yǒuxiē",
-      "note": "품사: 대명사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒuxiē"
@@ -624,7 +595,6 @@
       "text": "怎么",
       "translation": "어떻게, 왜",
       "pronunciation": "zěnme",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zěnme"
@@ -645,7 +615,6 @@
       "text": "怎么样",
       "translation": "어때요, 어떻다",
       "pronunciation": "zěnmeyàng",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zěnmeyàng"
@@ -666,7 +635,6 @@
       "text": "这",
       "translation": "이",
       "pronunciation": "zhè",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhè"
@@ -687,7 +655,6 @@
       "text": "这边",
       "translation": "이쪽",
       "pronunciation": "zhèbiān",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèbiān"
@@ -708,7 +675,6 @@
       "text": "这个",
       "translation": "이것",
       "pronunciation": "zhège",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhège"
@@ -729,7 +695,6 @@
       "text": "这里",
       "translation": "여기",
       "pronunciation": "zhèlǐ",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèlǐ"
@@ -750,7 +715,6 @@
       "text": "这儿",
       "translation": "여기",
       "pronunciation": "zhèr",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèr"
@@ -771,7 +735,6 @@
       "text": "这些",
       "translation": "이것들",
       "pronunciation": "zhèxiē",
-      "note": "품사: 대명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèxiē"

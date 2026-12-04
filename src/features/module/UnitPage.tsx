@@ -4,7 +4,7 @@ import { Link, Navigate, useParams } from 'react-router-dom'
 import { TopBar } from '../../components/layout/TopBar.tsx'
 import { PlayAllButton } from '../../components/learning/PlayAllButton.tsx'
 import { CardList, StudyCard } from '../../components/learning/StudyCard.tsx'
-import { StudyToolbar } from '../../components/learning/StudyToolbar.tsx'
+import { StudyControls } from '../../components/learning/StudyToolbar.tsx'
 import { LoadError, Loading } from '../../components/ui/Status.tsx'
 import { toTracks } from '../../core/content/tracks.ts'
 import { progress } from '../../core/progress/store.ts'
@@ -22,7 +22,9 @@ export function UnitPage() {
 
   if (invalid) return <Navigate replace to="/languages" />
   if (config.value && (!module || !unit)) return <Navigate replace to={module ? `/learn/${locale}/${module.type}` : `/learn/${locale}`} />
-  const top = <TopBar back={`/learn/${param}/${type}`} title={module?.title} />
+  // One sticky line: back, title and the study controls (cover, expand all, settings).
+  const top = <TopBar pinned back={`/learn/${param}/${type}`} title={module?.title}
+    right={language && <StudyControls languageName={language.name} expandable={module?.type !== 'dialogues'} />} />
   if (config.error) return <>{top}<LoadError retry={config.retry} /></>
   if (!config.value || !module || !unit || !language || !locale) return <>{top}<Loading /></>
 
@@ -59,7 +61,6 @@ export function UnitPage() {
         {cards && <Link to={`/cards/${locale}/${module.type}/${unit.id}`} className="btn btn-ghost"><GalleryHorizontal size={18} />카드 보기</Link>}
         {cards && <Link to={`/practice/${locale}/setup?units=${unit.id}`} className="btn btn-ghost col-span-2"><Target size={18} />이 단원으로 퀴즈</Link>}
       </div>
-      <StudyToolbar languageName={language.name} />
 
       {module.type === 'dialogues' ? <DialogueView items={data.items} tracks={tracks} />
         : <CardList>{data.items.map((item, index) => <StudyCard key={item.id} item={item} track={tracks[index]} showMark={cards} />)}</CardList>}

@@ -15,7 +15,6 @@
       "text": "棒",
       "translation": "훌륭하다, 막대기",
       "pronunciation": "bàng",
-      "note": "품사: 형용사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bàng"
@@ -36,7 +35,6 @@
       "text": "抱歉",
       "translation": "미안하다",
       "pronunciation": "bàoqiàn",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bàoqiàn"
@@ -57,7 +55,6 @@
       "text": "本来",
       "translation": "원래, 본래",
       "pronunciation": "běnlái",
-      "note": "품사: 형용사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "běnlái"
@@ -78,7 +75,6 @@
       "text": "笨",
       "translation": "어리석다, 서투르다",
       "pronunciation": "bèn",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bèn"
@@ -99,7 +95,6 @@
       "text": "不便",
       "translation": "불편하다",
       "pronunciation": "búbiàn",
-      "note": "품사: 형용사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "búbiàn"
@@ -120,7 +115,6 @@
       "text": "不满",
       "translation": "불만스럽다",
       "pronunciation": "bùmǎn",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bùmǎn"
@@ -141,7 +135,6 @@
       "text": "差点儿",
       "translation": "하마터면, 거의",
       "pronunciation": "chàdiǎnr",
-      "note": "품사: 형용사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "chàdiǎnr"
@@ -162,7 +155,6 @@
       "text": "诚实",
       "translation": "정직하다",
       "pronunciation": "chéngshí",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "chéngshí"
@@ -183,7 +175,6 @@
       "text": "迟",
       "translation": "늦다",
       "pronunciation": "chí",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "chí"
@@ -204,7 +195,6 @@
       "text": "粗",
       "translation": "굵다, 거칠다",
       "pronunciation": "cū",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "cū"
@@ -225,7 +215,6 @@
       "text": "粗心",
       "translation": "부주의하다",
       "pronunciation": "cūxīn",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "cūxīn"
@@ -246,7 +235,6 @@
       "text": "错误",
       "translation": "틀리다, 오류",
       "pronunciation": "cuòwù",
-      "note": "품사: 형용사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "cuòwù"
@@ -267,7 +255,6 @@
       "text": "大量",
       "translation": "대량의",
       "pronunciation": "dàliàng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàliàng"
@@ -288,7 +275,6 @@
       "text": "得意",
       "translation": "득의양양하다",
       "pronunciation": "déyì",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "déyì"
@@ -309,7 +295,6 @@
       "text": "低",
       "translation": "낮다, 낮추다",
       "pronunciation": "dī",
-      "note": "품사: 형용사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dī"
@@ -330,7 +315,6 @@
       "text": "多样",
       "translation": "다양하다",
       "pronunciation": "duōyàng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "duōyàng"
@@ -351,7 +335,6 @@
       "text": "烦",
       "translation": "귀찮다, 괴롭다",
       "pronunciation": "fán",
-      "note": "품사: 형용사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "fán"
@@ -372,7 +355,6 @@
       "text": "烦恼",
       "translation": "고민스럽다, 번뇌하다",
       "pronunciation": "fánnǎo",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "fánnǎo"
@@ -393,7 +375,6 @@
       "text": "丰富",
       "translation": "풍부하다",
       "pronunciation": "fēngfù",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "fēngfù"
@@ -414,7 +395,6 @@
       "text": "复杂",
       "translation": "복잡하다",
       "pronunciation": "fùzá",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "fùzá"
@@ -435,7 +415,6 @@
       "text": "干",
       "translation": "마르다, 건조하다",
       "pronunciation": "gān",
-      "note": "품사: 형용사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gān"
@@ -456,7 +435,6 @@
       "text": "感动",
       "translation": "감동하다, 감동시키다",
       "pronunciation": "gǎndòng",
-      "note": "품사: 형용사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gǎndòng"
@@ -477,7 +455,6 @@
       "text": "感人",
       "translation": "감동적이다",
       "pronunciation": "gǎnrén",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gǎnrén"
@@ -498,7 +475,6 @@
       "text": "高速",
       "translation": "고속의",
       "pronunciation": "gāosù",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gāosù"
@@ -519,7 +495,6 @@
       "text": "公共",
       "translation": "공공의",
       "pronunciation": "gōnggòng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gōnggòng"
@@ -540,7 +515,6 @@
       "text": "共同",
       "translation": "공동의",
       "pronunciation": "gòngtóng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gòngtóng"
@@ -561,7 +535,6 @@
       "text": "国际",
       "translation": "국제, 국제적인",
       "pronunciation": "guójì",
-      "note": "품사: 형용사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "guójì"
@@ -582,7 +555,6 @@
       "text": "害羞",
       "translation": "부끄러워하다",
       "pronunciation": "hàixiū",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hàixiū"
@@ -603,7 +575,6 @@
       "text": "寒冷",
       "translation": "춥다",
       "pronunciation": "hánlěng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hánlěng"
@@ -624,7 +595,6 @@
       "text": "好好",
       "translation": "잘, 제대로",
       "pronunciation": "hǎohǎo",
-      "note": "품사: 형용사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎohǎo"
@@ -645,7 +615,6 @@
       "text": "好笑",
       "translation": "웃기다",
       "pronunciation": "hǎoxiào",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎoxiào"
@@ -666,7 +635,6 @@
       "text": "合格",
       "translation": "합격하다, 기준에 맞다",
       "pronunciation": "hégé",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hégé"
@@ -687,7 +655,6 @@
       "text": "厚",
       "translation": "두껍다",
       "pronunciation": "hòu",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hòu"
@@ -708,7 +675,6 @@
       "text": "活泼",
       "translation": "활발하다",
       "pronunciation": "huópō",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "huópō"
@@ -729,7 +695,6 @@
       "text": "基本",
       "translation": "기본적이다, 기본적으로",
       "pronunciation": "jīběn",
-      "note": "품사: 형용사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jīběn"
@@ -750,7 +715,6 @@
       "text": "激动",
       "translation": "감격하다, 흥분하다",
       "pronunciation": "jīdòng",
-      "note": "품사: 형용사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jīdòng"
@@ -771,7 +735,6 @@
       "text": "积极",
       "translation": "적극적이다",
       "pronunciation": "jījí",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jījí"
@@ -792,7 +755,6 @@
       "text": "及时",
       "translation": "때맞추다, 제때",
       "pronunciation": "jíshí",
-      "note": "품사: 형용사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jíshí"
@@ -813,7 +775,6 @@
       "text": "假",
       "translation": "가짜의, 거짓이다",
       "pronunciation": "jiǎ",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiǎ"
@@ -834,7 +795,6 @@
       "text": "骄傲",
       "translation": "자랑스럽다, 교만하다",
       "pronunciation": "jiāo’ào",
-      "note": "품사: 형용사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiāo’ào"
@@ -855,7 +815,6 @@
       "text": "紧张",
       "translation": "긴장하다",
       "pronunciation": "jǐnzhāng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jǐnzhāng"
@@ -876,7 +835,6 @@
       "text": "精彩",
       "translation": "훌륭하다, 멋지다",
       "pronunciation": "jīngcǎi",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jīngcǎi"
@@ -897,7 +855,6 @@
       "text": "可惜",
       "translation": "아쉽다",
       "pronunciation": "kěxī",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kěxī"
@@ -918,7 +875,6 @@
       "text": "客气",
       "translation": "예의 바르다, 사양하다",
       "pronunciation": "kèqi",
-      "note": "품사: 형용사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kèqi"
@@ -939,7 +895,6 @@
       "text": "空",
       "translation": "비어 있다",
       "pronunciation": "kōng",
-      "note": "품사: 형용사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kōng"
@@ -960,7 +915,6 @@
       "text": "苦",
       "translation": "쓰다, 괴롭다",
       "pronunciation": "kǔ",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kǔ"
@@ -981,7 +935,6 @@
       "text": "快速",
       "translation": "빠르다",
       "pronunciation": "kuàisù",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kuàisù"
@@ -1002,7 +955,6 @@
       "text": "困",
       "translation": "졸리다, 곤란하다",
       "pronunciation": "kùn",
-      "note": "품사: 형용사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kùn"
@@ -1023,7 +975,6 @@
       "text": "困难",
       "translation": "어렵다, 어려움",
       "pronunciation": "kùnnan",
-      "note": "품사: 형용사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kùnnan"
@@ -1044,7 +995,6 @@
       "text": "辣",
       "translation": "맵다",
       "pronunciation": "là",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "là"
@@ -1065,7 +1015,6 @@
       "text": "懒",
       "translation": "게으르다",
       "pronunciation": "lǎn",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "lǎn"
@@ -1086,7 +1035,6 @@
       "text": "浪漫",
       "translation": "낭만적이다",
       "pronunciation": "làngmàn",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "làngmàn"
@@ -1107,7 +1055,6 @@
       "text": "冷静",
       "translation": "침착하다",
       "pronunciation": "lěngjìng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "lěngjìng"
@@ -1128,7 +1075,6 @@
       "text": "厉害",
       "translation": "대단하다, 심하다",
       "pronunciation": "lìhai",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "lìhai"
@@ -1149,7 +1095,6 @@
       "text": "凉",
       "translation": "서늘하다",
       "pronunciation": "liáng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "liáng"
@@ -1170,7 +1115,6 @@
       "text": "亮",
       "translation": "밝다, 빛나다",
       "pronunciation": "liàng",
-      "note": "품사: 형용사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "liàng"
@@ -1191,7 +1135,6 @@
       "text": "流利",
       "translation": "유창하다",
       "pronunciation": "liúlì",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "liúlì"
@@ -1212,7 +1155,6 @@
       "text": "乱",
       "translation": "어지럽다, 함부로",
       "pronunciation": "luàn",
-      "note": "품사: 형용사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "luàn"
@@ -1233,7 +1175,6 @@
       "text": "麻烦",
       "translation": "번거롭다, 부탁하다, 문제",
       "pronunciation": "máfan",
-      "note": "품사: 형용사 · 동사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "máfan"
@@ -1254,7 +1195,6 @@
       "text": "满",
       "translation": "가득하다, 차다",
       "pronunciation": "mǎn",
-      "note": "품사: 형용사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "mǎn"
@@ -1275,7 +1215,6 @@
       "text": "美",
       "translation": "아름답다",
       "pronunciation": "měi",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "měi"
@@ -1296,7 +1235,6 @@
       "text": "美好",
       "translation": "아름답고 좋다",
       "pronunciation": "měihǎo",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "měihǎo"
@@ -1317,7 +1255,6 @@
       "text": "美丽",
       "translation": "아름답다",
       "pronunciation": "měilì",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "měilì"
@@ -1338,7 +1275,6 @@
       "text": "耐心",
       "translation": "인내심 있다, 인내심",
       "pronunciation": "nàixīn",
-      "note": "품사: 형용사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nàixīn"
@@ -1359,7 +1295,6 @@
       "text": "难受",
       "translation": "괴롭다, 몸이 불편하다",
       "pronunciation": "nánshòu",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nánshòu"
@@ -1380,7 +1315,6 @@
       "text": "暖和",
       "translation": "따뜻하다",
       "pronunciation": "nuǎnhuo",
-      "note": "품사: 형용사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nuǎnhuo"
@@ -1401,7 +1335,6 @@
       "text": "平常",
       "translation": "평상시, 보통이다",
       "pronunciation": "píngcháng",
-      "note": "품사: 형용사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "píngcháng"
@@ -1422,7 +1355,6 @@
       "text": "普遍",
       "translation": "보편적이다, 널리 퍼지다",
       "pronunciation": "pǔbiàn",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "pǔbiàn"
@@ -1443,7 +1375,6 @@
       "text": "普通",
       "translation": "보통이다, 일반적이다",
       "pronunciation": "pǔtōng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "pǔtōng"
@@ -1464,7 +1395,6 @@
       "text": "强",
       "translation": "강하다",
       "pronunciation": "qiáng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "qiáng"
@@ -1485,7 +1415,6 @@
       "text": "巧",
       "translation": "교묘하다, 공교롭다",
       "pronunciation": "qiǎo",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "qiǎo"
@@ -1506,7 +1435,6 @@
       "text": "轻",
       "translation": "가볍다",
       "pronunciation": "qīng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "qīng"
@@ -1527,7 +1455,6 @@
       "text": "轻松",
       "translation": "홀가분하다, 수월하다",
       "pronunciation": "qīngsōng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "qīngsōng"
@@ -1548,7 +1475,6 @@
       "text": "全",
       "translation": "온전하다, 전부",
       "pronunciation": "quán",
-      "note": "품사: 형용사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "quán"
@@ -1569,7 +1495,6 @@
       "text": "热闹",
       "translation": "떠들썩하다, 활기차다",
       "pronunciation": "rènao",
-      "note": "품사: 형용사 · 동사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "rènao"
@@ -1590,7 +1515,6 @@
       "text": "日常",
       "translation": "일상적인",
       "pronunciation": "rìcháng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "rìcháng"
@@ -1611,7 +1535,6 @@
       "text": "伤心",
       "translation": "상심하다, 슬프다",
       "pronunciation": "shāngxīn",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shāngxīn"
@@ -1632,7 +1555,6 @@
       "text": "少见",
       "translation": "드물다",
       "pronunciation": "shǎojiàn",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shǎojiàn"
@@ -1653,7 +1575,6 @@
       "text": "少量",
       "translation": "소량의",
       "pronunciation": "shǎoliàng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shǎoliàng"
@@ -1674,7 +1595,6 @@
       "text": "深",
       "translation": "깊다",
       "pronunciation": "shēn",
-      "note": "품사: 형용사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shēn"
@@ -1695,7 +1615,6 @@
       "text": "生",
       "translation": "날것이다, 익숙하지 않다",
       "pronunciation": "shēng",
-      "note": "품사: 형용사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shēng"
@@ -1716,7 +1635,6 @@
       "text": "实在",
       "translation": "실로, 정말로",
       "pronunciation": "shízài",
-      "note": "품사: 형용사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shízài"
@@ -1737,7 +1655,6 @@
       "text": "熟",
       "translation": "익다, 익숙하다",
       "pronunciation": "shú/shóu",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shú/shóu"
@@ -1758,7 +1675,6 @@
       "text": "帅",
       "translation": "잘생기다",
       "pronunciation": "shuài",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shuài"
@@ -1779,7 +1695,6 @@
       "text": "顺利",
       "translation": "순조롭다",
       "pronunciation": "shùnlì",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shùnlì"
@@ -1800,7 +1715,6 @@
       "text": "酸",
       "translation": "시다, 뻐근하다",
       "pronunciation": "suān",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "suān"
@@ -1821,7 +1735,6 @@
       "text": "所有",
       "translation": "모든, 소유하다",
       "pronunciation": "suǒyǒu",
-      "note": "품사: 형용사 · 동사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "suǒyǒu"
@@ -1842,7 +1755,6 @@
       "text": "讨厌",
       "translation": "싫어하다, 성가시다",
       "pronunciation": "tǎoyàn",
-      "note": "품사: 형용사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tǎoyàn"
@@ -1863,7 +1775,6 @@
       "text": "同样",
       "translation": "같다, 동일하다",
       "pronunciation": "tóngyàng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tóngyàng"
@@ -1884,7 +1795,6 @@
       "text": "痛",
       "translation": "아프다, 통증이 있다",
       "pronunciation": "tòng",
-      "note": "품사: 형용사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tòng"
@@ -1905,7 +1815,6 @@
       "text": "头痛",
       "translation": "머리가 아프다, 두통",
       "pronunciation": "tóutòng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tóutòng"
@@ -1926,7 +1835,6 @@
       "text": "完全",
       "translation": "완전히, 완전하다",
       "pronunciation": "wánquán",
-      "note": "품사: 형용사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wánquán"
@@ -1947,7 +1855,6 @@
       "text": "危险",
       "translation": "위험하다, 위험",
       "pronunciation": "wēixiǎn",
-      "note": "품사: 형용사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wēixiǎn"
@@ -1968,7 +1875,6 @@
       "text": "卫生",
       "translation": "위생, 위생적이다",
       "pronunciation": "wèishēng",
-      "note": "품사: 형용사 · 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wèishēng"
@@ -1989,7 +1895,6 @@
       "text": "无聊",
       "translation": "지루하다",
       "pronunciation": "wúliáo",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wúliáo"
@@ -2010,7 +1915,6 @@
       "text": "细",
       "translation": "가늘다, 세밀하다",
       "pronunciation": "xì",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xì"
@@ -2031,7 +1935,6 @@
       "text": "细心",
       "translation": "세심하다",
       "pronunciation": "xìxīn",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xìxīn"
@@ -2052,7 +1955,6 @@
       "text": "鲜",
       "translation": "신선하다",
       "pronunciation": "xiān",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiān"
@@ -2073,7 +1975,6 @@
       "text": "咸",
       "translation": "짜다",
       "pronunciation": "xián",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xián"
@@ -2094,7 +1995,6 @@
       "text": "香",
       "translation": "향기롭다, 맛있다",
       "pronunciation": "xiāng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiāng"
@@ -2115,7 +2015,6 @@
       "text": "相反",
       "translation": "반대이다, 반대로",
       "pronunciation": "xiāngfǎn",
-      "note": "품사: 형용사 · 접속사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiāngfǎn"
@@ -2136,7 +2035,6 @@
       "text": "相同",
       "translation": "같다, 동일하다",
       "pronunciation": "xiāngtóng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiāngtóng"
@@ -2157,7 +2055,6 @@
       "text": "详细",
       "translation": "상세하다",
       "pronunciation": "xiángxì",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiángxì"
@@ -2178,7 +2075,6 @@
       "text": "辛苦",
       "translation": "고생하다, 수고스럽다",
       "pronunciation": "xīnkǔ",
-      "note": "품사: 형용사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīnkǔ"
@@ -2199,7 +2095,6 @@
       "text": "兴奋",
       "translation": "흥분하다, 신나다",
       "pronunciation": "xīngfèn",
-      "note": "품사: 형용사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīngfèn"
@@ -2220,7 +2115,6 @@
       "text": "严格",
       "translation": "엄격하다",
       "pronunciation": "yángé",
-      "note": "품사: 형용사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yángé"
@@ -2241,7 +2135,6 @@
       "text": "严重",
       "translation": "심각하다",
       "pronunciation": "yánzhòng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yánzhòng"
@@ -2262,7 +2155,6 @@
       "text": "勇敢",
       "translation": "용감하다",
       "pronunciation": "yǒnggǎn",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒnggǎn"
@@ -2283,7 +2175,6 @@
       "text": "幽默",
       "translation": "유머러스하다",
       "pronunciation": "yōumò",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yōumò"
@@ -2304,7 +2195,6 @@
       "text": "优秀",
       "translation": "우수하다",
       "pronunciation": "yōuxiù",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yōuxiù"
@@ -2325,7 +2215,6 @@
       "text": "友好",
       "translation": "우호적이다",
       "pronunciation": "yǒuhǎo",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒuhǎo"
@@ -2346,7 +2235,6 @@
       "text": "有趣",
       "translation": "재미있다",
       "pronunciation": "yǒuqù",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǒuqù"
@@ -2367,7 +2255,6 @@
       "text": "愉快",
       "translation": "즐겁다",
       "pronunciation": "yúkuài",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yúkuài"
@@ -2388,7 +2275,6 @@
       "text": "暂时",
       "translation": "잠시, 일시적이다",
       "pronunciation": "zànshí",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zànshí"
@@ -2409,7 +2295,6 @@
       "text": "真正",
       "translation": "진정한, 정말로",
       "pronunciation": "zhēnzhèng",
-      "note": "품사: 형용사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhēnzhèng"
@@ -2430,7 +2315,6 @@
       "text": "整",
       "translation": "온, 전체의",
       "pronunciation": "zhěng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhěng"
@@ -2451,7 +2335,6 @@
       "text": "整个",
       "translation": "전체, 온",
       "pronunciation": "zhěnggè",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhěnggè"
@@ -2472,7 +2355,6 @@
       "text": "正常",
       "translation": "정상적이다",
       "pronunciation": "zhèngcháng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèngcháng"
@@ -2493,7 +2375,6 @@
       "text": "正好",
       "translation": "마침, 딱 맞다",
       "pronunciation": "zhènghǎo",
-      "note": "품사: 형용사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhènghǎo"
@@ -2514,7 +2395,6 @@
       "text": "正确",
       "translation": "정확하다, 올바르다",
       "pronunciation": "zhèngquè",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèngquè"
@@ -2535,7 +2415,6 @@
       "text": "正式",
       "translation": "정식의, 공식적이다",
       "pronunciation": "zhèngshì",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhèngshì"
@@ -2556,7 +2435,6 @@
       "text": "直接",
       "translation": "직접적이다",
       "pronunciation": "zhíjiē",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhíjiē"
@@ -2577,7 +2455,6 @@
       "text": "著名",
       "translation": "유명하다",
       "pronunciation": "zhùmíng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhùmíng"
@@ -2598,7 +2475,6 @@
       "text": "准",
       "translation": "정확하다, 틀림없이",
       "pronunciation": "zhǔn",
-      "note": "품사: 형용사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǔn"
@@ -2619,7 +2495,6 @@
       "text": "准确",
       "translation": "정확하다",
       "pronunciation": "zhǔnquè",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǔnquè"
@@ -2640,7 +2515,6 @@
       "text": "准时",
       "translation": "정시에, 시간을 지키다",
       "pronunciation": "zhǔnshí",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǔnshí"
@@ -2661,7 +2535,6 @@
       "text": "仔细",
       "translation": "꼼꼼하다",
       "pronunciation": "zǐxì",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zǐxì"

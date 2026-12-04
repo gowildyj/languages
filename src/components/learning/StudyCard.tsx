@@ -1,11 +1,12 @@
 import { ChevronDown } from 'lucide-react'
-import { useState } from 'react'
+import { useState, useSyncExternalStore } from 'react'
 import { playTrack, useTrackState } from './AudioButton.tsx'
 import { Concealable } from './Concealable.tsx'
 import { FavoriteButton } from './FavoriteButton.tsx'
 import { GenderMarks } from './GenderMarks.tsx'
 import { cx } from '../ui/cx.ts'
 import { asset } from '../../core/content/load.ts'
+import { expandStore } from '../../core/storage/expand.ts'
 import { exampleTrack, toTrack } from '../../core/content/tracks.ts'
 import type { Track } from '../../core/audio/engine.ts'
 import { useProgress, useView } from '../../hooks/stores.ts'
@@ -39,13 +40,18 @@ export function TranslationBlock({ text, className = 'mt-1 text-[15px] leading-r
   </Concealable>
 }
 
-/** A playable example sentence (inside an expanded card). */
-export function ExampleLine({ item, index }: { item: LessonItem; index: number }) {
+/**
+ * A playable example sentence. `plain` (inside an expanded card) has no box of its own — the card
+ * is already the container; `boxed` frames it on the large flashcard.
+ */
+export function ExampleLine({ item, index, variant = 'boxed' }: { item: LessonItem; index: number; variant?: 'plain' | 'boxed' }) {
   const example = item.examples![index]
   const track = exampleTrack(item, example, index)
   const state = useTrackState(track.id)
   const view = useView()
-  return <div {...playableProps(track)} className="cursor-pointer rounded-xl bg-bg-2 px-3.5 py-2.5 hover:bg-line">
+  return <div {...playableProps(track)} className={variant === 'plain'
+    ? '-mx-2 cursor-pointer rounded-lg px-2 py-1 hover:bg-bg-2'
+    : 'cursor-pointer rounded-xl bg-bg-2 px-3.5 py-2.5 hover:bg-line'}>
     <p lang={item.locale} className={cx('study-text text-[16px] font-semibold', (state === 'active' || state === 'paused') && 'text-primary')}>{example.text}</p>
     {view.pronunciation && example.pronunciation && <p className="text-[13px] text-ink-3">{example.pronunciation}</p>}
     <p className="text-sm text-ink-2">{example.translation}</p>
@@ -60,7 +66,11 @@ export function ExampleLine({ item, index }: { item: LessonItem; index: number }
 export function StudyCard({ item, track = toTrack(item), showMark = false }: { item: LessonItem; track?: Track; showMark?: boolean }) {
   const state = useTrackState(track.id)
   const { marks } = useProgress()
-  const [open, setOpen] = useState(false)
+  // Own toggle until the next "expand / collapse all".
+  const expand = useSyncExternalStore(expandStore.subscribe, expandStore.get)
+  const [own, setOwn] = useState<{ generation: number; open: boolean }>()
+  const open = own?.generation === expand.generation ? own.open : expand.all
+  const setOpen = (value: boolean) => setOwn({ generation: expand.generation, open: value })
   const mark = showMark ? marks[item.id] : undefined
   const hasMore = Boolean(item.note || item.examples?.length)
   const playing = state === 'active' || state === 'paused'
@@ -82,9 +92,9 @@ export function StudyCard({ item, track = toTrack(item), showMark = false }: { i
         </button>}
       </div>
     </div>
-    {open && <div className="animate-pop space-y-2 border-t-2 border-line px-4 pt-3 pb-4">
-      {item.note && <p className="text-[15px] leading-relaxed text-ink-2">{item.note}</p>}
-      {item.examples?.map((_, index) => <ExampleLine key={index} item={item} index={index} />)}
+    {open && hasMore && <div className="animate-pop space-y-1.5 border-t-2 border-line px-4 pt-2.5 pb-3">
+      {item.note && <p className="text-[15px] leading-relaxed whitespace-pre-line text-ink-2">{item.note}</p>}
+      {item.examples?.map((_, index) => <ExampleLine key={index} item={item} index={index} variant="plain" />)}
     </div>}
   </li>
 }

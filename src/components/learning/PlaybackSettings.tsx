@@ -44,15 +44,16 @@ export function PlaybackSettings({ display = true }: { display?: boolean }) {
   </div>
 }
 
-export function SettingsButton() {
+export function SettingsButton({ compact = false }: { compact?: boolean }) {
   const settings = useSettings()
   const [open, setOpen] = useState(false)
   const custom = settings.rate !== 1 || settings.repeats !== 1 || settings.loop || settings.shuffle || settings.meaning !== 'off'
   return <>
     <button type="button" onClick={() => setOpen(true)} aria-label={`재생 설정: ${settings.rate}배속, ${repeatLabel(settings.repeats)} 반복`}
-      className="relative inline-flex min-h-11 items-center gap-1.5 rounded-full px-3 text-sm font-bold text-ink-2 tabular-nums hover:bg-bg-2 hover:text-ink">
+      className={compact ? 'relative grid size-10 shrink-0 place-items-center rounded-full text-ink-2 hover:bg-bg-2 hover:text-ink'
+        : 'relative inline-flex min-h-11 items-center gap-1.5 rounded-full px-3 text-sm font-bold text-ink-2 tabular-nums hover:bg-bg-2 hover:text-ink'}>
       <SlidersHorizontal size={19} strokeWidth={2.2} />
-      <span>{settings.rate}×</span>
+      {!compact && <span>{settings.rate}×</span>}
       {custom && <span aria-hidden className="absolute top-2 right-1.5 size-2 rounded-full bg-primary" />}
     </button>
     <Sheet open={open} onClose={() => setOpen(false)} title="재생 설정"><PlaybackSettings /></Sheet>

@@ -15,7 +15,6 @@
       "text": "被",
       "translation": "~에 의해(피동)",
       "pronunciation": "bèi",
-      "note": "품사: 개사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bèi"
@@ -36,7 +35,6 @@
       "text": "除了",
       "translation": "~을 제외하고, ~외에도",
       "pronunciation": "chúle",
-      "note": "품사: 개사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "chúle"
@@ -57,7 +55,6 @@
       "text": "关于",
       "translation": "~에 관하여",
       "pronunciation": "guānyú",
-      "note": "품사: 개사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "guānyú"
@@ -78,7 +75,6 @@
       "text": "为",
       "translation": "~을 위해",
       "pronunciation": "wèi",
-      "note": "품사: 개사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wèi"
@@ -99,7 +95,6 @@
       "text": "为了",
       "translation": "~하기 위해",
       "pronunciation": "wèile",
-      "note": "품사: 개사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wèile"

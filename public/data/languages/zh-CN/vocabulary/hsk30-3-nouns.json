@@ -15,7 +15,6 @@
       "text": "阿姨",
       "translation": "아주머니, 이모",
       "pronunciation": "āyí",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "āyí"
@@ -36,7 +35,6 @@
       "text": "爱人",
       "translation": "배우자",
       "pronunciation": "àiren",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "àiren"
@@ -57,7 +55,6 @@
       "text": "班级",
       "translation": "학급",
       "pronunciation": "bānjí",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bānjí"
@@ -78,7 +75,6 @@
       "text": "办法",
       "translation": "방법",
       "pronunciation": "bànfǎ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bànfǎ"
@@ -99,7 +95,6 @@
       "text": "办公室",
       "translation": "사무실",
       "pronunciation": "bàngōngshì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bàngōngshì"
@@ -120,7 +115,6 @@
       "text": "报纸",
       "translation": "신문",
       "pronunciation": "bàozhǐ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bàozhǐ"
@@ -141,7 +135,6 @@
       "text": "北",
       "translation": "북쪽",
       "pronunciation": "běi",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "běi"
@@ -162,7 +155,6 @@
       "text": "北方",
       "translation": "북방",
       "pronunciation": "běifāng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "běifāng"
@@ -183,7 +175,6 @@
       "text": "笔记",
       "translation": "필기, 메모",
       "pronunciation": "bǐjì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bǐjì"
@@ -204,7 +195,6 @@
       "text": "笔记本",
       "translation": "수첩, 노트북",
       "pronunciation": "bǐjìběn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bǐjìběn"
@@ -225,7 +215,6 @@
       "text": "宾馆",
       "translation": "호텔, 숙박시설",
       "pronunciation": "bīnguǎn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bīnguǎn"
@@ -246,7 +235,6 @@
       "text": "冰",
       "translation": "얼음, 차갑게 하다",
       "pronunciation": "bīng",
-      "note": "품사: 명사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bīng"
@@ -267,7 +255,6 @@
       "text": "冰激凌",
       "translation": "아이스크림",
       "pronunciation": "bīngjīlíng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bīngjīlíng"
@@ -288,7 +275,6 @@
       "text": "冰箱",
       "translation": "냉장고",
       "pronunciation": "bīngxiāng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bīngxiāng"
@@ -309,7 +295,6 @@
       "text": "病人",
       "translation": "환자",
       "pronunciation": "bìngrén",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "bìngrén"
@@ -330,7 +315,6 @@
       "text": "菜单",
       "translation": "메뉴판",
       "pronunciation": "càidān",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "càidān"
@@ -351,7 +335,6 @@
       "text": "草",
       "translation": "풀",
       "pronunciation": "cǎo",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "cǎo"
@@ -372,7 +355,6 @@
       "text": "草地",
       "translation": "잔디밭",
       "pronunciation": "cǎodì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "cǎodì"
@@ -393,7 +375,6 @@
       "text": "衬衫",
       "translation": "셔츠",
       "pronunciation": "chènshān",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "chènshān"
@@ -414,7 +395,6 @@
       "text": "成绩",
       "translation": "성적, 성과",
       "pronunciation": "chéngjì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "chéngjì"
@@ -435,7 +415,6 @@
       "text": "城市",
       "translation": "도시",
       "pronunciation": "chéngshì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "chéngshì"
@@ -456,7 +435,6 @@
       "text": "初中",
       "translation": "중학교",
       "pronunciation": "chūzhōng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "chūzhōng"
@@ -477,7 +455,6 @@
       "text": "船",
       "translation": "배, 선박",
       "pronunciation": "chuán",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "chuán"
@@ -498,7 +475,6 @@
       "text": "春天",
       "translation": "봄",
       "pronunciation": "chūntiān",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "chūntiān"
@@ -519,7 +495,6 @@
       "text": "词典",
       "translation": "사전",
       "pronunciation": "cídiǎn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "cídiǎn"
@@ -540,7 +515,6 @@
       "text": "大人",
       "translation": "어른",
       "pronunciation": "dàren",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàren"
@@ -561,7 +535,6 @@
       "text": "大小",
       "translation": "크기",
       "pronunciation": "dàxiǎo",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàxiǎo"
@@ -582,7 +555,6 @@
       "text": "大熊猫",
       "translation": "자이언트판다",
       "pronunciation": "dàxióngmāo",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàxióngmāo"
@@ -603,7 +575,6 @@
       "text": "大衣",
       "translation": "코트",
       "pronunciation": "dàyī",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàyī"
@@ -624,7 +595,6 @@
       "text": "蛋糕",
       "translation": "케이크",
       "pronunciation": "dàngāo",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dàngāo"
@@ -645,7 +615,6 @@
       "text": "灯",
       "translation": "등, 조명",
       "pronunciation": "dēng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dēng"
@@ -666,7 +635,6 @@
       "text": "地",
       "translation": "땅, 지면",
       "pronunciation": "dì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dì"
@@ -687,7 +655,6 @@
       "text": "地点",
       "translation": "장소",
       "pronunciation": "dìdiǎn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dìdiǎn"
@@ -708,7 +675,6 @@
       "text": "地方",
       "translation": "곳, 지역",
       "pronunciation": "dìfang",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dìfang"
@@ -729,7 +695,6 @@
       "text": "地图",
       "translation": "지도",
       "pronunciation": "dìtú",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dìtú"
@@ -750,7 +715,6 @@
       "text": "电",
       "translation": "전기",
       "pronunciation": "diàn",
-      "note": "품사: 명사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "diàn"
@@ -771,7 +735,6 @@
       "text": "电梯",
       "translation": "엘리베이터",
       "pronunciation": "diàntī",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "diàntī"
@@ -792,7 +755,6 @@
       "text": "电子书",
       "translation": "전자책",
       "pronunciation": "diànzǐshū",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "diànzǐshū"
@@ -813,7 +775,6 @@
       "text": "东",
       "translation": "동쪽",
       "pronunciation": "dōng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dōng"
@@ -834,7 +795,6 @@
       "text": "东北",
       "translation": "동북쪽",
       "pronunciation": "dōngběi",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dōngběi"
@@ -855,7 +815,6 @@
       "text": "东方",
       "translation": "동쪽, 동방",
       "pronunciation": "dōngfāng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dōngfāng"
@@ -876,7 +835,6 @@
       "text": "东南",
       "translation": "동남쪽",
       "pronunciation": "dōngnán",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dōngnán"
@@ -897,7 +855,6 @@
       "text": "冬天",
       "translation": "겨울",
       "pronunciation": "dōngtiān",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dōngtiān"
@@ -918,7 +875,6 @@
       "text": "动物",
       "translation": "동물",
       "pronunciation": "dòngwù",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dòngwù"
@@ -939,7 +895,6 @@
       "text": "动物园",
       "translation": "동물원",
       "pronunciation": "dòngwùyuán",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dòngwùyuán"
@@ -960,7 +915,6 @@
       "text": "短裤",
       "translation": "반바지",
       "pronunciation": "duǎnkù",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "duǎnkù"
@@ -981,7 +935,6 @@
       "text": "耳朵",
       "translation": "귀",
       "pronunciation": "ěrduo",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "ěrduo"
@@ -1002,7 +955,6 @@
       "text": "耳机",
       "translation": "이어폰, 헤드폰",
       "pronunciation": "ěrjī",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "ěrjī"
@@ -1023,7 +975,6 @@
       "text": "方便面",
       "translation": "즉석면, 라면",
       "pronunciation": "fāngbiànmiàn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "fāngbiànmiàn"
@@ -1044,7 +995,6 @@
       "text": "方法",
       "translation": "방법",
       "pronunciation": "fāngfǎ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "fāngfǎ"
@@ -1065,7 +1015,6 @@
       "text": "方向",
       "translation": "방향",
       "pronunciation": "fāngxiàng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "fāngxiàng"
@@ -1086,7 +1035,6 @@
       "text": "房子",
       "translation": "집, 건물",
       "pronunciation": "fángzi",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "fángzi"
@@ -1107,7 +1055,6 @@
       "text": "风",
       "translation": "바람",
       "pronunciation": "fēng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "fēng"
@@ -1128,7 +1075,6 @@
       "text": "夫妻",
       "translation": "부부",
       "pronunciation": "fūqī",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "fūqī"
@@ -1149,7 +1095,6 @@
       "text": "附近",
       "translation": "근처",
       "pronunciation": "fùjìn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "fùjìn"
@@ -1170,7 +1115,6 @@
       "text": "感冒",
       "translation": "감기, 감기에 걸리다",
       "pronunciation": "gǎnmào",
-      "note": "품사: 명사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gǎnmào"
@@ -1191,7 +1135,6 @@
       "text": "刚才",
       "translation": "방금 전",
       "pronunciation": "gāngcái",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gāngcái"
@@ -1212,7 +1155,6 @@
       "text": "高铁",
       "translation": "고속철도",
       "pronunciation": "gāotiě",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gāotiě"
@@ -1233,7 +1175,6 @@
       "text": "公园",
       "translation": "공원",
       "pronunciation": "gōngyuán",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gōngyuán"
@@ -1254,7 +1195,6 @@
       "text": "工作日",
       "translation": "근무일",
       "pronunciation": "gōngzuòrì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gōngzuòrì"
@@ -1275,7 +1215,6 @@
       "text": "故事",
       "translation": "이야기",
       "pronunciation": "gùshi",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gùshi"
@@ -1296,7 +1235,6 @@
       "text": "关系",
       "translation": "관계, 관련되다",
       "pronunciation": "guānxì",
-      "note": "품사: 명사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "guānxì"
@@ -1317,7 +1255,6 @@
       "text": "国家",
       "translation": "국가",
       "pronunciation": "guójiā",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "guójiā"
@@ -1338,7 +1275,6 @@
       "text": "过去",
       "translation": "과거",
       "pronunciation": "guòqù",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "guòqù"
@@ -1359,7 +1295,6 @@
       "text": "海",
       "translation": "바다",
       "pronunciation": "hǎi",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎi"
@@ -1380,7 +1315,6 @@
       "text": "号码",
       "translation": "번호",
       "pronunciation": "hàomǎ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hàomǎ"
@@ -1401,7 +1335,6 @@
       "text": "河",
       "translation": "강",
       "pronunciation": "hé",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hé"
@@ -1422,7 +1355,6 @@
       "text": "黑板",
       "translation": "칠판",
       "pronunciation": "hēibǎn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hēibǎn"
@@ -1443,7 +1375,6 @@
       "text": "红绿灯",
       "translation": "신호등",
       "pronunciation": "hóng-lǜdēng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hóng-lǜdēng"
@@ -1464,7 +1395,6 @@
       "text": "后来",
       "translation": "나중에, 그 후",
       "pronunciation": "hòulái",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hòulái"
@@ -1485,7 +1415,6 @@
       "text": "后年",
       "translation": "내후년",
       "pronunciation": "hòunián",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hòunián"
@@ -1506,7 +1435,6 @@
       "text": "后天",
       "translation": "모레",
       "pronunciation": "hòutiān",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hòutiān"
@@ -1527,7 +1455,6 @@
       "text": "护照",
       "translation": "여권",
       "pronunciation": "hùzhào",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hùzhào"
@@ -1548,7 +1475,6 @@
       "text": "花园",
       "translation": "정원",
       "pronunciation": "huāyuán",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "huāyuán"
@@ -1569,7 +1495,6 @@
       "text": "画家",
       "translation": "화가",
       "pronunciation": "huàjiā",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "huàjiā"
@@ -1590,7 +1515,6 @@
       "text": "环境",
       "translation": "환경",
       "pronunciation": "huánjìng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "huánjìng"
@@ -1611,7 +1535,6 @@
       "text": "黄色",
       "translation": "노란색",
       "pronunciation": "huángsè",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "huángsè"
@@ -1632,7 +1555,6 @@
       "text": "会",
       "translation": "회의, 모임",
       "pronunciation": "huì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "huì"
@@ -1653,7 +1575,6 @@
       "text": "会议",
       "translation": "회의",
       "pronunciation": "huìyì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "huìyì"
@@ -1674,7 +1595,6 @@
       "text": "鸡",
       "translation": "닭",
       "pronunciation": "jī",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jī"
@@ -1695,7 +1615,6 @@
       "text": "机会",
       "translation": "기회",
       "pronunciation": "jīhuì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jīhuì"
@@ -1716,7 +1635,6 @@
       "text": "季",
       "translation": "계절, 분기",
       "pronunciation": "jì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jì"
@@ -1737,7 +1655,6 @@
       "text": "季节",
       "translation": "계절",
       "pronunciation": "jìjié",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jìjié"
@@ -1758,7 +1675,6 @@
       "text": "假期",
       "translation": "휴가, 방학",
       "pronunciation": "jiàqī",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiàqī"
@@ -1779,7 +1695,6 @@
       "text": "脚",
       "translation": "발",
       "pronunciation": "jiǎo",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiǎo"
@@ -1800,7 +1715,6 @@
       "text": "街",
       "translation": "거리",
       "pronunciation": "jiē",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiē"
@@ -1821,7 +1735,6 @@
       "text": "节目",
       "translation": "프로그램",
       "pronunciation": "jiémù",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiémù"
@@ -1842,7 +1755,6 @@
       "text": "节日",
       "translation": "명절, 기념일",
       "pronunciation": "jiérì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiérì"
@@ -1863,7 +1775,6 @@
       "text": "姐妹",
       "translation": "자매",
       "pronunciation": "jiěmèi",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiěmèi"
@@ -1884,7 +1795,6 @@
       "text": "经理",
       "translation": "매니저, 지배인",
       "pronunciation": "jīnglǐ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jīnglǐ"
@@ -1905,7 +1815,6 @@
       "text": "酒",
       "translation": "술",
       "pronunciation": "jiǔ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jiǔ"
@@ -1926,7 +1835,6 @@
       "text": "句子",
       "translation": "문장",
       "pronunciation": "jùzi",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "jùzi"
@@ -1947,7 +1855,6 @@
       "text": "卡",
       "translation": "카드",
       "pronunciation": "kǎ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kǎ"
@@ -1968,7 +1875,6 @@
       "text": "课本",
       "translation": "교과서",
       "pronunciation": "kèběn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kèběn"
@@ -1989,7 +1895,6 @@
       "text": "客人",
       "translation": "손님",
       "pronunciation": "kèrén",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kèrén"
@@ -2010,7 +1915,6 @@
       "text": "课文",
       "translation": "교과서 본문",
       "pronunciation": "kèwén",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kèwén"
@@ -2031,7 +1935,6 @@
       "text": "空调",
       "translation": "에어컨",
       "pronunciation": "kōngtiáo",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kōngtiáo"
@@ -2052,7 +1955,6 @@
       "text": "筷子",
       "translation": "젓가락",
       "pronunciation": "kuàizi",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kuàizi"
@@ -2073,7 +1975,6 @@
       "text": "矿泉水",
       "translation": "생수, 광천수",
       "pronunciation": "kuàngquánshuǐ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "kuàngquánshuǐ"
@@ -2094,7 +1995,6 @@
       "text": "老人",
       "translation": "노인",
       "pronunciation": "lǎorén",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "lǎorén"
@@ -2115,7 +2015,6 @@
       "text": "礼物",
       "translation": "선물",
       "pronunciation": "lǐwù",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "lǐwù"
@@ -2136,7 +2035,6 @@
       "text": "历史",
       "translation": "역사",
       "pronunciation": "lìshǐ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "lìshǐ"
@@ -2157,7 +2055,6 @@
       "text": "脸",
       "translation": "얼굴",
       "pronunciation": "liǎn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "liǎn"
@@ -2178,7 +2075,6 @@
       "text": "邻居",
       "translation": "이웃",
       "pronunciation": "línjū",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "línjū"
@@ -2199,7 +2095,6 @@
       "text": "留学生",
       "translation": "유학생",
       "pronunciation": "liúxuéshēng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "liúxuéshēng"
@@ -2220,7 +2115,6 @@
       "text": "楼梯",
       "translation": "계단",
       "pronunciation": "lóutī",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "lóutī"
@@ -2241,7 +2135,6 @@
       "text": "路边",
       "translation": "길가",
       "pronunciation": "lùbiān",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "lùbiān"
@@ -2262,7 +2155,6 @@
       "text": "路口",
       "translation": "교차로",
       "pronunciation": "lùkǒu",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "lùkǒu"
@@ -2283,7 +2175,6 @@
       "text": "马",
       "translation": "말(동물)",
       "pronunciation": "mǎ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "mǎ"
@@ -2304,7 +2195,6 @@
       "text": "马路",
       "translation": "도로",
       "pronunciation": "mǎlù",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "mǎlù"
@@ -2325,7 +2215,6 @@
       "text": "面前",
       "translation": "앞, 면전",
       "pronunciation": "miànqián",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "miànqián"
@@ -2346,7 +2235,6 @@
       "text": "名单",
       "translation": "명단",
       "pronunciation": "míngdān",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "míngdān"
@@ -2367,7 +2255,6 @@
       "text": "名人",
       "translation": "유명인",
       "pronunciation": "míngrén",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "míngrén"
@@ -2388,7 +2275,6 @@
       "text": "南",
       "translation": "남쪽",
       "pronunciation": "nán",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nán"
@@ -2409,7 +2295,6 @@
       "text": "南方",
       "translation": "남방",
       "pronunciation": "nánfāng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nánfāng"
@@ -2430,7 +2315,6 @@
       "text": "男人",
       "translation": "남자",
       "pronunciation": "nánrén",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nánrén"
@@ -2451,7 +2335,6 @@
       "text": "男生",
       "translation": "남학생",
       "pronunciation": "nánshēng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nánshēng"
@@ -2472,7 +2355,6 @@
       "text": "难题",
       "translation": "어려운 문제",
       "pronunciation": "nántí",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nántí"
@@ -2493,7 +2375,6 @@
       "text": "年级",
       "translation": "학년",
       "pronunciation": "niánjí",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "niánjí"
@@ -2514,7 +2395,6 @@
       "text": "牛",
       "translation": "소",
       "pronunciation": "niú",
-      "note": "품사: 명사 · 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "niú"
@@ -2535,7 +2415,6 @@
       "text": "女人",
       "translation": "여자",
       "pronunciation": "nǚrén",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǚrén"
@@ -2556,7 +2435,6 @@
       "text": "女生",
       "translation": "여학생",
       "pronunciation": "nǚshēng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǚshēng"
@@ -2577,7 +2455,6 @@
       "text": "盘子",
       "translation": "접시",
       "pronunciation": "pánzi",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "pánzi"
@@ -2598,7 +2475,6 @@
       "text": "啤酒",
       "translation": "맥주",
       "pronunciation": "píjiǔ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "píjiǔ"
@@ -2619,7 +2495,6 @@
       "text": "平时",
       "translation": "평소",
       "pronunciation": "píngshí",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "píngshí"
@@ -2640,7 +2515,6 @@
       "text": "瓶子",
       "translation": "병",
       "pronunciation": "píngzi",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "píngzi"
@@ -2661,7 +2535,6 @@
       "text": "汽车",
       "translation": "자동차",
       "pronunciation": "qìchē",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "qìchē"
@@ -2682,7 +2555,6 @@
       "text": "铅笔",
       "translation": "연필",
       "pronunciation": "qiānbǐ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "qiānbǐ"
@@ -2703,7 +2575,6 @@
       "text": "前年",
       "translation": "재작년",
       "pronunciation": "qiánnián",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "qiánnián"
@@ -2724,7 +2595,6 @@
       "text": "前天",
       "translation": "그저께",
       "pronunciation": "qiántiān",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "qiántiān"
@@ -2745,7 +2615,6 @@
       "text": "秋天",
       "translation": "가을",
       "pronunciation": "qiūtiān",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "qiūtiān"
@@ -2766,7 +2635,6 @@
       "text": "球场",
       "translation": "구기 경기장",
       "pronunciation": "qiúchǎng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "qiúchǎng"
@@ -2787,7 +2655,6 @@
       "text": "裙子",
       "translation": "치마",
       "pronunciation": "qúnzi",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "qúnzi"
@@ -2808,7 +2675,6 @@
       "text": "伞",
       "translation": "우산",
       "pronunciation": "sǎn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "sǎn"
@@ -2829,7 +2695,6 @@
       "text": "沙发",
       "translation": "소파",
       "pronunciation": "shāfā",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shāfā"
@@ -2850,7 +2715,6 @@
       "text": "山",
       "translation": "산",
       "pronunciation": "shān",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shān"
@@ -2871,7 +2735,6 @@
       "text": "上衣",
       "translation": "상의",
       "pronunciation": "shàngyī",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shàngyī"
@@ -2892,7 +2755,6 @@
       "text": "勺子",
       "translation": "숟가락",
       "pronunciation": "sháozi",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "sháozi"
@@ -2913,7 +2775,6 @@
       "text": "身边",
       "translation": "곁",
       "pronunciation": "shēnbiān",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shēnbiān"
@@ -2934,7 +2795,6 @@
       "text": "身高",
       "translation": "키",
       "pronunciation": "shēngāo",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shēngāo"
@@ -2955,7 +2815,6 @@
       "text": "声",
       "translation": "소리, 소리를 세는 양사",
       "pronunciation": "shēng",
-      "note": "품사: 명사 · 양사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shēng"
@@ -2976,7 +2835,6 @@
       "text": "生活",
       "translation": "생활, 생활하다",
       "pronunciation": "shēnghuó",
-      "note": "품사: 명사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shēnghuó"
@@ -2997,7 +2855,6 @@
       "text": "声音",
       "translation": "목소리, 소리",
       "pronunciation": "shēngyīn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shēngyīn"
@@ -3018,7 +2875,6 @@
       "text": "市",
       "translation": "시(도시)",
       "pronunciation": "shì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shì"
@@ -3039,7 +2895,6 @@
       "text": "室",
       "translation": "실, 방",
       "pronunciation": "shì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shì"
@@ -3060,7 +2915,6 @@
       "text": "世界",
       "translation": "세계",
       "pronunciation": "shìjiè",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shìjiè"
@@ -3081,7 +2935,6 @@
       "text": "叔叔",
       "translation": "삼촌, 아저씨",
       "pronunciation": "shūshu",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shūshu"
@@ -3102,7 +2955,6 @@
       "text": "树",
       "translation": "나무",
       "pronunciation": "shù",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shù"
@@ -3123,7 +2975,6 @@
       "text": "数学",
       "translation": "수학",
       "pronunciation": "shùxué",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shùxué"
@@ -3144,7 +2995,6 @@
       "text": "水平",
       "translation": "수준",
       "pronunciation": "shuǐpíng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shuǐpíng"
@@ -3165,7 +3015,6 @@
       "text": "司机",
       "translation": "운전기사",
       "pronunciation": "sījī",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "sījī"
@@ -3186,7 +3035,6 @@
       "text": "四季",
       "translation": "사계절",
       "pronunciation": "sìjì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "sìjì"
@@ -3207,7 +3055,6 @@
       "text": "太阳",
       "translation": "태양",
       "pronunciation": "tàiyáng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tàiyáng"
@@ -3228,7 +3075,6 @@
       "text": "糖",
       "translation": "설탕, 사탕",
       "pronunciation": "táng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "táng"
@@ -3249,7 +3095,6 @@
       "text": "体育",
       "translation": "체육",
       "pronunciation": "tǐyù",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tǐyù"
@@ -3270,7 +3115,6 @@
       "text": "体育馆",
       "translation": "체육관",
       "pronunciation": "tǐyùguǎn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tǐyùguǎn"
@@ -3291,7 +3135,6 @@
       "text": "同事",
       "translation": "동료",
       "pronunciation": "tóngshì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tóngshì"
@@ -3312,7 +3155,6 @@
       "text": "头发",
       "translation": "머리카락",
       "pronunciation": "tóufa",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tóufa"
@@ -3333,7 +3175,6 @@
       "text": "图书馆",
       "translation": "도서관",
       "pronunciation": "túshūguǎn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "túshūguǎn"
@@ -3354,7 +3195,6 @@
       "text": "腿",
       "translation": "다리",
       "pronunciation": "tuǐ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "tuǐ"
@@ -3375,7 +3215,6 @@
       "text": "外地",
       "translation": "다른 지역, 외지",
       "pronunciation": "wàidì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wàidì"
@@ -3396,7 +3235,6 @@
       "text": "外语",
       "translation": "외국어",
       "pronunciation": "wàiyǔ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wàiyǔ"
@@ -3417,7 +3255,6 @@
       "text": "碗",
       "translation": "그릇",
       "pronunciation": "wǎn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǎn"
@@ -3438,7 +3275,6 @@
       "text": "晚会",
       "translation": "저녁 행사, 파티",
       "pronunciation": "wǎnhuì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǎnhuì"
@@ -3459,7 +3295,6 @@
       "text": "网球",
       "translation": "테니스",
       "pronunciation": "wǎngqiú",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǎngqiú"
@@ -3480,7 +3315,6 @@
       "text": "网站",
       "translation": "웹사이트",
       "pronunciation": "wǎngzhàn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǎngzhàn"
@@ -3501,7 +3335,6 @@
       "text": "卫生间",
       "translation": "화장실",
       "pronunciation": "wèishēngjiān",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wèishēngjiān"
@@ -3522,7 +3355,6 @@
       "text": "文化",
       "translation": "문화",
       "pronunciation": "wénhuà",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wénhuà"
@@ -3543,7 +3375,6 @@
       "text": "屋子",
       "translation": "방, 집",
       "pronunciation": "wūzi",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wūzi"
@@ -3564,7 +3395,6 @@
       "text": "西",
       "translation": "서쪽",
       "pronunciation": "xī",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xī"
@@ -3585,7 +3415,6 @@
       "text": "西北",
       "translation": "서북쪽",
       "pronunciation": "xīběi",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīběi"
@@ -3606,7 +3435,6 @@
       "text": "西方",
       "translation": "서쪽, 서방",
       "pronunciation": "xīfāng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīfāng"
@@ -3627,7 +3455,6 @@
       "text": "西瓜",
       "translation": "수박",
       "pronunciation": "xīguā",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīguā"
@@ -3648,7 +3475,6 @@
       "text": "西南",
       "translation": "서남쪽",
       "pronunciation": "xīnán",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīnán"
@@ -3669,7 +3495,6 @@
       "text": "洗衣机",
       "translation": "세탁기",
       "pronunciation": "xǐyījī",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xǐyījī"
@@ -3690,7 +3515,6 @@
       "text": "夏天",
       "translation": "여름",
       "pronunciation": "xiàtiān",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiàtiān"
@@ -3711,7 +3535,6 @@
       "text": "香蕉",
       "translation": "바나나",
       "pronunciation": "xiāngjiāo",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiāngjiāo"
@@ -3732,7 +3555,6 @@
       "text": "箱子",
       "translation": "상자",
       "pronunciation": "xiāngzi",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiāngzi"
@@ -3753,7 +3575,6 @@
       "text": "相机",
       "translation": "카메라",
       "pronunciation": "xiàngjī",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiàngjī"
@@ -3774,7 +3595,6 @@
       "text": "小区",
       "translation": "주거 단지",
       "pronunciation": "xiǎoqū",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiǎoqū"
@@ -3795,7 +3615,6 @@
       "text": "校园",
       "translation": "캠퍼스",
       "pronunciation": "xiàoyuán",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiàoyuán"
@@ -3816,7 +3635,6 @@
       "text": "校长",
       "translation": "교장",
       "pronunciation": "xiàozhǎng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiàozhǎng"
@@ -3837,7 +3655,6 @@
       "text": "鞋",
       "translation": "신발",
       "pronunciation": "xié",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xié"
@@ -3858,7 +3675,6 @@
       "text": "心里",
       "translation": "마음속",
       "pronunciation": "xīnlǐ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīnlǐ"
@@ -3879,7 +3695,6 @@
       "text": "新年",
       "translation": "새해",
       "pronunciation": "xīnnián",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīnnián"
@@ -3900,7 +3715,6 @@
       "text": "新闻",
       "translation": "뉴스",
       "pronunciation": "xīnwén",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīnwén"
@@ -3921,7 +3735,6 @@
       "text": "信用卡",
       "translation": "신용카드",
       "pronunciation": "xìnyòngkǎ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xìnyòngkǎ"
@@ -3942,7 +3755,6 @@
       "text": "行李",
       "translation": "짐, 수하물",
       "pronunciation": "xíngli",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xíngli"
@@ -3963,7 +3775,6 @@
       "text": "兴趣",
       "translation": "흥미",
       "pronunciation": "xìngqù",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xìngqù"
@@ -3984,7 +3795,6 @@
       "text": "学期",
       "translation": "학기",
       "pronunciation": "xuéqī",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xuéqī"
@@ -4005,7 +3815,6 @@
       "text": "牙",
       "translation": "이, 치아",
       "pronunciation": "yá",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yá"
@@ -4026,7 +3835,6 @@
       "text": "牙刷",
       "translation": "칫솔",
       "pronunciation": "yáshuā",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yáshuā"
@@ -4047,7 +3855,6 @@
       "text": "羊",
       "translation": "양, 염소",
       "pronunciation": "yáng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yáng"
@@ -4068,7 +3875,6 @@
       "text": "一块儿",
       "translation": "함께",
       "pronunciation": "yíkuàir",
-      "note": "품사: 명사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yíkuàir"
@@ -4089,7 +3895,6 @@
       "text": "以后",
       "translation": "이후",
       "pronunciation": "yǐhòu",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǐhòu"
@@ -4110,7 +3915,6 @@
       "text": "以前",
       "translation": "이전",
       "pronunciation": "yǐqián",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǐqián"
@@ -4131,7 +3935,6 @@
       "text": "以上",
       "translation": "이상",
       "pronunciation": "yǐshàng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǐshàng"
@@ -4152,7 +3955,6 @@
       "text": "以外",
       "translation": "이외",
       "pronunciation": "yǐwài",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǐwài"
@@ -4173,7 +3975,6 @@
       "text": "以下",
       "translation": "이하",
       "pronunciation": "yǐxià",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǐxià"
@@ -4194,7 +3995,6 @@
       "text": "音乐",
       "translation": "음악",
       "pronunciation": "yīnyuè",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yīnyuè"
@@ -4215,7 +4015,6 @@
       "text": "银行",
       "translation": "은행",
       "pronunciation": "yínháng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yínháng"
@@ -4236,7 +4035,6 @@
       "text": "银行卡",
       "translation": "은행 카드",
       "pronunciation": "yínhángkǎ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yínhángkǎ"
@@ -4257,7 +4055,6 @@
       "text": "饮料",
       "translation": "음료",
       "pronunciation": "yǐnliào",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǐnliào"
@@ -4278,7 +4075,6 @@
       "text": "邮件",
       "translation": "우편물, 이메일",
       "pronunciation": "yóujiàn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yóujiàn"
@@ -4299,7 +4095,6 @@
       "text": "游客",
       "translation": "관광객",
       "pronunciation": "yóukè",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yóukè"
@@ -4320,7 +4115,6 @@
       "text": "游戏",
       "translation": "게임",
       "pronunciation": "yóuxì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yóuxì"
@@ -4341,7 +4135,6 @@
       "text": "邮箱",
       "translation": "우편함, 이메일함",
       "pronunciation": "yóuxiāng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yóuxiāng"
@@ -4362,7 +4155,6 @@
       "text": "羽毛球",
       "translation": "배드민턴",
       "pronunciation": "yǔmáoqiú",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǔmáoqiú"
@@ -4383,7 +4175,6 @@
       "text": "语言",
       "translation": "언어",
       "pronunciation": "yǔyán",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǔyán"
@@ -4404,7 +4195,6 @@
       "text": "雨衣",
       "translation": "우비",
       "pronunciation": "yǔyī",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yǔyī"
@@ -4425,7 +4215,6 @@
       "text": "园",
       "translation": "정원, 공원",
       "pronunciation": "yuán",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yuán"
@@ -4446,7 +4235,6 @@
       "text": "月亮",
       "translation": "달",
       "pronunciation": "yuèliang",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yuèliang"
@@ -4467,7 +4255,6 @@
       "text": "运动会",
       "translation": "운동회",
       "pronunciation": "yùndònghuì",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yùndònghuì"
@@ -4488,7 +4275,6 @@
       "text": "运动员",
       "translation": "운동선수",
       "pronunciation": "yùndòngyuán",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "yùndòngyuán"
@@ -4509,7 +4295,6 @@
       "text": "照片",
       "translation": "사진",
       "pronunciation": "zhàopiàn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhàopiàn"
@@ -4530,7 +4315,6 @@
       "text": "纸",
       "translation": "종이",
       "pronunciation": "zhǐ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhǐ"
@@ -4551,7 +4335,6 @@
       "text": "中",
       "translation": "가운데, 중간",
       "pronunciation": "zhōng",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhōng"
@@ -4572,7 +4355,6 @@
       "text": "中间",
       "translation": "중간",
       "pronunciation": "zhōngjiān",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhōngjiān"
@@ -4593,7 +4375,6 @@
       "text": "周末",
       "translation": "주말",
       "pronunciation": "zhōumò",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zhōumò"
@@ -4614,7 +4395,6 @@
       "text": "字典",
       "translation": "자전",
       "pronunciation": "zìdiǎn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zìdiǎn"
@@ -4635,7 +4415,6 @@
       "text": "自行车",
       "translation": "자전거",
       "pronunciation": "zìxíngchē",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zìxíngchē"
@@ -4656,7 +4435,6 @@
       "text": "嘴",
       "translation": "입",
       "pronunciation": "zuǐ",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zuǐ"
@@ -4677,7 +4455,6 @@
       "text": "最后",
       "translation": "마지막",
       "pronunciation": "zuìhòu",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zuìhòu"
@@ -4698,7 +4475,6 @@
       "text": "最近",
       "translation": "최근",
       "pronunciation": "zuìjìn",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zuìjìn"
@@ -4719,7 +4495,6 @@
       "text": "作业",
       "translation": "숙제",
       "pronunciation": "zuòyè",
-      "note": "품사: 명사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zuòyè"

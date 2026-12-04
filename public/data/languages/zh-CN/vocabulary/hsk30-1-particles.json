@@ -15,7 +15,6 @@
       "text": "吧",
       "translation": "~하자, ~겠지(조사)",
       "pronunciation": "ba",
-      "note": "품사: 조사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "ba"
@@ -36,7 +35,6 @@
       "text": "的",
       "translation": "~의, 관형어를 잇는 조사",
       "pronunciation": "de",
-      "note": "품사: 조사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "de"
@@ -57,7 +55,6 @@
       "text": "了",
       "translation": "완료·변화를 나타내는 조사",
       "pronunciation": "le",
-      "note": "품사: 조사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "le"
@@ -78,7 +75,6 @@
       "text": "吗",
       "translation": "~인가요?(의문 조사)",
       "pronunciation": "ma",
-      "note": "품사: 조사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "ma"
@@ -99,7 +95,6 @@
       "text": "呢",
       "translation": "~은요?, ~하는 중이야",
       "pronunciation": "ne",
-      "note": "품사: 조사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "ne"

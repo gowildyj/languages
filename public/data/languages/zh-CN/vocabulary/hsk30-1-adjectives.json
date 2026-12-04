@@ -15,7 +15,6 @@
       "text": "大",
       "translation": "크다",
       "pronunciation": "dà",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "dà"
@@ -36,7 +35,6 @@
       "text": "对",
       "translation": "맞다, ~에 대해",
       "pronunciation": "duì",
-      "note": "품사: 형용사 · 개사 · 동사 · 양사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "duì"
@@ -57,7 +55,6 @@
       "text": "多",
       "translation": "많다",
       "pronunciation": "duō",
-      "note": "품사: 형용사 · 동사 · 대명사 · 수사 · 부사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "duō"
@@ -78,7 +75,6 @@
       "text": "高兴",
       "translation": "기쁘다",
       "pronunciation": "gāoxìng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "gāoxìng"
@@ -99,7 +95,6 @@
       "text": "贵",
       "translation": "비싸다",
       "pronunciation": "guì",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "guì"
@@ -120,7 +115,6 @@
       "text": "好",
       "translation": "좋다",
       "pronunciation": "hǎo",
-      "note": "품사: 형용사 · 부사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎo"
@@ -141,7 +135,6 @@
       "text": "好吃",
       "translation": "맛있다",
       "pronunciation": "hǎochī",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎochī"
@@ -162,7 +155,6 @@
       "text": "好看",
       "translation": "보기 좋다, 예쁘다",
       "pronunciation": "hǎokàn",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎokàn"
@@ -183,7 +175,6 @@
       "text": "好听",
       "translation": "듣기 좋다",
       "pronunciation": "hǎotīng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎotīng"
@@ -204,7 +195,6 @@
       "text": "好玩儿",
       "translation": "재미있다",
       "pronunciation": "hǎowánr",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "hǎowánr"
@@ -225,7 +215,6 @@
       "text": "冷",
       "translation": "춥다, 차갑다",
       "pronunciation": "lěng",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "lěng"
@@ -246,7 +235,6 @@
       "text": "忙",
       "translation": "바쁘다",
       "pronunciation": "máng",
-      "note": "품사: 형용사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "máng"
@@ -267,7 +255,6 @@
       "text": "男",
       "translation": "남성의",
       "pronunciation": "nán",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nán"
@@ -288,7 +275,6 @@
       "text": "女",
       "translation": "여성의",
       "pronunciation": "nǚ",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "nǚ"
@@ -309,7 +295,6 @@
       "text": "便宜",
       "translation": "싸다, 저렴하다",
       "pronunciation": "piányi",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "piányi"
@@ -330,7 +315,6 @@
       "text": "漂亮",
       "translation": "예쁘다",
       "pronunciation": "piàoliang",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "piàoliang"
@@ -351,7 +335,6 @@
       "text": "热",
       "translation": "덥다, 뜨겁다",
       "pronunciation": "rè",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "rè"
@@ -372,7 +355,6 @@
       "text": "少",
       "translation": "적다",
       "pronunciation": "shǎo",
-      "note": "품사: 형용사 · 동사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "shǎo"
@@ -393,7 +375,6 @@
       "text": "晚",
       "translation": "늦다",
       "pronunciation": "wǎn",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "wǎn"
@@ -414,7 +395,6 @@
       "text": "小",
       "translation": "작다, 어리다",
       "pronunciation": "xiǎo",
-      "note": "품사: 형용사 · 접두사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xiǎo"
@@ -435,7 +415,6 @@
       "text": "新",
       "translation": "새롭다",
       "pronunciation": "xīn",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "xīn"
@@ -456,7 +435,6 @@
       "text": "早",
       "translation": "이르다",
       "pronunciation": "zǎo",
-      "note": "품사: 형용사",
       "details": {
         "locale": "zh-CN",
         "pinyin": "zǎo"
