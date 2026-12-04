@@ -66,7 +66,7 @@ export function UnitPage() {
 
       {/* Navigation, not content: a solid module-coloured block so it never reads as another study card. */}
       {next ? <Link to={`/learn/${locale}/${module.type}/${next.id}`}
-        className="mt-10 flex items-center gap-4 rounded-[22px] border-b-[5px] border-[var(--mod-edge)] bg-mod px-5 py-4 text-white transition-transform active:translate-y-0.5 active:border-b-[3px]">
+        className="mt-10 flex items-center gap-4 rounded-[22px] bg-mod px-5 py-4 text-white tile-press">
         <span className="min-w-0 flex-1"><span className="block text-sm font-bold text-white/80">다음 단원</span><span className="block truncate text-lg font-extrabold">{next.title}</span></span>
         <span className="grid size-11 shrink-0 place-items-center rounded-full bg-white text-mod"><ArrowRight size={22} strokeWidth={2.6} /></span>
       </Link> : <Link to={`/learn/${locale}/${module.type}`}

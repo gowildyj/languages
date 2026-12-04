@@ -111,15 +111,41 @@ button:disabled { cursor: default; }
   .card { background: var(--surface); border: 2px solid var(--line); border-radius: 20px; }
 
   /* Pressable: border with a solid bottom edge that collapses on press. */
+  /*
+   * Pressable card: 2px border plus a 2px "edge" below it. The edge is a pseudo-element that
+   * inherits the border colour (so selected/right/wrong states colour it too) and takes no layout
+   * space — pressing moves only this element, never the content around it.
+   */
   .press {
+    position: relative;
     background: var(--surface);
     border: 2px solid var(--line);
-    border-bottom-width: 4px;
     border-radius: 20px;
+    margin-bottom: 2px;
     transition: transform 80ms ease, border-color 120ms ease, background-color 120ms ease;
   }
+  .press::after {
+    content: "";
+    position: absolute;
+    inset: -2px -2px -4px;
+    border: 0 solid transparent;
+    border-bottom: 4px solid;
+    border-bottom-color: inherit;
+    border-radius: inherit;
+    pointer-events: none;
+    transition: opacity 80ms ease;
+  }
   .press:hover { background: var(--bg-2); }
-  .press:active { transform: translateY(2px); border-bottom-width: 2px; margin-bottom: 2px; }
+  .press:active:not(:disabled) { transform: translateY(2px); }
+  .press:active:not(:disabled)::after { opacity: 0; }
+
+  /* Solid tile with a darker edge (module colour); same no-layout-shift press. */
+  .tile-press {
+    box-shadow: 0 4px 0 0 var(--mod-edge);
+    margin-bottom: 4px;
+    transition: transform 80ms ease, box-shadow 80ms ease;
+  }
+  .tile-press:active { transform: translateY(4px); box-shadow: 0 0 0 0 var(--mod-edge); }
 
   /* Solid buttons */
   .btn {
