@@ -715,9 +715,9 @@
       },
       "examples": [
         {
-          "text": "我坐公共汽车上班。",
-          "translation": "저는 버스를 타고 출근해요.",
-          "pronunciation": "wǒ zuò gōnggòng qìchē shàngbān"
+          "text": "我八点上班。",
+          "translation": "여덟 시에 출근해요.",
+          "pronunciation": "wǒ bā diǎn shàngbān"
         }
       ]
     },
@@ -904,9 +904,9 @@
       },
       "examples": [
         {
-          "text": "我在听音乐。",
-          "translation": "저는 음악을 듣고 있어요.",
-          "pronunciation": "wǒ zài tīng yīnyuè"
+          "text": "我喜欢听歌。",
+          "translation": "노래 듣는 것을 좋아해요.",
+          "pronunciation": "wǒ xǐhuan tīng gē"
         }
       ]
     },
@@ -1177,9 +1177,9 @@
       },
       "examples": [
         {
-          "text": "我要一杯茶。",
-          "translation": "차 한 잔 주세요.",
-          "pronunciation": "wǒ yào yì bēi chá"
+          "text": "我要喝水。",
+          "translation": "물을 마시고 싶어요.",
+          "pronunciation": "wǒ yào hē shuǐ"
         }
       ]
     },

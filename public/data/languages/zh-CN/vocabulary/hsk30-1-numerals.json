@@ -43,9 +43,9 @@
       },
       "examples": [
         {
-          "text": "一百元。",
-          "translation": "100위안이에요.",
-          "pronunciation": "yì bǎi yuán"
+          "text": "这个一百元。",
+          "translation": "이것은 100위안이에요.",
+          "pronunciation": "zhè ge yì bǎi yuán"
         }
       ]
     },
@@ -127,9 +127,9 @@
       },
       "examples": [
         {
-          "text": "我要两杯茶。",
-          "translation": "차 두 잔 주세요.",
-          "pronunciation": "wǒ yào liǎng bēi chá"
+          "text": "我有两本书。",
+          "translation": "책 두 권이 있어요.",
+          "pronunciation": "wǒ yǒu liǎng běn shū"
         }
       ]
     },
@@ -253,9 +253,9 @@
       },
       "examples": [
         {
-          "text": "我们一共十个人。",
-          "translation": "우리는 모두 열 명이에요.",
-          "pronunciation": "wǒmen yígòng shí ge rén"
+          "text": "这里有十个人。",
+          "translation": "여기에는 열 명이 있어요.",
+          "pronunciation": "zhèlǐ yǒu shí ge rén"
         }
       ]
     },
@@ -316,9 +316,9 @@
       },
       "examples": [
         {
-          "text": "我要一杯咖啡。",
-          "translation": "커피 한 잔 주세요.",
-          "pronunciation": "wǒ yào yì bēi kāfēi"
+          "text": "我有一本书。",
+          "translation": "책 한 권이 있어요.",
+          "pronunciation": "wǒ yǒu yì běn shū"
         }
       ]
     },

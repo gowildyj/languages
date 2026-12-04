@@ -233,9 +233,9 @@
       },
       "examples": [
         {
-          "text": "我坐出租车去酒店。",
-          "translation": "저는 택시를 타고 호텔에 가요.",
-          "pronunciation": "wǒ zuò chūzūchē qù jiǔdiàn"
+          "text": "我坐出租车去医院。",
+          "translation": "택시를 타고 병원에 가요.",
+          "pronunciation": "wǒ zuò chūzūchē qù yīyuàn"
         }
       ]
     },
@@ -569,9 +569,9 @@
       },
       "examples": [
         {
-          "text": "这歌很好听。",
-          "translation": "이 노래는 듣기 좋아요.",
-          "pronunciation": "zhè gē hěn hǎotīng"
+          "text": "我喜欢听歌。",
+          "translation": "저는 노래 듣는 것을 좋아해요.",
+          "pronunciation": "wǒ xǐhuan tīng gē"
         }
       ]
     },
@@ -633,9 +633,9 @@
       },
       "examples": [
         {
-          "text": "这只狗很可爱。",
-          "translation": "이 강아지 정말 귀여워요.",
-          "pronunciation": "zhè zhī gǒu hěn kě’ài"
+          "text": "我家有一只狗。",
+          "translation": "우리 집에는 개 한 마리가 있어요.",
+          "pronunciation": "wǒ jiā yǒu yì zhī gǒu"
         }
       ]
     },
@@ -822,9 +822,9 @@
       },
       "examples": [
         {
-          "text": "我家很近。",
-          "translation": "우리 집은 가까워요.",
-          "pronunciation": "wǒ jiā hěn jìn"
+          "text": "我现在在家。",
+          "translation": "저는 지금 집에 있어요.",
+          "pronunciation": "wǒ xiànzài zài jiā"
         }
       ]
     },
@@ -1098,9 +1098,9 @@
       },
       "examples": [
         {
-          "text": "我要一碗米饭。",
-          "translation": "밥 한 그릇 주세요.",
-          "pronunciation": "wǒ yào yì wǎn mǐfàn"
+          "text": "我喜欢吃米饭。",
+          "translation": "저는 밥을 먹는 것을 좋아해요.",
+          "pronunciation": "wǒ xǐhuan chī mǐfàn"
         }
       ]
     },
@@ -1625,9 +1625,9 @@
       },
       "examples": [
         {
-          "text": "这本书很有意思。",
-          "translation": "이 책은 아주 재미있어요.",
-          "pronunciation": "zhè běn shū hěn yǒuyìsi"
+          "text": "这本书很好看。",
+          "translation": "이 책은 재미있어요.",
+          "pronunciation": "zhè běn shū hěn hǎokàn"
         }
       ],
       "image": {
@@ -2181,9 +2181,9 @@
       },
       "examples": [
         {
-          "text": "今天有雪。",
-          "translation": "오늘 눈이 내려요.",
-          "pronunciation": "jīntiān yǒu xuě"
+          "text": "今天下雪了。",
+          "translation": "오늘 눈이 와요.",
+          "pronunciation": "jīntiān xià xuě le"
         }
       ]
     },
