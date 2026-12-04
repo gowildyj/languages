@@ -4,6 +4,7 @@ import type { Example, LessonItem } from '../../types/content.ts'
 export const toTrack = (item: LessonItem, voice?: number): Track => ({
   id: item.id, locale: item.locale, text: item.text, speechText: item.speechText, translation: item.translation, voice,
   ...(item.speakerGender ? { gender: item.speakerGender } : {}),
+  ...(item.examples?.length ? { examples: item.examples.map(({ text, translation }) => ({ text, translation })) } : {}),
 })
 
 export const exampleTrack = (item: LessonItem, example: Example, index: number): Track => ({

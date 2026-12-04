@@ -47,7 +47,7 @@ export function ListenPage() {
   const queueId = unit ? unit.id : `${locale}/${module.type}/all`
   const mine = state.mode === 'queue' && state.queueId === queueId
   const running = mine && (state.phase === 'playing' || state.phase === 'loading' || state.phase === 'waiting')
-  const current = mine && state.track ? state.track : tracks[0]
+  const current = mine && state.part === 'example' && state.spoken ? state.spoken : mine && state.track ? state.track : tracks[0]
   const start = (index = 0) => {
     audio.playQueue(tracks, settingsStore.get(), queueId, index)
     progress.listened(locale, module.type)
@@ -68,8 +68,8 @@ export function ListenPage() {
 
     <div className="mt-4">
       <PlayerCard label={`${module.title} · ${unit ? unit.title : '전체'}`} counter={mine ? `${state.index + 1} / ${state.total}` : `${tracks.length}개`}
-        text={current?.text} translation={current?.translation} locale={locale} running={running} active={mine}
-        repeat={mine ? playerRepeat(state.repetition, settings.repeats) : undefined} speakingMeaning={mine && state.part !== 'original'}
+        text={current?.text} translation={current?.translation} locale={locale} running={running} active={mine} example={mine && state.part === 'example'}
+        repeat={mine ? playerRepeat(state.repetition, settings.repeats) : undefined} speakingMeaning={mine && state.part.startsWith('meaning')}
         onToggle={toggle} onPrev={() => audio.skip(-1)} onNext={() => audio.skip(1)} onStop={audio.stop} />
     </div>
 

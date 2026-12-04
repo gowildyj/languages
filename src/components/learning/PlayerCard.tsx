@@ -3,7 +3,7 @@ import type { ReactNode } from 'react'
 import { cx } from '../ui/cx.ts'
 
 /** The pink "now playing" card shared by the listening page and the expanded mini player. */
-export function PlayerCard({ label, counter, text, translation, locale, repeat, speakingMeaning, running, active, onToggle, onPrev, onNext, onStop, onCollapse, footer }: {
+export function PlayerCard({ label, counter, text, translation, locale, repeat, speakingMeaning, example, running, active, onToggle, onPrev, onNext, onStop, onCollapse, footer }: {
   label: ReactNode
   counter: string
   text?: string
@@ -11,6 +11,8 @@ export function PlayerCard({ label, counter, text, translation, locale, repeat, 
   locale?: string
   repeat?: string
   speakingMeaning?: boolean
+  /** The text shown is an example sentence of the current item. */
+  example?: boolean
   running: boolean
   active: boolean
   onToggle: () => void
@@ -28,7 +30,8 @@ export function PlayerCard({ label, counter, text, translation, locale, repeat, 
     </div>
     <div className="flex min-h-40 flex-col items-center justify-center py-5 text-center">
       {text ? <>
-        <p lang={locale} className={cx('study-text text-[28px] leading-snug font-extrabold transition-opacity lg:text-[34px]', speakingMeaning && 'opacity-60')}>{text}</p>
+        {example && <p className="mb-2 rounded-full bg-on-mod/15 px-3 py-0.5 text-xs font-bold">예문</p>}
+        <p lang={locale} className={cx('study-text leading-snug font-extrabold transition-opacity', example ? 'text-[22px] lg:text-[26px]' : 'text-[28px] lg:text-[34px]', speakingMeaning && 'opacity-60')}>{text}</p>
         {translation && <p className={cx('mt-3 text-[17px] font-medium text-on-mod/85', speakingMeaning && '!text-on-mod font-bold')}>{translation}</p>}
         {repeat && <p className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-on-mod/18 px-3 py-1 text-sm font-bold tabular-nums"><Repeat size={14} strokeWidth={2.6} />{repeat}</p>}
       </> : <p className="text-on-mod/70">항목이 없어요</p>}

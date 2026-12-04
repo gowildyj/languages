@@ -11,7 +11,9 @@ export const playTrack = (track: Track) => audio.playItem(track, settingsStore.g
 /** Per-track playback state, reduced to what an icon may show. */
 export function useTrackState(id: string) {
   const state = usePlayback()
-  if (state.track?.id !== id) return 'idle'
+  // While play-all reads an example, that example line is the one "playing", not its word.
+  const current = state.part === 'example' && state.track ? `${state.track.id}~ex${state.example}` : state.track?.id
+  if (current !== id) return 'idle'
   if (state.phase === 'error') return 'error'
   if (state.phase === 'paused') return 'paused'
   return isActive(state.phase) ? 'active' : 'idle'
