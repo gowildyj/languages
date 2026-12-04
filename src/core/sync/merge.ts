@@ -1,4 +1,5 @@
 import type { LearningRecords, Mark, Recent } from '../progress/store.ts'
+import { mergeSrs } from '../progress/srs.ts'
 
 const newer = (a?: Recent, b?: Recent) => (!a ? b : !b ? a : (b.at > a.at ? b : a))
 
@@ -37,6 +38,7 @@ export function mergeRecords(a: LearningRecords, b: LearningRecords): LearningRe
   for (const [id, at] of Object.entries(b.quizAnswered ?? {})) quizAnswered[id] = Math.max(quizAnswered[id] ?? 0, at)
   return {
     favorites, marks, days, stamps, quizAnswered,
+    ...(a.srs || b.srs ? { srs: mergeSrs(a.srs, b.srs) } : {}),
     heard: [...new Set([...a.heard, ...b.heard])].sort(),
     recent: newer(a.recent, b.recent),
     listening: newer(a.listening, b.listening),
@@ -51,6 +53,7 @@ const normalize = (records: LearningRecords) => ({
   marks: Object.fromEntries(Object.entries(records.marks).sort()),
   heard: [...records.heard].sort(),
   quizAnswered: Object.fromEntries(Object.entries(records.quizAnswered ?? {}).sort()),
+  srs: Object.fromEntries(Object.entries(records.srs ?? {}).sort()),
   days: Object.fromEntries(Object.entries(records.days).sort()),
   stamps: Object.fromEntries(Object.entries(records.stamps).sort()),
   recent: records.recent ? { locale: records.recent.locale, module: records.recent.module, at: records.recent.at } : null,

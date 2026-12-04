@@ -4,11 +4,32 @@ import type { Progress } from '../core/progress/store.ts'
 import { useProgress } from './stores.ts'
 import { useResource } from './useResource.ts'
 
-export type ReviewKind = 'favorites' | 'review' | 'both'
-export const REVIEW_TITLES: Record<ReviewKind, string> = { favorites: '즐겨찾기', review: '모르는 항목', both: '즐겨찾기 + 모르는 항목' }
-export const isReviewKind = (value: string | null | undefined): value is ReviewKind => value === 'favorites' || value === 'review' || value === 'both'
+export type ReviewKind = 'due' | 'favorites' | 'review' | 'both'
+export const REVIEW_TITLES: Record<ReviewKind, string> = { due: '오늘 복습', favorites: '즐겨찾기', review: '모르는 항목', both: '즐겨찾기 + 모르는 항목' }
+export const isReviewKind = (value: string | null | undefined): value is ReviewKind => value === 'due' || value === 'favorites' || value === 'review' || value === 'both'
 
-export function reviewIds(progress: Pick<Progress, 'favorites' | 'marks'>, kind: ReviewKind) {
+/**
+ * Items whose spaced-repetition review is due now, earliest first. Items marked unknown before
+ * SRS existed (no schedule yet) count as due today.
+ */
+export function dueIds(progress: Pick<Progress, 'marks' | 'srs'>, now = Date.now()) {
+  const srs = progress.srs ?? {}
+  const scheduled = Object.entries(srs).filter(([, entry]) => entry.due <= now).sort(([, a], [, b]) => a.due - b.due).map(([id]) => id)
+  const legacy = Object.keys(progress.marks).filter((id) => progress.marks[id] === 'review' && !srs[id])
+  return [...new Set([...scheduled, ...legacy])]
+}
+
+/** When the next not-yet-due review is, and how many items it holds. */
+export function nextReview(progress: Pick<Progress, 'srs'>, ids: (id: string) => boolean, now = Date.now()) {
+  const upcoming = Object.entries(progress.srs ?? {}).filter(([id, entry]) => entry.due > now && ids(id)).map(([, entry]) => entry.due)
+  if (!upcoming.length) return undefined
+  const first = Math.min(...upcoming)
+  const day = new Date(first).toDateString()
+  return { at: first, count: upcoming.filter((due) => new Date(due).toDateString() === day).length }
+}
+
+export function reviewIds(progress: Pick<Progress, 'favorites' | 'marks' | 'srs'>, kind: ReviewKind) {
+  if (kind === 'due') return dueIds(progress)
   const unknown = Object.keys(progress.marks).filter((id) => progress.marks[id] === 'review')
   const ids = kind === 'favorites' ? progress.favorites : kind === 'review' ? unknown : [...progress.favorites, ...unknown]
   return [...new Set(ids)]
@@ -33,7 +54,7 @@ export function useReviewItems(locale: string | undefined, kind: ReviewKind | un
 }
 
 /** Saved IDs that belong to this language (by unit-ID prefix), without loading any unit files. */
-export function reviewIdsIn(config: { modules: { units: { id: string }[] }[] }, progress: Pick<Progress, 'favorites' | 'marks'>, kind: ReviewKind) {
+export function reviewIdsIn(config: { modules: { units: { id: string }[] }[] }, progress: Pick<Progress, 'favorites' | 'marks' | 'srs'>, kind: ReviewKind) {
   const units = config.modules.flatMap((module) => module.units)
   return reviewIds(progress, kind).filter((id) => units.some((unit) => id.startsWith(`${unit.id}-`)))
 }
