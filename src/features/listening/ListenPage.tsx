@@ -4,7 +4,6 @@ import { PageTitle, TopBar } from '../../components/layout/TopBar.tsx'
 import { AudioButton } from '../../components/learning/AudioButton.tsx'
 import { PlaybackSettings } from '../../components/learning/PlaybackSettings.tsx'
 import { PlayerCard, playerRepeat } from '../../components/learning/PlayerCard.tsx'
-import { LanguageFlag } from '../../components/ui/LanguageFlag.tsx'
 import { LoadError, Loading } from '../../components/ui/Status.tsx'
 import { cx } from '../../components/ui/cx.ts'
 import { audio } from '../../core/audio/browser.ts'
@@ -26,8 +25,11 @@ export function ListenPage() {
   const [query] = useSearchParams()
   const catalog = useCatalog()
   const prefs = usePrefs()
+  // Only the language being studied (chosen on the home screen) — no language switcher here.
   const { locale, config, language } = useLanguage(query.get('locale') ?? prefs.language ?? catalog.value?.languages[0].locale)
-  const moduleType = query.get('module') ?? config.value?.modules.find((entry) => entry.type !== 'alphabet')?.type ?? config.value?.modules[0].type
+  // Default to sentences, then words — the most useful lists to listen to on repeat.
+  const preferredModule = ['sentences', 'vocabulary', 'dialogues'].find((type) => config.value?.modules.some((entry) => entry.type === type))
+  const moduleType = query.get('module') ?? preferredModule ?? config.value?.modules[0].type
   const module = config.value?.modules.find((entry) => entry.type === moduleType)
   // 'all' (default) plays every unit of the module in order; otherwise a single unit.
   const unitParam = query.get('unit') ?? 'all'
@@ -56,11 +58,6 @@ export function ListenPage() {
     <TopBar title={<span className="lg:hidden">집중 듣기</span>} />
     <div className="hidden lg:block"><PageTitle title="집중 듣기" description="목록 전체를 원하는 속도와 횟수로 반복해서 들어요." /></div>
 
-    <nav aria-label="언어" className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 pb-2 lg:-mx-8 lg:px-8">
-      {catalog.value.languages.map((entry) => <Chip key={entry.locale} to={`/listen?locale=${entry.locale}`} current={entry.locale === locale}>
-        <LanguageFlag language={entry} size="sm" />{entry.name}
-      </Chip>)}
-    </nav>
     <nav aria-label="모듈" className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 pb-1 lg:-mx-8 lg:px-8">
       {config.value.modules.map((entry) => <Chip key={entry.type} to={`/listen?locale=${locale}&module=${entry.type}`} current={entry.type === module.type}>{entry.title}</Chip>)}
     </nav>
