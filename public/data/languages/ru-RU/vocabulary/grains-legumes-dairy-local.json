@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-grains-legumes-dairy-local",
+  "title": "현지 곡물·콩류·유제품",
+  "level": "A2",
+  "description": "현지 곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-local-1",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "бурый рис",
+      "translation": "현미",
+      "pronunciation": "búryy ris",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "бу́рый рис",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Можно заменить белый рис бурым?",
+          "translation": "흰쌀밥을 현미밥으로 바꿀 수 있나요?",
+          "pronunciation": "mózhno zamenít' bélyy ris búrym?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-local-2",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "овсяные хлопья",
+      "translation": "압착 귀리",
+      "pronunciation": "ovsyányye khlóp'ya",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "овся́ные хло́пья"
+      },
+      "examples": [
+        {
+          "text": "В этих овсяных хлопьях есть сахар?",
+          "translation": "이 압착 귀리에 설탕이 들어 있나요?",
+          "pronunciation": "v étikh ovsyánykh khlóp'yakh yest' sákhar?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-local-3",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "киноа",
+      "translation": "퀴노아",
+      "pronunciation": "kinóa",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "кино́а"
+      },
+      "examples": [
+        {
+          "text": "Сколько времени нужно варить киноа?",
+          "translation": "퀴노아를 얼마나 오래 익혀야 하나요?",
+          "pronunciation": "skól'ko vrémeni núzhno varít' kinóa?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-local-4",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "перловая крупа",
+      "translation": "진주보리·도정 보리",
+      "pronunciation": "perlóvaya krupá",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "перло́вая крупа́",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Можно добавить в суп перловую крупу?",
+          "translation": "수프에 도정 보리를 넣을 수 있나요?",
+          "pronunciation": "mózhno dobávit' v sup perlóvuyu krupú?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-local-5",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "пшено",
+      "translation": "기장쌀",
+      "pronunciation": "pshenó",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "пшено́",
+        "gender": "neuter"
+      },
+      "examples": [
+        {
+          "text": "Я хочу приготовить кашу из пшена.",
+          "translation": "기장쌀로 죽을 만들고 싶어요.",
+          "pronunciation": "ya khochú prigotóvit' káshu iz pshená."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-local-6",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "соевое молоко",
+      "translation": "두유",
+      "pronunciation": "sóyevoye molokó",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "со́евое молоко́",
+        "gender": "neuter"
+      },
+      "examples": [
+        {
+          "text": "Можно сделать кофе на соевом молоке?",
+          "translation": "커피를 두유로 만들어 주실 수 있나요?",
+          "pronunciation": "mózhno sdélat' kófe na sóyevom moloké?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-local-7",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "сгущённое молоко",
+      "translation": "연유",
+      "pronunciation": "sgushchyónnoye molokó",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "сгущённое молоко́",
+        "gender": "neuter"
+      },
+      "examples": [
+        {
+          "text": "Мне кофе без сгущённого молока, пожалуйста.",
+          "translation": "연유 없는 커피로 주세요.",
+          "pronunciation": "mne kófe bez sgushchyónnogo moloká, pozháluysta."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-local-8",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ряженка",
+      "translation": "랴젠카·가열 우유 발효유",
+      "pronunciation": "ryázhenka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "ря́женка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Эта ряженка без добавленного сахара?",
+          "translation": "이 랴젠카는 설탕을 첨가하지 않았나요?",
+          "pronunciation": "éta ryázhenka bez dobávlennogo sákhara?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-local-9",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "топлёное молоко",
+      "translation": "토플료노예 몰로코·오래 가열한 우유",
+      "pronunciation": "toplyónnoye molokó",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "топлёное молоко́",
+        "gender": "neuter"
+      },
+      "examples": [
+        {
+          "text": "Я хочу попробовать топлёное молоко.",
+          "translation": "오래 가열한 우유를 맛보고 싶어요.",
+          "pronunciation": "ya khochú popróbovat' toplyónnoye molokó."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-local-10",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "плавленый сыр",
+      "translation": "가공치즈",
+      "pronunciation": "plávlenyy syr",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "пла́вленый сыр",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Этот плавленый сыр продаётся поштучно?",
+          "translation": "이 가공치즈는 낱개로 판매하나요?",
+          "pronunciation": "étot plávlenyy syr prodayótsya poshtúchno?"
+        }
+      ]
+    }
+  ]
+}

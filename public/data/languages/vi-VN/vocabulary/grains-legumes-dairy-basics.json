@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-grains-legumes-dairy-basics",
+  "title": "기본 곡물·콩류·유제품",
+  "level": "A1",
+  "description": "기본 곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-basics-1",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "gạo",
+      "translation": "쌀",
+      "examples": [
+        {
+          "text": "Gạo này giá bao nhiêu một ký?",
+          "translation": "이 쌀은 1킬로그램에 얼마예요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-basics-2",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "cơm",
+      "translation": "밥",
+      "examples": [
+        {
+          "text": "Cho tôi thêm một bát cơm nhé.",
+          "translation": "밥 한 그릇 더 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-basics-3",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "bột mì",
+      "translation": "밀가루",
+      "examples": [
+        {
+          "text": "Bột mì ở đâu vậy?",
+          "translation": "밀가루는 어디에 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-basics-4",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ngô",
+      "translation": "옥수수(북부)",
+      "examples": [
+        {
+          "text": "Ngô này ngọt quá.",
+          "translation": "이 옥수수는 정말 달아요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-basics-5",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "đậu nành",
+      "translation": "대두",
+      "examples": [
+        {
+          "text": "Sản phẩm này làm từ đậu nành.",
+          "translation": "이 제품은 대두로 만들었어요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-basics-6",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "đậu xanh",
+      "translation": "녹두",
+      "examples": [
+        {
+          "text": "Tôi muốn mua đậu xanh.",
+          "translation": "녹두를 사고 싶어요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-basics-7",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "sữa chua",
+      "translation": "요거트",
+      "examples": [
+        {
+          "text": "Có sữa chua không đường không?",
+          "translation": "무가당 요거트가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-basics-8",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "bơ",
+      "translation": "버터",
+      "examples": [
+        {
+          "text": "Cho tôi một ít bơ nhé.",
+          "translation": "버터 조금 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-basics-9",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "sữa đậu nành",
+      "translation": "두유",
+      "examples": [
+        {
+          "text": "Cho tôi một ly sữa đậu nành.",
+          "translation": "두유 한 잔 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-basics-10",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "sữa đặc",
+      "translation": "연유",
+      "examples": [
+        {
+          "text": "Cà phê của tôi không cho sữa đặc nhé.",
+          "translation": "제 커피에는 연유를 넣지 말아 주세요."
+        }
+      ]
+    }
+  ]
+}

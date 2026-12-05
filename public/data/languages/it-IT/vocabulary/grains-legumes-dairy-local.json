@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "it-vocabulary-grains-legumes-dairy-local",
+  "title": "현지 곡물·콩류·유제품",
+  "level": "A2",
+  "description": "현지 곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-local-1",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il riso integrale",
+      "translation": "현미",
+      "pronunciation": "/il ˈrizo inteˈɡrale/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Posso avere del riso integrale al posto del riso bianco?",
+          "translation": "흰쌀밥 대신 현미밥을 받을 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-local-2",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il farro",
+      "translation": "파로·고대 밀 품종",
+      "pronunciation": "/il ˈfarro/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Questa insalata contiene farro?",
+          "translation": "이 샐러드에 파로가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-local-3",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "l’orzo",
+      "translation": "보리",
+      "pronunciation": "/ˈlɔrdzo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "l’"
+      },
+      "examples": [
+        {
+          "text": "Quanto tempo deve cuocere l’orzo?",
+          "translation": "보리를 얼마나 오래 익혀야 하나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-local-4",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la semola",
+      "translation": "세몰리나·듀럼밀 가루",
+      "pronunciation": "/la ˈsɛmola/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Questa pasta è fatta con semola di grano duro?",
+          "translation": "이 파스타는 듀럼밀 세몰리나로 만들었나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-local-5",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la bevanda di soia",
+      "translation": "두유",
+      "pronunciation": "/la beˈvanda di ˈsɔja/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Si può fare il cappuccino con la bevanda di soia?",
+          "translation": "카푸치노를 두유로 만들 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-local-6",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la ricotta",
+      "translation": "리코타 치즈",
+      "pronunciation": "/la riˈkɔtta/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Vorrei due etti di ricotta fresca.",
+          "translation": "신선한 리코타 200그램 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-local-7",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la burrata",
+      "translation": "부라타 치즈",
+      "pronunciation": "/la burˈrata/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "La burrata viene servita con i pomodori?",
+          "translation": "부라타는 토마토와 함께 나오나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-local-8",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il mascarpone",
+      "translation": "마스카르포네 치즈",
+      "pronunciation": "/il maskarˈpone/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Questo dolce contiene mascarpone?",
+          "translation": "이 디저트에 마스카르포네가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-local-9",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il pecorino",
+      "translation": "양젖 치즈·페코리노",
+      "pronunciation": "/il pekoˈrino/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Il pecorino contiene caglio animale?",
+          "translation": "페코리노에 동물성 렌넷이 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-local-10",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il latte condensato",
+      "translation": "연유",
+      "pronunciation": "/il ˈlatte kondenˈsato/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Preferisco il caffè senza latte condensato.",
+          "translation": "저는 연유 없는 커피를 선호해요."
+        }
+      ]
+    }
+  ]
+}

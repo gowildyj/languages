@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-grains-legumes-dairy-basics",
+  "title": "기본 곡물·콩류·유제품",
+  "level": "A1",
+  "description": "기본 곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-basics-1",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ข้าวสาร",
+      "translation": "쌀(생쌀)",
+      "pronunciation": "khâao-sǎan",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอข้าวสารหนึ่งกิโลค่ะ",
+          "translation": "쌀 1킬로그램 주세요.",
+          "pronunciation": "khɔ̌ɔ khâao-sǎan nʉ̀ng gì-loo khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-basics-2",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "แป้งสาลี",
+      "translation": "밀가루",
+      "pronunciation": "bpɛ̂ɛng sǎa-lii",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "แป้งสาลีอยู่ที่ไหนคะ",
+          "translation": "밀가루는 어디에 있나요?",
+          "pronunciation": "bpɛ̂ɛng sǎa-lii yùu thîi-nǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-basics-3",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ข้าวโพด",
+      "translation": "옥수수",
+      "pronunciation": "khâao-phôot",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ข้าวโพดนี้หวานมากค่ะ",
+          "translation": "이 옥수수는 아주 달아요.",
+          "pronunciation": "khâao-phôot níi wǎan mâak khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-basics-4",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ถั่วเหลือง",
+      "translation": "대두",
+      "pronunciation": "thùa-lʉ̌ang",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ทำจากถั่วเหลืองใช่ไหมคะ",
+          "translation": "대두로 만든 거죠?",
+          "pronunciation": "tham jàak thùa-lʉ̌ang châi mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-basics-5",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ถั่วเขียว",
+      "translation": "녹두",
+      "pronunciation": "thùa-khǐao",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "มีถั่วเขียวไหมคะ",
+          "translation": "녹두가 있나요?",
+          "pronunciation": "mii thùa-khǐao mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-basics-6",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "เต้าหู้",
+      "translation": "두부",
+      "pronunciation": "dtâo-hûu",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอเต้าหู้หนึ่งชิ้นค่ะ",
+          "translation": "두부 한 조각 주세요.",
+          "pronunciation": "khɔ̌ɔ dtâo-hûu nʉ̀ng chín khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-basics-7",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "โยเกิร์ต",
+      "translation": "요거트",
+      "pronunciation": "yoo-gə̀ət",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "มีโยเกิร์ตไม่หวานไหมคะ",
+          "translation": "달지 않은 요거트가 있나요?",
+          "pronunciation": "mii yoo-gə̀ət mâi wǎan mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-basics-8",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "เนย",
+      "translation": "버터",
+      "pronunciation": "nəəi",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอเนยนิดหน่อยค่ะ",
+          "translation": "버터 조금 주세요.",
+          "pronunciation": "khɔ̌ɔ nəəi nít-nɔ̀i khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-basics-9",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "นมถั่วเหลือง",
+      "translation": "두유",
+      "pronunciation": "nom thùa-lʉ̌ang",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอนมถั่วเหลืองหนึ่งแก้วค่ะ",
+          "translation": "두유 한 잔 주세요.",
+          "pronunciation": "khɔ̌ɔ nom thùa-lʉ̌ang nʉ̀ng gɛ̂ɛo khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-basics-10",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "นมข้นหวาน",
+      "translation": "가당 연유",
+      "pronunciation": "nom khôn wǎan",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ไม่ใส่นมข้นหวานนะคะ",
+          "translation": "가당 연유는 넣지 말아 주세요.",
+          "pronunciation": "mâi sài nom khôn wǎan ná khá"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-vocabulary-grains-legumes-dairy-local",
+  "title": "현지 곡물·콩류·유제품",
+  "level": "A2",
+  "description": "현지 곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "fr-vocabulary-grains-legumes-dairy-local-1",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le riz complet",
+      "translation": "현미",
+      "pronunciation": "/lə ʁi kɔ̃plɛ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Vous proposez du riz complet à la place du riz blanc ?",
+          "translation": "흰쌀밥 대신 현미밥을 제공하나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-grains-legumes-dairy-local-2",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le quinoa",
+      "translation": "퀴노아",
+      "pronunciation": "/lə kinwa/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Cette salade contient du quinoa ?",
+          "translation": "이 샐러드에 퀴노아가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-grains-legumes-dairy-local-3",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la semoule",
+      "translation": "세몰리나·거칠게 간 밀",
+      "pronunciation": "/la səmul/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Cette semoule est fine ou moyenne ?",
+          "translation": "이 세몰리나는 고운 것인가요, 중간 굵기인가요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-grains-legumes-dairy-local-4",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le lait de soja",
+      "translation": "두유",
+      "pronunciation": "/lə lɛ də sɔʒa/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Pourriez-vous remplacer le lait par du lait de soja ?",
+          "translation": "우유를 두유로 바꿔 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-grains-legumes-dairy-local-5",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le lait concentré sucré",
+      "translation": "가당 연유",
+      "pronunciation": "/lə lɛ kɔ̃sɑ̃tʁe sykʁe/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je préfère le café sans lait concentré sucré.",
+          "translation": "저는 가당 연유가 없는 커피를 선호해요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-grains-legumes-dairy-local-6",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le fromage blanc",
+      "translation": "프로마주 블랑·신선 치즈",
+      "pronunciation": "/lə fʁɔmaʒ blɑ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Ce fromage blanc est-il sans sucre ajouté ?",
+          "translation": "이 프로마주 블랑은 설탕을 첨가하지 않았나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-grains-legumes-dairy-local-7",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la crème fraîche",
+      "translation": "크렘 프레슈·생크림 제품",
+      "pronunciation": "/la kʁɛm fʁɛʃ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Pourriez-vous servir la crème fraîche à part ?",
+          "translation": "크렘 프레슈를 따로 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-grains-legumes-dairy-local-8",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le camembert",
+      "translation": "카망베르 치즈",
+      "pronunciation": "/lə kamɑ̃bɛʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Ce camembert est-il au lait cru ?",
+          "translation": "이 카망베르는 비살균 우유로 만들었나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-grains-legumes-dairy-local-9",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le comté",
+      "translation": "콩테 치즈",
+      "pronunciation": "/lə kɔ̃te/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je voudrais deux cents grammes de comté.",
+          "translation": "콩테 치즈 200그램 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-grains-legumes-dairy-local-10",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le fromage de chèvre",
+      "translation": "염소젖 치즈",
+      "pronunciation": "/lə fʁɔmaʒ də ʃɛvʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Est-ce que le fromage de chèvre contient de la présure animale ?",
+          "translation": "이 염소젖 치즈에 동물성 렌넷이 들어 있나요?"
+        }
+      ]
+    }
+  ]
+}

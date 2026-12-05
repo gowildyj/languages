@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-grains-legumes-dairy-basics",
+  "title": "기본 곡물·콩류·유제품",
+  "level": "A1",
+  "description": "기본 곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-basics-1",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "米",
+      "translation": "쌀",
+      "pronunciation": "こめ · kome",
+      "examples": [
+        {
+          "text": "米を一キロください。",
+          "translation": "쌀 1킬로그램 주세요.",
+          "pronunciation": "kome o ik kiro kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-basics-2",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ご飯",
+      "translation": "밥",
+      "pronunciation": "ごはん · gohan",
+      "examples": [
+        {
+          "text": "ご飯を少なめにしてください。",
+          "translation": "밥을 조금만 주세요.",
+          "pronunciation": "gohan o sukuname ni shite kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-basics-3",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "小麦粉",
+      "translation": "밀가루",
+      "pronunciation": "こむぎこ · komugiko",
+      "examples": [
+        {
+          "text": "小麦粉はどこにありますか。",
+          "translation": "밀가루는 어디에 있나요?",
+          "pronunciation": "komugiko wa doko ni arimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-basics-4",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "とうもろこし",
+      "translation": "옥수수",
+      "pronunciation": "tōmorokoshi",
+      "examples": [
+        {
+          "text": "このとうもろこしは甘いです。",
+          "translation": "이 옥수수는 달아요.",
+          "pronunciation": "kono tōmorokoshi wa amai desu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-basics-5",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "大豆",
+      "translation": "대두",
+      "pronunciation": "だいず · daizu",
+      "examples": [
+        {
+          "text": "これは大豆から作られています。",
+          "translation": "이것은 대두로 만들었어요.",
+          "pronunciation": "kore wa daizu kara tsukurarete imasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-basics-6",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "小豆",
+      "translation": "팥",
+      "pronunciation": "あずき · azuki",
+      "examples": [
+        {
+          "text": "小豆を買いたいです。",
+          "translation": "팥을 사고 싶어요.",
+          "pronunciation": "azuki o kaitai desu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-basics-7",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ヨーグルト",
+      "translation": "요거트",
+      "pronunciation": "yōguruto",
+      "examples": [
+        {
+          "text": "無糖のヨーグルトはありますか。",
+          "translation": "무가당 요거트가 있나요?",
+          "pronunciation": "mutō no yōguruto wa arimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-basics-8",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "バター",
+      "translation": "버터",
+      "pronunciation": "batā",
+      "examples": [
+        {
+          "text": "バターを少しください。",
+          "translation": "버터 조금 주세요.",
+          "pronunciation": "batā o sukoshi kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-basics-9",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "豆乳",
+      "translation": "두유",
+      "pronunciation": "とうにゅう · tōnyū",
+      "examples": [
+        {
+          "text": "豆乳を一杯ください。",
+          "translation": "두유 한 잔 주세요.",
+          "pronunciation": "tōnyū o ippai kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-basics-10",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "生クリーム",
+      "translation": "생크림",
+      "pronunciation": "なまクリーム · nama kurīmu",
+      "examples": [
+        {
+          "text": "生クリームは入っていますか。",
+          "translation": "생크림이 들어 있나요?",
+          "pronunciation": "nama kurīmu wa haitte imasu ka."
+        }
+      ]
+    }
+  ]
+}

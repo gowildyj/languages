@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-grains-legumes-dairy-basics",
+  "title": "기본 곡물·콩류·유제품",
+  "level": "A1",
+  "description": "기본 곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-basics-1",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el arroz",
+      "translation": "쌀·밥",
+      "pronunciation": "/el aˈroθ/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Quiero un kilo de arroz.",
+          "translation": "쌀 1킬로그램 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-basics-2",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la harina",
+      "translation": "밀가루",
+      "pronunciation": "/la aˈɾina/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Dónde está la harina?",
+          "translation": "밀가루는 어디에 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-basics-3",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el maíz",
+      "translation": "옥수수",
+      "pronunciation": "/el maˈiθ/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Me gusta el maíz.",
+          "translation": "저는 옥수수를 좋아해요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-basics-4",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "las lentejas",
+      "translation": "렌틸콩",
+      "pronunciation": "/las lenˈtexas/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "las"
+      },
+      "examples": [
+        {
+          "text": "¿Tenéis lentejas?",
+          "translation": "렌틸콩이 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-basics-5",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "los garbanzos",
+      "translation": "병아리콩",
+      "pronunciation": "/los ɡaɾˈβanθos/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "los"
+      },
+      "examples": [
+        {
+          "text": "Quiero un bote de garbanzos.",
+          "translation": "병아리콩 병조림 한 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-basics-6",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el tofu",
+      "translation": "두부",
+      "pronunciation": "/el ˈtofu/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Hay tofu en el supermercado?",
+          "translation": "슈퍼마켓에 두부가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-basics-7",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el yogur",
+      "translation": "요거트",
+      "pronunciation": "/el ʝoˈɣuɾ/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Quiero un yogur natural.",
+          "translation": "플레인 요거트 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-basics-8",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la mantequilla",
+      "translation": "버터",
+      "pronunciation": "/la manteˈkiʝa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Me trae un poco de mantequilla?",
+          "translation": "버터 좀 가져다주시겠어요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-basics-9",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la nata",
+      "translation": "크림·생크림",
+      "pronunciation": "/la ˈnata/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Esta sopa lleva nata?",
+          "translation": "이 수프에 크림이 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-basics-10",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "las alubias",
+      "translation": "강낭콩류",
+      "pronunciation": "/las aˈluβjas/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "las"
+      },
+      "examples": [
+        {
+          "text": "Las alubias están muy buenas.",
+          "translation": "강낭콩이 정말 맛있어요."
+        }
+      ]
+    }
+  ]
+}

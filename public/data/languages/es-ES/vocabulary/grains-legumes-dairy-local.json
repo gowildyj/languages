@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-grains-legumes-dairy-local",
+  "title": "현지 곡물·콩류·유제품",
+  "level": "A2",
+  "description": "현지 곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-local-1",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el arroz integral",
+      "translation": "현미",
+      "pronunciation": "/el aˈroθ inteˈɣɾal/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Puedo cambiar el arroz blanco por arroz integral?",
+          "translation": "흰쌀밥을 현미밥으로 바꿀 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-local-2",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "los copos de avena",
+      "translation": "압착 귀리",
+      "pronunciation": "/los ˈkopos de aˈβena/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "los"
+      },
+      "examples": [
+        {
+          "text": "¿Estos copos de avena llevan azúcar?",
+          "translation": "이 압착 귀리에 설탕이 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-local-3",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la quinoa",
+      "translation": "퀴노아",
+      "pronunciation": "/la ˈkinoa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Cuánto tarda en cocerse la quinoa?",
+          "translation": "퀴노아를 익히는 데 얼마나 걸리나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-local-4",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la cebada",
+      "translation": "보리",
+      "pronunciation": "/la θeˈβaða/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Dónde puedo comprar cebada?",
+          "translation": "보리를 어디에서 살 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-local-5",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la bebida de soja",
+      "translation": "두유",
+      "pronunciation": "/la βeˈβiða de ˈsoxa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Podéis preparar el café con bebida de soja?",
+          "translation": "커피를 두유로 만들어 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-local-6",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la leche condensada",
+      "translation": "연유",
+      "pronunciation": "/la ˈletʃe kondenˈsaða/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Prefiero el café sin leche condensada.",
+          "translation": "저는 연유 없는 커피를 선호해요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-local-7",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el queso manchego",
+      "translation": "만체고 치즈",
+      "pronunciation": "/el ˈkeso manˈtʃeɣo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿El queso manchego lleva cuajo animal?",
+          "translation": "만체고 치즈에 동물성 렌넷이 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-local-8",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el queso fresco",
+      "translation": "신선 치즈",
+      "pronunciation": "/el ˈkeso ˈfɾesko/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Me pone doscientos gramos de queso fresco?",
+          "translation": "신선 치즈 200그램 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-local-9",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el requesón",
+      "translation": "레케손·유청 치즈",
+      "pronunciation": "/el rekeˈson/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Me gustaría probar el requesón.",
+          "translation": "레케손을 맛보고 싶어요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-grains-legumes-dairy-local-10",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la cuajada",
+      "translation": "쿠아하다·응고시킨 우유 디저트",
+      "pronunciation": "/la kwaˈxaða/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿La cuajada se sirve con miel?",
+          "translation": "쿠아하다는 꿀과 함께 나오나요?"
+        }
+      ]
+    }
+  ]
+}
