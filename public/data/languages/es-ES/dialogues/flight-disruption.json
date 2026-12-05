@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-flight-disruption",
+  "title": "지연으로 환승 시간이 부족할 때",
+  "level": "B2",
+  "description": "지연으로 환승 시간이 부족할 때 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "es-dialogues-flight-disruption-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Buenas tardes, ¿cuál es el problema?",
+      "translation": "안녕하세요, 어떤 문제가 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-flight-disruption-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Mi vuelo lleva retraso y tengo una conexión en Madrid.",
+      "translation": "항공편이 지연됐고 마드리드에서 환승해야 해요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-flight-disruption-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "¿Tiene los dos vuelos en la misma reserva?",
+      "translation": "두 항공편이 같은 예약에 포함되어 있나요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-flight-disruption-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Sí, y me preocupa no llegar a tiempo a la puerta de embarque.",
+      "translation": "네, 탑승구에 제시간에 도착하지 못할까 걱정돼요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-flight-disruption-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Vamos a comprobar el estado del siguiente vuelo.",
+      "translation": "다음 항공편의 상태를 확인하겠습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-flight-disruption-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Si pierdo la conexión, ¿qué opciones tendría para continuar el viaje?",
+      "translation": "연결편을 놓치면 여행을 계속할 어떤 방법이 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-flight-disruption-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Revisaremos las alternativas y las condiciones de su billete.",
+      "translation": "대안과 항공권 조건을 검토할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-flight-disruption-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "¿Podrían confirmar también qué pasaría con mi equipaje facturado?",
+      "translation": "위탁 수하물은 어떻게 되는지도 확인해 주실 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-flight-disruption-9",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Sí, le explicaremos todo antes de modificar la reserva.",
+      "translation": "네, 예약 변경 전에 모든 것을 설명드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-flight-disruption-10",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Perfecto, muchas gracias por ayudarme.",
+      "translation": "좋습니다. 도와주셔서 정말 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

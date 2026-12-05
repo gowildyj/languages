@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-inflight-meal",
+  "title": "기내 채식 특별식과 성분 확인",
+  "level": "B1",
+  "description": "기내 채식 특별식과 성분 확인 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-inflight-meal-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Вам курицу или рыбу?",
+      "translation": "닭고기와 생선 중 어느 것을 드릴까요?",
+      "pronunciation": "vam kúritsu íli rýbu?",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-inflight-meal-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Я заранее заказала вегетарианское питание. Можете проверить?",
+      "translation": "미리 채식 기내식을 신청했어요. 확인해 주시겠어요?",
+      "pronunciation": "ya zaráneye zakazála vegetariánskoye pitániye. mózhete provérit'?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-inflight-meal-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Назовите, пожалуйста, номер вашего места.",
+      "translation": "좌석 번호를 알려 주세요.",
+      "pronunciation": "nazovíte, pozháluysta, nómer váshego mésta.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-inflight-meal-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Двадцать два А. Я не ем мясо, рыбу и яйца, но ем молочные продукты.",
+      "translation": "22A요. 고기, 생선, 달걀은 먹지 않지만 유제품은 먹어요.",
+      "pronunciation": "dvádtsat' dva a. ya ne yem myáso, rýbu i yáytsa, no yem molóchnyye prodúkty.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-inflight-meal-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Я проверю список заказанных блюд и информацию об ингредиентах.",
+      "translation": "신청한 기내식 목록과 성분 정보를 확인하겠습니다.",
+      "pronunciation": "ya provéryu spísok zakázannykh blyud i informátsiyu ob ingrediyéntakh.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-inflight-meal-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Если моего блюда нет, можно ли выбрать что-нибудь другое?",
+      "translation": "제가 신청한 음식이 없다면 다른 것을 고를 수 있나요?",
+      "pronunciation": "yésli moyevó blyúda nyet, mózhno li výbrat' shto-nibud' drugóye?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-inflight-meal-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Посмотрю, какие блюда остались и что указано в их составе.",
+      "translation": "어떤 음식이 남았는지와 성분 표시를 확인할게요.",
+      "pronunciation": "posmotryú, kakíye blyúda ostális' i shto ukázano v ikh sostáve.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-inflight-meal-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Спасибо, тогда я пока подожду.",
+      "translation": "감사합니다. 그럼 잠시 기다릴게요.",
+      "pronunciation": "spasíbo, togdá ya poká podozhdú.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

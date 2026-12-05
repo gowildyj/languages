@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-airport-excess",
+  "title": "수하물 허용 무게와 초과 요금 문의",
+  "level": "A2",
+  "description": "수하물 허용 무게와 초과 요금 문의 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-airport-excess-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "กระเป๋าของคุณน้ำหนักเกินครับ",
+      "translation": "가방이 무게 제한을 초과했어요.",
+      "pronunciation": "grà-bpǎo khɔ̌ɔng khun náam-nàk gəən khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-airport-excess-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เกินกี่กิโลคะ",
+      "translation": "몇 킬로그램 초과했나요?",
+      "pronunciation": "gəən gìi gì-loo khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-airport-excess-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "สองกิโลครับ",
+      "translation": "2킬로그램이요.",
+      "pronunciation": "sɔ̌ɔng gì-loo khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-airport-excess-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ต้องจ่ายเพิ่มเท่าไหร่คะ",
+      "translation": "추가로 얼마를 내야 하나요?",
+      "pronunciation": "dtɔ̂ng jàai phə̂əm thâo-rài khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-airport-excess-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอเช็กเงื่อนไขตั๋วของคุณก่อนนะครับ",
+      "translation": "항공권 조건을 먼저 확인할게요.",
+      "pronunciation": "khɔ̌ɔ chék ngʉ̂an-khǎi dtǔa khɔ̌ɔng khun kɔ̀ɔn ná khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-airport-excess-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ค่ะ ขอทราบราคาก่อนจ่ายนะคะ",
+      "translation": "네, 결제 전에 가격을 알려 주세요.",
+      "pronunciation": "dâi khâ, khɔ̌ɔ sâap raa-khaa kɔ̀ɔn jàai ná khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

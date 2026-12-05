@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-flight-disruption",
+  "title": "항공편 지연과 연결편 변경 문의",
+  "level": "B2",
+  "description": "항공편 지연과 연결편 변경 문의 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-flight-disruption-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "มีปัญหาเกี่ยวกับเที่ยวบินใช่ไหมครับ",
+      "translation": "항공편에 문제가 있으신가요?",
+      "pronunciation": "mii bpan-hǎa gìao gàp thîiao-bin châi mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-flight-disruption-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "เที่ยวบินล่าช้าค่ะ กลัวว่าจะต่อเครื่องไม่ทัน",
+      "translation": "항공편이 지연됐어요. 환승을 제시간에 못 할까 걱정돼요.",
+      "pronunciation": "thîiao-bin lâa-cháa khâ, glua wâa jà dtɔ̀ɔ khrʉ̂ang mâi than",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-flight-disruption-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ทั้งสองเที่ยวบินอยู่ในการจองเดียวกันไหมครับ",
+      "translation": "두 항공편이 같은 예약에 포함되어 있나요?",
+      "pronunciation": "tháng sɔ̌ɔng thîiao-bin yùu nai gaan-jɔɔng diao kan mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-flight-disruption-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ใช่ค่ะ ช่วยเช็กเที่ยวบินอื่นที่เปลี่ยนได้ให้หน่อยได้ไหมคะ",
+      "translation": "네, 변경할 수 있는 다른 항공편을 확인해 주실 수 있나요?",
+      "pronunciation": "châi khâ, chûai chék thîiao-bin ʉ̀ʉn thîi bplìian dâi hâi nɔ̀i dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-flight-disruption-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ผมจะตรวจสอบว่ามีที่นั่งว่างในเที่ยวบินไหนบ้างครับ",
+      "translation": "어떤 항공편에 빈 좌석이 있는지 확인하겠습니다.",
+      "pronunciation": "phǒm jà dtrùat-sɔ̀ɔp wâa mii thîi-nâng wâang nai thîiao-bin nǎi bâang khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-flight-disruption-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ถ้าเปลี่ยนเที่ยวบิน ต้องรับกระเป๋าแล้วโหลดใหม่ไหมคะ",
+      "translation": "항공편을 변경하면 짐을 찾아 다시 부쳐야 하나요?",
+      "pronunciation": "thâa bplìian thîiao-bin, dtɔ̂ng ráp grà-bpǎo lɛ́ɛo lòot mài mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-flight-disruption-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ขึ้นอยู่กับเส้นทางใหม่ครับ ผมจะเช็กให้แน่ชัด",
+      "translation": "새 일정에 따라 달라요. 확실히 확인할게요.",
+      "pronunciation": "khʉ̂n yùu gàp sên-thaang mài khráp, phǒm jà chék hâi nɛ̂ɛ-chát",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-flight-disruption-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ถ้ามีค่าใช้จ่ายเพิ่ม รบกวนแจ้งก่อนเปลี่ยนตั๋วนะคะ",
+      "translation": "추가 비용이 있다면 항공권 변경 전에 알려 주세요.",
+      "pronunciation": "thâa mii khâa chái-jàai phə̂əm, róp-guan jɛ̂ɛng kɔ̀ɔn bplìian dtǔa ná khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-flight-disruption-9",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ได้ครับ เราจะดูทางเลือกทั้งหมดด้วยกัน",
+      "translation": "네, 모든 선택지를 함께 검토하겠습니다.",
+      "pronunciation": "dâi khráp, rao jà duu thaang-lʉ̂ak tháng-mòt dûai kan",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-flight-disruption-10",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ขอบคุณค่ะ อยากถึงปลายทางเร็วที่สุดเท่าที่จะทำได้",
+      "translation": "감사합니다. 가능한 한 빨리 목적지에 도착하고 싶어요.",
+      "pronunciation": "khɔ̀ɔp-khun khâ, yàak thʉ̌ng bplaai-thaang reo thîi-sùt thâo thîi jà tham dâi",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

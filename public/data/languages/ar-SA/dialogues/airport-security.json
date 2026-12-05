@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-airport-security",
+  "title": "보안검색대에서 소지품 안내 확인하기",
+  "level": "A2",
+  "description": "보안검색대에서 소지품 안내 확인하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-airport-security-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ضعي حقيبتكِ في الصينية، من فضلكِ.",
+      "translation": "가방을 바구니에 넣어 주세요.",
+      "pronunciation": "ḍaʿī ḥaqībataki fī aṣ-ṣīniyya, min faḍliki.",
+      "speaker": "보안검색 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-airport-security-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل عليّ إخراج الحاسوب المحمول؟",
+      "translation": "노트북을 꺼내야 하나요?",
+      "pronunciation": "hal ʿalayya ikhrāj al-ḥāsūb al-maḥmūl?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-airport-security-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، في هذا المسار.",
+      "translation": "네, 이 검색대에서는요.",
+      "pronunciation": "naʿam, fī hādhā al-masār.",
+      "speaker": "보안검색 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-airport-security-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل أضعه في صينية منفصلة؟",
+      "translation": "별도 바구니에 넣나요?",
+      "pronunciation": "hal aḍaʿuhu fī ṣīniyya munfaṣila?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-airport-security-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، اتبعي التعليمات الموضحة هنا.",
+      "translation": "네, 여기 표시된 안내를 따르세요.",
+      "pronunciation": "naʿam, ittabiʿī at-taʿlīmāt al-muwaḍḍaḥa hunā.",
+      "speaker": "보안검색 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-airport-security-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، شكرًا.",
+      "translation": "네, 감사합니다.",
+      "pronunciation": "ḥasanan, shukran.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-airport-gate",
+  "title": "변경된 탑승구 찾기",
+  "level": "A1",
+  "description": "변경된 탑승구 찾기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-airport-gate-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "何かお困りですか。",
+      "translation": "무엇이 불편하세요?",
+      "pronunciation": "nanika okomari desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-airport-gate-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "十番の搭乗口はどこですか。",
+      "translation": "10번 탑승구는 어디인가요?",
+      "pronunciation": "jūban no tōjōguchi wa doko desu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-airport-gate-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "十八番に変更になりました。",
+      "translation": "18번으로 변경되었습니다.",
+      "pronunciation": "jūhachiban ni henkō ni narimashita.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-airport-gate-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ここから遠いですか。",
+      "translation": "여기서 먼가요?",
+      "pronunciation": "koko kara tōi desu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-airport-gate-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "いいえ、この先の右側です。",
+      "translation": "아니요, 앞쪽 오른편입니다.",
+      "pronunciation": "iie, kono saki no migigawa desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-airport-gate-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ありがとうございます。",
+      "translation": "감사합니다.",
+      "pronunciation": "arigatō gozaimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-flight-disruption",
+  "title": "결항 후 대체편과 숙박 지원 확인",
+  "level": "B2",
+  "description": "결항 후 대체편과 숙박 지원 확인 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-flight-disruption-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Rất tiếc, chuyến bay của chị đã bị hủy.",
+      "translation": "죄송합니다. 항공편이 결항됐어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-flight-disruption-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Hôm nay còn chuyến nào đến cùng điểm đến không anh?",
+      "translation": "오늘 같은 목적지로 가는 다른 항공편이 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-flight-disruption-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Tôi sẽ kiểm tra các chuyến còn chỗ.",
+      "translation": "좌석이 남은 항공편을 확인할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-flight-disruption-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Nếu phải bay vào ngày mai, tôi muốn biết hãng có hỗ trợ gì không.",
+      "translation": "내일 출발해야 한다면 항공사의 지원이 있는지 알고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-flight-disruption-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Tôi cần kiểm tra điều kiện vé và thông tin về việc hủy chuyến.",
+      "translation": "항공권 조건과 결항 관련 정보를 확인해야 해요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-flight-disruption-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Anh kiểm tra giúp tôi cả việc nhận lại hành lý ký gửi nhé.",
+      "translation": "위탁 수하물을 다시 찾아야 하는지도 확인해 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-flight-disruption-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Dạ, tôi sẽ xác nhận cách xử lý hành lý theo hành trình mới.",
+      "translation": "네, 새 일정에 따른 수하물 처리 방법을 확인할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-flight-disruption-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Nếu phát sinh chi phí, anh báo trước khi đổi vé giúp tôi.",
+      "translation": "비용이 발생한다면 항공권 변경 전에 알려 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-flight-disruption-9",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Dạ được, tôi sẽ giải thích từng phương án cho chị.",
+      "translation": "네, 각 선택지를 설명해 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-flight-disruption-10",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Cảm ơn anh. Tôi sẽ chọn sau khi biết rõ các điều kiện.",
+      "translation": "감사합니다. 조건을 확실히 확인한 후 선택할게요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

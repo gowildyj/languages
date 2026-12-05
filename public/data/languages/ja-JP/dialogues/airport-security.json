@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-airport-security",
+  "title": "보안검색에서 전자기기 안내 확인하기",
+  "level": "A2",
+  "description": "보안검색에서 전자기기 안내 확인하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-airport-security-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "お荷物をトレーに入れてください。",
+      "translation": "짐을 바구니에 넣어 주세요.",
+      "pronunciation": "onimotsu o torē ni irete kudasai.",
+      "speaker": "보안검색 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-airport-security-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "タブレットも出した方がいいですか。",
+      "translation": "태블릿도 꺼내는 게 좋을까요?",
+      "pronunciation": "taburetto mo dashita hō ga ii desu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-airport-security-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "こちらの検査レーンでは出してください。",
+      "translation": "이 검색대에서는 꺼내 주세요.",
+      "pronunciation": "kochira no kensa rēn de wa dashite kudasai.",
+      "speaker": "보안검색 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-airport-security-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "別のトレーに入れますか。",
+      "translation": "별도 바구니에 넣나요?",
+      "pronunciation": "betsu no torē ni iremasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-airport-security-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、案内表示に従ってください。",
+      "translation": "네, 안내 표시에 따라 주세요.",
+      "pronunciation": "hai, annai hyōji ni shitagatte kudasai.",
+      "speaker": "보안검색 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-airport-security-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "わかりました。ありがとうございます。",
+      "translation": "알겠습니다. 감사합니다.",
+      "pronunciation": "wakarimashita. arigatō gozaimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-airport-security",
+  "title": "보안검색대에서 전자기기 처리 방법 묻기",
+  "level": "A2",
+  "description": "보안검색대에서 전자기기 처리 방법 묻기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "en-dialogues-airport-security-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Please place your belongings in a tray.",
+      "translation": "소지품을 바구니에 넣어 주세요.",
+      "speaker": "보안검색 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-airport-security-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Do I need to take my laptop out?",
+      "translation": "노트북을 꺼내야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-airport-security-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "At this lane, please take it out of your bag.",
+      "translation": "이 검색대에서는 가방에서 꺼내 주세요.",
+      "speaker": "보안검색 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-airport-security-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Should I put it in a separate tray?",
+      "translation": "별도 바구니에 넣어야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-airport-security-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes, please follow the instructions on the sign.",
+      "translation": "네, 안내판의 지시를 따라 주세요.",
+      "speaker": "보안검색 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-airport-security-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Okay, thank you.",
+      "translation": "네, 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

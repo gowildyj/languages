@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-airport-gate",
+  "title": "탑승구 변경과 위치 묻기",
+  "level": "A1",
+  "description": "탑승구 변경과 위치 묻기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-airport-gate-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "您好，需要帮忙吗？",
+      "translation": "안녕하세요, 도움이 필요하세요?",
+      "pronunciation": "nín hǎo, xūyào bāngmáng ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, xūyào bāngmáng ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-gate-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "请问十二号登机口在哪儿？",
+      "translation": "12번 탑승구는 어디에 있나요?",
+      "pronunciation": "qǐngwèn shí'èr hào dēngjīkǒu zài nǎr?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qǐngwèn shí'èr hào dēngjīkǒu zài nǎr?"
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-gate-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "您的航班换到十八号登机口了。",
+      "translation": "항공편이 18번 탑승구로 변경됐어요.",
+      "pronunciation": "nín de hángbān huàn dào shíbā hào dēngjīkǒu le.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín de hángbān huàn dào shíbā hào dēngjīkǒu le."
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-gate-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "离这儿远吗？",
+      "translation": "여기서 먼가요?",
+      "pronunciation": "lí zhèr yuǎn ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lí zhèr yuǎn ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-gate-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "不远，往前走就到了。",
+      "translation": "멀지 않아요. 앞으로 가면 도착해요.",
+      "pronunciation": "bù yuǎn, wǎng qián zǒu jiù dào le.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bù yuǎn, wǎng qián zǒu jiù dào le."
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-gate-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "好，谢谢您。",
+      "translation": "네, 감사합니다.",
+      "pronunciation": "hǎo, xièxie nín.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, xièxie nín."
+      }
+    }
+  ]
+}

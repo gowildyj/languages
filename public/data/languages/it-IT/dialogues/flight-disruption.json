@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-flight-disruption",
+  "title": "결항 후 다음 날 대체편과 숙박 문의",
+  "level": "B2",
+  "description": "결항 후 다음 날 대체편과 숙박 문의 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-flight-disruption-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Mi dispiace, il suo volo è stato cancellato.",
+      "translation": "죄송합니다. 항공편이 결항됐어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-flight-disruption-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Ci sono altri voli per la stessa destinazione oggi?",
+      "translation": "오늘 같은 목적지로 가는 다른 항공편이 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-flight-disruption-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Al momento devo verificare la disponibilità.",
+      "translation": "현재 좌석 상황을 확인해야 합니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-flight-disruption-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Se dovessi partire domani, vorrei sapere quali forme di assistenza sono previste.",
+      "translation": "내일 출발해야 한다면 어떤 지원이 제공되는지 알고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-flight-disruption-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Controlliamo le condizioni applicabili al suo caso.",
+      "translation": "고객님의 상황에 적용되는 조건을 확인해 봅시다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-flight-disruption-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Potrebbe indicarmi anche se devo organizzare personalmente il pernottamento?",
+      "translation": "숙박을 직접 준비해야 하는지도 알려 주시겠어요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-flight-disruption-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Prima verifichiamo le opzioni con la compagnia aerea.",
+      "translation": "먼저 항공사와 가능한 방법을 확인하겠습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-flight-disruption-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Avrei bisogno di una conferma scritta delle nuove informazioni.",
+      "translation": "새로운 안내 내용을 서면으로 확인받고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-flight-disruption-9",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Certamente, le comunicheremo i dettagli appena saranno confermati.",
+      "translation": "물론입니다. 확정되는 대로 상세 내용을 안내하겠습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-flight-disruption-10",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "La ringrazio, vorrei evitare altri imprevisti.",
+      "translation": "감사합니다. 다른 예상치 못한 일을 피하고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

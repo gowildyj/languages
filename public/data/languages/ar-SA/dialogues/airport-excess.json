@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-airport-excess",
+  "title": "추가 수하물 허용량 문의하기",
+  "level": "A2",
+  "description": "추가 수하물 허용량 문의하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-airport-excess-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تريدين تسجيل حقيبتين؟",
+      "translation": "가방 두 개를 부치시겠어요?",
+      "pronunciation": "hal turīdīna tasjīl ḥaqībatayn?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-airport-excess-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، هل تشمل تذكرتي الحقيبتين؟",
+      "translation": "네, 제 항공권에 가방 두 개가 포함되나요?",
+      "pronunciation": "naʿam, hal tashmal tadhkiratī al-ḥaqībatayn?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-airport-excess-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "سأتحقق من الوزن المسموح به في حجزكِ.",
+      "translation": "예약의 허용 무게를 확인할게요.",
+      "pronunciation": "sa-ataḥaqqaq min al-wazn al-masmūḥ bihi fī ḥajziki.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-airport-excess-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "كم تبلغ رسوم الأمتعة الإضافية؟",
+      "translation": "추가 수하물 비용은 얼마인가요?",
+      "pronunciation": "kam tablughu rusūm al-amtiʿa al-iḍāfiyya?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-airport-excess-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "سأعرض عليكِ السعر قبل الدفع.",
+      "translation": "결제 전에 가격을 보여 드릴게요.",
+      "pronunciation": "sa-aʿriḍu ʿalayki as-siʿr qabla ad-dafʿ.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-airport-excess-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "شكرًا لك.",
+      "translation": "감사합니다.",
+      "pronunciation": "shukran laka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}
