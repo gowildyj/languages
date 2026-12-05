@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-seek-advice",
+  "title": "새로운 일을 시작할 때 고민과 조언 나누기",
+  "level": "B1",
+  "description": "새로운 일을 시작할 때 고민과 조언 나누기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-seek-advice-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "I'm thinking about applying for a new job, but I'm not sure I'm ready.",
+      "translation": "새로운 직장에 지원할까 생각 중인데 준비가 됐는지 모르겠어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-seek-advice-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "What makes you feel that way?",
+      "translation": "왜 그렇게 느껴요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-seek-advice-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "The job description asks for skills I haven't used much.",
+      "translation": "채용 공고에서 제가 많이 사용해 보지 않은 기술을 요구해요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-seek-advice-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Do you meet most of the other requirements?",
+      "translation": "다른 요건은 대부분 충족해요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-seek-advice-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "I think so. I just worry about the interview.",
+      "translation": "그런 것 같아요. 면접이 걱정돼요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-seek-advice-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Maybe you could practice with someone before applying.",
+      "translation": "지원하기 전에 누군가와 연습해 보면 어떨까요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-seek-advice-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "That sounds helpful. Would you look at my résumé sometime?",
+      "translation": "도움이 될 것 같아요. 시간 될 때 이력서를 봐 줄 수 있어요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-seek-advice-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Of course. We can start with that.",
+      "translation": "물론이죠. 그것부터 시작해요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

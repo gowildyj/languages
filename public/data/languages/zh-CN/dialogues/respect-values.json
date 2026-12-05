@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-respect-values",
+  "title": "서로 다른 생활 방식과 인생의 우선순위 존중하기",
+  "level": "B2",
+  "description": "서로 다른 생활 방식과 인생의 우선순위 존중하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-respect-values-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "我觉得每个人对理想生活的理解都不一样。",
+      "translation": "이상적인 삶에 대한 이해는 사람마다 다르다고 생각해요.",
+      "pronunciation": "wǒ juéde měi ge rén duì lǐxiǎng shēnghuó de lǐjiě dōu bù yíyàng.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ juéde měi ge rén duì lǐxiǎng shēnghuó de lǐjiě dōu bù yíyàng."
+      }
+    },
+    {
+      "id": "zh-dialogues-respect-values-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "是啊，有人追求稳定，有人更喜欢尝试新事物。",
+      "translation": "맞아요. 안정성을 추구하는 사람도 있고 새로운 것을 시도하기 좋아하는 사람도 있죠.",
+      "pronunciation": "shì a, yǒurén zhuīqiú wěndìng, yǒurén gèng xǐhuan chángshì xīn shìwù.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shì a, yǒurén zhuīqiú wěndìng, yǒurén gèng xǐhuan chángshì xīn shìwù."
+      }
+    },
+    {
+      "id": "zh-dialogues-respect-values-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "对我来说，能不断学习和有时间陪家人都很重要。",
+      "translation": "저에게는 계속 배울 수 있는 것과 가족과 함께할 시간이 모두 중요해요.",
+      "pronunciation": "duì wǒ lái shuō, néng búduàn xuéxí hé yǒu shíjiān péi jiārén dōu hěn zhòngyào.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì wǒ lái shuō, néng búduàn xuéxí hé yǒu shíjiān péi jiārén dōu hěn zhòngyào."
+      }
+    },
+    {
+      "id": "zh-dialogues-respect-values-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "我现在更重视工作上的发展，不过以后可能会改变。",
+      "translation": "저는 지금은 업무에서의 발전을 더 중시하지만 나중에는 바뀔 수도 있어요.",
+      "pronunciation": "wǒ xiànzài gèng zhòngshì gōngzuò shàng de fāzhǎn, búguò yǐhòu kěnéng huì gǎibiàn.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiànzài gèng zhòngshì gōngzuò shàng de fāzhǎn, búguò yǐhòu kěnéng huì gǎibiàn."
+      }
+    },
+    {
+      "id": "zh-dialogues-respect-values-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "我理解，人生不同阶段的需求本来就会变化。",
+      "translation": "이해해요. 인생의 단계마다 필요가 달라지기 마련이죠.",
+      "pronunciation": "wǒ lǐjiě, rénshēng bùtóng jiēduàn de xūqiú běnlái jiù huì biànhuà.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ lǐjiě, rénshēng bùtóng jiēduàn de xūqiú běnlái jiù huì biànhuà."
+      }
+    },
+    {
+      "id": "zh-dialogues-respect-values-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "不过有时候，别人会用自己的标准来评价我们的选择。",
+      "translation": "하지만 가끔 다른 사람들이 자기 기준으로 우리의 선택을 평가하기도 해요.",
+      "pronunciation": "búguò yǒu shíhou, biérén huì yòng zìjǐ de biāozhǔn lái píngjià wǒmen de xuǎnzé.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "búguò yǒu shíhou, biérén huì yòng zìjǐ de biāozhǔn lái píngjià wǒmen de xuǎnzé."
+      }
+    },
+    {
+      "id": "zh-dialogues-respect-values-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "所以我觉得可以交流想法，但没必要勉强别人认同自己。",
+      "translation": "그래서 생각을 나눌 수는 있지만 남에게 자기 생각에 동의하도록 강요할 필요는 없다고 생각해요.",
+      "pronunciation": "suǒyǐ wǒ juéde kěyǐ jiāoliú xiǎngfǎ, dàn méi bìyào miǎnqiǎng biérén rèntóng zìjǐ.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "suǒyǐ wǒ juéde kěyǐ jiāoliú xiǎngfǎ, dàn méi bìyào miǎnqiǎng biérén rèntóng zìjǐ."
+      }
+    },
+    {
+      "id": "zh-dialogues-respect-values-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "没错，尊重不同的选择也是一种理解。",
+      "translation": "맞아요. 다른 선택을 존중하는 것도 이해의 한 방식이죠.",
+      "pronunciation": "méi cuò, zūnzhòng bùtóng de xuǎnzé yě shì yì zhǒng lǐjiě.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "méi cuò, zūnzhòng bùtóng de xuǎnzé yě shì yì zhǒng lǐjiě."
+      }
+    },
+    {
+      "id": "zh-dialogues-respect-values-9",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "即使意见不一样，我们也可以互相支持。",
+      "translation": "의견이 달라도 서로 응원할 수 있어요.",
+      "pronunciation": "jíshǐ yìjiàn bù yíyàng, wǒmen yě kěyǐ hùxiāng zhīchí.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jíshǐ yìjiàn bù yíyàng, wǒmen yě kěyǐ hùxiāng zhīchí."
+      }
+    },
+    {
+      "id": "zh-dialogues-respect-values-10",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "我同意，这样的关系才能保持得更久。",
+      "translation": "동의해요. 그런 관계가 더 오래 유지될 수 있죠.",
+      "pronunciation": "wǒ tóngyì, zhèyàng de guānxi cái néng bǎochí de gèng jiǔ.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ tóngyì, zhèyàng de guānxi cái néng bǎochí de gèng jiǔ."
+      }
+    }
+  ]
+}

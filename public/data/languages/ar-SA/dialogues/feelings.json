@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-feelings",
+  "title": "오늘 기분 이야기하기",
+  "level": "A1",
+  "description": "오늘 기분 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-feelings-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "كيف حالكِ اليوم؟",
+      "translation": "오늘 기분이 어떠세요?",
+      "pronunciation": "kayfa ḥāluki al-yawm?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-feelings-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "أنا سعيدة اليوم.",
+      "translation": "오늘 기분이 좋아요.",
+      "pronunciation": "anā saʿīda al-yawm.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-feelings-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ما السبب؟",
+      "translation": "무슨 이유인가요?",
+      "pronunciation": "mā as-sabab?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-feelings-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "سألتقي بصديقتي.",
+      "translation": "친구를 만날 거예요.",
+      "pronunciation": "sa-altaqī biṣadīqatī.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-feelings-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "رائع، أتمنى لكِ وقتًا ممتعًا.",
+      "translation": "좋네요, 즐거운 시간 보내세요.",
+      "pronunciation": "rāʾiʿ, atamannā laki waqtan mumtiʿan.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-feelings-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "شكرًا جزيلًا.",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "shukran jazīlan.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-supportive-words",
+  "title": "시험 결과를 축하하고 격려하기",
+  "level": "A2",
+  "description": "시험 결과를 축하하고 격려하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-supportive-words-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I passed my driving test!",
+      "translation": "운전면허 시험에 합격했어요!",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-supportive-words-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Congratulations! That's great news.",
+      "translation": "축하해요! 정말 좋은 소식이네요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-supportive-words-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I was so nervous this morning.",
+      "translation": "오늘 아침에 정말 긴장했어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-supportive-words-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "You worked hard for it.",
+      "translation": "열심히 준비했잖아요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-supportive-words-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I'm really relieved now.",
+      "translation": "이제 정말 마음이 놓여요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-supportive-words-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "You should be proud of yourself.",
+      "translation": "스스로 자랑스러워해도 돼요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

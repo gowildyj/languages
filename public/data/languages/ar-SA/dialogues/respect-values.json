@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-respect-values",
+  "title": "안정적인 생활과 새로운 도전의 가치 이야기하기",
+  "level": "B2",
+  "description": "안정적인 생활과 새로운 도전의 가치 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-respect-values-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "أحب تجربة أشياء جديدة حتى لو لم أكن متأكدة من النتيجة.",
+      "translation": "결과를 확신하지 못해도 새로운 것을 시도하는 게 좋아요.",
+      "pronunciation": "uḥibbu tajribat ashyāʾ jadīda ḥattā law lam akun mutaʾakkida min an-natīja.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-respect-values-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "أما أنا فأفضل الاستقرار والتخطيط على المدى الطويل.",
+      "translation": "저는 안정과 장기적인 계획을 더 선호해요.",
+      "pronunciation": "ammā anā fa-ufaḍḍil al-istiqrār wat-takhṭīṭ ʿalā al-madā aṭ-ṭawīl.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-respect-values-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "أتفهم ذلك، فالاستقرار يمنح الإنسان شعورًا بالأمان.",
+      "translation": "이해해요. 안정은 사람에게 안도감을 주니까요.",
+      "pronunciation": "atafahham dhālika, fal-istiqrār yamnaḥ al-insān shuʿūran bil-amān.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-respect-values-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ألا تقلقين من المخاطر التي قد ترافق التغيير؟",
+      "translation": "변화에 따를 수 있는 위험이 걱정되지는 않나요?",
+      "pronunciation": "alā taqlaqīn min al-makhāṭir allatī qad turāfiq at-taghyīr?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-respect-values-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "بلى، ولذلك أحاول دراسة الخيارات قبل اتخاذ القرار.",
+      "translation": "걱정돼요. 그래서 결정하기 전에 선택지를 검토하려고 해요.",
+      "pronunciation": "balā, wa-lidhālika uḥāwil dirāsat al-khiyārāt qabla ittikhādh al-qarār.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-respect-values-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "إذن الاختلاف بيننا ليس كبيرًا كما ظننت.",
+      "translation": "그럼 우리 사이의 차이가 생각했던 만큼 크지는 않네요.",
+      "pronunciation": "idhan al-ikhtilāf baynanā laysa kabīran kamā ẓanantu.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-respect-values-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ربما تختلف أولوياتنا، لكننا نحاول أن نتخذ قرارات مناسبة لظروفنا.",
+      "translation": "우선순위는 다를 수 있지만 각자 상황에 맞는 결정을 하려고 하죠.",
+      "pronunciation": "rubbamā takhtalif awlawiyyātunā, lākinnanā nuḥāwil an nattakhidha qarārāt munāsiba liẓurūfinā.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-respect-values-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "صحيح، وقد تتغير هذه الأولويات مع مرور الوقت.",
+      "translation": "맞아요, 시간이 지나면서 우선순위도 바뀔 수 있죠.",
+      "pronunciation": "ṣaḥīḥ, wa-qad tataghayyar hādhihi al-awlawiyyāt maʿa murūr al-waqt.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-respect-values-9",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "لهذا أرى أن احترام اختيارات الآخرين أهم من إقناعهم برأينا.",
+      "translation": "그래서 다른 사람을 우리 의견으로 설득하는 것보다 그들의 선택을 존중하는 것이 중요하다고 봐요.",
+      "pronunciation": "lihādhā arā anna iḥtirām ikhtiyārāt al-ākharīn ahamm min iqnāʿihim biraʾyinā.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-respect-values-10",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "أتفق معكِ، يمكننا أن نتعلم من تجارب بعضنا.",
+      "translation": "동의해요, 서로의 경험에서 배울 수 있죠.",
+      "pronunciation": "attafiq maʿaki, yumkinunā an nataʿallam min tajārib baʿḍinā.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-personal-preferences",
+  "title": "조용한 카페와 붐비는 장소에 대한 취향",
+  "level": "A2",
+  "description": "조용한 카페와 붐비는 장소에 대한 취향 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-personal-preferences-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "你喜欢热闹的地方吗？",
+      "translation": "활기차고 붐비는 곳을 좋아해요?",
+      "pronunciation": "nǐ xǐhuan rènao de dìfang ma?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ xǐhuan rènao de dìfang ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-personal-preferences-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "不太喜欢，我更喜欢安静一点儿的地方。",
+      "translation": "별로 좋아하지 않아요. 좀 더 조용한 곳을 좋아해요.",
+      "pronunciation": "bú tài xǐhuan, wǒ gèng xǐhuan ānjìng yìdiǎnr de dìfang.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bú tài xǐhuan, wǒ gèng xǐhuan ānjìng yìdiǎnr de dìfang."
+      }
+    },
+    {
+      "id": "zh-dialogues-personal-preferences-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "为什么呢？",
+      "translation": "왜요?",
+      "pronunciation": "wèishénme ne?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wèishénme ne?"
+      }
+    },
+    {
+      "id": "zh-dialogues-personal-preferences-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "人太多的话，聊天不太方便。",
+      "translation": "사람이 너무 많으면 이야기하기 불편해요.",
+      "pronunciation": "rén tài duō de huà, liáotiān bú tài fāngbiàn.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rén tài duō de huà, liáotiān bú tài fāngbiàn."
+      }
+    },
+    {
+      "id": "zh-dialogues-personal-preferences-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我也喜欢找个安静的地方喝茶。",
+      "translation": "저도 조용한 곳을 찾아 차를 마시는 게 좋아요.",
+      "pronunciation": "wǒ yě xǐhuan zhǎo ge ānjìng de dìfang hē chá.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ yě xǐhuan zhǎo ge ānjìng de dìfang hē chá."
+      }
+    },
+    {
+      "id": "zh-dialogues-personal-preferences-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "那我们去附近那家茶馆吧。",
+      "translation": "그럼 근처 그 찻집에 가요.",
+      "pronunciation": "nà wǒmen qù fùjìn nà jiā cháguǎn ba.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà wǒmen qù fùjìn nà jiā cháguǎn ba."
+      }
+    }
+  ]
+}

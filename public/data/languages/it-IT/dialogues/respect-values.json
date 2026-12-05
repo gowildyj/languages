@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-respect-values",
+  "title": "가족과 보내는 시간과 독립성에 대해 이야기하기",
+  "level": "B2",
+  "description": "가족과 보내는 시간과 독립성에 대해 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "it-dialogues-respect-values-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Mi piace passare molto tempo con la mia famiglia, anche da adulta.",
+      "translation": "성인이 되어서도 가족과 많은 시간을 보내는 게 좋아.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-respect-values-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Io invece sento il bisogno di avere più spazio per conto mio.",
+      "translation": "나는 반대로 혼자만의 공간이 더 필요하다고 느껴.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-respect-values-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Capisco. Per me stare insieme non significa rinunciare all'indipendenza.",
+      "translation": "이해해. 나에게 함께 있다는 것은 독립성을 포기한다는 뜻이 아니야.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-respect-values-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Certo, dipende anche dal rapporto che si ha con la propria famiglia.",
+      "translation": "물론이지, 가족과 어떤 관계를 맺고 있는지에 따라서도 달라.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-respect-values-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Penso che sia importante poter scegliere come organizzare il proprio tempo.",
+      "translation": "자기 시간을 어떻게 보낼지 선택할 수 있는 것이 중요하다고 생각해.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-respect-values-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Sono d'accordo. A volte le aspettative degli altri rendono difficile questa scelta.",
+      "translation": "동의해. 가끔 다른 사람들의 기대 때문에 이 선택이 어려워져.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-respect-values-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Per questo cerco di comunicare chiaramente quando ho bisogno di stare sola.",
+      "translation": "그래서 혼자 있고 싶을 때 분명하게 이야기하려고 해.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-respect-values-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "È un modo per rispettare sia te stessa sia gli altri.",
+      "translation": "너 자신과 다른 사람 모두를 존중하는 방법이네.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-respect-values-9",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Non esiste necessariamente un unico modo giusto di vivere i rapporti familiari.",
+      "translation": "가족 관계를 맺는 데 반드시 하나의 옳은 방식만 있는 것은 아니야.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-respect-values-10",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Esatto, l'importante è trovare un equilibrio che funzioni per tutti.",
+      "translation": "맞아, 모두에게 맞는 균형을 찾는 것이 중요해.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

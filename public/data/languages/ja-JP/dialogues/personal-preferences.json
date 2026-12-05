@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-personal-preferences",
+  "title": "휴일에 집에서 쉬는 것과 외출하기 비교",
+  "level": "A2",
+  "description": "휴일에 집에서 쉬는 것과 외출하기 비교 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-personal-preferences-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "休みの日は出かけるのが好きですか。",
+      "translation": "쉬는 날 외출하는 걸 좋아하세요?",
+      "pronunciation": "yasumi no hi wa dekakeru no ga suki desu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-personal-preferences-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "家でゆっくりする方が好きです。",
+      "translation": "집에서 느긋하게 쉬는 게 더 좋아요.",
+      "pronunciation": "ie de yukkuri suru hō ga suki desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-personal-preferences-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "家では何をして過ごしますか。",
+      "translation": "집에서는 무엇을 하며 보내세요?",
+      "pronunciation": "ie de wa nani o shite sugoshimasu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-personal-preferences-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "本を読んだり、料理をしたりします。",
+      "translation": "책을 읽거나 요리를 해요.",
+      "pronunciation": "hon o yondari, ryōri o shitari shimasu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-personal-preferences-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "私も雨の日は家にいるのが好きです。",
+      "translation": "저도 비 오는 날은 집에 있는 걸 좋아해요.",
+      "pronunciation": "watashi mo ame no hi wa ie ni iru no ga suki desu.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-personal-preferences-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "雨の音を聞きながら読む本はいいですよね。",
+      "translation": "빗소리를 들으며 책 읽는 건 좋죠.",
+      "pronunciation": "ame no oto o kikinagara yomu hon wa ii desu yo ne.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

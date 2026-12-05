@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-supportive-words",
+  "title": "시험에서 떨어진 친구 위로하기",
+  "level": "A2",
+  "description": "시험에서 떨어진 친구 위로하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-supportive-words-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "这次考试我没通过。",
+      "translation": "이번 시험에 떨어졌어요.",
+      "pronunciation": "zhè cì kǎoshì wǒ méi tōngguò.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhè cì kǎoshì wǒ méi tōngguò."
+      }
+    },
+    {
+      "id": "zh-dialogues-supportive-words-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "别太难过，你已经很努力了。",
+      "translation": "너무 속상해하지 마요. 이미 열심히 했잖아요.",
+      "pronunciation": "bié tài nánguò, nǐ yǐjīng hěn nǔlì le.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bié tài nánguò, nǐ yǐjīng hěn nǔlì le."
+      }
+    },
+    {
+      "id": "zh-dialogues-supportive-words-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我还是有点儿失望。",
+      "translation": "그래도 조금 실망스러워요.",
+      "pronunciation": "wǒ háishi yǒudiǎnr shīwàng.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ háishi yǒudiǎnr shīwàng."
+      }
+    },
+    {
+      "id": "zh-dialogues-supportive-words-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "能理解。今天先好好休息吧。",
+      "translation": "이해해요. 오늘은 먼저 푹 쉬어요.",
+      "pronunciation": "néng lǐjiě. jīntiān xiān hǎohāo xiūxi ba.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "néng lǐjiě. jīntiān xiān hǎohāo xiūxi ba."
+      }
+    },
+    {
+      "id": "zh-dialogues-supportive-words-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "谢谢你，我想出去走走。",
+      "translation": "고마워요, 밖에 나가 좀 걷고 싶어요.",
+      "pronunciation": "xièxie nǐ, wǒ xiǎng chūqu zǒuzou.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xièxie nǐ, wǒ xiǎng chūqu zǒuzou."
+      }
+    },
+    {
+      "id": "zh-dialogues-supportive-words-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好啊，我可以陪你。",
+      "translation": "좋아요, 같이 가 줄게요.",
+      "pronunciation": "hǎo a, wǒ kěyǐ péi nǐ.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo a, wǒ kěyǐ péi nǐ."
+      }
+    }
+  ]
+}

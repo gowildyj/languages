@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-feelings",
+  "title": "오늘의 기분과 피로 묻기",
+  "level": "A1",
+  "description": "오늘의 기분과 피로 묻기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "vi-dialogues-feelings-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Hôm nay bạn thấy thế nào?",
+      "translation": "오늘 기분이 어때요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-feelings-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Mình hơi mệt.",
+      "translation": "조금 피곤해요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-feelings-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Hôm qua bạn ngủ muộn à?",
+      "translation": "어제 늦게 잤어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-feelings-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ừ, mình ngủ hơi muộn.",
+      "translation": "네, 좀 늦게 잤어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-feelings-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Bạn muốn nghỉ một chút không?",
+      "translation": "잠깐 쉴래요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-feelings-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Có, cảm ơn bạn.",
+      "translation": "네, 고마워요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

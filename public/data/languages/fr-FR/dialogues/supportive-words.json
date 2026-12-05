@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-supportive-words",
+  "title": "면접 결과가 좋지 않은 친구 위로하기",
+  "level": "A2",
+  "description": "면접 결과가 좋지 않은 친구 위로하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-supportive-words-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Je n'ai pas eu le poste.",
+      "translation": "그 일자리를 얻지 못했어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-supportive-words-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oh, je suis désolé pour toi.",
+      "translation": "아, 정말 안타깝다.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-supportive-words-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Je suis un peu déçue.",
+      "translation": "조금 실망했어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-supportive-words-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "C'est normal, tu avais beaucoup préparé cet entretien.",
+      "translation": "당연하지, 면접을 열심히 준비했잖아.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-supportive-words-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "J'ai besoin de me changer les idées.",
+      "translation": "기분 전환이 필요해.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-supportive-words-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "On peut aller se promener si tu veux.",
+      "translation": "원하면 산책하러 가도 돼.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-respect-values",
+  "title": "가족과 개인 시간의 균형 이야기하기",
+  "level": "B2",
+  "description": "가족과 개인 시간의 균형 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "vi-dialogues-respect-values-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Mình rất coi trọng thời gian dành cho gia đình.",
+      "translation": "가족과 보내는 시간을 매우 중요하게 생각해요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-respect-values-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Mình cũng vậy, nhưng đôi khi mình cần thời gian riêng.",
+      "translation": "저도 그래요, 하지만 가끔 혼자만의 시간이 필요해요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-respect-values-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Mình nghĩ hai điều đó không nhất thiết phải mâu thuẫn với nhau.",
+      "translation": "그 두 가지가 꼭 서로 모순되는 건 아니라고 생각해요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-respect-values-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Đúng, vấn đề là mọi người có hiểu nhu cầu của nhau hay không.",
+      "translation": "맞아요, 중요한 건 서로의 필요를 이해하는지 여부예요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-respect-values-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Nếu cần ở một mình, mình thường nói trước để người thân không hiểu lầm.",
+      "translation": "혼자 있고 싶으면 가족들이 오해하지 않도록 보통 미리 이야기해요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-respect-values-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Cách đó tốt hơn là im lặng rồi khiến người khác phải đoán.",
+      "translation": "침묵해서 다른 사람이 추측하게 하는 것보다 좋은 방법이네요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-respect-values-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Tuy nhiên, mỗi gia đình có hoàn cảnh và thói quen khác nhau.",
+      "translation": "하지만 가정마다 상황과 습관이 다르죠.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-respect-values-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Vì vậy không nên lấy cách sống của mình làm tiêu chuẩn cho tất cả mọi người.",
+      "translation": "그래서 자신의 생활 방식을 모두의 기준으로 삼아서는 안 돼요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-respect-values-9",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Mình đồng ý. Có thể gần gũi mà vẫn tôn trọng không gian riêng của nhau.",
+      "translation": "동의해요. 가까이 지내면서도 서로의 개인 공간을 존중할 수 있어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-respect-values-10",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Đó cũng là cách xây dựng một mối quan hệ lâu dài.",
+      "translation": "그것도 오래가는 관계를 만드는 방법이네요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

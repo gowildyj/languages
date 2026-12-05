@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-supportive-words",
+  "title": "친구의 졸업 축하하기",
+  "level": "A2",
+  "description": "친구의 졸업 축하하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "it-dialogues-supportive-words-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oggi mi sono laureata!",
+      "translation": "오늘 졸업했어!",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-supportive-words-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Congratulazioni! Sono davvero felice per te.",
+      "translation": "축하해! 정말 기뻐.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-supportive-words-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Grazie, non vedevo l'ora.",
+      "translation": "고마워, 정말 기다려 왔어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-supportive-words-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hai studiato tanto in questi anni.",
+      "translation": "그동안 열심히 공부했잖아.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-supportive-words-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Adesso voglio riposarmi un po'.",
+      "translation": "이제 조금 쉬고 싶어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-supportive-words-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Te lo meriti!",
+      "translation": "그럴 자격이 충분해!",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

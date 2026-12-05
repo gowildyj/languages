@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-respect-values",
+  "title": "삶의 속도와 성취에 대한 서로 다른 관점",
+  "level": "B2",
+  "description": "삶의 속도와 성취에 대한 서로 다른 관점 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-respect-values-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Мне кажется, что не обязательно постоянно ставить перед собой новые цели.",
+      "translation": "계속 새로운 목표를 세울 필요는 없다고 생각해.",
+      "pronunciation": "mne kázhetsya, shto ne obyazátel'no postoyánno stávit' péred sobóy nóvyye tséli.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-respect-values-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "А мне цели помогают сохранять интерес к тому, что я делаю.",
+      "translation": "나는 목표가 내가 하는 일에 대한 흥미를 유지하게 해 줘.",
+      "pronunciation": "a mne tséli pomogáyut sokhranyát' interés k tomú, shto ya délayu.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-respect-values-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Понимаю, но иногда мне важно просто наслаждаться настоящим моментом.",
+      "translation": "이해해, 하지만 가끔은 현재의 순간을 즐기는 게 중요해.",
+      "pronunciation": "ponimáyu, no inogdá mne vázhno prósto naslazhdát'sya nastoyáshchim moméntom.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-respect-values-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Наверное, всё зависит от того, что человек считает успехом.",
+      "translation": "아마 무엇을 성공이라고 여기는지에 따라 달라지겠지.",
+      "pronunciation": "navérnoye, vsyo zavísit ot togó, shto chelovék schitáyet uspékhom.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-respect-values-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Для меня успех включает и возможность спокойно проводить время с близкими.",
+      "translation": "나에게 성공에는 가까운 사람들과 평온하게 시간을 보내는 것도 포함돼.",
+      "pronunciation": "dlya menyá uspékh vklyucháyet i vozmózhnost' spokóyno provodít' vrémya s blízkimi.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-respect-values-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Это вполне понятно. Мои представления об успехе тоже меняются со временем.",
+      "translation": "충분히 이해돼. 성공에 대한 내 생각도 시간이 지나며 바뀌어.",
+      "pronunciation": "éto vpolné ponyátno. moí predstavléniya ob uspékhe tózhe menyáyutsya so vrémenem.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-respect-values-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Поэтому я стараюсь не сравнивать свою жизнь с чужой.",
+      "translation": "그래서 내 삶을 다른 사람의 삶과 비교하지 않으려고 해.",
+      "pronunciation": "poétomu ya staráyus' ne srávnivat' svoyú zhizn' s chuzhóy.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-respect-values-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Согласен, ведь у каждого свои обстоятельства и возможности.",
+      "translation": "동의해, 각자의 상황과 기회가 다르니까.",
+      "pronunciation": "soglásen, ved' u kázhdogo svoí obstoyátel'stva i vozmózhnosti.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-respect-values-9",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Можно поддерживать друг друга, даже если наши цели не совпадают.",
+      "translation": "목표가 일치하지 않아도 서로 지지할 수 있어.",
+      "pronunciation": "mózhno poddérzhivat' drug drúga, dázhe yésli náshi tséli ne sovpadáyut.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-respect-values-10",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Именно. Мне кажется, это и есть основа хороших отношений.",
+      "translation": "맞아. 그것이 좋은 관계의 기반이라고 생각해.",
+      "pronunciation": "ímenno. mne kázhetsya, éto i yest' osnóva khoróshikh otnoshéniy.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

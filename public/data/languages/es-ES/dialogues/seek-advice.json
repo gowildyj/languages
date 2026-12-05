@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-seek-advice",
+  "title": "공부와 일의 병행에 대해 조언 구하기",
+  "level": "B1",
+  "description": "공부와 일의 병행에 대해 조언 구하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "es-dialogues-seek-advice-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Últimamente me cuesta encontrar tiempo para estudiar.",
+      "translation": "요즘 공부할 시간을 내기 어려워.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-seek-advice-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Es por el trabajo?",
+      "translation": "일 때문이야?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-seek-advice-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sí, llego a casa cansada y no me concentro bien.",
+      "translation": "응, 피곤한 상태로 집에 와서 집중이 잘 안 돼.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-seek-advice-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Has probado a estudiar un poco por la mañana?",
+      "translation": "아침에 조금 공부해 본 적 있어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-seek-advice-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "No, suelo aprovechar ese tiempo para dormir.",
+      "translation": "아니, 보통 그 시간에 잠을 자.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-seek-advice-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Quizá puedas empezar con sesiones cortas durante el fin de semana.",
+      "translation": "주말에 짧게 공부하는 것부터 시작할 수도 있겠어.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-seek-advice-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Me parece más realista que estudiar dos horas cada noche.",
+      "translation": "매일 밤 두 시간 공부하는 것보다 현실적인 것 같아.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-seek-advice-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Eso es. Busca un ritmo que puedas mantener.",
+      "translation": "맞아. 계속 유지할 수 있는 속도를 찾아봐.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1247,6 +1247,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "ru-dialogues-feelings",
+          "title": "기분이 좋은 이유 이야기하기",
+          "level": "A1",
+          "description": "기분이 좋은 이유 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/feelings.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ru-dialogues-personal-preferences",
+          "title": "겨울철 실내외 활동 취향 이야기하기",
+          "level": "A2",
+          "description": "겨울철 실내외 활동 취향 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/personal-preferences.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ru-dialogues-supportive-words",
+          "title": "시험에 합격한 친구 축하하기",
+          "level": "A2",
+          "description": "시험에 합격한 친구 축하하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/supportive-words.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ru-dialogues-seek-advice",
+          "title": "외국어 말하기 자신감 고민 나누기",
+          "level": "B1",
+          "description": "외국어 말하기 자신감 고민 나누기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/seek-advice.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ru-dialogues-respect-values",
+          "title": "삶의 속도와 성취에 대한 서로 다른 관점",
+          "level": "B2",
+          "description": "삶의 속도와 성취에 대한 서로 다른 관점 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/respect-values.json",
+          "count": 10,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

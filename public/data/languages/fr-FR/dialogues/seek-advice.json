@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-seek-advice",
+  "title": "새로운 도시로 이사할지 고민하기",
+  "level": "B1",
+  "description": "새로운 도시로 이사할지 고민하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-seek-advice-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "On me propose un travail dans une autre ville, mais j'hésite à déménager.",
+      "translation": "다른 도시의 일자리를 제안받았는데 이사를 망설이고 있어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-seek-advice-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Qu'est-ce qui te fait hésiter ?",
+      "translation": "뭐가 망설여져?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-seek-advice-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "J'aime mon quartier et mes amis sont ici.",
+      "translation": "동네가 좋고 친구들도 여기 있어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-seek-advice-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tu connais déjà la ville où tu travaillerais ?",
+      "translation": "일하게 될 도시를 이미 알아?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-seek-advice-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Pas vraiment, je n'y suis allée qu'une fois.",
+      "translation": "별로, 한 번밖에 안 가 봤어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-seek-advice-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tu pourrais y passer quelques jours avant de prendre ta décision.",
+      "translation": "결정 전에 거기서 며칠 보내 보면 어떨까?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-seek-advice-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bonne idée. Ça m'aiderait à imaginer ma vie là-bas.",
+      "translation": "좋은 생각이야. 거기서의 생활을 상상하는 데 도움이 되겠어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-seek-advice-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Et prends le temps de réfléchir à ce qui compte pour toi.",
+      "translation": "그리고 너에게 중요한 것이 뭔지 충분히 생각해 봐.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

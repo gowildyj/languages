@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-respect-values",
+  "title": "연락 빈도와 서로의 개인 시간 존중하기",
+  "level": "B2",
+  "description": "연락 빈도와 서로의 개인 시간 존중하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-respect-values-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "友達とは、どのくらいの頻度で連絡を取りたいと思いますか。",
+      "translation": "친구와 어느 정도 자주 연락하고 싶으세요?",
+      "pronunciation": "tomodachi to wa, dono kurai no hindo de renraku o toritai to omoimasu ka.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-respect-values-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "私はこまめに連絡を取り合う方が安心します。",
+      "translation": "저는 자주 서로 연락하는 편이 안심돼요.",
+      "pronunciation": "watashi wa komame ni renraku o toriau hō ga anshin shimasu.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-respect-values-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "私は一人で過ごす時間も大切にしたいんです。",
+      "translation": "저는 혼자 보내는 시간도 소중하게 여기고 싶어요.",
+      "pronunciation": "watashi wa hitori de sugosu jikan mo taisetsu ni shitai n desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-respect-values-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "返事が遅くても、相手を避けているわけではないんですね。",
+      "translation": "답이 늦어도 상대를 피하는 것은 아니라는 거군요.",
+      "pronunciation": "henji ga osokute mo, aite o sakete iru wake de wa nai n desu ne.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-respect-values-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "そうです。忙しいときは、落ち着いてから返事をしたいんです。",
+      "translation": "맞아요. 바쁠 때는 여유가 생긴 뒤 답하고 싶어요.",
+      "pronunciation": "sō desu. isogashii toki wa, ochitsuite kara henji o shitai n desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-respect-values-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "連絡の仕方には人それぞれのペースがあるんですね。",
+      "translation": "연락하는 방식에는 사람마다 속도가 있군요.",
+      "pronunciation": "renraku no shikata ni wa hito sorezore no pēsu ga aru n desu ne.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-respect-values-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "お互いの希望を伝えておけば、誤解も減ると思います。",
+      "translation": "서로의 희망을 미리 이야기하면 오해도 줄어들 것 같아요.",
+      "pronunciation": "otagai no kibō o tsutaete okeba, gokai mo heru to omoimasu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-respect-values-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "確かに、返事の速さだけで関係を判断するべきではないですね。",
+      "translation": "확실히 답장의 속도만으로 관계를 판단해서는 안 되겠네요.",
+      "pronunciation": "tashika ni, henji no hayasa dake de kankei o handan suru beki de wa nai desu ne.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-respect-values-9",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "大事なのは、無理なく関係を続けられることだと思います。",
+      "translation": "중요한 건 부담 없이 관계를 이어갈 수 있는 것이라고 생각해요.",
+      "pronunciation": "daiji na no wa, muri naku kankei o tsuzukerareru koto da to omoimasu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-respect-values-10",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "私もそう思います。",
+      "translation": "저도 그렇게 생각해요.",
+      "pronunciation": "watashi mo sō omoimasu.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1256,6 +1256,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "it-dialogues-feelings",
+          "title": "오늘 기분과 긴장감 이야기하기",
+          "level": "A1",
+          "description": "오늘 기분과 긴장감 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/feelings.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "it-dialogues-personal-preferences",
+          "title": "식사 장소와 분위기 취향 이야기하기",
+          "level": "A2",
+          "description": "식사 장소와 분위기 취향 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/personal-preferences.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "it-dialogues-supportive-words",
+          "title": "친구의 졸업 축하하기",
+          "level": "A2",
+          "description": "친구의 졸업 축하하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/supportive-words.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "it-dialogues-seek-advice",
+          "title": "새로운 취미를 시작할지 고민하기",
+          "level": "B1",
+          "description": "새로운 취미를 시작할지 고민하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/seek-advice.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "it-dialogues-respect-values",
+          "title": "가족과 보내는 시간과 독립성에 대해 이야기하기",
+          "level": "B2",
+          "description": "가족과 보내는 시간과 독립성에 대해 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/respect-values.json",
+          "count": 10,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

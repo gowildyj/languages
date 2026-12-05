@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-supportive-words",
+  "title": "대회에 참가한 친구 격려하기",
+  "level": "A2",
+  "description": "대회에 참가한 친구 격려하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-supportive-words-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "พรุ่งนี้จะลงแข่งว่ายน้ำค่ะ",
+      "translation": "내일 수영 대회에 참가해요.",
+      "pronunciation": "phrûng-níi jà long khɛ̀ng wâai-náam khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-supportive-words-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ตื่นเต้นไหมครับ",
+      "translation": "긴장되세요?",
+      "pronunciation": "dtʉ̀ʉn-dtên mǎi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-supportive-words-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "นิดหน่อยค่ะ ฝึกมาหลายเดือนแล้ว",
+      "translation": "조금요. 몇 달 동안 연습했어요.",
+      "pronunciation": "nít nɔ̀i khâ, fʉ̀k maa lǎai dʉan lɛ́ɛo",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-supportive-words-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอให้ทำได้เต็มที่นะครับ เป็นกำลังใจให้",
+      "translation": "최선을 다하길 바라요. 응원할게요.",
+      "pronunciation": "khɔ̌ɔ hâi tham dâi dtem-thîi ná khráp, bpen gam-lang-jai hâi",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-supportive-words-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอบคุณค่ะ ได้ยินแบบนี้แล้วสบายใจขึ้น",
+      "translation": "감사해요. 그렇게 들으니 마음이 좀 편해져요.",
+      "pronunciation": "khɔ̀ɔp-khun khâ, dâi-yin bɛ̀ɛp níi lɛ́ɛo sà-baai-jai khʉ̂n",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-supportive-words-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอให้สนุกกับการแข่งขันครับ",
+      "translation": "대회를 즐기길 바라요.",
+      "pronunciation": "khɔ̌ɔ hâi sà-nùk gàp gaan-khɛ̀ng-khǎn khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

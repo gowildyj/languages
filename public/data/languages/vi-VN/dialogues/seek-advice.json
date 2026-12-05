@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-seek-advice",
+  "title": "새로운 직장에 적응하는 고민 이야기하기",
+  "level": "B1",
+  "description": "새로운 직장에 적응하는 고민 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "vi-dialogues-seek-advice-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mình mới chuyển việc nên vẫn chưa quen với môi trường mới.",
+      "translation": "최근 이직해서 아직 새 환경에 익숙하지 않아요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-seek-advice-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Điều gì khiến bạn lo lắng nhất?",
+      "translation": "무엇이 가장 걱정돼요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-seek-advice-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mình chưa biết cách làm việc của các đồng nghiệp.",
+      "translation": "동료들이 일하는 방식을 아직 몰라요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-seek-advice-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bạn đã có dịp nói chuyện với họ chưa?",
+      "translation": "동료들과 이야기할 기회가 있었어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-seek-advice-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Có, nhưng mình ngại hỏi quá nhiều.",
+      "translation": "네, 하지만 너무 많이 묻기가 조심스러워요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-seek-advice-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bạn có thể ghi lại những điều chưa rõ rồi hỏi vào lúc thuận tiện.",
+      "translation": "명확하지 않은 것을 적어 두고 적절한 때에 물어볼 수 있어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-seek-advice-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mình nghĩ cách đó sẽ giúp mình tự tin hơn.",
+      "translation": "그 방법이 자신감을 갖는 데 도움이 될 것 같아요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-seek-advice-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ừ, cần có thời gian để thích nghi với công việc mới.",
+      "translation": "네, 새로운 일에 적응하는 데는 시간이 필요해요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}
