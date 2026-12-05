@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-phone-wrong-number",
+  "title": "잘못 걸린 전화 확인하고 사과하기",
+  "level": "A1",
+  "description": "잘못 걸린 전화 확인하고 사과하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-phone-wrong-number-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "喂，请问是王老师吗？",
+      "translation": "여보세요, 왕 선생님이세요?",
+      "pronunciation": "wéi, qǐngwèn shì Wáng lǎoshī ma?",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wéi, qǐngwèn shì Wáng lǎoshī ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-phone-wrong-number-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "不是，您打错电话了。",
+      "translation": "아니요, 전화를 잘못 거셨어요.",
+      "pronunciation": "bú shì, nín dǎ cuò diànhuà le.",
+      "speaker": "수신자",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bú shì, nín dǎ cuò diànhuà le."
+      }
+    },
+    {
+      "id": "zh-dialogues-phone-wrong-number-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "不好意思！",
+      "translation": "죄송합니다!",
+      "pronunciation": "bù hǎoyìsi!",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bù hǎoyìsi!"
+      }
+    },
+    {
+      "id": "zh-dialogues-phone-wrong-number-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "没关系。",
+      "translation": "괜찮아요.",
+      "pronunciation": "méi guānxi.",
+      "speaker": "수신자",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "méi guānxi."
+      }
+    },
+    {
+      "id": "zh-dialogues-phone-wrong-number-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "打扰了，再见。",
+      "translation": "실례했습니다, 안녕히 계세요.",
+      "pronunciation": "dǎrǎo le, zàijiàn.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dǎrǎo le, zàijiàn."
+      }
+    },
+    {
+      "id": "zh-dialogues-phone-wrong-number-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "再见。",
+      "translation": "안녕히 가세요.",
+      "pronunciation": "zàijiàn.",
+      "speaker": "수신자",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zàijiàn."
+      }
+    }
+  ]
+}

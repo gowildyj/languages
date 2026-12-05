@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-phone-appointment",
+  "title": "전화로 미용실 예약하기",
+  "level": "A2",
+  "description": "전화로 미용실 예약하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-phone-appointment-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, je voudrais prendre rendez-vous pour une coupe.",
+      "translation": "안녕하세요, 커트를 예약하고 싶어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-phone-appointment-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Pour quel jour ?",
+      "translation": "어느 날로요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-phone-appointment-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vendredi après-midi, si possible.",
+      "translation": "가능하면 금요일 오후요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-phone-appointment-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Nous avons un créneau à quinze heures.",
+      "translation": "오후 3시에 빈 시간이 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-phone-appointment-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Parfait, c'est pour un shampoing et une coupe.",
+      "translation": "좋습니다. 샴푸와 커트요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-phone-appointment-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Très bien, je vous réserve ce créneau.",
+      "translation": "알겠습니다, 그 시간으로 예약해 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-phone-appointment",
+  "title": "전화로 안과 진료 예약하기",
+  "level": "A2",
+  "description": "전화로 안과 진료 예약하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-phone-appointment-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "مرحبًا، أريد حجز موعد مع طبيب العيون.",
+      "translation": "안녕하세요, 안과 진료를 예약하고 싶어요.",
+      "pronunciation": "marḥaban, urīdu ḥajz mawʿid maʿa ṭabīb al-ʿuyūn.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-phone-appointment-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل هذه زيارتكِ الأولى؟",
+      "translation": "처음 방문하시나요?",
+      "pronunciation": "hal hādhihi ziyāratuki al-ūlā?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-phone-appointment-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، هل يوجد موعد يوم الأحد؟",
+      "translation": "네, 일요일에 가능한 시간이 있나요?",
+      "pronunciation": "naʿam, hal yūjad mawʿid yawm al-aḥad?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-phone-appointment-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "لدينا موعد في الساعة الحادية عشرة صباحًا.",
+      "translation": "오전 11시에 빈 시간이 있어요.",
+      "pronunciation": "ladaynā mawʿid fī as-sāʿa al-ḥādiya ʿashara ṣabāḥan.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-phone-appointment-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ممتاز، أريد حجز هذا الموعد.",
+      "translation": "좋아요, 그 시간으로 예약하고 싶어요.",
+      "pronunciation": "mumtāz, urīdu ḥajz hādhā al-mawʿid.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-phone-appointment-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، ما اسمكِ من فضلكِ؟",
+      "translation": "네, 성함을 알려 주세요.",
+      "pronunciation": "ḥasanan, mā ismuki min faḍliki?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

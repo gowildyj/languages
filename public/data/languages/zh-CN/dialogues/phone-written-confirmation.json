@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-phone-written-confirmation",
+  "title": "온천 전화 문의 후 위챗으로 상세 안내 받기",
+  "level": "B1",
+  "description": "온천 전화 문의 후 위챗으로 상세 안내 받기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-phone-written-confirmation-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您好，我想咨询一下温泉的门票。",
+      "translation": "안녕하세요, 온천 입장권에 관해 문의하고 싶어요.",
+      "pronunciation": "nín hǎo, wǒ xiǎng zīxún yíxià wēnquán de ménpiào.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, wǒ xiǎng zīxún yíxià wēnquán de ménpiào."
+      }
+    },
+    {
+      "id": "zh-dialogues-phone-written-confirmation-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好的，您想了解哪些信息？",
+      "translation": "네, 어떤 정보를 알고 싶으세요?",
+      "pronunciation": "hǎo de, nín xiǎng liǎojiě nǎxiē xìnxī?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, nín xiǎng liǎojiě nǎxiē xìnxī?"
+      }
+    },
+    {
+      "id": "zh-dialogues-phone-written-confirmation-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我想知道门票包含哪些项目，有没有额外收费的服务。",
+      "translation": "입장권에 어떤 항목이 포함되고 별도 요금 서비스가 있는지 알고 싶어요.",
+      "pronunciation": "wǒ xiǎng zhīdào ménpiào bāohán nǎxiē xiàngmù, yǒu méiyǒu éwài shōufèi de fúwù.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiǎng zhīdào ménpiào bāohán nǎxiē xiàngmù, yǒu méiyǒu éwài shōufèi de fúwù."
+      }
+    },
+    {
+      "id": "zh-dialogues-phone-written-confirmation-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我们可以把价目表和设施介绍发给您。",
+      "translation": "가격표와 시설 소개를 보내 드릴 수 있어요.",
+      "pronunciation": "wǒmen kěyǐ bǎ jiàmùbiǎo hé shèshī jièshào fā gěi nín.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒmen kěyǐ bǎ jiàmùbiǎo hé shèshī jièshào fā gěi nín."
+      }
+    },
+    {
+      "id": "zh-dialogues-phone-written-confirmation-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "能通过微信发给我吗？",
+      "translation": "위챗으로 보내 주실 수 있나요?",
+      "pronunciation": "néng tōngguò Wēixìn fā gěi wǒ ma?",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "néng tōngguò Wēixìn fā gěi wǒ ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-phone-written-confirmation-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "可以，我告诉您我们的联系方式。",
+      "translation": "네, 저희 연락처를 알려 드릴게요.",
+      "pronunciation": "kěyǐ, wǒ gàosu nín wǒmen de liánxì fāngshì.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, wǒ gàosu nín wǒmen de liánxì fāngshì."
+      }
+    },
+    {
+      "id": "zh-dialogues-phone-written-confirmation-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "麻烦也发一下营业时间和预约方式。",
+      "translation": "운영 시간과 예약 방법도 보내 주세요.",
+      "pronunciation": "máfan yě fā yíxià yíngyè shíjiān hé yùyuē fāngshì.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "máfan yě fā yíxià yíngyè shíjiān hé yùyuē fāngshì."
+      }
+    },
+    {
+      "id": "zh-dialogues-phone-written-confirmation-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "没问题，您可以看完再决定。",
+      "translation": "문제없어요, 확인하고 결정하시면 돼요.",
+      "pronunciation": "méi wèntí, nín kěyǐ kàn wán zài juédìng.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "méi wèntí, nín kěyǐ kàn wán zài juédìng."
+      }
+    }
+  ]
+}

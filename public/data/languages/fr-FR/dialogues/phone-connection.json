@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-phone-connection",
+  "title": "통화 중 소리가 잘 들리지 않을 때",
+  "level": "A2",
+  "description": "통화 중 소리가 잘 들리지 않을 때 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-phone-connection-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Allô, tu m'entends ?",
+      "translation": "여보세요, 내 말 들려?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-phone-connection-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Pas très bien, il y a beaucoup de bruit.",
+      "translation": "잘 안 들려, 소음이 심해.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-phone-connection-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Attends, je vais sortir dans la rue.",
+      "translation": "잠깐, 밖으로 나갈게.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-phone-connection-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ah, c'est un peu mieux.",
+      "translation": "아, 좀 나아졌어.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-phone-connection-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Je te rappelle quand je serai au calme ?",
+      "translation": "조용한 곳에 가면 다시 전화할까?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-phone-connection-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, à tout à l'heure.",
+      "translation": "응, 이따 이야기하자.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

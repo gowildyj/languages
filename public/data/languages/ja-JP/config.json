@@ -1219,6 +1219,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "ja-dialogues-phone-wrong-number",
+          "title": "잘못 건 전화에 사과하기",
+          "level": "A1",
+          "description": "잘못 건 전화에 사과하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/phone-wrong-number.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ja-dialogues-phone-connection",
+          "title": "통화 중 목소리가 끊길 때",
+          "level": "A2",
+          "description": "통화 중 목소리가 끊길 때 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/phone-connection.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ja-dialogues-phone-appointment",
+          "title": "전화로 치과 예약하기",
+          "level": "A2",
+          "description": "전화로 치과 예약하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/phone-appointment.json",
+          "count": 6,
+          "themes": [
+            "health"
+          ]
+        },
+        {
+          "id": "ja-dialogues-message-reschedule",
+          "title": "라인 메시지로 약속 날짜 조정하기",
+          "level": "B1",
+          "description": "라인 메시지로 약속 날짜 조정하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/message-reschedule.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ja-dialogues-phone-written-confirmation",
+          "title": "료칸 전화 문의 후 이메일 안내 받기",
+          "level": "B1",
+          "description": "료칸 전화 문의 후 이메일 안내 받기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/phone-written-confirmation.json",
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
         }
       ]
     }

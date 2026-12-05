@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-message-reschedule",
+  "title": "텔레그램으로 약속 날짜 조정하기",
+  "level": "B1",
+  "description": "텔레그램으로 약속 날짜 조정하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-message-reschedule-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Извини, завтра я не смогу прийти на встречу.",
+      "translation": "미안해, 내일 모임에 못 갈 것 같아.",
+      "pronunciation": "izviní, závtra ya ne smogú priytí na vstréchu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-message-reschedule-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ничего страшного, давай перенесём её.",
+      "translation": "괜찮아, 날짜를 옮기자.",
+      "pronunciation": "nichegó stráshnogo, daváy perenesyóm yeyó.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-message-reschedule-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Тебе удобно в воскресенье?",
+      "translation": "일요일은 괜찮아?",
+      "pronunciation": "tebé udóbno v voskresén'ye?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-message-reschedule-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, после двух часов дня.",
+      "translation": "응, 오후 2시 이후에.",
+      "pronunciation": "da, pósle dvukh chasóv dnya.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-message-reschedule-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Тогда в три у входа в парк?",
+      "translation": "그럼 3시에 공원 입구에서 만날까?",
+      "pronunciation": "togdá v tri u vkhóda v park?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-message-reschedule-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Отлично, мне подходит.",
+      "translation": "좋아, 나는 괜찮아.",
+      "pronunciation": "otlíchno, mne podkhódit.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-message-reschedule-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Я ещё раз пришлю адрес в Телеграме.",
+      "translation": "텔레그램으로 주소를 다시 보내 줄게.",
+      "pronunciation": "ya yeshchó raz prishlyú ádres v Telegráme.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-message-reschedule-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Спасибо, до воскресенья!",
+      "translation": "고마워, 일요일에 봐!",
+      "pronunciation": "spasíbo, do voskresén'ya!",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

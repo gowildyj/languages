@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-phone-connection",
+  "title": "통화 연결 상태와 재통화",
+  "level": "A2",
+  "description": "통화 연결 상태와 재통화 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-phone-connection-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تسمعني بوضوح؟",
+      "translation": "제 말이 잘 들리세요?",
+      "pronunciation": "hal tasmaʿunī biwuḍūḥ?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-phone-connection-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ليس جيدًا، صوتكِ متقطع.",
+      "translation": "잘 들리지 않아요, 목소리가 끊겨요.",
+      "pronunciation": "laysa jayyidan, ṣawtuki mutaqaṭṭiʿ.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-phone-connection-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "يبدو أن الإشارة ضعيفة هنا.",
+      "translation": "여기 신호가 약한 것 같아요.",
+      "pronunciation": "yabdū anna al-ishāra ḍaʿīfa hunā.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-phone-connection-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل يمكنكِ الانتقال إلى مكان آخر؟",
+      "translation": "다른 장소로 이동할 수 있나요?",
+      "pronunciation": "hal yumkinuki al-intiqāl ilā makān ākhar?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-phone-connection-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، سأتصل بك بعد خمس دقائق.",
+      "translation": "네, 5분 후에 다시 전화할게요.",
+      "pronunciation": "naʿam, sa-attaṣil bika baʿda khams daqāʾiq.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-phone-connection-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، إلى اللقاء.",
+      "translation": "좋아요, 이따 봐요.",
+      "pronunciation": "ḥasanan, ilā al-liqāʾ.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

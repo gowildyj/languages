@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-phone-connection",
+  "title": "전화가 끊겨서 들릴 때 다시 걸기",
+  "level": "A2",
+  "description": "전화가 끊겨서 들릴 때 다시 걸기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-phone-connection-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Алло, ты меня хорошо слышишь?",
+      "translation": "여보세요, 내 말 잘 들려?",
+      "pronunciation": "alló, ty menyá khoroshó slýshish'?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-phone-connection-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Не очень. Связь прерывается.",
+      "translation": "별로. 연결이 끊겨.",
+      "pronunciation": "ne óchen'. svyaz' preryváyetsya.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-phone-connection-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Здесь плохо ловит сеть.",
+      "translation": "여기 신호가 잘 안 잡혀.",
+      "pronunciation": "zdes' plókho lóvit set'.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-phone-connection-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Попробуй выйти на улицу.",
+      "translation": "밖으로 나가 봐.",
+      "pronunciation": "popróbuy výyti na úlitsu.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-phone-connection-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо, я перезвоню через пять минут.",
+      "translation": "좋아, 5분 후에 다시 전화할게.",
+      "pronunciation": "khoroshó, ya perezvonyú chérez pyat' minút.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-phone-connection-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Договорились, жду звонка.",
+      "translation": "좋아, 전화 기다릴게.",
+      "pronunciation": "dogovorílis', zhdu zvonká.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

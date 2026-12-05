@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-phone-appointment",
+  "title": "전화로 치과 진료 예약하기",
+  "level": "A2",
+  "description": "전화로 치과 진료 예약하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-phone-appointment-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hi, I'd like to make a dental appointment.",
+      "translation": "안녕하세요, 치과 진료를 예약하고 싶어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-phone-appointment-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Are you a new patient?",
+      "translation": "처음 방문하시나요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-phone-appointment-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes. Do you have anything available next week?",
+      "translation": "네. 다음 주에 가능한 시간이 있나요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-phone-appointment-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "We have an opening on Tuesday at ten.",
+      "translation": "화요일 10시에 빈 시간이 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-phone-appointment-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "That works for me. What should I bring?",
+      "translation": "좋아요. 무엇을 가져가야 하나요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-phone-appointment-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I'll send you the information for your first visit.",
+      "translation": "첫 방문에 필요한 정보를 보내 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

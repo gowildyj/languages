@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-phone-wrong-number",
+  "title": "잘못 걸린 전화에 응답하기",
+  "level": "A1",
+  "description": "잘못 걸린 전화에 응답하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-phone-wrong-number-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Hello, is this the bakery?",
+      "translation": "여보세요, 빵집인가요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-phone-wrong-number-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "No, I think you have the wrong number.",
+      "translation": "아니요, 번호를 잘못 누르신 것 같아요.",
+      "speaker": "수신자",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-phone-wrong-number-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Oh, I'm sorry.",
+      "translation": "아, 죄송합니다.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-phone-wrong-number-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "That's okay.",
+      "translation": "괜찮아요.",
+      "speaker": "수신자",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-phone-wrong-number-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Have a nice day.",
+      "translation": "좋은 하루 보내세요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-phone-wrong-number-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "You too.",
+      "translation": "그쪽도요.",
+      "speaker": "수신자",
+      "speakerGender": "male"
+    }
+  ]
+}

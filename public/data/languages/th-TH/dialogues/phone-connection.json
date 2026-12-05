@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-phone-connection",
+  "title": "전화 신호가 약할 때 다시 연락하기",
+  "level": "A2",
+  "description": "전화 신호가 약할 때 다시 연락하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-phone-connection-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ฮัลโหล ได้ยินชัดไหมคะ",
+      "translation": "여보세요, 잘 들리세요?",
+      "pronunciation": "han-lǒo, dâi-yin chát mǎi khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-phone-connection-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ไม่ค่อยชัดครับ เสียงขาด ๆ หาย ๆ",
+      "translation": "잘 안 들려요, 소리가 끊겨요.",
+      "pronunciation": "mâi khɔ̂i chát khráp, sǐiang khàat khàat hǎai hǎai",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-phone-connection-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ตรงนี้สัญญาณไม่ค่อยดีค่ะ",
+      "translation": "여기 신호가 별로 좋지 않아요.",
+      "pronunciation": "dtrong níi sǎn-yaan mâi khɔ̂i dii khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-phone-connection-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ลองเปลี่ยนที่ดูไหมครับ",
+      "translation": "장소를 바꿔 보시겠어요?",
+      "pronunciation": "lɔɔng bplìian thîi duu mǎi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-phone-connection-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เดี๋ยวโทรกลับอีกทีนะคะ",
+      "translation": "잠시 후에 다시 전화할게요.",
+      "pronunciation": "dǐao thoo glàp ìik thii ná khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-phone-connection-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ",
+      "translation": "네.",
+      "pronunciation": "dâi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

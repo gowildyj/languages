@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-phone-appointment",
+  "title": "전화로 미용실 샴푸 예약하기",
+  "level": "A2",
+  "description": "전화로 미용실 샴푸 예약하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-phone-appointment-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "A lô, tôi muốn đặt lịch gội đầu và sấy tóc.",
+      "translation": "여보세요, 샴푸와 드라이를 예약하고 싶어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-phone-appointment-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị muốn đến ngày nào ạ?",
+      "translation": "어느 날 오시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-phone-appointment-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chiều thứ Sáu còn giờ trống không anh?",
+      "translation": "금요일 오후에 빈 시간이 있나요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-phone-appointment-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ, còn lúc ba giờ.",
+      "translation": "네, 3시에 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-phone-appointment-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vậy cho tôi đặt lúc ba giờ nhé.",
+      "translation": "그럼 3시로 예약해 주세요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-phone-appointment-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ, cho tôi xin tên của chị ạ.",
+      "translation": "네, 성함을 알려 주세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

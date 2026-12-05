@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-message-reschedule",
+  "title": "메시지로 커피 약속 시간을 바꾸기",
+  "level": "B1",
+  "description": "메시지로 커피 약속 시간을 바꾸기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-message-reschedule-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Scusami, domani non riesco ad arrivare per le quattro.",
+      "translation": "미안해, 내일 4시까지 도착하기 어려워.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-message-reschedule-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Non c'è problema. A che ora riesci?",
+      "translation": "괜찮아. 몇 시에 올 수 있어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-message-reschedule-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Credo verso le cinque e mezza.",
+      "translation": "5시 반쯤 될 것 같아.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-message-reschedule-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Per me va bene, ma alle sette devo andare via.",
+      "translation": "나는 괜찮지만 7시에는 가야 해.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-message-reschedule-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Allora facciamo solo un caffè veloce.",
+      "translation": "그럼 간단히 커피만 마시자.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-message-reschedule-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "D'accordo, ci vediamo al solito bar?",
+      "translation": "좋아, 늘 가던 카페에서 만나?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-message-reschedule-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, ti avviso se ci sono altri cambiamenti.",
+      "translation": "응, 또 변경 사항이 있으면 알려 줄게.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-message-reschedule-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Perfetto, a domani!",
+      "translation": "좋아, 내일 봐!",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

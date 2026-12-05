@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-phone-appointment",
+  "title": "전화로 치과 예약하기",
+  "level": "A2",
+  "description": "전화로 치과 예약하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-phone-appointment-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "すみません、歯医者の予約をしたいのですが。",
+      "translation": "실례합니다, 치과 예약을 하고 싶은데요.",
+      "pronunciation": "sumimasen, haisha no yoyaku o shitai no desu ga.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-phone-appointment-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "初めてのご来院ですか。",
+      "translation": "처음 방문하시나요?",
+      "pronunciation": "hajimete no goraiin desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-phone-appointment-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、来週の午前中は空いていますか。",
+      "translation": "네, 다음 주 오전에 빈 시간이 있나요?",
+      "pronunciation": "hai, raishū no gozenchū wa aite imasu ka.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-phone-appointment-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "水曜日の十時はいかがですか。",
+      "translation": "수요일 10시는 어떠세요?",
+      "pronunciation": "suiyōbi no jūji wa ikaga desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-phone-appointment-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "お願いします。何を持っていけばいいですか。",
+      "translation": "부탁드립니다. 무엇을 가져가면 되나요?",
+      "pronunciation": "onegai shimasu. nani o motte ikeba ii desu ka.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-phone-appointment-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "初診に必要なものをご案内します。",
+      "translation": "첫 진료에 필요한 물품을 안내하겠습니다.",
+      "pronunciation": "shoshin ni hitsuyō na mono o goannai shimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

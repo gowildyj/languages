@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-phone-written-confirmation",
+  "title": "공예 수업 전화 문의 후 문자로 상세 정보 받기",
+  "level": "B1",
+  "description": "공예 수업 전화 문의 후 문자로 상세 정보 받기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-phone-written-confirmation-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hi, I'm calling about your weekend pottery class.",
+      "translation": "안녕하세요, 주말 도자기 수업에 관해 전화드렸어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-phone-written-confirmation-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sure. What would you like to know?",
+      "translation": "네. 무엇이 궁금하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-phone-written-confirmation-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "I'd like to know what's included in the fee.",
+      "translation": "요금에 무엇이 포함되는지 알고 싶어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-phone-written-confirmation-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "The basic materials are included, but there may be extra charges for shipping.",
+      "translation": "기본 재료는 포함되지만 배송은 추가 비용이 들 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-phone-written-confirmation-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Could you text me the full details before I book?",
+      "translation": "예약 전에 전체 상세 내용을 문자로 보내 주실 수 있나요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-phone-written-confirmation-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Of course. Is this the best number to reach you at?",
+      "translation": "물론이죠. 이 번호로 연락하면 될까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-phone-written-confirmation-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Yes, please include the cancellation policy as well.",
+      "translation": "네, 취소 규정도 포함해 주세요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-phone-written-confirmation-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Will do. You can review everything before signing up.",
+      "translation": "그렇게 할게요. 등록 전에 모두 확인하실 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

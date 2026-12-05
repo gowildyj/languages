@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-phone-connection",
+  "title": "통화 중 목소리가 끊길 때",
+  "level": "A2",
+  "description": "통화 중 목소리가 끊길 때 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-phone-connection-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "もしもし、聞こえますか。",
+      "translation": "여보세요, 들리세요?",
+      "pronunciation": "moshimoshi, kikoemasu ka.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-phone-connection-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "声が途切れて、よく聞こえません。",
+      "translation": "목소리가 끊겨서 잘 안 들려요.",
+      "pronunciation": "koe ga togirete, yoku kikoemasen.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-phone-connection-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "電波が悪いみたいです。",
+      "translation": "신호가 안 좋은 것 같아요.",
+      "pronunciation": "denpa ga warui mitai desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-phone-connection-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "場所を変えてみますか。",
+      "translation": "장소를 바꿔 보실래요?",
+      "pronunciation": "basho o kaete mimasu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-phone-connection-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、あとでかけ直しますね。",
+      "translation": "네, 나중에 다시 전화할게요.",
+      "pronunciation": "hai, ato de kakenaoshimasu ne.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-phone-connection-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "わかりました。",
+      "translation": "알겠습니다.",
+      "pronunciation": "wakarimashita.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

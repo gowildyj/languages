@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-phone-written-confirmation",
+  "title": "가이드 투어 전화 문의 후 서면 안내 요청하기",
+  "level": "B1",
+  "description": "가이드 투어 전화 문의 후 서면 안내 요청하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-phone-written-confirmation-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "مرحبًا، أتصل للاستفسار عن الجولة السياحية.",
+      "translation": "안녕하세요, 관광 투어에 관해 문의하려고 전화했어요.",
+      "pronunciation": "marḥaban, attaṣil lil-istifsār ʿan al-jawla as-siyāḥiyya.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-phone-written-confirmation-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "أهلًا، ما المعلومات التي تحتاجين إليها؟",
+      "translation": "안녕하세요, 어떤 정보가 필요하세요?",
+      "pronunciation": "ahlan, mā al-maʿlūmāt allatī taḥtājīna ilayhā?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-phone-written-confirmation-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "أريد معرفة برنامج الجولة والتكلفة الإجمالية.",
+      "translation": "투어 일정과 총비용을 알고 싶어요.",
+      "pronunciation": "urīdu maʿrifat barnāmaj al-jawla wat-taklifa al-ijmāliyya.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-phone-written-confirmation-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "يمكننا إرسال البرنامج والأسعار إليكِ.",
+      "translation": "프로그램과 가격을 보내 드릴 수 있어요.",
+      "pronunciation": "yumkinunā irsāl al-barnāmaj wal-asʿār ilayki.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-phone-written-confirmation-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل يمكنك إرسالها عبر واتساب؟",
+      "translation": "왓츠앱으로 보내 주실 수 있나요?",
+      "pronunciation": "hal yumkinuka irsāluhā ʿabra wātsāb?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-phone-written-confirmation-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "بالتأكيد، هل تستخدمين هذا الرقم؟",
+      "translation": "물론이죠, 이 번호를 사용하시나요?",
+      "pronunciation": "bit-taʾkīd, hal tastakhdimīna hādhā ar-raqm?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-phone-written-confirmation-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، وأرجو إضافة شروط الإلغاء أيضًا.",
+      "translation": "네, 취소 조건도 추가해 주세요.",
+      "pronunciation": "naʿam, wa-arjū iḍāfat shurūṭ al-ilghāʾ ayḍan.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-phone-written-confirmation-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "حسنًا، سأرسل التفاصيل لتراجعيها قبل الحجز.",
+      "translation": "알겠습니다. 예약 전에 검토할 수 있도록 상세 내용을 보내 드릴게요.",
+      "pronunciation": "ḥasanan, sa-ursil at-tafāṣīl liturājiʿīhā qabla al-ḥajz.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

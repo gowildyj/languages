@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-phone-wrong-number",
+  "title": "잘못 건 전화에 사과하기",
+  "level": "A1",
+  "description": "잘못 건 전화에 사과하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-phone-wrong-number-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "もしもし、田中さんですか。",
+      "translation": "여보세요, 다나카 씨인가요?",
+      "pronunciation": "moshimoshi, Tanaka-san desu ka.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-phone-wrong-number-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "いいえ、違います。",
+      "translation": "아니요, 아닙니다.",
+      "pronunciation": "iie, chigaimasu.",
+      "speaker": "수신자",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-phone-wrong-number-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "すみません、間違えました。",
+      "translation": "죄송합니다, 잘못 걸었어요.",
+      "pronunciation": "sumimasen, machigaemashita.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-phone-wrong-number-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "大丈夫ですよ。",
+      "translation": "괜찮습니다.",
+      "pronunciation": "daijōbu desu yo.",
+      "speaker": "수신자",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-phone-wrong-number-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "失礼しました。",
+      "translation": "실례했습니다.",
+      "pronunciation": "shitsurei shimashita.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-phone-wrong-number-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい、失礼します。",
+      "translation": "네, 안녕히 계세요.",
+      "pronunciation": "hai, shitsurei shimasu.",
+      "speaker": "수신자",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-phone-connection",
+  "title": "통화가 잘 안 들릴 때 문자 보내기",
+  "level": "A2",
+  "description": "통화가 잘 안 들릴 때 문자 보내기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-phone-connection-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "A lô, bạn nghe rõ không?",
+      "translation": "여보세요, 잘 들려요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-phone-connection-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Không rõ lắm, tiếng cứ bị ngắt quãng.",
+      "translation": "잘 안 들려요, 소리가 계속 끊겨요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-phone-connection-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chỗ mình sóng yếu quá.",
+      "translation": "여기 신호가 너무 약해요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-phone-connection-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bạn thử ra chỗ khác xem.",
+      "translation": "다른 곳으로 가서 해 봐요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-phone-connection-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Để mình nhắn tin cho bạn nhé.",
+      "translation": "제가 메시지를 보낼게요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-phone-connection-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ừ, nhắn tin cũng được.",
+      "translation": "네, 메시지도 괜찮아요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

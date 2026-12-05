@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-message-reschedule",
+  "title": "메시지로 약속 변경하고 확인받기",
+  "level": "B1",
+  "description": "메시지로 약속 변경하고 확인받기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-message-reschedule-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hey, something came up at work. Can we move our lunch to Friday?",
+      "translation": "안녕하세요, 회사에 일이 생겼어요. 점심 약속을 금요일로 옮겨도 될까요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-message-reschedule-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sure. What time were you thinking?",
+      "translation": "좋아요. 몇 시를 생각하고 있어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-message-reschedule-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Would twelve thirty work for you?",
+      "translation": "12시 반이면 괜찮을까요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-message-reschedule-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "I have a meeting until one.",
+      "translation": "1시까지 회의가 있어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-message-reschedule-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "How about one thirty instead?",
+      "translation": "그럼 대신 1시 반은 어때요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-message-reschedule-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "That works. Same restaurant?",
+      "translation": "좋아요. 같은 식당이죠?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-message-reschedule-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Yes, I'll change the reservation and let you know.",
+      "translation": "네, 예약을 변경하고 알려 줄게요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-message-reschedule-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Perfect. Thanks for the heads-up!",
+      "translation": "좋아요. 미리 알려 줘서 고마워요!",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

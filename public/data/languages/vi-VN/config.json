@@ -1210,6 +1210,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "vi-dialogues-phone-wrong-number",
+          "title": "잘못 걸린 전화 확인하기",
+          "level": "A1",
+          "description": "잘못 걸린 전화 확인하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/phone-wrong-number.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "vi-dialogues-phone-connection",
+          "title": "통화가 잘 안 들릴 때 문자 보내기",
+          "level": "A2",
+          "description": "통화가 잘 안 들릴 때 문자 보내기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/phone-connection.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "vi-dialogues-phone-appointment",
+          "title": "전화로 미용실 샴푸 예약하기",
+          "level": "A2",
+          "description": "전화로 미용실 샴푸 예약하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/phone-appointment.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "vi-dialogues-message-reschedule",
+          "title": "잘로 메시지로 점심 약속 변경하기",
+          "level": "B1",
+          "description": "잘로 메시지로 점심 약속 변경하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/message-reschedule.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "vi-dialogues-phone-written-confirmation",
+          "title": "마사지 프로그램 문의 후 가격표 받기",
+          "level": "B1",
+          "description": "마사지 프로그램 문의 후 가격표 받기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/phone-written-confirmation.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
         }
       ]
     }

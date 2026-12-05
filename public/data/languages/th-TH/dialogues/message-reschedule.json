@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-message-reschedule",
+  "title": "라인 메시지로 저녁 약속 변경하기",
+  "level": "B1",
+  "description": "라인 메시지로 저녁 약속 변경하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-message-reschedule-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอโทษนะคะ พรุ่งนี้เย็นมีธุระด่วนค่ะ",
+      "translation": "미안해요, 내일 저녁에 급한 일이 생겼어요.",
+      "pronunciation": "khɔ̌ɔ-thôot ná khá, phrûng-níi yen mii thú-rá dùan khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-message-reschedule-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ไม่เป็นไรครับ เปลี่ยนวันก็ได้",
+      "translation": "괜찮아요, 날짜를 바꿔도 돼요.",
+      "pronunciation": "mâi bpen rai khráp, bplìian wan kɔ̂ɔ dâi",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-message-reschedule-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "วันศุกร์สะดวกไหมคะ",
+      "translation": "금요일은 괜찮으세요?",
+      "pronunciation": "wan sùk sà-dùak mǎi khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-message-reschedule-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "สะดวกครับ หลังหกโมงเย็น",
+      "translation": "가능해요, 저녁 6시 이후요.",
+      "pronunciation": "sà-dùak khráp, lǎng hòk moong yen",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-message-reschedule-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "งั้นเจอกันตอนหนึ่งทุ่มดีไหมคะ",
+      "translation": "그럼 저녁 7시에 만날까요?",
+      "pronunciation": "ngán jəə kan dtɔɔn nʉ̀ng thûm dii mǎi khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-message-reschedule-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ได้ครับ ร้านเดิมใช่ไหมครับ",
+      "translation": "좋아요, 원래 식당이죠?",
+      "pronunciation": "dâi khráp, ráan dəəm châi mǎi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-message-reschedule-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ใช่ค่ะ เดี๋ยวส่งที่อยู่ให้ทางไลน์อีกที",
+      "translation": "네, 라인으로 주소를 다시 보내 줄게요.",
+      "pronunciation": "châi khâ, dǐao sòng thîi-yùu hâi thaang lai ìik thii",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-message-reschedule-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ตกลงครับ แล้วเจอกันวันศุกร์",
+      "translation": "좋아요, 금요일에 봐요.",
+      "pronunciation": "dtòk-long khráp, lɛ́ɛo jəə kan wan sùk",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

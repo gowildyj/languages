@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-phone-written-confirmation",
+  "title": "공연 문의 후 이메일로 안내 요청하기",
+  "level": "B1",
+  "description": "공연 문의 후 이메일로 안내 요청하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-phone-written-confirmation-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Buonasera, chiamo per il concerto di domenica.",
+      "translation": "안녕하세요, 일요일 공연에 관해 전화드렸어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-phone-written-confirmation-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mi dica pure.",
+      "translation": "말씀하세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-phone-written-confirmation-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vorrei sapere quali posti sono ancora disponibili.",
+      "translation": "어떤 좌석이 남아 있는지 알고 싶어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-phone-written-confirmation-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Possiamo inviarle la pianta della sala e i prezzi.",
+      "translation": "객석 배치도와 가격을 보내 드릴 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-phone-written-confirmation-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Potrebbe mandarmi tutto per email?",
+      "translation": "모두 이메일로 보내 주실 수 있나요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-phone-written-confirmation-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Certamente, mi può indicare il suo indirizzo?",
+      "translation": "물론이죠, 이메일 주소를 알려 주시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-phone-written-confirmation-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Glielo comunico subito. Vorrei anche le condizioni di cambio del biglietto.",
+      "translation": "바로 알려 드릴게요. 표 변경 조건도 받고 싶어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-phone-written-confirmation-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "D'accordo, includerò anche quelle informazioni.",
+      "translation": "알겠습니다, 그 정보도 포함하겠습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-phone-wrong-number",
+  "title": "잘못 건 전화에 사과하기",
+  "level": "A1",
+  "description": "잘못 건 전화에 사과하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-phone-wrong-number-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ฮัลโหล ใช่ร้านกาแฟไหมคะ",
+      "translation": "여보세요, 카페인가요?",
+      "pronunciation": "han-lǒo, châi ráan gaa-fɛɛ mǎi khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-phone-wrong-number-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ไม่ใช่ครับ โทรผิดเบอร์แล้วครับ",
+      "translation": "아니요, 번호를 잘못 누르셨어요.",
+      "pronunciation": "mâi châi khráp, thoo phìt bəə lɛ́ɛo khráp",
+      "speaker": "수신자",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-phone-wrong-number-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "อ๋อ ขอโทษค่ะ",
+      "translation": "아, 죄송합니다.",
+      "pronunciation": "ɔ̌ɔ, khɔ̌ɔ-thôot khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-phone-wrong-number-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ไม่เป็นไรครับ",
+      "translation": "괜찮아요.",
+      "pronunciation": "mâi bpen rai khráp",
+      "speaker": "수신자",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-phone-wrong-number-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ขอบคุณค่ะ สวัสดีค่ะ",
+      "translation": "감사합니다, 안녕히 계세요.",
+      "pronunciation": "khɔ̀ɔp-khun khâ, sà-wàt-dii khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-phone-wrong-number-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "สวัสดีครับ",
+      "translation": "안녕히 가세요.",
+      "pronunciation": "sà-wàt-dii khráp",
+      "speaker": "수신자",
+      "speakerGender": "male"
+    }
+  ]
+}

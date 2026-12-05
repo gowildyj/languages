@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-phone-written-confirmation",
+  "title": "가이드 투어 전화 문의 후 메시지 요청하기",
+  "level": "B1",
+  "description": "가이드 투어 전화 문의 후 메시지 요청하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-phone-written-confirmation-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Buenos días, llamo por la visita guiada del sábado.",
+      "translation": "안녕하세요, 토요일 가이드 투어 때문에 전화드렸어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-phone-written-confirmation-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sí, ¿qué desea saber?",
+      "translation": "네, 무엇을 알고 싶으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-phone-written-confirmation-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Quisiera confirmar el punto de encuentro y la duración.",
+      "translation": "만나는 장소와 소요 시간을 확인하고 싶어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-phone-written-confirmation-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Le podemos enviar toda esa información.",
+      "translation": "그 정보를 모두 보내 드릴 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-phone-written-confirmation-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Me la puede mandar por WhatsApp, junto con el precio?",
+      "translation": "가격과 함께 왓츠앱으로 보내 주실 수 있나요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-phone-written-confirmation-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Por supuesto. ¿Usa este número?",
+      "translation": "물론이죠. 이 번호를 사용하시나요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-phone-written-confirmation-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sí, incluya también lo que hay que llevar.",
+      "translation": "네, 가져가야 하는 것도 포함해 주세요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-phone-written-confirmation-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Muy bien, se lo envío ahora.",
+      "translation": "알겠습니다, 지금 보내 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-phone-written-confirmation",
+  "title": "요리 체험 문의 후 이메일로 안내 받기",
+  "level": "B1",
+  "description": "요리 체험 문의 후 이메일로 안내 받기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-phone-written-confirmation-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bonjour, je vous appelle au sujet de l'atelier de cuisine.",
+      "translation": "안녕하세요, 요리 체험에 관해 전화드렸어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-phone-written-confirmation-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, vous souhaitez des renseignements ?",
+      "translation": "네, 안내가 필요하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-phone-written-confirmation-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je voudrais connaître le programme et le prix total.",
+      "translation": "프로그램과 총비용을 알고 싶어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-phone-written-confirmation-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je peux vous présenter les différentes formules.",
+      "translation": "여러 프로그램을 안내해 드릴 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-phone-written-confirmation-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Pourriez-vous m'envoyer les détails par mail ?",
+      "translation": "상세 내용을 이메일로 보내 주실 수 있나요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-phone-written-confirmation-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bien sûr, quelle est votre adresse électronique ?",
+      "translation": "물론이죠, 이메일 주소가 어떻게 되세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-phone-written-confirmation-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je vais vous la dicter. Ajoutez aussi les conditions d'annulation, s'il vous plaît.",
+      "translation": "불러 드릴게요. 취소 조건도 넣어 주세요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-phone-written-confirmation-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Très bien, vous pourrez tout consulter avant de réserver.",
+      "translation": "알겠습니다, 예약 전에 모두 확인하실 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-message-reschedule",
+  "title": "메시지로 전시 관람 약속 변경하기",
+  "level": "B1",
+  "description": "메시지로 전시 관람 약속 변경하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-message-reschedule-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Désolée, je ne pourrai pas venir samedi matin.",
+      "translation": "미안해, 토요일 오전에는 못 갈 것 같아.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-message-reschedule-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ah, tu as un empêchement ?",
+      "translation": "아, 일이 생겼어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-message-reschedule-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, j'ai un rendez-vous qui vient d'être déplacé.",
+      "translation": "응, 약속 하나가 방금 변경됐어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-message-reschedule-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "On pourrait aller à l'exposition dimanche.",
+      "translation": "일요일에 전시회에 갈 수도 있겠어.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-message-reschedule-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ça m'arrange. Tu es libre vers onze heures ?",
+      "translation": "그게 좋겠어. 11시쯤 시간 있어?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-message-reschedule-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, mais vérifions les horaires d'ouverture.",
+      "translation": "응, 하지만 운영 시간을 확인하자.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-message-reschedule-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "D'accord, je regarde et je te confirme par message.",
+      "translation": "좋아, 확인하고 메시지로 확정해 줄게.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-message-reschedule-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Parfait, merci de m'avoir prévenu.",
+      "translation": "좋아, 미리 알려 줘서 고마워.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}
