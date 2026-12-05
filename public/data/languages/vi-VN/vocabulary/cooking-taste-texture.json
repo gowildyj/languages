@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-cooking-taste-texture",
+  "title": "맛·식감·음식 상태",
+  "level": "A2",
+  "description": "맛·식감·음식 상태 어휘와 실제 주문·조리에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-cooking-taste-texture-1",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ngọt",
+      "translation": "달다",
+      "examples": [
+        {
+          "text": "Trà này ngọt quá.",
+          "translation": "이 차는 너무 달아요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cooking-taste-texture-2",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "mặn",
+      "translation": "짜다",
+      "examples": [
+        {
+          "text": "Canh hơi mặn.",
+          "translation": "국이 조금 짜요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cooking-taste-texture-3",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "chua",
+      "translation": "시다",
+      "examples": [
+        {
+          "text": "Quả cam này hơi chua.",
+          "translation": "이 오렌지는 조금 시어요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cooking-taste-texture-4",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "đắng",
+      "translation": "쓰다",
+      "examples": [
+        {
+          "text": "Cà phê này hơi đắng.",
+          "translation": "이 커피는 조금 써요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cooking-taste-texture-5",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "cay",
+      "translation": "맵다",
+      "examples": [
+        {
+          "text": "Làm ít cay được không?",
+          "translation": "덜 맵게 만들어 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cooking-taste-texture-6",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "giòn",
+      "translation": "바삭하다·아삭하다",
+      "examples": [
+        {
+          "text": "Bánh xèo này rất giòn.",
+          "translation": "이 반쎄오는 아주 바삭해요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cooking-taste-texture-7",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "dẻo",
+      "translation": "쫀득하다",
+      "examples": [
+        {
+          "text": "Xôi này rất dẻo.",
+          "translation": "이 찹쌀밥은 아주 쫀득해요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cooking-taste-texture-8",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "mềm",
+      "translation": "부드럽다",
+      "examples": [
+        {
+          "text": "Thịt này rất mềm.",
+          "translation": "이 고기는 아주 부드러워요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cooking-taste-texture-9",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "dai",
+      "translation": "질기다·쫄깃하다",
+      "examples": [
+        {
+          "text": "Miếng thịt này hơi dai.",
+          "translation": "이 고기는 조금 질겨요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cooking-taste-texture-10",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "chưa chín",
+      "translation": "아직 익지 않다",
+      "examples": [
+        {
+          "text": "Hình như cơm chưa chín hẳn.",
+          "translation": "밥이 아직 완전히 익지 않은 것 같아요."
+        }
+      ]
+    }
+  ]
+}

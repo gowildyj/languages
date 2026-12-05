@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-cooking-preparation-taste-texture",
+  "title": "조리 방법·맛·식감",
+  "level": "A2",
+  "description": "조리 방법·맛·식감 어휘와 실제 주문·조리에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-1",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "清蒸",
+      "translation": "양념을 적게 하고 찌다",
+      "pronunciation": "qīngzhēng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qīngzhēng"
+      },
+      "examples": [
+        {
+          "text": "这条鱼可以清蒸吗？",
+          "translation": "이 생선을 담백하게 쪄 주실 수 있나요?",
+          "pronunciation": "Zhè tiáo yú kěyǐ qīngzhēng ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-2",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "红烧",
+      "translation": "간장 등을 넣어 붉은색으로 조리다",
+      "pronunciation": "hóngshāo",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hóngshāo"
+      },
+      "examples": [
+        {
+          "text": "这个豆腐可以红烧吗？",
+          "translation": "이 두부를 홍샤오 방식으로 조리할 수 있나요?",
+          "pronunciation": "Zhège dòufu kěyǐ hóngshāo ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-3",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "凉拌",
+      "translation": "차갑게 무치다",
+      "pronunciation": "liángbàn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "liángbàn"
+      },
+      "examples": [
+        {
+          "text": "黄瓜凉拌的时候少放点儿盐。",
+          "translation": "오이를 무칠 때 소금을 조금만 넣어 주세요.",
+          "pronunciation": "Huánggua liángbàn de shíhou shǎo fàng diǎnr yán."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-4",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "干煸",
+      "translation": "수분을 날리며 기름에 볶다",
+      "pronunciation": "gānbiān",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gānbiān"
+      },
+      "examples": [
+        {
+          "text": "干煸四季豆能不放肉末吗？",
+          "translation": "간볜 강낭콩 요리에 다진 고기를 빼 주실 수 있나요?",
+          "pronunciation": "Gānbiān sìjìdòu néng bú fàng ròumò ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-5",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "爆炒",
+      "translation": "센 불에 빠르게 볶다",
+      "pronunciation": "bàochǎo",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bàochǎo"
+      },
+      "examples": [
+        {
+          "text": "这盘鱿鱼是爆炒的吗？",
+          "translation": "이 오징어 요리는 센 불에 볶은 건가요?",
+          "pronunciation": "Zhè pán yóuyú shì bàochǎo de ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-6",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "油炸",
+      "translation": "기름에 튀기다",
+      "pronunciation": "yóuzhá",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yóuzhá"
+      },
+      "examples": [
+        {
+          "text": "这个点心是油炸的吗？",
+          "translation": "이 간식은 기름에 튀긴 건가요?",
+          "pronunciation": "Zhège diǎnxin shì yóuzhá de ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-7",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "焯水",
+      "translation": "끓는 물에 데치다",
+      "pronunciation": "chāoshuǐ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chāoshuǐ"
+      },
+      "examples": [
+        {
+          "text": "西兰花炒之前需要焯水吗？",
+          "translation": "브로콜리를 볶기 전에 데쳐야 하나요?",
+          "pronunciation": "Xīlánhuā chǎo zhīqián xūyào chāoshuǐ ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-8",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "去皮",
+      "translation": "껍질을 벗기다",
+      "pronunciation": "qùpí",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qùpí"
+      },
+      "examples": [
+        {
+          "text": "能帮我把土豆去皮吗？",
+          "translation": "감자 껍질을 벗겨 주실 수 있나요?",
+          "pronunciation": "Néng bāng wǒ bǎ tǔdòu qùpí ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-9",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "切片",
+      "translation": "얇게 썰다",
+      "pronunciation": "qiēpiàn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qiēpiàn"
+      },
+      "examples": [
+        {
+          "text": "这块肉可以帮我切片吗？",
+          "translation": "이 고기를 얇게 썰어 주실 수 있나요?",
+          "pronunciation": "Zhè kuài ròu kěyǐ bāng wǒ qiēpiàn ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-10",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "去骨",
+      "translation": "뼈를 제거하다",
+      "pronunciation": "qùgǔ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qùgǔ"
+      },
+      "examples": [
+        {
+          "text": "这条鱼能帮我去骨吗？",
+          "translation": "이 생선의 뼈를 제거해 주실 수 있나요?",
+          "pronunciation": "Zhè tiáo yú néng bāng wǒ qùgǔ ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-11",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "麻",
+      "translation": "혀가 얼얼하다",
+      "pronunciation": "má",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "má"
+      },
+      "examples": [
+        {
+          "text": "这道菜吃起来很麻。",
+          "translation": "이 요리는 먹으면 혀가 아주 얼얼해요.",
+          "pronunciation": "Zhè dào cài chī qǐlai hěn má."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-12",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "酥脆",
+      "translation": "바삭하고 부서지는 식감이다",
+      "pronunciation": "sūcuì",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "sūcuì"
+      },
+      "examples": [
+        {
+          "text": "这个烧饼外皮很酥脆。",
+          "translation": "이 샤오빙의 겉이 아주 바삭해요.",
+          "pronunciation": "Zhège shāobing wàipí hěn sūcuì."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-13",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "爽脆",
+      "translation": "상쾌하게 아삭하다",
+      "pronunciation": "shuǎngcuì",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shuǎngcuì"
+      },
+      "examples": [
+        {
+          "text": "这个凉拌黄瓜吃起来很爽脆。",
+          "translation": "이 오이무침은 먹으면 아삭해요.",
+          "pronunciation": "Zhège liángbàn huánggua chī qǐlai hěn shuǎngcuì."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-14",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "软糯",
+      "translation": "부드럽고 쫀득하다",
+      "pronunciation": "ruǎnnuò",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ruǎnnuò"
+      },
+      "examples": [
+        {
+          "text": "这个糯米糕口感很软糯。",
+          "translation": "이 찹쌀떡은 식감이 부드럽고 쫀득해요.",
+          "pronunciation": "Zhège nuòmǐgāo kǒugǎn hěn ruǎnnuò."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-15",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "筋道",
+      "translation": "탄력 있고 쫄깃하다",
+      "pronunciation": "jīndao",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jīndao"
+      },
+      "examples": [
+        {
+          "text": "这家的面条很筋道。",
+          "translation": "이 집 국수는 아주 쫄깃해요.",
+          "pronunciation": "Zhè jiā de miàntiáo hěn jīndao."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-16",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "鲜嫩",
+      "translation": "신선하고 연하다",
+      "pronunciation": "xiānnèn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiānnèn"
+      },
+      "examples": [
+        {
+          "text": "这条清蒸鱼肉质鲜嫩。",
+          "translation": "이 찐 생선의 살은 신선하고 부드러워요.",
+          "pronunciation": "Zhè tiáo qīngzhēng yú ròuzhì xiānnèn."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-17",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "清淡",
+      "translation": "담백하다·간이 세지 않다",
+      "pronunciation": "qīngdàn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qīngdàn"
+      },
+      "examples": [
+        {
+          "text": "我想吃点儿清淡的菜。",
+          "translation": "담백한 요리를 좀 먹고 싶어요.",
+          "pronunciation": "Wǒ xiǎng chī diǎnr qīngdàn de cài."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-18",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "油腻",
+      "translation": "기름지다·느끼하다",
+      "pronunciation": "yóunì",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yóunì"
+      },
+      "examples": [
+        {
+          "text": "这道菜有点儿油腻。",
+          "translation": "이 요리는 조금 느끼해요.",
+          "pronunciation": "Zhè dào cài yǒudiǎnr yóunì."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-19",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "夹生",
+      "translation": "속이 덜 익다",
+      "pronunciation": "jiāshēng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiāshēng"
+      },
+      "examples": [
+        {
+          "text": "这个米饭有点儿夹生。",
+          "translation": "이 밥은 조금 설익었어요.",
+          "pronunciation": "Zhège mǐfàn yǒudiǎnr jiāshēng."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cooking-preparation-taste-texture-20",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "入味",
+      "translation": "양념이 잘 배다",
+      "pronunciation": "rùwèi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rùwèi"
+      },
+      "examples": [
+        {
+          "text": "这个红烧豆腐很入味。",
+          "translation": "이 홍샤오 두부는 양념이 잘 배었어요.",
+          "pronunciation": "Zhège hóngshāo dòufu hěn rùwèi."
+        }
+      ]
+    }
+  ]
+}

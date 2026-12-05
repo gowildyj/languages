@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-cooking-preparation",
+  "title": "조리 방법·재료 손질",
+  "level": "A2",
+  "description": "조리 방법·재료 손질 어휘와 실제 주문·조리에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-cooking-preparation-1",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "luộc",
+      "translation": "삶다",
+      "examples": [
+        {
+          "text": "Tôi muốn rau luộc.",
+          "translation": "삶은 채소를 원해요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cooking-preparation-2",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "hấp",
+      "translation": "찌다",
+      "examples": [
+        {
+          "text": "Có thể hấp cá này không?",
+          "translation": "이 생선을 쪄 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cooking-preparation-3",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "nướng",
+      "translation": "굽다",
+      "examples": [
+        {
+          "text": "Nướng nấm giúp tôi nhé.",
+          "translation": "버섯을 구워 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cooking-preparation-4",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "chiên",
+      "translation": "튀기다·기름에 지지다",
+      "examples": [
+        {
+          "text": "Khoai tây này chiên bằng dầu gì?",
+          "translation": "이 감자는 어떤 기름에 튀기나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cooking-preparation-5",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "xào",
+      "translation": "볶다",
+      "examples": [
+        {
+          "text": "Cho tôi rau xào tỏi.",
+          "translation": "마늘을 넣은 채소볶음 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cooking-preparation-6",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "hầm",
+      "translation": "푹 끓이다",
+      "examples": [
+        {
+          "text": "Món này phải hầm bao lâu?",
+          "translation": "이 요리는 얼마나 오래 끓여야 하나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cooking-preparation-7",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "gọt vỏ",
+      "translation": "껍질을 벗기다",
+      "examples": [
+        {
+          "text": "Gọt vỏ táo giúp tôi nhé.",
+          "translation": "사과 껍질을 벗겨 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cooking-preparation-8",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "thái lát",
+      "translation": "얇게 썰다",
+      "examples": [
+        {
+          "text": "Thái lát thịt mỏng giúp tôi nhé.",
+          "translation": "고기를 얇게 썰어 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cooking-preparation-9",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "băm nhỏ",
+      "translation": "잘게 다지다",
+      "examples": [
+        {
+          "text": "Băm nhỏ hành tây trước nhé.",
+          "translation": "먼저 양파를 잘게 다져 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cooking-preparation-10",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "chần",
+      "translation": "데치다",
+      "examples": [
+        {
+          "text": "Chần rau qua nước sôi.",
+          "translation": "채소를 끓는 물에 데치세요."
+        }
+      ]
+    }
+  ]
+}

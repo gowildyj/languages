@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-cooking-taste-texture",
+  "title": "맛·식감·음식 상태",
+  "level": "A2",
+  "description": "맛·식감·음식 상태 어휘와 실제 주문·조리에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-cooking-taste-texture-1",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "сладкий",
+      "translation": "달다",
+      "pronunciation": "sládkiy",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "сла́дкий"
+      },
+      "examples": [
+        {
+          "text": "Этот чай слишком сладкий.",
+          "translation": "이 차는 너무 달아요.",
+          "pronunciation": "étot chay slíshkom sládkiy."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cooking-taste-texture-2",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "солёный",
+      "translation": "짜다",
+      "pronunciation": "solyónyy",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "солёный"
+      },
+      "examples": [
+        {
+          "text": "Суп немного солёный.",
+          "translation": "수프가 조금 짜요.",
+          "pronunciation": "sup nemnógo solyónyy."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cooking-taste-texture-3",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "кислый",
+      "translation": "시다",
+      "pronunciation": "kíslyy",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "ки́слый"
+      },
+      "examples": [
+        {
+          "text": "Этот сок кислый?",
+          "translation": "이 주스는 신가요?",
+          "pronunciation": "étot sok kíslyy?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cooking-taste-texture-4",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "горький",
+      "translation": "쓰다",
+      "pronunciation": "gór'kiy",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "го́рький"
+      },
+      "examples": [
+        {
+          "text": "Кофе немного горький.",
+          "translation": "커피가 조금 써요.",
+          "pronunciation": "kófe nemnógo gór'kiy."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cooking-taste-texture-5",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "острый",
+      "translation": "맵다",
+      "pronunciation": "óstryy",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "о́стрый"
+      },
+      "examples": [
+        {
+          "text": "Можно сделать блюдо менее острым?",
+          "translation": "요리를 덜 맵게 만들어 주실 수 있나요?",
+          "pronunciation": "mózhno sdélat' blyúdo méneye óstrym?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cooking-taste-texture-6",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "хрустящий",
+      "translation": "바삭하다·아삭하다",
+      "pronunciation": "khrustyáshchiy",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "хрустя́щий"
+      },
+      "examples": [
+        {
+          "text": "У хлеба хрустящая корочка.",
+          "translation": "빵의 겉이 바삭해요.",
+          "pronunciation": "u khléba khrustyáshchaya kórochka."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cooking-taste-texture-7",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "мягкий",
+      "translation": "부드럽다",
+      "pronunciation": "myágkiy",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "мя́гкий"
+      },
+      "examples": [
+        {
+          "text": "Хлеб очень мягкий.",
+          "translation": "빵이 아주 부드러워요.",
+          "pronunciation": "khleb óchen' myágkiy."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cooking-taste-texture-8",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "нежный",
+      "translation": "연하다·부드럽다",
+      "pronunciation": "nézhnyy",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "не́жный"
+      },
+      "examples": [
+        {
+          "text": "Мясо очень нежное.",
+          "translation": "고기가 아주 부드러워요.",
+          "pronunciation": "myáso óchen' nézhnoye."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cooking-taste-texture-9",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "жёсткий",
+      "translation": "질기다·딱딱하다",
+      "pronunciation": "zhyóstkiy",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "жёсткий"
+      },
+      "examples": [
+        {
+          "text": "Это мясо немного жёсткое.",
+          "translation": "이 고기는 조금 질겨요.",
+          "pronunciation": "éto myáso nemnógo zhyóstkoye."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cooking-taste-texture-10",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "недоваренный",
+      "translation": "덜 삶아 익힌",
+      "pronunciation": "nedovárennyy",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "недова́ренный"
+      },
+      "examples": [
+        {
+          "text": "Кажется, рис недоваренный.",
+          "translation": "밥이 덜 익은 것 같아요.",
+          "pronunciation": "kázhetsya, ris nedovárennyy."
+        }
+      ]
+    }
+  ]
+}

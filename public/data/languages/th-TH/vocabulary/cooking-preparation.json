@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-cooking-preparation",
+  "title": "조리 방법·재료 손질",
+  "level": "A2",
+  "description": "조리 방법·재료 손질 어휘와 실제 주문·조리에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "th-vocabulary-cooking-preparation-1",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ต้ม",
+      "translation": "삶다·끓이다",
+      "pronunciation": "dtôm",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ช่วยต้มมันฝรั่งให้หน่อยค่ะ",
+          "translation": "감자를 삶아 주세요.",
+          "pronunciation": "chûai dtôm man-fà-ràng hâi nɔ̀i khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cooking-preparation-2",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "นึ่ง",
+      "translation": "찌다",
+      "pronunciation": "nʉ̂ng",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอปลานึ่งค่ะ",
+          "translation": "찐 생선 주세요.",
+          "pronunciation": "khɔ̌ɔ bplaa nʉ̂ng khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cooking-preparation-3",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ย่าง",
+      "translation": "굽다",
+      "pronunciation": "yâang",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ย่างเห็ดให้หน่อยได้ไหมคะ",
+          "translation": "버섯을 구워 주실 수 있나요?",
+          "pronunciation": "yâang hèt hâi nɔ̀i dâi mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cooking-preparation-4",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ทอด",
+      "translation": "튀기다",
+      "pronunciation": "thɔ̂ɔt",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "จานนี้ทอดใช่ไหมคะ",
+          "translation": "이 요리는 튀긴 거죠?",
+          "pronunciation": "jaan níi thɔ̂ɔt châi mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cooking-preparation-5",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ผัด",
+      "translation": "볶다",
+      "pronunciation": "phàt",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอผัดผักใส่กระเทียมค่ะ",
+          "translation": "마늘을 넣은 채소볶음 주세요.",
+          "pronunciation": "khɔ̌ɔ phàt phàk sài grà-thiam khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cooking-preparation-6",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ตุ๋น",
+      "translation": "약한 불로 푹 끓이다",
+      "pronunciation": "dtǔn",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ต้องตุ๋นนานเท่าไหร่คะ",
+          "translation": "얼마나 오래 푹 끓여야 하나요?",
+          "pronunciation": "dtɔ̂ng dtǔn naan thâo-rài khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cooking-preparation-7",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ปอกเปลือก",
+      "translation": "껍질을 벗기다",
+      "pronunciation": "bpɔ̀ɔk bplʉ̀ak",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ช่วยปอกเปลือกมะม่วงให้หน่อยค่ะ",
+          "translation": "망고 껍질을 벗겨 주세요.",
+          "pronunciation": "chûai bpɔ̀ɔk bplʉ̀ak má-mûang hâi nɔ̀i khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cooking-preparation-8",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "หั่นบาง ๆ",
+      "translation": "얇게 썰다",
+      "pronunciation": "hàn baang baang",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ช่วยหั่นหมูบาง ๆ ให้หน่อยค่ะ",
+          "translation": "돼지고기를 얇게 썰어 주세요.",
+          "pronunciation": "chûai hàn mǔu baang baang hâi nɔ̀i khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cooking-preparation-9",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "สับ",
+      "translation": "잘게 다지다",
+      "pronunciation": "sàp",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "สับกระเทียมให้ละเอียดค่ะ",
+          "translation": "마늘을 곱게 다져 주세요.",
+          "pronunciation": "sàp grà-thiam hâi lá-ìat khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cooking-preparation-10",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ลวก",
+      "translation": "데치다",
+      "pronunciation": "lûak",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอผักลวกค่ะ",
+          "translation": "데친 채소 주세요.",
+          "pronunciation": "khɔ̌ɔ phàk lûak khâ"
+        }
+      ]
+    }
+  ]
+}

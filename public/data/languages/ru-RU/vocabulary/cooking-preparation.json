@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-cooking-preparation",
+  "title": "조리 방법·재료 손질",
+  "level": "A2",
+  "description": "조리 방법·재료 손질 어휘와 실제 주문·조리에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-cooking-preparation-1",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "варить",
+      "translation": "삶다·끓여 익히다",
+      "pronunciation": "varít'",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "вари́ть"
+      },
+      "examples": [
+        {
+          "text": "Сколько нужно варить картошку?",
+          "translation": "감자를 얼마나 오래 삶아야 하나요?",
+          "pronunciation": "skól'ko núzhno varít' kartóshku?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cooking-preparation-2",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "готовить на пару",
+      "translation": "찌다",
+      "pronunciation": "gotóvit' na parú",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "гото́вить на пару́"
+      },
+      "examples": [
+        {
+          "text": "Можно приготовить овощи на пару?",
+          "translation": "채소를 쪄 주실 수 있나요?",
+          "pronunciation": "mózhno prigotóvit' óvoshchi na parú?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cooking-preparation-3",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "жарить на гриле",
+      "translation": "석쇠에 굽다",
+      "pronunciation": "zhárit' na gríle",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "жа́рить на гри́ле"
+      },
+      "examples": [
+        {
+          "text": "Можно пожарить грибы на гриле?",
+          "translation": "버섯을 석쇠에 구워 주실 수 있나요?",
+          "pronunciation": "mózhno pozhárit' gribý na gríle?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cooking-preparation-4",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "жарить",
+      "translation": "기름에 지지다·볶다",
+      "pronunciation": "zhárit'",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "жа́рить"
+      },
+      "examples": [
+        {
+          "text": "На каком масле вы жарите картофель?",
+          "translation": "감자를 어떤 기름에 튀기거나 볶나요?",
+          "pronunciation": "na kakóm másle vy zhárite kartófel'?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cooking-preparation-5",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "жарить во фритюре",
+      "translation": "기름에 푹 담가 튀기다",
+      "pronunciation": "zhárit' vo frityúre",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "жа́рить во фритю́ре"
+      },
+      "examples": [
+        {
+          "text": "Эти пирожки жарят во фритюре?",
+          "translation": "이 피로시키는 기름에 푹 담가 튀기나요?",
+          "pronunciation": "éti pirozhkí zháryat vo frityúre?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cooking-preparation-6",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "запекать",
+      "translation": "오븐에 굽다",
+      "pronunciation": "zapekát'",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "запека́ть"
+      },
+      "examples": [
+        {
+          "text": "Сколько времени нужно запекать овощи?",
+          "translation": "채소를 얼마나 오래 구워야 하나요?",
+          "pronunciation": "skól'ko vrémeni núzhno zapekát' óvoshchi?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cooking-preparation-7",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "чистить",
+      "translation": "껍질을 벗기다·손질하다",
+      "pronunciation": "chístit'",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "чи́стить"
+      },
+      "examples": [
+        {
+          "text": "Можете почистить эту рыбу?",
+          "translation": "이 생선을 손질해 주실 수 있나요?",
+          "pronunciation": "mózhete pochístit' étu rýbu?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cooking-preparation-8",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "нарезать ломтиками",
+      "translation": "얇게 썰다",
+      "pronunciation": "narézat' lómtikami",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "наре́зать ло́мтиками"
+      },
+      "examples": [
+        {
+          "text": "Нарежьте сыр тонкими ломтиками, пожалуйста.",
+          "translation": "치즈를 얇게 썰어 주세요.",
+          "pronunciation": "narézh'te syr tónkimi lómtikami, pozháluysta."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cooking-preparation-9",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "мелко нарезать",
+      "translation": "잘게 썰다",
+      "pronunciation": "mélko narézat'",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "ме́лко наре́зать"
+      },
+      "examples": [
+        {
+          "text": "Нужно мелко нарезать лук.",
+          "translation": "양파를 잘게 썰어야 해요.",
+          "pronunciation": "núzhno mélko narézat' luk."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cooking-preparation-10",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "тушить",
+      "translation": "약한 불로 푹 익히다",
+      "pronunciation": "tushít'",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "туши́ть"
+      },
+      "examples": [
+        {
+          "text": "Я люблю тушить овощи с томатами.",
+          "translation": "채소를 토마토와 함께 푹 익히는 것을 좋아해요.",
+          "pronunciation": "ya lyublyú tushít' óvoshchi s tomátami."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-cooking-taste-texture",
+  "title": "맛·식감·음식 상태",
+  "level": "A2",
+  "description": "맛·식감·음식 상태 어휘와 실제 주문·조리에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "th-vocabulary-cooking-taste-texture-1",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "หวาน",
+      "translation": "달다",
+      "pronunciation": "wǎan",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ชานี้หวานมากค่ะ",
+          "translation": "이 차는 아주 달아요.",
+          "pronunciation": "chaa níi wǎan mâak khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cooking-taste-texture-2",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "เค็ม",
+      "translation": "짜다",
+      "pronunciation": "khem",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "แกงนี้เค็มไปหน่อยค่ะ",
+          "translation": "이 국은 조금 짜요.",
+          "pronunciation": "gɛɛng níi khem bpai nɔ̀i khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cooking-taste-texture-3",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "เปรี้ยว",
+      "translation": "시다",
+      "pronunciation": "bprîao",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "มะม่วงนี้เปรี้ยวไหมคะ",
+          "translation": "이 망고는 신가요?",
+          "pronunciation": "má-mûang níi bprîao mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cooking-taste-texture-4",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ขม",
+      "translation": "쓰다",
+      "pronunciation": "khǒm",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "กาแฟนี้ขมนิดหน่อยค่ะ",
+          "translation": "이 커피는 조금 써요.",
+          "pronunciation": "gaa-fɛɛ níi khǒm nít-nɔ̀i khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cooking-taste-texture-5",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "เผ็ด",
+      "translation": "맵다",
+      "pronunciation": "phèt",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ทำให้เผ็ดน้อยลงได้ไหมคะ",
+          "translation": "덜 맵게 만들어 주실 수 있나요?",
+          "pronunciation": "tham hâi phèt nɔ́ɔi long dâi mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cooking-taste-texture-6",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "กรอบ",
+      "translation": "바삭하다·아삭하다",
+      "pronunciation": "grɔ̀ɔp",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "กล้วยทอดนี้กรอบมากค่ะ",
+          "translation": "이 바나나튀김은 아주 바삭해요.",
+          "pronunciation": "glûai thɔ̂ɔt níi grɔ̀ɔp mâak khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cooking-taste-texture-7",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "หนึบ",
+      "translation": "쫀득하다",
+      "pronunciation": "nʉ̀p",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขนมนี้หนึบดีค่ะ",
+          "translation": "이 간식은 쫀득한 식감이 좋아요.",
+          "pronunciation": "khà-nǒm níi nʉ̀p dii khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cooking-taste-texture-8",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "นุ่ม",
+      "translation": "부드럽다",
+      "pronunciation": "nûm",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขนมปังนี้นุ่มมากค่ะ",
+          "translation": "이 빵은 아주 부드러워요.",
+          "pronunciation": "khà-nǒm-bpang níi nûm mâak khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cooking-taste-texture-9",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "เหนียว",
+      "translation": "질기다·끈기가 있다",
+      "pronunciation": "nǐao",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "เนื้อนี้เหนียวไปหน่อยค่ะ",
+          "translation": "이 고기는 조금 질겨요.",
+          "pronunciation": "nʉ́a níi nǐao bpai nɔ̀i khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cooking-taste-texture-10",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ไม่สุก",
+      "translation": "익지 않다",
+      "pronunciation": "mâi sùk",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "เหมือนข้าวยังไม่สุกค่ะ",
+          "translation": "밥이 아직 익지 않은 것 같아요.",
+          "pronunciation": "mʉ̌an khâao yang mâi sùk khâ"
+        }
+      ]
+    }
+  ]
+}
