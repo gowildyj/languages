@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-local-street-food-specialties",
+  "title": "지역 음식·길거리 음식",
+  "level": "A2",
+  "description": "지역 음식·길거리 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-local-street-food-specialties-1",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "おでん",
+      "translation": "오뎅·일본식 어묵 등의 국물 조림",
+      "pronunciation": "oden",
+      "examples": [
+        {
+          "text": "おでんの大根を一つください。",
+          "translation": "오뎅의 무 한 개 주세요.",
+          "pronunciation": "oden no daikon o hitotsu kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-local-street-food-specialties-2",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "たい焼き",
+      "translation": "타이야키·붕어빵과 비슷한 도미빵",
+      "pronunciation": "たいやき · taiyaki",
+      "examples": [
+        {
+          "text": "たい焼きはあんこ入りですか。",
+          "translation": "타이야키에 팥소가 들어 있나요?",
+          "pronunciation": "taiyaki wa anko iri desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-local-street-food-specialties-3",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "焼き鳥",
+      "translation": "야키토리·닭꼬치",
+      "pronunciation": "やきとり · yakitori",
+      "examples": [
+        {
+          "text": "焼き鳥は塩とたれ、どちらがありますか。",
+          "translation": "닭꼬치는 소금 맛과 양념 맛 중 어느 것이 있나요?",
+          "pronunciation": "yakitori wa shio to tare, dochira ga arimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-local-street-food-specialties-4",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "唐揚げ",
+      "translation": "가라아게·일본식 튀김",
+      "pronunciation": "からあげ · karaage",
+      "examples": [
+        {
+          "text": "唐揚げは揚げたてですか。",
+          "translation": "가라아게는 갓 튀겼나요?",
+          "pronunciation": "karaage wa agetate desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-local-street-food-specialties-5",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "串カツ",
+      "translation": "쿠시카츠·꼬치튀김",
+      "pronunciation": "くしカツ · kushikatsu",
+      "examples": [
+        {
+          "text": "野菜の串カツだけ注文できますか。",
+          "translation": "채소 꼬치튀김만 주문할 수 있나요?",
+          "pronunciation": "yasai no kushikatsu dake chūmon dekimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-local-street-food-specialties-6",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "いなり寿司",
+      "translation": "유부초밥",
+      "pronunciation": "いなりずし · inarizushi",
+      "examples": [
+        {
+          "text": "いなり寿司を三個ください。",
+          "translation": "유부초밥 세 개 주세요.",
+          "pronunciation": "inarizushi o sanko kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-local-street-food-specialties-7",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "だし巻き卵",
+      "translation": "다시마키타마고·육수 달걀말이",
+      "pronunciation": "だしまきたまご · dashimaki tamago",
+      "examples": [
+        {
+          "text": "だし巻き卵にかつおだしを使っていますか。",
+          "translation": "달걀말이에 가쓰오 육수를 사용하나요?",
+          "pronunciation": "dashimaki tamago ni katsuo dashi o tsukatte imasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-local-street-food-specialties-8",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "肉まん",
+      "translation": "니쿠만·고기 찐빵",
+      "pronunciation": "にくまん · nikuman",
+      "examples": [
+        {
+          "text": "肉まんはまだ温かいですか。",
+          "translation": "고기 찐빵은 아직 따뜻한가요?",
+          "pronunciation": "nikuman wa mada atatakai desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-local-street-food-specialties-9",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "みたらし団子",
+      "translation": "미타라시 당고·간장 시럽 경단",
+      "pronunciation": "みたらしだんご · mitarashi dango",
+      "examples": [
+        {
+          "text": "みたらし団子を一本ください。",
+          "translation": "미타라시 당고 한 꼬치 주세요.",
+          "pronunciation": "mitarashi dango o ippon kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-local-street-food-specialties-10",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "焼き芋",
+      "translation": "군고구마",
+      "pronunciation": "やきいも · yakiimo",
+      "examples": [
+        {
+          "text": "この焼き芋は量り売りですか。",
+          "translation": "이 군고구마는 무게로 판매하나요?",
+          "pronunciation": "kono yakiimo wa hakariuri desu ka."
+        }
+      ]
+    }
+  ]
+}

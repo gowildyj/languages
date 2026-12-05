@@ -1,0 +1,429 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-local-street-food-specialties",
+  "title": "현지 음식·길거리 음식",
+  "level": "A2",
+  "description": "현지 음식·길거리 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-1",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "煎饼果子",
+      "translation": "젠빙궈쯔·톈진식 속채움 전병",
+      "pronunciation": "jiānbing guǒzi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiānbing guǒzi",
+        "measureWord": "套"
+      },
+      "examples": [
+        {
+          "text": "来一套煎饼果子，不加鸡蛋。",
+          "translation": "젠빙궈쯔 하나 주세요. 달걀은 넣지 마세요.",
+          "pronunciation": "Lái yí tào jiānbing guǒzi, bù jiā jīdàn."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-2",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "油条",
+      "translation": "유탸오·길쭉한 튀김 빵",
+      "pronunciation": "yóutiáo",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yóutiáo",
+        "measureWord": "根"
+      },
+      "examples": [
+        {
+          "text": "油条是刚炸的吗？",
+          "translation": "유탸오는 방금 튀겼나요?",
+          "pronunciation": "Yóutiáo shì gāng zhá de ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-3",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "肉夹馍",
+      "translation": "러우자모·고기 속 빵",
+      "pronunciation": "ròujiāmó",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ròujiāmó",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "肉夹馍里面是什么肉？",
+          "translation": "러우자모에 어떤 고기가 들어 있나요?",
+          "pronunciation": "Ròujiāmó lǐmian shì shénme ròu?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-4",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "凉皮",
+      "translation": "량피·차갑게 무친 전분 면",
+      "pronunciation": "liángpí",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "liángpí",
+        "measureWord": "份"
+      },
+      "examples": [
+        {
+          "text": "凉皮可以不放辣椒油吗？",
+          "translation": "량피에 고추기름을 넣지 않을 수 있나요?",
+          "pronunciation": "Liángpí kěyǐ bú fàng làjiāoyóu ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-5",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "麻辣烫",
+      "translation": "마라탕",
+      "pronunciation": "málàtàng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "málàtàng",
+        "measureWord": "碗"
+      },
+      "examples": [
+        {
+          "text": "麻辣烫有素汤底吗？",
+          "translation": "마라탕에 채식 육수가 있나요?",
+          "pronunciation": "Málàtàng yǒu sù tāngdǐ ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-6",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "煎饺",
+      "translation": "군만두",
+      "pronunciation": "jiānjiǎo",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiānjiǎo",
+        "measureWord": "份"
+      },
+      "examples": [
+        {
+          "text": "煎饺一份有几个？",
+          "translation": "군만두는 1인분에 몇 개 나오나요?",
+          "pronunciation": "Jiānjiǎo yí fèn yǒu jǐ ge?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-7",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "小笼包",
+      "translation": "샤오롱바오·작은 찜통 만두",
+      "pronunciation": "xiǎolóngbāo",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiǎolóngbāo",
+        "measureWord": "笼"
+      },
+      "examples": [
+        {
+          "text": "来一笼小笼包。",
+          "translation": "샤오롱바오 한 찜통 주세요.",
+          "pronunciation": "Lái yì lóng xiǎolóngbāo."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-8",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "生煎包",
+      "translation": "성젠바오·바닥을 구운 찐빵형 만두",
+      "pronunciation": "shēngjiānbāo",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shēngjiānbāo",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "生煎包是什么馅儿的？",
+          "translation": "성젠바오의 속재료는 무엇인가요?",
+          "pronunciation": "Shēngjiānbāo shì shénme xiànr de?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-9",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "馄饨",
+      "translation": "훈툰·완탕",
+      "pronunciation": "húntun",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "húntun",
+        "measureWord": "碗"
+      },
+      "examples": [
+        {
+          "text": "馄饨有虾仁馅儿的吗？",
+          "translation": "새우 속이 든 훈툰이 있나요?",
+          "pronunciation": "Húntun yǒu xiārén xiànr de ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-10",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "烧饼",
+      "translation": "샤오빙·구운 밀가루 빵",
+      "pronunciation": "shāobing",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shāobing",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "这个烧饼有馅儿吗？",
+          "translation": "이 샤오빙에 속이 들어 있나요?",
+          "pronunciation": "Zhège shāobing yǒu xiànr ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-11",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "烤冷面",
+      "translation": "카오렁몐·철판에 구운 면 요리",
+      "pronunciation": "kǎolěngmiàn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kǎolěngmiàn",
+        "measureWord": "份"
+      },
+      "examples": [
+        {
+          "text": "烤冷面能不加火腿肠吗？",
+          "translation": "카오렁몐에 소시지를 넣지 않을 수 있나요?",
+          "pronunciation": "Kǎolěngmiàn néng bù jiā huǒtuǐcháng ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-12",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "糖葫芦",
+      "translation": "탕후루·설탕 코팅 과일 꼬치",
+      "pronunciation": "tánghúlu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tánghúlu",
+        "measureWord": "串"
+      },
+      "examples": [
+        {
+          "text": "来一串山楂糖葫芦。",
+          "translation": "산사 열매 탕후루 한 꼬치 주세요.",
+          "pronunciation": "Lái yí chuàn shānzhā tánghúlu."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-13",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "烤串",
+      "translation": "꼬치구이",
+      "pronunciation": "kǎochuàn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kǎochuàn",
+        "measureWord": "串"
+      },
+      "examples": [
+        {
+          "text": "这些烤串能分开烤吗？",
+          "translation": "이 꼬치들을 따로 구울 수 있나요?",
+          "pronunciation": "Zhèxiē kǎochuàn néng fēnkāi kǎo ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-14",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "豆腐脑",
+      "translation": "더우푸나오·부드러운 순두부 요리",
+      "pronunciation": "dòufunǎo",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dòufunǎo",
+        "measureWord": "碗"
+      },
+      "examples": [
+        {
+          "text": "豆腐脑有甜的还是咸的？",
+          "translation": "더우푸나오는 단맛인가요, 짠맛인가요?",
+          "pronunciation": "Dòufunǎo yǒu tián de háishi xián de?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-15",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "锅贴",
+      "translation": "궈톄·바닥을 바삭하게 구운 만두",
+      "pronunciation": "guōtiē",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "guōtiē",
+        "measureWord": "份"
+      },
+      "examples": [
+        {
+          "text": "锅贴可以打包吗？",
+          "translation": "궈톄를 포장할 수 있나요?",
+          "pronunciation": "Guōtiē kěyǐ dǎbāo ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-16",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "鲅鱼饺子",
+      "translation": "삼치 만두·산둥 연해 지역 음식",
+      "pronunciation": "bàyú jiǎozi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bàyú jiǎozi",
+        "measureWord": "份"
+      },
+      "examples": [
+        {
+          "text": "鲅鱼饺子是手工包的吗？",
+          "translation": "삼치 만두는 손으로 빚은 건가요?",
+          "pronunciation": "Bàyú jiǎozi shì shǒugōng bāo de ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-17",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "海菜包子",
+      "translation": "해초 찐빵·산둥 연해 지역 음식",
+      "pronunciation": "hǎicài bāozi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎicài bāozi",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "海菜包子里面还有肉吗？",
+          "translation": "해초 찐빵에 고기도 들어 있나요?",
+          "pronunciation": "Hǎicài bāozi lǐmian hái yǒu ròu ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-18",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "炸酱面",
+      "translation": "자장몐·중국식 장 비빔면",
+      "pronunciation": "zhájiàngmiàn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhájiàngmiàn",
+        "measureWord": "碗"
+      },
+      "examples": [
+        {
+          "text": "炸酱面有不放肉的做法吗？",
+          "translation": "자장몐을 고기 없이 만드는 방법도 있나요?",
+          "pronunciation": "Zhájiàngmiàn yǒu bú fàng ròu de zuòfǎ ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-19",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "葱油饼",
+      "translation": "파기름 전병",
+      "pronunciation": "cōngyóubǐng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cōngyóubǐng",
+        "measureWord": "张"
+      },
+      "examples": [
+        {
+          "text": "葱油饼是现做的吗？",
+          "translation": "파기름 전병은 주문 즉시 만드나요?",
+          "pronunciation": "Cōngyóubǐng shì xiàn zuò de ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-local-street-food-specialties-20",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "烤红薯",
+      "translation": "군고구마",
+      "pronunciation": "kǎo hóngshǔ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kǎo hóngshǔ",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "烤红薯是按斤卖的吗？",
+          "translation": "군고구마는 무게 단위로 파나요?",
+          "pronunciation": "Kǎo hóngshǔ shì àn jīn mài de ma?"
+        }
+      ]
+    }
+  ]
+}

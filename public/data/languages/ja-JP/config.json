@@ -255,6 +255,32 @@
             "shopping",
             "restaurant"
           ]
+        },
+        {
+          "id": "ja-vocabulary-local-street-food-basics",
+          "title": "기본 현지 음식",
+          "level": "A1",
+          "description": "기본 현지 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+          "path": "data/languages/ja-JP/vocabulary/local-street-food-basics.json",
+          "count": 10,
+          "examples": 10,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
+        },
+        {
+          "id": "ja-vocabulary-local-street-food-specialties",
+          "title": "지역 음식·길거리 음식",
+          "level": "A2",
+          "description": "지역 음식·길거리 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+          "path": "data/languages/ja-JP/vocabulary/local-street-food-specialties.json",
+          "count": 10,
+          "examples": 10,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
         }
       ]
     },

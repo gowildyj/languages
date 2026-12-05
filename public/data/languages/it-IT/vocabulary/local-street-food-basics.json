@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "it-vocabulary-local-street-food-basics",
+  "title": "기본 현지 음식",
+  "level": "A1",
+  "description": "기본 현지 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "it-vocabulary-local-street-food-basics-1",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la pizza margherita",
+      "translation": "마르게리타 피자",
+      "pronunciation": "/la ˈpittsa marɡeˈrita/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Una pizza margherita, per favore.",
+          "translation": "마르게리타 피자 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-local-street-food-basics-2",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la focaccia",
+      "translation": "포카치아",
+      "pronunciation": "/la foˈkattʃa/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Vorrei un pezzo di focaccia.",
+          "translation": "포카치아 한 조각 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-local-street-food-basics-3",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il panino",
+      "translation": "파니노·샌드위치",
+      "pronunciation": "/il paˈnino/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Un panino al formaggio da portare via.",
+          "translation": "치즈 샌드위치 하나 포장해 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-local-street-food-basics-4",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "gli gnocchi",
+      "translation": "뇨키",
+      "pronunciation": "/ʎi ˈɲɔkki/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "gli"
+      },
+      "examples": [
+        {
+          "text": "Avete gli gnocchi al pomodoro?",
+          "translation": "토마토 소스 뇨키가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-local-street-food-basics-5",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le lasagne",
+      "translation": "라자냐",
+      "pronunciation": "/le laˈzaɲɲe/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Le lasagne contengono carne?",
+          "translation": "라자냐에 고기가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-local-street-food-basics-6",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il risotto",
+      "translation": "리소토",
+      "pronunciation": "/il riˈzɔtto/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Vorrei un risotto ai funghi.",
+          "translation": "버섯 리소토 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-local-street-food-basics-7",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "i ravioli",
+      "translation": "라비올리",
+      "pronunciation": "/i raˈvjɔli/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "i"
+      },
+      "examples": [
+        {
+          "text": "Di che cosa sono ripieni i ravioli?",
+          "translation": "라비올리의 속재료는 무엇인가요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-local-street-food-basics-8",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la bruschetta",
+      "translation": "브루스케타·구운 빵 요리",
+      "pronunciation": "/la bruˈsketta/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Una bruschetta al pomodoro, per favore.",
+          "translation": "토마토 브루스케타 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-local-street-food-basics-9",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il gelato",
+      "translation": "젤라토",
+      "pronunciation": "/il dʒeˈlato/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Vorrei un gelato al pistacchio.",
+          "translation": "피스타치오 젤라토 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-local-street-food-basics-10",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il tiramisù",
+      "translation": "티라미수",
+      "pronunciation": "/il tiramiˈsu/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Il tiramisù contiene uova crude?",
+          "translation": "티라미수에 날달걀이 들어 있나요?"
+        }
+      ]
+    }
+  ]
+}

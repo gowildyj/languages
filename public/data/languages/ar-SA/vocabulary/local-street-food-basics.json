@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-local-street-food-basics",
+  "title": "기본 현지 음식",
+  "level": "A1",
+  "description": "기본 현지 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-local-street-food-basics-1",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "فلافل",
+      "translation": "팔라펠·콩 반죽 튀김",
+      "pronunciation": "falāfil",
+      "examples": [
+        {
+          "text": "أريد شطيرة فلافل.",
+          "translation": "팔라펠 샌드위치 주세요.",
+          "pronunciation": "urīdu shaṭīrat falāfil."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-local-street-food-basics-2",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "شاورما",
+      "translation": "샤와르마",
+      "pronunciation": "shāwarmā",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "أريد شاورما دجاج.",
+          "translation": "닭고기 샤와르마 주세요.",
+          "pronunciation": "urīdu shāwarmā dajāj."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-local-street-food-basics-3",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "كباب",
+      "translation": "케밥·고기 구이",
+      "pronunciation": "kabāb",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل عندكم كباب لحم؟",
+          "translation": "고기 케밥이 있나요?",
+          "pronunciation": "hal ʿindakum kabāb laḥm?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-local-street-food-basics-4",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "كبسة",
+      "translation": "캅사·사우디식 향신료 밥 요리",
+      "pronunciation": "kabsa",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "أريد كبسة بالدجاج.",
+          "translation": "닭고기 캅사 주세요.",
+          "pronunciation": "urīdu kabsa bid-dajāj."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-local-street-food-basics-5",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "مندي",
+      "translation": "만디·고기와 향신료 밥 요리",
+      "pronunciation": "mandī",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل المندي بالدجاج أم باللحم؟",
+          "translation": "만디는 닭고기인가요, 다른 고기인가요?",
+          "pronunciation": "hal al-mandī bid-dajāj am bil-laḥm?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-local-street-food-basics-6",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "فتوش",
+      "translation": "파투시·빵 채소 샐러드",
+      "pronunciation": "fattūsh",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد طبق فتوش.",
+          "translation": "파투시 한 접시 주세요.",
+          "pronunciation": "urīdu ṭabaq fattūsh."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-local-street-food-basics-7",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "تبولة",
+      "translation": "타불레·파슬리 샐러드",
+      "pronunciation": "tabbūla",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "هل التبولة طازجة؟",
+          "translation": "타불레는 신선한가요?",
+          "pronunciation": "hal at-tabbūla ṭāzija?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-local-street-food-basics-8",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "سمبوسة",
+      "translation": "삼부사·속을 채운 튀김 만두",
+      "pronunciation": "sambūsa",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "هل عندكم سمبوسة بالجبن؟",
+          "translation": "치즈 삼부사가 있나요?",
+          "pronunciation": "hal ʿindakum sambūsa bil-jubn?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-local-street-food-basics-9",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "فتة",
+      "translation": "파타·빵을 넣은 요리",
+      "pronunciation": "fatta",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "هل الفتة تحتوي على لحم؟",
+          "translation": "파타에 고기가 들어 있나요?",
+          "pronunciation": "hal al-fatta taḥtawī ʿalā laḥm?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-local-street-food-basics-10",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "كنافة",
+      "translation": "쿠나파·치즈 등을 넣은 디저트",
+      "pronunciation": "kunāfa",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "أريد قطعة كنافة.",
+          "translation": "쿠나파 한 조각 주세요.",
+          "pronunciation": "urīdu qiṭʿat kunāfa."
+        }
+      ]
+    }
+  ]
+}

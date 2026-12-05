@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-vocabulary-local-street-food-specialties",
+  "title": "지역 음식·길거리 음식",
+  "level": "A2",
+  "description": "지역 음식·길거리 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "fr-vocabulary-local-street-food-specialties-1",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le sandwich jambon-beurre",
+      "translation": "햄 버터 바게트 샌드위치",
+      "pronunciation": "/lə sɑ̃dwitʃ ʒɑ̃bɔ̃ bœʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Vous avez encore des sandwichs jambon-beurre ?",
+          "translation": "햄 버터 샌드위치가 아직 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-local-street-food-specialties-2",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la pissaladière",
+      "translation": "피살라디에르·양파 타르트",
+      "pronunciation": "/la pisaladjɛʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "La pissaladière contient-elle des anchois ?",
+          "translation": "피살라디에르에 멸치가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-local-street-food-specialties-3",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la socca",
+      "translation": "소카·병아리콩 가루 전병",
+      "pronunciation": "/la sɔka/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "La socca est-elle préparée à la minute ?",
+          "translation": "소카는 주문 즉시 만드나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-local-street-food-specialties-4",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la flammekueche",
+      "translation": "플라메퀴슈·알자스식 얇은 타르트",
+      "pronunciation": "/la flamkœʃ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Vous pouvez faire une flammekueche sans lardons ?",
+          "translation": "베이컨 없이 플라메퀴슈를 만들어 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-local-street-food-specialties-5",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le cassoulet",
+      "translation": "카술레·흰콩 고기 스튜",
+      "pronunciation": "/lə kasulɛ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Quelles viandes y a-t-il dans le cassoulet ?",
+          "translation": "카술레에 어떤 고기가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-local-street-food-specialties-6",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le bœuf bourguignon",
+      "translation": "뵈프 부르기뇽·소고기 와인 스튜",
+      "pronunciation": "/lə bœf buʁɡiɲɔ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Le bœuf bourguignon est servi avec quoi ?",
+          "translation": "뵈프 부르기뇽에는 무엇이 곁들여 나오나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-local-street-food-specialties-7",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "les moules-frites",
+      "translation": "홍합과 감자튀김",
+      "pronunciation": "/le mul fʁit/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "les"
+      },
+      "examples": [
+        {
+          "text": "Une portion de moules-frites pour deux, c’est possible ?",
+          "translation": "홍합과 감자튀김 한 접시를 둘이 나눠 먹어도 될까요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-local-street-food-specialties-8",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le pan bagnat",
+      "translation": "팡 바냐·니스식 샌드위치",
+      "pronunciation": "/lə pɑ̃ baɲa/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Le pan bagnat contient du thon ?",
+          "translation": "팡 바냐에 참치가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-local-street-food-specialties-9",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "les châtaignes grillées",
+      "translation": "군밤",
+      "pronunciation": "/le ʃatɛɲ ɡʁije/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "les"
+      },
+      "examples": [
+        {
+          "text": "Un cornet de châtaignes grillées, s’il vous plaît.",
+          "translation": "군밤 한 봉지 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-local-street-food-specialties-10",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le far breton",
+      "translation": "파르 브르통·브르타뉴식 구운 커스터드",
+      "pronunciation": "/lə faʁ bʁətɔ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Ce far breton est-il aux pruneaux ?",
+          "translation": "이 파르 브르통에 말린 자두가 들어 있나요?"
+        }
+      ]
+    }
+  ]
+}

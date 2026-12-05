@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-local-street-food-specialties",
+  "title": "지역 음식·길거리 음식",
+  "level": "A2",
+  "description": "지역 음식·길거리 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-local-street-food-specialties-1",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "вареники",
+      "translation": "바레니키·속을 채운 삶은 만두",
+      "pronunciation": "varéniki",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "варе́ники"
+      },
+      "examples": [
+        {
+          "text": "Есть вареники с картошкой?",
+          "translation": "감자 속 바레니키가 있나요?",
+          "pronunciation": "yest' varéniki s kartóshkoy?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-local-street-food-specialties-2",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "чебурек",
+      "translation": "체부레크·고기 속 튀김 반죽",
+      "pronunciation": "cheburék",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "чебуре́к",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Этот чебурек только что пожарили?",
+          "translation": "이 체부레크는 방금 튀겼나요?",
+          "pronunciation": "étot cheburék tól'ko shto pozhárili?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-local-street-food-specialties-3",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "беляш",
+      "translation": "벨랴시·고기 속 튀김 빵",
+      "pronunciation": "belyásh",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "беля́ш",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Сколько стоит один беляш?",
+          "translation": "벨랴시 하나에 얼마인가요?",
+          "pronunciation": "skól'ko stóit odín belyásh?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-local-street-food-specialties-4",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "драники",
+      "translation": "드라니키·감자 전병",
+      "pronunciation": "drániki",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "дра́ники"
+      },
+      "examples": [
+        {
+          "text": "Можно драники без мясной начинки?",
+          "translation": "고기 속 없는 드라니키를 주실 수 있나요?",
+          "pronunciation": "mózhno drániki bez myasnóy nachínki?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-local-street-food-specialties-5",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "окрошка",
+      "translation": "오크로시카·차가운 수프",
+      "pronunciation": "okróshka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "окро́шка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Окрошка на квасе или на кефире?",
+          "translation": "오크로시카는 크바스와 케피르 중 무엇으로 만들었나요?",
+          "pronunciation": "okróshka na kváse íli na kefíre?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-local-street-food-specialties-6",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "солянка",
+      "translation": "솔랸카·새콤짭짤한 수프",
+      "pronunciation": "solyánka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "соля́нка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Есть грибная солянка без мяса?",
+          "translation": "고기 없는 버섯 솔랸카가 있나요?",
+          "pronunciation": "yest' gribnáya solyánka bez myása?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-local-street-food-specialties-7",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "голубцы",
+      "translation": "골룹치·양배추 속채움 요리",
+      "pronunciation": "golubtsý",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "голубцы́"
+      },
+      "examples": [
+        {
+          "text": "Голубцы с мясом или с овощами?",
+          "translation": "골룹치는 고기 속인가요, 채소 속인가요?",
+          "pronunciation": "golubtsý s myásom íli s ovoshchámi?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-local-street-food-specialties-8",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "хачапури",
+      "translation": "하차푸리·조지아식 치즈 빵",
+      "pronunciation": "khachapúri",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "хачапу́ри"
+      },
+      "examples": [
+        {
+          "text": "Можно хачапури без яйца сверху?",
+          "translation": "위에 달걀을 올리지 않은 하차푸리를 주실 수 있나요?",
+          "pronunciation": "mózhno khachapúri bez yaytsá svérkhu?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-local-street-food-specialties-9",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "пышка",
+      "translation": "피시카·러시아식 도넛",
+      "pronunciation": "pýshka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "пы́шка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Две пышки с сахарной пудрой, пожалуйста.",
+          "translation": "슈거파우더를 뿌린 피시카 두 개 주세요.",
+          "pronunciation": "dve pýshki s sákharnoy púdroy, pozháluysta."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-local-street-food-specialties-10",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "медовик",
+      "translation": "메도비크·꿀 케이크",
+      "pronunciation": "medovík",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "медови́к",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Мне кусочек медовика с чаем.",
+          "translation": "차와 메도비크 한 조각 주세요.",
+          "pronunciation": "mne kusóchek medoviká s cháyem."
+        }
+      ]
+    }
+  ]
+}

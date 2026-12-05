@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-local-street-food-specialties",
+  "title": "지역 음식·길거리 음식",
+  "level": "A2",
+  "description": "지역 음식·길거리 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "th-vocabulary-local-street-food-specialties-1",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ผัดซีอิ๊ว",
+      "translation": "팟씨이우·간장 볶음면",
+      "pronunciation": "phàt sii-íu",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอผัดซีอิ๊วไม่ใส่ไข่ค่ะ",
+          "translation": "달걀 없는 간장 볶음면 주세요.",
+          "pronunciation": "khɔ̌ɔ phàt sii-íu mâi sài khài khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-local-street-food-specialties-2",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ก๋วยเตี๋ยวเรือ",
+      "translation": "꾸어이띠아오 르아·보트 누들",
+      "pronunciation": "gǔai-dtǐao rʉa",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ก๋วยเตี๋ยวเรือชามละเท่าไหร่คะ",
+          "translation": "보트 누들은 한 그릇에 얼마예요?",
+          "pronunciation": "gǔai-dtǐao rʉa chaam lá thâo-rài khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-local-street-food-specialties-3",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ข้าวซอย",
+      "translation": "카오소이·북부식 커리 국수",
+      "pronunciation": "khâao sɔɔi",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ข้าวซอยมีแบบไม่ใส่เนื้อสัตว์ไหมคะ",
+          "translation": "카오소이에 고기가 없는 종류가 있나요?",
+          "pronunciation": "khâao sɔɔi mii bɛ̀ɛp mâi sài nʉ́a sàt mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-local-street-food-specialties-4",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "โรตี",
+      "translation": "로띠·얇은 반죽 구이",
+      "pronunciation": "roo-dtii",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอโรตีไม่ราดนมข้นหวานค่ะ",
+          "translation": "연유를 뿌리지 않은 로띠 주세요.",
+          "pronunciation": "khɔ̌ɔ roo-dtii mâi râat nom khôn wǎan khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-local-street-food-specialties-5",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ขนมครก",
+      "translation": "카놈크록·코코넛 쌀가루 과자",
+      "pronunciation": "khà-nǒm khrók",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขนมครกเพิ่งทำเสร็จใช่ไหมคะ",
+          "translation": "카놈크록은 방금 만든 거죠?",
+          "pronunciation": "khà-nǒm khrók phə̂ng tham sèt châi mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-local-street-food-specialties-6",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "กล้วยทอด",
+      "translation": "끌루아이 텃·바나나튀김",
+      "pronunciation": "glûai thɔ̂ɔt",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอกล้วยทอดหนึ่งถุงค่ะ",
+          "translation": "바나나튀김 한 봉지 주세요.",
+          "pronunciation": "khɔ̌ɔ glûai thɔ̂ɔt nʉ̀ng thǔng khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-local-street-food-specialties-7",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "หอยทอด",
+      "translation": "허이텃·조개 전병",
+      "pronunciation": "hɔ̌i thɔ̂ɔt",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "หอยทอดนี้ใช้หอยชนิดไหนคะ",
+          "translation": "이 조개 전병에는 어떤 조개를 사용하나요?",
+          "pronunciation": "hɔ̌i thɔ̂ɔt níi chái hɔ̌i chá-nít nǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-local-street-food-specialties-8",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ลูกชิ้นปิ้ง",
+      "translation": "룩친삥·미트볼 꼬치구이",
+      "pronunciation": "lûuk-chín bpîng",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอลูกชิ้นปิ้งไม่ราดน้ำจิ้มค่ะ",
+          "translation": "소스를 뿌리지 않은 미트볼 꼬치 주세요.",
+          "pronunciation": "khɔ̌ɔ lûuk-chín bpîng mâi râat nám-jîm khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-local-street-food-specialties-9",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ไส้กรอกอีสาน",
+      "translation": "싸이끄럭 이산·동북부식 발효 소시지",
+      "pronunciation": "sâi-grɔ̀ɔk ii-sǎan",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ไส้กรอกอีสานนี้เปรี้ยวมากไหมคะ",
+          "translation": "이 이산 소시지는 많이 신가요?",
+          "pronunciation": "sâi-grɔ̀ɔk ii-sǎan níi bprîao mâak mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-local-street-food-specialties-10",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ขนมเบื้อง",
+      "translation": "카놈브앙·얇고 바삭한 태국식 과자",
+      "pronunciation": "khà-nǒm bʉ̂ang",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขนมเบื้องมีไส้หวานไหมคะ",
+          "translation": "카놈브앙에 달콤한 속이 든 종류가 있나요?",
+          "pronunciation": "khà-nǒm bʉ̂ang mii sâi wǎan mǎi khá"
+        }
+      ]
+    }
+  ]
+}

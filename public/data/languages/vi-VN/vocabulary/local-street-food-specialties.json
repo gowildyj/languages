@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-local-street-food-specialties",
+  "title": "지역 음식·길거리 음식",
+  "level": "A2",
+  "description": "지역 음식·길거리 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-local-street-food-specialties-1",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "bánh khọt",
+      "translation": "반콧·작은 쌀가루 전병",
+      "examples": [
+        {
+          "text": "Bánh khọt mới làm phải không?",
+          "translation": "반콧은 방금 만든 거죠?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-local-street-food-specialties-2",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "bánh bèo",
+      "translation": "반베오·작은 쌀가루 찜",
+      "examples": [
+        {
+          "text": "Bánh bèo có rắc tôm khô không?",
+          "translation": "반베오에 말린 새우를 뿌리나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-local-street-food-specialties-3",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "bánh bột lọc",
+      "translation": "반봇록·타피오카 만두",
+      "examples": [
+        {
+          "text": "Bánh bột lọc này có nhân tôm hay thịt?",
+          "translation": "이 만두는 새우 속인가요, 고기 속인가요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-local-street-food-specialties-4",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "bánh tráng nướng",
+      "translation": "반짱느엉·구운 라이스페이퍼",
+      "examples": [
+        {
+          "text": "Bánh tráng nướng có thể làm không trứng không?",
+          "translation": "반짱느엉을 달걀 없이 만들 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-local-street-food-specialties-5",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "bột chiên",
+      "translation": "봇찌엔·쌀가루 반죽 볶음",
+      "examples": [
+        {
+          "text": "Cho tôi một phần bột chiên, nước chấm để riêng nhé.",
+          "translation": "봇찌엔 1인분 주세요. 소스는 따로 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-local-street-food-specialties-6",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "bánh giò",
+      "translation": "반조·쌀가루 고기 찜",
+      "examples": [
+        {
+          "text": "Bánh giò này còn nóng không?",
+          "translation": "이 반조는 아직 따뜻한가요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-local-street-food-specialties-7",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "mì Quảng",
+      "translation": "미꽝·꽝남식 국수",
+      "examples": [
+        {
+          "text": "Mì Quảng có loại chay không?",
+          "translation": "미꽝에 채식 메뉴가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-local-street-food-specialties-8",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "cao lầu",
+      "translation": "까오러우·호이안식 면 요리",
+      "examples": [
+        {
+          "text": "Cao lầu này có thịt heo không?",
+          "translation": "이 까오러우에 돼지고기가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-local-street-food-specialties-9",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "chè",
+      "translation": "쩨·베트남식 달콤한 디저트",
+      "examples": [
+        {
+          "text": "Chè này có nước cốt dừa không?",
+          "translation": "이 쩨에 코코넛 밀크가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-local-street-food-specialties-10",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "bánh da lợn",
+      "translation": "반자런·겹겹이 쌓은 찐 떡",
+      "examples": [
+        {
+          "text": "Cho tôi hai miếng bánh da lợn.",
+          "translation": "반자런 두 조각 주세요."
+        }
+      ]
+    }
+  ]
+}

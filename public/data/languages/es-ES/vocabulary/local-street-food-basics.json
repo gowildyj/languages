@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-local-street-food-basics",
+  "title": "기본 현지 음식",
+  "level": "A1",
+  "description": "기본 현지 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "es-vocabulary-local-street-food-basics-1",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la paella",
+      "translation": "파에야",
+      "pronunciation": "/la paˈeʝa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Tenéis paella de verduras?",
+          "translation": "채소 파에야가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-local-street-food-basics-2",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la tortilla de patatas",
+      "translation": "스페인식 감자 오믈렛",
+      "pronunciation": "/la toɾˈtiʝa de paˈtatas/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Una ración de tortilla de patatas, por favor.",
+          "translation": "감자 오믈렛 한 접시 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-local-street-food-basics-3",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el gazpacho",
+      "translation": "가스파초·차가운 토마토 수프",
+      "pronunciation": "/el ɡaθˈpatʃo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿El gazpacho se sirve frío?",
+          "translation": "가스파초는 차갑게 나오나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-local-street-food-basics-4",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "las croquetas",
+      "translation": "크로케타·크로켓",
+      "pronunciation": "/las kɾoˈketas/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "las"
+      },
+      "examples": [
+        {
+          "text": "¿De qué son las croquetas?",
+          "translation": "크로케타의 속재료는 무엇인가요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-local-street-food-basics-5",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "las patatas bravas",
+      "translation": "파타타스 브라바스·매콤한 감자튀김",
+      "pronunciation": "/las paˈtatas ˈbɾaβas/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "las"
+      },
+      "examples": [
+        {
+          "text": "¿Podéis poner la salsa de las patatas bravas aparte?",
+          "translation": "파타타스 브라바스 소스를 따로 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-local-street-food-basics-6",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "los churros",
+      "translation": "추로스",
+      "pronunciation": "/los ˈtʃuros/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "los"
+      },
+      "examples": [
+        {
+          "text": "Quiero unos churros con chocolate.",
+          "translation": "초콜릿을 곁들인 추로스 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-local-street-food-basics-7",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el bocadillo",
+      "translation": "바게트 샌드위치",
+      "pronunciation": "/el bokaˈðiʝo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Un bocadillo de queso para llevar, por favor.",
+          "translation": "치즈 샌드위치 하나 포장해 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-local-street-food-basics-8",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la empanada",
+      "translation": "엠파나다·속을 채운 반죽 요리",
+      "pronunciation": "/la empaˈnaða/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Esta empanada lleva carne?",
+          "translation": "이 엠파나다에 고기가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-local-street-food-basics-9",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el pulpo a la gallega",
+      "translation": "갈리시아식 문어 요리",
+      "pronunciation": "/el ˈpulpo a la ɡaˈʝeɣa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Una ración de pulpo a la gallega para compartir.",
+          "translation": "갈리시아식 문어 한 접시를 나눠 먹을게요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-local-street-food-basics-10",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la ensaladilla rusa",
+      "translation": "스페인식 감자 마요네즈 샐러드",
+      "pronunciation": "/la ensalaˈðiʝa ˈrusa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿La ensaladilla rusa lleva atún?",
+          "translation": "감자 샐러드에 참치가 들어 있나요?"
+        }
+      ]
+    }
+  ]
+}

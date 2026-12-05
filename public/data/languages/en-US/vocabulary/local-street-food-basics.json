@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "en-vocabulary-local-street-food-basics",
+  "title": "기본 현지 음식",
+  "level": "A1",
+  "description": "기본 현지 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "en-vocabulary-local-street-food-basics-1",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "pancakes",
+      "translation": "팬케이크",
+      "pronunciation": "/ˈpænkeɪks/",
+      "examples": [
+        {
+          "text": "Can I get pancakes with maple syrup?",
+          "translation": "팬케이크에 메이플 시럽을 곁들여 주실래요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-local-street-food-basics-2",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "hash browns",
+      "translation": "해시브라운",
+      "pronunciation": "/hæʃ braʊnz/",
+      "examples": [
+        {
+          "text": "Are the hash browns crispy?",
+          "translation": "해시브라운은 바삭한가요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-local-street-food-basics-3",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "bagel",
+      "translation": "베이글",
+      "pronunciation": "/ˈbeɪɡəl/",
+      "examples": [
+        {
+          "text": "Could you toast my bagel?",
+          "translation": "제 베이글을 구워 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-local-street-food-basics-4",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "grilled cheese",
+      "translation": "그릴드 치즈 샌드위치",
+      "pronunciation": "/ɡrɪld tʃiːz/",
+      "examples": [
+        {
+          "text": "I'd like a grilled cheese, please.",
+          "translation": "그릴드 치즈 샌드위치 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-local-street-food-basics-5",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "mac and cheese",
+      "translation": "맥앤치즈",
+      "pronunciation": "/mæk ən tʃiːz/",
+      "examples": [
+        {
+          "text": "Does the mac and cheese contain bacon?",
+          "translation": "맥앤치즈에 베이컨이 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-local-street-food-basics-6",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "hot dog",
+      "translation": "핫도그",
+      "pronunciation": "/hɑːt dɔːɡ/",
+      "examples": [
+        {
+          "text": "Can I get a hot dog without mustard?",
+          "translation": "머스터드 없는 핫도그를 주실래요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-local-street-food-basics-7",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "cheeseburger",
+      "translation": "치즈버거",
+      "pronunciation": "/ˈtʃiːzbɜːrɡər/",
+      "examples": [
+        {
+          "text": "Does the cheeseburger come with fries?",
+          "translation": "치즈버거에 감자튀김이 함께 나오나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-local-street-food-basics-8",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "burrito",
+      "translation": "부리토",
+      "pronunciation": "/bəˈriːtoʊ/",
+      "examples": [
+        {
+          "text": "I'd like a bean burrito to go.",
+          "translation": "콩 부리토 하나 포장해 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-local-street-food-basics-9",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "taco",
+      "translation": "타코",
+      "pronunciation": "/ˈtɑːkoʊ/",
+      "examples": [
+        {
+          "text": "Can I get two tacos?",
+          "translation": "타코 두 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-local-street-food-basics-10",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "waffles",
+      "translation": "와플",
+      "pronunciation": "/ˈwɑːfəlz/",
+      "examples": [
+        {
+          "text": "Do the waffles come with fruit?",
+          "translation": "와플에 과일이 함께 나오나요?"
+        }
+      ]
+    }
+  ]
+}
