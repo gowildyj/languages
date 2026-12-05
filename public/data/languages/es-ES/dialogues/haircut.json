@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-haircut",
+  "title": "미용실에서 사진을 보여 주며 스타일 요청하기",
+  "level": "A2",
+  "description": "미용실에서 사진을 보여 주며 스타일 요청하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-haircut-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Qué te gustaría hacerte?",
+      "translation": "어떤 스타일로 하고 싶으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-haircut-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Quiero un corte parecido al de esta foto.",
+      "translation": "이 사진과 비슷하게 자르고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-haircut-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿También quieres cortar el flequillo?",
+      "translation": "앞머리도 자르고 싶으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-haircut-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Solo un poco, que no me tape los ojos.",
+      "translation": "조금만요. 눈을 가리지 않게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-haircut-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vale, empezamos por los laterales.",
+      "translation": "네, 옆머리부터 시작할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-haircut-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Perfecto, gracias.",
+      "translation": "좋아요, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

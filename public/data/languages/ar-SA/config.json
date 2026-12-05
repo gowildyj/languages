@@ -807,6 +807,61 @@
           "themes": [
             "lodging"
           ]
+        },
+        {
+          "id": "ar-dialogues-convenience-store",
+          "title": "동네 식료품점에서 차가운 물 사기",
+          "level": "A1",
+          "description": "동네 식료품점에서 차가운 물 사기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/convenience-store.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ar-dialogues-laundry-shop",
+          "title": "세탁소에서 옷 세탁과 다림질 문의하기",
+          "level": "A2",
+          "description": "세탁소에서 옷 세탁과 다림질 문의하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/laundry-shop.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ar-dialogues-haircut",
+          "title": "여성 미용실에서 머리 끝부분 다듬기",
+          "level": "A2",
+          "description": "여성 미용실에서 머리 끝부분 다듬기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/haircut.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ar-dialogues-post-office",
+          "title": "우체국에서 국제 소포 배송 조회 문의하기",
+          "level": "A2",
+          "description": "우체국에서 국제 소포 배송 조회 문의하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/post-office.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "ar-dialogues-household-shopping",
+          "title": "슈퍼에서 무향 비누 찾기",
+          "level": "A2",
+          "description": "슈퍼에서 무향 비누 찾기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/household-shopping.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-laundry-shop",
+  "title": "드라이클리닝 가게에서 겨울 코트 맡기기",
+  "level": "A2",
+  "description": "드라이클리닝 가게에서 겨울 코트 맡기기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-laundry-shop-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Здравствуйте, что хотите сдать в чистку?",
+      "translation": "안녕하세요, 무엇을 세탁 맡기시겠어요?",
+      "pronunciation": "zdrávstvuyte, shto khotíte sdat' v chístku?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-laundry-shop-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вот это пальто.",
+      "translation": "이 코트요.",
+      "pronunciation": "vot éto pal'tó.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-laundry-shop-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Сначала посмотрим этикетку.",
+      "translation": "먼저 세탁 표시를 확인해 봅시다.",
+      "pronunciation": "snachála posmótrim etikétku.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-laundry-shop-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Можно убрать пятно на рукаве?",
+      "translation": "소매의 얼룩을 제거할 수 있나요?",
+      "pronunciation": "mózhno ubrát' pyatnó na rukavé?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-laundry-shop-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Проверим ткань и скажем, что можно сделать.",
+      "translation": "옷감을 확인하고 가능한 방법을 알려 드릴게요.",
+      "pronunciation": "provérim tkan' i skázhem, shto mózhno sdélat'.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-laundry-shop-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо. Когда можно будет забрать пальто?",
+      "translation": "좋아요. 언제 코트를 찾을 수 있나요?",
+      "pronunciation": "khoroshó. kogdá mózhno búdet zabrát' pal'tó?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

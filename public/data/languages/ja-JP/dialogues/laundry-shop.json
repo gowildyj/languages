@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-laundry-shop",
+  "title": "클리닝 가게에서 셔츠 맡기기",
+  "level": "A2",
+  "description": "클리닝 가게에서 셔츠 맡기기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-laundry-shop-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "いらっしゃいませ。",
+      "translation": "어서 오세요.",
+      "pronunciation": "irasshaimase.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-laundry-shop-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "このシャツ二枚をクリーニングに出したいです。",
+      "translation": "이 셔츠 두 장을 세탁 맡기고 싶어요.",
+      "pronunciation": "kono shatsu nimai o kurīningu ni dashitai desu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-laundry-shop-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "仕上がりは明日の夕方になります。",
+      "translation": "내일 저녁에 완료됩니다.",
+      "pronunciation": "shiagari wa ashita no yūgata ni narimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-laundry-shop-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "アイロンもかけてもらえますか。",
+      "translation": "다림질도 해 주실 수 있나요?",
+      "pronunciation": "airon mo kakete moraemasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-laundry-shop-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、料金はこちらです。",
+      "translation": "네, 요금은 여기 있습니다.",
+      "pronunciation": "hai, ryōkin wa kochira desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-laundry-shop-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "わかりました。お願いします。",
+      "translation": "알겠습니다. 부탁드립니다.",
+      "pronunciation": "wakarimashita. onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

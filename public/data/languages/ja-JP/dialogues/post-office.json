@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-post-office",
+  "title": "우체국에서 해외 엽서 발송하기",
+  "level": "A2",
+  "description": "우체국에서 해외 엽서 발송하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-post-office-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "どちらに送られますか。",
+      "translation": "어디로 보내시나요?",
+      "pronunciation": "dochira ni okuraremasu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-post-office-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "韓国にこのはがきを送りたいです。",
+      "translation": "이 엽서를 한국에 보내고 싶어요.",
+      "pronunciation": "kankoku ni kono hagaki o okuritai desu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-post-office-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "国際郵便ですね。料金を確認します。",
+      "translation": "국제우편이군요. 요금을 확인하겠습니다.",
+      "pronunciation": "kokusai yūbin desu ne. ryōkin o kakunin shimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-post-office-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "切手はここで買えますか。",
+      "translation": "우표는 여기서 살 수 있나요?",
+      "pronunciation": "kitte wa koko de kaemasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-post-office-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、こちらでお買い求めいただけます。",
+      "translation": "네, 여기서 구매하실 수 있습니다.",
+      "pronunciation": "hai, kochira de okaimotome itadakemasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-post-office-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "では、一枚お願いします。",
+      "translation": "그럼 한 장 부탁드립니다.",
+      "pronunciation": "dewa, ichimai onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

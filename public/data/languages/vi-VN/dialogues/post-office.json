@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-post-office",
+  "title": "우체국에서 한국으로 책 보내기",
+  "level": "A2",
+  "description": "우체국에서 한국으로 책 보내기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-post-office-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị muốn gửi bưu phẩm đi đâu ạ?",
+      "translation": "우편물을 어디로 보내시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-post-office-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi muốn gửi gói này đi Hàn Quốc.",
+      "translation": "이 소포를 한국으로 보내고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-post-office-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bên trong có gì ạ?",
+      "translation": "안에 무엇이 들어 있나요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-post-office-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Có vài quyển sách. Tôi có thể theo dõi đơn gửi không?",
+      "translation": "책 몇 권이에요. 배송 조회를 할 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-post-office-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi sẽ cho chị xem các dịch vụ có mã theo dõi.",
+      "translation": "추적 번호가 있는 배송 서비스를 보여 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-post-office-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng, anh báo giúp tôi cả phí gửi nhé.",
+      "translation": "네, 발송 비용도 알려 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

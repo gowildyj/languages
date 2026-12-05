@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-laundry-shop",
+  "title": "동네 세탁소에서 무게당 가격 문의하기",
+  "level": "A2",
+  "description": "동네 세탁소에서 무게당 가격 문의하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-laundry-shop-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị muốn giặt đồ ạ?",
+      "translation": "세탁하시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-laundry-shop-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng, tôi có một túi quần áo.",
+      "translation": "네, 옷 한 봉지가 있어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-laundry-shop-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bên tôi tính tiền theo cân.",
+      "translation": "저희는 무게당 계산해요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-laundry-shop-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Giá đã bao gồm sấy khô chưa anh?",
+      "translation": "가격에 건조도 포함되나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-laundry-shop-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Rồi ạ. Tôi cân đồ rồi báo giá nhé.",
+      "translation": "네. 무게를 재고 가격을 알려 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-laundry-shop-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng, khi nào tôi lấy được đồ?",
+      "translation": "네, 언제 옷을 찾을 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

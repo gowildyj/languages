@@ -825,6 +825,61 @@
           "themes": [
             "lodging"
           ]
+        },
+        {
+          "id": "th-dialogues-convenience-store",
+          "title": "편의점에서 도시락 데우기",
+          "level": "A1",
+          "description": "편의점에서 도시락 데우기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/convenience-store.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "th-dialogues-laundry-shop",
+          "title": "세탁소에서 세탁물 가격과 수령 시간 문의하기",
+          "level": "A2",
+          "description": "세탁소에서 세탁물 가격과 수령 시간 문의하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/laundry-shop.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "th-dialogues-haircut",
+          "title": "미용실에서 사진으로 커트 스타일 설명하기",
+          "level": "A2",
+          "description": "미용실에서 사진으로 커트 스타일 설명하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/haircut.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "th-dialogues-post-office",
+          "title": "우체국에서 해외 소포 보내기",
+          "level": "A2",
+          "description": "우체국에서 해외 소포 보내기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/post-office.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "th-dialogues-household-shopping",
+          "title": "마트에서 작은 선크림 구매하기",
+          "level": "A2",
+          "description": "마트에서 작은 선크림 구매하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/household-shopping.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-convenience-store",
+  "title": "편의점에서 도시락 데우기",
+  "level": "A1",
+  "description": "편의점에서 도시락 데우기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-convenience-store-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "อุ่นให้ไหมครับ",
+      "translation": "데워 드릴까요?",
+      "pronunciation": "ùn hâi mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-convenience-store-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "อุ่นด้วยค่ะ",
+      "translation": "데워 주세요.",
+      "pronunciation": "ùn dûai khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-convenience-store-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "รับช้อนด้วยไหมครับ",
+      "translation": "숟가락도 드릴까요?",
+      "pronunciation": "ráp chɔ́ɔn dûai mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-convenience-store-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "รับค่ะ ขอน้ำเปล่าหนึ่งขวดด้วยค่ะ",
+      "translation": "네. 생수 한 병도 주세요.",
+      "pronunciation": "ráp khâ, khɔ̌ɔ náam bplào nʉ̀ng khùat dûai khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-convenience-store-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ได้ครับ",
+      "translation": "네.",
+      "pronunciation": "dâi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-convenience-store-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ขอบคุณค่ะ",
+      "translation": "감사합니다.",
+      "pronunciation": "khɔ̀ɔp-khun khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

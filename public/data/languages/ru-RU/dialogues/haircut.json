@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-haircut",
+  "title": "미용실에서 머리 길이 유지하기",
+  "level": "A2",
+  "description": "미용실에서 머리 길이 유지하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-haircut-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Здравствуйте, как будем стричь?",
+      "translation": "안녕하세요, 머리를 어떻게 자를까요?",
+      "pronunciation": "zdrávstvuyte, kak búdem strich'?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-haircut-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Только подровнять кончики, пожалуйста.",
+      "translation": "끝부분만 다듬어 주세요.",
+      "pronunciation": "tól'ko podrovnyát' kónchiki, pozháluysta.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-haircut-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Убрать два сантиметра?",
+      "translation": "2센티미터 자를까요?",
+      "pronunciation": "ubrát' dva santimétra?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-haircut-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Лучше один. Я хочу сохранить длину.",
+      "translation": "1센티미터가 좋아요. 길이를 유지하고 싶어요.",
+      "pronunciation": "lúchshe odín. ya khochú sokhranít' dlinú.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-haircut-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо, сначала покажу вам длину.",
+      "translation": "네, 먼저 길이를 보여 드릴게요.",
+      "pronunciation": "khoroshó, snachála pokazhú vam dlinú.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-haircut-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Отлично, спасибо.",
+      "translation": "좋아요, 감사합니다.",
+      "pronunciation": "otlíchno, spasíbo.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

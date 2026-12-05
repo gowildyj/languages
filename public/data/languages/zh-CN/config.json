@@ -1443,6 +1443,61 @@
           "themes": [
             "lodging"
           ]
+        },
+        {
+          "id": "zh-dialogues-convenience-store",
+          "title": "편의점에서 주먹밥 데우기",
+          "level": "A1",
+          "description": "편의점에서 주먹밥 데우기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/convenience-store.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "zh-dialogues-laundry-shop",
+          "title": "세탁소에서 코트 세탁 맡기기",
+          "level": "A2",
+          "description": "세탁소에서 코트 세탁 맡기기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/laundry-shop.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "zh-dialogues-haircut",
+          "title": "미용실에서 길이 유지하고 끝만 다듬기",
+          "level": "A2",
+          "description": "미용실에서 길이 유지하고 끝만 다듬기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/haircut.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "zh-dialogues-post-office",
+          "title": "우체국에서 한국으로 소포 보내기",
+          "level": "A2",
+          "description": "우체국에서 한국으로 소포 보내기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/post-office.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "zh-dialogues-household-shopping",
+          "title": "마트에서 휴대용 물티슈 구매하기",
+          "level": "A2",
+          "description": "마트에서 휴대용 물티슈 구매하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/household-shopping.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

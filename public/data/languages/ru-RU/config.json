@@ -807,6 +807,61 @@
           "themes": [
             "lodging"
           ]
+        },
+        {
+          "id": "ru-dialogues-convenience-store",
+          "title": "동네 상점에서 생수와 봉투 구매하기",
+          "level": "A1",
+          "description": "동네 상점에서 생수와 봉투 구매하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/convenience-store.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ru-dialogues-laundry-shop",
+          "title": "드라이클리닝 가게에서 겨울 코트 맡기기",
+          "level": "A2",
+          "description": "드라이클리닝 가게에서 겨울 코트 맡기기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/laundry-shop.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ru-dialogues-haircut",
+          "title": "미용실에서 머리 길이 유지하기",
+          "level": "A2",
+          "description": "미용실에서 머리 길이 유지하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/haircut.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ru-dialogues-post-office",
+          "title": "우체국에서 해외 소포 배송비 알아보기",
+          "level": "A2",
+          "description": "우체국에서 해외 소포 배송비 알아보기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/post-office.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "ru-dialogues-household-shopping",
+          "title": "마트에서 휴대용 손 세정제 찾기",
+          "level": "A2",
+          "description": "마트에서 휴대용 손 세정제 찾기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/household-shopping.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

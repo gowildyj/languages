@@ -816,6 +816,61 @@
           "themes": [
             "lodging"
           ]
+        },
+        {
+          "id": "es-dialogues-convenience-store",
+          "title": "동네 슈퍼에서 작은 물 구매하기",
+          "level": "A1",
+          "description": "동네 슈퍼에서 작은 물 구매하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/convenience-store.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "es-dialogues-laundry-shop",
+          "title": "셀프 세탁소에서 세제 이용 문의하기",
+          "level": "A2",
+          "description": "셀프 세탁소에서 세제 이용 문의하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/laundry-shop.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "es-dialogues-haircut",
+          "title": "미용실에서 사진을 보여 주며 스타일 요청하기",
+          "level": "A2",
+          "description": "미용실에서 사진을 보여 주며 스타일 요청하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/haircut.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "es-dialogues-post-office",
+          "title": "우체국에서 국제 소포 요금 문의하기",
+          "level": "A2",
+          "description": "우체국에서 국제 소포 요금 문의하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/post-office.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "es-dialogues-household-shopping",
+          "title": "드럭스토어에서 여행용 샴푸 구매하기",
+          "level": "A2",
+          "description": "드럭스토어에서 여행용 샴푸 구매하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/household-shopping.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

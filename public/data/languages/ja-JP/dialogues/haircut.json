@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-haircut",
+  "title": "미용실에서 앞머리만 다듬기",
+  "level": "A2",
+  "description": "미용실에서 앞머리만 다듬기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-haircut-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "今日はどうなさいますか。",
+      "translation": "오늘 어떻게 해 드릴까요?",
+      "pronunciation": "kyō wa dō nasaimasu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-haircut-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "前髪だけ切ってください。",
+      "translation": "앞머리만 잘라 주세요.",
+      "pronunciation": "maegami dake kitte kudasai.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-haircut-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "眉毛の少し下くらいでよろしいですか。",
+      "translation": "눈썹 조금 아래 정도로 괜찮으세요?",
+      "pronunciation": "mayuge no sukoshi shita kurai de yoroshii desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-haircut-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、横の髪はそのままでお願いします。",
+      "translation": "네, 옆머리는 그대로 부탁드립니다.",
+      "pronunciation": "hai, yoko no kami wa sono mama de onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-haircut-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "かしこまりました。",
+      "translation": "알겠습니다.",
+      "pronunciation": "kashikomarimashita.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-haircut-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ありがとうございます。",
+      "translation": "감사합니다.",
+      "pronunciation": "arigatō gozaimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

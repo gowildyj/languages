@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-post-office",
+  "title": "우체국에서 국제 소포 요금 문의하기",
+  "level": "A2",
+  "description": "우체국에서 국제 소포 요금 문의하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-post-office-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buenos días, ¿qué desea enviar?",
+      "translation": "안녕하세요, 무엇을 보내시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-post-office-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Este paquete a Corea del Sur.",
+      "translation": "이 소포를 한국으로 보내고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-post-office-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Primero tenemos que pesarlo.",
+      "translation": "먼저 무게를 재야 해요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-post-office-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Cuánto cuesta el envío con seguimiento?",
+      "translation": "배송 추적이 포함된 발송 비용은 얼마인가요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-post-office-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Le mostraré las opciones disponibles.",
+      "translation": "가능한 선택지를 보여 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-post-office-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Gracias, prefiero la opción más económica.",
+      "translation": "감사합니다. 가장 저렴한 방법이 좋아요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

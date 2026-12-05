@@ -816,6 +816,61 @@
           "themes": [
             "lodging"
           ]
+        },
+        {
+          "id": "fr-dialogues-convenience-store",
+          "title": "동네 슈퍼에서 장바구니 요청하기",
+          "level": "A1",
+          "description": "동네 슈퍼에서 장바구니 요청하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/convenience-store.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "fr-dialogues-laundry-shop",
+          "title": "프레싱에서 코트 세탁 맡기기",
+          "level": "A2",
+          "description": "프레싱에서 코트 세탁 맡기기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/laundry-shop.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "fr-dialogues-haircut",
+          "title": "미용실에서 샴푸와 커트 요청하기",
+          "level": "A2",
+          "description": "미용실에서 샴푸와 커트 요청하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/haircut.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "fr-dialogues-post-office",
+          "title": "우체국에서 소포 추적 문의하기",
+          "level": "A2",
+          "description": "우체국에서 소포 추적 문의하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/post-office.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "fr-dialogues-household-shopping",
+          "title": "슈퍼에서 생리용품 찾기",
+          "level": "A2",
+          "description": "슈퍼에서 생리용품 찾기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/household-shopping.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }
