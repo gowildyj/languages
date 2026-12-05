@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-repeat",
+  "title": "천천히 다시 말해 달라고 하기",
+  "level": "A1",
+  "group": "기본회화",
+  "topic": "의사소통",
+  "description": "상대방의 질문을 못 알아들었을 때 다시 요청해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-repeat-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "你住在哪儿？",
+      "translation": "어디에 사세요?",
+      "pronunciation": "nǐ zhù zài nǎr?",
+      "speaker": "상대방",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ zhù zài nǎr?"
+      }
+    },
+    {
+      "id": "zh-dialogues-repeat-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "不好意思，您能再说一遍吗？",
+      "translation": "죄송한데 다시 한 번 말씀해 주시겠어요?",
+      "pronunciation": "bù hǎoyìsi, nín néng zài shuō yí biàn ma?",
+      "speaker": "학습자",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bù hǎoyìsi, nín néng zài shuō yí biàn ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-repeat-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "可以。你住在哪儿？",
+      "translation": "물론이죠. 어디에 사세요?",
+      "pronunciation": "kěyǐ. nǐ zhù zài nǎr?",
+      "speaker": "상대방",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ. nǐ zhù zài nǎr?"
+      }
+    },
+    {
+      "id": "zh-dialogues-repeat-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "我住在首尔。",
+      "translation": "서울에 살아요.",
+      "pronunciation": "wǒ zhù zài Shǒu'ěr.",
+      "speaker": "학습자",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ zhù zài Shǒu'ěr."
+      }
+    },
+    {
+      "id": "zh-dialogues-repeat-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "哦，韩国首尔啊。",
+      "translation": "아, 한국 서울이군요.",
+      "pronunciation": "ó, Hánguó Shǒu'ěr a.",
+      "speaker": "상대방",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ó, Hánguó Shǒu'ěr a."
+      }
+    },
+    {
+      "id": "zh-dialogues-repeat-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "对，谢谢！",
+      "translation": "네, 감사합니다!",
+      "pronunciation": "duì, xièxie!",
+      "speaker": "학습자",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, xièxie!"
+      }
+    }
+  ]
+}

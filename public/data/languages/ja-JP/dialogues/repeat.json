@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-repeat",
+  "title": "천천히 다시 말해 달라고 하기",
+  "level": "A1",
+  "group": "기본회화",
+  "topic": "의사소통",
+  "description": "정중한 일본어로 상대방의 질문을 다시 들어요.",
+  "items": [
+    {
+      "id": "ja-dialogues-repeat-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "どちらから来ましたか。",
+      "translation": "어디에서 오셨어요?",
+      "pronunciation": "dochira kara kimashita ka.",
+      "speaker": "상대방",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-repeat-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "すみません、もう一度お願いします。",
+      "translation": "죄송한데 한 번 더 말씀해 주세요.",
+      "pronunciation": "sumimasen, mō ichido onegai shimasu.",
+      "speaker": "학습자",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-repeat-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "どちらから来ましたか。",
+      "translation": "어디에서 오셨어요?",
+      "pronunciation": "dochira kara kimashita ka.",
+      "speaker": "상대방",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-repeat-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "韓国から来ました。",
+      "translation": "한국에서 왔어요.",
+      "pronunciation": "kankoku kara kimashita.",
+      "speaker": "학습자",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-repeat-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "そうなんですね。",
+      "translation": "그렇군요.",
+      "pronunciation": "sō nan desu ne.",
+      "speaker": "상대방",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-repeat-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ありがとうございます。",
+      "translation": "감사합니다.",
+      "pronunciation": "arigatō gozaimasu.",
+      "speaker": "학습자",
+      "speakerGender": "female"
+    }
+  ]
+}

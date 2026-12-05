@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-food-without",
+  "title": "반미에서 고수 빼기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "길거리 음식",
+  "description": "남부에서 쓰는 ngò rí로 반미의 고수를 빼 달라고 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-food-without-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Chị ăn bánh mì gì ạ?",
+      "translation": "어떤 반미 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-without-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Cho tôi một ổ bánh mì trứng, không ngò rí nhé.",
+      "translation": "달걀 반미 하나 주세요. 고수는 빼주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-food-without-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Chị có ăn ớt không ạ?",
+      "translation": "고추는 드세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-without-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Không ớt luôn nhé.",
+      "translation": "고추도 빼주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-food-without-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Dạ, chị đợi một chút nhé.",
+      "translation": "네, 잠시만 기다려 주세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-without-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Cảm ơn anh.",
+      "translation": "감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

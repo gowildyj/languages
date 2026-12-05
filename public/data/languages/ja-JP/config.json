@@ -183,6 +183,46 @@
           "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
           "path": "data/languages/ja-JP/dialogues/hotel-checkin.json",
           "count": 8
+        },
+        {
+          "id": "ja-dialogues-repeat",
+          "title": "천천히 다시 말해 달라고 하기",
+          "level": "A1",
+          "group": "기본회화",
+          "topic": "의사소통",
+          "description": "정중한 일본어로 상대방의 질문을 다시 들어요.",
+          "path": "data/languages/ja-JP/dialogues/repeat.json",
+          "count": 6
+        },
+        {
+          "id": "ja-dialogues-food-without",
+          "title": "우동에서 파 빼기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "우동을 주문할 때 파를 빼 달라고 해요.",
+          "path": "data/languages/ja-JP/dialogues/food-without.json",
+          "count": 6
+        },
+        {
+          "id": "ja-dialogues-food-extra",
+          "title": "라멘에 파 많이 넣기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "라멘의 파를 많이, 면은 단단하게 요청해요.",
+          "path": "data/languages/ja-JP/dialogues/food-extra.json",
+          "count": 6
+        },
+        {
+          "id": "ja-dialogues-food-side",
+          "title": "돈카쓰 소스 따로 받기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "튀김이 눅눅해지지 않도록 소스와 겨자를 별도로 요청해요.",
+          "path": "data/languages/ja-JP/dialogues/food-side.json",
+          "count": 6
         }
       ]
     }

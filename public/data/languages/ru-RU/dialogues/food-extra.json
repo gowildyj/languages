@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-food-extra",
+  "title": "시르니키에 사워크림 더 달라고 하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "카페",
+  "description": "시르니키와 함께 나오는 사워크림을 더 요청해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-food-extra-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Что вам принести на завтрак?",
+      "translation": "아침 식사로 무엇을 가져다드릴까요?",
+      "pronunciation": "shto vam prinistí na závtrak?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-extra-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Сырники со сметаной, пожалуйста.",
+      "translation": "사워크림을 곁들인 시르니키 주세요.",
+      "pronunciation": "sýrniki sa smetánay, pazhálusta.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-extra-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо. Варенье добавить?",
+      "translation": "네. 잼도 추가할까요?",
+      "pronunciation": "kharashó. varén'ye dabávit'?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-extra-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Нет, спасибо. Можно побольше сметаны?",
+      "translation": "아니요, 괜찮아요. 사워크림은 좀 더 주실 수 있나요?",
+      "pronunciation": "nyet, spasíba. mózhna paból'she smetány?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-extra-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, конечно.",
+      "translation": "네, 물론이죠.",
+      "pronunciation": "da, kanéshna.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-extra-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Большое спасибо!",
+      "translation": "정말 감사합니다!",
+      "pronunciation": "bal'shóye spasíba!",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

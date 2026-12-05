@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-food-side",
+  "title": "돈카쓰 소스 따로 받기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "튀김이 눅눅해지지 않도록 소스와 겨자를 별도로 요청해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-food-side-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ご注文はお決まりですか。",
+      "translation": "주문하시겠어요?",
+      "pronunciation": "go-chūmon wa okimari desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-side-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ロースカツ定食をお願いします。",
+      "translation": "등심 돈카쓰 정식 주세요.",
+      "pronunciation": "rōsu katsu teishoku o onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-side-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "かしこまりました。",
+      "translation": "알겠습니다.",
+      "pronunciation": "kashikomarimashita.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-side-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ソースは別添えにしていただけますか。衣がサクサクのまま食べたいので。",
+      "translation": "소스를 따로 주실 수 있나요? 튀김옷이 바삭한 채로 먹고 싶어서요.",
+      "pronunciation": "sōsu wa betsu zoe ni shite itadakemasu ka. koromo ga sakusaku no mama tabetai node.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-side-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい、からしも別にお付けしますね。",
+      "translation": "네, 겨자도 따로 드릴게요.",
+      "pronunciation": "hai, karashi mo betsu ni otsuke shimasu ne.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-side-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "助かります。ありがとうございます。",
+      "translation": "좋네요. 감사합니다.",
+      "pronunciation": "tasukarimasu. arigatō gozaimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

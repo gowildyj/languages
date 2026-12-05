@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-food-without",
+  "title": "젠빙에서 고수 빼기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "길거리 음식",
+  "description": "젠빙 주문 시 고수는 빼고 파는 넣어 달라고 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-food-without-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "您好，吃点什么？",
+      "translation": "안녕하세요, 무엇을 드릴까요?",
+      "pronunciation": "nín hǎo, chī diǎn shénme?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, chī diǎn shénme?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-without-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "来一个煎饼，不要香菜。",
+      "translation": "젠빙 하나 주세요. 고수는 빼주세요.",
+      "pronunciation": "lái yí ge jiānbǐng, bú yào xiāngcài.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lái yí ge jiānbǐng, bú yào xiāngcài."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-without-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "葱要吗？",
+      "translation": "파는 넣어 드릴까요?",
+      "pronunciation": "cōng yào ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cōng yào ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-without-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "要，少放一点儿。",
+      "translation": "네, 조금만 넣어 주세요.",
+      "pronunciation": "yào, shǎo fàng yìdiǎnr.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yào, shǎo fàng yìdiǎnr."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-without-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "要辣吗？",
+      "translation": "매운 소스 넣어 드릴까요?",
+      "pronunciation": "yào là ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yào là ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-without-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "不要辣，谢谢。",
+      "translation": "매운 소스는 빼주세요, 감사합니다.",
+      "pronunciation": "bú yào là, xièxie.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bú yào là, xièxie."
+      }
+    }
+  ]
+}

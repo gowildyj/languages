@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-food-side",
+  "title": "분짜의 허브와 고수 따로 받기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "북부식 rau mùi 표현으로 고수와 허브를 따로 요청해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-food-side-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hai chị dùng gì ạ?",
+      "translation": "두 분 무엇을 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-side-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Cho chúng tôi hai suất bún chả nhé.",
+      "translation": "분짜 두 인분 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-food-side-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bún chả có rau sống ăn kèm ạ.",
+      "translation": "분짜에 생채소와 허브가 함께 나와요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-side-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Anh để riêng rau mùi giúp tôi được không? Bạn tôi không ăn được rau mùi.",
+      "translation": "고수를 따로 담아 주실 수 있나요? 친구가 고수를 못 먹어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-food-side-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dạ được, tôi để rau mùi ra một đĩa riêng nhé.",
+      "translation": "네, 고수는 별도 접시에 담아 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-side-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Cảm ơn, như vậy là được rồi.",
+      "translation": "감사합니다, 그렇게 해 주시면 돼요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

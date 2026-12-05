@@ -165,6 +165,46 @@
           "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
           "path": "data/languages/fr-FR/dialogues/hotel-checkin.json",
           "count": 8
+        },
+        {
+          "id": "fr-dialogues-repeat",
+          "title": "천천히 다시 말해 달라고 하기",
+          "level": "A1",
+          "group": "기본회화",
+          "topic": "의사소통",
+          "description": "정중하게 상대방의 말을 다시 확인해요.",
+          "path": "data/languages/fr-FR/dialogues/repeat.json",
+          "count": 6
+        },
+        {
+          "id": "fr-dialogues-food-without",
+          "title": "갈레트에서 양파 빼기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "갈레트를 주문하며 양파 없이 달라고 해요.",
+          "path": "data/languages/fr-FR/dialogues/food-without.json",
+          "count": 6
+        },
+        {
+          "id": "fr-dialogues-food-extra",
+          "title": "크레프에 레몬 더 넣기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "카페",
+          "description": "레몬 설탕 크레프의 레몬과 설탕 양을 조절해요.",
+          "path": "data/languages/fr-FR/dialogues/food-extra.json",
+          "count": 6
+        },
+        {
+          "id": "fr-dialogues-food-side",
+          "title": "샐러드 드레싱 따로 받기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "함께 먹을 샐러드의 소스와 호두를 따로 요청해요.",
+          "path": "data/languages/fr-FR/dialogues/food-side.json",
+          "count": 6
         }
       ]
     }

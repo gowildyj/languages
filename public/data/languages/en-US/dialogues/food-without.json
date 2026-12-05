@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-food-without",
+  "title": "타코에서 고수 빼기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "타코를 주문하며 고수를 빼고 라임은 그대로 요청해요.",
+  "items": [
+    {
+      "id": "en-dialogues-food-without-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "What can I get for you?",
+      "translation": "무엇을 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-without-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Two veggie tacos, please. No cilantro.",
+      "translation": "채소 타코 두 개 주세요. 고수는 빼주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-without-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Do you still want lime?",
+      "translation": "라임은 넣어 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-without-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Yes, please.",
+      "translation": "네, 부탁해요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-without-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Anything to drink?",
+      "translation": "음료는요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-without-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Just water, thanks.",
+      "translation": "물만 주세요, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

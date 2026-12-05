@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-food-without",
+  "title": "갈레트에서 양파 빼기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "갈레트를 주문하며 양파 없이 달라고 해요.",
+  "items": [
+    {
+      "id": "fr-dialogues-food-without-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Vous avez choisi ?",
+      "translation": "고르셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-food-without-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Une galette aux champignons, sans oignons, s’il vous plaît.",
+      "translation": "버섯 갈레트 하나 주세요. 양파는 빼주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-food-without-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Avec du fromage ?",
+      "translation": "치즈는 넣어 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-food-without-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Oui, s’il vous plaît.",
+      "translation": "네, 부탁해요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-food-without-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Et comme boisson ?",
+      "translation": "음료는요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-food-without-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Une carafe d’eau, merci.",
+      "translation": "물 한 병 주세요, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

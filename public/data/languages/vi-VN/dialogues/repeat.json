@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-repeat",
+  "title": "다시 천천히 말해 달라고 하기",
+  "level": "A1",
+  "group": "기본회화",
+  "topic": "의사소통",
+  "description": "나이가 비슷하거나 조금 많은 남성에게 정중하게 다시 물어요.",
+  "items": [
+    {
+      "id": "vi-dialogues-repeat-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Chị đến từ đâu ạ?",
+      "translation": "어디에서 오셨어요?",
+      "speaker": "상대방",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-repeat-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Anh nói lại chậm hơn được không ạ?",
+      "translation": "좀 더 천천히 다시 말씀해 주실 수 있나요?",
+      "speaker": "학습자",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-repeat-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Dạ, chị đến từ đâu ạ?",
+      "translation": "네, 어디에서 오셨어요?",
+      "speaker": "상대방",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-repeat-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Tôi đến từ Hàn Quốc.",
+      "translation": "한국에서 왔어요.",
+      "speaker": "학습자",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-repeat-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "À, Hàn Quốc!",
+      "translation": "아, 한국이요!",
+      "speaker": "상대방",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-repeat-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Vâng, cảm ơn anh.",
+      "translation": "네, 감사합니다.",
+      "speaker": "학습자",
+      "speakerGender": "female"
+    }
+  ]
+}
