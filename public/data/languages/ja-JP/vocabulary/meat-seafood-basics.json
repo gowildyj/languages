@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-meat-seafood-basics",
+  "title": "기본 육류·생선·해산물",
+  "level": "A1",
+  "description": "기본 육류·생선·해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-meat-seafood-basics-1",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "牛肉",
+      "translation": "소고기",
+      "pronunciation": "ぎゅうにく · gyūniku",
+      "examples": [
+        {
+          "text": "牛肉は入っていますか。",
+          "translation": "소고기가 들어 있나요?",
+          "pronunciation": "gyūniku wa haitte imasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-meat-seafood-basics-2",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "豚肉",
+      "translation": "돼지고기",
+      "pronunciation": "ぶたにく · butaniku",
+      "examples": [
+        {
+          "text": "豚肉は食べません。",
+          "translation": "돼지고기는 먹지 않아요.",
+          "pronunciation": "butaniku wa tabemasen."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-meat-seafood-basics-3",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "羊肉",
+      "translation": "양고기",
+      "pronunciation": "ようにく · yōniku",
+      "examples": [
+        {
+          "text": "羊肉はありますか。",
+          "translation": "양고기가 있나요?",
+          "pronunciation": "yōniku wa arimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-meat-seafood-basics-4",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "鴨肉",
+      "translation": "오리고기",
+      "pronunciation": "かもにく · kamoniku",
+      "examples": [
+        {
+          "text": "鴨肉の料理はありますか。",
+          "translation": "오리고기 요리가 있나요?",
+          "pronunciation": "kamoniku no ryōri wa arimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-meat-seafood-basics-5",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ベーコン",
+      "translation": "베이컨",
+      "pronunciation": "bēkon",
+      "examples": [
+        {
+          "text": "ベーコンは抜いてください。",
+          "translation": "베이컨은 빼 주세요.",
+          "pronunciation": "bēkon wa nuite kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-meat-seafood-basics-6",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ソーセージ",
+      "translation": "소시지",
+      "pronunciation": "sōsēji",
+      "examples": [
+        {
+          "text": "ソーセージを二本ください。",
+          "translation": "소시지 두 개 주세요.",
+          "pronunciation": "sōsēji o nihon kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-meat-seafood-basics-7",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "鮭",
+      "translation": "연어",
+      "pronunciation": "さけ · sake",
+      "examples": [
+        {
+          "text": "焼き鮭をください。",
+          "translation": "연어구이 주세요.",
+          "pronunciation": "yakizake o kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-meat-seafood-basics-8",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "まぐろ",
+      "translation": "참치",
+      "pronunciation": "maguro",
+      "examples": [
+        {
+          "text": "まぐろはありますか。",
+          "translation": "참치가 있나요?",
+          "pronunciation": "maguro wa arimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-meat-seafood-basics-9",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "かに",
+      "translation": "게",
+      "pronunciation": "kani",
+      "examples": [
+        {
+          "text": "このかにはいくらですか。",
+          "translation": "이 게는 얼마예요?",
+          "pronunciation": "kono kani wa ikura desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-meat-seafood-basics-10",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "たこ",
+      "translation": "문어",
+      "pronunciation": "tako",
+      "examples": [
+        {
+          "text": "たこは入っていますか。",
+          "translation": "문어가 들어 있나요?",
+          "pronunciation": "tako wa haitte imasu ka."
+        }
+      ]
+    }
+  ]
+}

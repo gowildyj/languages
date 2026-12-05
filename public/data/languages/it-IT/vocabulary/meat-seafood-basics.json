@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "it-vocabulary-meat-seafood-basics",
+  "title": "기본 육류·생선·해산물",
+  "level": "A1",
+  "description": "기본 육류·생선·해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "it-vocabulary-meat-seafood-basics-1",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il manzo",
+      "translation": "소고기",
+      "pronunciation": "/il ˈmandzo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Questo piatto contiene manzo?",
+          "translation": "이 요리에 소고기가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-meat-seafood-basics-2",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il maiale",
+      "translation": "돼지고기",
+      "pronunciation": "/il maˈjale/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "C’è carne di maiale nella zuppa?",
+          "translation": "수프에 돼지고기가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-meat-seafood-basics-3",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’agnello",
+      "translation": "어린 양고기",
+      "pronunciation": "/laɲˈɲɛllo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "lo"
+      },
+      "examples": [
+        {
+          "text": "Vorrei dell’agnello alla griglia.",
+          "translation": "구운 양고기를 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-meat-seafood-basics-4",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’anatra",
+      "translation": "오리고기",
+      "pronunciation": "/ˈlanatra/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Avete un piatto a base di anatra?",
+          "translation": "오리고기 요리가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-meat-seafood-basics-5",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il prosciutto",
+      "translation": "프로슈토·햄",
+      "pronunciation": "/il proʃˈʃutto/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Senza prosciutto, per favore.",
+          "translation": "햄은 빼 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-meat-seafood-basics-6",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la salsiccia",
+      "translation": "소시지",
+      "pronunciation": "/la salˈsittʃa/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Questa salsiccia è piccante?",
+          "translation": "이 소시지는 매운가요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-meat-seafood-basics-7",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il salmone",
+      "translation": "연어",
+      "pronunciation": "/il salˈmone/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Prendo il salmone.",
+          "translation": "연어로 할게요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-meat-seafood-basics-8",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il tonno",
+      "translation": "참치",
+      "pronunciation": "/il ˈtonno/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Il tonno è cotto?",
+          "translation": "참치는 익힌 건가요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-meat-seafood-basics-9",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il granchio",
+      "translation": "게",
+      "pronunciation": "/il ˈɡraŋkjo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Quanto costa questo granchio?",
+          "translation": "이 게는 얼마예요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-meat-seafood-basics-10",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il polpo",
+      "translation": "문어",
+      "pronunciation": "/il ˈpolpo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Avete del polpo oggi?",
+          "translation": "오늘 문어가 있나요?"
+        }
+      ]
+    }
+  ]
+}

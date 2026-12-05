@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-meat-seafood-basics",
+  "title": "기본 육류·생선·해산물",
+  "level": "A1",
+  "description": "기본 육류·생선·해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-meat-seafood-basics-1",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "говядина",
+      "translation": "소고기",
+      "pronunciation": "govyádina",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "говя́дина",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "В этом блюде есть говядина?",
+          "translation": "이 요리에 소고기가 들어 있나요?",
+          "pronunciation": "v étom blyúde yest' govyádina?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-meat-seafood-basics-2",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "свинина",
+      "translation": "돼지고기",
+      "pronunciation": "svinína",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "свини́на",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Я не ем свинину.",
+          "translation": "돼지고기는 먹지 않아요.",
+          "pronunciation": "ya ne yem svinínu."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-meat-seafood-basics-3",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "баранина",
+      "translation": "양고기",
+      "pronunciation": "baránina",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "бара́нина",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Я хочу баранину на гриле.",
+          "translation": "구운 양고기를 먹고 싶어요.",
+          "pronunciation": "ya khochú baráninu na gríle."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-meat-seafood-basics-4",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "утка",
+      "translation": "오리·오리고기",
+      "pronunciation": "útka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "у́тка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "У вас есть блюда из утки?",
+          "translation": "오리고기 요리가 있나요?",
+          "pronunciation": "u vas yest' blyúda iz útki?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-meat-seafood-basics-5",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "бекон",
+      "translation": "베이컨",
+      "pronunciation": "bekón",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "беко́н",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Без бекона, пожалуйста.",
+          "translation": "베이컨은 빼 주세요.",
+          "pronunciation": "bez bekóna, pozháluysta."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-meat-seafood-basics-6",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "колбаса",
+      "translation": "소시지류",
+      "pronunciation": "kolbasá",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "колбаса́",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Из какого мяса эта колбаса?",
+          "translation": "이 소시지는 어떤 고기로 만들었나요?",
+          "pronunciation": "iz kakógo myása éta kolbasá?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-meat-seafood-basics-7",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "лосось",
+      "translation": "연어",
+      "pronunciation": "losós'",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "лосо́сь",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Мне лосось на гриле.",
+          "translation": "연어구이 주세요.",
+          "pronunciation": "mne losós' na gríle."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-meat-seafood-basics-8",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "тунец",
+      "translation": "참치",
+      "pronunciation": "tunéts",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "туне́ц",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Этот тунец уже готов?",
+          "translation": "이 참치는 익었나요?",
+          "pronunciation": "étot tunéts uzhé gotóv?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-meat-seafood-basics-9",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "краб",
+      "translation": "게",
+      "pronunciation": "krab",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "краб",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Сколько стоит этот краб?",
+          "translation": "이 게는 얼마예요?",
+          "pronunciation": "skól'ko stóit étot krab?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-meat-seafood-basics-10",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "осьминог",
+      "translation": "문어",
+      "pronunciation": "os'minóg",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "осьмино́г",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "У вас сегодня есть осьминог?",
+          "translation": "오늘 문어가 있나요?",
+          "pronunciation": "u vas segódnya yest' os'minóg?"
+        }
+      ]
+    }
+  ]
+}

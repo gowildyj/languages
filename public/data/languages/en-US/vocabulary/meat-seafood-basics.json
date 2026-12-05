@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "en-vocabulary-meat-seafood-basics",
+  "title": "기본 육류·생선·해산물",
+  "level": "A1",
+  "description": "기본 육류·생선·해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "en-vocabulary-meat-seafood-basics-1",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "beef",
+      "translation": "소고기",
+      "pronunciation": "/bif/",
+      "examples": [
+        {
+          "text": "Does this dish contain beef?",
+          "translation": "이 요리에 소고기가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-meat-seafood-basics-2",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "pork",
+      "translation": "돼지고기",
+      "pronunciation": "/pɔrk/",
+      "examples": [
+        {
+          "text": "Is this made with pork?",
+          "translation": "이건 돼지고기로 만들었나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-meat-seafood-basics-3",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "lamb",
+      "translation": "양고기",
+      "pronunciation": "/læm/",
+      "examples": [
+        {
+          "text": "I'd like some grilled lamb.",
+          "translation": "구운 양고기를 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-meat-seafood-basics-4",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "duck",
+      "translation": "오리고기",
+      "pronunciation": "/dʌk/",
+      "examples": [
+        {
+          "text": "Do you serve duck?",
+          "translation": "오리고기 요리가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-meat-seafood-basics-5",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "bacon",
+      "translation": "베이컨",
+      "pronunciation": "/ˈbeɪkən/",
+      "examples": [
+        {
+          "text": "No bacon, please.",
+          "translation": "베이컨은 빼 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-meat-seafood-basics-6",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "sausage",
+      "translation": "소시지",
+      "pronunciation": "/ˈsɔsɪdʒ/",
+      "examples": [
+        {
+          "text": "What kind of sausage is this?",
+          "translation": "이건 어떤 소시지인가요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-meat-seafood-basics-7",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "salmon",
+      "translation": "연어",
+      "pronunciation": "/ˈsæmən/",
+      "examples": [
+        {
+          "text": "I'll have the salmon.",
+          "translation": "연어로 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-meat-seafood-basics-8",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "tuna",
+      "translation": "참치",
+      "pronunciation": "/ˈtunə/",
+      "examples": [
+        {
+          "text": "Is the tuna cooked?",
+          "translation": "참치는 익힌 건가요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-meat-seafood-basics-9",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "crab",
+      "translation": "게",
+      "pronunciation": "/kræb/",
+      "examples": [
+        {
+          "text": "How much is the crab?",
+          "translation": "게는 얼마예요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-meat-seafood-basics-10",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "lobster",
+      "translation": "바닷가재",
+      "pronunciation": "/ˈlɑbstɚ/",
+      "examples": [
+        {
+          "text": "Do you have lobster today?",
+          "translation": "오늘 바닷가재가 있나요?"
+        }
+      ]
+    }
+  ]
+}

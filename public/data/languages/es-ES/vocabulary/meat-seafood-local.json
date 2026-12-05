@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-meat-seafood-local",
+  "title": "육류 부위·시장 해산물",
+  "level": "A2",
+  "description": "육류 부위·시장 해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "es-vocabulary-meat-seafood-local-1",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el solomillo",
+      "translation": "안심",
+      "pronunciation": "/el soloˈmiʝo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Quisiera un solomillo de ternera al punto.",
+          "translation": "어린 소 안심 스테이크 미디엄으로 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-meat-seafood-local-2",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la panceta",
+      "translation": "삼겹살·판체타",
+      "pronunciation": "/la panˈθeta/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Me corta la panceta en lonchas finas?",
+          "translation": "삼겹살을 얇게 썰어 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-meat-seafood-local-3",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la pechuga de pollo",
+      "translation": "닭가슴살",
+      "pronunciation": "/la peˈtʃuɣa ðe ˈpoʝo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Póngame dos pechugas de pollo.",
+          "translation": "닭가슴살 두 조각 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-meat-seafood-local-4",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la carne picada",
+      "translation": "다진 고기",
+      "pronunciation": "/la ˈkaɾne piˈkaða/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿La carne picada es solo de ternera?",
+          "translation": "이 다진 고기는 어린 소고기만 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-meat-seafood-local-5",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la merluza",
+      "translation": "민대구·헤이크",
+      "pronunciation": "/la meɾˈluθa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Quiero dos filetes de merluza sin espinas.",
+          "translation": "가시 없는 민대구 필레 두 조각 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-meat-seafood-local-6",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el bacalao",
+      "translation": "대구",
+      "pronunciation": "/el bakaˈlao/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Este bacalao es fresco o salado?",
+          "translation": "이 대구는 생물인가요, 염장한 건가요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-meat-seafood-local-7",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la ostra",
+      "translation": "굴",
+      "pronunciation": "/la ˈostɾa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿A cuánto están las ostras?",
+          "translation": "굴은 얼마예요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-meat-seafood-local-8",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la vieira",
+      "translation": "가리비",
+      "pronunciation": "/la ˈbjejɾa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Podéis hacer las vieiras a la plancha?",
+          "translation": "가리비를 철판에 구워 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-meat-seafood-local-9",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la almeja",
+      "translation": "조개(대합류)",
+      "pronunciation": "/la alˈmexa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Póngame medio kilo de almejas.",
+          "translation": "조개 500g 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-meat-seafood-local-10",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el mejillón",
+      "translation": "홍합",
+      "pronunciation": "/el mexiˈʝon/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Los mejillones están limpios?",
+          "translation": "홍합은 손질되어 있나요?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-meat-seafood-basics",
+  "title": "기본 육류·생선·해산물",
+  "level": "A1",
+  "description": "기본 육류·생선·해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "es-vocabulary-meat-seafood-basics-1",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la ternera",
+      "translation": "어린 소의 고기",
+      "pronunciation": "/la teɾˈneɾa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Este plato lleva ternera?",
+          "translation": "이 요리에 어린 소고기가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-meat-seafood-basics-2",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el cerdo",
+      "translation": "돼지고기",
+      "pronunciation": "/el ˈθeɾðo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Está hecho con carne de cerdo?",
+          "translation": "돼지고기로 만들었나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-meat-seafood-basics-3",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el cordero",
+      "translation": "어린 양고기",
+      "pronunciation": "/el koɾˈðeɾo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Quiero cordero a la parrilla.",
+          "translation": "구운 양고기 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-meat-seafood-basics-4",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el pato",
+      "translation": "오리고기",
+      "pronunciation": "/el ˈpato/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Tenéis algún plato de pato?",
+          "translation": "오리고기 요리가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-meat-seafood-basics-5",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el jamón",
+      "translation": "햄·하몽",
+      "pronunciation": "/el xaˈmon/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Sin jamón, por favor.",
+          "translation": "햄은 빼 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-meat-seafood-basics-6",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el chorizo",
+      "translation": "초리소 소시지",
+      "pronunciation": "/el tʃoˈɾiθo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Este chorizo es picante?",
+          "translation": "이 초리소는 매운가요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-meat-seafood-basics-7",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el salmón",
+      "translation": "연어",
+      "pronunciation": "/el salˈmon/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Quiero el salmón.",
+          "translation": "연어로 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-meat-seafood-basics-8",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el atún",
+      "translation": "참치",
+      "pronunciation": "/el aˈtun/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿El atún está cocinado?",
+          "translation": "참치는 익힌 건가요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-meat-seafood-basics-9",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el cangrejo",
+      "translation": "게",
+      "pronunciation": "/el kaŋˈɡɾexo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Cuánto cuesta este cangrejo?",
+          "translation": "이 게는 얼마예요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-meat-seafood-basics-10",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el pulpo",
+      "translation": "문어",
+      "pronunciation": "/el ˈpulpo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Tenéis pulpo hoy?",
+          "translation": "오늘 문어가 있나요?"
+        }
+      ]
+    }
+  ]
+}

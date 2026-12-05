@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-meat-seafood-local",
+  "title": "육류 부위·시장 해산물",
+  "level": "A2",
+  "description": "육류 부위·시장 해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-meat-seafood-local-1",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "صدر الدجاج",
+      "translation": "닭가슴살",
+      "pronunciation": "ṣadr ad-dajāj",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد صدر دجاج دون جلد.",
+          "translation": "껍질 없는 닭가슴살 주세요.",
+          "pronunciation": "urīdu ṣadr dajāj dūna jild."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-meat-seafood-local-2",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "أجنحة الدجاج",
+      "translation": "닭날개(복수)",
+      "pronunciation": "ajniḥat ad-dajāj",
+      "examples": [
+        {
+          "text": "أريد أربع قطع من أجنحة الدجاج.",
+          "translation": "닭날개 네 조각 주세요.",
+          "pronunciation": "urīdu arbaʿ qiṭaʿ min ajniḥat ad-dajāj."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-meat-seafood-local-3",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "لحم مفروم",
+      "translation": "다진 고기",
+      "pronunciation": "laḥm mafrūm",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل هذا اللحم المفروم من لحم الضأن؟",
+          "translation": "이 다진 고기는 양고기인가요?",
+          "pronunciation": "hal hādhā al-laḥm al-mafrūm min laḥm aḍ-ḍaʾn?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-meat-seafood-local-4",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "أضلاع الضأن",
+      "translation": "양갈비(복수)",
+      "pronunciation": "aḍlāʿ aḍ-ḍaʾn",
+      "examples": [
+        {
+          "text": "هل يمكن شوي أضلاع الضأن؟",
+          "translation": "양갈비를 구워 주실 수 있나요?",
+          "pronunciation": "hal yumkin shayy aḍlāʿ aḍ-ḍaʾn?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-meat-seafood-local-5",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "هامور",
+      "translation": "하무르·그루퍼류",
+      "pronunciation": "hāmūr",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل يمكنك تنظيف هذا الهامور؟",
+          "translation": "이 하무르 생선을 손질해 주실 수 있나요?",
+          "pronunciation": "hal yumkinuka tanẓīf hādhā al-hāmūr?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-meat-seafood-local-6",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "سمك القد",
+      "translation": "대구",
+      "pronunciation": "samak al-qadd",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد قطعة من سمك القد دون جلد.",
+          "translation": "껍질 없는 대구 한 조각 주세요.",
+          "pronunciation": "urīdu qiṭʿa min samak al-qadd dūna jild."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-meat-seafood-local-7",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "محار",
+      "translation": "굴·조개류",
+      "pronunciation": "maḥār",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل المحار مطبوخ أم نيئ؟",
+          "translation": "굴은 익힌 건가요, 생것인가요?",
+          "pronunciation": "hal al-maḥār maṭbūkh am nayyiʾ?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-meat-seafood-local-8",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "بلح البحر",
+      "translation": "홍합",
+      "pronunciation": "balaḥ al-baḥr",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد نصف كيلو من بلح البحر.",
+          "translation": "홍합 500g 주세요.",
+          "pronunciation": "urīdu niṣf kīlū min balaḥ al-baḥr."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-meat-seafood-local-9",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "إسكالوب البحر",
+      "translation": "가리비",
+      "pronunciation": "iskālūb al-baḥr",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل تقدمون إسكالوب البحر مشويًا؟",
+          "translation": "가리비구이 요리가 있나요?",
+          "pronunciation": "hal tuqaddimūna iskālūb al-baḥr mashwiyyan?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-meat-seafood-local-10",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "جراد البحر",
+      "translation": "바닷가재",
+      "pronunciation": "jarād al-baḥr",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل جراد البحر طازج أم مجمد؟",
+          "translation": "바닷가재는 생물인가요, 냉동인가요?",
+          "pronunciation": "hal jarād al-baḥr ṭāzij am mujammad?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-meat-seafood-local",
+  "title": "육류 부위·시장 해산물",
+  "level": "A2",
+  "description": "육류 부위·시장 해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-meat-seafood-local-1",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "豚バラ肉",
+      "translation": "삼겹살",
+      "pronunciation": "ぶたバラにく · buta bara niku",
+      "examples": [
+        {
+          "text": "豚バラ肉を薄く切ってもらえますか。",
+          "translation": "삼겹살을 얇게 썰어 주실 수 있나요?",
+          "pronunciation": "buta bara niku o usuku kitte moraemasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-meat-seafood-local-2",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ひき肉",
+      "translation": "다진 고기",
+      "pronunciation": "ひきにく · hikiniku",
+      "examples": [
+        {
+          "text": "このひき肉は牛肉ですか。",
+          "translation": "이 다진 고기는 소고기인가요?",
+          "pronunciation": "kono hikiniku wa gyūniku desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-meat-seafood-local-3",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "鶏むね肉",
+      "translation": "닭가슴살",
+      "pronunciation": "とりむねにく · torimune niku",
+      "examples": [
+        {
+          "text": "皮なしの鶏むね肉はありますか。",
+          "translation": "껍질 없는 닭가슴살이 있나요?",
+          "pronunciation": "kawa nashi no torimune niku wa arimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-meat-seafood-local-4",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "手羽先",
+      "translation": "닭날개 끝 부위",
+      "pronunciation": "てばさき · tebasaki",
+      "examples": [
+        {
+          "text": "手羽先を四本お願いします。",
+          "translation": "닭날개 네 개 부탁드려요.",
+          "pronunciation": "tebasaki o yonhon onegai shimasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-meat-seafood-local-5",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "あじ",
+      "translation": "전갱이",
+      "pronunciation": "aji",
+      "examples": [
+        {
+          "text": "あじの内臓を取ってもらえますか。",
+          "translation": "전갱이 내장을 제거해 주실 수 있나요?",
+          "pronunciation": "aji no naizō o totte moraemasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-meat-seafood-local-6",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "さんま",
+      "translation": "꽁치",
+      "pronunciation": "sanma",
+      "examples": [
+        {
+          "text": "さんまは一尾いくらですか。",
+          "translation": "꽁치는 한 마리에 얼마예요?",
+          "pronunciation": "sanma wa ichibi ikura desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-meat-seafood-local-7",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "牡蠣",
+      "translation": "굴",
+      "pronunciation": "かき · kaki",
+      "examples": [
+        {
+          "text": "この牡蠣は加熱用ですか。",
+          "translation": "이 굴은 가열 조리용인가요?",
+          "pronunciation": "kono kaki wa kanetsuyō desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-meat-seafood-local-8",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ほたて",
+      "translation": "가리비",
+      "pronunciation": "hotate",
+      "examples": [
+        {
+          "text": "ほたてを六個ください。",
+          "translation": "가리비 여섯 개 주세요.",
+          "pronunciation": "hotate o rokko kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-meat-seafood-local-9",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "あさり",
+      "translation": "바지락",
+      "pronunciation": "asari",
+      "examples": [
+        {
+          "text": "このあさりは砂抜き済みですか。",
+          "translation": "이 바지락은 해감되어 있나요?",
+          "pronunciation": "kono asari wa sunanuki zumi desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-meat-seafood-local-10",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "あわび",
+      "translation": "전복",
+      "pronunciation": "awabi",
+      "examples": [
+        {
+          "text": "あわびはどのように調理しますか。",
+          "translation": "전복은 어떻게 조리하나요?",
+          "pronunciation": "awabi wa dono yō ni chōri shimasu ka."
+        }
+      ]
+    }
+  ]
+}

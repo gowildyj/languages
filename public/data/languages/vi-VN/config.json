@@ -168,6 +168,32 @@
             "shopping",
             "restaurant"
           ]
+        },
+        {
+          "id": "vi-vocabulary-meat-seafood-basics",
+          "title": "기본 육류·생선·해산물",
+          "level": "A1",
+          "description": "기본 육류·생선·해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+          "path": "data/languages/vi-VN/vocabulary/meat-seafood-basics.json",
+          "count": 10,
+          "examples": 10,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
+        },
+        {
+          "id": "vi-vocabulary-meat-seafood-local",
+          "title": "육류 부위·시장 해산물",
+          "level": "A2",
+          "description": "육류 부위·시장 해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+          "path": "data/languages/vi-VN/vocabulary/meat-seafood-local.json",
+          "count": 10,
+          "examples": 10,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
         }
       ]
     },

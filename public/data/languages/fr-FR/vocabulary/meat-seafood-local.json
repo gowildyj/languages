@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-vocabulary-meat-seafood-local",
+  "title": "육류 부위·시장 해산물",
+  "level": "A2",
+  "description": "육류 부위·시장 해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "fr-vocabulary-meat-seafood-local-1",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "l’entrecôte",
+      "translation": "소 등심 스테이크용 부위",
+      "pronunciation": "/lɑ̃.tʁə.kot/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Une entrecôte saignante, s’il vous plaît.",
+          "translation": "등심 스테이크 레어로 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-meat-seafood-local-2",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le magret de canard",
+      "translation": "살진 오리의 가슴살",
+      "pronunciation": "/lə ma.ɡʁɛ də ka.naʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Comment est préparé le magret de canard ?",
+          "translation": "오리가슴살은 어떻게 조리되나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-meat-seafood-local-3",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le blanc de poulet",
+      "translation": "닭가슴살",
+      "pronunciation": "/lə blɑ̃ də pu.lɛ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je voudrais deux blancs de poulet.",
+          "translation": "닭가슴살 두 조각 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-meat-seafood-local-4",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la viande hachée",
+      "translation": "다진 고기",
+      "pronunciation": "/la vjɑ̃d a.ʃe/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Cette viande hachée est-elle du bœuf ?",
+          "translation": "이 다진 고기는 소고기인가요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-meat-seafood-local-5",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le cabillaud",
+      "translation": "대구",
+      "pronunciation": "/lə ka.bi.jo/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je voudrais un filet de cabillaud sans peau.",
+          "translation": "껍질 없는 대구 필레 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-meat-seafood-local-6",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la sole",
+      "translation": "서대류",
+      "pronunciation": "/la sɔl/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Pouvez-vous préparer cette sole ?",
+          "translation": "이 서대를 손질해 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-meat-seafood-local-7",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "l’huître",
+      "translation": "굴",
+      "pronunciation": "/lɥitʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Ces huîtres sont-elles vendues à la douzaine ?",
+          "translation": "이 굴은 12개 단위로 판매하나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-meat-seafood-local-8",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la coquille Saint-Jacques",
+      "translation": "가리비",
+      "pronunciation": "/la kɔ.kij sɛ̃.ʒak/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Je voudrais six coquilles Saint-Jacques.",
+          "translation": "가리비 여섯 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-meat-seafood-local-9",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la palourde",
+      "translation": "대합류 조개",
+      "pronunciation": "/la pa.luʁd/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Les palourdes sont-elles déjà nettoyées ?",
+          "translation": "이 조개는 이미 손질된 건가요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-meat-seafood-local-10",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la moule",
+      "translation": "홍합",
+      "pronunciation": "/la mul/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Un kilo de moules, s’il vous plaît.",
+          "translation": "홍합 1kg 주세요."
+        }
+      ]
+    }
+  ]
+}
