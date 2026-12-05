@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-food-extra",
+  "title": "라멘에 파 많이 넣기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "라멘의 파를 많이, 면은 단단하게 요청해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-food-extra-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ご注文をどうぞ。",
+      "translation": "주문해 주세요.",
+      "pronunciation": "go-chūmon o dōzo.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ja-dialogues-food-extra-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "しょうゆラーメンを一つお願いします。",
+      "translation": "간장 라멘 하나 주세요.",
+      "pronunciation": "shōyu rāmen o hitotsu onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ja-dialogues-food-extra-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "麺の硬さはいかがなさいますか。",
+      "translation": "면의 단단한 정도는 어떻게 해 드릴까요?",
+      "pronunciation": "men no katasa wa ikaga nasaimasu ka.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ja-dialogues-food-extra-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "硬めで。ねぎを多めにできますか。",
+      "translation": "조금 단단하게요. 파는 많이 넣어 주실 수 있나요?",
+      "pronunciation": "katame de. negi o ōme ni dekimasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ja-dialogues-food-extra-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、できますよ。",
+      "translation": "네, 가능해요.",
+      "pronunciation": "hai, dekimasu yo.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ja-dialogues-food-extra-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "じゃあ、それでお願いします。",
+      "translation": "그럼 그렇게 해 주세요.",
+      "pronunciation": "jā, sore de onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    }
+  ]
+}

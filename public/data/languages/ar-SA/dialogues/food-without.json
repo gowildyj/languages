@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-food-without",
+  "title": "팔라펠에서 양파 빼기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "현대 표준 아랍어(MSA)로 양파 없는 팔라펠을 요청해요.",
+  "items": [
+    {
+      "id": "ar-dialogues-food-without-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ماذا تريدين؟",
+      "translation": "무엇을 드릴까요?",
+      "pronunciation": "mādhā turīdīn?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ar-dialogues-food-without-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "شطيرة فلافل من دون بصل، من فضلك.",
+      "translation": "양파 없는 팔라펠 샌드위치 하나 주세요.",
+      "pronunciation": "shaṭīrat falāfil min dūn baṣal, min faḍlika.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ar-dialogues-food-without-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "هل تريدين الطماطم؟",
+      "translation": "토마토는 넣어 드릴까요?",
+      "pronunciation": "hal turīdīn aṭ-ṭamāṭim?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ar-dialogues-food-without-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "نعم، من فضلك.",
+      "translation": "네, 부탁해요.",
+      "pronunciation": "naʿam, min faḍlika.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ar-dialogues-food-without-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "وماذا تشربين؟",
+      "translation": "음료는 무엇으로 드릴까요?",
+      "pronunciation": "wa-mādhā tashrabīn?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ar-dialogues-food-without-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ماء، شكرًا.",
+      "translation": "물 주세요, 감사합니다.",
+      "pronunciation": "māʾ, shukran.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    }
+  ]
+}

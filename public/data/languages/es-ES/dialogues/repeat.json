@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-repeat",
+  "title": "잘 못 들은 질문 다시 듣기",
+  "level": "A1",
+  "group": "기본회화",
+  "topic": "의사소통",
+  "description": "스페인에서 처음 만난 사람과 정중하게 대화해요.",
+  "items": [
+    {
+      "id": "es-dialogues-repeat-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¿De dónde es usted?",
+      "translation": "어느 나라에서 오셨어요?",
+      "speaker": "상대방",
+      "speakerGender": "male",
+      "tags": [
+        "기본회화",
+        "의사소통"
+      ]
+    },
+    {
+      "id": "es-dialogues-repeat-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Perdone, ¿puede repetirlo?",
+      "translation": "죄송한데 다시 말씀해 주시겠어요?",
+      "speaker": "학습자",
+      "speakerGender": "female",
+      "tags": [
+        "기본회화",
+        "의사소통"
+      ]
+    },
+    {
+      "id": "es-dialogues-repeat-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Claro. ¿De dónde es?",
+      "translation": "물론이죠. 어디 출신이세요?",
+      "speaker": "상대방",
+      "speakerGender": "male",
+      "tags": [
+        "기본회화",
+        "의사소통"
+      ]
+    },
+    {
+      "id": "es-dialogues-repeat-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Soy de Corea del Sur.",
+      "translation": "한국에서 왔어요.",
+      "speaker": "학습자",
+      "speakerGender": "female",
+      "tags": [
+        "기본회화",
+        "의사소통"
+      ]
+    },
+    {
+      "id": "es-dialogues-repeat-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¡Ah, qué bien!",
+      "translation": "아, 좋네요!",
+      "speaker": "상대방",
+      "speakerGender": "male",
+      "tags": [
+        "기본회화",
+        "의사소통"
+      ]
+    },
+    {
+      "id": "es-dialogues-repeat-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Gracias.",
+      "translation": "감사합니다.",
+      "speaker": "학습자",
+      "speakerGender": "female",
+      "tags": [
+        "기본회화",
+        "의사소통"
+      ]
+    }
+  ]
+}

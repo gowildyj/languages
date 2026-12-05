@@ -174,6 +174,46 @@
           "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
           "path": "data/languages/th-TH/dialogues/hotel-checkin.json",
           "count": 8
+        },
+        {
+          "id": "th-dialogues-repeat",
+          "title": "천천히 다시 말해 달라고 하기",
+          "level": "A1",
+          "group": "기본회화",
+          "topic": "의사소통",
+          "description": "여성 학습자가 공손하게 질문을 다시 들어요.",
+          "path": "data/languages/th-TH/dialogues/repeat.json",
+          "count": 6
+        },
+        {
+          "id": "th-dialogues-food-without",
+          "title": "카오만까이에서 고수 빼기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "길거리 음식",
+          "description": "닭고기 덮밥 주문 시 고수와 소스 여부를 선택해요.",
+          "path": "data/languages/th-TH/dialogues/food-without.json",
+          "count": 6
+        },
+        {
+          "id": "th-dialogues-food-extra",
+          "title": "국수에 고수 많이 넣기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "고수는 많이, 튀긴 마늘은 조금만 넣어 달라고 해요.",
+          "path": "data/languages/th-TH/dialogues/food-extra.json",
+          "count": 6
+        },
+        {
+          "id": "th-dialogues-food-side",
+          "title": "똠얌의 고수 따로 받기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "함께 먹는 똠얌에 고수와 고추를 따로 요청해요.",
+          "path": "data/languages/th-TH/dialogues/food-side.json",
+          "count": 6
         }
       ]
     }

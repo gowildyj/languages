@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-food-without",
+  "title": "토르티야에서 양파 빼기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "스페인 바에서 양파 없는 감자 토르티야를 주문해요.",
+  "items": [
+    {
+      "id": "es-dialogues-food-without-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¿Qué le pongo?",
+      "translation": "무엇을 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "es-dialogues-food-without-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Un pincho de tortilla, por favor. ¿Tiene sin cebolla?",
+      "translation": "토르티야 한 조각 주세요. 양파 없는 것도 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "es-dialogues-food-without-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sí, tenemos de las dos.",
+      "translation": "네, 두 종류 다 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "es-dialogues-food-without-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Pues sin cebolla, por favor.",
+      "translation": "그럼 양파 없는 걸로 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "es-dialogues-food-without-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¿Algo de beber?",
+      "translation": "마실 것은요?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "es-dialogues-food-without-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Agua, gracias.",
+      "translation": "물 주세요, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    }
+  ]
+}

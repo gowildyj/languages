@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-food-without",
+  "title": "우동에서 파 빼기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "우동을 주문할 때 파를 빼 달라고 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-food-without-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ご注文はお決まりですか。",
+      "translation": "주문하시겠어요?",
+      "pronunciation": "go-chūmon wa okimari desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ja-dialogues-food-without-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "きつねうどんを一つ、ねぎ抜きでお願いします。",
+      "translation": "기쓰네 우동 하나 주세요. 파는 빼주세요.",
+      "pronunciation": "kitsune udon o hitotsu, negi nuki de onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ja-dialogues-food-without-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "かしこまりました。",
+      "translation": "알겠습니다.",
+      "pronunciation": "kashikomarimashita.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ja-dialogues-food-without-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "お水もお願いします。",
+      "translation": "물도 주세요.",
+      "pronunciation": "omizu mo onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ja-dialogues-food-without-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい、少々お待ちください。",
+      "translation": "네, 잠시만 기다려 주세요.",
+      "pronunciation": "hai, shōshō omachi kudasai.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ja-dialogues-food-without-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ありがとうございます。",
+      "translation": "감사합니다.",
+      "pronunciation": "arigatō gozaimasu.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    }
+  ]
+}

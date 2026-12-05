@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-food-extra",
+  "title": "크레프에 레몬 더 넣기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "카페",
+  "description": "레몬 설탕 크레프의 레몬과 설탕 양을 조절해요.",
+  "items": [
+    {
+      "id": "fr-dialogues-food-extra-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Qu’est-ce que je vous sers ?",
+      "translation": "무엇을 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "카페"
+      ]
+    },
+    {
+      "id": "fr-dialogues-food-extra-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Une crêpe au sucre et au citron, s’il vous plaît.",
+      "translation": "설탕과 레몬 크레프 하나 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "카페"
+      ]
+    },
+    {
+      "id": "fr-dialogues-food-extra-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Très bien.",
+      "translation": "네, 알겠습니다.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "카페"
+      ]
+    },
+    {
+      "id": "fr-dialogues-food-extra-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous pouvez mettre un peu plus de citron et moins de sucre ?",
+      "translation": "레몬은 좀 더 넣고 설탕은 적게 넣어 주실 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "카페"
+      ]
+    },
+    {
+      "id": "fr-dialogues-food-extra-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, bien sûr.",
+      "translation": "네, 물론이죠.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "카페"
+      ]
+    },
+    {
+      "id": "fr-dialogues-food-extra-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Merci beaucoup !",
+      "translation": "정말 감사합니다!",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "카페"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-food-side",
+  "title": "샐러드 양념 따로 받기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "샐러드의 기름과 식초를 직접 넣고 싶다고 설명해요.",
+  "items": [
+    {
+      "id": "it-dialogues-food-side-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Desidera anche un contorno?",
+      "translation": "곁들임 요리도 드시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "it-dialogues-food-side-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, un’insalata mista, per favore.",
+      "translation": "네, 혼합 샐러드 하나 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "it-dialogues-food-side-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "La vuole già condita?",
+      "translation": "양념해서 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "it-dialogues-food-side-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Preferirei condirla io. Può portarmi l’olio e l’aceto a parte?",
+      "translation": "제가 직접 양념하고 싶어요. 기름과 식초를 따로 주실 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "it-dialogues-food-side-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Certamente, Le porto tutto a tavola.",
+      "translation": "물론이죠. 모두 테이블로 가져다드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "it-dialogues-food-side-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Perfetto, grazie. Così posso dosare l’olio.",
+      "translation": "좋아요, 감사합니다. 그러면 기름 양을 조절할 수 있겠네요.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    }
+  ]
+}

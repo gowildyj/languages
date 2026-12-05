@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-food-extra",
+  "title": "고수와 소스 추가하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "부리토 볼에 고수와 소스를 더 달라고 하고 비용을 확인해요.",
+  "items": [
+    {
+      "id": "en-dialogues-food-extra-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "What would you like in your burrito bowl?",
+      "translation": "부리토 볼에 어떤 재료를 넣어 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "en-dialogues-food-extra-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Black beans, rice and veggies, please. Could I get extra cilantro?",
+      "translation": "검은콩, 밥, 채소로 주세요. 고수도 많이 넣어 주시겠어요?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "en-dialogues-food-extra-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Of course. Mild or hot salsa?",
+      "translation": "물론이죠. 순한 살사로요, 매운 살사로요?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "en-dialogues-food-extra-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Mild, please. Can I get a little extra salsa, too?",
+      "translation": "순한 걸로요. 살사도 조금 더 주실 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "en-dialogues-food-extra-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sure, no extra charge.",
+      "translation": "네, 추가 비용은 없어요.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "en-dialogues-food-extra-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Perfect, thank you.",
+      "translation": "좋아요, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    }
+  ]
+}

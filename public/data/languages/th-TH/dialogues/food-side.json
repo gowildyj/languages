@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-food-side",
+  "title": "똠얌의 고수 따로 받기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "함께 먹는 똠얌에 고수와 고추를 따로 요청해요.",
+  "items": [
+    {
+      "id": "th-dialogues-food-side-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "สั่งอาหารได้เลยครับ",
+      "translation": "주문해 주세요.",
+      "pronunciation": "sàng aa-hǎan dâi loei khráp",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "th-dialogues-food-side-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอต้มยำเห็ดหนึ่งถ้วยค่ะ",
+      "translation": "버섯 똠얌 한 그릇 주세요.",
+      "pronunciation": "khɔ̌ɔ dtôm yam hèt nʉ̀ng thûai khâ",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "th-dialogues-food-side-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "รับเผ็ดระดับไหนครับ",
+      "translation": "매운맛은 어느 정도로 드릴까요?",
+      "pronunciation": "ráp phèt rá-dàp nǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "th-dialogues-food-side-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เผ็ดน้อยค่ะ แล้วขอผักชีแยกได้ไหมคะ เพื่อนไม่ชอบผักชีค่ะ",
+      "translation": "덜 맵게요. 그리고 고수는 따로 주실 수 있나요? 친구가 고수를 싫어해요.",
+      "pronunciation": "phèt nɔ́ɔi khâ, lɛ́ɛo khɔ̌ɔ phàk chii yɛ̂ɛk dâi mǎi khá, phʉ̂an mâi chɔ̂ɔp phàk chii khâ",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "th-dialogues-food-side-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ได้ครับ เดี๋ยวแยกผักชีให้ครับ",
+      "translation": "네, 고수는 따로 담아 드릴게요.",
+      "pronunciation": "dâi khráp, dǐao yɛ̂ɛk phàk chii hâi khráp",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "th-dialogues-food-side-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอบคุณค่ะ จะได้เติมเอง",
+      "translation": "감사합니다. 그러면 직접 넣을 수 있겠네요.",
+      "pronunciation": "khɔ̀ɔp-khun khâ, jà dâi dtoem eeng",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    }
+  ]
+}

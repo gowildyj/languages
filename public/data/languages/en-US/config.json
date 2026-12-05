@@ -165,6 +165,46 @@
           "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
           "path": "data/languages/en-US/dialogues/hotel-checkin.json",
           "count": 8
+        },
+        {
+          "id": "en-dialogues-repeat",
+          "title": "다시 말해 달라고 부탁하기",
+          "level": "A1",
+          "group": "기본회화",
+          "topic": "의사소통",
+          "description": "처음 만난 사람에게 천천히 다시 말해 달라고 부탁해요.",
+          "path": "data/languages/en-US/dialogues/repeat.json",
+          "count": 6
+        },
+        {
+          "id": "en-dialogues-food-without",
+          "title": "타코에서 고수 빼기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "타코를 주문하며 고수를 빼고 라임은 그대로 요청해요.",
+          "path": "data/languages/en-US/dialogues/food-without.json",
+          "count": 6
+        },
+        {
+          "id": "en-dialogues-food-extra",
+          "title": "고수와 소스 추가하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "부리토 볼에 고수와 소스를 더 달라고 하고 비용을 확인해요.",
+          "path": "data/languages/en-US/dialogues/food-extra.json",
+          "count": 6
+        },
+        {
+          "id": "en-dialogues-food-side",
+          "title": "드레싱과 고수 따로 받기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "함께 먹는 사람이 고수를 싫어할 때 재료를 따로 요청해요.",
+          "path": "data/languages/en-US/dialogues/food-side.json",
+          "count": 6
         }
       ]
     }

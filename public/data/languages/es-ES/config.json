@@ -165,6 +165,46 @@
           "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
           "path": "data/languages/es-ES/dialogues/hotel-checkin.json",
           "count": 8
+        },
+        {
+          "id": "es-dialogues-repeat",
+          "title": "잘 못 들은 질문 다시 듣기",
+          "level": "A1",
+          "group": "기본회화",
+          "topic": "의사소통",
+          "description": "스페인에서 처음 만난 사람과 정중하게 대화해요.",
+          "path": "data/languages/es-ES/dialogues/repeat.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-food-without",
+          "title": "토르티야에서 양파 빼기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "스페인 바에서 양파 없는 감자 토르티야를 주문해요.",
+          "path": "data/languages/es-ES/dialogues/food-without.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-food-extra",
+          "title": "판 콘 토마테에 토마토 더 달라고 하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "카페",
+          "description": "토마토 빵의 토마토와 올리브유 양을 조절해요.",
+          "path": "data/languages/es-ES/dialogues/food-extra.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-food-side",
+          "title": "파타타스 브라바스 소스 따로 받기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "매운맛 선호가 다른 사람과 타파스를 나눠 먹어요.",
+          "path": "data/languages/es-ES/dialogues/food-side.json",
+          "count": 6
         }
       ]
     }

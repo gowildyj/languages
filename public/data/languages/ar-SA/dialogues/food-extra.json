@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-food-extra",
+  "title": "후무스에 올리브유 더 달라고 하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "현대 표준 아랍어(MSA)로 후무스에 올리브유를 더 요청해요.",
+  "items": [
+    {
+      "id": "ar-dialogues-food-extra-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تريدين شيئًا آخر؟",
+      "translation": "더 필요한 것은 없으세요?",
+      "pronunciation": "hal turīdīn shayʾan ākhar?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ar-dialogues-food-extra-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، هل يمكن إضافة المزيد من زيت الزيتون إلى الحمص؟",
+      "translation": "네, 후무스에 올리브유를 더 넣어 주실 수 있나요?",
+      "pronunciation": "naʿam, hal yumkin iḍāfat al-mazīd min zayt az-zaytūn ilā al-ḥummuṣ?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ar-dialogues-food-extra-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "طبعًا. هل تريدين خبزًا أيضًا؟",
+      "translation": "물론이죠. 빵도 드릴까요?",
+      "pronunciation": "ṭabʿan. hal turīdīn khubzan ayḍan?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ar-dialogues-food-extra-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، قطعة أخرى من الخبز، من فضلك.",
+      "translation": "네, 빵 한 조각 더 주세요.",
+      "pronunciation": "naʿam, qiṭʿa ukhrā min al-khubz, min faḍlika.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ar-dialogues-food-extra-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، سأحضره حالًا.",
+      "translation": "네, 바로 가져다드릴게요.",
+      "pronunciation": "ḥasanan, sa-uḥḍiruhu ḥālan.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ar-dialogues-food-extra-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "شكرًا جزيلًا.",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "shukran jazīlan.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    }
+  ]
+}

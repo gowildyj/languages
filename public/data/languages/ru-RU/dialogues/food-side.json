@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-food-side",
+  "title": "블리니에 잼 따로 받기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "함께 나눠 먹을 블리니에 잼과 사워크림을 별도로 요청해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-food-side-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Вы уже выбрали?",
+      "translation": "이미 고르셨나요?",
+      "pronunciation": "vy uzhé výbrali?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ru-dialogues-food-side-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, порцию блинов на двоих, пожалуйста.",
+      "translation": "네, 두 명이 나눠 먹을 블리니 한 접시 주세요.",
+      "pronunciation": "da, pórtsiyu blinóv na dvaíkh, pazhálusta.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ru-dialogues-food-side-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "К ним подаём варенье и сметану.",
+      "translation": "잼과 사워크림이 함께 나와요.",
+      "pronunciation": "k nim padayóm varén'ye i smetánu.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ru-dialogues-food-side-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Можно подать их отдельно? Подруга любит варенье, а я предпочитаю сметану.",
+      "translation": "따로 주실 수 있나요? 친구는 잼을 좋아하고 저는 사워크림을 더 좋아해요.",
+      "pronunciation": "mózhna padát' ikh atdél'na? padrúga lyúbit varén'ye, a ya predpachitáyu smetánu.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ru-dialogues-food-side-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Конечно, принесу в двух отдельных мисочках.",
+      "translation": "물론이죠. 작은 그릇 두 개에 따로 가져다드릴게요.",
+      "pronunciation": "kanéshna, prinesú v dvukh atdél'nykh mísachkakh.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    },
+    {
+      "id": "ru-dialogues-food-side-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Отлично, спасибо большое.",
+      "translation": "좋아요, 정말 감사합니다.",
+      "pronunciation": "atlíchna, spasíba bal'shóye.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ]
+    }
+  ]
+}

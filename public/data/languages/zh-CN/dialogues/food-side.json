@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-food-side",
+  "title": "훠궈에 고수 따로 받기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "고수를 좋아하지 않는 일행과 식사할 때 고수와 다진 마늘을 따로 요청해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-food-side-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "两位，锅底选好了吗？",
+      "translation": "두 분, 훠궈 육수는 고르셨나요?",
+      "pronunciation": "liǎng wèi, guōdǐ xuǎn hǎo le ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ],
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "liǎng wèi, guōdǐ xuǎn hǎo le ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-side-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "选好了，要一个番茄锅。",
+      "translation": "네, 토마토 육수로 할게요.",
+      "pronunciation": "xuǎn hǎo le, yào yí ge fānqié guō.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ],
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xuǎn hǎo le, yào yí ge fānqié guō."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-side-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好的，蘸料需要什么？",
+      "translation": "네, 찍어 먹는 소스는 어떻게 드릴까요?",
+      "pronunciation": "hǎo de, zhànliào xūyào shénme?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ],
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, zhànliào xūyào shénme?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-side-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "香菜能单独给我一小碟吗？我朋友不吃香菜。",
+      "translation": "고수는 작은 접시에 따로 주실 수 있나요? 친구는 고수를 안 먹어요.",
+      "pronunciation": "xiāngcài néng dāndú gěi wǒ yì xiǎo dié ma? wǒ péngyou bù chī xiāngcài.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ],
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiāngcài néng dāndú gěi wǒ yì xiǎo dié ma? wǒ péngyou bù chī xiāngcài."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-side-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "没问题，蒜末也要单独放吗？",
+      "translation": "문제없어요. 다진 마늘도 따로 드릴까요?",
+      "pronunciation": "méi wèntí, suànmò yě yào dāndú fàng ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "식당"
+      ],
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "méi wèntí, suànmò yě yào dāndú fàng ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-side-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "对，分开装就行，我们自己加。谢谢。",
+      "translation": "네, 따로 담아 주시면 돼요. 저희가 직접 넣을게요. 감사합니다.",
+      "pronunciation": "duì, fēnkāi zhuāng jiù xíng, wǒmen zìjǐ jiā. xièxie.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "식당"
+      ],
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, fēnkāi zhuāng jiù xíng, wǒmen zìjǐ jiā. xièxie."
+      }
+    }
+  ]
+}

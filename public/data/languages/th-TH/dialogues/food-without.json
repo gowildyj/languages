@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-food-without",
+  "title": "카오만까이에서 고수 빼기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "길거리 음식",
+  "description": "닭고기 덮밥 주문 시 고수와 소스 여부를 선택해요.",
+  "items": [
+    {
+      "id": "th-dialogues-food-without-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "รับอะไรดีครับ",
+      "translation": "무엇을 드릴까요?",
+      "pronunciation": "ráp a-rai dii khráp",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "길거리 음식"
+      ]
+    },
+    {
+      "id": "th-dialogues-food-without-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ขอข้าวมันไก่ ไม่ใส่ผักชีค่ะ",
+      "translation": "카오만까이 하나 주세요. 고수는 빼주세요.",
+      "pronunciation": "khɔ̌ɔ khâao man kài, mâi sài phàk chii khâ",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "길거리 음식"
+      ]
+    },
+    {
+      "id": "th-dialogues-food-without-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "เอาน้ำจิ้มไหมครับ",
+      "translation": "찍어 먹는 소스는 드릴까요?",
+      "pronunciation": "ao náam jîm mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "길거리 음식"
+      ]
+    },
+    {
+      "id": "th-dialogues-food-without-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "เอาค่ะ",
+      "translation": "네, 주세요.",
+      "pronunciation": "ao khâ",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "길거리 음식"
+      ]
+    },
+    {
+      "id": "th-dialogues-food-without-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "รับน้ำดื่มด้วยไหมครับ",
+      "translation": "마실 물도 드릴까요?",
+      "pronunciation": "ráp náam dʉ̀ʉm dûai mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "tags": [
+        "여행회화",
+        "길거리 음식"
+      ]
+    },
+    {
+      "id": "th-dialogues-food-without-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "เอาค่ะ ขอบคุณค่ะ",
+      "translation": "네, 감사합니다.",
+      "pronunciation": "ao khâ, khɔ̀ɔp-khun khâ",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "tags": [
+        "여행회화",
+        "길거리 음식"
+      ]
+    }
+  ]
+}
