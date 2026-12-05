@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-hotel-late",
+  "title": "야간열차 출발 전 체크아웃 연장 문의하기",
+  "level": "B1",
+  "description": "야간열차 출발 전 체크아웃 연장 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-hotel-late-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Добрый день, чем могу помочь?",
+      "translation": "안녕하세요, 무엇을 도와드릴까요?",
+      "pronunciation": "dóbryy den', chem mogú pomóch'?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-late-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Мой поезд отправляется поздно вечером. Можно продлить время проживания в номере?",
+      "translation": "기차가 늦은 저녁에 출발해요. 객실 이용 시간을 연장할 수 있나요?",
+      "pronunciation": "moy póyezd otpravlyáyetsya pózdno vécherom. mózhno prodlít' vrémya prozhivániya v nómere?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-hotel-late-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "До какого времени вы хотите остаться?",
+      "translation": "몇 시까지 머무르고 싶으세요?",
+      "pronunciation": "do kakógo vrémeni vy khotíte ostát'sya?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-late-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "До трёх часов дня, если возможно.",
+      "translation": "가능하면 오후 3시까지요.",
+      "pronunciation": "do tryokh chasóv dnya, yésli vozmózhno.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-hotel-late-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Я проверю, свободен ли номер после вашего выезда.",
+      "translation": "퇴실 후 객실이 비는지 확인하겠습니다.",
+      "pronunciation": "ya provéryu, svobóden li nómer pósle váshego výyezda.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-late-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Скажите, пожалуйста, сколько будет стоить поздний выезд.",
+      "translation": "늦은 체크아웃 비용이 얼마인지 알려 주세요.",
+      "pronunciation": "skazhíte, pozháluysta, skól'ko búdet stóit' pózdniy výyezd.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-hotel-late-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Конечно, сначала уточню стоимость.",
+      "translation": "물론이죠, 먼저 비용을 확인하겠습니다.",
+      "pronunciation": "konéchno, snachála utochnyú stóimost'.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-late-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Спасибо, тогда я смогу принять решение.",
+      "translation": "감사합니다. 그러면 결정할 수 있겠네요.",
+      "pronunciation": "spasíbo, togdá ya smogú prinyát' reshéniye.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

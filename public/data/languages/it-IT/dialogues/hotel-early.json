@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-hotel-early",
+  "title": "일찍 도착한 투숙객의 객실 입실 문의",
+  "level": "A2",
+  "description": "일찍 도착한 투숙객의 객실 입실 문의 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-hotel-early-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buongiorno, ha una prenotazione?",
+      "translation": "안녕하세요, 예약하셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-hotel-early-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, sono arrivata prima del previsto.",
+      "translation": "네, 예정보다 일찍 도착했어요.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-hotel-early-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "La camera è quasi pronta.",
+      "translation": "객실이 거의 준비됐어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-hotel-early-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Posso fare il check-in adesso?",
+      "translation": "지금 체크인할 수 있나요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-hotel-early-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Le chiedo solo di aspettare la conferma della reception.",
+      "translation": "프런트의 확인을 잠시 기다려 주세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-hotel-early-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Va bene, aspetto qui. Grazie.",
+      "translation": "네, 여기서 기다릴게요. 감사합니다.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

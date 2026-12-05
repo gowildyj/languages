@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-hotel-late",
+  "title": "체크아웃 연장 가능 시간과 요금 확인하기",
+  "level": "B1",
+  "description": "체크아웃 연장 가능 시간과 요금 확인하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-hotel-late-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "มีอะไรให้ช่วยไหมครับ",
+      "translation": "무엇을 도와드릴까요?",
+      "pronunciation": "mii a-rai hâi chûai mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-late-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "อยากขอเช็กเอาต์ช้าหน่อยค่ะ เครื่องออกตอนเย็น",
+      "translation": "체크아웃을 조금 늦추고 싶어요. 비행기가 저녁에 출발해요.",
+      "pronunciation": "yàak khɔ̌ɔ chék-ao cháa nɔ̀i khâ, khrʉ̂ang ɔ̀ɔk dtɔɔn yen",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-late-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "อยากอยู่ถึงกี่โมงครับ",
+      "translation": "몇 시까지 머무르고 싶으세요?",
+      "pronunciation": "yàak yùu thʉ̌ng gìi moong khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-late-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ถึงบ่ายสามได้ไหมคะ",
+      "translation": "오후 3시까지 가능할까요?",
+      "pronunciation": "thʉ̌ng bàai sǎam dâi mǎi khá",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-late-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ต้องเช็กว่ามีลูกค้าเข้าพักต่อหรือเปล่าครับ",
+      "translation": "다음 투숙객이 있는지 확인해야 합니다.",
+      "pronunciation": "dtɔ̂ng chék wâa mii lûuk-kháa khâo-phák dtɔ̀ɔ rʉ̌ʉ bplào khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-late-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ถ้ามีค่าใช้จ่ายเพิ่ม ช่วยแจ้งก่อนนะคะ",
+      "translation": "추가 비용이 있으면 먼저 알려 주세요.",
+      "pronunciation": "thâa mii khâa chái-jàai phə̂əm, chûai jɛ̂ɛng kɔ̀ɔn ná khá",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-late-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ได้ครับ ผมจะแจ้งราคาให้ทราบก่อนยืนยัน",
+      "translation": "네, 확정하기 전에 가격을 알려 드리겠습니다.",
+      "pronunciation": "dâi khráp, phǒm jà jɛ̂ɛng raa-khaa hâi sâap kɔ̀ɔn yʉʉn-yan",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-late-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอบคุณค่ะ ขอปรึกษากับครอบครัวก่อนนะคะ",
+      "translation": "감사합니다. 가족과 먼저 상의할게요.",
+      "pronunciation": "khɔ̀ɔp-khun khâ, khɔ̌ɔ bprʉ̀k-sǎa gàp khrɔ̂ɔp-khrua kɔ̀ɔn ná khá",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-hotel-early",
+  "title": "일찍 도착해 체크인 가능 여부 묻기",
+  "level": "A2",
+  "description": "일찍 도착해 체크인 가능 여부 묻기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-hotel-early-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Welcome! Do you have a reservation?",
+      "translation": "어서 오세요! 예약하셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-early-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes, but I'm a little early. Is my room ready?",
+      "translation": "네, 그런데 조금 일찍 왔어요. 객실이 준비됐나요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-hotel-early-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Let me check. It's still being cleaned.",
+      "translation": "확인해 볼게요. 아직 청소 중이에요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-early-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Do you know when it'll be ready?",
+      "translation": "언제쯤 준비될지 아시나요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-hotel-early-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Probably around noon. We can text you when it's ready.",
+      "translation": "아마 정오쯤이요. 준비되면 문자 드릴 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-early-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "That would be great. Thank you.",
+      "translation": "그러면 좋겠네요. 감사합니다.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-hotel-laundry",
+  "title": "호텔 세탁 서비스에서 옷 다림질 요청하기",
+  "level": "A2",
+  "description": "호텔 세탁 서비스에서 옷 다림질 요청하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-hotel-laundry-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вам нужна услуга прачечной?",
+      "translation": "세탁 서비스가 필요하세요?",
+      "pronunciation": "vam nuzhná uslúga práchechnoy?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-laundry-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, мне нужно постирать две рубашки.",
+      "translation": "네, 셔츠 두 장을 세탁해야 해요.",
+      "pronunciation": "da, mne núzhno postirát' dve rubáshki.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-hotel-laundry-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Заполните, пожалуйста, этот бланк.",
+      "translation": "이 신청서를 작성해 주세요.",
+      "pronunciation": "zapólnite, pozháluysta, étot blank.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-laundry-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "А можно ещё их погладить?",
+      "translation": "다림질도 해 주실 수 있나요?",
+      "pronunciation": "a mózhno yeshchó ikh pogládit'?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-hotel-laundry-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, отметьте эту услугу в бланке.",
+      "translation": "네, 신청서에 그 서비스를 표시하세요.",
+      "pronunciation": "da, otmét'te étu uslúgu v blánke.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-laundry-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Спасибо. Когда они будут готовы?",
+      "translation": "감사합니다. 언제 준비되나요?",
+      "pronunciation": "spasíbo. kogdá oní búdut gotóvy?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

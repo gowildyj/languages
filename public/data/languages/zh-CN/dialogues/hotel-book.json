@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-hotel-book",
+  "title": "가족 네 명이 묵을 객실과 침대 문의하기",
+  "level": "A2",
+  "description": "가족 네 명이 묵을 객실과 침대 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-hotel-book-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，请问有什么需要？",
+      "translation": "안녕하세요, 무엇이 필요하세요?",
+      "pronunciation": "nín hǎo, qǐngwèn yǒu shénme xūyào?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, qǐngwèn yǒu shénme xūyào?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-book-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我想订三晚的房间，我们有四个成年人。",
+      "translation": "3박 객실을 예약하고 싶어요. 저희는 성인 네 명이에요.",
+      "pronunciation": "wǒ xiǎng dìng sān wǎn de fángjiān, wǒmen yǒu sì ge chéngniánrén.",
+      "speaker": "투숙객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiǎng dìng sān wǎn de fángjiān, wǒmen yǒu sì ge chéngniánrén."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-book-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您想订一间还是两间？",
+      "translation": "한 객실로 예약하시겠어요, 두 객실로 하시겠어요?",
+      "pronunciation": "nín xiǎng dìng yì jiān háishi liǎng jiān?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín xiǎng dìng yì jiān háishi liǎng jiān?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-book-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有可以住四个大人的家庭房吗？",
+      "translation": "성인 네 명이 묵을 수 있는 가족 객실이 있나요?",
+      "pronunciation": "yǒu kěyǐ zhù sì ge dàren de jiātíngfáng ma?",
+      "speaker": "투숙객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu kěyǐ zhù sì ge dàren de jiātíngfáng ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-book-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我帮您查一下房型和入住人数限制。",
+      "translation": "객실 유형과 투숙 인원 제한을 확인해 드릴게요.",
+      "pronunciation": "wǒ bāng nín chá yíxià fángxíng hé rùzhù rénshù xiànzhì.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ bāng nín chá yíxià fángxíng hé rùzhù rénshù xiànzhì."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-book-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，也麻烦您确认一下有几张床。",
+      "translation": "네, 침대가 몇 개 있는지도 확인해 주세요.",
+      "pronunciation": "hǎo, yě máfan nín quèrèn yíxià yǒu jǐ zhāng chuáng.",
+      "speaker": "투숙객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, yě máfan nín quèrèn yíxià yǒu jǐ zhāng chuáng."
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-hotel-late",
+  "title": "늦은 체크아웃이 불가능할 때 대안 찾기",
+  "level": "B1",
+  "description": "늦은 체크아웃이 불가능할 때 대안 찾기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-hotel-late-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị cần hỗ trợ gì ạ?",
+      "translation": "어떤 도움이 필요하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-hotel-late-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chuyến bay của tôi khởi hành vào buổi tối. Tôi muốn trả phòng muộn hơn.",
+      "translation": "저녁에 비행기가 출발해요. 체크아웃을 늦추고 싶어요.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-hotel-late-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị muốn ở đến mấy giờ?",
+      "translation": "몇 시까지 머무르고 싶으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-hotel-late-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Khoảng bốn giờ chiều. Có được không anh?",
+      "translation": "오후 4시쯤이요. 가능할까요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-hotel-late-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tiếc là chiều nay khách khác sẽ nhận phòng này.",
+      "translation": "아쉽게도 오늘 오후에 다른 투숙객이 이 객실에 들어올 예정이에요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-hotel-late-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vậy sau khi trả phòng tôi có thể ngồi ở sảnh không?",
+      "translation": "그럼 체크아웃 후 로비에 앉아 있어도 되나요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-hotel-late-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dạ được, chị có thể dùng khu vực ghế chờ.",
+      "translation": "네, 대기 공간을 이용하시면 돼요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-hotel-late-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tốt quá, cảm ơn anh đã hỗ trợ.",
+      "translation": "정말 좋네요. 도와주셔서 감사합니다.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

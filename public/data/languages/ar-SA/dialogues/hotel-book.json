@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-hotel-book",
+  "title": "가족 객실과 연결 객실 문의하기",
+  "level": "A2",
+  "description": "가족 객실과 연결 객실 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-hotel-book-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أهلًا، كيف يمكنني مساعدتكِ؟",
+      "translation": "안녕하세요, 어떻게 도와드릴까요?",
+      "pronunciation": "ahlan, kayfa yumkinunī musāʿadatuki?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-book-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أريد حجز غرفتين لأربعة أشخاص.",
+      "translation": "네 명이 묵을 객실 두 개를 예약하고 싶어요.",
+      "pronunciation": "urīdu ḥajz ghurfatayn li-arbaʿati ashkhāṣ.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-hotel-book-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "كم ليلة ستقيمون؟",
+      "translation": "몇 박 묵으실 건가요?",
+      "pronunciation": "kam layla satuqīmūn?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-book-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ثلاث ليالٍ. هل لديكم غرف متصلة؟",
+      "translation": "3박이요. 연결 객실이 있나요?",
+      "pronunciation": "thalāth layālin. hal ladaykum ghuraf muttaṣila?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-hotel-book-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "سأتحقق من توفرها.",
+      "translation": "가능한 객실이 있는지 확인할게요.",
+      "pronunciation": "sa-ataḥaqqaq min tawaffurihā.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-book-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "شكرًا، أريد معرفة السعر الإجمالي أيضًا.",
+      "translation": "감사합니다. 총가격도 알고 싶어요.",
+      "pronunciation": "shukran, urīdu maʿrifat as-siʿr al-ijmālī ayḍan.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

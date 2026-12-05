@@ -1388,6 +1388,61 @@
           "themes": [
             "transport"
           ]
+        },
+        {
+          "id": "zh-dialogues-hotel-book",
+          "title": "가족 네 명이 묵을 객실과 침대 문의하기",
+          "level": "A2",
+          "description": "가족 네 명이 묵을 객실과 침대 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/hotel-book.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "zh-dialogues-hotel-early",
+          "title": "호텔에 일찍 도착해서 체크인 문의하기",
+          "level": "A2",
+          "description": "호텔에 일찍 도착해서 체크인 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/hotel-early.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "zh-dialogues-hotel-late",
+          "title": "체크아웃 연장과 객실 요금 문의하기",
+          "level": "B1",
+          "description": "체크아웃 연장과 객실 요금 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/hotel-late.json",
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "zh-dialogues-hotel-laundry",
+          "title": "호텔 셀프 세탁기와 건조기 이용하기",
+          "level": "A2",
+          "description": "호텔 셀프 세탁기와 건조기 이용하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/hotel-laundry.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "zh-dialogues-hotel-housekeeping",
+          "title": "객실 청소 대신 물과 수건 받기",
+          "level": "A1",
+          "description": "객실 청소 대신 물과 수건 받기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/hotel-housekeeping.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
         }
       ]
     }

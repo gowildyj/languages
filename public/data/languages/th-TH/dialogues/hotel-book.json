@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-hotel-book",
+  "title": "호텔 커넥팅룸과 트윈 침대 문의하기",
+  "level": "A2",
+  "description": "호텔 커넥팅룸과 트윈 침대 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-hotel-book-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "สวัสดีครับ ต้องการจองห้องพักใช่ไหมครับ",
+      "translation": "안녕하세요, 객실을 예약하시려고요?",
+      "pronunciation": "sa-wàt-dii khráp, dtɔ̂ng-kaan jɔɔng hɔ̂ng-phák châi mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-book-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ใช่ค่ะ ขอห้องพักสองห้องสำหรับสี่คนค่ะ",
+      "translation": "네, 네 명이 묵을 객실 두 개를 원해요.",
+      "pronunciation": "châi khâ, khɔ̌ɔ hɔ̂ng-phák sɔ̌ɔng hɔ̂ng sǎm-ràp sìi khon khâ",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-book-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ต้องการเตียงคู่หรือเตียงเดี่ยวครับ",
+      "translation": "더블 침대와 싱글 침대 중 어느 것을 원하세요?",
+      "pronunciation": "dtɔ̂ng-kaan dtiiang khûu rʉ̌ʉ dtiiang dìiao khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-book-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอห้องที่มีเตียงเดี่ยวสองเตียงค่ะ มีห้องที่เชื่อมกันไหมคะ",
+      "translation": "싱글 침대 두 개가 있는 객실로요. 연결 객실이 있나요?",
+      "pronunciation": "khɔ̌ɔ hɔ̂ng thîi mii dtiiang dìiao sɔ̌ɔng dtiiang khâ, mii hɔ̂ng thîi chʉ̂am kan mǎi khá",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-book-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เดี๋ยวผมเช็กห้องว่างให้ครับ",
+      "translation": "빈 객실을 확인해 드릴게요.",
+      "pronunciation": "dǐao phǒm chék hɔ̂ng wâang hâi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-book-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอบคุณค่ะ ขอทราบราคารวมด้วยนะคะ",
+      "translation": "감사합니다. 총가격도 알려 주세요.",
+      "pronunciation": "khɔ̀ɔp-khun khâ, khɔ̌ɔ sâap raa-khaa ruam dûai ná khá",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

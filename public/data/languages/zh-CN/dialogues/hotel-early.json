@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-hotel-early",
+  "title": "호텔에 일찍 도착해서 체크인 문의하기",
+  "level": "A2",
+  "description": "호텔에 일찍 도착해서 체크인 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-hotel-early-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，请问您有预订吗？",
+      "translation": "안녕하세요, 예약하셨어요?",
+      "pronunciation": "nín hǎo, qǐngwèn nín yǒu yùdìng ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, qǐngwèn nín yǒu yùdìng ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-early-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有，我到得有点儿早。现在能办理入住吗？",
+      "translation": "네, 조금 일찍 도착했어요. 지금 체크인할 수 있나요?",
+      "pronunciation": "yǒu, wǒ dào de yǒudiǎnr zǎo. xiànzài néng bànlǐ rùzhù ma?",
+      "speaker": "투숙객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu, wǒ dào de yǒudiǎnr zǎo. xiànzài néng bànlǐ rùzhù ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-early-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我看一下，房间还在打扫。",
+      "translation": "확인해 볼게요. 객실은 아직 청소 중이에요.",
+      "pronunciation": "wǒ kàn yíxià, fángjiān hái zài dǎsǎo.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ kàn yíxià, fángjiān hái zài dǎsǎo."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-early-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "大概几点能进去？",
+      "translation": "대략 몇 시에 들어갈 수 있나요?",
+      "pronunciation": "dàgài jǐ diǎn néng jìnqu?",
+      "speaker": "투숙객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàgài jǐ diǎn néng jìnqu?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-early-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "打扫好了我们就通知您。",
+      "translation": "청소가 끝나면 알려 드릴게요.",
+      "pronunciation": "dǎsǎo hǎo le wǒmen jiù tōngzhī nín.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dǎsǎo hǎo le wǒmen jiù tōngzhī nín."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-early-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好的，我先在大厅等一会儿。",
+      "translation": "네, 먼저 로비에서 잠시 기다릴게요.",
+      "pronunciation": "hǎo de, wǒ xiān zài dàtīng děng yíhuìr.",
+      "speaker": "투숙객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, wǒ xiān zài dàtīng děng yíhuìr."
+      }
+    }
+  ]
+}

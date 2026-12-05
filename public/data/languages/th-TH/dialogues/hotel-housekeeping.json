@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-hotel-housekeeping",
+  "title": "객실에 물과 휴지 추가 요청하기",
+  "level": "A1",
+  "description": "객실에 물과 휴지 추가 요청하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-hotel-housekeeping-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "มีอะไรให้ช่วยไหมครับ",
+      "translation": "무엇을 도와드릴까요?",
+      "pronunciation": "mii a-rai hâi chûai mǎi khráp",
+      "speaker": "객실 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-housekeeping-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ขอน้ำดื่มเพิ่มสองขวดค่ะ",
+      "translation": "마실 물 두 병 더 주세요.",
+      "pronunciation": "khɔ̌ɔ náam-dʉ̀ʉm phə̂əm sɔ̌ɔng khùat khâ",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-housekeeping-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ได้ครับ ต้องการอะไรอีกไหมครับ",
+      "translation": "네, 더 필요한 게 있으세요?",
+      "pronunciation": "dâi khráp, dtɔ̂ng-kaan a-rai ìik mǎi khráp",
+      "speaker": "객실 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-housekeeping-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ขอกระดาษทิชชูด้วยค่ะ",
+      "translation": "휴지도 부탁드려요.",
+      "pronunciation": "khɔ̌ɔ grà-dàat thít-chûu dûai khâ",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-housekeeping-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ได้ครับ นี่ครับ",
+      "translation": "네, 여기 있습니다.",
+      "pronunciation": "dâi khráp, nîi khráp",
+      "speaker": "객실 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-housekeeping-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ขอบคุณมากค่ะ",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "khɔ̀ɔp-khun mâak khâ",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

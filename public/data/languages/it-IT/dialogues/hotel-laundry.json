@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-hotel-laundry",
+  "title": "호텔에서 세탁 가격과 수거 시간 확인하기",
+  "level": "A2",
+  "description": "호텔에서 세탁 가격과 수거 시간 확인하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-hotel-laundry-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Desidera usare il servizio di lavanderia?",
+      "translation": "세탁 서비스를 이용하시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-hotel-laundry-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, vorrei far lavare questi pantaloni.",
+      "translation": "네, 이 바지를 세탁하고 싶어요.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-hotel-laundry-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Può lasciarli nel sacchetto della lavanderia.",
+      "translation": "세탁물 봉투에 넣어 두시면 됩니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-hotel-laundry-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Il prezzo è per capo o per chilo?",
+      "translation": "가격은 옷 한 벌당인가요, 무게당인가요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-hotel-laundry-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Per capo. Qui c'è il listino.",
+      "translation": "한 벌당입니다. 여기 가격표가 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-hotel-laundry-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Grazie, li lascio in camera allora.",
+      "translation": "감사합니다. 그럼 객실에 두고 갈게요.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-hotel-laundry",
+  "title": "호텔 셀프 세탁실 사용하기",
+  "level": "A2",
+  "description": "호텔 셀프 세탁실 사용하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-hotel-laundry-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Are you looking for the laundry room?",
+      "translation": "세탁실을 찾으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-laundry-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes. Is there a washer and a dryer?",
+      "translation": "네. 세탁기와 건조기가 있나요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-hotel-laundry-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes, both are on the second floor.",
+      "translation": "네, 둘 다 2층에 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-laundry-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Do I need quarters to use them?",
+      "translation": "사용하려면 25센트 동전이 필요한가요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-hotel-laundry-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "These machines take cards. Detergent is sold next to them.",
+      "translation": "이 기기들은 카드로 결제해요. 세제는 옆에서 판매합니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-laundry-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Great. Thanks for letting me know.",
+      "translation": "좋아요. 알려 주셔서 감사합니다.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

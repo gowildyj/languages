@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-hotel-housekeeping",
+  "title": "객실 청소 대신 물과 수건 받기",
+  "level": "A1",
+  "description": "객실 청소 대신 물과 수건 받기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-hotel-housekeeping-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "您好，客房打扫。",
+      "translation": "안녕하세요, 객실 청소입니다.",
+      "pronunciation": "nín hǎo, kèfáng dǎsǎo.",
+      "speaker": "객실 직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, kèfáng dǎsǎo."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-housekeeping-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "今天不用打扫，谢谢。",
+      "translation": "오늘은 청소하지 않으셔도 돼요, 감사합니다.",
+      "pronunciation": "jīntiān bú yòng dǎsǎo, xièxie.",
+      "speaker": "투숙객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jīntiān bú yòng dǎsǎo, xièxie."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-housekeeping-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "好的，还需要什么吗？",
+      "translation": "네, 더 필요한 게 있으세요?",
+      "pronunciation": "hǎo de, hái xūyào shénme ma?",
+      "speaker": "객실 직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, hái xūyào shénme ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-housekeeping-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "麻烦给我两条干净的毛巾和两瓶水。",
+      "translation": "깨끗한 수건 두 장과 물 두 병 부탁드려요.",
+      "pronunciation": "máfan gěi wǒ liǎng tiáo gānjìng de máojīn hé liǎng píng shuǐ.",
+      "speaker": "투숙객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "máfan gěi wǒ liǎng tiáo gānjìng de máojīn hé liǎng píng shuǐ."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-housekeeping-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "好，给您。",
+      "translation": "네, 여기 있습니다.",
+      "pronunciation": "hǎo, gěi nín.",
+      "speaker": "객실 직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, gěi nín."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-housekeeping-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "谢谢您！",
+      "translation": "감사합니다!",
+      "pronunciation": "xièxie nín!",
+      "speaker": "투숙객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xièxie nín!"
+      }
+    }
+  ]
+}

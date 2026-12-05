@@ -761,6 +761,61 @@
           "themes": [
             "transport"
           ]
+        },
+        {
+          "id": "en-dialogues-hotel-book",
+          "title": "객실 예약과 침대 종류 확인하기",
+          "level": "A2",
+          "description": "객실 예약과 침대 종류 확인하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/hotel-book.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "en-dialogues-hotel-early",
+          "title": "일찍 도착해 체크인 가능 여부 묻기",
+          "level": "A2",
+          "description": "일찍 도착해 체크인 가능 여부 묻기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/hotel-early.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "en-dialogues-hotel-late",
+          "title": "늦은 비행편 때문에 체크아웃 연장하기",
+          "level": "B1",
+          "description": "늦은 비행편 때문에 체크아웃 연장하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/hotel-late.json",
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "en-dialogues-hotel-laundry",
+          "title": "호텔 셀프 세탁실 사용하기",
+          "level": "A2",
+          "description": "호텔 셀프 세탁실 사용하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/hotel-laundry.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "en-dialogues-hotel-housekeeping",
+          "title": "객실 청소 없이 수건만 요청하기",
+          "level": "A1",
+          "description": "객실 청소 없이 수건만 요청하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/hotel-housekeeping.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
         }
       ]
     }

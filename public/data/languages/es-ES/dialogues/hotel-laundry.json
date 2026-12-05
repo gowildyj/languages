@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-hotel-laundry",
+  "title": "당일 세탁 서비스 문의하기",
+  "level": "A2",
+  "description": "당일 세탁 서비스 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-hotel-laundry-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hola, ¿quiere utilizar el servicio de lavandería?",
+      "translation": "안녕하세요, 세탁 서비스를 이용하시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hotel-laundry-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, necesito lavar esta ropa hoy.",
+      "translation": "네, 오늘 이 옷을 세탁해야 해요.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-hotel-laundry-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Podemos ofrecerle un servicio urgente.",
+      "translation": "급행 서비스를 제공할 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hotel-laundry-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿También se puede secar la ropa?",
+      "translation": "건조도 가능한가요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-hotel-laundry-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, está incluido. Le enseño las tarifas.",
+      "translation": "네, 포함되어 있습니다. 요금을 보여 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hotel-laundry-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Gracias. ¿A qué hora estaría lista?",
+      "translation": "감사합니다. 몇 시에 준비될까요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

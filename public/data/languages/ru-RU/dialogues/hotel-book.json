@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-hotel-book",
+  "title": "트윈룸과 난방 시설 확인하기",
+  "level": "A2",
+  "description": "트윈룸과 난방 시설 확인하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-hotel-book-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Здравствуйте, чем могу помочь?",
+      "translation": "안녕하세요, 무엇을 도와드릴까요?",
+      "pronunciation": "zdrávstvuyte, chem mogú pomóch'?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-book-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Я хотела бы забронировать номер на три ночи.",
+      "translation": "3박 객실을 예약하고 싶어요.",
+      "pronunciation": "ya khotéla by zabronírovat' nómer na tri nóchi.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-hotel-book-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "На сколько человек?",
+      "translation": "몇 명이세요?",
+      "pronunciation": "na skól'ko chelovék?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-book-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "На двоих. Нужны две отдельные кровати.",
+      "translation": "두 명이요. 별도 침대 두 개가 필요해요.",
+      "pronunciation": "na dvoíkh. nuzhný dve otdél'nyye krováti.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-hotel-book-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "У нас есть такой номер.",
+      "translation": "그런 객실이 있습니다.",
+      "pronunciation": "u nas yest' takóy nómer.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-book-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо. В номере есть отопление?",
+      "translation": "좋아요. 객실에 난방 시설이 있나요?",
+      "pronunciation": "khoroshó. v nómere yest' otopléniye?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

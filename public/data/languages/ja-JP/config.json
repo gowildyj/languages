@@ -779,6 +779,61 @@
           "themes": [
             "transport"
           ]
+        },
+        {
+          "id": "ja-dialogues-hotel-book",
+          "title": "료칸에서 다다미방과 침대 객실 선택하기",
+          "level": "A2",
+          "description": "료칸에서 다다미방과 침대 객실 선택하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/hotel-book.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ja-dialogues-hotel-early",
+          "title": "료칸에 일찍 도착해 입실 시간 문의하기",
+          "level": "A2",
+          "description": "료칸에 일찍 도착해 입실 시간 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/hotel-early.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ja-dialogues-hotel-late",
+          "title": "레이트 체크아웃과 객실 연장 신청하기",
+          "level": "B1",
+          "description": "레이트 체크아웃과 객실 연장 신청하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/hotel-late.json",
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ja-dialogues-hotel-laundry",
+          "title": "코인 세탁실에서 세제와 건조기 문의하기",
+          "level": "A2",
+          "description": "코인 세탁실에서 세제와 건조기 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/hotel-laundry.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ja-dialogues-hotel-housekeeping",
+          "title": "객실에서 칫솔과 슬리퍼 요청하기",
+          "level": "A1",
+          "description": "객실에서 칫솔과 슬리퍼 요청하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/hotel-housekeeping.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
         }
       ]
     }
