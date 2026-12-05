@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-family",
+  "title": "가족이 사는 곳 이야기하기",
+  "level": "A1",
+  "description": "가족이 사는 곳 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-family-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Tu as des frères et sœurs ?",
+      "translation": "형제자매가 있어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-family-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Oui, j'ai un grand frère.",
+      "translation": "응, 오빠가 있어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-family-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Il habite à Paris aussi ?",
+      "translation": "오빠도 파리에 살아?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-family-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Non, il habite à Nantes.",
+      "translation": "아니, 낭트에 살아.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-family-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Tu le vois souvent ?",
+      "translation": "자주 만나?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-family-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Oui, pendant les vacances.",
+      "translation": "응, 휴가 때 만나.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

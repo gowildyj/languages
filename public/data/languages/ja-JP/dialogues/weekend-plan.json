@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-weekend-plan",
+  "title": "주말 정원 산책 약속 잡기",
+  "level": "B1",
+  "description": "주말 정원 산책 약속 잡기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-weekend-plan-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "今度の土曜日、何か予定がありますか。",
+      "translation": "이번 토요일에 계획 있으세요?",
+      "pronunciation": "kondo no doyōbi, nanika yotei ga arimasu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-weekend-plan-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "特にないです。どこか散歩に行きたいと思っていました。",
+      "translation": "특별히 없어요. 어디 산책하러 가고 싶었어요.",
+      "pronunciation": "toku ni nai desu. dokoka sanpo ni ikitai to omotte imashita.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-weekend-plan-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "よかったら日本庭園に行きませんか。",
+      "translation": "괜찮으시면 일본식 정원에 가지 않을래요?",
+      "pronunciation": "yokattara nihon teien ni ikimasen ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-weekend-plan-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "いいですね。あまり混まない時間に行きたいです。",
+      "translation": "좋네요. 너무 붐비지 않는 시간에 가고 싶어요.",
+      "pronunciation": "ii desu ne. amari komanai jikan ni ikitai desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-weekend-plan-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "じゃあ、朝九時に駅で待ち合わせましょうか。",
+      "translation": "그럼 아침 9시에 역에서 만날까요?",
+      "pronunciation": "jā, asa kuji ni eki de machiawasemashō ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-weekend-plan-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい。もし雨が降ったらどうしますか。",
+      "translation": "네. 비가 오면 어떻게 할까요?",
+      "pronunciation": "hai. moshi ame ga futtara dō shimasu ka.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-weekend-plan-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "そのときは近くの美術館にしましょう。",
+      "translation": "그때는 근처 미술관으로 해요.",
+      "pronunciation": "sono toki wa chikaku no bijutsukan ni shimashō.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-weekend-plan-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "いいですね。金曜日にもう一度連絡します。",
+      "translation": "좋아요. 금요일에 다시 연락할게요.",
+      "pronunciation": "ii desu ne. kin'yōbi ni mō ichido renraku shimasu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

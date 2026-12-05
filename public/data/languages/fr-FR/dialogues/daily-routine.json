@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-daily-routine",
+  "title": "아침 식사와 출근 일과",
+  "level": "A2",
+  "description": "아침 식사와 출근 일과 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-daily-routine-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tu te lèves à quelle heure en semaine ?",
+      "translation": "평일에 몇 시에 일어나?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-daily-routine-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "À sept heures, en général.",
+      "translation": "보통 7시에.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-daily-routine-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tu prends ton petit déjeuner chez toi ?",
+      "translation": "집에서 아침 먹어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-daily-routine-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, du pain grillé et du café.",
+      "translation": "응, 토스트와 커피.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-daily-routine-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Et tu pars travailler à quelle heure ?",
+      "translation": "몇 시에 출근해?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-daily-routine-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vers huit heures et demie, je prends le métro.",
+      "translation": "8시 반쯤 지하철을 타.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-hobby-talk",
+  "title": "겨울 스포츠 취미 이야기하기",
+  "level": "A1",
+  "description": "겨울 스포츠 취미 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-hobby-talk-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Что ты любишь делать в свободное время?",
+      "translation": "여가 시간에 뭐 하는 걸 좋아해?",
+      "pronunciation": "shto ty lyúbish' délat' v svobódnoye vrémya?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hobby-talk-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Я люблю кататься на коньках.",
+      "translation": "스케이트 타는 걸 좋아해.",
+      "pronunciation": "ya lyublyú katát'sya na kon'kákh.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-hobby-talk-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ты часто ходишь на каток?",
+      "translation": "스케이트장에 자주 가?",
+      "pronunciation": "ty chásto khódish' na katók?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hobby-talk-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Зимой почти каждую неделю.",
+      "translation": "겨울에는 거의 매주 가.",
+      "pronunciation": "zimóy pochtí kázhduyu nedélyu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-hobby-talk-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ты ходишь одна?",
+      "translation": "혼자 가?",
+      "pronunciation": "ty khódish' odná?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hobby-talk-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Нет, обычно с подругой.",
+      "translation": "아니, 보통 친구(여성)와 함께 가.",
+      "pronunciation": "nyet, obýchno s podrúgoy.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-occupation",
+  "title": "직업과 근무 장소 이야기하기",
+  "level": "A2",
+  "description": "직업과 근무 장소 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-occupation-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ทำงานอะไรครับ",
+      "translation": "무슨 일을 하세요?",
+      "pronunciation": "tham ngaan a-rai khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-occupation-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เป็นนักออกแบบกราฟิกค่ะ",
+      "translation": "그래픽 디자이너예요.",
+      "pronunciation": "bpen nák ɔ̀ɔk-bɛ̀ɛp graa-fìk khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-occupation-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ทำงานที่บริษัทเหรอครับ",
+      "translation": "회사에서 일하세요?",
+      "pronunciation": "tham ngaan thîi bɔɔ-rí-sàt rɔ̌ɔ khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-occupation-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ใช่ค่ะ เป็นบริษัทเล็ก ๆ",
+      "translation": "네, 작은 회사예요.",
+      "pronunciation": "châi khâ, bpen bɔɔ-rí-sàt lék lék",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-occupation-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ทำงานที่บ้านบ้างไหมครับ",
+      "translation": "재택근무도 하세요?",
+      "pronunciation": "tham ngaan thîi bâan bâang mǎi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-occupation-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "บางวันค่ะ ส่วนใหญ่ไปออฟฟิศ",
+      "translation": "가끔요. 대부분 사무실에 가요.",
+      "pronunciation": "baang wan khâ, sùan yài pai ɔ́ɔp-fít",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

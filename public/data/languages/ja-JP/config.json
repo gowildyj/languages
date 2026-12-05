@@ -889,6 +889,61 @@
           "themes": [
             "shopping"
           ]
+        },
+        {
+          "id": "ja-dialogues-family",
+          "title": "가족과 사는 곳 이야기하기",
+          "level": "A1",
+          "description": "가족과 사는 곳 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/ja-JP/dialogues/family.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "ja-dialogues-occupation",
+          "title": "직업과 출근 방식 이야기하기",
+          "level": "A2",
+          "description": "직업과 출근 방식 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/ja-JP/dialogues/occupation.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ja-dialogues-hobby-talk",
+          "title": "영화 감상 취미 이야기하기",
+          "level": "A1",
+          "description": "영화 감상 취미 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/ja-JP/dialogues/hobby-talk.json",
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "ja-dialogues-daily-routine",
+          "title": "도시락과 평일 일과 이야기하기",
+          "level": "A2",
+          "description": "도시락과 평일 일과 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/ja-JP/dialogues/daily-routine.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "ja-dialogues-weekend-plan",
+          "title": "주말 정원 산책 약속 잡기",
+          "level": "B1",
+          "description": "주말 정원 산책 약속 잡기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/ja-JP/dialogues/weekend-plan.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
         }
       ]
     }

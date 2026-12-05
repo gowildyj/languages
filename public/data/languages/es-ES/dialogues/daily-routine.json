@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-daily-routine",
+  "title": "점심과 저녁 일과 이야기하기",
+  "level": "A2",
+  "description": "점심과 저녁 일과 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "es-dialogues-daily-routine-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿A qué hora sueles comer?",
+      "translation": "보통 몇 시에 점심 먹어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-daily-routine-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sobre las dos.",
+      "translation": "2시쯤.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-daily-routine-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Comes en casa o en el trabajo?",
+      "translation": "집에서 먹어, 직장에서 먹어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-daily-routine-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Normalmente en el trabajo.",
+      "translation": "보통 직장에서.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-daily-routine-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Y qué haces al salir?",
+      "translation": "퇴근하면 뭐 해?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-daily-routine-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Voy a casa o doy un paseo.",
+      "translation": "집에 가거나 산책해.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

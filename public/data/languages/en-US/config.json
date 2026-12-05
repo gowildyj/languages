@@ -871,6 +871,61 @@
           "themes": [
             "shopping"
           ]
+        },
+        {
+          "id": "en-dialogues-family",
+          "title": "형제자매 이야기하기",
+          "level": "A1",
+          "description": "형제자매 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/family.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "en-dialogues-occupation",
+          "title": "직업과 하는 일 설명하기",
+          "level": "A2",
+          "description": "직업과 하는 일 설명하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/occupation.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "en-dialogues-hobby-talk",
+          "title": "음악 취향 이야기하기",
+          "level": "A1",
+          "description": "음악 취향 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/hobby-talk.json",
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "en-dialogues-daily-routine",
+          "title": "출근 전 아침 일과 이야기하기",
+          "level": "A2",
+          "description": "출근 전 아침 일과 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/daily-routine.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "en-dialogues-weekend-plan",
+          "title": "주말 하이킹 약속과 대안 정하기",
+          "level": "B1",
+          "description": "주말 하이킹 약속과 대안 정하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/weekend-plan.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
         }
       ]
     }

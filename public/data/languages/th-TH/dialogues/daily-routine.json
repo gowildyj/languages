@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-daily-routine",
+  "title": "아침 식사와 출근 일과",
+  "level": "A2",
+  "description": "아침 식사와 출근 일과 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-daily-routine-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ปกติตื่นกี่โมงครับ",
+      "translation": "보통 몇 시에 일어나세요?",
+      "pronunciation": "bpòk-gà-dtì dtʉ̀ʉn gìi moong khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-daily-routine-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ประมาณหกโมงเช้าค่ะ",
+      "translation": "아침 6시쯤요.",
+      "pronunciation": "bprà-maan hòk moong cháao khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-daily-routine-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "กินอาหารเช้าที่บ้านไหมครับ",
+      "translation": "집에서 아침을 드세요?",
+      "pronunciation": "gin aa-hǎan cháao thîi bâan mǎi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-daily-routine-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "บางวันซื้อข้าวเหนียวหมูปิ้งก่อนไปทำงานค่ะ",
+      "translation": "어떤 날은 출근 전에 찹쌀밥과 돼지고기 꼬치를 사요.",
+      "pronunciation": "baang wan sʉ́ʉ khâao-nǐao mǔu bpîng kɔ̀ɔn pai tham ngaan khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-daily-routine-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เดินทางไปทำงานยังไงครับ",
+      "translation": "어떻게 출근하세요?",
+      "pronunciation": "doen-thaang pai tham ngaan yang-ngai khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-daily-routine-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "นั่งรถไฟฟ้าค่ะ ใช้เวลาประมาณครึ่งชั่วโมง",
+      "translation": "전철을 타요. 약 30분 걸려요.",
+      "pronunciation": "nâng rót-fai-fáa khâ, chái wee-laa bprà-maan khrʉ̂ng chûa-moong",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

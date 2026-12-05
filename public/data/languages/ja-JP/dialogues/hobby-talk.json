@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-hobby-talk",
+  "title": "영화 감상 취미 이야기하기",
+  "level": "A1",
+  "description": "영화 감상 취미 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-hobby-talk-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "趣味は何ですか。",
+      "translation": "취미가 뭐예요?",
+      "pronunciation": "shumi wa nan desu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hobby-talk-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "映画を見ることです。",
+      "translation": "영화 보는 거예요.",
+      "pronunciation": "eiga o miru koto desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-hobby-talk-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "どんな映画が好きですか。",
+      "translation": "어떤 영화를 좋아하세요?",
+      "pronunciation": "donna eiga ga suki desu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hobby-talk-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "コメディーが好きです。",
+      "translation": "코미디를 좋아해요.",
+      "pronunciation": "komedī ga suki desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-hobby-talk-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "映画館によく行きますか。",
+      "translation": "영화관에 자주 가세요?",
+      "pronunciation": "eigakan ni yoku ikimasu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hobby-talk-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "月に一回ぐらい行きます。",
+      "translation": "한 달에 한 번 정도 가요.",
+      "pronunciation": "tsuki ni ikkai gurai ikimasu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

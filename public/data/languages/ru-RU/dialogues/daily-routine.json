@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-daily-routine",
+  "title": "평일 아침과 출근 이야기하기",
+  "level": "A2",
+  "description": "평일 아침과 출근 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-daily-routine-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Во сколько ты обычно встаёшь?",
+      "translation": "보통 몇 시에 일어나?",
+      "pronunciation": "vo skól'ko ty obýchno vstayósh'?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-daily-routine-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "В семь утра.",
+      "translation": "아침 7시에.",
+      "pronunciation": "v sem' utrá.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-daily-routine-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ты завтракаешь дома?",
+      "translation": "집에서 아침 먹어?",
+      "pronunciation": "ty závtrakayesh' dóma?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-daily-routine-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, обычно ем кашу и пью чай.",
+      "translation": "응, 보통 죽을 먹고 차를 마셔.",
+      "pronunciation": "da, obýchno yem káshu i p'yu chay.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-daily-routine-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Как ты добираешься до работы?",
+      "translation": "어떻게 출근해?",
+      "pronunciation": "kak ty dobiráyesh'sya do rabóty?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-daily-routine-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "На метро, примерно сорок минут.",
+      "translation": "지하철로 약 40분 걸려.",
+      "pronunciation": "na metró, primérno sórok minút.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}
