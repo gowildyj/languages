@@ -13,9 +13,11 @@ export type Prefs = {
   language?: Locale; dailyGoal: number; voices: Record<string, string>; theme: Theme
   /** Per language, the voice used for lines spoken by a man / a woman (voiceURI). */
   genderVoices: Record<string, { male?: string; female?: string }>
+  /** Keep the screen on while play-all runs (Screen Wake Lock), so speech isn't cut off. */
+  keepAwake: boolean
 }
 export const GOALS = [10, 20, 40, 80] as const
-const fallback: Prefs = { dailyGoal: 20, voices: {}, genderVoices: {}, theme: 'vivid' }
+const fallback: Prefs = { dailyGoal: 20, voices: {}, genderVoices: {}, theme: 'vivid', keepAwake: true }
 
 export function parsePrefs(saved: unknown): Prefs {
   const value = (saved && typeof saved === 'object' ? saved : {}) as Partial<Prefs>
@@ -32,6 +34,7 @@ export function parsePrefs(saved: unknown): Prefs {
   return {
     theme: THEMES.some((entry) => entry.value === value.theme) ? value.theme as Theme : 'vivid',
     genderVoices,
+    keepAwake: typeof value.keepAwake === 'boolean' ? value.keepAwake : fallback.keepAwake,
     language: language.success ? language.data : undefined,
     dailyGoal: (GOALS as readonly number[]).includes(value.dailyGoal as number) ? value.dailyGoal as number : fallback.dailyGoal,
     voices,

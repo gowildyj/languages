@@ -8,7 +8,7 @@ function Bubble({ item, track }: { item: LessonItem; track: Track }) {
   const state = useTrackState(track.id)
   const right = track.voice === 1
   const playing = state === 'active' || state === 'paused'
-  return <li className={cx('flex', right && 'justify-end')}>
+  return <li data-follow={track.id} className={cx('flex', right && 'justify-end')}>
     <div {...playableProps(track)}
       className={cx('max-w-[86%] cursor-pointer rounded-[22px] border-2 px-4 py-3 transition-colors',
         right ? 'rounded-br-md border-transparent bg-mod-soft' : 'rounded-bl-md border-line bg-surface', playing && '!border-primary/50')}>
