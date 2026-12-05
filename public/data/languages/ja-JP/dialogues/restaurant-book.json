@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-restaurant-book",
+  "title": "이자카야에서 금연석 예약하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "이자카야에서 금연석 예약하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-restaurant-book-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "お電話ありがとうございます。",
+      "translation": "전화 주셔서 감사합니다.",
+      "pronunciation": "odenwa arigatō gozaimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-restaurant-book-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "今晩、三人で予約したいんですが。",
+      "translation": "오늘 저녁 세 명 예약하고 싶어요.",
+      "pronunciation": "konban, sannin de yoyaku shitai n desu ga.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-restaurant-book-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "何時頃をご希望ですか。",
+      "translation": "몇 시쯤 원하세요?",
+      "pronunciation": "nanji goro o gokibō desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-restaurant-book-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "七時頃です。禁煙席はありますか。",
+      "translation": "7시쯤이요. 금연석이 있나요?",
+      "pronunciation": "shichiji goro desu. kinen seki wa arimasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-restaurant-book-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、禁煙のテーブル席をご用意できます。",
+      "translation": "네, 금연 테이블석을 준비해 드릴 수 있어요.",
+      "pronunciation": "hai, kinen no tēburu seki o goyōi dekimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-restaurant-book-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "では、お願いします。キムと申します。",
+      "translation": "그럼 부탁드립니다. 김이라고 합니다.",
+      "pronunciation": "dewa, onegai shimasu. kimu to mōshimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

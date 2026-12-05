@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-food-dietary",
+  "title": "소바 쯔유에 가쓰오부시 육수가 들어가는지 확인하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "소바 쯔유에 가쓰오부시 육수가 들어가는지 확인하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 식단 제한과 알레르기는 구별하며, 실제 재료와 교차 접촉 여부는 식당에 직접 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-food-dietary-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ご注文はお決まりですか。",
+      "translation": "주문하시겠어요?",
+      "pronunciation": "gochūmon wa okimari desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-dietary-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "魚も肉も食べないのですが、ざるそばのつゆにはかつおだしが入っていますか。",
+      "translation": "생선과 고기를 먹지 않는데 자루소바의 쯔유에 가쓰오부시 육수가 들어가나요?",
+      "pronunciation": "sakana mo niku mo tabenai no desu ga, zarusoba no tsuyu ni wa katsuo dashi ga haitte imasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-dietary-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "通常は入っています。",
+      "translation": "보통 들어갑니다.",
+      "pronunciation": "tsūjō wa haitte imasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-dietary-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "昆布だけのだしで作ったつゆはありますか。",
+      "translation": "다시마만으로 육수를 낸 쯔유가 있나요?",
+      "pronunciation": "konbu dake no dashi de tsukutta tsuyu wa arimasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-dietary-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "厨房に確認してまいります。",
+      "translation": "주방에 확인하고 오겠습니다.",
+      "pronunciation": "chūbō ni kakunin shite mairimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-dietary-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "あと、卵も食べないので、麺の原材料も確認していただけますか。",
+      "translation": "그리고 달걀도 먹지 않아서 면의 원재료도 확인해 주실 수 있나요?",
+      "pronunciation": "ato, tamago mo tabenai node, men no genzairyō mo kakunin shite itadakemasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-dietary-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "かしこまりました。両方確認いたします。",
+      "translation": "알겠습니다. 두 가지 모두 확인하겠습니다.",
+      "pronunciation": "kashikomarimashita. ryōhō kakunin itashimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-dietary-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ありがとうございます。確認してから注文します。",
+      "translation": "감사합니다. 확인한 뒤 주문할게요.",
+      "pronunciation": "arigatō gozaimasu. kakunin shite kara chūmon shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

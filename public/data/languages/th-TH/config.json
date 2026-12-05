@@ -564,6 +564,56 @@
           "description": "호흡이 어려운 친구를 위해 구급차 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/th-TH/dialogues/emergency-help.json",
           "count": 6
+        },
+        {
+          "id": "th-dialogues-restaurant-book",
+          "title": "강변 식당에서 전망 좋은 자리 예약하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "강변 식당에서 전망 좋은 자리 예약하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/restaurant-book.json",
+          "count": 6
+        },
+        {
+          "id": "th-dialogues-restaurant-wait",
+          "title": "식당에서 대기 번호 받기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "식당에서 대기 번호 받기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/restaurant-wait.json",
+          "count": 6
+        },
+        {
+          "id": "th-dialogues-food-preparation",
+          "title": "솜땀을 매운맛으로 주문하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "솜땀을 매운맛으로 주문하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/food-preparation.json",
+          "count": 6
+        },
+        {
+          "id": "th-dialogues-food-dietary",
+          "title": "팟타이 땅콩 알레르기와 조리기구 확인하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "팟타이 땅콩 알레르기와 조리기구 확인하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 식단 제한과 알레르기는 구별하며, 실제 재료와 교차 접촉 여부는 식당에 직접 확인해야 해요.",
+          "path": "data/languages/th-TH/dialogues/food-dietary.json",
+          "count": 8
+        },
+        {
+          "id": "th-dialogues-food-wrong-order",
+          "title": "맵지 않게 주문한 볶음밥이 너무 매울 때",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "맵지 않게 주문한 볶음밥이 너무 매울 때 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/food-wrong-order.json",
+          "count": 8
         }
       ]
     }

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-restaurant-book",
+  "title": "비스트로 테라스 자리 예약하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "비스트로 테라스 자리 예약하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-restaurant-book-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, bistrot des Tilleuls, je vous écoute.",
+      "translation": "안녕하세요, 비스트로 데 티외입니다. 말씀하세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-restaurant-book-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Je voudrais réserver une table pour deux ce soir.",
+      "translation": "오늘 저녁 두 명 자리를 예약하고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-restaurant-book-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Pour quelle heure ?",
+      "translation": "몇 시로요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-restaurant-book-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vers dix-neuf heures trente. Est-ce possible en terrasse ?",
+      "translation": "저녁 7시 반쯤이요. 테라스 자리가 가능할까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-restaurant-book-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, s'il fait beau. À quel nom ?",
+      "translation": "네, 날씨가 좋으면요. 어떤 성함으로 예약할까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-restaurant-book-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Au nom de Kim, merci.",
+      "translation": "김이라는 이름으로요, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

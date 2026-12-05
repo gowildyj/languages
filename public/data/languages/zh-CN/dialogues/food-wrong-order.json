@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-food-wrong-order",
+  "title": "맵지 않게 주문했는데 매운 음식이 나온 경우",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "맵지 않게 주문했는데 매운 음식이 나온 경우 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-food-wrong-order-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您好，您的炒面。",
+      "translation": "안녕하세요, 주문하신 볶음면입니다.",
+      "pronunciation": "nín hǎo, nín de chǎomiàn.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, nín de chǎomiàn."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-wrong-order-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "不好意思，我刚才点的是不辣的。",
+      "translation": "죄송한데 아까 맵지 않은 것으로 주문했어요.",
+      "pronunciation": "bù hǎoyìsi, wǒ gāngcái diǎn de shì bú là de.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bù hǎoyìsi, wǒ gāngcái diǎn de shì bú là de."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-wrong-order-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "抱歉，可能是厨房弄错了。",
+      "translation": "죄송합니다. 주방에서 잘못 만든 것 같아요.",
+      "pronunciation": "bàoqiàn, kěnéng shì chúfáng nòng cuò le.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bàoqiàn, kěnéng shì chúfáng nòng cuò le."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-wrong-order-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "能帮我重新做一份不放辣椒的吗？",
+      "translation": "고추를 넣지 않고 새로 만들어 주실 수 있나요?",
+      "pronunciation": "néng bāng wǒ chóngxīn zuò yí fèn bú fàng làjiāo de ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "néng bāng wǒ chóngxīn zuò yí fèn bú fàng làjiāo de ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-wrong-order-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "可以，您稍等，大概十分钟。",
+      "translation": "가능해요, 잠시 기다려 주세요. 약 10분이요.",
+      "pronunciation": "kěyǐ, nín shāo děng, dàgài shí fēnzhōng.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, nín shāo děng, dàgài shí fēnzhōng."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-wrong-order-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "没关系，这份就不用算在账单里了吧？",
+      "translation": "괜찮아요. 이건 계산서에 포함되지 않는 거죠?",
+      "pronunciation": "méi guānxi, zhè fèn jiù bú yòng suàn zài zhàngdān lǐ le ba?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "méi guānxi, zhè fèn jiù bú yòng suàn zài zhàngdān lǐ le ba?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-wrong-order-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "对，我们会把订单改好的。",
+      "translation": "네, 주문을 수정해 두겠습니다.",
+      "pronunciation": "duì, wǒmen huì bǎ dìngdān gǎi hǎo de.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, wǒmen huì bǎ dìngdān gǎi hǎo de."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-wrong-order-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好，麻烦您了。",
+      "translation": "네, 수고 부탁드립니다.",
+      "pronunciation": "hǎo, máfan nín le.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, máfan nín le."
+      }
+    }
+  ]
+}

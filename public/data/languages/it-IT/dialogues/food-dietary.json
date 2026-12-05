@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-food-dietary",
+  "title": "유제품은 먹지만 달걀과 고기는 먹지 않는다고 설명하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "유제품은 먹지만 달걀과 고기는 먹지 않는다고 설명하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 식단 제한과 알레르기는 구별하며, 실제 재료와 교차 접촉 여부는 식당에 직접 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-food-dietary-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ha bisogno di qualche informazione sul menu?",
+      "translation": "메뉴에 관해 궁금한 것이 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-dietary-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, sono vegetariana. Mangio i latticini, ma non carne, pesce o uova.",
+      "translation": "네, 채식주의자예요. 유제품은 먹지만 고기, 생선, 달걀은 먹지 않아요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-food-dietary-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Potrebbe andare bene la pasta al pomodoro.",
+      "translation": "토마토 파스타가 괜찮을 수도 있겠네요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-dietary-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "La pasta è fatta con le uova?",
+      "translation": "파스타 면에 달걀이 들어가나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-food-dietary-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Quella secca di solito no, ma controllo gli ingredienti.",
+      "translation": "건면은 보통 아니지만 재료를 확인할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-dietary-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Può verificare anche se la salsa contiene brodo di carne o acciughe?",
+      "translation": "소스에 고기 육수나 멸치류가 들어 있는지도 확인해 주실 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-food-dietary-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Certo, chiedo in cucina prima di prendere l'ordine.",
+      "translation": "물론이죠, 주문을 받기 전에 주방에 물어볼게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-dietary-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "La ringrazio, aspetto qui.",
+      "translation": "감사합니다, 여기서 기다릴게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

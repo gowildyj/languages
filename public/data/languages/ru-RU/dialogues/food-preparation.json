@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-food-preparation",
+  "title": "샤슬릭 고기 익힘 정도 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "샤슬릭 고기 익힘 정도 요청하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-food-preparation-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вы уже выбрали?",
+      "translation": "고르셨어요?",
+      "pronunciation": "vy uzhé výbrali?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-preparation-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, шашлык из говядины, пожалуйста.",
+      "translation": "네, 소고기 샤슬릭 주세요.",
+      "pronunciation": "da, shashlýk iz govyádiny, pozháluysta.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-preparation-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Какую степень прожарки предпочитаете?",
+      "translation": "어느 정도로 익힌 것을 선호하세요?",
+      "pronunciation": "kakúyu stépen' prozhárki predpochitáyete?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-preparation-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Среднюю, пожалуйста.",
+      "translation": "미디엄으로 주세요.",
+      "pronunciation": "srédnyuyu, pozháluysta.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-preparation-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Соус подать отдельно?",
+      "translation": "소스를 따로 드릴까요?",
+      "pronunciation": "sóus podát' otdél'no?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-preparation-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, спасибо.",
+      "translation": "네, 감사합니다.",
+      "pronunciation": "da, spasíbo.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

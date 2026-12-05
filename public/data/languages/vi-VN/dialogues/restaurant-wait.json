@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-restaurant-wait",
+  "title": "쌀국수집에서 자리 기다리기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "쌀국수집에서 자리 기다리기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-restaurant-wait-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Chị đi mấy người ạ?",
+      "translation": "몇 분이세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-restaurant-wait-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Hai người ạ.",
+      "translation": "두 명이에요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-restaurant-wait-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Hiện giờ quán hết bàn rồi.",
+      "translation": "지금 빈 테이블이 없어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-restaurant-wait-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Phải đợi bao lâu anh?",
+      "translation": "얼마나 기다려야 하나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-restaurant-wait-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Khoảng mười phút thôi ạ.",
+      "translation": "약 10분이에요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-restaurant-wait-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Vâng, tôi đợi ở đây nhé.",
+      "translation": "네, 여기서 기다릴게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -546,6 +546,56 @@
           "description": "호흡이 어려운 일행을 위해 구급차 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/emergency-help.json",
           "count": 6
+        },
+        {
+          "id": "ar-dialogues-restaurant-book",
+          "title": "가족 식사 자리 예약하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "가족 식사 자리 예약하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
+          "path": "data/languages/ar-SA/dialogues/restaurant-book.json",
+          "count": 6
+        },
+        {
+          "id": "ar-dialogues-restaurant-wait",
+          "title": "식당에서 대기 시간 묻기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "식당에서 대기 시간 묻기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
+          "path": "data/languages/ar-SA/dialogues/restaurant-wait.json",
+          "count": 6
+        },
+        {
+          "id": "ar-dialogues-food-preparation",
+          "title": "샤와르마 소스와 매운맛 선택하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "샤와르마 소스와 매운맛 선택하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
+          "path": "data/languages/ar-SA/dialogues/food-preparation.json",
+          "count": 6
+        },
+        {
+          "id": "ar-dialogues-food-dietary",
+          "title": "참깨 알레르기와 타히니 재료 확인하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "참깨 알레르기와 타히니 재료 확인하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 식단 제한과 알레르기는 구별하며, 실제 재료와 교차 접촉 여부는 식당에 직접 확인해야 해요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
+          "path": "data/languages/ar-SA/dialogues/food-dietary.json",
+          "count": 8
+        },
+        {
+          "id": "ar-dialogues-food-wrong-order",
+          "title": "닭고기 대신 양고기가 나왔을 때",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "닭고기 대신 양고기가 나왔을 때 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
+          "path": "data/languages/ar-SA/dialogues/food-wrong-order.json",
+          "count": 8
         }
       ]
     }

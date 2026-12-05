@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-restaurant-book",
+  "title": "저녁 식사 예약하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "저녁 식사 예약하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-restaurant-book-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Thanks for calling. How can I help?",
+      "translation": "전화 주셔서 감사합니다. 무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-restaurant-book-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I'd like to book a table for four tonight.",
+      "translation": "오늘 저녁 네 명 자리를 예약하고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-restaurant-book-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "What time were you thinking?",
+      "translation": "몇 시쯤 생각하고 계세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-restaurant-book-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Around seven, if possible.",
+      "translation": "가능하면 7시쯤이요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-restaurant-book-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "We have a table at seven fifteen. Can I get your name?",
+      "translation": "7시 15분에 자리가 있어요. 성함을 알려 주시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-restaurant-book-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "That works. It's under Kim.",
+      "translation": "좋아요. 김이라는 이름으로 예약해 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

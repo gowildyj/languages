@@ -573,6 +573,56 @@
           "description": "의식을 잃은 일행을 위해 도움 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/ja-JP/dialogues/emergency-help.json",
           "count": 6
+        },
+        {
+          "id": "ja-dialogues-restaurant-book",
+          "title": "이자카야에서 금연석 예약하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "이자카야에서 금연석 예약하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/restaurant-book.json",
+          "count": 6
+        },
+        {
+          "id": "ja-dialogues-restaurant-wait",
+          "title": "라멘집에서 대기 명단에 이름 쓰기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "라멘집에서 대기 명단에 이름 쓰기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/restaurant-wait.json",
+          "count": 6
+        },
+        {
+          "id": "ja-dialogues-food-preparation",
+          "title": "라멘 면의 익힘과 국물 농도 조절하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "라멘 면의 익힘과 국물 농도 조절하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/food-preparation.json",
+          "count": 6
+        },
+        {
+          "id": "ja-dialogues-food-dietary",
+          "title": "소바 쯔유에 가쓰오부시 육수가 들어가는지 확인하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "소바 쯔유에 가쓰오부시 육수가 들어가는지 확인하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 식단 제한과 알레르기는 구별하며, 실제 재료와 교차 접촉 여부는 식당에 직접 확인해야 해요.",
+          "path": "data/languages/ja-JP/dialogues/food-dietary.json",
+          "count": 8
+        },
+        {
+          "id": "ja-dialogues-food-wrong-order",
+          "title": "차가운 소바 대신 따뜻한 소바가 나온 경우",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "차가운 소바 대신 따뜻한 소바가 나온 경우 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/food-wrong-order.json",
+          "count": 8
         }
       ]
     }

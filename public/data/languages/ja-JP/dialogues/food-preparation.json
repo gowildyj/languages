@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-food-preparation",
+  "title": "라멘 면의 익힘과 국물 농도 조절하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "라멘 면의 익힘과 국물 농도 조절하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-food-preparation-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "麺の硬さはいかがなさいますか。",
+      "translation": "면의 단단한 정도는 어떻게 하시겠어요?",
+      "pronunciation": "men no katasa wa ikaga nasaimasu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-preparation-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "硬めでお願いします。",
+      "translation": "조금 단단하게 주세요.",
+      "pronunciation": "katame de onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-preparation-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "味の濃さは普通でよろしいですか。",
+      "translation": "맛의 진하기는 보통으로 괜찮으세요?",
+      "pronunciation": "aji no kosa wa futsū de yoroshii desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-preparation-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "少し薄めにできますか。",
+      "translation": "조금 연하게 해 주실 수 있나요?",
+      "pronunciation": "sukoshi usume ni dekimasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-preparation-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、できますよ。",
+      "translation": "네, 가능합니다.",
+      "pronunciation": "hai, dekimasu yo.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-preparation-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "では、それでお願いします。",
+      "translation": "그럼 그렇게 부탁드립니다.",
+      "pronunciation": "dewa, sore de onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

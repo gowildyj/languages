@@ -555,6 +555,56 @@
           "description": "가슴 통증이 있는 일행을 위해 도움 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/es-ES/dialogues/emergency-help.json",
           "count": 6
+        },
+        {
+          "id": "es-dialogues-restaurant-book",
+          "title": "타파스 식당 저녁 예약하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "타파스 식당 저녁 예약하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/restaurant-book.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-restaurant-wait",
+          "title": "붐비는 타파스 바에서 자리 기다리기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "붐비는 타파스 바에서 자리 기다리기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/restaurant-wait.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-food-preparation",
+          "title": "토르티야 익힘 정도 선택하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "토르티야 익힘 정도 선택하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/food-preparation.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-food-dietary",
+          "title": "갑각류 알레르기가 있을 때 파에야 재료 확인하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "갑각류 알레르기가 있을 때 파에야 재료 확인하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 식단 제한과 알레르기는 구별하며, 실제 재료와 교차 접촉 여부는 식당에 직접 확인해야 해요.",
+          "path": "data/languages/es-ES/dialogues/food-dietary.json",
+          "count": 8
+        },
+        {
+          "id": "es-dialogues-food-wrong-order",
+          "title": "매운 소스가 들어간 요리 교체 요청하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "매운 소스가 들어간 요리 교체 요청하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/food-wrong-order.json",
+          "count": 8
         }
       ]
     }

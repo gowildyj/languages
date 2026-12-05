@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-food-preparation",
+  "title": "오믈렛 익힘 정도 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "오믈렛 익힘 정도 요청하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-food-preparation-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous avez choisi ?",
+      "translation": "고르셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-food-preparation-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Une omelette aux champignons, s'il vous plaît.",
+      "translation": "버섯 오믈렛 하나 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-food-preparation-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous la préférez baveuse ou bien cuite ?",
+      "translation": "속이 촉촉한 것과 완전히 익힌 것 중 어느 쪽이 좋으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-food-preparation-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bien cuite, s'il vous plaît.",
+      "translation": "완전히 익혀 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-food-preparation-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Avec une salade verte ?",
+      "translation": "그린 샐러드를 곁들여 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-food-preparation-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, avec plaisir.",
+      "translation": "네, 좋아요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

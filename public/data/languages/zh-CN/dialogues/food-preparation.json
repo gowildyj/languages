@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-food-preparation",
+  "title": "훠궈 맵기와 반반 육수 선택하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "훠궈 맵기와 반반 육수 선택하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-food-preparation-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，锅底选好了吗？",
+      "translation": "안녕하세요, 훠궈 육수 고르셨어요?",
+      "pronunciation": "nín hǎo, guōdǐ xuǎn hǎo le ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, guōdǐ xuǎn hǎo le ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-preparation-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我们想要鸳鸯锅。",
+      "translation": "저희는 반반 훠궈로 하고 싶어요.",
+      "pronunciation": "wǒmen xiǎng yào yuānyāng guō.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒmen xiǎng yào yuānyāng guō."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-preparation-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "一边番茄，一边麻辣，可以吗？",
+      "translation": "한쪽은 토마토, 한쪽은 마라로 괜찮으세요?",
+      "pronunciation": "yì biān fānqié, yì biān málà, kěyǐ ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yì biān fānqié, yì biān málà, kěyǐ ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-preparation-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "可以，麻辣的那边要中辣。",
+      "translation": "네, 마라 쪽은 중간 맵기로 주세요.",
+      "pronunciation": "kěyǐ, málà de nà biān yào zhōnglà.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, málà de nà biān yào zhōnglà."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-preparation-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好的，番茄锅底不辣。",
+      "translation": "네, 토마토 육수는 맵지 않아요.",
+      "pronunciation": "hǎo de, fānqié guōdǐ bú là.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, fānqié guōdǐ bú là."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-preparation-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "太好了，就这样吧。",
+      "translation": "좋아요, 그렇게 주세요.",
+      "pronunciation": "tài hǎo le, jiù zhèyàng ba.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tài hǎo le, jiù zhèyàng ba."
+      }
+    }
+  ]
+}

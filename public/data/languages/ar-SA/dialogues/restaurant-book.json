@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-restaurant-book",
+  "title": "가족 식사 자리 예약하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "가족 식사 자리 예약하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
+  "items": [
+    {
+      "id": "ar-dialogues-restaurant-book-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أهلًا بكِ، كيف يمكنني مساعدتكِ؟",
+      "translation": "안녕하세요, 무엇을 도와드릴까요?",
+      "pronunciation": "ahlan biki, kayfa yumkinunī musāʿadatuki?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-restaurant-book-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أريد حجز طاولة لأربعة أشخاص الليلة.",
+      "translation": "오늘 밤 네 명 자리를 예약하고 싶어요.",
+      "pronunciation": "urīd ḥajz ṭāwila li-arbaʿati ashkhāṣ al-layla.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-restaurant-book-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "في أي وقت تريدين الحجز؟",
+      "translation": "몇 시에 예약하고 싶으세요?",
+      "pronunciation": "fī ayyi waqt turīdīn al-ḥajz?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-restaurant-book-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "في الثامنة مساءً. هل لديكم مكان هادئ للعائلات؟",
+      "translation": "저녁 8시요. 가족이 조용히 식사할 자리가 있나요?",
+      "pronunciation": "fī ath-thāmina masāʾan. hal ladaykum makān hādiʾ lil-ʿāʾilāt?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-restaurant-book-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، يمكننا حجز طاولة في الداخل.",
+      "translation": "네, 실내 테이블을 예약해 드릴 수 있어요.",
+      "pronunciation": "naʿam, yumkinunā ḥajz ṭāwila fī ad-dākhil.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-restaurant-book-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ممتاز، الحجز باسم كيم، من فضلك.",
+      "translation": "좋아요, 김이라는 이름으로 예약해 주세요.",
+      "pronunciation": "mumtāz, al-ḥajz bismi Kīm, min faḍlika.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

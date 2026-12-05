@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-food-dietary",
+  "title": "팟타이 땅콩 알레르기와 조리기구 확인하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "팟타이 땅콩 알레르기와 조리기구 확인하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 식단 제한과 알레르기는 구별하며, 실제 재료와 교차 접촉 여부는 식당에 직접 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-food-dietary-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "พร้อมสั่งอาหารหรือยังครับ",
+      "translation": "주문할 준비 되셨어요?",
+      "pronunciation": "phrɔ́ɔm sàng aa-hǎan rʉ̌ʉ yang khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-dietary-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "แพ้ถั่วลิสงอย่างรุนแรงค่ะ ผัดไทยใส่ถั่วลิสงไหมคะ",
+      "translation": "심한 땅콩 알레르기가 있어요. 팟타이에 땅콩이 들어가나요?",
+      "pronunciation": "phɛ́ɛ thùa-lí-sǒng yàang run-rɛɛng khâ, phàt thai sài thùa-lí-sǒng mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-food-dietary-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ปกติจะใส่ถั่วลิสงบดครับ",
+      "translation": "보통 다진 땅콩을 넣어요.",
+      "pronunciation": "bpòk-gà-dtì jà sài thùa-lí-sǒng bòt khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-dietary-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ช่วยเช็กส่วนผสมของซอสกับน้ำมันให้ด้วยได้ไหมคะ",
+      "translation": "소스와 기름의 재료도 확인해 주실 수 있나요?",
+      "pronunciation": "chûai chék sùan-phà-sǒm khɔ̌ɔng sɔ́ɔt kàp náam-man hâi dûai dâi mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-food-dietary-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ได้ครับ ผมจะถามทางครัวให้",
+      "translation": "네, 주방에 물어볼게요.",
+      "pronunciation": "dâi khráp, phǒm jà thǎam thaang khrua hâi",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-dietary-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "แล้วใช้กระทะร่วมกับอาหารที่มีถั่วลิสงหรือเปล่าคะ",
+      "translation": "그리고 땅콩이 들어간 음식과 같은 팬을 사용하나요?",
+      "pronunciation": "lɛ́ɛo chái grà-thá rûam kàp aa-hǎan thîi mii thùa-lí-sǒng rʉ̌ʉ bplào khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-food-dietary-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ผมจะตรวจสอบให้ ถ้าเลี่ยงการปนเปื้อนไม่ได้จะแจ้งนะครับ",
+      "translation": "확인해 드릴게요. 교차 오염을 피할 수 없다면 알려 드리겠습니다.",
+      "pronunciation": "phǒm jà dtrùat-sɔ̀ɔp hâi, thâa lìiang gaan bpon-bpʉ̂an mâi dâi jà jɛ̂ɛng ná khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-dietary-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอบคุณค่ะ ขอรอคำตอบก่อนสั่งนะคะ",
+      "translation": "감사합니다. 답을 듣고 주문할게요.",
+      "pronunciation": "khɔ̀ɔp-khun khâ, khɔ̌ɔ rɔɔ kham-dtɔ̀ɔp kɔ̀ɔn sàng ná khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

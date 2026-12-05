@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-food-preparation",
+  "title": "샤와르마 소스와 매운맛 선택하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "샤와르마 소스와 매운맛 선택하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
+  "items": [
+    {
+      "id": "ar-dialogues-food-preparation-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل اخترتِ طلبكِ؟",
+      "translation": "주문할 메뉴를 고르셨어요?",
+      "pronunciation": "hal ikhtarti ṭalabaki?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-preparation-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أريد شاورما دجاج، من فضلك.",
+      "translation": "닭고기 샤와르마 주세요.",
+      "pronunciation": "urīd shāwarmā dajāj, min faḍlika.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-food-preparation-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تريدينها حارة؟",
+      "translation": "맵게 드릴까요?",
+      "pronunciation": "hal turīdīnahā ḥārra?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-preparation-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، حارة قليلًا، مع صلصة الثوم.",
+      "translation": "네, 조금 맵게요. 마늘 소스도 주세요.",
+      "pronunciation": "naʿam, ḥārra qalīlan, maʿa ṣalṣat ath-thūm.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-food-preparation-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل أضيف المخلل أيضًا؟",
+      "translation": "피클도 넣을까요?",
+      "pronunciation": "hal uḍīf al-mukhallal ayḍan?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-preparation-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، ولكن قليلًا فقط.",
+      "translation": "네, 하지만 조금만요.",
+      "pronunciation": "naʿam, walākin qalīlan faqaṭ.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

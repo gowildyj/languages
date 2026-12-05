@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-restaurant-wait",
+  "title": "식당 대기 번호표 받기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "식당 대기 번호표 받기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-restaurant-wait-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "您好，几位？",
+      "translation": "안녕하세요, 몇 분이세요?",
+      "pronunciation": "nín hǎo, jǐ wèi?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, jǐ wèi?"
+      }
+    },
+    {
+      "id": "zh-dialogues-restaurant-wait-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "两位。还有位子吗？",
+      "translation": "두 명이요. 자리가 있나요?",
+      "pronunciation": "liǎng wèi. hái yǒu wèizi ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "liǎng wèi. hái yǒu wèizi ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-restaurant-wait-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "现在没有，要等一会儿。",
+      "translation": "지금은 없어요. 잠시 기다리셔야 해요.",
+      "pronunciation": "xiànzài méiyǒu, yào děng yíhuìr.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiànzài méiyǒu, yào děng yíhuìr."
+      }
+    },
+    {
+      "id": "zh-dialogues-restaurant-wait-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "大概要等多久？",
+      "translation": "대략 얼마나 기다려야 해요?",
+      "pronunciation": "dàgài yào děng duō jiǔ?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàgài yào děng duō jiǔ?"
+      }
+    },
+    {
+      "id": "zh-dialogues-restaurant-wait-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "十五分钟左右，您先取个号吧。",
+      "translation": "15분쯤이요. 먼저 번호표를 받으세요.",
+      "pronunciation": "shíwǔ fēnzhōng zuǒyòu, nín xiān qǔ ge hào ba.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shíwǔ fēnzhōng zuǒyòu, nín xiān qǔ ge hào ba."
+      }
+    },
+    {
+      "id": "zh-dialogues-restaurant-wait-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "好，谢谢。",
+      "translation": "네, 감사합니다.",
+      "pronunciation": "hǎo, xièxie.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, xièxie."
+      }
+    }
+  ]
+}

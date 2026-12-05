@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-restaurant-wait",
+  "title": "붐비는 타파스 바에서 자리 기다리기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "붐비는 타파스 바에서 자리 기다리기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-restaurant-wait-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Hola, ¿cuántos sois?",
+      "translation": "안녕하세요, 몇 분이세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-restaurant-wait-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Somos dos.",
+      "translation": "두 명이에요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-restaurant-wait-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ahora no hay mesas libres.",
+      "translation": "지금은 빈 테이블이 없어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-restaurant-wait-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¿Cuánto hay que esperar?",
+      "translation": "얼마나 기다려야 해요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-restaurant-wait-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Unos quince minutos.",
+      "translation": "15분 정도요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-restaurant-wait-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Vale, esperamos aquí.",
+      "translation": "네, 여기서 기다릴게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-food-wrong-order",
+  "title": "다른 속재료의 만두가 나온 경우",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "다른 속재료의 만두가 나온 경우 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-food-wrong-order-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Вот ваши пельмени.",
+      "translation": "주문하신 펠메니입니다.",
+      "pronunciation": "vot váshi pel'méni.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-wrong-order-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Извините, я заказывала вареники с картошкой.",
+      "translation": "죄송한데 감자 바레니키를 주문했어요.",
+      "pronunciation": "izviníte, ya zakázyvala varéniki s kartóshkoy.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-wrong-order-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Прошу прощения, перепутали заказ.",
+      "translation": "죄송합니다, 주문이 뒤바뀌었네요.",
+      "pronunciation": "proshú proshchéniya, perepútali zakáz.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-wrong-order-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Можете принести то, что я заказывала?",
+      "translation": "제가 주문한 것을 가져다주실 수 있나요?",
+      "pronunciation": "mózhete prinestí to, shto ya zakázyvala?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-wrong-order-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Конечно, это займёт несколько минут.",
+      "translation": "물론이죠, 몇 분 걸릴 거예요.",
+      "pronunciation": "konéchno, éto zaymyót néskol'ko minút.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-wrong-order-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Хорошо. Только проверьте, пожалуйста, что в счёте будет правильное блюдо.",
+      "translation": "괜찮아요. 계산서에 올바른 메뉴가 들어가는지만 확인해 주세요.",
+      "pronunciation": "khoroshó. tól'ko provér'te, pozháluysta, shto v schyóte búdet právil'noye blyúdo.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-wrong-order-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, я исправлю заказ.",
+      "translation": "네, 주문을 수정할게요.",
+      "pronunciation": "da, ya isprávlyu zakáz.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-wrong-order-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Спасибо большое.",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "spasíbo bol'shóye.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

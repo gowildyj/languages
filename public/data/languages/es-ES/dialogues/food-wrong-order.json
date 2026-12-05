@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-food-wrong-order",
+  "title": "매운 소스가 들어간 요리 교체 요청하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "매운 소스가 들어간 요리 교체 요청하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-food-wrong-order-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Aquí tiene las patatas bravas.",
+      "translation": "파타타스 브라바스 나왔습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-wrong-order-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Perdone, había pedido la salsa aparte.",
+      "translation": "실례합니다, 소스를 따로 달라고 했어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-food-wrong-order-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tiene razón, lo siento.",
+      "translation": "맞습니다, 죄송합니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-wrong-order-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Me puede traer otra ración sin salsa encima?",
+      "translation": "소스가 뿌려지지 않은 새 접시를 가져다주실 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-food-wrong-order-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sí, le traigo otra y pongo la salsa en un cuenco.",
+      "translation": "네, 새 접시를 가져오고 소스는 작은 그릇에 담아 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-wrong-order-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Gracias. Es que prefiero añadirla poco a poco.",
+      "translation": "감사합니다. 조금씩 넣어 먹고 싶어서요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-food-wrong-order-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Por supuesto. Ahora mismo lo arreglo.",
+      "translation": "물론이죠. 바로 처리할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-wrong-order-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Estupendo, gracias.",
+      "translation": "좋아요, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-food-wrong-order",
+  "title": "주문한 버거와 다른 메뉴가 나왔을 때",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "주문한 버거와 다른 메뉴가 나왔을 때 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-food-wrong-order-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Here's your cheeseburger.",
+      "translation": "치즈버거 나왔습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-wrong-order-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sorry, I ordered a veggie burger, not a beef burger.",
+      "translation": "죄송한데 소고기 버거가 아니라 채소 버거를 주문했어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-wrong-order-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oh, I'm sorry about that. Let me check the order.",
+      "translation": "아, 죄송합니다. 주문을 확인해 볼게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-wrong-order-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "I haven't touched it. Could you bring the one I ordered?",
+      "translation": "아직 손대지 않았어요. 제가 주문한 것으로 가져다주실 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-wrong-order-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Of course. It'll take about ten minutes.",
+      "translation": "물론이죠. 10분 정도 걸릴 거예요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-wrong-order-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "That's fine. Will the incorrect item be removed from the bill?",
+      "translation": "괜찮아요. 잘못 나온 메뉴는 계산서에서 빼 주시는 거죠?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-wrong-order-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Yes, I'll make sure you're only charged for what you ordered.",
+      "translation": "네, 주문하신 것만 청구되도록 확인할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-wrong-order-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Great, thank you for taking care of it.",
+      "translation": "좋아요, 처리해 주셔서 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

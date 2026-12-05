@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-food-dietary",
+  "title": "갑각류 알레르기가 있을 때 파에야 재료 확인하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "갑각류 알레르기가 있을 때 파에야 재료 확인하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 식단 제한과 알레르기는 구별하며, 실제 재료와 교차 접촉 여부는 식당에 직접 확인해야 해요.",
+  "items": [
+    {
+      "id": "es-dialogues-food-dietary-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Ya saben qué van a pedir?",
+      "translation": "무엇을 주문하실지 정하셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-dietary-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tengo alergia a los crustáceos. ¿Qué lleva la paella de verduras?",
+      "translation": "갑각류 알레르기가 있어요. 채소 파에야에는 무엇이 들어 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-food-dietary-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Lleva verduras y arroz, pero tengo que comprobar el caldo.",
+      "translation": "채소와 쌀이 들어가지만 육수는 확인해야겠어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-dietary-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Podría preguntar si lleva caldo de marisco?",
+      "translation": "해산물 육수를 쓰는지 확인해 주시겠어요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-food-dietary-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Claro, voy a hablar con el cocinero.",
+      "translation": "물론이죠, 요리사에게 물어볼게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-dietary-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "También necesito saber si usan los mismos utensilios que para el marisco.",
+      "translation": "해산물 요리와 같은 조리기구를 쓰는지도 알고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-food-dietary-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Se lo preguntaré. Si no podemos evitar el contacto, se lo diré.",
+      "translation": "물어볼게요. 접촉을 피할 수 없다면 알려 드리겠습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-dietary-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Gracias. Prefiero esperar a que me lo confirme.",
+      "translation": "감사합니다. 확인해 주실 때까지 기다릴게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}
