@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-cafe-drinks-bakery-local",
+  "title": "현지 카페·음료·베이커리",
+  "level": "A2",
+  "description": "현지 카페·음료·베이커리 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-local-1",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "抹茶ラテ",
+      "translation": "말차 라테",
+      "pronunciation": "まっちゃラテ · matcha rate",
+      "examples": [
+        {
+          "text": "抹茶ラテは無糖にできますか。",
+          "translation": "말차 라테를 무가당으로 만들 수 있나요?",
+          "pronunciation": "matcha rate wa mutō ni dekimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-local-2",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ほうじ茶",
+      "translation": "호지차·볶은 녹차",
+      "pronunciation": "ほうじちゃ · hōjicha",
+      "examples": [
+        {
+          "text": "ほうじ茶をホットでお願いします。",
+          "translation": "호지차를 따뜻하게 주세요.",
+          "pronunciation": "hōjicha o hotto de onegai shimasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-local-3",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "玄米茶",
+      "translation": "겐마이차·볶은 현미를 섞은 녹차",
+      "pronunciation": "げんまいちゃ · genmaicha",
+      "examples": [
+        {
+          "text": "玄米茶はありますか。",
+          "translation": "현미차가 있나요?",
+          "pronunciation": "genmaicha wa arimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-local-4",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "メロンパン",
+      "translation": "멜론빵",
+      "pronunciation": "meron pan",
+      "examples": [
+        {
+          "text": "メロンパンは焼きたてですか。",
+          "translation": "멜론빵은 갓 구웠나요?",
+          "pronunciation": "meron pan wa yakitate desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-local-5",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "あんパン",
+      "translation": "앙팡·단팥빵",
+      "pronunciation": "an pan",
+      "examples": [
+        {
+          "text": "あんパンのあんはつぶあんですか。",
+          "translation": "단팥빵의 팥소는 통팥소인가요?",
+          "pronunciation": "an pan no an wa tsubuan desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-local-6",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "クリームパン",
+      "translation": "크림빵",
+      "pronunciation": "kurīmu pan",
+      "examples": [
+        {
+          "text": "クリームパンを持ち帰りたいです。",
+          "translation": "크림빵을 포장하고 싶어요.",
+          "pronunciation": "kurīmu pan o mochikaeritai desu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-local-7",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "カレーパン",
+      "translation": "카레빵",
+      "pronunciation": "karē pan",
+      "examples": [
+        {
+          "text": "カレーパンの中に肉は入っていますか。",
+          "translation": "카레빵 안에 고기가 들어 있나요?",
+          "pronunciation": "karē pan no naka ni niku wa haitte imasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-local-8",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "塩パン",
+      "translation": "소금빵",
+      "pronunciation": "しおパン · shio pan",
+      "examples": [
+        {
+          "text": "塩パンを一つ温めてもらえますか。",
+          "translation": "소금빵 하나를 데워 주실 수 있나요?",
+          "pronunciation": "shio pan o hitotsu atatamete moraemasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-local-9",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "どら焼き",
+      "translation": "도라야키·팥소를 채운 과자",
+      "pronunciation": "どらやき · dorayaki",
+      "examples": [
+        {
+          "text": "どら焼きは一個いくらですか。",
+          "translation": "도라야키는 한 개에 얼마인가요?",
+          "pronunciation": "dorayaki wa ikko ikura desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-local-10",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "カステラ",
+      "translation": "카스텔라",
+      "pronunciation": "kasutera",
+      "examples": [
+        {
+          "text": "カステラを一箱ください。",
+          "translation": "카스텔라 한 상자 주세요.",
+          "pronunciation": "kasutera o hitohako kudasai."
+        }
+      ]
+    }
+  ]
+}

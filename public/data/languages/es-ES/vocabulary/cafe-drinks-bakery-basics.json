@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-cafe-drinks-bakery-basics",
+  "title": "기본 카페·음료·베이커리",
+  "level": "A1",
+  "description": "기본 카페·음료·베이커리 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-basics-1",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el café solo",
+      "translation": "에스프레소",
+      "pronunciation": "/el kaˈfe ˈsolo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Un café solo, por favor.",
+          "translation": "에스프레소 한 잔 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-basics-2",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el café con leche",
+      "translation": "우유 커피",
+      "pronunciation": "/el kaˈfe kon ˈletʃe/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Un café con leche de avena, por favor.",
+          "translation": "귀리 음료를 넣은 커피 한 잔 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-basics-3",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el cortado",
+      "translation": "코르타도·우유를 조금 넣은 커피",
+      "pronunciation": "/el koɾˈtaðo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Quiero un cortado sin azúcar.",
+          "translation": "설탕 없는 코르타도 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-basics-4",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el té",
+      "translation": "차",
+      "pronunciation": "/el te/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Tenéis té verde?",
+          "translation": "녹차가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-basics-5",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el chocolate caliente",
+      "translation": "핫초콜릿",
+      "pronunciation": "/el tʃokoˈlate kaˈljente/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿El chocolate caliente lleva leche?",
+          "translation": "핫초콜릿에 우유가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-basics-6",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el zumo de naranja",
+      "translation": "오렌지주스",
+      "pronunciation": "/el ˈθumo de naˈɾaŋxa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Un zumo de naranja natural, por favor.",
+          "translation": "생오렌지주스 한 잔 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-basics-7",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el cruasán",
+      "translation": "크루아상",
+      "pronunciation": "/el kɾwaˈsan/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Me puede calentar el cruasán?",
+          "translation": "크루아상을 데워 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-basics-8",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la magdalena",
+      "translation": "마그달레나·스페인식 작은 케이크",
+      "pronunciation": "/la maɣðaˈlena/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Dos magdalenas para llevar, por favor.",
+          "translation": "마그달레나 두 개 포장해 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-basics-9",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la tostada",
+      "translation": "토스트",
+      "pronunciation": "/la tosˈtaða/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Una tostada con mantequilla, por favor.",
+          "translation": "버터 토스트 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-basics-10",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la galleta",
+      "translation": "쿠키·비스킷",
+      "pronunciation": "/la ɡaˈʝeta/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Esta galleta lleva frutos secos?",
+          "translation": "이 쿠키에 견과류가 들어 있나요?"
+        }
+      ]
+    }
+  ]
+}

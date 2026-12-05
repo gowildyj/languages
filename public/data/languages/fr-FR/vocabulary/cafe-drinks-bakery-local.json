@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-vocabulary-cafe-drinks-bakery-local",
+  "title": "현지 카페·음료·베이커리",
+  "level": "A2",
+  "description": "현지 카페·음료·베이커리 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "fr-vocabulary-cafe-drinks-bakery-local-1",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le café allongé",
+      "translation": "카페 알롱제·물을 더한 에스프레소",
+      "pronunciation": "/lə kafe alɔ̃ʒe/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Un café allongé à emporter, s’il vous plaît.",
+          "translation": "카페 알롱제 한 잔 포장해 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-cafe-drinks-bakery-local-2",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le café noisette",
+      "translation": "카페 누아제트·우유를 조금 넣은 에스프레소",
+      "pronunciation": "/lə kafe nwazɛt/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je voudrais un café noisette avec très peu de lait.",
+          "translation": "우유를 아주 조금 넣은 카페 누아제트 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-cafe-drinks-bakery-local-3",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le décaféiné",
+      "translation": "디카페인 커피",
+      "pronunciation": "/lə dekafeine/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Vous avez du décaféiné ?",
+          "translation": "디카페인 커피가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-cafe-drinks-bakery-local-4",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le thé à la menthe",
+      "translation": "민트차",
+      "pronunciation": "/lə te a la mɑ̃t/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je voudrais un thé à la menthe sans sucre.",
+          "translation": "설탕 없는 민트차 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-cafe-drinks-bakery-local-5",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le chausson aux pommes",
+      "translation": "쇼송 오 폼·사과 페이스트리",
+      "pronunciation": "/lə ʃosɔ̃ o pɔm/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Ce chausson aux pommes est-il fait maison ?",
+          "translation": "이 사과 페이스트리는 직접 만드나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-cafe-drinks-bakery-local-6",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le financier",
+      "translation": "피낭시에·아몬드 버터 과자",
+      "pronunciation": "/lə finɑ̃sje/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je prends deux financiers.",
+          "translation": "피낭시에 두 개로 할게요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-cafe-drinks-bakery-local-7",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la madeleine",
+      "translation": "마들렌",
+      "pronunciation": "/la madlɛn/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Ces madeleines sont-elles au citron ?",
+          "translation": "이 마들렌은 레몬 맛인가요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-cafe-drinks-bakery-local-8",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le canelé",
+      "translation": "카늘레·보르도식 구운 과자",
+      "pronunciation": "/lə kanle/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Le canelé contient-il du rhum ?",
+          "translation": "카늘레에 럼이 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-cafe-drinks-bakery-local-9",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "l’éclair",
+      "translation": "에클레르",
+      "pronunciation": "/leklɛʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "l’"
+      },
+      "examples": [
+        {
+          "text": "Un éclair au café, s’il vous plaît.",
+          "translation": "커피 맛 에클레르 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-cafe-drinks-bakery-local-10",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le pain aux raisins",
+      "translation": "뺑 오 레쟁·건포도 페이스트리",
+      "pronunciation": "/lə pɛ̃ o ʁɛzɛ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Vous avez encore des pains aux raisins ?",
+          "translation": "뺑 오 레쟁이 아직 남아 있나요?"
+        }
+      ]
+    }
+  ]
+}

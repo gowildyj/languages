@@ -263,6 +263,34 @@
             "shopping",
             "restaurant"
           ]
+        },
+        {
+          "id": "fr-vocabulary-cafe-drinks-bakery-basics",
+          "title": "기본 카페·음료·베이커리",
+          "level": "A1",
+          "description": "기본 카페·음료·베이커리 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+          "path": "data/languages/fr-FR/vocabulary/cafe-drinks-bakery-basics.json",
+          "count": 10,
+          "examples": 10,
+          "themes": [
+            "cafe",
+            "shopping",
+            "restaurant"
+          ]
+        },
+        {
+          "id": "fr-vocabulary-cafe-drinks-bakery-local",
+          "title": "현지 카페·음료·베이커리",
+          "level": "A2",
+          "description": "현지 카페·음료·베이커리 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+          "path": "data/languages/fr-FR/vocabulary/cafe-drinks-bakery-local.json",
+          "count": 10,
+          "examples": 10,
+          "themes": [
+            "cafe",
+            "shopping",
+            "restaurant"
+          ]
         }
       ]
     },

@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "en-vocabulary-cafe-drinks-bakery-local",
+  "title": "현지 카페·음료·베이커리",
+  "level": "A2",
+  "description": "현지 카페·음료·베이커리 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "en-vocabulary-cafe-drinks-bakery-local-1",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "cold brew",
+      "translation": "콜드브루",
+      "pronunciation": "/koʊld bruː/",
+      "examples": [
+        {
+          "text": "Is your cold brew available without ice?",
+          "translation": "얼음 없는 콜드브루도 주문할 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-cafe-drinks-bakery-local-2",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "flat white",
+      "translation": "플랫화이트",
+      "pronunciation": "/flæt waɪt/",
+      "examples": [
+        {
+          "text": "Can I get a flat white with an extra shot?",
+          "translation": "샷을 추가한 플랫화이트 주실래요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-cafe-drinks-bakery-local-3",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "decaf coffee",
+      "translation": "디카페인 커피",
+      "pronunciation": "/ˈdiːkæf ˈkɑːfi/",
+      "examples": [
+        {
+          "text": "Do you have decaf coffee?",
+          "translation": "디카페인 커피가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-cafe-drinks-bakery-local-4",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "matcha latte",
+      "translation": "말차 라테",
+      "pronunciation": "/ˈmɑːtʃə ˈlɑːteɪ/",
+      "examples": [
+        {
+          "text": "Can you make the matcha latte unsweetened?",
+          "translation": "말차 라테를 달지 않게 만들 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-cafe-drinks-bakery-local-5",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "chai latte",
+      "translation": "차이 라테",
+      "pronunciation": "/tʃaɪ ˈlɑːteɪ/",
+      "examples": [
+        {
+          "text": "Is the chai latte already sweetened?",
+          "translation": "차이 라테에 이미 당이 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-cafe-drinks-bakery-local-6",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "scone",
+      "translation": "스콘",
+      "pronunciation": "/skoʊn/",
+      "examples": [
+        {
+          "text": "Does the scone come with jam?",
+          "translation": "스콘에 잼이 함께 나오나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-cafe-drinks-bakery-local-7",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "cinnamon roll",
+      "translation": "시나몬롤",
+      "pronunciation": "/ˈsɪnəmən roʊl/",
+      "examples": [
+        {
+          "text": "Is this cinnamon roll freshly baked?",
+          "translation": "이 시나몬롤은 갓 구웠나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-cafe-drinks-bakery-local-8",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "brownie",
+      "translation": "브라우니",
+      "pronunciation": "/ˈbraʊni/",
+      "examples": [
+        {
+          "text": "Could I get a brownie to go?",
+          "translation": "브라우니 하나 포장해 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-cafe-drinks-bakery-local-9",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "banana bread",
+      "translation": "바나나 브레드",
+      "pronunciation": "/bəˈnænə bred/",
+      "examples": [
+        {
+          "text": "Does the banana bread contain nuts?",
+          "translation": "바나나 브레드에 견과류가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-cafe-drinks-bakery-local-10",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "sourdough bread",
+      "translation": "사워도우 빵",
+      "pronunciation": "/ˈsaʊərdoʊ bred/",
+      "examples": [
+        {
+          "text": "Could you slice this sourdough bread for me?",
+          "translation": "이 사워도우 빵을 썰어 주실 수 있나요?"
+        }
+      ]
+    }
+  ]
+}

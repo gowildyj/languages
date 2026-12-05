@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-cafe-drinks-bakery-local",
+  "title": "현지 카페·음료·베이커리",
+  "level": "A2",
+  "description": "현지 카페·음료·베이커리 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-cafe-drinks-bakery-local-1",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "cà phê cốt dừa",
+      "translation": "코코넛커피",
+      "examples": [
+        {
+          "text": "Cà phê cốt dừa này có sữa đặc không?",
+          "translation": "이 코코넛커피에 연유가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cafe-drinks-bakery-local-2",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "cà phê muối",
+      "translation": "소금커피",
+      "examples": [
+        {
+          "text": "Cho tôi một ly cà phê muối ít ngọt.",
+          "translation": "덜 단 소금커피 한 잔 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cafe-drinks-bakery-local-3",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "cà phê trứng",
+      "translation": "달걀커피",
+      "examples": [
+        {
+          "text": "Cà phê trứng uống nóng hay lạnh?",
+          "translation": "달걀커피는 따뜻하게 마시나요, 차갑게 마시나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cafe-drinks-bakery-local-4",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "bạc xỉu",
+      "translation": "박시우·우유가 많은 커피",
+      "examples": [
+        {
+          "text": "Cho tôi một ly bạc xỉu mang đi.",
+          "translation": "박시우 한 잔 포장해 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cafe-drinks-bakery-local-5",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "trà đào",
+      "translation": "복숭아차",
+      "examples": [
+        {
+          "text": "Cho tôi trà đào ít đá nhé.",
+          "translation": "얼음을 적게 넣은 복숭아차 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cafe-drinks-bakery-local-6",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "trà tắc",
+      "translation": "깔라만시차(남부)",
+      "examples": [
+        {
+          "text": "Trà tắc có thể làm không đường không?",
+          "translation": "깔라만시차를 설탕 없이 만들 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cafe-drinks-bakery-local-7",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "nước mía",
+      "translation": "사탕수수 주스",
+      "examples": [
+        {
+          "text": "Cho tôi một ly nước mía không đá.",
+          "translation": "얼음 없는 사탕수수 주스 한 잔 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cafe-drinks-bakery-local-8",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "bánh su kem",
+      "translation": "슈크림 빵",
+      "examples": [
+        {
+          "text": "Bánh su kem này có nhân gì?",
+          "translation": "이 슈크림 빵의 속재료는 무엇인가요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cafe-drinks-bakery-local-9",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "bánh bông lan",
+      "translation": "스펀지케이크",
+      "examples": [
+        {
+          "text": "Bánh bông lan này mới nướng à?",
+          "translation": "이 스펀지케이크는 갓 구웠나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-cafe-drinks-bakery-local-10",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "bánh mì ngọt",
+      "translation": "달콤한 빵",
+      "examples": [
+        {
+          "text": "Có thể hâm nóng bánh mì ngọt này không?",
+          "translation": "이 달콤한 빵을 데워 주실 수 있나요?"
+        }
+      ]
+    }
+  ]
+}

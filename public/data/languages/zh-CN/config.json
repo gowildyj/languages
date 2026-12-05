@@ -812,6 +812,20 @@
             "shopping",
             "restaurant"
           ]
+        },
+        {
+          "id": "zh-vocabulary-cafe-drinks-bakery-local",
+          "title": "카페·음료·베이커리",
+          "level": "A2",
+          "description": "카페·음료·베이커리 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+          "path": "data/languages/zh-CN/vocabulary/cafe-drinks-bakery-local.json",
+          "count": 20,
+          "examples": 20,
+          "themes": [
+            "cafe",
+            "shopping",
+            "restaurant"
+          ]
         }
       ]
     },
