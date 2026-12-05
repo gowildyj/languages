@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-salon-walk-in",
+  "title": "엄마와 미용실에서 샴푸·커트·드라이 받기",
+  "level": "A2",
+  "description": "엄마와 미용실에서 샴푸·커트·드라이 받기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-salon-walk-in-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，我和我妈妈都想剪头发，现在有空吗？",
+      "translation": "안녕하세요, 저와 엄마 둘 다 머리를 자르고 싶은데 지금 가능한가요?",
+      "pronunciation": "nín hǎo, wǒ hé wǒ māma dōu xiǎng jiǎn tóufa, xiànzài yǒu kòng ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, wǒ hé wǒ māma dōu xiǎng jiǎn tóufa, xiànzài yǒu kòng ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-salon-walk-in-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有空，可以一起剪。",
+      "translation": "가능해요, 동시에 자를 수 있어요.",
+      "pronunciation": "yǒu kòng, kěyǐ yìqǐ jiǎn.",
+      "speaker": "미용사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu kòng, kěyǐ yìqǐ jiǎn."
+      }
+    },
+    {
+      "id": "zh-dialogues-salon-walk-in-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "请问洗剪吹多少钱一位？",
+      "translation": "샴푸, 커트, 드라이까지 한 사람에 얼마예요?",
+      "pronunciation": "qǐngwèn xǐ jiǎn chuī duōshao qián yí wèi?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qǐngwèn xǐ jiǎn chuī duōshao qián yí wèi?"
+      }
+    },
+    {
+      "id": "zh-dialogues-salon-walk-in-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "每位六十块。您想剪什么发型？",
+      "translation": "한 분에 60위안이에요. 어떤 스타일로 자르고 싶으세요?",
+      "pronunciation": "měi wèi liùshí kuài. nín xiǎng jiǎn shénme fàxíng?",
+      "speaker": "미용사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "měi wèi liùshí kuài. nín xiǎng jiǎn shénme fàxíng?"
+      }
+    },
+    {
+      "id": "zh-dialogues-salon-walk-in-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我想剪成照片上这样，我妈妈只想修一下。",
+      "translation": "저는 사진처럼 자르고 싶고 엄마는 조금만 다듬고 싶어요.",
+      "pronunciation": "wǒ xiǎng jiǎn chéng zhàopiàn shàng zhèyàng, wǒ māma zhǐ xiǎng xiū yíxià.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiǎng jiǎn chéng zhàopiàn shàng zhèyàng, wǒ māma zhǐ xiǎng xiū yíxià."
+      }
+    },
+    {
+      "id": "zh-dialogues-salon-walk-in-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好的，剪之前我们再确认一下长度。",
+      "translation": "네, 자르기 전에 길이를 다시 확인할게요.",
+      "pronunciation": "hǎo de, jiǎn zhīqián wǒmen zài quèrèn yíxià chángdù.",
+      "speaker": "미용사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, jiǎn zhīqián wǒmen zài quèrèn yíxià chángdù."
+      }
+    }
+  ]
+}

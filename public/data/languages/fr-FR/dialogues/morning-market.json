@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-morning-market",
+  "title": "아침 시장에서 라타투이용 채소 구매하기",
+  "level": "A2",
+  "description": "아침 시장에서 라타투이용 채소 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-morning-market-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, je voudrais deux courgettes et une aubergine.",
+      "translation": "안녕하세요, 애호박 두 개와 가지 한 개 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-morning-market-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous faites une ratatouille ?",
+      "translation": "라타투이를 만드세요?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-morning-market-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, je cuisine dans notre logement ce soir.",
+      "translation": "네, 오늘 저녁에 숙소에서 요리해요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-morning-market-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ces tomates sont aussi très bonnes pour ça.",
+      "translation": "이 토마토도 그 요리에 좋아요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-morning-market-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Alors, ajoutez-moi trois tomates bien mûres, s'il vous plaît.",
+      "translation": "그럼 잘 익은 토마토 세 개도 추가해 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-morning-market-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Très bien, je vous mets tout dans un sac.",
+      "translation": "좋습니다, 모두 봉투에 담아 드릴게요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    }
+  ]
+}

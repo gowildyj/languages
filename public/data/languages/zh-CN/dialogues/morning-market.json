@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-morning-market",
+  "title": "새벽시장에서 새우를 사서 숙소에서 구워 먹기",
+  "level": "A2",
+  "description": "새벽시장에서 새우를 사서 숙소에서 구워 먹기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-morning-market-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "老板，这些虾多少钱一斤？",
+      "translation": "사장님, 이 새우 한 근에 얼마예요?",
+      "pronunciation": "lǎobǎn, zhèxiē xiā duōshao qián yì jīn?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lǎobǎn, zhèxiē xiā duōshao qián yì jīn?"
+      }
+    },
+    {
+      "id": "zh-dialogues-morning-market-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "四十块一斤，今天早上刚到的。",
+      "translation": "500g에 40위안이에요. 오늘 아침에 막 들어왔어요.",
+      "pronunciation": "sìshí kuài yì jīn, jīntiān zǎoshang gāng dào de.",
+      "speaker": "상인",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "sìshí kuài yì jīn, jīntiān zǎoshang gāng dào de."
+      }
+    },
+    {
+      "id": "zh-dialogues-morning-market-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我们想买回去自己烤着吃。给我称两斤吧。",
+      "translation": "사 가서 직접 구워 먹으려고요. 1kg 주세요.",
+      "pronunciation": "wǒmen xiǎng mǎi huíqu zìjǐ kǎozhe chī. gěi wǒ chēng liǎng jīn ba.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒmen xiǎng mǎi huíqu zìjǐ kǎozhe chī. gěi wǒ chēng liǎng jīn ba."
+      }
+    },
+    {
+      "id": "zh-dialogues-morning-market-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好嘞，要帮您去虾线吗？",
+      "translation": "좋아요. 새우 내장도 제거해 드릴까요?",
+      "pronunciation": "hǎo lei, yào bāng nín qù xiāxiàn ma?",
+      "speaker": "상인",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo lei, yào bāng nín qù xiāxiàn ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-morning-market-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "不用了，我们自己处理。能装个结实点儿的袋子吗？",
+      "translation": "괜찮아요, 직접 손질할게요. 좀 튼튼한 봉투에 담아 주실 수 있나요?",
+      "pronunciation": "bú yòng le, wǒmen zìjǐ chǔlǐ. néng zhuāng ge jiēshi diǎnr de dàizi ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bú yòng le, wǒmen zìjǐ chǔlǐ. néng zhuāng ge jiēshi diǎnr de dàizi ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-morning-market-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "行，两斤一共八十块。",
+      "translation": "네, 두 근에 총 80위안이에요.",
+      "pronunciation": "xíng, liǎng jīn yígòng bāshí kuài.",
+      "speaker": "상인",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xíng, liǎng jīn yígòng bāshí kuài."
+      }
+    }
+  ]
+}

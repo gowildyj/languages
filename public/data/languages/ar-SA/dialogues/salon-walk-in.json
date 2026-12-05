@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-salon-walk-in",
+  "title": "여성 미용실에서 엄마와 두 사람 커트 문의하기",
+  "level": "A2",
+  "description": "여성 미용실에서 엄마와 두 사람 커트 문의하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-salon-walk-in-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "مرحبًا، أريد قص شعري أنا وأمي.",
+      "translation": "안녕하세요, 저와 엄마가 머리를 자르고 싶어요.",
+      "pronunciation": "marḥaban, urīdu qaṣṣ shaʿrī anā wa-ummī.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-salon-walk-in-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل لديكما موعد؟",
+      "translation": "두 분 예약하셨나요?",
+      "pronunciation": "hal ladaykumā mawʿid?",
+      "speaker": "미용사",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-salon-walk-in-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "لا، هل لديكِ وقت بعد الظهر؟",
+      "translation": "아니요, 오후에 시간이 있으세요?",
+      "pronunciation": "lā, hal ladayki waqt baʿda aẓ-ẓuhr?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-salon-walk-in-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، يمكننا استقبالكما في الثالثة.",
+      "translation": "네, 3시에 두 분 모두 받을 수 있어요.",
+      "pronunciation": "naʿam, yumkinunā istiqbālukumā fī ath-thālitha.",
+      "speaker": "미용사",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-salon-walk-in-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل يشمل السعر غسل الشعر وتجفيفه؟",
+      "translation": "요금에 샴푸와 드라이도 포함되나요?",
+      "pronunciation": "hal yashmal as-siʿr ghasl ash-shaʿr wa-tajfīfahu?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-salon-walk-in-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، في هذه الخدمة.",
+      "translation": "네, 이 서비스에는 포함돼요.",
+      "pronunciation": "naʿam, fī hādhihi al-khidma.",
+      "speaker": "미용사",
+      "speakerGender": "female"
+    }
+  ]
+}

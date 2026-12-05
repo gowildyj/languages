@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-salon-walk-in",
+  "title": "예약 없이 가족과 미용실 방문하기",
+  "level": "A2",
+  "description": "예약 없이 가족과 미용실 방문하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-salon-walk-in-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Do you take walk-ins? My mom and I both need haircuts.",
+      "translation": "예약 없이도 가능해요? 엄마와 저 둘 다 커트가 필요해요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-salon-walk-in-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes, we can fit you both in this afternoon.",
+      "translation": "네, 오늘 오후에 두 분 모두 가능해요.",
+      "speaker": "미용사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-salon-walk-in-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Is a wash and blow-dry included?",
+      "translation": "샴푸와 드라이도 포함되나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-salon-walk-in-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "They're included in this haircut package.",
+      "translation": "이 커트 패키지에 포함돼요.",
+      "speaker": "미용사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-salon-walk-in-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Great. We'd like to keep most of our length.",
+      "translation": "좋아요. 길이는 대부분 유지하고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-salon-walk-in-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "We'll discuss the exact length before we start.",
+      "translation": "시작 전에 정확한 길이를 상의할게요.",
+      "speaker": "미용사",
+      "speakerGender": "male"
+    }
+  ]
+}

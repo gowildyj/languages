@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-local-snacks",
+  "title": "센베이 가게에서 여러 맛의 전병 구매하기",
+  "level": "A2",
+  "description": "센베이 가게에서 여러 맛의 전병 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-local-snacks-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "このおせんべいは何味ですか。",
+      "translation": "이 센베이는 무슨 맛인가요?",
+      "pronunciation": "kono osenbei wa nan aji desu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-local-snacks-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "こちらはしょうゆ味で、隣はごま味です。",
+      "translation": "이쪽은 간장 맛이고 옆은 참깨 맛이에요.",
+      "pronunciation": "kochira wa shōyu aji de, tonari wa goma aji desu.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-local-snacks-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "一枚ずつ買えますか。",
+      "translation": "한 장씩 살 수 있나요?",
+      "pronunciation": "ichimai zutsu kaemasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-local-snacks-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、ばら売りもしています。",
+      "translation": "네, 낱개 판매도 하고 있어요.",
+      "pronunciation": "hai, barauri mo shite imasu.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-local-snacks-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "じゃあ、二種類を三枚ずつお願いします。",
+      "translation": "그럼 두 종류를 세 장씩 부탁드려요.",
+      "pronunciation": "jā, nishurui o sanmai zutsu onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-local-snacks-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "かしこまりました。別々にお包みします。",
+      "translation": "알겠습니다. 따로 포장해 드릴게요.",
+      "pronunciation": "kashikomarimashita. betsubetsu ni otsutsumi shimasu.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    }
+  ]
+}

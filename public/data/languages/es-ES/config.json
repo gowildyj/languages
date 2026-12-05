@@ -1311,6 +1311,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "es-dialogues-morning-market",
+          "title": "재래시장에서 새우와 생선 사기",
+          "level": "A2",
+          "description": "재래시장에서 새우와 생선 사기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/morning-market.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "es-dialogues-local-snacks",
+          "title": "볶은 해바라기씨와 견과류 고르기",
+          "level": "A2",
+          "description": "볶은 해바라기씨와 견과류 고르기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/local-snacks.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "es-dialogues-salon-walk-in",
+          "title": "미용실에서 두 사람 예약 없이 커트 문의하기",
+          "level": "A2",
+          "description": "미용실에서 두 사람 예약 없이 커트 문의하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/salon-walk-in.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "es-dialogues-street-food-mix",
+          "title": "시장 바에서 오징어튀김과 감자 반씩 주문하기",
+          "level": "A2",
+          "description": "시장 바에서 오징어튀김과 감자 반씩 주문하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/street-food-mix.json",
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
+        },
+        {
+          "id": "es-dialogues-local-cooking",
+          "title": "숙소에서 요리할 작은 병 올리브유 찾기",
+          "level": "A2",
+          "description": "숙소에서 요리할 작은 병 올리브유 찾기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/local-cooking.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-local-cooking",
+  "title": "숙소에서 요리할 작은 병 올리브유 찾기",
+  "level": "A2",
+  "description": "숙소에서 요리할 작은 병 올리브유 찾기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-local-cooking-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Dónde están las botellas pequeñas de aceite de oliva?",
+      "translation": "올리브유 작은 병은 어디에 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-local-cooking-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "En el pasillo de los aceites, al fondo.",
+      "translation": "안쪽 식용유 코너에 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-local-cooking-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Solo necesito un poco para cocinar en el apartamento.",
+      "translation": "아파트 숙소에서 요리할 조금의 양만 필요해요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-local-cooking-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tenemos botellas de doscientos cincuenta mililitros.",
+      "translation": "250밀리리터 병이 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-local-cooking-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Estupendo. ¿Y bolsitas pequeñas de sal?",
+      "translation": "좋네요. 작은 봉지 소금도요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-local-cooking-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, están junto a las especias.",
+      "translation": "네, 향신료 옆에 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

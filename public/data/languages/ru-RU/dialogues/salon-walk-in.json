@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-salon-walk-in",
+  "title": "엄마와 미용실에서 커트와 드라이 문의하기",
+  "level": "A2",
+  "description": "엄마와 미용실에서 커트와 드라이 문의하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-salon-walk-in-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Здравствуйте, мы с мамой хотели бы подстричься.",
+      "translation": "안녕하세요, 엄마와 저 둘 다 머리를 자르고 싶어요.",
+      "pronunciation": "zdrávstvuyte, my s mámoy khotéli by podstrích'sya.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-salon-walk-in-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вы записаны?",
+      "translation": "예약하셨어요?",
+      "pronunciation": "vy zapísany?",
+      "speaker": "미용사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-salon-walk-in-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Нет. Есть свободное время сегодня для двоих?",
+      "translation": "아니요. 오늘 두 명 가능한 시간이 있나요?",
+      "pronunciation": "nyet. yest' svobódnoye vrémya segódnya dlya dvoíkh?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-salon-walk-in-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, после трёх часов.",
+      "translation": "네, 3시 이후에요.",
+      "pronunciation": "da, pósle tryokh chasóv.",
+      "speaker": "미용사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-salon-walk-in-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Мытьё головы и сушка входят в стоимость?",
+      "translation": "샴푸와 드라이는 요금에 포함되나요?",
+      "pronunciation": "mytyó golový i súshka vkhódyat v stóimost'?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-salon-walk-in-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, в эту услугу входят и мытьё, и сушка.",
+      "translation": "네, 이 서비스에는 샴푸와 드라이가 모두 포함돼요.",
+      "pronunciation": "da, v étu uslúgu vkhódyat i mytyó, i súshka.",
+      "speaker": "미용사",
+      "speakerGender": "male"
+    }
+  ]
+}

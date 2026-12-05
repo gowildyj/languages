@@ -1302,6 +1302,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "ar-dialogues-morning-market",
+          "title": "시장 생선 가게에서 구이용 생선 손질 요청하기",
+          "level": "A2",
+          "description": "시장 생선 가게에서 구이용 생선 손질 요청하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/morning-market.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ar-dialogues-local-snacks",
+          "title": "대추야자와 피스타치오를 소량씩 구매하기",
+          "level": "A2",
+          "description": "대추야자와 피스타치오를 소량씩 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/local-snacks.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ar-dialogues-salon-walk-in",
+          "title": "여성 미용실에서 엄마와 두 사람 커트 문의하기",
+          "level": "A2",
+          "description": "여성 미용실에서 엄마와 두 사람 커트 문의하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/salon-walk-in.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ar-dialogues-street-food-mix",
+          "title": "길거리 음식점에서 팔라펠과 감자튀김 모둠 주문하기",
+          "level": "A2",
+          "description": "길거리 음식점에서 팔라펠과 감자튀김 모둠 주문하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/street-food-mix.json",
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
+        },
+        {
+          "id": "ar-dialogues-local-cooking",
+          "title": "작은 식용유와 향신료 구매하기",
+          "level": "A2",
+          "description": "작은 식용유와 향신료 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/local-cooking.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

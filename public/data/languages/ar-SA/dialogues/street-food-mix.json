@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-street-food-mix",
+  "title": "길거리 음식점에서 팔라펠과 감자튀김 모둠 주문하기",
+  "level": "A2",
+  "description": "길거리 음식점에서 팔라펠과 감자튀김 모둠 주문하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-street-food-mix-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل يمكنني طلب طبق فيه فلافل وبطاطس مقلية؟",
+      "translation": "팔라펠과 감자튀김을 한 접시에 주문할 수 있나요?",
+      "pronunciation": "hal yumkinunī ṭalab ṭabaq fīhi falāfil wa-baṭāṭis maqliyya?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-street-food-mix-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، هل تريدين نصفًا من كل نوع؟",
+      "translation": "네, 종류별로 반씩 드릴까요?",
+      "pronunciation": "naʿam, hal turīdīna niṣfan min kull nawʿ?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-street-food-mix-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، وهل يمكن وضع الصلصة جانبًا؟",
+      "translation": "네, 소스를 따로 주실 수 있나요?",
+      "pronunciation": "naʿam, wa-hal yumkin waḍʿ aṣ-ṣalṣa jāniban?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-street-food-mix-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "بالتأكيد، هل تريدينها حارة؟",
+      "translation": "물론이죠, 매운 소스를 원하세요?",
+      "pronunciation": "bit-taʾkīd, hal turīdīnahā ḥārra?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-street-food-mix-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "لا، أريد صلصة غير حارة.",
+      "translation": "아니요, 맵지 않은 소스를 원해요.",
+      "pronunciation": "lā, urīdu ṣalṣa ghayr ḥārra.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-street-food-mix-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، سأجهز الطلب الآن.",
+      "translation": "네, 지금 주문을 준비하겠습니다.",
+      "pronunciation": "ḥasanan, sa-ujahhiz aṭ-ṭalab al-ān.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

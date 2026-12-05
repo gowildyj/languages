@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-morning-market",
+  "title": "아침 시장에서 생선구이용 고등어 구매하기",
+  "level": "A2",
+  "description": "아침 시장에서 생선구이용 고등어 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-morning-market-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "すみません、このサバは一尾いくらですか。",
+      "translation": "실례합니다, 이 고등어는 한 마리에 얼마인가요?",
+      "pronunciation": "sumimasen, kono saba wa ichibi ikura desu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-morning-market-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "一尾六百円です。",
+      "translation": "한 마리에 600엔입니다.",
+      "pronunciation": "ichibi roppyaku en desu.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-morning-market-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "宿で焼いて食べたいので、二尾お願いします。",
+      "translation": "숙소에서 구워 먹고 싶어서 두 마리 부탁드려요.",
+      "pronunciation": "yado de yaite tabetai node, nibi onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-morning-market-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "内臓は取りますか。",
+      "translation": "내장을 제거해 드릴까요?",
+      "pronunciation": "naizō wa torimasu ka.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-morning-market-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、三枚におろしてもらえますか。",
+      "translation": "네, 세 장으로 포를 떠 주실 수 있나요?",
+      "pronunciation": "hai, sanmai ni oroshite moraemasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-morning-market-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、少々お待ちください。",
+      "translation": "네, 잠시 기다려 주세요.",
+      "pronunciation": "hai, shōshō omachi kudasai.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1302,6 +1302,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "ru-dialogues-morning-market",
+          "title": "시장 생선 가게에서 구이용 생선 구매하기",
+          "level": "A2",
+          "description": "시장 생선 가게에서 구이용 생선 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/morning-market.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ru-dialogues-local-snacks",
+          "title": "볶은 해바라기씨와 호박씨 구매하기",
+          "level": "A2",
+          "description": "볶은 해바라기씨와 호박씨 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/local-snacks.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ru-dialogues-salon-walk-in",
+          "title": "엄마와 미용실에서 커트와 드라이 문의하기",
+          "level": "A2",
+          "description": "엄마와 미용실에서 커트와 드라이 문의하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/salon-walk-in.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ru-dialogues-street-food-mix",
+          "title": "조리식품 코너에서 샐러드와 반찬 소량씩 주문하기",
+          "level": "A2",
+          "description": "조리식품 코너에서 샐러드와 반찬 소량씩 주문하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/street-food-mix.json",
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
+        },
+        {
+          "id": "ru-dialogues-local-cooking",
+          "title": "숙소에서 쓸 소량의 해바라기유와 소금 찾기",
+          "level": "A2",
+          "description": "숙소에서 쓸 소량의 해바라기유와 소금 찾기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/local-cooking.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

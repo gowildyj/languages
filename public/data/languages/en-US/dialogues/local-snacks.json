@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-local-snacks",
+  "title": "견과류 가게에서 소량씩 구매하기",
+  "level": "A2",
+  "description": "견과류 가게에서 소량씩 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-local-snacks-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Are these almonds salted?",
+      "translation": "이 아몬드는 소금이 들어 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-local-snacks-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Those are unsalted, and these are lightly salted.",
+      "translation": "저것은 무염이고 이것은 소금이 조금 들어 있어요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-local-snacks-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Could I try one of the unsalted ones?",
+      "translation": "무염 아몬드 하나 맛봐도 될까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-local-snacks-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sure. How much would you like?",
+      "translation": "물론이죠. 얼마나 드릴까요?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-local-snacks-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "A quarter pound of each, in separate bags, please.",
+      "translation": "각각 4분의 1파운드씩, 별도 봉투에 담아 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-local-snacks-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "You got it.",
+      "translation": "알겠습니다.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    }
+  ]
+}

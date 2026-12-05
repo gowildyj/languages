@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-local-snacks",
+  "title": "볶은 해바라기씨와 호박씨 구매하기",
+  "level": "A2",
+  "description": "볶은 해바라기씨와 호박씨 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-local-snacks-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Эти семечки солёные?",
+      "translation": "이 해바라기씨는 소금이 들어 있나요?",
+      "pronunciation": "éti sémechki solyónyye?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-local-snacks-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Эти солёные, а вон те без соли.",
+      "translation": "이건 소금이 들어 있고 저쪽 것은 무염이에요.",
+      "pronunciation": "éti solyónyye, a von te bez sóli.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-local-snacks-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Можно попробовать несолёные?",
+      "translation": "무염 제품을 맛봐도 되나요?",
+      "pronunciation": "mózhno popróbovat' nesolyónyye?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-local-snacks-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Конечно. Есть ещё тыквенные семечки.",
+      "translation": "물론이죠. 호박씨도 있어요.",
+      "pronunciation": "konéchno. yest' yeshchó týkvennyye sémechki.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-local-snacks-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Дайте по сто граммов тех и других, пожалуйста.",
+      "translation": "두 종류를 각각 100g씩 주세요.",
+      "pronunciation": "dáyte po sto grámmov tekh i drugíkh, pozháluysta.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-local-snacks-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо, упакую отдельно.",
+      "translation": "네, 따로 포장하겠습니다.",
+      "pronunciation": "khoroshó, upakúyu otdél'no.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    }
+  ]
+}

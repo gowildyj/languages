@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-morning-market",
+  "title": "아침 시장에서 새우를 무게로 구매하기",
+  "level": "A2",
+  "description": "아침 시장에서 새우를 무게로 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-morning-market-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "กุ้งสดพวกนี้กิโลละเท่าไหร่คะ",
+      "translation": "이 생새우는 1kg에 얼마예요?",
+      "pronunciation": "gûng sòt phûak níi gì-loo lá thâo-rài khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-morning-market-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "กิโลละสามร้อยบาทครับ",
+      "translation": "1kg에 300밧이에요.",
+      "pronunciation": "gì-loo lá sǎam-rɔ́ɔi bàat khráp",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-morning-market-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอครึ่งกิโลค่ะ จะเอากลับไปย่างกินเอง",
+      "translation": "500g 주세요. 가져가서 직접 구워 먹을 거예요.",
+      "pronunciation": "khɔ̌ɔ khrʉ̂ng gì-loo khâ, jà ao glàp pai yâang gin eeng",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-morning-market-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ให้แกะเปลือกไหมครับ",
+      "translation": "껍질을 벗겨 드릴까요?",
+      "pronunciation": "hâi gɛ̀ bplʉ̀ak mǎi khráp",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-morning-market-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ไม่ต้องค่ะ ขอใส่ถุงสองชั้นนะคะ",
+      "translation": "괜찮아요. 봉투를 두 겹으로 해 주세요.",
+      "pronunciation": "mâi dtɔ̂ng khâ, khɔ̌ɔ sài thǔng sɔ̌ɔng chán ná khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-morning-market-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ ทั้งหมดร้อยห้าสิบบาท",
+      "translation": "네, 총 150밧이에요.",
+      "pronunciation": "dâi khráp, tháng-mòt rɔ́ɔi hâa-sìp bàat",
+      "speaker": "상인",
+      "speakerGender": "male"
+    }
+  ]
+}

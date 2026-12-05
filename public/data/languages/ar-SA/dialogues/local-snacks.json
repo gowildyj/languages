@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-local-snacks",
+  "title": "대추야자와 피스타치오를 소량씩 구매하기",
+  "level": "A2",
+  "description": "대추야자와 피스타치오를 소량씩 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-local-snacks-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل يمكنني تذوق هذا التمر؟",
+      "translation": "이 대추야자를 맛봐도 되나요?",
+      "pronunciation": "hal yumkinunī tadhawwuq hādhā at-tamr?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-local-snacks-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، تفضلي.",
+      "translation": "네, 드셔 보세요.",
+      "pronunciation": "naʿam, tafaḍḍalī.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-local-snacks-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "إنه لذيذ. أريد ربع كيلو منه.",
+      "translation": "맛있네요. 250g 주세요.",
+      "pronunciation": "innahu ladhīdh. urīdu rubʿ kīlū minhu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-local-snacks-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تريدين شيئًا آخر؟",
+      "translation": "다른 것도 원하세요?",
+      "pronunciation": "hal turīdīna shayʾan ākhar?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-local-snacks-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، مئة غرام من الفستق أيضًا.",
+      "translation": "네, 피스타치오도 100g 주세요.",
+      "pronunciation": "naʿam, miʾat ghrām min al-fustuq ayḍan.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-local-snacks-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، سأضع كل نوع في كيس.",
+      "translation": "네, 종류마다 봉투에 따로 담아 드릴게요.",
+      "pronunciation": "ḥasanan, sa-aḍaʿ kull nawʿ fī kīs.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    }
+  ]
+}

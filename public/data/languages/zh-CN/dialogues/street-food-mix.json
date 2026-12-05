@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-street-food-mix",
+  "title": "야시장에서 새우튀김과 오징어튀김 반반 주문하기",
+  "level": "A2",
+  "description": "야시장에서 새우튀김과 오징어튀김 반반 주문하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-street-food-mix-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "老板，炸虾和炸鱿鱼能拼一份吗？",
+      "translation": "사장님, 새우튀김과 오징어튀김을 섞어서 한 접시로 주문할 수 있나요?",
+      "pronunciation": "lǎobǎn, zhá xiā hé zhá yóuyú néng pīn yí fèn ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lǎobǎn, zhá xiā hé zhá yóuyú néng pīn yí fèn ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-street-food-mix-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "可以，您要各一半吗？",
+      "translation": "네, 각각 반씩 드릴까요?",
+      "pronunciation": "kěyǐ, nín yào gè yíbàn ma?",
+      "speaker": "상인",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, nín yào gè yíbàn ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-street-food-mix-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "对，各一半。是现炸的吗？",
+      "translation": "네, 반반요. 바로 튀겨 주시나요?",
+      "pronunciation": "duì, gè yíbàn. shì xiàn zhá de ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, gè yíbàn. shì xiàn zhá de ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-street-food-mix-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "对，您稍等几分钟。",
+      "translation": "네, 몇 분만 기다려 주세요.",
+      "pronunciation": "duì, nín shāo děng jǐ fēnzhōng.",
+      "speaker": "상인",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, nín shāo děng jǐ fēnzhōng."
+      }
+    },
+    {
+      "id": "zh-dialogues-street-food-mix-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "不要辣，酱料另外放。",
+      "translation": "맵지 않게 해 주시고 소스는 따로 담아 주세요.",
+      "pronunciation": "bú yào là, jiàngliào lìngwài fàng.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bú yào là, jiàngliào lìngwài fàng."
+      }
+    },
+    {
+      "id": "zh-dialogues-street-food-mix-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好的，给您装一份拼盘。",
+      "translation": "네, 모둠 한 접시로 담아 드릴게요.",
+      "pronunciation": "hǎo de, gěi nín zhuāng yí fèn pīnpán.",
+      "speaker": "상인",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, gěi nín zhuāng yí fèn pīnpán."
+      }
+    }
+  ]
+}

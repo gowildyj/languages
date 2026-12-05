@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-street-food-mix",
+  "title": "조리식품 코너에서 샐러드와 반찬 소량씩 주문하기",
+  "level": "A2",
+  "description": "조리식품 코너에서 샐러드와 반찬 소량씩 주문하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-street-food-mix-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Можно взять немного этого салата и винегрета?",
+      "translation": "이 샐러드와 비네그레트를 조금씩 살 수 있나요?",
+      "pronunciation": "mózhno vzyat' nemnógo étogo saláta i vinegréta?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-street-food-mix-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, сколько граммов каждого?",
+      "translation": "네, 각각 몇 그램씩 드릴까요?",
+      "pronunciation": "da, skól'ko grámmov kázhdogo?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-street-food-mix-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "По сто пятьдесят граммов, пожалуйста.",
+      "translation": "각각 150g씩 주세요.",
+      "pronunciation": "po sto pyat'desyát grámmov, pozháluysta.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-street-food-mix-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "В один контейнер или в разные?",
+      "translation": "한 용기에 담을까요, 따로 담을까요?",
+      "pronunciation": "v odín kontéyner íli v ráznyye?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-street-food-mix-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "В разные, мы будем есть их позже.",
+      "translation": "따로요. 나중에 먹을 거예요.",
+      "pronunciation": "v ráznyye, my búdem yest' ikh pózzhe.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-street-food-mix-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо, я взвешу каждый отдельно.",
+      "translation": "네, 각각 따로 무게를 재겠습니다.",
+      "pronunciation": "khoroshó, ya vzvéshu kázhdyy otdél'no.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-salon-walk-in",
+  "title": "엄마와 미용실에서 샴푸와 두피 마사지 받기",
+  "level": "A2",
+  "description": "엄마와 미용실에서 샴푸와 두피 마사지 받기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-salon-walk-in-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Anh ơi, mẹ tôi và tôi muốn gội đầu.",
+      "translation": "저기요, 엄마와 저 둘 다 샴푸를 받고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-salon-walk-in-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ, hai người có muốn massage da đầu không ạ?",
+      "translation": "네, 두 분 두피 마사지도 원하세요?",
+      "speaker": "미용사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-salon-walk-in-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Có ạ. Gội đầu, massage và sấy tóc hết bao nhiêu một người?",
+      "translation": "네. 샴푸, 마사지, 드라이까지 한 사람에 얼마예요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-salon-walk-in-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Gói này một trăm năm mươi nghìn một người.",
+      "translation": "이 패키지는 한 사람에 15만 동이에요.",
+      "speaker": "미용사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-salon-walk-in-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bây giờ làm cho cả hai người được không anh?",
+      "translation": "지금 두 사람 다 받을 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-salon-walk-in-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ được, chị và bác vào đây nhé.",
+      "translation": "네, 손님과 어머님 모두 이쪽으로 오세요.",
+      "speaker": "미용사",
+      "speakerGender": "male"
+    }
+  ]
+}

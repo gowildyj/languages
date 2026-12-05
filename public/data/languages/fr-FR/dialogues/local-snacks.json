@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-local-snacks",
+  "title": "견과류와 말린 과일을 소량 구매하기",
+  "level": "A2",
+  "description": "견과류와 말린 과일을 소량 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-local-snacks-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Est-ce que je peux goûter ces noisettes ?",
+      "translation": "이 헤이즐넛 맛봐도 될까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-local-snacks-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bien sûr, elles sont grillées sans sel.",
+      "translation": "물론이죠, 소금 없이 볶았어요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-local-snacks-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Je voudrais aussi quelques abricots secs.",
+      "translation": "말린 살구도 조금 사고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-local-snacks-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous en voulez combien ?",
+      "translation": "얼마나 드릴까요?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-local-snacks-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Cent grammes de chaque, dans deux sachets.",
+      "translation": "각각 100그램씩 봉투 두 개에 담아 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-local-snacks-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Très bien, je vous les pèse.",
+      "translation": "좋습니다, 무게를 재 드릴게요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    }
+  ]
+}

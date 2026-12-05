@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-local-snacks",
+  "title": "볶은 해바라기씨와 견과류 고르기",
+  "level": "A2",
+  "description": "볶은 해바라기씨와 견과류 고르기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-local-snacks-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Tenéis pipas de girasol sin sal?",
+      "translation": "무염 해바라기씨가 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-local-snacks-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, las de este recipiente.",
+      "translation": "네, 이 용기에 든 거예요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-local-snacks-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Puedo probar unas cuantas?",
+      "translation": "조금 맛봐도 될까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-local-snacks-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Claro. También tenemos almendras tostadas.",
+      "translation": "물론이죠. 볶은 아몬드도 있어요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-local-snacks-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ponme cien gramos de cada cosa, por favor.",
+      "translation": "각각 100그램씩 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-local-snacks-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Perfecto, en dos bolsas.",
+      "translation": "좋습니다, 봉투 두 개에 담을게요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    }
+  ]
+}

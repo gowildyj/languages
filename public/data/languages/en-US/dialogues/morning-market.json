@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-morning-market",
+  "title": "파머스 마켓에서 옥수수와 채소 구매하기",
+  "level": "A2",
+  "description": "파머스 마켓에서 옥수수와 채소 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-morning-market-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "How much are the ears of corn?",
+      "translation": "옥수수는 얼마예요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-morning-market-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "They're a dollar each.",
+      "translation": "한 개에 1달러예요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-morning-market-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I'll take four. Are these tomatoes sold by the pound?",
+      "translation": "네 개 주세요. 이 토마토는 파운드 단위로 파나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-morning-market-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes, they're three dollars a pound.",
+      "translation": "네, 1파운드에 3달러예요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-morning-market-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "A pound, please. We're cooking dinner at our rental tonight.",
+      "translation": "1파운드 주세요. 오늘 저녁에 숙소에서 요리할 거예요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-morning-market-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Great. I'll bag everything for you.",
+      "translation": "좋아요. 모두 봉투에 담아 드릴게요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    }
+  ]
+}

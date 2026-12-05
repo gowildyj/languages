@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-salon-walk-in",
+  "title": "엄마와 예약 없이 미용실 가기",
+  "level": "A2",
+  "description": "엄마와 예약 없이 미용실 가기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-salon-walk-in-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "คุณแม่กับฉันอยากตัดผมค่ะ ตอนนี้ว่างไหมคะ",
+      "translation": "엄마와 저 둘 다 머리를 자르고 싶어요. 지금 가능하세요?",
+      "pronunciation": "khun-mɛ̂ɛ gàp chǎn yàak dtàt phǒm khâ, dtɔɔn-níi wâang mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-salon-walk-in-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ว่างครับ ทำให้ทั้งสองคนได้",
+      "translation": "가능해요. 두 분 다 해 드릴 수 있어요.",
+      "pronunciation": "wâang khráp, tham hâi tháng sɔ̌ɔng khon dâi",
+      "speaker": "미용사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-salon-walk-in-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "สระ ตัด ไดร์ คนละเท่าไหร่คะ",
+      "translation": "샴푸, 커트, 드라이는 한 사람에 얼마인가요?",
+      "pronunciation": "sà dtàt dai khon lá thâo-rài khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-salon-walk-in-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "คนละสี่ร้อยบาทครับ",
+      "translation": "한 사람에 400밧입니다.",
+      "pronunciation": "khon lá sìi-rɔ́ɔi bàat khráp",
+      "speaker": "미용사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-salon-walk-in-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขออย่าตัดสั้นเกินไปนะคะ",
+      "translation": "너무 짧게 자르지 말아 주세요.",
+      "pronunciation": "khɔ̌ɔ yàa dtàt sân gəən pai ná khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-salon-walk-in-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ ก่อนตัดเราคุยเรื่องความยาวกันก่อน",
+      "translation": "네, 자르기 전에 길이를 먼저 상의해요.",
+      "pronunciation": "dâi khráp, kɔ̀ɔn dtàt rao khui rʉ̂ang khwaam-yaao kan kɔ̀ɔn",
+      "speaker": "미용사",
+      "speakerGender": "male"
+    }
+  ]
+}
