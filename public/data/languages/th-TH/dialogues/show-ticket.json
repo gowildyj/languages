@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-show-ticket",
+  "title": "태국 전통 춤 공연 좌석 문의하기",
+  "level": "A2",
+  "description": "태국 전통 춤 공연 좌석 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-show-ticket-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "คืนนี้ยังมีบัตรชมการแสดงรำไทยไหมคะ",
+      "translation": "오늘 밤 태국 전통 춤 공연 표가 남아 있나요?",
+      "pronunciation": "khʉʉn níi yang mii bàt chom gaan-sà-dɛɛng ram thai mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-show-ticket-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีครับ ยังมีที่นั่งตรงกลาง",
+      "translation": "네, 가운데 좌석이 남아 있어요.",
+      "pronunciation": "mii khráp, yang mii thîi-nâng dtrong glaang",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-show-ticket-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "การแสดงเริ่มกี่โมงคะ",
+      "translation": "공연은 몇 시에 시작하나요?",
+      "pronunciation": "gaan-sà-dɛɛng rə̂əm gìi moong khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-show-ticket-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เริ่มหนึ่งทุ่มครับ",
+      "translation": "저녁 7시에 시작해요.",
+      "pronunciation": "rə̂əm nʉ̀ng thûm khráp",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-show-ticket-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอสองที่นั่งติดกันได้ไหมคะ",
+      "translation": "나란한 좌석 두 개를 부탁드려도 될까요?",
+      "pronunciation": "khɔ̌ɔ sɔ̌ɔng thîi-nâng dtìt kan dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-show-ticket-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ ดูผังที่นั่งตรงนี้ได้เลย",
+      "translation": "네, 여기 좌석 배치도를 보세요.",
+      "pronunciation": "dâi khráp, duu phǎng thîi-nâng dtrong níi dâi loei",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    }
+  ]
+}

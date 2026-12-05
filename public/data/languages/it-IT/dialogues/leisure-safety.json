@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-leisure-safety",
+  "title": "온천 시설에서 준비물과 휴식 공간 문의하기",
+  "level": "B1",
+  "description": "온천 시설에서 준비물과 휴식 공간 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-leisure-safety-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vorrei passare qualche ora alle terme. Che cosa devo portare?",
+      "translation": "온천에서 몇 시간 보내고 싶어요. 무엇을 가져와야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-leisure-safety-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Le mostro l'elenco degli oggetti richiesti per queste piscine.",
+      "translation": "이 수영장들에 필요한 준비물 목록을 보여 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-leisure-safety-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "È possibile noleggiare un accappatoio?",
+      "translation": "목욕 가운을 빌릴 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-leisure-safety-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, controlliamo la disponibilità e il costo.",
+      "translation": "네, 대여 가능 여부와 비용을 확인해 봅시다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-leisure-safety-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Preferisco le vasche meno calde. Come posso riconoscerle?",
+      "translation": "덜 뜨거운 탕을 선호해요. 어떻게 구별하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-leisure-safety-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "La temperatura è indicata all'ingresso di ogni vasca.",
+      "translation": "각 탕 입구에 온도가 표시되어 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-leisure-safety-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "C'è anche un'area dove fare una pausa?",
+      "translation": "잠시 쉴 수 있는 공간도 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-leisure-safety-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, le indico la zona relax sulla mappa.",
+      "translation": "네, 지도에서 휴식 공간을 알려 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

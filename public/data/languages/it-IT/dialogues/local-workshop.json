@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-local-workshop",
+  "title": "모자이크 공예 체험에서 제작 과정 문의하기",
+  "level": "B1",
+  "description": "모자이크 공예 체험에서 제작 과정 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-local-workshop-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vorrei provare il laboratorio di mosaico. È adatto a chi non l'ha mai fatto?",
+      "translation": "모자이크 체험을 해 보고 싶어요. 처음 하는 사람에게도 적합한가요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-local-workshop-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, cominciamo con un disegno semplice.",
+      "translation": "네, 간단한 도안부터 시작해요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-local-workshop-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Posso scegliere i colori delle tessere?",
+      "translation": "모자이크 조각의 색을 고를 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-local-workshop-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Certamente, abbiamo diverse combinazioni.",
+      "translation": "물론이죠, 여러 색 조합이 있어요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-local-workshop-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Quanto tempo occorre per completare il lavoro?",
+      "translation": "작품을 완성하는 데 얼마나 걸리나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-local-workshop-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dipende dal disegno, ma l'insegnante la aiuterà durante il laboratorio.",
+      "translation": "도안에 따라 다르지만 강사가 체험 중에 도와드릴 거예요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-local-workshop-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Se non riesco a finirlo, posso portarlo a casa?",
+      "translation": "완성하지 못하면 집에 가져갈 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-local-workshop-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vediamo come imballarlo in base ai materiali utilizzati.",
+      "translation": "사용한 재료에 맞춰 포장 방법을 확인해 봐요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    }
+  ]
+}

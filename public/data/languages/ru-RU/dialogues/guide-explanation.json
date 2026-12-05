@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-guide-explanation",
+  "title": "궁전의 옛 용도와 복원에 대해 질문하기",
+  "level": "A2",
+  "description": "궁전의 옛 용도와 복원에 대해 질문하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-guide-explanation-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Для чего раньше использовали этот зал?",
+      "translation": "예전에 이 홀은 어떤 용도로 사용했나요?",
+      "pronunciation": "dlya chegó rán'she ispól'zovali étot zal?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-guide-explanation-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Здесь устраивали торжественные приёмы.",
+      "translation": "이곳에서 공식적인 연회를 열었어요.",
+      "pronunciation": "zdes' ustráivali torzhéstvennyye priyómy.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-guide-explanation-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Эта мебель сохранилась с тех времён?",
+      "translation": "이 가구들은 그때부터 남아 있는 건가요?",
+      "pronunciation": "éta mébel' sokhranílas' s tekh vremyón?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-guide-explanation-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Часть мебели сохранилась, а часть восстановили.",
+      "translation": "일부는 남아 있고 일부는 복원했어요.",
+      "pronunciation": "chast' mébeli sokhranílas', a chast' vosstanovíli.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-guide-explanation-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Можно узнать об этом подробнее?",
+      "translation": "이것에 대해 더 자세히 알 수 있나요?",
+      "pronunciation": "mózhno uznát' ob étom podróbneye?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-guide-explanation-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, здесь есть описание на стенде.",
+      "translation": "네, 여기 안내판에 설명이 있어요.",
+      "pronunciation": "da, zdes' yest' opisániye na sténde.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    }
+  ]
+}

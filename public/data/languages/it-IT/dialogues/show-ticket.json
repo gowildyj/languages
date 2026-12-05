@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-show-ticket",
+  "title": "오페라 공연 자막과 좌석 문의하기",
+  "level": "A2",
+  "description": "오페라 공연 자막과 좌석 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-show-ticket-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buonasera, ci sono ancora biglietti per l'opera?",
+      "translation": "안녕하세요, 오페라 공연 표가 남아 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-show-ticket-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, abbiamo posti in platea e in galleria.",
+      "translation": "네, 1층 객석과 상층석이 있어요.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-show-ticket-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ci sono i sopratitoli in inglese?",
+      "translation": "영어 자막이 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-show-ticket-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Per questo spettacolo sono previsti.",
+      "translation": "이번 공연에는 제공될 예정이에요.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-show-ticket-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Da questi posti si leggono bene?",
+      "translation": "이 자리에서 자막이 잘 보이나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-show-ticket-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Le mostro la posizione sul piano della sala.",
+      "translation": "객석 배치도에서 위치를 보여 드릴게요.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    }
+  ]
+}

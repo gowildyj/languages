@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-guide-explanation",
+  "title": "박물관 조각의 재료와 제작 방식 질문하기",
+  "level": "A2",
+  "description": "박물관 조각의 재료와 제작 방식 질문하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-guide-explanation-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Di che materiale è fatta questa statua?",
+      "translation": "이 조각상은 어떤 재료로 만들어졌나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-guide-explanation-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "È di marmo.",
+      "translation": "대리석이에요.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-guide-explanation-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "È stata restaurata di recente?",
+      "translation": "최근에 복원됐나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-guide-explanation-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, alcuni anni fa.",
+      "translation": "네, 몇 년 전에요.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-guide-explanation-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ci sono foto del restauro?",
+      "translation": "복원 작업 사진이 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-guide-explanation-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, sono esposte nella sala accanto.",
+      "translation": "네, 옆 전시실에 전시되어 있어요.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    }
+  ]
+}

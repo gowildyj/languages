@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-guide-explanation",
+  "title": "성의 옛 용도에 대해 가이드에게 묻기",
+  "level": "A2",
+  "description": "성의 옛 용도에 대해 가이드에게 묻기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-guide-explanation-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "À quoi servait cette salle ?",
+      "translation": "이 방은 어떤 용도로 쓰였나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-guide-explanation-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "C'était une salle de réception.",
+      "translation": "손님을 맞는 접견실이었어요.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-guide-explanation-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Est-ce que les meubles sont anciens ?",
+      "translation": "가구는 오래된 것들인가요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-guide-explanation-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Certains, oui. D'autres sont des reproductions.",
+      "translation": "일부는 그렇고 다른 것들은 복제품이에요.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-guide-explanation-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Comment peut-on les distinguer ?",
+      "translation": "어떻게 구별할 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-guide-explanation-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Les petits panneaux donnent des précisions.",
+      "translation": "작은 안내판에 자세한 정보가 있어요.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    }
+  ]
+}

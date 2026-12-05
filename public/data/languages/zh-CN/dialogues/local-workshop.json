@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-local-workshop",
+  "title": "중국 다도 체험에서 차 종류와 우려내는 방법 배우기",
+  "level": "B1",
+  "description": "중국 다도 체험에서 차 종류와 우려내는 방법 배우기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-local-workshop-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我想参加茶艺体验，但是以前没学过。",
+      "translation": "다도 체험에 참여하고 싶은데 전에 배운 적이 없어요.",
+      "pronunciation": "wǒ xiǎng cānjiā cháyì tǐyàn, dànshì yǐqián méi xuéguo.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiǎng cānjiā cháyì tǐyàn, dànshì yǐqián méi xuéguo."
+      }
+    },
+    {
+      "id": "zh-dialogues-local-workshop-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "没关系，我们会从认识茶具开始。",
+      "translation": "괜찮아요. 다구를 알아보는 것부터 시작할 거예요.",
+      "pronunciation": "méi guānxi, wǒmen huì cóng rènshi chájù kāishǐ.",
+      "speaker": "강사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "méi guānxi, wǒmen huì cóng rènshi chájù kāishǐ."
+      }
+    },
+    {
+      "id": "zh-dialogues-local-workshop-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "体验的时候可以尝到不同种类的茶吗？",
+      "translation": "체험하면서 여러 종류의 차를 맛볼 수 있나요?",
+      "pronunciation": "tǐyàn de shíhou kěyǐ cháng dào bùtóng zhǒnglèi de chá ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tǐyàn de shíhou kěyǐ cháng dào bùtóng zhǒnglèi de chá ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-local-workshop-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "可以，今天准备了绿茶和乌龙茶。",
+      "translation": "네, 오늘은 녹차와 우롱차를 준비했어요.",
+      "pronunciation": "kěyǐ, jīntiān zhǔnbèi le lǜchá hé wūlóngchá.",
+      "speaker": "강사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, jīntiān zhǔnbèi le lǜchá hé wūlóngchá."
+      }
+    },
+    {
+      "id": "zh-dialogues-local-workshop-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我也想学一下怎么控制水温。",
+      "translation": "물 온도를 조절하는 방법도 배우고 싶어요.",
+      "pronunciation": "wǒ yě xiǎng xué yíxià zěnme kòngzhì shuǐwēn.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ yě xiǎng xué yíxià zěnme kòngzhì shuǐwēn."
+      }
+    },
+    {
+      "id": "zh-dialogues-local-workshop-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "不同的茶有不同的冲泡方法，我会分别示范。",
+      "translation": "차마다 우리는 방법이 달라서 각각 시범을 보여 드릴게요.",
+      "pronunciation": "bùtóng de chá yǒu bùtóng de chōngpào fāngfǎ, wǒ huì fēnbié shìfàn.",
+      "speaker": "강사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bùtóng de chá yǒu bùtóng de chōngpào fāngfǎ, wǒ huì fēnbié shìfàn."
+      }
+    },
+    {
+      "id": "zh-dialogues-local-workshop-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "那我可以自己动手泡一次吗？",
+      "translation": "그럼 제가 직접 한 번 차를 우려 봐도 될까요?",
+      "pronunciation": "nà wǒ kěyǐ zìjǐ dòngshǒu pào yí cì ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà wǒ kěyǐ zìjǐ dòngshǒu pào yí cì ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-local-workshop-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "当然可以，我会在旁边指导您。",
+      "translation": "물론이죠, 옆에서 지도해 드릴게요.",
+      "pronunciation": "dāngrán kěyǐ, wǒ huì zài pángbiān zhǐdǎo nín.",
+      "speaker": "강사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dāngrán kěyǐ, wǒ huì zài pángbiān zhǐdǎo nín."
+      }
+    }
+  ]
+}

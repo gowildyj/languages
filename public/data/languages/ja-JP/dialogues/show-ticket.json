@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-show-ticket",
+  "title": "가부키 공연의 일부 관람과 좌석 문의하기",
+  "level": "A2",
+  "description": "가부키 공연의 일부 관람과 좌석 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-show-ticket-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "歌舞伎を初めて見るんですが、短い時間でも楽しめますか。",
+      "translation": "가부키를 처음 보는데 짧은 시간에도 즐길 수 있나요?",
+      "pronunciation": "kabuki o hajimete miru n desu ga, mijikai jikan demo tanoshimemasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-show-ticket-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "この公演には一幕だけ見られる席もあります。",
+      "translation": "이 공연에는 한 막만 관람할 수 있는 좌석도 있어요.",
+      "pronunciation": "kono kōen ni wa hitomaku dake mirareru seki mo arimasu.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-show-ticket-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "今日の席はまだ空いていますか。",
+      "translation": "오늘 좌석이 아직 남아 있나요?",
+      "pronunciation": "kyō no seki wa mada aite imasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-show-ticket-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "空席をお調べします。",
+      "translation": "빈 좌석을 확인하겠습니다.",
+      "pronunciation": "kūseki o oshirabe shimasu.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-show-ticket-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "英語の解説はありますか。",
+      "translation": "영어 해설이 있나요?",
+      "pronunciation": "eigo no kaisetsu wa arimasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-show-ticket-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "この公演の案内をご確認ください。",
+      "translation": "이 공연의 안내를 확인해 주세요.",
+      "pronunciation": "kono kōen no annai o gokakunin kudasai.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    }
+  ]
+}

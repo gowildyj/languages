@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-leisure-safety",
+  "title": "스쿠버다이빙에서 오랜 공백 후 복습 세션 문의하기",
+  "level": "B1",
+  "description": "스쿠버다이빙에서 오랜 공백 후 복습 세션 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-leisure-safety-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "มีใบรับรองดำน้ำแล้วค่ะ แต่ไม่ได้ดำน้ำมานาน",
+      "translation": "다이빙 자격증은 있지만 오랫동안 다이빙을 하지 않았어요.",
+      "pronunciation": "mii bai ráp-rɔɔng dam-náam lɛ́ɛo khâ, dtɛ̀ɛ mâi dâi dam-náam maa naan",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-leisure-safety-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ดำน้ำครั้งสุดท้ายเมื่อไหร่ครับ",
+      "translation": "마지막으로 다이빙한 것은 언제인가요?",
+      "pronunciation": "dam-náam khráng sùt-tháai mʉ̂a-rài khráp",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-leisure-safety-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ประมาณสองปีที่แล้วค่ะ มีคอร์สทบทวนทักษะไหมคะ",
+      "translation": "약 2년 전이요. 기술 복습 과정이 있나요?",
+      "pronunciation": "bprà-maan sɔ̌ɔng bpii thîi lɛ́ɛo khâ, mii khɔ̂ɔt thóp-thuan thák-sà mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-leisure-safety-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "มีครับ ขอเช็กประสบการณ์และระดับใบรับรองก่อน",
+      "translation": "네, 경험과 자격증 등급을 먼저 확인할게요.",
+      "pronunciation": "mii khráp, khɔ̌ɔ chék bprà-sòp-gaan lɛ́ rá-dàp bai ráp-rɔɔng kɔ̀ɔn",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-leisure-safety-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "อยากทบทวนกับครูก่อนออกไปดำน้ำจริงค่ะ",
+      "translation": "실제 다이빙을 나가기 전에 강사와 복습하고 싶어요.",
+      "pronunciation": "yàak thóp-thuan gàp khruu kɔ̀ɔn ɔ̀ɔk pai dam-náam jing khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-leisure-safety-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เราจะประเมินความพร้อมและอธิบายแผนการฝึกครับ",
+      "translation": "준비 상태를 평가하고 훈련 계획을 설명할게요.",
+      "pronunciation": "rao jà bprà-məən khwaam phrɔ́ɔm lɛ́ à-thí-baai phɛ̌ɛn gaan-fʉ̀k khráp",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-leisure-safety-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ถ้าสภาพทะเลไม่เหมาะสม จะเปลี่ยนวันได้ไหมคะ",
+      "translation": "바다 상황이 적합하지 않으면 날짜를 변경할 수 있나요?",
+      "pronunciation": "thâa sà-phâap thá-lee mâi mɔ̀-sǒm, jà bplìian wan dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-leisure-safety-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ผมจะอธิบายเงื่อนไขการเลื่อนและการยกเลิกก่อนจองครับ",
+      "translation": "예약 전에 일정 연기와 취소 조건을 설명해 드릴게요.",
+      "pronunciation": "phǒm jà à-thí-baai ngʉ̂an-khǎi gaan-lʉ̂an lɛ́ gaan yók-lə̂ək kɔ̀ɔn jɔɔng khráp",
+      "speaker": "강사",
+      "speakerGender": "male"
+    }
+  ]
+}

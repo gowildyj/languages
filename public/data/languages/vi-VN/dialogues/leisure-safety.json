@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-leisure-safety",
+  "title": "스쿠버다이빙 예약 전 자격과 장비 확인하기",
+  "level": "B1",
+  "description": "스쿠버다이빙 예약 전 자격과 장비 확인하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-leisure-safety-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi có bằng lặn biển, nhưng lâu rồi chưa lặn.",
+      "translation": "스쿠버다이빙 자격증은 있지만 다이빙한 지 오래됐어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-leisure-safety-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị lặn lần gần nhất cách đây bao lâu ạ?",
+      "translation": "마지막으로 다이빙한 지 얼마나 됐나요?",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-leisure-safety-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Khoảng hai năm. Có buổi ôn lại kỹ năng không anh?",
+      "translation": "약 2년이요. 기술을 복습하는 세션이 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-leisure-safety-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dạ có, chúng tôi sẽ xem kinh nghiệm và hồ sơ của chị để tư vấn.",
+      "translation": "네, 경험과 기록을 확인해 상담해 드릴게요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-leisure-safety-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi muốn kiểm tra thiết bị trước khi xuống nước.",
+      "translation": "물에 들어가기 전에 장비를 확인하고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-leisure-safety-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tất nhiên, hướng dẫn viên sẽ cùng chị kiểm tra và phổ biến quy trình an toàn.",
+      "translation": "물론이죠, 가이드가 함께 점검하고 안전 절차를 안내할 거예요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-leisure-safety-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Nếu điều kiện biển không phù hợp thì sao?",
+      "translation": "바다 상황이 적합하지 않으면 어떻게 되나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-leisure-safety-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chúng tôi sẽ đánh giá điều kiện và trao đổi về việc đổi lịch hoặc hủy buổi lặn.",
+      "translation": "상황을 평가하고 일정 변경이나 다이빙 취소에 관해 상의하겠습니다.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    }
+  ]
+}

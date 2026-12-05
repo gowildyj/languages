@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-show-ticket",
+  "title": "플라멩코 공연 시간과 좌석 문의하기",
+  "level": "A2",
+  "description": "플라멩코 공연 시간과 좌석 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-show-ticket-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Quedan entradas para el espectáculo de flamenco de esta noche?",
+      "translation": "오늘 밤 플라멩코 공연 표가 남아 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-show-ticket-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, hay una sesión a las ocho.",
+      "translation": "네, 8시 공연이 있어요.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-show-ticket-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Cuánto dura el espectáculo?",
+      "translation": "공연은 얼마나 오래 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-show-ticket-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Aproximadamente una hora.",
+      "translation": "약 한 시간이에요.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-show-ticket-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Podemos elegir los asientos?",
+      "translation": "좌석을 고를 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-show-ticket-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, aquí tiene el plano de la sala.",
+      "translation": "네, 여기 객석 배치도입니다.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    }
+  ]
+}

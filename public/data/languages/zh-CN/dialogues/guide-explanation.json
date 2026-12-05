@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-guide-explanation",
+  "title": "전통 건축물에 대해 가이드에게 질문하기",
+  "level": "A2",
+  "description": "전통 건축물에 대해 가이드에게 질문하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-guide-explanation-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "请问，这座楼有多少年历史了？",
+      "translation": "이 건물은 역사가 얼마나 되었나요?",
+      "pronunciation": "qǐngwèn, zhè zuò lóu yǒu duōshao nián lìshǐ le?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qǐngwèn, zhè zuò lóu yǒu duōshao nián lìshǐ le?"
+      }
+    },
+    {
+      "id": "zh-dialogues-guide-explanation-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有一百多年了。",
+      "translation": "100년이 넘었어요.",
+      "pronunciation": "yǒu yìbǎi duō nián le.",
+      "speaker": "가이드",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu yìbǎi duō nián le."
+      }
+    },
+    {
+      "id": "zh-dialogues-guide-explanation-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "以前是做什么用的？",
+      "translation": "예전에는 어떤 용도로 쓰였나요?",
+      "pronunciation": "yǐqián shì zuò shénme yòng de?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǐqián shì zuò shénme yòng de?"
+      }
+    },
+    {
+      "id": "zh-dialogues-guide-explanation-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "以前是当地商人聚会的地方。",
+      "translation": "예전에는 현지 상인들이 모이는 곳이었어요.",
+      "pronunciation": "yǐqián shì dāngdì shāngrén jùhuì de dìfang.",
+      "speaker": "가이드",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǐqián shì dāngdì shāngrén jùhuì de dìfang."
+      }
+    },
+    {
+      "id": "zh-dialogues-guide-explanation-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "里面可以参观吗？",
+      "translation": "안에도 구경할 수 있나요?",
+      "pronunciation": "lǐmian kěyǐ cānguān ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lǐmian kěyǐ cānguān ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-guide-explanation-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "可以，我带大家从这边进去。",
+      "translation": "네, 이쪽으로 안내해 드릴게요.",
+      "pronunciation": "kěyǐ, wǒ dài dàjiā cóng zhèbian jìnqu.",
+      "speaker": "가이드",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, wǒ dài dàjiā cóng zhèbian jìnqu."
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-show-ticket",
+  "title": "전통 음악 공연 시간과 좌석 문의하기",
+  "level": "A2",
+  "description": "전통 음악 공연 시간과 좌석 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-show-ticket-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل توجد تذاكر لحفل الموسيقى الليلة؟",
+      "translation": "오늘 밤 음악 공연 표가 있나요?",
+      "pronunciation": "hal tūjad tadhākir liḥafl al-mūsīqā al-layla?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-show-ticket-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، ما زالت هناك مقاعد متاحة.",
+      "translation": "네, 아직 이용 가능한 좌석이 있어요.",
+      "pronunciation": "naʿam, mā zālat hunāka maqāʿid mutāḥa.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-show-ticket-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "متى يبدأ الحفل؟",
+      "translation": "공연은 언제 시작하나요?",
+      "pronunciation": "matā yabdaʾ al-ḥafl?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-show-ticket-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "في الساعة الثامنة مساءً.",
+      "translation": "저녁 8시에요.",
+      "pronunciation": "fī as-sāʿa ath-thāmina masāʾan.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-show-ticket-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل يمكنني اختيار مقعدين متجاورين؟",
+      "translation": "나란히 있는 좌석 두 개를 고를 수 있나요?",
+      "pronunciation": "hal yumkinunī ikhtiyār maqʿadayn mutajāwirayn?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-show-ticket-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، انظري إلى مخطط المقاعد.",
+      "translation": "네, 좌석 배치도를 보세요.",
+      "pronunciation": "naʿam, unẓurī ilā mukhaṭṭaṭ al-maqāʿid.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    }
+  ]
+}

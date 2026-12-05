@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-guide-explanation",
+  "title": "일본식 정원의 설계에 대해 묻기",
+  "level": "A2",
+  "description": "일본식 정원의 설계에 대해 묻기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-guide-explanation-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "この庭はいつ造られたんですか。",
+      "translation": "이 정원은 언제 만들어졌나요?",
+      "pronunciation": "kono niwa wa itsu tsukurareta n desu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-guide-explanation-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "江戸時代に造られました。",
+      "translation": "에도 시대에 만들어졌습니다.",
+      "pronunciation": "Edo jidai ni tsukuraremashita.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-guide-explanation-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "この石には何か意味があるんですか。",
+      "translation": "이 돌에는 어떤 의미가 있나요?",
+      "pronunciation": "kono ishi ni wa nanika imi ga aru n desu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-guide-explanation-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "山を表しています。",
+      "translation": "산을 나타냅니다.",
+      "pronunciation": "yama o arawashite imasu.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-guide-explanation-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "反対側からも見られますか。",
+      "translation": "반대쪽에서도 볼 수 있나요?",
+      "pronunciation": "hantaigawa kara mo miraremasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-guide-explanation-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、こちらの道からどうぞ。",
+      "translation": "네, 이 길로 가세요.",
+      "pronunciation": "hai, kochira no michi kara dōzo.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    }
+  ]
+}

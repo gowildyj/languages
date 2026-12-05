@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-leisure-safety",
+  "title": "카약 체험에서 초보자 코스와 안전 안내 확인하기",
+  "level": "B1",
+  "description": "카약 체험에서 초보자 코스와 안전 안내 확인하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-leisure-safety-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "I've never been kayaking before. Is this session suitable for beginners?",
+      "translation": "카약을 타 본 적이 없는데 이 체험은 초보자에게 적합한가요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-leisure-safety-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "It's designed for beginners, but we'll assess the conditions first.",
+      "translation": "초보자용이지만 먼저 현장 상황을 확인할 거예요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-leisure-safety-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Will someone explain how to use the equipment?",
+      "translation": "장비 사용 방법을 설명해 주시나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-leisure-safety-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Yes, we'll go through the safety briefing and fit your life jacket.",
+      "translation": "네, 안전 설명을 하고 구명조끼를 몸에 맞게 착용시켜 드릴게요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-leisure-safety-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Can I stop if I feel uncomfortable?",
+      "translation": "불편하면 중단할 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-leisure-safety-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Absolutely. Let the guide know right away.",
+      "translation": "물론이죠. 가이드에게 즉시 알려 주세요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-leisure-safety-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "I'd rather stay close to shore if possible.",
+      "translation": "가능하면 해안 가까이에 있고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-leisure-safety-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "We'll discuss the appropriate route during the briefing.",
+      "translation": "안전 설명 때 적절한 코스를 상의할게요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    }
+  ]
+}

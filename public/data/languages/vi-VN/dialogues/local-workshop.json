@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-local-workshop",
+  "title": "베트남 커피 체험에서 핀 사용법 배우기",
+  "level": "B1",
+  "description": "베트남 커피 체험에서 핀 사용법 배우기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-local-workshop-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi muốn học cách pha cà phê bằng phin.",
+      "translation": "핀으로 커피 내리는 방법을 배우고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-local-workshop-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Được ạ, hôm nay chúng ta sẽ thực hành từng bước.",
+      "translation": "네, 오늘은 단계별로 실습할 거예요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-local-workshop-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi có thể thử cả cà phê đen và cà phê sữa không?",
+      "translation": "블랙커피와 연유 커피를 모두 맛볼 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-local-workshop-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dạ được, chị có thể tự điều chỉnh lượng sữa đặc.",
+      "translation": "네, 연유 양을 직접 조절할 수 있어요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-local-workshop-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi muốn biết nên xay cà phê ở mức nào để dùng với phin.",
+      "translation": "핀에 사용할 커피의 분쇄도를 알고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-local-workshop-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi sẽ cho chị xem các mẫu cà phê xay khác nhau.",
+      "translation": "다양한 분쇄도의 커피 샘플을 보여 드릴게요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-local-workshop-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sau buổi học, tôi có thể mua một chiếc phin giống thế này không?",
+      "translation": "수업 후에 이런 핀을 하나 살 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-local-workshop-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dạ có, tôi sẽ giới thiệu các loại phin và giá cho chị.",
+      "translation": "네, 핀의 종류와 가격을 소개해 드릴게요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    }
+  ]
+}

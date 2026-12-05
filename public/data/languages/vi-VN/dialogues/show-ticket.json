@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-show-ticket",
+  "title": "수상인형극 공연 표와 관람 시간 문의하기",
+  "level": "A2",
+  "description": "수상인형극 공연 표와 관람 시간 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-show-ticket-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tối nay còn vé xem múa rối nước không anh?",
+      "translation": "오늘 저녁 수상인형극 표가 남아 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-show-ticket-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ còn, có suất lúc bảy giờ.",
+      "translation": "네, 7시 공연이 있어요.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-show-ticket-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buổi diễn kéo dài bao lâu?",
+      "translation": "공연은 얼마나 오래 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-show-ticket-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Khoảng năm mươi phút ạ.",
+      "translation": "약 50분이에요.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-show-ticket-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi có thể chọn hai ghế ở giữa không?",
+      "translation": "가운데 좌석 두 개를 고를 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-show-ticket-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ, chị xem sơ đồ chỗ ngồi này nhé.",
+      "translation": "네, 이 좌석 배치도를 보세요.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    }
+  ]
+}

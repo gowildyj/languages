@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-guide-explanation",
+  "title": "전통 가옥의 건축 재료 질문하기",
+  "level": "A2",
+  "description": "전통 가옥의 건축 재료 질문하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-guide-explanation-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "من أي مادة بُني هذا البيت؟",
+      "translation": "이 집은 어떤 재료로 지어졌나요?",
+      "pronunciation": "min ayyi mādda buniya hādhā al-bayt?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-guide-explanation-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "بُني من الحجر والخشب.",
+      "translation": "돌과 나무로 지어졌어요.",
+      "pronunciation": "buniya min al-ḥajar wal-khashab.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-guide-explanation-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "وهل كان الناس يعيشون هنا؟",
+      "translation": "사람들이 여기 살았나요?",
+      "pronunciation": "wa-hal kāna an-nās yaʿīshūna hunā?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-guide-explanation-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، كانت تعيش فيه عائلة كبيرة.",
+      "translation": "네, 대가족이 살았어요.",
+      "pronunciation": "naʿam, kānat taʿīshu fīhi ʿāʾila kabīra.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-guide-explanation-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل يمكننا رؤية الغرف؟",
+      "translation": "방을 볼 수 있나요?",
+      "pronunciation": "hal yumkinunā ruʾyat al-ghuraf?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-guide-explanation-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، تفضلوا من هنا.",
+      "translation": "네, 이쪽으로 오세요.",
+      "pronunciation": "naʿam, tafaḍḍalū min hunā.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    }
+  ]
+}

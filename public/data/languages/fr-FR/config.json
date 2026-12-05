@@ -1091,6 +1091,61 @@
           "themes": [
             "airport"
           ]
+        },
+        {
+          "id": "fr-dialogues-photo-request",
+          "title": "여행지에서 세로 사진 부탁하기",
+          "level": "A1",
+          "description": "여행지에서 세로 사진 부탁하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/photo-request.json",
+          "count": 6,
+          "themes": [
+            "sightseeing"
+          ]
+        },
+        {
+          "id": "fr-dialogues-guide-explanation",
+          "title": "성의 옛 용도에 대해 가이드에게 묻기",
+          "level": "A2",
+          "description": "성의 옛 용도에 대해 가이드에게 묻기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/guide-explanation.json",
+          "count": 6,
+          "themes": [
+            "sightseeing"
+          ]
+        },
+        {
+          "id": "fr-dialogues-show-ticket",
+          "title": "극장 공연의 좌석과 휴식 시간 문의하기",
+          "level": "A2",
+          "description": "극장 공연의 좌석과 휴식 시간 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/show-ticket.json",
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "fr-dialogues-local-workshop",
+          "title": "향수 만들기 체험에서 원하는 향 조합하기",
+          "level": "B1",
+          "description": "향수 만들기 체험에서 원하는 향 조합하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/local-workshop.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "fr-dialogues-leisure-safety",
+          "title": "스파에서 함맘 이용 순서와 휴식 공간 묻기",
+          "level": "B1",
+          "description": "스파에서 함맘 이용 순서와 휴식 공간 묻기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/leisure-safety.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
         }
       ]
     }

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-show-ticket",
+  "title": "극장 공연의 좌석과 휴식 시간 문의하기",
+  "level": "A2",
+  "description": "극장 공연의 좌석과 휴식 시간 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-show-ticket-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, avez-vous encore deux places pour ce spectacle ?",
+      "translation": "안녕하세요, 이 공연 표 두 장이 남아 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-show-ticket-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, au balcon ou à l'orchestre.",
+      "translation": "네, 발코니석과 1층 객석이 있어요.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-show-ticket-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "On voit bien la scène depuis le balcon ?",
+      "translation": "발코니석에서도 무대가 잘 보이나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-show-ticket-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Regardez, voici le plan de la salle.",
+      "translation": "보세요, 여기 객석 배치도입니다.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-show-ticket-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Très bien. Il y a un entracte ?",
+      "translation": "좋아요. 중간 휴식 시간이 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-show-ticket-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, après la première partie.",
+      "translation": "네, 1부가 끝난 후에요.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    }
+  ]
+}

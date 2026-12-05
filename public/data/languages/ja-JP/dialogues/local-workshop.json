@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-local-workshop",
+  "title": "화과자 만들기 체험에서 재료와 포장 문의하기",
+  "level": "B1",
+  "description": "화과자 만들기 체험에서 재료와 포장 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-local-workshop-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "和菓子作りを体験してみたいのですが、初心者でも大丈夫ですか。",
+      "translation": "화과자 만들기를 체험해 보고 싶은데 초보자도 괜찮나요?",
+      "pronunciation": "wagashi zukuri o taiken shite mitai no desu ga, shoshinsha demo daijōbu desu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-local-workshop-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい、基本から丁寧にお教えします。",
+      "translation": "네, 기본부터 자세히 알려 드립니다.",
+      "pronunciation": "hai, kihon kara teinei ni ooshie shimasu.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-local-workshop-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "どんな材料を使うんですか。",
+      "translation": "어떤 재료를 사용하나요?",
+      "pronunciation": "donna zairyō o tsukau n desu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-local-workshop-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "今日は白あんを使った練り切りを作ります。",
+      "translation": "오늘은 흰 앙금을 사용한 네리키리를 만들어요.",
+      "pronunciation": "kyō wa shiroan o tsukatta nerikiri o tsukurimasu.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-local-workshop-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "食べられないものがあるので、材料を事前に確認したいです。",
+      "translation": "먹지 못하는 것이 있어서 재료를 미리 확인하고 싶어요.",
+      "pronunciation": "taberarenai mono ga aru node, zairyō o jizen ni kakunin shitai desu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-local-workshop-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "もちろんです。材料の一覧をご覧ください。",
+      "translation": "물론이죠. 재료 목록을 보세요.",
+      "pronunciation": "mochiron desu. zairyō no ichiran o goran kudasai.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-local-workshop-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "作ったものは持ち帰れますか。",
+      "translation": "만든 것은 가져갈 수 있나요?",
+      "pronunciation": "tsukutta mono wa mochikaeremasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-local-workshop-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい、持ち帰り用の箱と保存方法をご案内します。",
+      "translation": "네, 포장용 상자와 보관 방법을 안내하겠습니다.",
+      "pronunciation": "hai, mochikaeriyō no hako to hozon hōhō o goannai shimasu.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    }
+  ]
+}

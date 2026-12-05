@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-leisure-safety",
+  "title": "스노클링 체험에서 바다 상황과 중단 조건 확인하기",
+  "level": "B1",
+  "description": "스노클링 체험에서 바다 상황과 중단 조건 확인하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-leisure-safety-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sé nadar, pero hace mucho que no practico esnórquel.",
+      "translation": "수영은 할 줄 알지만 스노클링을 한 지 오래됐어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-leisure-safety-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Antes de salir revisaremos las condiciones del mar.",
+      "translation": "출발 전에 바다 상황을 확인하겠습니다.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-leisure-safety-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Habrá una explicación sobre el equipo?",
+      "translation": "장비에 관한 설명이 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-leisure-safety-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sí, y comprobaremos que el equipo se ajuste bien.",
+      "translation": "네, 장비가 잘 맞는지도 확인할 거예요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-leisure-safety-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Si me canso, ¿puedo volver antes con el guía?",
+      "translation": "피곤해지면 가이드와 먼저 돌아갈 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-leisure-safety-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hablaremos del procedimiento para salir del agua con seguridad antes de empezar.",
+      "translation": "시작 전에 안전하게 물에서 나오는 절차를 설명하겠습니다.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-leisure-safety-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Perfecto. Prefiero no alejarme demasiado.",
+      "translation": "좋습니다. 너무 멀리 가지 않는 게 좋아요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-leisure-safety-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "El guía decidirá la zona adecuada según las condiciones y el grupo.",
+      "translation": "가이드가 상황과 참가자에 맞춰 적절한 구역을 정할 거예요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-photo-request",
+  "title": "관광지에서 일행 사진 부탁하기",
+  "level": "A1",
+  "description": "관광지에서 일행 사진 부탁하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-photo-request-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ขอโทษนะคะ ช่วยถ่ายรูปให้หน่อยได้ไหมคะ",
+      "translation": "실례합니다, 사진 좀 찍어 주실 수 있나요?",
+      "pronunciation": "khɔ̌ɔ-thôot ná khá, chûai thàai rûup hâi nɔ̀i dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-photo-request-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ได้ครับ ใช้มือถือเครื่องนี้ใช่ไหมครับ",
+      "translation": "네, 이 휴대폰으로 찍으면 되나요?",
+      "pronunciation": "dâi khráp, chái mʉʉ-thʉ̌ʉ khrʉ̂ang níi châi mǎi khráp",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-photo-request-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ใช่ค่ะ ขอให้เห็นวิวข้างหลังด้วยนะคะ",
+      "translation": "네, 뒤쪽 풍경도 나오게 해 주세요.",
+      "pronunciation": "châi khâ, khɔ̌ɔ hâi hěn wiu khâang lǎng dûai ná khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-photo-request-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ได้ครับ ยิ้มหน่อยครับ",
+      "translation": "네, 웃으세요.",
+      "pronunciation": "dâi khráp, yím nɔ̀i khráp",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-photo-request-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "สวยมากค่ะ ขอบคุณนะคะ",
+      "translation": "정말 예쁘네요, 감사합니다.",
+      "pronunciation": "sǔai mâak khâ, khɔ̀ɔp-khun ná khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-photo-request-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ยินดีครับ",
+      "translation": "천만에요.",
+      "pronunciation": "yin-dii khráp",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    }
+  ]
+}
