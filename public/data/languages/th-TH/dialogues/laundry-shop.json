@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-laundry-shop",
+  "title": "세탁소에서 세탁물 가격과 수령 시간 문의하기",
+  "level": "A2",
+  "description": "세탁소에서 세탁물 가격과 수령 시간 문의하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-laundry-shop-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "จะซักผ้าหรือครับ",
+      "translation": "세탁하시려고요?",
+      "pronunciation": "jà sák phâa rʉ̌ʉ khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-laundry-shop-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ใช่ค่ะ คิดราคาต่อกิโลเท่าไหร่คะ",
+      "translation": "네, 킬로그램당 얼마인가요?",
+      "pronunciation": "châi khâ, khít raa-khaa dtɔ̀ɔ gì-loo thâo-rài khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-laundry-shop-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอชั่งน้ำหนักก่อนนะครับ",
+      "translation": "먼저 무게를 잴게요.",
+      "pronunciation": "khɔ̌ɔ châng náam-nàk kɔ̀ɔn ná khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-laundry-shop-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "รวมอบแห้งด้วยไหมคะ",
+      "translation": "건조도 포함되나요?",
+      "pronunciation": "ruam òp hɛ̂ɛng dûai mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-laundry-shop-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "รวมครับ เดี๋ยวแจ้งราคาให้ครับ",
+      "translation": "포함됩니다. 가격을 알려 드릴게요.",
+      "pronunciation": "ruam khráp, dǐao jɛ̂ɛng raa-khaa hâi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-laundry-shop-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอบคุณค่ะ มารับได้เมื่อไหร่คะ",
+      "translation": "감사합니다. 언제 찾으러 올 수 있나요?",
+      "pronunciation": "khɔ̀ɔp-khun khâ, maa ráp dâi mʉ̂a-rài khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

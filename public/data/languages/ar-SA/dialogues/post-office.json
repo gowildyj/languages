@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-post-office",
+  "title": "우체국에서 국제 소포 배송 조회 문의하기",
+  "level": "A2",
+  "description": "우체국에서 국제 소포 배송 조회 문의하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-post-office-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أهلًا، إلى أين تريدين إرسال الطرد؟",
+      "translation": "안녕하세요, 소포를 어디로 보내시겠어요?",
+      "pronunciation": "ahlan, ilā ayna turīdīna irsāl aṭ-ṭard?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-post-office-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "إلى كوريا الجنوبية.",
+      "translation": "한국으로요.",
+      "pronunciation": "ilā Kūriyā al-janūbiyya.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-post-office-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ما محتويات الطرد؟",
+      "translation": "소포 내용물은 무엇인가요?",
+      "pronunciation": "mā muḥtawayāt aṭ-ṭard?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-post-office-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "بعض الكتب. هل يمكن تتبع الشحنة؟",
+      "translation": "책 몇 권이에요. 배송 추적이 가능한가요?",
+      "pronunciation": "baʿḍ al-kutub. hal yumkin tatabbuʿ ash-shiḥna?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-post-office-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "سأعرض عليكِ خيارات الشحن المتاحة.",
+      "translation": "이용 가능한 배송 방법을 보여 드릴게요.",
+      "pronunciation": "sa-aʿriḍu ʿalayki khiyārāt ash-shaḥn al-mutāḥa.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-post-office-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "شكرًا، أريد معرفة التكلفة أيضًا.",
+      "translation": "감사합니다. 비용도 알고 싶어요.",
+      "pronunciation": "shukran, urīdu maʿrifat at-taklifa ayḍan.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -816,6 +816,61 @@
           "themes": [
             "lodging"
           ]
+        },
+        {
+          "id": "en-dialogues-convenience-store",
+          "title": "편의점에서 전자레인지 이용하기",
+          "level": "A1",
+          "description": "편의점에서 전자레인지 이용하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/convenience-store.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "en-dialogues-laundry-shop",
+          "title": "세탁소에서 세탁물 맡기기",
+          "level": "A2",
+          "description": "세탁소에서 세탁물 맡기기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/laundry-shop.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "en-dialogues-haircut",
+          "title": "미용실에서 끝부분만 다듬기",
+          "level": "A2",
+          "description": "미용실에서 끝부분만 다듬기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/haircut.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "en-dialogues-post-office",
+          "title": "우체국에서 엽서 해외 발송하기",
+          "level": "A2",
+          "description": "우체국에서 엽서 해외 발송하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/post-office.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "en-dialogues-household-shopping",
+          "title": "마트에서 무향 세탁세제 찾기",
+          "level": "A2",
+          "description": "마트에서 무향 세탁세제 찾기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/household-shopping.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

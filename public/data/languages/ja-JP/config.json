@@ -834,6 +834,61 @@
           "themes": [
             "lodging"
           ]
+        },
+        {
+          "id": "ja-dialogues-convenience-store",
+          "title": "편의점에서 도시락 데우기",
+          "level": "A1",
+          "description": "편의점에서 도시락 데우기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/convenience-store.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ja-dialogues-laundry-shop",
+          "title": "클리닝 가게에서 셔츠 맡기기",
+          "level": "A2",
+          "description": "클리닝 가게에서 셔츠 맡기기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/laundry-shop.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ja-dialogues-haircut",
+          "title": "미용실에서 앞머리만 다듬기",
+          "level": "A2",
+          "description": "미용실에서 앞머리만 다듬기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/haircut.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ja-dialogues-post-office",
+          "title": "우체국에서 해외 엽서 발송하기",
+          "level": "A2",
+          "description": "우체국에서 해외 엽서 발송하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/post-office.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "ja-dialogues-household-shopping",
+          "title": "드럭스토어에서 휴대용 세면용품 찾기",
+          "level": "A2",
+          "description": "드럭스토어에서 휴대용 세면용품 찾기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/household-shopping.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

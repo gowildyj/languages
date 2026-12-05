@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-household-shopping",
+  "title": "드럭스토어에서 휴대용 세면용품 찾기",
+  "level": "A2",
+  "description": "드럭스토어에서 휴대용 세면용품 찾기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-household-shopping-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "何かお探しですか。",
+      "translation": "무엇을 찾으세요?",
+      "pronunciation": "nanika osagashi desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-household-shopping-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "旅行用の歯磨きセットを探しています。",
+      "translation": "여행용 양치 세트를 찾고 있어요.",
+      "pronunciation": "ryokōyō no hamigaki setto o sagashite imasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-household-shopping-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "こちらにございます。",
+      "translation": "이쪽에 있습니다.",
+      "pronunciation": "kochira ni gozaimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-household-shopping-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ケース付きのものはありますか。",
+      "translation": "케이스가 포함된 것도 있나요?",
+      "pronunciation": "kēsu tsuki no mono wa arimasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-household-shopping-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、このセットがそうです。",
+      "translation": "네, 이 세트가 그렇습니다.",
+      "pronunciation": "hai, kono setto ga sō desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-household-shopping-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "じゃあ、これにします。",
+      "translation": "그럼 이걸로 할게요.",
+      "pronunciation": "jā, kore ni shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

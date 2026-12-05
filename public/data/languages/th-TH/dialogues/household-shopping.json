@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-household-shopping",
+  "title": "마트에서 작은 선크림 구매하기",
+  "level": "A2",
+  "description": "마트에서 작은 선크림 구매하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-household-shopping-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "กำลังหาอะไรอยู่ครับ",
+      "translation": "무엇을 찾고 계세요?",
+      "pronunciation": "gam-lang hǎa a-rai yùu khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-household-shopping-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "หาครีมกันแดดขนาดพกพาค่ะ",
+      "translation": "휴대용 선크림을 찾고 있어요.",
+      "pronunciation": "hǎa khriim gan-dɛ̀ɛt khà-nàat phók-phaa khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-household-shopping-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "อยู่ที่ชั้นนี้ครับ",
+      "translation": "이 진열대에 있어요.",
+      "pronunciation": "yùu thîi chán níi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-household-shopping-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีแบบไม่มีกลิ่นไหมคะ",
+      "translation": "무향 제품이 있나요?",
+      "pronunciation": "mii bɛ̀ɛp mâi mii glìn mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-household-shopping-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีครับ ลองดูหลอดนี้นะครับ",
+      "translation": "네, 이 제품을 보세요.",
+      "pronunciation": "mii khráp, lɔɔng duu lɔ̀ɔt níi ná khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-household-shopping-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ค่ะ เอาหลอดนี้ค่ะ",
+      "translation": "네, 이걸로 할게요.",
+      "pronunciation": "dâi khâ, ao lɔ̀ɔt níi khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

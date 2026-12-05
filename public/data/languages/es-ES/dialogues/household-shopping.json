@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-household-shopping",
+  "title": "드럭스토어에서 여행용 샴푸 구매하기",
+  "level": "A2",
+  "description": "드럭스토어에서 여행용 샴푸 구매하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-household-shopping-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hola, ¿qué busca?",
+      "translation": "안녕하세요, 무엇을 찾으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-household-shopping-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Un champú de tamaño pequeño para viajar.",
+      "translation": "여행용 작은 샴푸를 찾고 있어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-household-shopping-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tenemos estos envases de viaje.",
+      "translation": "이 여행용 제품들이 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-household-shopping-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Hay uno para el pelo seco?",
+      "translation": "건성 모발용도 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-household-shopping-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, este es para el pelo seco.",
+      "translation": "네, 이게 건성 모발용이에요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-household-shopping-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Estupendo, me llevo uno.",
+      "translation": "좋아요, 하나 살게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

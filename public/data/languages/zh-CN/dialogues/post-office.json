@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-post-office",
+  "title": "우체국에서 한국으로 소포 보내기",
+  "level": "A2",
+  "description": "우체국에서 한국으로 소포 보내기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-post-office-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，请问您要寄什么？",
+      "translation": "안녕하세요, 무엇을 보내시겠어요?",
+      "pronunciation": "nín hǎo, qǐngwèn nín yào jì shénme?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, qǐngwèn nín yào jì shénme?"
+      }
+    },
+    {
+      "id": "zh-dialogues-post-office-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我想把这个包裹寄到韩国。",
+      "translation": "이 소포를 한국으로 보내고 싶어요.",
+      "pronunciation": "wǒ xiǎng bǎ zhège bāoguǒ jì dào Hánguó.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiǎng bǎ zhège bāoguǒ jì dào Hánguó."
+      }
+    },
+    {
+      "id": "zh-dialogues-post-office-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "里面装的是什么？",
+      "translation": "안에 무엇이 들어 있나요?",
+      "pronunciation": "lǐmian zhuāng de shì shénme?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lǐmian zhuāng de shì shénme?"
+      }
+    },
+    {
+      "id": "zh-dialogues-post-office-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "几本书。能查物流信息吗？",
+      "translation": "책 몇 권이에요. 배송 정보를 조회할 수 있나요?",
+      "pronunciation": "jǐ běn shū. néng chá wùliú xìnxī ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jǐ běn shū. néng chá wùliú xìnxī ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-post-office-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我帮您看看有哪些寄送方式。",
+      "translation": "어떤 발송 방법이 있는지 확인해 드릴게요.",
+      "pronunciation": "wǒ bāng nín kànkan yǒu nǎxiē jìsòng fāngshì.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ bāng nín kànkan yǒu nǎxiē jìsòng fāngshì."
+      }
+    },
+    {
+      "id": "zh-dialogues-post-office-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "谢谢，也请告诉我运费。",
+      "translation": "감사합니다. 배송비도 알려 주세요.",
+      "pronunciation": "xièxie, yě qǐng gàosu wǒ yùnfèi.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xièxie, yě qǐng gàosu wǒ yùnfèi."
+      }
+    }
+  ]
+}

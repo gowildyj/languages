@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-household-shopping",
+  "title": "슈퍼에서 무향 비누 찾기",
+  "level": "A2",
+  "description": "슈퍼에서 무향 비누 찾기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-household-shopping-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تحتاجين إلى مساعدة؟",
+      "translation": "도움이 필요하세요?",
+      "pronunciation": "hal taḥtājīn ilā musāʿada?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-household-shopping-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، أبحث عن صابون غير معطر.",
+      "translation": "네, 무향 비누를 찾고 있어요.",
+      "pronunciation": "naʿam, abḥathu ʿan ṣābūn ghayr muʿaṭṭar.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-household-shopping-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ستجدينه في قسم العناية الشخصية.",
+      "translation": "개인 위생용품 코너에서 찾으실 수 있어요.",
+      "pronunciation": "satajidīnahu fī qism al-ʿināya ash-shakhṣiyya.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-household-shopping-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل لديكم عبوة صغيرة؟",
+      "translation": "작은 포장 제품이 있나요?",
+      "pronunciation": "hal ladaykum ʿubwa ṣaghīra?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-household-shopping-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، هذه أصغر عبوة.",
+      "translation": "네, 이게 가장 작은 포장입니다.",
+      "pronunciation": "naʿam, hādhihi aṣghar ʿubwa.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-household-shopping-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، سآخذ هذه.",
+      "translation": "좋아요, 이걸로 할게요.",
+      "pronunciation": "ḥasanan, sa-ākhudhu hādhihi.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

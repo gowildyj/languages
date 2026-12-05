@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-post-office",
+  "title": "우체국에서 엽서 해외 발송하기",
+  "level": "A2",
+  "description": "우체국에서 엽서 해외 발송하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-post-office-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "How can I help?",
+      "translation": "무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-post-office-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I'd like to mail this postcard to South Korea.",
+      "translation": "이 엽서를 한국으로 보내고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-post-office-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "You'll need international postage.",
+      "translation": "국제우편 요금이 필요해요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-post-office-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Can I buy a stamp here?",
+      "translation": "여기서 우표를 살 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-post-office-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes. Let me check the current rate.",
+      "translation": "네. 현재 요금을 확인할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-post-office-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Thanks. Where should I put the stamp?",
+      "translation": "감사합니다. 우표는 어디에 붙이면 되나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

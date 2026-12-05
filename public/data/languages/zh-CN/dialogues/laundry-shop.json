@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-laundry-shop",
+  "title": "세탁소에서 코트 세탁 맡기기",
+  "level": "A2",
+  "description": "세탁소에서 코트 세탁 맡기기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-laundry-shop-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，要洗什么衣服？",
+      "translation": "안녕하세요, 어떤 옷을 세탁하시겠어요?",
+      "pronunciation": "nín hǎo, yào xǐ shénme yīfu?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, yào xǐ shénme yīfu?"
+      }
+    },
+    {
+      "id": "zh-dialogues-laundry-shop-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我想洗这件大衣。",
+      "translation": "이 코트를 세탁하고 싶어요.",
+      "pronunciation": "wǒ xiǎng xǐ zhè jiàn dàyī.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiǎng xǐ zhè jiàn dàyī."
+      }
+    },
+    {
+      "id": "zh-dialogues-laundry-shop-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我先看看洗涤标签。",
+      "translation": "먼저 세탁 표시를 볼게요.",
+      "pronunciation": "wǒ xiān kànkan xǐdí biāoqiān.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiān kànkan xǐdí biāoqiān."
+      }
+    },
+    {
+      "id": "zh-dialogues-laundry-shop-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "这儿有个污渍，能洗掉吗？",
+      "translation": "여기에 얼룩이 있는데 지울 수 있나요?",
+      "pronunciation": "zhèr yǒu ge wūzì, néng xǐdiào ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhèr yǒu ge wūzì, néng xǐdiào ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-laundry-shop-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我得先看看面料，再告诉您。",
+      "translation": "옷감을 먼저 확인한 뒤 알려 드릴게요.",
+      "pronunciation": "wǒ děi xiān kànkan miànliào, zài gàosu nín.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ děi xiān kànkan miànliào, zài gàosu nín."
+      }
+    },
+    {
+      "id": "zh-dialogues-laundry-shop-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好的，什么时候可以来取？",
+      "translation": "네, 언제 찾으러 오면 되나요?",
+      "pronunciation": "hǎo de, shénme shíhou kěyǐ lái qǔ?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, shénme shíhou kěyǐ lái qǔ?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-laundry-shop",
+  "title": "세탁소에서 옷 세탁과 다림질 문의하기",
+  "level": "A2",
+  "description": "세탁소에서 옷 세탁과 다림질 문의하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-laundry-shop-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ماذا تريدين أن تغسلي؟",
+      "translation": "어떤 옷을 세탁하시겠어요?",
+      "pronunciation": "mādhā turīdīna an taghsilī?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-laundry-shop-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أريد غسل هذا الفستان وكيه.",
+      "translation": "이 드레스를 세탁하고 다림질하고 싶어요.",
+      "pronunciation": "urīdu ghasl hādhā al-fustān wa-kayyahu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-laundry-shop-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "سأتحقق من تعليمات العناية بالقماش.",
+      "translation": "옷감 관리 표시를 확인할게요.",
+      "pronunciation": "sa-ataḥaqqaq min taʿlīmāt al-ʿināya bil-qimāsh.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-laundry-shop-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "متى يمكنني استلامه؟",
+      "translation": "언제 받을 수 있나요?",
+      "pronunciation": "matā yumkinunī istilāmuhu?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-laundry-shop-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "غدًا مساءً، إذا كان الغسل ممكنًا.",
+      "translation": "세탁이 가능하다면 내일 저녁이요.",
+      "pronunciation": "ghadan masāʾan, idhā kāna al-ghasl mumkinan.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-laundry-shop-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، أخبرني بالسعر أولًا، من فضلك.",
+      "translation": "알겠습니다. 먼저 가격을 알려 주세요.",
+      "pronunciation": "ḥasanan, akhbirnī bis-siʿr awwalan, min faḍlika.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

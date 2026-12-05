@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-household-shopping",
+  "title": "마트에서 무향 세탁세제 찾기",
+  "level": "A2",
+  "description": "마트에서 무향 세탁세제 찾기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-household-shopping-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Can I help you find something?",
+      "translation": "무엇을 찾는 것을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-household-shopping-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I'm looking for fragrance-free laundry detergent.",
+      "translation": "무향 세탁세제를 찾고 있어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-household-shopping-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "We have a few options in aisle six.",
+      "translation": "6번 통로에 몇 가지 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-household-shopping-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Do you have a smaller bottle?",
+      "translation": "더 작은 용량도 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-household-shopping-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes, this one is the smallest.",
+      "translation": "네, 이게 가장 작아요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-household-shopping-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "That's just what I need. Thanks.",
+      "translation": "딱 필요한 것이네요. 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

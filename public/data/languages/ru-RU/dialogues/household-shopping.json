@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-household-shopping",
+  "title": "마트에서 휴대용 손 세정제 찾기",
+  "level": "A2",
+  "description": "마트에서 휴대용 손 세정제 찾기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-household-shopping-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вам помочь?",
+      "translation": "도와드릴까요?",
+      "pronunciation": "vam pomóch'?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-household-shopping-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, я ищу антисептик для рук.",
+      "translation": "네, 손 세정제를 찾고 있어요.",
+      "pronunciation": "da, ya ishchú antiséptik dlya ruk.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-household-shopping-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Он на полке с товарами для гигиены.",
+      "translation": "위생용품 진열대에 있어요.",
+      "pronunciation": "on na pólke s továrami dlya gigiyény.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-household-shopping-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Есть маленькие флаконы?",
+      "translation": "작은 용량도 있나요?",
+      "pronunciation": "yest' málen'kiye flakóny?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-household-shopping-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, вот этот флакон на пятьдесят миллилитров.",
+      "translation": "네, 이건 50밀리리터짜리예요.",
+      "pronunciation": "da, vot étot flakón na pyat'desyát millilítrov.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-household-shopping-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо, возьму его.",
+      "translation": "좋아요, 이걸로 살게요.",
+      "pronunciation": "khoroshó, voz'mú yevó.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}
