@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "en-vocabulary-produce-local",
+  "title": "현지 채소·과일·버섯",
+  "level": "A2",
+  "description": "현지 채소·과일·버섯 어휘와 시장에서 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "en-vocabulary-produce-local-1",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "artichoke",
+      "translation": "아티초크",
+      "pronunciation": "/ˈɑrtəˌtʃoʊk/",
+      "examples": [
+        {
+          "text": "How do you prepare artichokes?",
+          "translation": "아티초크는 어떻게 손질하나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-produce-local-2",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "leek",
+      "translation": "리크·서양 대파",
+      "pronunciation": "/lik/",
+      "examples": [
+        {
+          "text": "I'm buying leeks for soup.",
+          "translation": "수프용 리크를 사고 있어요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-produce-local-3",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "arugula",
+      "translation": "루콜라",
+      "pronunciation": "/əˈruɡələ/",
+      "examples": [
+        {
+          "text": "Could you add some arugula?",
+          "translation": "루콜라를 조금 넣어 주시겠어요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-produce-local-4",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "asparagus",
+      "translation": "아스파라거스",
+      "pronunciation": "/əˈspærəɡəs/",
+      "examples": [
+        {
+          "text": "Is the asparagus sold by the bunch?",
+          "translation": "아스파라거스는 묶음으로 파나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-produce-local-5",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "kale",
+      "translation": "케일",
+      "pronunciation": "/keɪl/",
+      "examples": [
+        {
+          "text": "I'd like a small bunch of kale.",
+          "translation": "케일 작은 묶음 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-produce-local-6",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "avocado",
+      "translation": "아보카도",
+      "pronunciation": "/ˌævəˈkɑdoʊ/",
+      "examples": [
+        {
+          "text": "Which avocado is ready to eat today?",
+          "translation": "어느 아보카도를 오늘 바로 먹을 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-produce-local-7",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "blueberry",
+      "translation": "블루베리",
+      "pronunciation": "/ˈbluˌbɛri/",
+      "examples": [
+        {
+          "text": "I'll take a small carton of blueberries.",
+          "translation": "블루베리 작은 상자 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-produce-local-8",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "raspberry",
+      "translation": "라즈베리",
+      "pronunciation": "/ˈræzˌbɛri/",
+      "examples": [
+        {
+          "text": "Can I taste one of these raspberries?",
+          "translation": "이 라즈베리를 한 알 맛봐도 될까요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-produce-local-9",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "oyster mushroom",
+      "translation": "느타리버섯",
+      "pronunciation": "/ˈɔɪstɚ ˈmʌʃrum/",
+      "examples": [
+        {
+          "text": "Are these oyster mushrooms good for stir-frying?",
+          "translation": "이 느타리버섯은 볶음 요리에 좋은가요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-produce-local-10",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "portobello mushroom",
+      "translation": "포토벨로 버섯",
+      "pronunciation": "/ˌpɔrtəˈbɛloʊ ˈmʌʃrum/",
+      "examples": [
+        {
+          "text": "We're grilling portobello mushrooms tonight.",
+          "translation": "오늘 저녁에 포토벨로 버섯을 구울 거예요."
+        }
+      ]
+    }
+  ]
+}

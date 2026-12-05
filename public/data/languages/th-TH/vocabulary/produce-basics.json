@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-produce-basics",
+  "title": "기본 채소·과일",
+  "level": "A1",
+  "description": "기본 채소·과일 어휘와 시장에서 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "th-vocabulary-produce-basics-1",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "แครอท",
+      "translation": "당근",
+      "pronunciation": "khɛɛ-rɔ̀t",
+      "examples": [
+        {
+          "text": "ขอแครอทสองหัวค่ะ",
+          "translation": "당근 두 개 주세요.",
+          "pronunciation": "khɔ̌ɔ khɛɛ-rɔ̀t sɔ̌ɔng hǔa khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-produce-basics-2",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "แตงกวา",
+      "translation": "오이",
+      "pronunciation": "dtɛɛng-gwaa",
+      "examples": [
+        {
+          "text": "แตงกวานี้สดไหมคะ",
+          "translation": "이 오이는 신선한가요?",
+          "pronunciation": "dtɛɛng-gwaa níi sòt mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-produce-basics-3",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "กะหล่ำปลี",
+      "translation": "양배추",
+      "pronunciation": "gà-làm-bplii",
+      "examples": [
+        {
+          "text": "ขอกะหล่ำปลีครึ่งหัวค่ะ",
+          "translation": "양배추 반 통 주세요.",
+          "pronunciation": "khɔ̌ɔ gà-làm-bplii khrʉ̂ng hǔa khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-produce-basics-4",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ผักโขม",
+      "translation": "아마란스 잎(시금치처럼 먹는 채소)",
+      "pronunciation": "phàk-khǒom",
+      "note": "서양 시금치는 ปวยเล้ง이라고도 구분해요.",
+      "examples": [
+        {
+          "text": "ชอบกินผักโขมค่ะ",
+          "translation": "아마란스 잎을 먹는 것을 좋아해요.",
+          "pronunciation": "chɔ̂ɔp gin phàk-khǒom khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-produce-basics-5",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ผักกาดหอม",
+      "translation": "상추",
+      "pronunciation": "phàk-gàat-hɔ̌ɔm",
+      "examples": [
+        {
+          "text": "มีผักกาดหอมไหมคะ",
+          "translation": "상추가 있나요?",
+          "pronunciation": "mii phàk-gàat-hɔ̌ɔm mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-produce-basics-6",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "องุ่น",
+      "translation": "포도",
+      "pronunciation": "à-ngùn",
+      "examples": [
+        {
+          "text": "องุ่นนี้หวานมากค่ะ",
+          "translation": "이 포도는 아주 달아요.",
+          "pronunciation": "à-ngùn níi wǎan mâak khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-produce-basics-7",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "สตรอว์เบอร์รี",
+      "translation": "딸기",
+      "pronunciation": "sà-dtrɔɔ-bəə-rîi",
+      "examples": [
+        {
+          "text": "สตรอว์เบอร์รีราคาเท่าไหร่คะ",
+          "translation": "딸기는 얼마예요?",
+          "pronunciation": "sà-dtrɔɔ-bəə-rîi raa-khaa thâo-rài khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-produce-basics-8",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ลูกพีช",
+      "translation": "복숭아",
+      "pronunciation": "lûuk phîit",
+      "examples": [
+        {
+          "text": "ขอลูกพีชสามลูกค่ะ",
+          "translation": "복숭아 세 개 주세요.",
+          "pronunciation": "khɔ̌ɔ lûuk phîit sǎam lûuk khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-produce-basics-9",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ลูกแพร์",
+      "translation": "서양배",
+      "pronunciation": "lûuk phɛɛ",
+      "examples": [
+        {
+          "text": "ลูกแพร์นี้อร่อยค่ะ",
+          "translation": "이 배는 맛있어요.",
+          "pronunciation": "lûuk phɛɛ níi à-rɔ̀i khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-produce-basics-10",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "เห็ด",
+      "translation": "버섯",
+      "pronunciation": "hèt",
+      "examples": [
+        {
+          "text": "จานนี้มีเห็ดไหมคะ",
+          "translation": "이 요리에 버섯이 들어 있나요?",
+          "pronunciation": "jaan níi mii hèt mǎi khá"
+        }
+      ]
+    }
+  ]
+}

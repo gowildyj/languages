@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "it-vocabulary-produce-basics",
+  "title": "기본 채소·과일",
+  "level": "A1",
+  "description": "기본 채소·과일 어휘와 시장에서 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "it-vocabulary-produce-basics-1",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la carota",
+      "translation": "당근",
+      "pronunciation": "/la kaˈrɔta/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Mi servono due carote.",
+          "translation": "당근 두 개가 필요해요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-produce-basics-2",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il cetriolo",
+      "translation": "오이",
+      "pronunciation": "/il tʃeˈtrjɔlo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Vorrei un cetriolo.",
+          "translation": "오이 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-produce-basics-3",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il cavolo",
+      "translation": "양배추·양배추류",
+      "pronunciation": "/il ˈkavolo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Prendo mezzo cavolo.",
+          "translation": "양배추 반 통 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-produce-basics-4",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "gli spinaci",
+      "translation": "시금치",
+      "pronunciation": "/ʎi spiˈnatʃi/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "gli"
+      },
+      "examples": [
+        {
+          "text": "Mi piacciono gli spinaci.",
+          "translation": "시금치를 좋아해요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-produce-basics-5",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la lattuga",
+      "translation": "상추",
+      "pronunciation": "/la latˈtuɡa/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Avete della lattuga?",
+          "translation": "상추가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-produce-basics-6",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’uva",
+      "translation": "포도",
+      "pronunciation": "/ˈluva/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Quest’uva è dolce.",
+          "translation": "이 포도는 달아요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-produce-basics-7",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la fragola",
+      "translation": "딸기",
+      "pronunciation": "/la ˈfraɡola/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Quanto costano le fragole?",
+          "translation": "딸기는 얼마예요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-produce-basics-8",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la pesca",
+      "translation": "복숭아",
+      "pronunciation": "/la ˈpɛska/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Tre pesche, per favore.",
+          "translation": "복숭아 세 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-produce-basics-9",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la pera",
+      "translation": "배",
+      "pronunciation": "/la ˈpera/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Questa pera è matura.",
+          "translation": "이 배는 잘 익었어요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-produce-basics-10",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il fungo",
+      "translation": "버섯",
+      "pronunciation": "/il ˈfuŋɡo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Ci sono funghi in questo piatto?",
+          "translation": "이 요리에 버섯이 들어 있나요?"
+        }
+      ]
+    }
+  ]
+}

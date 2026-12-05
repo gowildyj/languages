@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-produce-basics",
+  "title": "기본 채소·과일",
+  "level": "A1",
+  "description": "기본 채소·과일 어휘와 시장에서 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "es-vocabulary-produce-basics-1",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la zanahoria",
+      "translation": "당근",
+      "pronunciation": "/la θanaˈoɾja/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Necesito dos zanahorias.",
+          "translation": "당근 두 개가 필요해요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-produce-basics-2",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el pepino",
+      "translation": "오이",
+      "pronunciation": "/el peˈpino/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Quiero un pepino.",
+          "translation": "오이 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-produce-basics-3",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la col",
+      "translation": "양배추",
+      "pronunciation": "/la kol/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Media col, por favor.",
+          "translation": "양배추 반 통 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-produce-basics-4",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la espinaca",
+      "translation": "시금치",
+      "pronunciation": "/la espiˈnaka/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Me gustan las espinacas.",
+          "translation": "시금치를 좋아해요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-produce-basics-5",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la lechuga",
+      "translation": "상추",
+      "pronunciation": "/la leˈtʃuɣa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Tenéis lechuga?",
+          "translation": "상추가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-produce-basics-6",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la uva",
+      "translation": "포도",
+      "pronunciation": "/la ˈuβa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Estas uvas están dulces.",
+          "translation": "이 포도는 달아요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-produce-basics-7",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la fresa",
+      "translation": "딸기",
+      "pronunciation": "/la ˈfɾesa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Cuánto cuestan las fresas?",
+          "translation": "딸기는 얼마예요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-produce-basics-8",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el melocotón",
+      "translation": "복숭아",
+      "pronunciation": "/el melokoˈton/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Quiero tres melocotones.",
+          "translation": "복숭아 세 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-produce-basics-9",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la pera",
+      "translation": "배",
+      "pronunciation": "/la ˈpeɾa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Esta pera está madura.",
+          "translation": "이 배는 잘 익었어요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-produce-basics-10",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la seta",
+      "translation": "버섯",
+      "pronunciation": "/la ˈseta/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Este plato lleva setas?",
+          "translation": "이 요리에 버섯이 들어 있나요?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-produce-local",
+  "title": "현지 채소·과일·버섯",
+  "level": "A2",
+  "description": "현지 채소·과일·버섯 어휘와 시장에서 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-produce-local-1",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "rau muống",
+      "translation": "공심채",
+      "examples": [
+        {
+          "text": "Cho tôi một đĩa rau muống xào tỏi.",
+          "translation": "공심채 마늘볶음 한 접시 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-produce-local-2",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "cải thìa",
+      "translation": "청경채",
+      "note": "cải chíp이라고도 해요.",
+      "examples": [
+        {
+          "text": "Cho tôi một bó nhỏ cải thìa.",
+          "translation": "청경채 작은 묶음 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-produce-local-3",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "khổ qua",
+      "translation": "여주",
+      "note": "북부에서는 mướp đắng라고 많이 해요.",
+      "examples": [
+        {
+          "text": "Khổ qua này có đắng lắm không?",
+          "translation": "이 여주는 많이 쓴가요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-produce-local-4",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "nấm rơm",
+      "translation": "초고버섯",
+      "examples": [
+        {
+          "text": "Món canh này có nấm rơm không?",
+          "translation": "이 국에 초고버섯이 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-produce-local-5",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "nấm hương",
+      "translation": "표고버섯",
+      "note": "nấm đông cô라고도 해요.",
+      "examples": [
+        {
+          "text": "Nấm hương này tươi hay khô?",
+          "translation": "이 표고버섯은 생것인가요, 말린 건가요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-produce-local-6",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "thanh long",
+      "translation": "용과",
+      "examples": [
+        {
+          "text": "Thanh long này ruột đỏ hay ruột trắng?",
+          "translation": "이 용과는 속이 빨간가요, 하얀가요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-produce-local-7",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "măng cụt",
+      "translation": "망고스틴",
+      "examples": [
+        {
+          "text": "Cho tôi nửa ký măng cụt.",
+          "translation": "망고스틴 500g 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-produce-local-8",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "chôm chôm",
+      "translation": "람부탄",
+      "examples": [
+        {
+          "text": "Tôi ăn thử một quả chôm chôm được không?",
+          "translation": "람부탄 하나 맛봐도 될까요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-produce-local-9",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "sầu riêng",
+      "translation": "두리안",
+      "examples": [
+        {
+          "text": "Sầu riêng này đã chín chưa?",
+          "translation": "이 두리안은 잘 익었나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-produce-local-10",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "vú sữa",
+      "translation": "스타애플",
+      "examples": [
+        {
+          "text": "Quả vú sữa này ăn như thế nào?",
+          "translation": "이 스타애플은 어떻게 먹나요?"
+        }
+      ]
+    }
+  ]
+}

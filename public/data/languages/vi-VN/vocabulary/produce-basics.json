@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-produce-basics",
+  "title": "기본 채소·과일",
+  "level": "A1",
+  "description": "기본 채소·과일 어휘와 시장에서 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-produce-basics-1",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "cà rốt",
+      "translation": "당근",
+      "examples": [
+        {
+          "text": "Cho tôi hai củ cà rốt.",
+          "translation": "당근 두 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-produce-basics-2",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "dưa chuột",
+      "translation": "오이",
+      "note": "남부에서는 dưa leo라고 많이 해요.",
+      "examples": [
+        {
+          "text": "Dưa chuột này tươi không?",
+          "translation": "이 오이는 신선한가요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-produce-basics-3",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "bắp cải",
+      "translation": "양배추",
+      "examples": [
+        {
+          "text": "Cho tôi nửa cái bắp cải.",
+          "translation": "양배추 반 통 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-produce-basics-4",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "rau bina",
+      "translation": "시금치",
+      "examples": [
+        {
+          "text": "Tôi thích rau bina.",
+          "translation": "시금치를 좋아해요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-produce-basics-5",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "xà lách",
+      "translation": "상추",
+      "examples": [
+        {
+          "text": "Có xà lách không ạ?",
+          "translation": "상추가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-produce-basics-6",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "nho",
+      "translation": "포도",
+      "examples": [
+        {
+          "text": "Nho này ngọt lắm.",
+          "translation": "이 포도는 아주 달아요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-produce-basics-7",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "dâu tây",
+      "translation": "딸기",
+      "examples": [
+        {
+          "text": "Dâu tây bao nhiêu tiền?",
+          "translation": "딸기는 얼마예요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-produce-basics-8",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "đào",
+      "translation": "복숭아",
+      "examples": [
+        {
+          "text": "Cho tôi ba quả đào.",
+          "translation": "복숭아 세 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-produce-basics-9",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "lê",
+      "translation": "배",
+      "examples": [
+        {
+          "text": "Quả lê này ngon quá.",
+          "translation": "이 배는 정말 맛있어요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-produce-basics-10",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "nấm",
+      "translation": "버섯",
+      "examples": [
+        {
+          "text": "Món này có nấm không?",
+          "translation": "이 음식에 버섯이 들어 있나요?"
+        }
+      ]
+    }
+  ]
+}

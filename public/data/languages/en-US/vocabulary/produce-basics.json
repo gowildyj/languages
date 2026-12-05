@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "en-vocabulary-produce-basics",
+  "title": "기본 채소·과일",
+  "level": "A1",
+  "description": "기본 채소·과일 어휘와 시장에서 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "en-vocabulary-produce-basics-1",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "carrot",
+      "translation": "당근",
+      "pronunciation": "/ˈkærət/",
+      "examples": [
+        {
+          "text": "I need two carrots.",
+          "translation": "당근 두 개가 필요해요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-produce-basics-2",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "cucumber",
+      "translation": "오이",
+      "pronunciation": "/ˈkjuˌkʌmbɚ/",
+      "examples": [
+        {
+          "text": "Is this cucumber fresh?",
+          "translation": "이 오이는 신선한가요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-produce-basics-3",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "cabbage",
+      "translation": "양배추",
+      "pronunciation": "/ˈkæbɪdʒ/",
+      "examples": [
+        {
+          "text": "I'll take half a cabbage.",
+          "translation": "양배추 반 통 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-produce-basics-4",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "spinach",
+      "translation": "시금치",
+      "pronunciation": "/ˈspɪnɪtʃ/",
+      "examples": [
+        {
+          "text": "I like spinach.",
+          "translation": "시금치를 좋아해요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-produce-basics-5",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "lettuce",
+      "translation": "상추",
+      "pronunciation": "/ˈlɛtəs/",
+      "examples": [
+        {
+          "text": "We need lettuce for the salad.",
+          "translation": "샐러드에 상추가 필요해요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-produce-basics-6",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "grape",
+      "translation": "포도",
+      "pronunciation": "/ɡreɪp/",
+      "examples": [
+        {
+          "text": "These grapes are sweet.",
+          "translation": "이 포도는 달아요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-produce-basics-7",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "strawberry",
+      "translation": "딸기",
+      "pronunciation": "/ˈstrɔˌbɛri/",
+      "examples": [
+        {
+          "text": "How much are the strawberries?",
+          "translation": "딸기는 얼마예요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-produce-basics-8",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "peach",
+      "translation": "복숭아",
+      "pronunciation": "/pitʃ/",
+      "examples": [
+        {
+          "text": "I'd like three peaches.",
+          "translation": "복숭아 세 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-produce-basics-9",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "pear",
+      "translation": "배",
+      "pronunciation": "/pɛr/",
+      "examples": [
+        {
+          "text": "This pear is delicious.",
+          "translation": "이 배는 맛있어요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-produce-basics-10",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "mushroom",
+      "translation": "버섯",
+      "pronunciation": "/ˈmʌʃrum/",
+      "examples": [
+        {
+          "text": "Does this pizza have mushrooms?",
+          "translation": "이 피자에 버섯이 들어 있나요?"
+        }
+      ]
+    }
+  ]
+}

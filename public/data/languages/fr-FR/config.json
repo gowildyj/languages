@@ -133,6 +133,32 @@
             "shopping",
             "restaurant"
           ]
+        },
+        {
+          "id": "fr-vocabulary-produce-basics",
+          "title": "기본 채소·과일",
+          "level": "A1",
+          "description": "기본 채소·과일 어휘와 시장에서 활용하는 예문을 익혀요.",
+          "path": "data/languages/fr-FR/vocabulary/produce-basics.json",
+          "count": 10,
+          "examples": 10,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
+        },
+        {
+          "id": "fr-vocabulary-produce-local",
+          "title": "현지 채소·과일·버섯",
+          "level": "A2",
+          "description": "현지 채소·과일·버섯 어휘와 시장에서 활용하는 예문을 익혀요.",
+          "path": "data/languages/fr-FR/vocabulary/produce-local.json",
+          "count": 10,
+          "examples": 10,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
         }
       ]
     },
