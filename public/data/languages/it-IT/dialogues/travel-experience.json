@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-travel-experience",
+  "title": "이탈리아 여행에서 좋았던 경험 이야기하기",
+  "level": "B1",
+  "description": "이탈리아 여행에서 좋았던 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "it-dialogues-travel-experience-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Qual è il ricordo più bello del tuo viaggio?",
+      "translation": "여행에서 가장 좋은 기억은 뭐야?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-travel-experience-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Una giornata passata in un piccolo paese in Toscana.",
+      "translation": "토스카나의 작은 마을에서 보낸 하루야.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-travel-experience-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Che cosa hai fatto lì?",
+      "translation": "거기서 뭐 했어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-travel-experience-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ho visitato il mercato e ho pranzato in una trattoria.",
+      "translation": "시장을 구경하고 트라토리아에서 점심을 먹었어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-travel-experience-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hai assaggiato qualche specialità?",
+      "translation": "특산 요리도 맛봤어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-travel-experience-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, una zuppa di pane e verdure. Era buonissima.",
+      "translation": "응, 빵과 채소로 만든 수프. 정말 맛있었어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-travel-experience-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ti piacerebbe tornarci?",
+      "translation": "다시 가고 싶어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-travel-experience-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, magari in primavera, quando le giornate sono più lunghe.",
+      "translation": "응, 낮이 더 긴 봄에 가면 좋겠어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

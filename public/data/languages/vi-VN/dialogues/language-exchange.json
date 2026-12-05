@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-language-exchange",
+  "title": "베트남어 성조와 지역별 발음 연습하기",
+  "level": "B1",
+  "description": "베트남어 성조와 지역별 발음 연습하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "vi-dialogues-language-exchange-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bạn học tiếng Việt được bao lâu rồi?",
+      "translation": "베트남어를 얼마나 오래 공부했어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-language-exchange-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Khoảng một năm, nhưng mình vẫn hay nhầm thanh điệu.",
+      "translation": "약 1년 됐는데 아직 성조를 자주 헷갈려요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-language-exchange-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bạn có thường luyện nghe giọng người Việt không?",
+      "translation": "베트남 사람의 발음을 자주 듣고 연습해요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-language-exchange-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Có, nhưng đôi khi mình thấy giọng ở các vùng khác nhau khó hiểu.",
+      "translation": "네, 하지만 가끔 지역별 억양이 달라서 이해하기 어려워요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-language-exchange-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mình có thể giải thích cách phát âm mà mình thường dùng.",
+      "translation": "제가 평소 사용하는 발음을 설명해 줄 수 있어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-language-exchange-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hay quá, bạn có thể nói chậm rồi để mình nhắc lại không?",
+      "translation": "좋아요. 천천히 말하고 제가 따라 말하게 해 줄 수 있어요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-language-exchange-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Được, sau đó mình sẽ luyện một đoạn hội thoại ngắn.",
+      "translation": "네, 그다음 짧은 대화를 연습해요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-language-exchange-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Cảm ơn bạn, như vậy mình sẽ dễ nhớ hơn.",
+      "translation": "감사해요. 그러면 더 쉽게 기억하겠어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-culture-talk",
+  "title": "스페인 식사 시간과 생활 습관 이야기하기",
+  "level": "B2",
+  "description": "스페인 식사 시간과 생활 습관 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "es-dialogues-culture-talk-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "¿Te costó adaptarte a los horarios de aquí?",
+      "translation": "여기 시간대에 적응하기 어려웠어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-culture-talk-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Un poco. Al principio me sorprendió que se cenara tan tarde.",
+      "translation": "조금. 처음에는 저녁을 그렇게 늦게 먹는 게 놀라웠어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-culture-talk-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Aunque no todo el mundo cena a la misma hora, es bastante habitual salir más tarde.",
+      "translation": "모두가 같은 시간에 저녁을 먹는 건 아니지만, 늦게 외출하는 건 꽤 흔해.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-culture-talk-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "En Corea suelo cenar antes, especialmente si trabajo al día siguiente.",
+      "translation": "한국에서는 보통 더 일찍 먹어. 특히 다음 날 일할 때는.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-culture-talk-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "También influye el horario de trabajo y la época del año.",
+      "translation": "근무 시간이나 계절도 영향을 미쳐.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-culture-talk-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Me parece interesante cómo las costumbres se relacionan con la vida cotidiana.",
+      "translation": "생활 방식과 풍습이 연결되는 게 흥미로워.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-culture-talk-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Sí, pero hay muchas diferencias incluso dentro de un mismo país.",
+      "translation": "응, 하지만 같은 나라 안에서도 차이가 많아.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-culture-talk-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Por eso prefiero preguntar antes de dar algo por sentado.",
+      "translation": "그래서 당연하다고 여기기 전에 물어보는 게 좋아.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-social-smalltalk",
+  "title": "사진 모임에서 처음 만난 사람과 대화하기",
+  "level": "A2",
+  "description": "사진 모임에서 처음 만난 사람과 대화하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "it-dialogues-social-smalltalk-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "È la prima volta che partecipi a questo incontro?",
+      "translation": "이 모임에 처음 참여해?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-social-smalltalk-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, mi piace fotografare la città.",
+      "translation": "응, 도시 사진 찍는 걸 좋아해.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-social-smalltalk-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Che tipo di foto fai di solito?",
+      "translation": "보통 어떤 사진을 찍어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-social-smalltalk-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Soprattutto edifici e scene di vita quotidiana.",
+      "translation": "주로 건물과 일상 풍경.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-social-smalltalk-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Anch'io. Se vuoi, facciamo un giro insieme.",
+      "translation": "나도. 원하면 같이 돌아보자.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-social-smalltalk-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Volentieri, grazie!",
+      "translation": "좋아, 고마워!",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

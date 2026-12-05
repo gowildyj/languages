@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-social-smalltalk",
+  "title": "언어 교류 모임에서 처음 만난 사람과 대화하기",
+  "level": "A2",
+  "description": "언어 교류 모임에서 처음 만난 사람과 대화하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "zh-dialogues-social-smalltalk-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "你也是第一次来参加这个活动吗？",
+      "translation": "당신도 이 행사에 처음 왔어요?",
+      "pronunciation": "nǐ yě shì dì yī cì lái cānjiā zhège huódòng ma?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ yě shì dì yī cì lái cānjiā zhège huódòng ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-social-smalltalk-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "对，我是朋友介绍来的。",
+      "translation": "네, 친구 소개로 왔어요.",
+      "pronunciation": "duì, wǒ shì péngyou jièshào lái de.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, wǒ shì péngyou jièshào lái de."
+      }
+    },
+    {
+      "id": "zh-dialogues-social-smalltalk-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "你觉得这儿怎么样？",
+      "translation": "여기 어떤 것 같아요?",
+      "pronunciation": "nǐ juéde zhèr zěnmeyàng?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ juéde zhèr zěnmeyàng?"
+      }
+    },
+    {
+      "id": "zh-dialogues-social-smalltalk-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "挺好的，大家都很热情。",
+      "translation": "좋아요. 다들 정말 친절해요.",
+      "pronunciation": "tǐng hǎo de, dàjiā dōu hěn rèqíng.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tǐng hǎo de, dàjiā dōu hěn rèqíng."
+      }
+    },
+    {
+      "id": "zh-dialogues-social-smalltalk-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我基本上每个月都来。",
+      "translation": "저는 거의 매달 와요.",
+      "pronunciation": "wǒ jīběnshang měi ge yuè dōu lái.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ jīběnshang měi ge yuè dōu lái."
+      }
+    },
+    {
+      "id": "zh-dialogues-social-smalltalk-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "那下次说不定还能见面呢。",
+      "translation": "그럼 다음에도 만날 수 있겠네요.",
+      "pronunciation": "nà xià cì shuōbudìng hái néng jiànmiàn ne.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà xià cì shuōbudìng hái néng jiànmiàn ne."
+      }
+    }
+  ]
+}

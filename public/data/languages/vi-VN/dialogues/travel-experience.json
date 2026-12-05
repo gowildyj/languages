@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-travel-experience",
+  "title": "호이안 여행 경험 이야기하기",
+  "level": "B1",
+  "description": "호이안 여행 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "vi-dialogues-travel-experience-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bạn thích nhất điều gì trong chuyến đi vừa rồi?",
+      "translation": "지난 여행에서 뭐가 가장 좋았어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-travel-experience-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mình thích đi dạo ở phố cổ Hội An vào buổi tối.",
+      "translation": "저녁에 호이안 올드타운을 산책하는 게 좋았어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-travel-experience-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bạn có tham gia hoạt động nào ở đó không?",
+      "translation": "거기서 체험 활동도 했어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-travel-experience-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Có, mình thử làm đèn lồng ở một cửa hàng nhỏ.",
+      "translation": "네, 작은 가게에서 등불 만들기를 해 봤어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-travel-experience-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Có khó không?",
+      "translation": "어렵지 않았어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-travel-experience-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ban đầu hơi khó, nhưng người hướng dẫn rất kiên nhẫn.",
+      "translation": "처음에는 좀 어려웠는데 강사님이 참을성 있게 알려 주셨어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-travel-experience-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bạn có mang đèn lồng về làm kỷ niệm không?",
+      "translation": "등불을 기념품으로 가져갔어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-travel-experience-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Có chứ, mỗi lần nhìn nó mình lại nhớ đến chuyến đi.",
+      "translation": "물론이죠. 볼 때마다 여행이 생각나요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

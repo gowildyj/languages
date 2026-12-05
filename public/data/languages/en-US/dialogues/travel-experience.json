@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-travel-experience",
+  "title": "미국 여행에서 기억에 남는 경험 이야기하기",
+  "level": "B1",
+  "description": "미국 여행에서 기억에 남는 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "en-dialogues-travel-experience-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "What was the highlight of your trip?",
+      "translation": "여행에서 가장 기억에 남는 건 뭐였어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-travel-experience-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Probably the national park we visited.",
+      "translation": "아마 방문했던 국립공원이요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-travel-experience-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "What did you like about it?",
+      "translation": "어떤 점이 좋았어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-travel-experience-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "We got there early, so it was really peaceful.",
+      "translation": "일찍 도착해서 정말 평화로웠어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-travel-experience-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Did you do much hiking?",
+      "translation": "하이킹을 많이 했어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-travel-experience-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Just a short trail. We spent most of the time enjoying the views.",
+      "translation": "짧은 코스만 걸었어요. 대부분 풍경을 감상했죠.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-travel-experience-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Would you go back?",
+      "translation": "다시 가고 싶어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-travel-experience-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Definitely, but I'd stay a little longer next time.",
+      "translation": "당연하죠. 다음에는 조금 더 오래 머물고 싶어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

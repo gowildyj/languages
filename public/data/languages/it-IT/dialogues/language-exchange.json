@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-language-exchange",
+  "title": "이탈리아어 문장과 성 일치 연습하기",
+  "level": "B1",
+  "description": "이탈리아어 문장과 성 일치 연습하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "it-dialogues-language-exchange-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Da quanto tempo studi l'italiano?",
+      "translation": "이탈리아어를 얼마나 오래 공부했어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-language-exchange-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Da circa un anno. Mi confondo ancora con gli articoli.",
+      "translation": "약 1년 됐어. 아직 관사가 헷갈려.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-language-exchange-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hai difficoltà anche con il genere delle parole?",
+      "translation": "단어의 성도 어려워?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-language-exchange-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, soprattutto quando devo parlare senza prepararmi.",
+      "translation": "응, 특히 준비 없이 말해야 할 때.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-language-exchange-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Proviamo a descrivere le cose che vediamo qui.",
+      "translation": "여기 보이는 것들을 묘사해 보자.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-language-exchange-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Va bene. Mi correggi se sbaglio l'articolo?",
+      "translation": "좋아. 관사를 틀리면 고쳐 줄래?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-language-exchange-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Certo, e ti faccio un altro esempio.",
+      "translation": "물론이지, 다른 예문도 들어 줄게.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-language-exchange-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Grazie, così mi sarà più facile ricordare.",
+      "translation": "고마워, 그러면 기억하기 더 쉽겠어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

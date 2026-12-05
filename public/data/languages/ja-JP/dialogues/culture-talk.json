@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-culture-talk",
+  "title": "일본의 대화 방식과 배려 표현 이야기하기",
+  "level": "B2",
+  "description": "일본의 대화 방식과 배려 표현 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "ja-dialogues-culture-talk-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "日本で会話していて、何か気づいたことはありますか。",
+      "translation": "일본에서 대화하면서 알아차린 것이 있나요?",
+      "pronunciation": "Nihon de kaiwa shite ite, nanika kizuita koto wa arimasu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-culture-talk-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "断るときに、はっきり「いいえ」と言わない人もいることに気づきました。",
+      "translation": "거절할 때 분명하게 아니요라고 말하지 않는 사람도 있다는 것을 알았어요.",
+      "pronunciation": "kotowaru toki ni, hakkiri iie to iwanai hito mo iru koto ni kizukimashita.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-culture-talk-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "相手への配慮から、遠回しに伝える場合もありますね。",
+      "translation": "상대에 대한 배려 때문에 완곡하게 전달하는 경우도 있죠.",
+      "pronunciation": "aite e no hairyo kara, tōmawashi ni tsutaeru baai mo arimasu ne.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-culture-talk-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "韓国語にも似た表現がありますが、受け取り方が少し違う気がします。",
+      "translation": "한국어에도 비슷한 표현이 있지만 받아들이는 방식이 조금 다른 것 같아요.",
+      "pronunciation": "Kankokugo ni mo nita hyōgen ga arimasu ga, uketorikata ga sukoshi chigau ki ga shimasu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-culture-talk-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "もちろん、人間関係や場面によって言い方は変わります。",
+      "translation": "물론 인간관계와 상황에 따라 표현 방식은 달라집니다.",
+      "pronunciation": "mochiron, ningen kankei ya bamen ni yotte iikata wa kawarimasu.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-culture-talk-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "曖昧な返事をされたときは、どう確認すればいいでしょうか。",
+      "translation": "모호한 답변을 받으면 어떻게 확인하면 좋을까요?",
+      "pronunciation": "aimai na henji o sareta toki wa, dō kakunin sureba ii deshō ka.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-culture-talk-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "相手に無理をさせないように、別の選択肢を提案するのも一つの方法です。",
+      "translation": "상대에게 부담을 주지 않도록 다른 선택지를 제안하는 것도 한 가지 방법이에요.",
+      "pronunciation": "aite ni muri o sasenai yō ni, betsu no sentakushi o teian suru no mo hitotsu no hōhō desu.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-culture-talk-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "言葉だけでなく、状況も考えることが大切なんですね。",
+      "translation": "말뿐 아니라 상황도 고려하는 것이 중요하군요.",
+      "pronunciation": "kotoba dake de naku, jōkyō mo kangaeru koto ga taisetsu nan desu ne.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

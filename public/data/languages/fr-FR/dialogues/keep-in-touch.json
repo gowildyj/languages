@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-keep-in-touch",
+  "title": "연락처 교환하고 커피 약속 잡기",
+  "level": "A2",
+  "description": "연락처 교환하고 커피 약속 잡기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "fr-dialogues-keep-in-touch-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "J'ai passé un très bon moment avec toi.",
+      "translation": "너와 정말 즐거운 시간을 보냈어.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-keep-in-touch-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Moi aussi ! Tu utilises WhatsApp ?",
+      "translation": "나도! 왓츠앱 써?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-keep-in-touch-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, je peux te donner mon numéro.",
+      "translation": "응, 내 번호를 알려 줄게.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-keep-in-touch-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Super, je t'envoie un message.",
+      "translation": "좋아, 메시지를 보낼게.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-keep-in-touch-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "On prend un café la semaine prochaine ?",
+      "translation": "다음 주에 커피 한잔할래?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-keep-in-touch-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Avec plaisir, à bientôt !",
+      "translation": "좋지, 곧 보자!",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

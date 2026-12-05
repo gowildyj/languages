@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-language-exchange",
+  "title": "언어 교환에서 영어 말하기 연습하기",
+  "level": "B1",
+  "description": "언어 교환에서 영어 말하기 연습하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "en-dialogues-language-exchange-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "How long have you been learning English?",
+      "translation": "영어를 얼마나 오래 공부했어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-language-exchange-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "For a few years, but I don't get much speaking practice.",
+      "translation": "몇 년 됐는데 말하기 연습을 많이 못 해요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-language-exchange-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "What's the hardest part for you?",
+      "translation": "어떤 부분이 가장 어려워요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-language-exchange-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Finding the right words quickly during a conversation.",
+      "translation": "대화 중에 적절한 단어를 빨리 찾는 거요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-language-exchange-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "We could practice everyday situations together.",
+      "translation": "일상적인 상황을 함께 연습할 수 있겠네요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-language-exchange-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "That would help. Could you correct me when something sounds unnatural?",
+      "translation": "도움이 되겠어요. 부자연스러운 표현을 쓰면 고쳐 줄 수 있어요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-language-exchange-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sure. I'll let you finish speaking first.",
+      "translation": "물론이죠. 먼저 말을 끝까지 하도록 할게요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-language-exchange-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Thanks. I think that would help me feel more confident.",
+      "translation": "감사해요. 자신감이 좀 생길 것 같아요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

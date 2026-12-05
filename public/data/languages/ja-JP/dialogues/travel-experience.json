@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-travel-experience",
+  "title": "일본 소도시 여행 경험 이야기하기",
+  "level": "B1",
+  "description": "일본 소도시 여행 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "ja-dialogues-travel-experience-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "今回の旅行で一番印象に残ったことは何ですか。",
+      "translation": "이번 여행에서 가장 기억에 남는 것은 무엇인가요?",
+      "pronunciation": "konkai no ryokō de ichiban inshō ni nokotta koto wa nan desu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-travel-experience-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "金沢の古い町並みがとてもきれいでした。",
+      "translation": "가나자와의 옛 거리 풍경이 정말 아름다웠어요.",
+      "pronunciation": "Kanazawa no furui machinami ga totemo kirei deshita.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-travel-experience-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ゆっくり観光できましたか。",
+      "translation": "여유롭게 관광할 수 있었어요?",
+      "pronunciation": "yukkuri kankō dekimashita ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-travel-experience-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい、二日間かけて歩いて回りました。",
+      "translation": "네, 이틀에 걸쳐 걸어 다녔어요.",
+      "pronunciation": "hai, futsukakan kakete aruite mawarimashita.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-travel-experience-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "何か地元の食べ物も食べましたか。",
+      "translation": "현지 음식도 드셔 보셨어요?",
+      "pronunciation": "nanika jimoto no tabemono mo tabemashita ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-travel-experience-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "和菓子を食べながらお茶を飲んだのがいい思い出です。",
+      "translation": "화과자를 먹으며 차를 마신 것이 좋은 추억이에요.",
+      "pronunciation": "wagashi o tabenagara ocha o nonda no ga ii omoide desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-travel-experience-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "また行きたいですか。",
+      "translation": "다시 가고 싶으세요?",
+      "pronunciation": "mata ikitai desu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-travel-experience-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい、今度は違う季節に行ってみたいです。",
+      "translation": "네, 다음에는 다른 계절에 가 보고 싶어요.",
+      "pronunciation": "hai, kondo wa chigau kisetsu ni itte mitai desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

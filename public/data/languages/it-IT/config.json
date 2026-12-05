@@ -926,6 +926,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "it-dialogues-social-smalltalk",
+          "title": "사진 모임에서 처음 만난 사람과 대화하기",
+          "level": "A2",
+          "description": "사진 모임에서 처음 만난 사람과 대화하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/it-IT/dialogues/social-smalltalk.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "it-dialogues-travel-experience",
+          "title": "이탈리아 여행에서 좋았던 경험 이야기하기",
+          "level": "B1",
+          "description": "이탈리아 여행에서 좋았던 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/it-IT/dialogues/travel-experience.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "it-dialogues-culture-talk",
+          "title": "이탈리아 커피 문화와 취향 이야기하기",
+          "level": "B2",
+          "description": "이탈리아 커피 문화와 취향 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/it-IT/dialogues/culture-talk.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "it-dialogues-language-exchange",
+          "title": "이탈리아어 문장과 성 일치 연습하기",
+          "level": "B1",
+          "description": "이탈리아어 문장과 성 일치 연습하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/it-IT/dialogues/language-exchange.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "it-dialogues-keep-in-touch",
+          "title": "연락처를 교환하고 다음 만남 제안하기",
+          "level": "A2",
+          "description": "연락처를 교환하고 다음 만남 제안하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/it-IT/dialogues/keep-in-touch.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

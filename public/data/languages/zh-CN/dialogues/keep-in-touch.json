@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-keep-in-touch",
+  "title": "위챗 친구 추가하고 다시 만나기",
+  "level": "A2",
+  "description": "위챗 친구 추가하고 다시 만나기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "zh-dialogues-keep-in-touch-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "今天跟你聊天很开心。",
+      "translation": "오늘 이야기 나눠서 즐거웠어요.",
+      "pronunciation": "jīntiān gēn nǐ liáotiān hěn kāixīn.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jīntiān gēn nǐ liáotiān hěn kāixīn."
+      }
+    },
+    {
+      "id": "zh-dialogues-keep-in-touch-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我也是！你用微信吗？",
+      "translation": "저도요! 위챗 쓰세요?",
+      "pronunciation": "wǒ yě shì! nǐ yòng Wēixìn ma?",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ yě shì! nǐ yòng Wēixìn ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-keep-in-touch-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "用啊，我们加个微信吧。",
+      "translation": "네, 위챗 친구 추가해요.",
+      "pronunciation": "yòng a, wǒmen jiā ge Wēixìn ba.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yòng a, wǒmen jiā ge Wēixìn ba."
+      }
+    },
+    {
+      "id": "zh-dialogues-keep-in-touch-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，我扫你的二维码。",
+      "translation": "좋아요, QR 코드를 스캔할게요.",
+      "pronunciation": "hǎo, wǒ sǎo nǐ de èrwéimǎ.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, wǒ sǎo nǐ de èrwéimǎ."
+      }
+    },
+    {
+      "id": "zh-dialogues-keep-in-touch-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "下次有空一起喝咖啡吧。",
+      "translation": "다음에 시간 되면 같이 커피 마셔요.",
+      "pronunciation": "xià cì yǒu kòng yìqǐ hē kāfēi ba.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xià cì yǒu kòng yìqǐ hē kāfēi ba."
+      }
+    },
+    {
+      "id": "zh-dialogues-keep-in-touch-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好啊，保持联系！",
+      "translation": "좋아요, 계속 연락해요!",
+      "pronunciation": "hǎo a, bǎochí liánxì!",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo a, bǎochí liánxì!"
+      }
+    }
+  ]
+}

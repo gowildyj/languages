@@ -935,6 +935,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "vi-dialogues-social-smalltalk",
+          "title": "커피 모임에서 현지인과 친해지기",
+          "level": "A2",
+          "description": "커피 모임에서 현지인과 친해지기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/vi-VN/dialogues/social-smalltalk.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "vi-dialogues-travel-experience",
+          "title": "호이안 여행 경험 이야기하기",
+          "level": "B1",
+          "description": "호이안 여행 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/vi-VN/dialogues/travel-experience.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "vi-dialogues-culture-talk",
+          "title": "베트남 호칭과 인간관계 이야기하기",
+          "level": "B2",
+          "description": "베트남 호칭과 인간관계 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/vi-VN/dialogues/culture-talk.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "vi-dialogues-language-exchange",
+          "title": "베트남어 성조와 지역별 발음 연습하기",
+          "level": "B1",
+          "description": "베트남어 성조와 지역별 발음 연습하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/vi-VN/dialogues/language-exchange.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "vi-dialogues-keep-in-touch",
+          "title": "잘로 연락처 교환하고 다시 만나기",
+          "level": "A2",
+          "description": "잘로 연락처 교환하고 다시 만나기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/vi-VN/dialogues/keep-in-touch.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

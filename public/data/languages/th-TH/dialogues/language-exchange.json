@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-language-exchange",
+  "title": "태국어 성조와 발음 연습하기",
+  "level": "B1",
+  "description": "태국어 성조와 발음 연습하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "th-dialogues-language-exchange-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เรียนภาษาไทยมานานหรือยังครับ",
+      "translation": "태국어를 공부한 지 오래됐어요?",
+      "pronunciation": "riian phaa-sǎa thai maa naan rʉ̌ʉ yang khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-language-exchange-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ประมาณหนึ่งปีค่ะ แต่ยังออกเสียงวรรณยุกต์ผิดบ่อย ๆ",
+      "translation": "약 1년 됐어요. 하지만 아직 성조를 자주 틀려요.",
+      "pronunciation": "bprà-maan nʉ̀ng bpii khâ, dtɛ̀ɛ yang ɔ̀ɔk-sǐiang wan-ná-yúk phìt bɔ̀i bɔ̀i",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-language-exchange-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ปกติฝึกพูดยังไงครับ",
+      "translation": "보통 어떻게 말하기 연습을 해요?",
+      "pronunciation": "bpòk-gà-dtì fʉ̀k phûut yang-ngai khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-language-exchange-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ฟังเสียงแล้วพูดตามค่ะ แต่ไม่ค่อยได้คุยกับคนไทย",
+      "translation": "음성을 듣고 따라 말해요. 하지만 태국 사람과 대화할 기회는 별로 없어요.",
+      "pronunciation": "fang sǐiang lɛ́ɛo phûut dtaam khâ, dtɛ̀ɛ mâi khɔ̂i dâi khui gàp khon thai",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-language-exchange-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เราลองฝึกประโยคสั้น ๆ ที่ใช้ทุกวันกันไหมครับ",
+      "translation": "매일 쓰는 짧은 문장을 연습해 볼까요?",
+      "pronunciation": "rao lɔɔng fʉ̀k bprà-yòok sân sân thîi chái thúk wan kan mǎi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-language-exchange-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ดีค่ะ ถ้าออกเสียงผิดช่วยแก้ให้ด้วยนะคะ",
+      "translation": "좋아요. 발음이 틀리면 고쳐 주세요.",
+      "pronunciation": "dii khâ, thâa ɔ̀ɔk-sǐiang phìt chûai gɛ̂ɛ hâi dûai ná khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-language-exchange-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ได้ครับ ผมจะพูดให้ฟังช้า ๆ ก่อน",
+      "translation": "네, 먼저 천천히 말해 드릴게요.",
+      "pronunciation": "dâi khráp, phǒm jà phûut hâi fang cháa cháa kɔ̀ɔn",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-language-exchange-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอบคุณค่ะ แบบนี้น่าจะช่วยได้เยอะเลย",
+      "translation": "감사합니다. 이렇게 하면 도움이 많이 되겠어요.",
+      "pronunciation": "khɔ̀ɔp-khun khâ, bɛ̀ɛp níi nâa jà chûai dâi yə́ loei",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

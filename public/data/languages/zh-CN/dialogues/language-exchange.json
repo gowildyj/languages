@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-language-exchange",
+  "title": "중국어 성조와 자연스러운 표현 연습하기",
+  "level": "B1",
+  "description": "중국어 성조와 자연스러운 표현 연습하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "zh-dialogues-language-exchange-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "你学中文多久了？",
+      "translation": "중국어를 얼마나 오래 공부했어요?",
+      "pronunciation": "nǐ xué Zhōngwén duō jiǔ le?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ xué Zhōngwén duō jiǔ le?"
+      }
+    },
+    {
+      "id": "zh-dialogues-language-exchange-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "学了一段时间，不过声调还不太准。",
+      "translation": "한동안 공부했는데 성조가 아직 정확하지 않아요.",
+      "pronunciation": "xué le yí duàn shíjiān, búguò shēngdiào hái bú tài zhǔn.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xué le yí duàn shíjiān, búguò shēngdiào hái bú tài zhǔn."
+      }
+    },
+    {
+      "id": "zh-dialogues-language-exchange-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "你平时怎么练习口语？",
+      "translation": "평소에 어떻게 말하기 연습을 해요?",
+      "pronunciation": "nǐ píngshí zěnme liànxí kǒuyǔ?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ píngshí zěnme liànxí kǒuyǔ?"
+      }
+    },
+    {
+      "id": "zh-dialogues-language-exchange-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我经常跟着录音读，但很少跟别人聊天。",
+      "translation": "녹음을 따라 읽는 경우는 많은데 다른 사람과 대화하는 경우는 드물어요.",
+      "pronunciation": "wǒ jīngcháng gēnzhe lùyīn dú, dàn hěn shǎo gēn biérén liáotiān.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ jīngcháng gēnzhe lùyīn dú, dàn hěn shǎo gēn biérén liáotiān."
+      }
+    },
+    {
+      "id": "zh-dialogues-language-exchange-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我们可以先聊一些简单的日常话题。",
+      "translation": "먼저 간단한 일상 주제로 이야기해 볼 수 있어요.",
+      "pronunciation": "wǒmen kěyǐ xiān liáo yìxiē jiǎndān de rìcháng huàtí.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒmen kěyǐ xiān liáo yìxiē jiǎndān de rìcháng huàtí."
+      }
+    },
+    {
+      "id": "zh-dialogues-language-exchange-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好啊，如果我说得不自然，你能帮我改一下吗？",
+      "translation": "좋아요. 제가 부자연스럽게 말하면 고쳐 줄 수 있어요?",
+      "pronunciation": "hǎo a, rúguǒ wǒ shuō de bù zìrán, nǐ néng bāng wǒ gǎi yíxià ma?",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo a, rúguǒ wǒ shuō de bù zìrán, nǐ néng bāng wǒ gǎi yíxià ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-language-exchange-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "当然，我等你说完再告诉你。",
+      "translation": "물론이죠, 말을 다 하면 알려 줄게요.",
+      "pronunciation": "dāngrán, wǒ děng nǐ shuō wán zài gàosu nǐ.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dāngrán, wǒ děng nǐ shuō wán zài gàosu nǐ."
+      }
+    },
+    {
+      "id": "zh-dialogues-language-exchange-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "太好了，这样我就不会那么紧张了。",
+      "translation": "정말 좋아요, 그러면 그렇게 긴장하지 않아도 되겠네요.",
+      "pronunciation": "tài hǎo le, zhèyàng wǒ jiù bú huì nàme jǐnzhāng le.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tài hǎo le, zhèyàng wǒ jiù bú huì nàme jǐnzhāng le."
+      }
+    }
+  ]
+}

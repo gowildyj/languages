@@ -926,6 +926,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "fr-dialogues-social-smalltalk",
+          "title": "동네 행사에서 새로운 사람과 이야기하기",
+          "level": "A2",
+          "description": "동네 행사에서 새로운 사람과 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/fr-FR/dialogues/social-smalltalk.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "fr-dialogues-travel-experience",
+          "title": "프랑스 소도시 여행 경험 이야기하기",
+          "level": "B1",
+          "description": "프랑스 소도시 여행 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/fr-FR/dialogues/travel-experience.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "fr-dialogues-culture-talk",
+          "title": "프랑스에서 인사하는 방식 이야기하기",
+          "level": "B2",
+          "description": "프랑스에서 인사하는 방식 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/fr-FR/dialogues/culture-talk.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "fr-dialogues-language-exchange",
+          "title": "프랑스어 발음과 듣기 연습 방법 이야기하기",
+          "level": "B1",
+          "description": "프랑스어 발음과 듣기 연습 방법 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/fr-FR/dialogues/language-exchange.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "fr-dialogues-keep-in-touch",
+          "title": "연락처 교환하고 커피 약속 잡기",
+          "level": "A2",
+          "description": "연락처 교환하고 커피 약속 잡기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/fr-FR/dialogues/keep-in-touch.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

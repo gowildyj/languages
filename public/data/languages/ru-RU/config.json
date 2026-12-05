@@ -917,6 +917,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "ru-dialogues-social-smalltalk",
+          "title": "책 모임에서 새로운 사람과 대화하기",
+          "level": "A2",
+          "description": "책 모임에서 새로운 사람과 대화하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ru-RU/dialogues/social-smalltalk.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ru-dialogues-travel-experience",
+          "title": "상트페테르부르크 여행 경험 이야기하기",
+          "level": "B1",
+          "description": "상트페테르부르크 여행 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ru-RU/dialogues/travel-experience.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "ru-dialogues-culture-talk",
+          "title": "러시아에서 손님으로 초대받았을 때 문화 이야기하기",
+          "level": "B2",
+          "description": "러시아에서 손님으로 초대받았을 때 문화 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ru-RU/dialogues/culture-talk.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ru-dialogues-language-exchange",
+          "title": "러시아어 격변화와 말하기 연습하기",
+          "level": "B1",
+          "description": "러시아어 격변화와 말하기 연습하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ru-RU/dialogues/language-exchange.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ru-dialogues-keep-in-touch",
+          "title": "메신저 연락처 교환하기",
+          "level": "A2",
+          "description": "메신저 연락처 교환하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ru-RU/dialogues/keep-in-touch.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

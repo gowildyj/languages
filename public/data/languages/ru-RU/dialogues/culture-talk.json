@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-culture-talk",
+  "title": "러시아에서 손님으로 초대받았을 때 문화 이야기하기",
+  "level": "B2",
+  "description": "러시아에서 손님으로 초대받았을 때 문화 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "ru-dialogues-culture-talk-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Тебя что-нибудь удивило, когда ты ходила в гости?",
+      "translation": "집에 초대받아 갔을 때 놀란 점이 있었어?",
+      "pronunciation": "tebyá shto-nibud' udivílo, kogdá ty khodíla v gósti?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-culture-talk-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Меня удивило, сколько времени мы провели за чаем и разговорами.",
+      "translation": "차를 마시며 이야기하는 데 얼마나 많은 시간을 보냈는지가 놀라웠어.",
+      "pronunciation": "menyá udivílo, skól'ko vrémeni my provelí za cháyem i razgovórami.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-culture-talk-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Для некоторых семей это важная часть общения с гостями.",
+      "translation": "어떤 가정에서는 손님과 교류하는 중요한 부분이야.",
+      "pronunciation": "dlya nékotorykh seméy éto vázhnaya chast' obshchéniya s gostyámi.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-culture-talk-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "В Корее тоже принято угощать гостей, хотя у каждой семьи свои привычки.",
+      "translation": "한국에서도 손님을 대접하는 것이 일반적이지만 집마다 습관이 달라.",
+      "pronunciation": "v Koréye tózhe prínyato ugoshchát' gostéy, khotyá u kázhdoy sem'yí svoí privýchki.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-culture-talk-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Да, и здесь не стоит ожидать, что все будут вести себя одинаково.",
+      "translation": "응, 여기서도 모두가 똑같이 행동할 거라고 기대해서는 안 돼.",
+      "pronunciation": "da, i zdes' ne stóit ozhidát', shto vse búdut vestí sebyá odinákovo.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-culture-talk-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Мне кажется, гостеприимство важнее конкретных правил поведения.",
+      "translation": "구체적인 행동 규칙보다 환대하는 마음이 더 중요한 것 같아.",
+      "pronunciation": "mne kázhetsya, gostepriímstvo vazhnéye konkrétnykh právil povedéniya.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-culture-talk-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Согласен. А если сомневаешься, всегда можно вежливо спросить хозяев.",
+      "translation": "동의해. 확실하지 않으면 주인에게 공손하게 물어볼 수 있어.",
+      "pronunciation": "soglásen. a yésli somneváyesh'sya, vsegdá mózhno vézhlivo sprosít' khozyáyev.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-culture-talk-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Именно. Так легче понять друг друга, а не просто выучить правила.",
+      "translation": "맞아. 그러면 규칙만 외우는 게 아니라 서로를 더 쉽게 이해할 수 있어.",
+      "pronunciation": "ímenno. tak légche ponyát' drug drúga, a ne prósto výuchit' právila.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

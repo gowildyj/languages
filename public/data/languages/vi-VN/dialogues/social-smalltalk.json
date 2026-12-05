@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-social-smalltalk",
+  "title": "커피 모임에서 현지인과 친해지기",
+  "level": "A2",
+  "description": "커피 모임에서 현지인과 친해지기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "vi-dialogues-social-smalltalk-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Đây là lần đầu bạn đến buổi gặp mặt này à?",
+      "translation": "이 모임에 처음 왔어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-social-smalltalk-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ừ, mình thấy thông tin trên mạng.",
+      "translation": "네, 인터넷에서 정보를 봤어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-social-smalltalk-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bạn thấy không khí ở đây thế nào?",
+      "translation": "여기 분위기가 어때요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-social-smalltalk-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Mình thấy rất thoải mái, mọi người dễ gần.",
+      "translation": "편안하고 다들 친근해요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-social-smalltalk-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Mình thường đến đây vào cuối tuần.",
+      "translation": "저는 보통 주말에 여기 와요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-social-smalltalk-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vậy chắc lần sau mình lại gặp nhau nhỉ.",
+      "translation": "그럼 다음에 또 만날 수도 있겠네요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}
