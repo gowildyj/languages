@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-activity-book",
+  "title": "카약 체험 예약 조건 확인하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "카약 체험 예약 조건 확인하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-activity-book-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Have you ever been kayaking before?",
+      "translation": "카약을 타 본 적이 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-activity-book-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Only once. Is this trip suitable for beginners?",
+      "translation": "한 번뿐이에요. 이 체험은 초보자에게도 적합한가요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-activity-book-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Yes, it's a guided trip on calm water.",
+      "translation": "네, 잔잔한 물에서 진행하는 가이드 동반 체험이에요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-activity-book-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Does the price include a life jacket?",
+      "translation": "가격에 구명조끼도 포함되나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-activity-book-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Yes, and we'll go over the safety instructions before we leave.",
+      "translation": "네, 출발 전에 안전 수칙도 설명해 드려요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-activity-book-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "What happens if the weather turns bad?",
+      "translation": "날씨가 나빠지면 어떻게 되나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-activity-book-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "If we cancel for safety reasons, you can reschedule or get a refund.",
+      "translation": "안전상의 이유로 취소하면 일정을 변경하거나 환불받을 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-activity-book-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "That sounds good. I'd like to book two spots.",
+      "translation": "좋네요. 두 자리 예약하고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-equipment-rental",
+  "title": "전기 자전거 대여 시간 확인하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "전기 자전거 대여 시간 확인하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-equipment-rental-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous cherchez un vélo classique ou électrique ?",
+      "translation": "일반 자전거와 전기 자전거 중 어떤 것을 찾으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-equipment-rental-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Un vélo électrique pour la demi-journée.",
+      "translation": "반나절 동안 사용할 전기 자전거요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-equipment-rental-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Très bien. Il faudra le rapporter avant treize heures.",
+      "translation": "좋아요. 오후 1시 전에 반납하셔야 해요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-equipment-rental-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "L'antivol est compris dans la location ?",
+      "translation": "자물쇠도 대여료에 포함되나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-equipment-rental-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, ainsi que le casque.",
+      "translation": "네, 헬멧도 포함돼요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-equipment-rental-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Parfait. Vous pouvez m'expliquer comment régler l'assistance ?",
+      "translation": "좋아요. 전동 보조 기능을 조절하는 방법을 알려 주시겠어요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

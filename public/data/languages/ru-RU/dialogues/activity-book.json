@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-activity-book",
+  "title": "겨울 스케이트 강습 예약하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "겨울 스케이트 강습 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-activity-book-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Вы хотите просто покататься или взять урок?",
+      "translation": "그냥 스케이트를 타시겠어요, 강습을 받으시겠어요?",
+      "pronunciation": "vy khotíte prósto pokatát'sya íli vzyat' urók?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-activity-book-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Я давно не каталась. Лучше взять урок.",
+      "translation": "오랫동안 타지 않았어요. 강습을 받는 편이 좋겠어요.",
+      "pronunciation": "ya davnó ne katálas'. lúchshe vzyat' urók.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-activity-book-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Есть индивидуальное занятие на сорок пять минут.",
+      "translation": "45분 개인 강습이 있어요.",
+      "pronunciation": "yest' individuál'noye zanyátiye na sórok pyat' minút.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-activity-book-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Подходит ли оно для тех, кто почти забыл, как кататься?",
+      "translation": "타는 법을 거의 잊어버린 사람에게도 적합한가요?",
+      "pronunciation": "podkhódit li onó dlya tekh, kto pochtí zabýl, kak katát'sya?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-activity-book-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Конечно, инструктор начнёт с простых упражнений.",
+      "translation": "물론이죠, 강사가 간단한 연습부터 시작할 거예요.",
+      "pronunciation": "konéchno, instrúktor nachnyót s prostýkh uprazhnéniy.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-activity-book-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Нужно ли отдельно оплачивать прокат коньков?",
+      "translation": "스케이트 대여료는 따로 내야 하나요?",
+      "pronunciation": "núzhno li otdél'no opláchivat' prokát kon'kóv?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-activity-book-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, прокат не входит в стоимость урока.",
+      "translation": "네, 대여료는 강습비에 포함되지 않아요.",
+      "pronunciation": "da, prokát ne vkhódit v stóimost' uróka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-activity-book-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Хорошо, запишите меня на завтра.",
+      "translation": "알겠습니다. 내일로 예약해 주세요.",
+      "pronunciation": "khoroshó, zapishíte menyá na závtra.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

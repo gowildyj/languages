@@ -396,6 +396,56 @@
           "description": "후무스와 빵 추가 주문하기 상황에서 필요한 표현을 익혀요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
           "path": "data/languages/ar-SA/dialogues/food-add-order.json",
           "count": 6
+        },
+        {
+          "id": "ar-dialogues-hotel-breakfast",
+          "title": "호텔 조식 시간 확인하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "호텔 조식 시간 확인하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/hotel-breakfast.json",
+          "count": 6
+        },
+        {
+          "id": "ar-dialogues-hotel-pool",
+          "title": "여성 전용 수영장 이용 시간 묻기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "여성 전용 수영장 이용 시간 묻기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/hotel-pool.json",
+          "count": 6
+        },
+        {
+          "id": "ar-dialogues-wellness",
+          "title": "스파 마사지 시간과 여성 마사지사 요청하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "스파 마사지 시간과 여성 마사지사 요청하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/wellness.json",
+          "count": 6
+        },
+        {
+          "id": "ar-dialogues-activity-book",
+          "title": "사막 일몰 투어 예약하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "사막 일몰 투어 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/activity-book.json",
+          "count": 8
+        },
+        {
+          "id": "ar-dialogues-equipment-rental",
+          "title": "해변에서 스노클링 장비 대여하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "해변에서 스노클링 장비 대여하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/equipment-rental.json",
+          "count": 6
         }
       ]
     }

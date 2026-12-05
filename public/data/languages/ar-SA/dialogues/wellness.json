@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-wellness",
+  "title": "스파 마사지 시간과 여성 마사지사 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "스파 마사지 시간과 여성 마사지사 요청하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-wellness-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل لديكِ موعد في المنتجع الصحي؟",
+      "translation": "스파 예약이 있으세요?",
+      "pronunciation": "hal ladayki mawʿid fī al-muntajaʿ aṣ-ṣiḥḥī?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-wellness-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "لا، أريد حجز جلسة تدليك لمدة ساعة.",
+      "translation": "아니요, 한 시간 마사지 예약을 하고 싶어요.",
+      "pronunciation": "lā, urīd ḥajz jalsat tadlīk limuddat sāʿa.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-wellness-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "لدينا موعد في الرابعة عصرًا.",
+      "translation": "오후 4시에 가능한 시간이 있습니다.",
+      "pronunciation": "ladaynā mawʿid fī ar-rābiʿa ʿaṣran.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-wellness-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل يمكن أن تقوم بالتدليك امرأة؟",
+      "translation": "여성 마사지사에게 받을 수 있나요?",
+      "pronunciation": "hal yumkin an taqūma bit-tadlīk imraʾa?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-wellness-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، لدينا أخصائية متاحة في ذلك الوقت.",
+      "translation": "네, 그 시간에 가능한 여성 전문가가 있습니다.",
+      "pronunciation": "naʿam, ladaynā akhiṣṣāʾiyya mutāḥa fī dhālika al-waqt.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-wellness-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ممتاز، أريد حجز هذا الموعد.",
+      "translation": "좋아요, 그 시간으로 예약할게요.",
+      "pronunciation": "mumtāz, urīd ḥajz hādhā al-mawʿid.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

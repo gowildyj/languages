@@ -405,6 +405,56 @@
           "description": "타파스와 빵 추가 주문하기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/es-ES/dialogues/food-add-order.json",
           "count": 6
+        },
+        {
+          "id": "es-dialogues-hotel-breakfast",
+          "title": "조식에서 커피와 토스트 주문하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "조식에서 커피와 토스트 주문하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/hotel-breakfast.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-hotel-pool",
+          "title": "수영장 선베드 이용 문의하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "수영장 선베드 이용 문의하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/hotel-pool.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-wellness",
+          "title": "스파 온수 시설과 이용권 문의하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "스파 온수 시설과 이용권 문의하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/wellness.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-activity-book",
+          "title": "해안 보트 투어 예약하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "해안 보트 투어 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/activity-book.json",
+          "count": 8
+        },
+        {
+          "id": "es-dialogues-equipment-rental",
+          "title": "스노클링 장비 크기 확인하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "스노클링 장비 크기 확인하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/equipment-rental.json",
+          "count": 6
         }
       ]
     }

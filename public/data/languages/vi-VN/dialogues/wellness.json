@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-wellness",
+  "title": "베트남 스파에서 발 마사지 예약하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "베트남 스파에서 발 마사지 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-wellness-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị muốn làm dịch vụ gì ạ?",
+      "translation": "어떤 서비스를 원하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-wellness-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi muốn massage chân sáu mươi phút.",
+      "translation": "발 마사지 60분 받고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-wellness-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ, chị muốn làm ngay hay đặt lịch sau?",
+      "translation": "네, 지금 받으실 건가요, 나중 시간으로 예약하실 건가요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-wellness-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Khoảng năm giờ chiều có được không anh?",
+      "translation": "오후 5시쯤 가능할까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-wellness-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ được. Chị thích lực nhẹ hay mạnh?",
+      "translation": "네, 가능해요. 약하게 받을까요, 강하게 받을까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-wellness-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vừa phải thôi nhé. Cảm ơn anh.",
+      "translation": "중간 정도로 해 주세요. 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

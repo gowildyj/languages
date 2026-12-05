@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-hotel-pool",
+  "title": "호텔 수영장 이용 조건 묻기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "호텔 수영장 이용 조건 묻기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-hotel-pool-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, vous souhaitez utiliser la piscine ?",
+      "translation": "안녕하세요, 수영장을 이용하시려고요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hotel-pool-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui. Faut-il réserver un créneau ?",
+      "translation": "네. 이용 시간대를 예약해야 하나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-hotel-pool-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Non, les clients peuvent venir librement.",
+      "translation": "아니요, 투숙객은 자유롭게 오실 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hotel-pool-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Et le bonnet de bain, il est obligatoire ?",
+      "translation": "수영모는 필수인가요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-hotel-pool-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, vous pouvez en acheter un à l'accueil.",
+      "translation": "네, 접수처에서 구매할 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hotel-pool-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "D'accord, merci pour l'information.",
+      "translation": "알겠습니다, 알려 주셔서 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

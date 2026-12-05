@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-equipment-rental",
+  "title": "해변에서 스노클링 장비 대여하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "해변에서 스노클링 장비 대여하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-equipment-rental-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تحتاجين إلى معدات للغطس السطحي؟",
+      "translation": "스노클링 장비가 필요하세요?",
+      "pronunciation": "hal taḥtājīn ilā muʿaddāt lil-ghaṭs as-saṭḥī?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-equipment-rental-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، أريد قناعًا وأنبوب تنفس.",
+      "translation": "네, 마스크와 스노클이 필요해요.",
+      "pronunciation": "naʿam, urīd qināʿan wa-unbūb tanaffus.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-equipment-rental-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "جربي هذا القناع.",
+      "translation": "이 마스크를 써 보세요.",
+      "pronunciation": "jarribī hādhā al-qināʿ.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-equipment-rental-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "إنه كبير قليلًا. هل يوجد مقاس أصغر؟",
+      "translation": "조금 커요. 더 작은 크기가 있나요?",
+      "pronunciation": "innahu kabīr qalīlan. hal yūjad maqās aṣghar?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-equipment-rental-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، تفضلي هذا.",
+      "translation": "네, 이걸 써 보세요.",
+      "pronunciation": "naʿam, tafaḍḍalī hādhā.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-equipment-rental-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هذا مناسب، شكرًا.",
+      "translation": "이건 잘 맞네요, 감사합니다.",
+      "pronunciation": "hādhā munāsib, shukran.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

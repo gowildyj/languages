@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-activity-book",
+  "title": "스쿠버다이빙 체험 문의하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "스쿠버다이빙 체험 문의하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-activity-book-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เคยดำน้ำมาก่อนไหมครับ",
+      "translation": "이전에 스쿠버다이빙을 해 보셨어요?",
+      "pronunciation": "khoei dam-náam maa kɔ̀ɔn mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-activity-book-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ไม่เคยค่ะ มีโปรแกรมสำหรับมือใหม่ไหมคะ",
+      "translation": "없어요. 초보자용 프로그램이 있나요?",
+      "pronunciation": "mâi khoei khâ, mii bproo-grɛɛm sǎm-ràp mʉʉ-mài mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-activity-book-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "มีครับ ครูจะอธิบายและสอนทักษะพื้นฐานก่อน",
+      "translation": "네, 강사가 먼저 설명하고 기본 기술을 가르쳐 드립니다.",
+      "pronunciation": "mii khráp, khruu jà à-thí-baai lɛ́ sɔ̌ɔn thák-sà phʉ́ʉn-thǎan kɔ̀ɔn",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-activity-book-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ต้องกรอกแบบสอบถามสุขภาพก่อนใช่ไหมคะ",
+      "translation": "먼저 건강 설문지를 작성해야 하죠?",
+      "pronunciation": "dtɔ̂ng krɔ̀ɔk bɛ̀ɛp-sɔ̀ɔp-thǎam sùk-khà-phâap kɔ̀ɔn châi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-activity-book-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ใช่ครับ ถ้าจำเป็นต้องมีใบรับรองแพทย์ก่อนลงน้ำ",
+      "translation": "네, 필요한 경우 입수 전에 의사 소견서가 있어야 합니다.",
+      "pronunciation": "châi khráp, thâa jam-bpen dtɔ̂ng mii bai ráp-rɔɔng phɛ̂ɛt kɔ̀ɔn long náam",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-activity-book-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "แล้วถ้าสภาพทะเลไม่เหมาะสมล่ะคะ",
+      "translation": "그리고 바다 상태가 적합하지 않으면요?",
+      "pronunciation": "lɛ́ɛo thâa sà-phâap tha-lee mâi mɔ̀-sǒm lâ khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-activity-book-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เราจะเลื่อนหรือยกเลิกกิจกรรมเพื่อความปลอดภัยครับ",
+      "translation": "안전을 위해 일정을 연기하거나 활동을 취소합니다.",
+      "pronunciation": "rao jà lʉ̂an rʉ̌ʉ yók-lə̂ək gìt-jà-gam phʉ̂a khwaam bplɔ̀ɔt-phai khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-activity-book-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เข้าใจแล้วค่ะ ขอรายละเอียดเพิ่มเติมหน่อยได้ไหมคะ",
+      "translation": "알겠습니다. 자세한 정보를 더 받을 수 있을까요?",
+      "pronunciation": "khâo-jai lɛ́ɛo khâ, khɔ̌ɔ raai-lá-ìiat phə̂əm-təəm nɔ̀i dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

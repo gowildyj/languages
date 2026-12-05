@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-hotel-pool",
+  "title": "실내 수영장 이용 조건 확인하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "실내 수영장 이용 조건 확인하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-hotel-pool-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，您要去游泳吗？",
+      "translation": "안녕하세요, 수영하러 가세요?",
+      "pronunciation": "nín hǎo, nín yào qù yóuyǒng ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, nín yào qù yóuyǒng ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-pool-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "对，室内游泳池现在开放吗？",
+      "translation": "네, 실내 수영장이 지금 운영 중인가요?",
+      "pronunciation": "duì, shìnèi yóuyǒngchí xiànzài kāifàng ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, shìnèi yóuyǒngchí xiànzài kāifàng ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-pool-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "开放，到晚上九点。",
+      "translation": "운영 중이에요. 저녁 9시까지요.",
+      "pronunciation": "kāifàng, dào wǎnshang jiǔ diǎn.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kāifàng, dào wǎnshang jiǔ diǎn."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-pool-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "住店客人可以免费使用吗？",
+      "translation": "투숙객은 무료로 이용할 수 있나요?",
+      "pronunciation": "zhùdiàn kèrén kěyǐ miǎnfèi shǐyòng ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhùdiàn kèrén kěyǐ miǎnfèi shǐyòng ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-pool-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "可以，进去要戴泳帽。",
+      "translation": "네, 들어가실 때 수영모를 써야 해요.",
+      "pronunciation": "kěyǐ, jìnqu yào dài yǒngmào.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, jìnqu yào dài yǒngmào."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-pool-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "那请问这里可以买泳帽吗？",
+      "translation": "그럼 여기서 수영모를 살 수 있나요?",
+      "pronunciation": "nà qǐngwèn zhèlǐ kěyǐ mǎi yǒngmào ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà qǐngwèn zhèlǐ kěyǐ mǎi yǒngmào ma?"
+      }
+    }
+  ]
+}

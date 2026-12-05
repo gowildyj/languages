@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-hotel-pool",
+  "title": "호텔 수영장 이용 시간 예약하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "호텔 수영장 이용 시간 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-hotel-pool-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вы хотите посетить бассейн?",
+      "translation": "수영장을 이용하시겠어요?",
+      "pronunciation": "vy khotíte posetít' basséyn?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-pool-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да. Нужно записываться заранее?",
+      "translation": "네. 미리 예약해야 하나요?",
+      "pronunciation": "da. núzhno zapísyvat'sya zaráneye?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-hotel-pool-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, есть свободное время в шесть вечера.",
+      "translation": "네, 저녁 6시에 빈 시간이 있어요.",
+      "pronunciation": "da, yest' svobódnoye vrémya v shest' véchera.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-pool-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "А полотенце дают на месте?",
+      "translation": "수건은 현장에서 제공하나요?",
+      "pronunciation": "a poloténtse dayút na méste?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-hotel-pool-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, полотенце входит в стоимость посещения.",
+      "translation": "네, 수건은 이용료에 포함됩니다.",
+      "pronunciation": "da, poloténtse vkhódit v stóimost' poseshchéniya.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-pool-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо, запишите меня на шесть, пожалуйста.",
+      "translation": "좋아요, 6시로 예약해 주세요.",
+      "pronunciation": "khoroshó, zapishíte menyá na shest', pozháluysta.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

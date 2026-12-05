@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-hotel-breakfast",
+  "title": "일본 호텔 조식 이용하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "일본 호텔 조식 이용하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-hotel-breakfast-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "おはようございます。朝食ですか。",
+      "translation": "안녕하세요. 조식 드시러 오셨어요?",
+      "pronunciation": "ohayō gozaimasu. chōshoku desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-breakfast-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい。朝食券は必要ですか。",
+      "translation": "네. 조식권이 필요한가요?",
+      "pronunciation": "hai. chōshokuken wa hitsuyō desu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-hotel-breakfast-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "お部屋番号だけで大丈夫です。",
+      "translation": "객실 번호만 알려 주시면 됩니다.",
+      "pronunciation": "oheya bangō dake de daijōbu desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-breakfast-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "三〇五号室です。",
+      "translation": "305호입니다.",
+      "pronunciation": "san zero go gōshitsu desu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-hotel-breakfast-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい、こちらのお席へどうぞ。",
+      "translation": "네, 이쪽 자리에 앉으세요.",
+      "pronunciation": "hai, kochira no oseki e dōzo.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-breakfast-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ありがとうございます。",
+      "translation": "감사합니다.",
+      "pronunciation": "arigatō gozaimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

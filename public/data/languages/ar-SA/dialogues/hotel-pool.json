@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-hotel-pool",
+  "title": "여성 전용 수영장 이용 시간 묻기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "여성 전용 수영장 이용 시간 묻기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-hotel-pool-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تريدين استخدام المسبح؟",
+      "translation": "수영장을 이용하시겠어요?",
+      "pronunciation": "hal turīdīn istikhdām al-masbaḥ?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-pool-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، هل هناك أوقات مخصصة للنساء؟",
+      "translation": "네, 여성 전용 이용 시간이 있나요?",
+      "pronunciation": "naʿam, hal hunāka awqāt mukhaṣṣaṣa lin-nisāʾ?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-hotel-pool-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، من التاسعة صباحًا إلى الظهر.",
+      "translation": "네, 아침 9시부터 정오까지입니다.",
+      "pronunciation": "naʿam, min at-tāsiʿa ṣabāḥan ilā aẓ-ẓuhr.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-pool-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل يجب أن أحجز مسبقًا؟",
+      "translation": "미리 예약해야 하나요?",
+      "pronunciation": "hal yajibu an aḥjiz musbaqan?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-hotel-pool-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "لا، يمكنكِ تسجيل اسمكِ عند الدخول.",
+      "translation": "아니요, 들어오실 때 이름을 등록하시면 돼요.",
+      "pronunciation": "lā, yumkinuki tasjīl ismiki ʿinda ad-dukhūl.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-pool-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، شكرًا لك.",
+      "translation": "알겠습니다. 감사합니다.",
+      "pronunciation": "ḥasanan, shukran laka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-equipment-rental",
+  "title": "스케이트와 보호 장비 대여하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "스케이트와 보호 장비 대여하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-equipment-rental-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，要租冰鞋吗？",
+      "translation": "안녕하세요, 스케이트를 대여하시나요?",
+      "pronunciation": "nín hǎo, yào zū bīngxié ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, yào zū bīngxié ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-equipment-rental-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "对，我穿三十八码。",
+      "translation": "네, 저는 38 사이즈를 신어요.",
+      "pronunciation": "duì, wǒ chuān sānshíbā mǎ.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, wǒ chuān sānshíbā mǎ."
+      }
+    },
+    {
+      "id": "zh-dialogues-equipment-rental-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您试一下这双。",
+      "translation": "이걸 신어 보세요.",
+      "pronunciation": "nín shì yíxià zhè shuāng.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín shì yíxià zhè shuāng."
+      }
+    },
+    {
+      "id": "zh-dialogues-equipment-rental-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有点儿紧，有大一号的吗？",
+      "translation": "조금 꽉 끼어요. 한 사이즈 큰 것이 있나요?",
+      "pronunciation": "yǒudiǎnr jǐn, yǒu dà yí hào de ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒudiǎnr jǐn, yǒu dà yí hào de ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-equipment-rental-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有，头盔也可以一起租。",
+      "translation": "네, 헬멧도 함께 대여할 수 있어요.",
+      "pronunciation": "yǒu, tóukuī yě kěyǐ yìqǐ zū.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu, tóukuī yě kěyǐ yìqǐ zū."
+      }
+    },
+    {
+      "id": "zh-dialogues-equipment-rental-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，那我也租一个头盔。",
+      "translation": "좋아요, 그럼 헬멧도 하나 대여할게요.",
+      "pronunciation": "hǎo, nà wǒ yě zū yí ge tóukuī.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, nà wǒ yě zū yí ge tóukuī."
+      }
+    }
+  ]
+}

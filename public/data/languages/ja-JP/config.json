@@ -423,6 +423,56 @@
           "description": "밥과 물 추가 요청하기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/ja-JP/dialogues/food-add-order.json",
           "count": 6
+        },
+        {
+          "id": "ja-dialogues-hotel-breakfast",
+          "title": "일본 호텔 조식 이용하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "일본 호텔 조식 이용하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/hotel-breakfast.json",
+          "count": 6
+        },
+        {
+          "id": "ja-dialogues-hotel-pool",
+          "title": "실내 수영장과 탈의실 이용하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "실내 수영장과 탈의실 이용하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/hotel-pool.json",
+          "count": 6
+        },
+        {
+          "id": "ja-dialogues-wellness",
+          "title": "료칸 대욕장 이용 규칙 묻기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "료칸 대욕장 이용 규칙 묻기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/wellness.json",
+          "count": 6
+        },
+        {
+          "id": "ja-dialogues-activity-book",
+          "title": "다도 체험 예약하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "다도 체험 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/activity-book.json",
+          "count": 8
+        },
+        {
+          "id": "ja-dialogues-equipment-rental",
+          "title": "유카타 크기 교환하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "유카타 크기 교환하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/equipment-rental.json",
+          "count": 6
         }
       ]
     }

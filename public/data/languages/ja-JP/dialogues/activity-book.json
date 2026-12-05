@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-activity-book",
+  "title": "다도 체험 예약하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "다도 체험 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-activity-book-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "茶道体験にご興味がありますか。",
+      "translation": "다도 체험에 관심 있으세요?",
+      "pronunciation": "sadō taiken ni gokyōmi ga arimasu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-activity-book-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい。初めてでも参加できますか。",
+      "translation": "네. 처음이어도 참여할 수 있나요?",
+      "pronunciation": "hai. hajimete demo sanka dekimasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-activity-book-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "もちろんです。先生が一つずつ説明します。",
+      "translation": "물론이죠. 선생님이 하나씩 설명합니다.",
+      "pronunciation": "mochiron desu. sensei ga hitotsu zutsu setsumei shimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-activity-book-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "正座が苦手なんですが、椅子でも大丈夫ですか。",
+      "translation": "무릎 꿇고 앉는 게 힘든데 의자에 앉아도 되나요?",
+      "pronunciation": "seiza ga nigate nan desu ga, isu demo daijōbu desu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-activity-book-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい、椅子をご用意できます。",
+      "translation": "네, 의자를 준비해 드릴 수 있어요.",
+      "pronunciation": "hai, isu o goyōi dekimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-activity-book-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "体験はどのくらいかかりますか。",
+      "translation": "체험에는 얼마나 걸리나요?",
+      "pronunciation": "taiken wa dono kurai kakarimasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-activity-book-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "説明とお茶を含めて一時間ほどです。",
+      "translation": "설명과 차를 포함해서 한 시간 정도예요.",
+      "pronunciation": "setsumei to ocha o fukumete ichijikan hodo desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-activity-book-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "それなら、明日の午後に二人分お願いします。",
+      "translation": "그렇다면 내일 오후에 두 명 예약해 주세요.",
+      "pronunciation": "sore nara, ashita no gogo ni futaribun onegai shimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

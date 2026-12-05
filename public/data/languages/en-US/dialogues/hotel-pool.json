@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-hotel-pool",
+  "title": "호텔 실내 수영장 이용하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "호텔 실내 수영장 이용하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-hotel-pool-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Are you looking for the pool?",
+      "translation": "수영장을 찾으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-pool-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes. Is the indoor pool open now?",
+      "translation": "네. 실내 수영장이 지금 열려 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-hotel-pool-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes, it's open until nine tonight.",
+      "translation": "네, 오늘 밤 9시까지 열려 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-pool-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Do I need to bring a towel from my room?",
+      "translation": "객실에서 수건을 가져와야 하나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-hotel-pool-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No, we have towels by the pool.",
+      "translation": "아니요, 수영장 옆에 수건이 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-pool-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Perfect. Is there a changing room nearby?",
+      "translation": "좋아요. 근처에 탈의실도 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

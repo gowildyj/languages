@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-activity-book",
+  "title": "사막 일몰 투어 예약하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "사막 일몰 투어 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-activity-book-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل تبحثين عن رحلة إلى الصحراء؟",
+      "translation": "사막 투어를 찾으세요?",
+      "pronunciation": "hal tabḥathīn ʿan riḥla ilā aṣ-ṣaḥrāʾ?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-activity-book-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، أريد مشاهدة غروب الشمس في الصحراء.",
+      "translation": "네, 사막에서 일몰을 보고 싶어요.",
+      "pronunciation": "naʿam, urīd mushāhadat ghurūb ash-shams fī aṣ-ṣaḥrāʾ.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-activity-book-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "لدينا رحلة تبدأ في الثالثة بعد الظهر.",
+      "translation": "오후 3시에 시작하는 투어가 있습니다.",
+      "pronunciation": "ladaynā riḥla tabdaʾ fī ath-thālitha baʿda aẓ-ẓuhr.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-activity-book-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل تشمل الرحلة التنقل من الفندق وإليه؟",
+      "translation": "호텔 픽업과 복귀 차량이 포함되나요?",
+      "pronunciation": "hal tashmal ar-riḥla at-tanaqqul min al-funduq wa-ilayhi?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-activity-book-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، السائق سيأخذكِ من الفندق ويعيدكِ إليه.",
+      "translation": "네, 기사가 호텔에서 태우고 다시 데려다드릴 거예요.",
+      "pronunciation": "naʿam, as-sāʾiq sayaʾkhudhuki min al-funduq wa-yuʿīduki ilayhi.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-activity-book-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "وهل يمكنني المشاركة دون ركوب الجمل؟",
+      "translation": "낙타를 타지 않아도 참여할 수 있나요?",
+      "pronunciation": "wa-hal yumkinunī al-mushāraka dūn rukūb al-jamal?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-activity-book-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "بالطبع، ركوب الجمل اختياري.",
+      "translation": "물론이죠, 낙타 타기는 선택 사항입니다.",
+      "pronunciation": "biṭ-ṭabʿ, rukūb al-jamal ikhtiyārī.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-activity-book-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "إذن أريد حجز مكانين، من فضلك.",
+      "translation": "그러면 두 자리 예약하고 싶어요.",
+      "pronunciation": "idhan urīd ḥajz makānayn, min faḍlika.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

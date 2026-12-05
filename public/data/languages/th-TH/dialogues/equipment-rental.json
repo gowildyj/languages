@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-equipment-rental",
+  "title": "스노클링 마스크 교체 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "스노클링 마스크 교체 요청하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-equipment-rental-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "จะเช่าอุปกรณ์ดำน้ำตื้นใช่ไหมครับ",
+      "translation": "스노클링 장비를 빌리시려고요?",
+      "pronunciation": "jà châo ù-bpà-gɔɔn dam-náam dtʉ̂ʉn châi mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-equipment-rental-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ใช่ค่ะ ขอหน้ากากกับท่อหายใจค่ะ",
+      "translation": "네, 마스크와 스노클 주세요.",
+      "pronunciation": "châi khâ, khɔ̌ɔ nâa-gàak kàp thɔ̂ɔ hǎai-jai khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-equipment-rental-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ลองใส่อันนี้ดูครับ",
+      "translation": "이것을 써 보세요.",
+      "pronunciation": "lɔɔng sài an níi duu khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-equipment-rental-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "หลวมไปหน่อยค่ะ มีขนาดเล็กกว่านี้ไหมคะ",
+      "translation": "조금 헐거워요. 더 작은 사이즈가 있나요?",
+      "pronunciation": "lǔam pai nɔ̀i khâ, mii khà-nàat lék gwàa níi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-equipment-rental-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีครับ ลองอันนี้ดู",
+      "translation": "네, 이걸 써 보세요.",
+      "pronunciation": "mii khráp, lɔɔng an níi duu",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-equipment-rental-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "อันนี้พอดีค่ะ ขอบคุณค่ะ",
+      "translation": "이게 딱 맞아요. 감사합니다.",
+      "pronunciation": "an níi phɔɔ-dii khâ, khɔ̀ɔp-khun khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

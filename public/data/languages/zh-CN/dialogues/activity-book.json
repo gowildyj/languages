@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-activity-book",
+  "title": "온천 당일 이용권과 시설 문의하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "온천 당일 이용권과 시설 문의하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-activity-book-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您好，您有温泉的预约吗？",
+      "translation": "안녕하세요, 온천 예약하셨어요?",
+      "pronunciation": "nín hǎo, nín yǒu wēnquán de yùyuē ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, nín yǒu wēnquán de yùyuē ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-activity-book-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "还没有。我们不住宿，只想泡温泉，可以吗？",
+      "translation": "아직이요. 숙박하지 않고 온천만 이용하고 싶은데 가능한가요?",
+      "pronunciation": "hái méiyǒu. wǒmen bú zhùsù, zhǐ xiǎng pào wēnquán, kěyǐ ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hái méiyǒu. wǒmen bú zhùsù, zhǐ xiǎng pào wēnquán, kěyǐ ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-activity-book-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "可以，您可以买温泉日场票。",
+      "translation": "가능해요. 온천 주간 이용권을 구매하시면 됩니다.",
+      "pronunciation": "kěyǐ, nín kěyǐ mǎi wēnquán rìchǎng piào.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, nín kěyǐ mǎi wēnquán rìchǎng piào."
+      }
+    },
+    {
+      "id": "zh-dialogues-activity-book-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "冬天室外的温泉也开放吗？",
+      "translation": "겨울에도 야외 온천을 운영하나요?",
+      "pronunciation": "dōngtiān shìwài de wēnquán yě kāifàng ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dōngtiān shìwài de wēnquán yě kāifàng ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-activity-book-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "一般会开放，不过要看当天的天气和设备情况。",
+      "translation": "보통 운영하지만 당일 날씨와 시설 상태에 따라 달라요.",
+      "pronunciation": "yìbān huì kāifàng, búguò yào kàn dàngtiān de tiānqì hé shèbèi qíngkuàng.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yìbān huì kāifàng, búguò yào kàn dàngtiān de tiānqì hé shèbèi qíngkuàng."
+      }
+    },
+    {
+      "id": "zh-dialogues-activity-book-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "那室内有休息区和更衣室吗？",
+      "translation": "그럼 실내에 휴게 공간과 탈의실이 있나요?",
+      "pronunciation": "nà shìnèi yǒu xiūxiqū hé gēngyīshì ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà shìnèi yǒu xiūxiqū hé gēngyīshì ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-activity-book-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "有的，您可以看一下这张设施图。",
+      "translation": "네, 이 시설 안내도를 보시면 돼요.",
+      "pronunciation": "yǒu de, nín kěyǐ kàn yíxià zhè zhāng shèshī tú.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu de, nín kěyǐ kàn yíxià zhè zhāng shèshī tú."
+      }
+    },
+    {
+      "id": "zh-dialogues-activity-book-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好的，那我们先买四张票吧。",
+      "translation": "좋아요, 그럼 일단 네 장 구매할게요.",
+      "pronunciation": "hǎo de, nà wǒmen xiān mǎi sì zhāng piào ba.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, nà wǒmen xiān mǎi sì zhāng piào ba."
+      }
+    }
+  ]
+}

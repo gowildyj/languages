@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-wellness",
+  "title": "러시아 바냐 이용과 자작나무 빗자루 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "러시아 바냐 이용과 자작나무 빗자루 문의하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-wellness-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вы впервые в бане?",
+      "translation": "바냐에 처음 오셨어요?",
+      "pronunciation": "vy vpervyé v báne?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-wellness-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да. Что входит в стоимость посещения?",
+      "translation": "네. 이용료에 무엇이 포함되나요?",
+      "pronunciation": "da. shto vkhódit v stóimost' poseshchéniya?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-wellness-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Парная, душевая и комната отдыха.",
+      "translation": "증기탕, 샤워실, 휴게실이에요.",
+      "pronunciation": "parnáya, dusheváya i kómnata ótdykha.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-wellness-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "А берёзовый веник можно купить здесь?",
+      "translation": "자작나무 빗자루는 여기서 살 수 있나요?",
+      "pronunciation": "a beryózovyy vénik mózhno kupít' zdes'?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-wellness-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, он оплачивается отдельно.",
+      "translation": "네, 별도 요금입니다.",
+      "pronunciation": "da, on opláchivayetsya otdél'no.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-wellness-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Понятно. Сначала я просто попробую парную.",
+      "translation": "알겠습니다. 우선 증기탕만 이용해 볼게요.",
+      "pronunciation": "ponyátno. snachála ya prósto popróbuyu parnúyu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}
