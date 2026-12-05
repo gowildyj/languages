@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-travel-insurance",
+  "title": "해외 진료비 보험 청구 문의하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "해외 진료비 보험 청구 문의하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-travel-insurance-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Xin chào, bộ phận hỗ trợ bảo hiểm du lịch xin nghe.",
+      "translation": "안녕하세요, 여행자보험 지원 부서입니다. 말씀하세요.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-travel-insurance-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Tôi vừa đi khám ở nước ngoài và muốn hỏi về thủ tục yêu cầu bồi thường.",
+      "translation": "해외에서 방금 진료를 받았는데 보험금 청구 절차를 문의하고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-travel-insurance-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Chị cho tôi xin số hợp đồng bảo hiểm được không?",
+      "translation": "보험 계약 번호를 알려 주실 수 있나요?",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-travel-insurance-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Vâng. Tôi có cần thanh toán viện phí trước không?",
+      "translation": "네. 병원비를 먼저 결제해야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-travel-insurance-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Việc đó phụ thuộc vào quyền lợi bảo hiểm và cơ sở y tế. Tôi sẽ kiểm tra.",
+      "translation": "보험 보장 내용과 의료기관에 따라 달라요. 확인해 보겠습니다.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-travel-insurance-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Tôi cần xin những giấy tờ gì ở bệnh viện?",
+      "translation": "병원에서 어떤 서류를 받아야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-travel-insurance-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Chị giữ hóa đơn chi tiết và hồ sơ khám bệnh nhé. Chúng tôi sẽ xác nhận các giấy tờ còn lại.",
+      "translation": "상세 영수증과 진료 기록을 보관하세요. 나머지 서류를 확인해 드리겠습니다.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-travel-insurance-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Cảm ơn anh. Anh gửi hướng dẫn qua email giúp tôi được không?",
+      "translation": "감사합니다. 이메일로 안내를 보내 주실 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

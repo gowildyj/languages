@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-travel-insurance",
+  "title": "여행자보험 진료비 청구 문의하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "여행자보험 진료비 청구 문의하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "en-dialogues-travel-insurance-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Travel insurance assistance. How may I help?",
+      "translation": "여행자보험 지원센터입니다. 무엇을 도와드릴까요?",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-travel-insurance-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "I'm overseas and had to visit a clinic today. I'd like to find out how to submit a claim.",
+      "translation": "해외에 있는데 오늘 병원에 가야 했어요. 보험금 청구 방법을 알고 싶습니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-travel-insurance-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Could you provide your policy number?",
+      "translation": "보험 증권 번호를 알려 주시겠어요?",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-travel-insurance-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Yes. Do I need to pay the clinic first?",
+      "translation": "네. 병원에 먼저 결제해야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-travel-insurance-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "That depends on your coverage and the provider. Let me check your policy.",
+      "translation": "보장 내용과 의료기관에 따라 달라요. 보험 내용을 확인하겠습니다.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-travel-insurance-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "What documents should I ask the clinic for?",
+      "translation": "병원에 어떤 서류를 요청해야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-travel-insurance-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Please keep the itemized bill and medical report. We'll confirm any additional requirements.",
+      "translation": "상세 진료비 명세서와 진료 소견서를 보관해 주세요. 추가 요건은 확인해 드리겠습니다.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-travel-insurance-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Thank you. Could you send those instructions by email?",
+      "translation": "감사합니다. 안내 사항을 이메일로 보내 주실 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

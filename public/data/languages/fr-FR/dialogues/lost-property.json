@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-lost-property",
+  "title": "기차에 두고 내린 가방 찾기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "기차에 두고 내린 가방 찾기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "fr-dialogues-lost-property-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, vous avez perdu quelque chose ?",
+      "translation": "안녕하세요, 무엇을 잃어버리셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-lost-property-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "J'ai oublié mon sac dans le train.",
+      "translation": "기차에 가방을 두고 내렸어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-lost-property-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous avez le numéro du train ?",
+      "translation": "열차 번호를 알고 계세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-lost-property-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, il est sur mon billet. J'étais dans la voiture six.",
+      "translation": "네, 승차권에 있어요. 6호차에 탔어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-lost-property-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Je vais vous indiquer comment signaler l'objet perdu.",
+      "translation": "분실물 신고 방법을 안내해 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-lost-property-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Merci. C'est un petit sac noir.",
+      "translation": "감사합니다. 작은 검은색 가방이에요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

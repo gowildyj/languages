@@ -505,6 +505,56 @@
           "description": "백화점에서 세금 환급 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
           "path": "data/languages/fr-FR/dialogues/tax-free.json",
           "count": 6
+        },
+        {
+          "id": "fr-dialogues-lost-passport",
+          "title": "여권 분실 신고와 영사관 문의하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "병원·응급상황",
+          "description": "여권 분실 신고와 영사관 문의하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+          "path": "data/languages/fr-FR/dialogues/lost-passport.json",
+          "count": 8
+        },
+        {
+          "id": "fr-dialogues-lost-property",
+          "title": "기차에 두고 내린 가방 찾기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "교통",
+          "description": "기차에 두고 내린 가방 찾기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+          "path": "data/languages/fr-FR/dialogues/lost-property.json",
+          "count": 6
+        },
+        {
+          "id": "fr-dialogues-clinic",
+          "title": "병원에서 발목 통증 설명하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "병원·응급상황",
+          "description": "병원에서 발목 통증 설명하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+          "path": "data/languages/fr-FR/dialogues/clinic.json",
+          "count": 8
+        },
+        {
+          "id": "fr-dialogues-travel-insurance",
+          "title": "여행자보험 제출 서류 확인하기",
+          "level": "B2",
+          "group": "여행회화",
+          "topic": "병원·응급상황",
+          "description": "여행자보험 제출 서류 확인하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+          "path": "data/languages/fr-FR/dialogues/travel-insurance.json",
+          "count": 8
+        },
+        {
+          "id": "fr-dialogues-emergency-help",
+          "title": "쓰러진 일행을 위해 구급차 요청하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "병원·응급상황",
+          "description": "쓰러진 일행을 위해 구급차 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+          "path": "data/languages/fr-FR/dialogues/emergency-help.json",
+          "count": 6
         }
       ]
     }

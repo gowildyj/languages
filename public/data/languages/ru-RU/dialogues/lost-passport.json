@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-lost-passport",
+  "title": "여권 분실 신고 접수 문의하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "여권 분실 신고 접수 문의하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-lost-passport-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Здравствуйте. Что случилось?",
+      "translation": "안녕하세요. 무슨 일이세요?",
+      "pronunciation": "zdrávstvuyte. shto sluchílos'?",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-lost-passport-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Я потеряла паспорт во время поездки.",
+      "translation": "여행 중 여권을 잃어버렸어요.",
+      "pronunciation": "ya poteryála pásport vo vrémya poyézdki.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-lost-passport-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Когда вы видели его в последний раз?",
+      "translation": "마지막으로 여권을 본 게 언제인가요?",
+      "pronunciation": "kogdá vy vídeli yevó v poslédniy raz?",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-lost-passport-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Вчера, когда заселялась в гостиницу.",
+      "translation": "어제 호텔에 체크인할 때요.",
+      "pronunciation": "vcherá, kogdá zaselyálas' v gostínitsu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-lost-passport-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "У вас есть копия паспорта?",
+      "translation": "여권 사본이 있나요?",
+      "pronunciation": "u vas yest' kópiya pásporta?",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-lost-passport-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, есть фотография в телефоне. Можно подать заявление об утере?",
+      "translation": "네, 휴대폰에 사진이 있어요. 분실 신고를 할 수 있나요?",
+      "pronunciation": "da, yest' fotográfiya v telefóne. mózhno podát' zayavléniye ob utére?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-lost-passport-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Мы запишем обстоятельства. Обратитесь также в своё консульство.",
+      "translation": "상황을 기록하겠습니다. 영사관에도 문의하세요.",
+      "pronunciation": "my zapíshem obstoyátel'stva. obratítes' tákzhe v svoyó kónsul'stvo.",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-lost-passport-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Спасибо. Можно получить подтверждение, что заявление принято?",
+      "translation": "감사합니다. 신고가 접수됐다는 확인서를 받을 수 있나요?",
+      "pronunciation": "spasíbo. mózhno poluchít' podtverzhdéniye, shto zayavléniye prinyáto?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

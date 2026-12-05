@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-emergency-help",
+  "title": "주변 사람에게 구급차 요청하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "주변 사람에게 구급차 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "en-dialogues-emergency-help-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Are you okay?",
+      "translation": "괜찮으세요?",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-emergency-help-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Please help. My friend can't breathe properly.",
+      "translation": "도와주세요. 친구가 숨을 제대로 쉬지 못해요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-emergency-help-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Where is your friend?",
+      "translation": "친구분은 어디에 있나요?",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-emergency-help-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Over there, by the entrance.",
+      "translation": "저기 입구 옆에 있어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-emergency-help-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "I'll call an ambulance now.",
+      "translation": "지금 구급차를 부를게요.",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-emergency-help-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Thank you. Please hurry.",
+      "translation": "감사합니다. 서둘러 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

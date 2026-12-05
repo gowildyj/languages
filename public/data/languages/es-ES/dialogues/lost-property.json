@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-lost-property",
+  "title": "버스에 두고 내린 배낭 찾기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "버스에 두고 내린 배낭 찾기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "es-dialogues-lost-property-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hola, ¿en qué puedo ayudarla?",
+      "translation": "안녕하세요, 무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-lost-property-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Me he dejado la mochila en el autobús.",
+      "translation": "버스에 배낭을 두고 내렸어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-lost-property-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Qué línea ha cogido?",
+      "translation": "몇 번 버스를 타셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-lost-property-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "La línea veintisiete. Me he bajado hace diez minutos.",
+      "translation": "27번이요. 10분 전에 내렸어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-lost-property-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vamos a consultar con objetos perdidos.",
+      "translation": "분실물 센터에 문의해 볼게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-lost-property-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Gracias. Es una mochila azul.",
+      "translation": "감사합니다. 파란색 배낭이에요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

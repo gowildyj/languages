@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-clinic",
+  "title": "병원에서 발열과 몸살 증상 설명하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "병원에서 발열과 몸살 증상 설명하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-clinic-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "วันนี้มีอาการอะไรบ้างครับ",
+      "translation": "오늘 어떤 증상이 있으세요?",
+      "pronunciation": "wan-níi mii aa-gaan a-rai bâang khráp",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-clinic-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "มีไข้แล้วก็ปวดเมื่อยตามตัวค่ะ",
+      "translation": "열이 나고 온몸이 쑤셔요.",
+      "pronunciation": "mii khâi lɛ́ɛo kɔ̂ɔ bpùat-mʉ̂ai dtaam dtua khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-clinic-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เริ่มมีอาการตั้งแต่เมื่อไหร่ครับ",
+      "translation": "언제부터 증상이 시작됐나요?",
+      "pronunciation": "rə̂əm mii aa-gaan dtâng-dtɛ̀ɛ mʉ̂a-rài khráp",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-clinic-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ตั้งแต่เมื่อคืนค่ะ",
+      "translation": "어젯밤부터요.",
+      "pronunciation": "dtâng-dtɛ̀ɛ mʉ̂a-khʉʉn khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-clinic-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "วัดไข้หรือยังครับ",
+      "translation": "체온을 재 보셨나요?",
+      "pronunciation": "wát khâi rʉ̌ʉ yang khráp",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-clinic-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "วัดแล้วค่ะ สามสิบแปดองศา",
+      "translation": "네, 38도였어요.",
+      "pronunciation": "wát lɛ́ɛo khâ, sǎam-sìp bpɛ̀ɛt ong-sǎa",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-clinic-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "มียาที่กินประจำหรือแพ้ยาอะไรไหมครับ",
+      "translation": "정기적으로 복용하는 약이나 약물 알레르기가 있나요?",
+      "pronunciation": "mii yaa thîi gin bprà-jam rʉ̌ʉ phɛ́ɛ yaa a-rai mǎi khráp",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-clinic-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "มีรายการยาที่กินประจำค่ะ ขอให้ดูนะคะ",
+      "translation": "정기적으로 복용하는 약 목록이 있어요. 보여 드릴게요.",
+      "pronunciation": "mii raai-gaan yaa thîi gin bprà-jam khâ, khɔ̌ɔ hâi duu ná khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

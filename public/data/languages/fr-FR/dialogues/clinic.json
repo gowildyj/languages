@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-clinic",
+  "title": "병원에서 발목 통증 설명하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "병원에서 발목 통증 설명하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "fr-dialogues-clinic-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bonjour, qu'est-ce qui vous amène ?",
+      "translation": "안녕하세요, 어떤 일로 오셨어요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-clinic-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je me suis tordu la cheville hier.",
+      "translation": "어제 발목을 삐었어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-clinic-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Est-ce que vous pouvez marcher ?",
+      "translation": "걸을 수 있으세요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-clinic-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Un peu, mais j'ai mal quand je pose le pied par terre.",
+      "translation": "조금은요, 그런데 발을 바닥에 디디면 아파요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-clinic-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "La douleur a-t-elle augmenté depuis hier ?",
+      "translation": "어제부터 통증이 심해졌나요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-clinic-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, et ma cheville a beaucoup gonflé.",
+      "translation": "네, 발목도 많이 부었어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-clinic-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Avez-vous déjà eu une blessure à cette cheville ?",
+      "translation": "이 발목을 다친 적이 있나요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-clinic-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Non, c'est la première fois.",
+      "translation": "아니요, 처음이에요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

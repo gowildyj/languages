@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-travel-insurance",
+  "title": "여행자보험 의료비 청구 절차 문의하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "여행자보험 의료비 청구 절차 문의하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-travel-insurance-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ศูนย์ช่วยเหลือประกันการเดินทางครับ มีอะไรให้ช่วยไหมครับ",
+      "translation": "여행자보험 지원센터입니다. 무엇을 도와드릴까요?",
+      "pronunciation": "sǔun chûai-lʉ̌a bprà-gan gaan-doen-thaang khráp, mii a-rai hâi chûai mǎi khráp",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-travel-insurance-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ไปพบหมอระหว่างเดินทางค่ะ อยากทราบขั้นตอนการเคลมค่ารักษาพยาบาล",
+      "translation": "여행 중 진료를 받았는데 의료비 청구 절차를 알고 싶어요.",
+      "pronunciation": "pai phóp mɔ̌ɔ rá-wàang doen-thaang khâ, yàak sâap khân-dtɔɔn gaan khleem khâa rák-sǎa phá-yaa-baan",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-travel-insurance-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ขอเลขกรมธรรม์ด้วยครับ",
+      "translation": "보험 증권 번호를 부탁드립니다.",
+      "pronunciation": "khɔ̌ɔ lêek grom-má-than dûai khráp",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-travel-insurance-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ได้ค่ะ ต้องสำรองจ่ายค่ารักษาก่อนไหมคะ",
+      "translation": "네. 치료비를 먼저 지불해야 하나요?",
+      "pronunciation": "dâi khâ, dtɔ̂ng sǎm-rɔɔng jàai khâa rák-sǎa kɔ̀ɔn mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-travel-insurance-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ขึ้นอยู่กับความคุ้มครองและสถานพยาบาลครับ ขอเช็กให้ก่อน",
+      "translation": "보장 내용과 의료기관에 따라 달라요. 먼저 확인하겠습니다.",
+      "pronunciation": "khʉ̂n yùu kàp khwaam khúm-khrɔɔng lɛ́ sà-thǎan phá-yaa-baan khráp, khɔ̌ɔ chék hâi kɔ̀ɔn",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-travel-insurance-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ต้องขอเอกสารอะไรจากโรงพยาบาลบ้างคะ",
+      "translation": "병원에서 어떤 서류를 받아야 하나요?",
+      "pronunciation": "dtɔ̂ng khɔ̌ɔ èek-gà-sǎan a-rai jàak roong-pha-yaa-baan bâang khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-travel-insurance-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "เก็บใบเสร็จแบบแจกแจงรายการกับเอกสารการรักษาไว้ครับ เราจะตรวจสอบเอกสารที่ต้องใช้เพิ่มเติม",
+      "translation": "상세 항목별 영수증과 진료 서류를 보관하세요. 추가 필요 서류를 확인하겠습니다.",
+      "pronunciation": "gèp bai-sèt bɛ̀ɛp jɛ̀ɛk-jɛɛng raai-gaan kàp èek-gà-sǎan gaan-rák-sǎa wái khráp, rao jà dtrùat-sɔ̀ɔp èek-gà-sǎan thîi dtɔ̂ng chái phə̂əm-təəm",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-travel-insurance-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ขอบคุณค่ะ ส่งรายละเอียดทางอีเมลให้ได้ไหมคะ",
+      "translation": "감사합니다. 상세 안내를 이메일로 보내 주실 수 있나요?",
+      "pronunciation": "khɔ̀ɔp-khun khâ, sòng raai-lá-ìiat thaang ii-meeo hâi dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

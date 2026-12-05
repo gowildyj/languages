@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-lost-property",
+  "title": "호출 차량에 두고 내린 가방 찾기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "호출 차량에 두고 내린 가방 찾기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-lost-property-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị cần hỗ trợ về chuyến xe ạ?",
+      "translation": "차량 이용에 도움이 필요하세요?",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-lost-property-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng, tôi để quên túi trên xe.",
+      "translation": "네, 차에 가방을 두고 내렸어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-lost-property-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị còn thông tin chuyến xe không?",
+      "translation": "탑승 기록이 있나요?",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-lost-property-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Có ạ, tôi đặt xe qua ứng dụng.",
+      "translation": "네, 앱을 통해 예약했어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-lost-property-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi sẽ thử liên hệ với tài xế.",
+      "translation": "기사에게 연락해 보겠습니다.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-lost-property-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Cảm ơn anh. Túi màu xanh, có quai dài.",
+      "translation": "감사합니다. 긴 끈이 달린 파란 가방이에요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

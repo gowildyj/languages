@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-clinic",
+  "title": "병원에서 무릎 통증 설명하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "병원에서 무릎 통증 설명하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-clinic-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "今日はどうされましたか。",
+      "translation": "오늘은 어떤 일로 오셨어요?",
+      "pronunciation": "kyō wa dō saremashita ka.",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-clinic-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "昨日から右の膝が痛いんです。",
+      "translation": "어제부터 오른쪽 무릎이 아파요.",
+      "pronunciation": "kinō kara migi no hiza ga itai n desu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-clinic-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "何かきっかけがありましたか。",
+      "translation": "특별한 계기가 있었나요?",
+      "pronunciation": "nanika kikkake ga arimashita ka.",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-clinic-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "昨日、階段をたくさん上り下りしました。",
+      "translation": "어제 계단을 많이 오르내렸어요.",
+      "pronunciation": "kinō, kaidan o takusan nobori ori shimashita.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-clinic-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "歩くときも痛みますか。",
+      "translation": "걸을 때도 아픈가요?",
+      "pronunciation": "aruku toki mo itamimasu ka.",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-clinic-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい、特に膝を曲げると痛いです。",
+      "translation": "네, 특히 무릎을 구부리면 아파요.",
+      "pronunciation": "hai, toku ni hiza o mageru to itai desu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-clinic-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "以前にも同じような痛みがありましたか。",
+      "translation": "이전에도 비슷한 통증이 있었나요?",
+      "pronunciation": "izen ni mo onaji yō na itami ga arimashita ka.",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-clinic-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "いいえ、今回が初めてです。",
+      "translation": "아니요, 이번이 처음이에요.",
+      "pronunciation": "iie, konkai ga hajimete desu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

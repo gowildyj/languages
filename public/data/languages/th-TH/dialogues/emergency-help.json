@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-emergency-help",
+  "title": "호흡이 어려운 친구를 위해 구급차 요청하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "호흡이 어려운 친구를 위해 구급차 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-emergency-help-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "เป็นอะไรหรือเปล่าครับ",
+      "translation": "무슨 일이 있으세요?",
+      "pronunciation": "bpen a-rai rʉ̌ʉ bplào khráp",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-emergency-help-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ช่วยด้วยค่ะ เพื่อนหายใจลำบากค่ะ",
+      "translation": "도와주세요. 친구가 숨쉬기 힘들어해요.",
+      "pronunciation": "chûai dûai khâ, phʉ̂an hǎai-jai lam-bàak khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-emergency-help-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "เพื่อนอยู่ที่ไหนครับ",
+      "translation": "친구분은 어디에 있나요?",
+      "pronunciation": "phʉ̂an yùu thîi nǎi khráp",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-emergency-help-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ตรงนั้นค่ะ ข้างประตู",
+      "translation": "저기 문 옆에 있어요.",
+      "pronunciation": "dtrong nán khâ, khâang bprà-dtuu",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-emergency-help-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "จะเรียกรถพยาบาลให้เดี๋ยวนี้ครับ",
+      "translation": "지금 구급차를 부를게요.",
+      "pronunciation": "jà rîiak rót phá-yaa-baan hâi dǐao-níi khráp",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-emergency-help-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ขอบคุณค่ะ ขอเร็ว ๆ นะคะ",
+      "translation": "감사합니다. 빨리 부탁드려요.",
+      "pronunciation": "khɔ̀ɔp-khun khâ, khɔ̌ɔ reo reo ná khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

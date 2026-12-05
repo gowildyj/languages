@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-travel-insurance",
+  "title": "보험사에 의료비 보장과 청구 방법 문의하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "보험사에 의료비 보장과 청구 방법 문의하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-travel-insurance-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "أهلًا، قسم المساعدة في تأمين السفر. كيف يمكنني مساعدتكِ؟",
+      "translation": "안녕하세요, 여행보험 지원 부서입니다. 어떻게 도와드릴까요?",
+      "pronunciation": "ahlan, qism al-musāʿada fī taʾmīn as-safar. kayfa yumkinunī musāʿadatuki?",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-travel-insurance-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "اضطررت إلى زيارة طبيب أثناء السفر، وأريد معرفة كيفية تقديم مطالبة بالتعويض.",
+      "translation": "여행 중 의사 진료를 받아야 했는데 보험금을 청구하는 방법을 알고 싶어요.",
+      "pronunciation": "iḍṭurirtu ilā ziyārat ṭabīb athnāʾ as-safar, wa-urīd maʿrifat kayfiyyat taqdīm muṭālaba bit-taʿwīḍ.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-travel-insurance-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "هل يمكنكِ تزويدي برقم وثيقة التأمين؟",
+      "translation": "보험 증권 번호를 알려 주실 수 있나요?",
+      "pronunciation": "hal yumkinuki tazwīdī biraqm wathīqat at-taʾmīn?",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-travel-insurance-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "نعم. هل يجب أن أدفع تكاليف العلاج أولًا؟",
+      "translation": "네. 치료비를 먼저 내야 하나요?",
+      "pronunciation": "naʿam. hal yajibu an adfaʿ takālīf al-ʿilāj awwalan?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-travel-insurance-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "سنتحقق من شروط التغطية في وثيقتكِ.",
+      "translation": "보험 증권의 보장 조건을 확인하겠습니다.",
+      "pronunciation": "sanataḥaqqaq min shurūṭ at-taghṭiya fī wathīqatiki.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-travel-insurance-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ما المستندات التي ينبغي أن أطلبها من العيادة؟",
+      "translation": "병원에 어떤 서류를 요청해야 하나요?",
+      "pronunciation": "mā al-mustanadāt allatī yanbaghī an aṭlubahā min al-ʿiyāda?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-travel-insurance-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "احتفظي بالفاتورة المفصلة والتقرير الطبي. سنؤكد لكِ بقية المتطلبات.",
+      "translation": "상세 영수증과 진료 보고서를 보관하세요. 나머지 요건을 확인해 드릴게요.",
+      "pronunciation": "iḥtafiẓī bil-fātūra al-mufaṣṣala wat-taqrīr aṭ-ṭibbī. sanuʾakkid laki baqiyyat al-mutaṭallabāt.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-travel-insurance-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "شكرًا، هل يمكنك إرسال التعليمات عبر البريد الإلكتروني؟",
+      "translation": "감사합니다. 이메일로 안내를 보내 주실 수 있나요?",
+      "pronunciation": "shukran, hal yumkinuka irsāl at-taʿlīmāt ʿabra al-barīd al-iliktrūnī?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

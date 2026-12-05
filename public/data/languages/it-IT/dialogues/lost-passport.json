@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-lost-passport",
+  "title": "여권 분실 신고서 요청하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "여권 분실 신고서 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-lost-passport-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Buongiorno, che cosa è successo?",
+      "translation": "안녕하세요, 무슨 일이 있었나요?",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-lost-passport-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ho perso il passaporto e non so dove possa essere.",
+      "translation": "여권을 잃어버렸는데 어디에 있는지 모르겠어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-lost-passport-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Quando l'ha visto l'ultima volta?",
+      "translation": "마지막으로 본 것이 언제인가요?",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-lost-passport-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ieri, quando sono arrivata in albergo.",
+      "translation": "어제 호텔에 도착했을 때요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-lost-passport-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ha una copia del documento?",
+      "translation": "여권 사본이 있으세요?",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-lost-passport-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, sul telefono. Vorrei fare una denuncia di smarrimento.",
+      "translation": "네, 휴대폰에 있어요. 분실 신고를 하고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-lost-passport-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Registriamo i dati. Contatti anche il suo consolato.",
+      "translation": "정보를 기록하겠습니다. 영사관에도 연락하세요.",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-lost-passport-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Va bene. Posso avere una copia della denuncia?",
+      "translation": "알겠습니다. 신고서 사본을 받을 수 있을까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

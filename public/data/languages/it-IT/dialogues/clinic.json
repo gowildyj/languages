@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-clinic",
+  "title": "병원에서 발열과 기침 설명하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "병원에서 발열과 기침 설명하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-clinic-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Buongiorno, che sintomi ha?",
+      "translation": "안녕하세요, 어떤 증상이 있으세요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-clinic-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ho la febbre e tossisco da due giorni.",
+      "translation": "이틀 전부터 열이 나고 기침을 해요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-clinic-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ha misurato la temperatura stamattina?",
+      "translation": "오늘 아침 체온을 재 보셨나요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-clinic-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, avevo trentotto gradi.",
+      "translation": "네, 38도였어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-clinic-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ha difficoltà a respirare?",
+      "translation": "호흡하기 힘드세요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-clinic-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "No, ma mi sento molto stanca.",
+      "translation": "아니요, 하지만 정말 피곤해요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-clinic-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Prende già qualche farmaco?",
+      "translation": "이미 복용 중인 약이 있으세요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-clinic-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, ho portato l'elenco dei farmaci.",
+      "translation": "네, 복용 약 목록을 가져왔어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

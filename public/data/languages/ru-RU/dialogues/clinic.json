@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-clinic",
+  "title": "병원에서 허리 통증 설명하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "병원에서 허리 통증 설명하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-clinic-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Что вас беспокоит?",
+      "translation": "어디가 불편하세요?",
+      "pronunciation": "shto vas bespokóit?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-clinic-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "У меня со вчерашнего дня болит поясница.",
+      "translation": "어제부터 허리 아래쪽이 아파요.",
+      "pronunciation": "u menyá so vcheráshnego dnya bolít poyasnítsa.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-clinic-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Боль появилась после физической нагрузки?",
+      "translation": "신체 활동을 한 뒤 통증이 생겼나요?",
+      "pronunciation": "bol' poyavílas' pósle fizícheskoy nagrúzki?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-clinic-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, вчера я долго несла тяжёлую сумку.",
+      "translation": "네, 어제 무거운 가방을 오래 들고 있었어요.",
+      "pronunciation": "da, vcherá ya dólgo neslá tyazhyóluyu súmku.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-clinic-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Боль усиливается при движении?",
+      "translation": "움직일 때 통증이 심해지나요?",
+      "pronunciation": "bol' usílivaetsya pri dvizhénii?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-clinic-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, особенно когда наклоняюсь.",
+      "translation": "네, 특히 몸을 숙일 때요.",
+      "pronunciation": "da, osóbenno kogdá naklonyáyus'.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-clinic-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Раньше у вас были такие боли?",
+      "translation": "이전에 이런 통증이 있었나요?",
+      "pronunciation": "rán'she u vas býli takíye bóli?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-clinic-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Нет, раньше такого не было.",
+      "translation": "아니요, 전에는 이런 일이 없었어요.",
+      "pronunciation": "nyet, rán'she takógo ne býlo.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

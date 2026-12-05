@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-travel-insurance",
+  "title": "보험사에 진료비 환급 서류 문의하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "보험사에 진료비 환급 서류 문의하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-travel-insurance-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Здравствуйте, служба поддержки туристического страхования.",
+      "translation": "안녕하세요, 여행자보험 지원센터입니다.",
+      "pronunciation": "zdrávstvuyte, slúzhba poddérzhki turistícheskogo strakhovániya.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-travel-insurance-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Во время поездки мне пришлось обратиться к врачу. Хотела бы узнать, как подать заявление на возмещение расходов.",
+      "translation": "여행 중 진료를 받아야 했어요. 비용 환급을 신청하는 방법을 알고 싶습니다.",
+      "pronunciation": "vo vrémya poyézdki mne prishlós' obratít'sya k vrachú. khotéla by uznát', kak podát' zayavléniye na vozmeshchéniye raskhódov.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-travel-insurance-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Назовите, пожалуйста, номер страхового полиса.",
+      "translation": "보험 증권 번호를 알려 주세요.",
+      "pronunciation": "nazovíte, pozháluysta, nómer strakhovógo pólisa.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-travel-insurance-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Хорошо. Нужно ли мне сначала оплатить приём самостоятельно?",
+      "translation": "네. 진료비를 제가 먼저 결제해야 하나요?",
+      "pronunciation": "khoroshó. núzhno li mne snachála oplatít' priyóm samostoyátel'no?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-travel-insurance-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Это зависит от условий полиса и медицинского учреждения. Мы проверим.",
+      "translation": "보험 약관과 의료기관에 따라 달라요. 확인하겠습니다.",
+      "pronunciation": "éto zavísit ot uslóviy pólisa i meditsínskogo uchrezhdéniya. my provérim.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-travel-insurance-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Какие документы мне нужно получить в клинике?",
+      "translation": "병원에서 어떤 서류를 받아야 하나요?",
+      "pronunciation": "kakíye dokuménty mne núzhno poluchít' v klínike?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-travel-insurance-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Сохраните подробный счёт и медицинское заключение. Остальные требования мы уточним.",
+      "translation": "상세 청구서와 의료 소견서를 보관하세요. 나머지 요건을 확인하겠습니다.",
+      "pronunciation": "sokhraníte podróbnyy schyot i meditsínskoye zaklyuchéniye. ostal'nýye trébovaniya my utochním.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-travel-insurance-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Спасибо. Можете прислать инструкцию по электронной почте?",
+      "translation": "감사합니다. 안내를 이메일로 보내 주실 수 있나요?",
+      "pronunciation": "spasíbo. mózhete prislát' instrúktsiyu po elektrónnoy póchte?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

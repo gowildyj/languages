@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-clinic",
+  "title": "병원에서 복통과 설사 증상 설명하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "병원에서 복통과 설사 증상 설명하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-clinic-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị thấy khó chịu ở đâu?",
+      "translation": "어디가 불편하세요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-clinic-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi bị đau bụng và tiêu chảy từ tối qua.",
+      "translation": "어젯밤부터 복통과 설사가 있어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-clinic-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị đi ngoài bao nhiêu lần rồi?",
+      "translation": "지금까지 몇 번 배변하셨어요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-clinic-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Khoảng năm lần. Tôi còn thấy hơi buồn nôn.",
+      "translation": "다섯 번 정도요. 조금 메스껍기도 해요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-clinic-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị có bị sốt hay nôn không?",
+      "translation": "열이 나거나 토했나요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-clinic-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi chưa đo nhiệt độ, nhưng chưa bị nôn.",
+      "translation": "체온은 아직 재지 않았는데 토하지는 않았어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-clinic-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị có dị ứng với thuốc nào không?",
+      "translation": "약물 알레르기가 있으세요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-clinic-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi không biết mình có dị ứng với thuốc nào.",
+      "translation": "어떤 약에 알레르기가 있는지는 모르겠어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-travel-insurance",
+  "title": "여행자보험에서 필요한 진료 서류 확인하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "여행자보험에서 필요한 진료 서류 확인하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-travel-insurance-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "海外旅行保険のサポート窓口です。",
+      "translation": "해외여행보험 지원 창구입니다.",
+      "pronunciation": "kaigai ryokō hoken no sapōto madoguchi desu.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-travel-insurance-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "旅行中に病院を受診したのですが、保険金の請求方法を教えていただけますか。",
+      "translation": "여행 중에 병원 진료를 받았는데 보험금 청구 방법을 알려 주실 수 있나요?",
+      "pronunciation": "ryokōchū ni byōin o jushin shita no desu ga, hokenkin no seikyū hōhō o oshiete itadakemasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-travel-insurance-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "保険証券番号をお伺いしてもよろしいですか。",
+      "translation": "보험 증권 번호를 여쭤봐도 될까요?",
+      "pronunciation": "hoken shōken bangō o oukagai shite mo yoroshii desu ka.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-travel-insurance-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "はい。診療費は自分で立て替える必要がありますか。",
+      "translation": "네. 진료비는 제가 먼저 지불해야 하나요?",
+      "pronunciation": "hai. shinryōhi wa jibun de tatekaeru hitsuyō ga arimasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-travel-insurance-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "契約内容と医療機関によりますので、確認いたします。",
+      "translation": "계약 내용과 의료기관에 따라 달라서 확인하겠습니다.",
+      "pronunciation": "keiyaku naiyō to iryō kikan ni yorimasu node, kakunin itashimasu.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-travel-insurance-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "病院でどのような書類をもらっておけばいいでしょうか。",
+      "translation": "병원에서 어떤 서류를 받아 두면 될까요?",
+      "pronunciation": "byōin de dono yō na shorui o moratte okeba ii deshō ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-travel-insurance-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "領収書と診療明細書を保管してください。その他の必要書類も確認いたします。",
+      "translation": "영수증과 진료비 명세서를 보관하세요. 기타 필요 서류도 확인하겠습니다.",
+      "pronunciation": "ryōshūsho to shinryō meisaisho o hokan shite kudasai. sono ta no hitsuyō shorui mo kakunin itashimasu.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-travel-insurance-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ありがとうございます。手続きについてメールでもご案内いただけますか。",
+      "translation": "감사합니다. 절차를 이메일로도 안내해 주실 수 있나요?",
+      "pronunciation": "arigatō gozaimasu. tetsuzuki ni tsuite mēru demo goannai itadakemasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

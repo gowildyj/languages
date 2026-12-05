@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-lost-property",
+  "title": "택시에 두고 내린 휴대폰 찾기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "택시에 두고 내린 휴대폰 찾기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-lost-property-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，请问有什么可以帮您？",
+      "translation": "안녕하세요, 무엇을 도와드릴까요?",
+      "pronunciation": "nín hǎo, qǐngwèn yǒu shénme kěyǐ bāng nín?",
+      "speaker": "상담원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, qǐngwèn yǒu shénme kěyǐ bāng nín?"
+      }
+    },
+    {
+      "id": "zh-dialogues-lost-property-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我刚才把手机落在车上了。",
+      "translation": "방금 휴대폰을 차에 두고 내렸어요.",
+      "pronunciation": "wǒ gāngcái bǎ shǒujī là zài chē shàng le.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ gāngcái bǎ shǒujī là zài chē shàng le."
+      }
+    },
+    {
+      "id": "zh-dialogues-lost-property-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您能提供一下订单信息吗？",
+      "translation": "예약 정보를 알려 주실 수 있나요?",
+      "pronunciation": "nín néng tígōng yíxià dìngdān xìnxī ma?",
+      "speaker": "상담원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín néng tígōng yíxià dìngdān xìnxī ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-lost-property-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "可以，我朋友的手机上有记录。",
+      "translation": "네, 친구 휴대폰에 기록이 있어요.",
+      "pronunciation": "kěyǐ, wǒ péngyou de shǒujī shàng yǒu jìlù.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, wǒ péngyou de shǒujī shàng yǒu jìlù."
+      }
+    },
+    {
+      "id": "zh-dialogues-lost-property-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我帮您联系一下司机。",
+      "translation": "기사님에게 연락해 드릴게요.",
+      "pronunciation": "wǒ bāng nín liánxì yíxià sījī.",
+      "speaker": "상담원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ bāng nín liánxì yíxià sījī."
+      }
+    },
+    {
+      "id": "zh-dialogues-lost-property-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "谢谢，有消息请告诉我。",
+      "translation": "감사합니다. 소식이 있으면 알려 주세요.",
+      "pronunciation": "xièxie, yǒu xiāoxi qǐng gàosu wǒ.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xièxie, yǒu xiāoxi qǐng gàosu wǒ."
+      }
+    }
+  ]
+}

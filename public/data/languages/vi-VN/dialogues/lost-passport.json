@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-lost-passport",
+  "title": "여권 분실 신고와 영사관 문의하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "여권 분실 신고와 영사관 문의하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-lost-passport-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị cần hỗ trợ gì?",
+      "translation": "무엇을 도와드릴까요?",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-lost-passport-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi bị mất hộ chiếu khi đi du lịch.",
+      "translation": "여행 중 여권을 잃어버렸어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-lost-passport-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị nhớ lần cuối nhìn thấy hộ chiếu là khi nào không?",
+      "translation": "마지막으로 여권을 본 게 언제인지 기억하세요?",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-lost-passport-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hôm qua, lúc nhận phòng khách sạn.",
+      "translation": "어제 호텔 체크인할 때요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-lost-passport-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị có bản sao hộ chiếu không?",
+      "translation": "여권 사본이 있나요?",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-lost-passport-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Có, tôi có ảnh trong điện thoại. Tôi muốn trình báo mất hộ chiếu.",
+      "translation": "네, 휴대폰에 사진이 있어요. 여권 분실 신고를 하고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-lost-passport-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chúng tôi sẽ ghi nhận thông tin. Chị cũng nên liên hệ với cơ quan lãnh sự của nước mình.",
+      "translation": "정보를 기록하겠습니다. 본국 영사기관에도 연락해 보세요.",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-lost-passport-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vâng, tôi có thể xin giấy xác nhận đã trình báo không?",
+      "translation": "네, 신고했다는 확인서를 받을 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-emergency-help",
+  "title": "넘어져 다친 일행을 위해 구급차 요청하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "넘어져 다친 일행을 위해 구급차 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-emergency-help-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ha bisogno di aiuto?",
+      "translation": "도움이 필요하세요?",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-emergency-help-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sì, mia madre è caduta e non riesce ad alzarsi.",
+      "translation": "네, 어머니가 넘어져서 일어날 수 없어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-emergency-help-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Dov'è sua madre?",
+      "translation": "어머니는 어디에 계세요?",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-emergency-help-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Lì, vicino alle scale.",
+      "translation": "저기 계단 옆에 계세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-emergency-help-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Chiamo subito un'ambulanza.",
+      "translation": "바로 구급차를 부를게요.",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-emergency-help-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Grazie, faccia presto, per favore.",
+      "translation": "감사합니다. 서둘러 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}
