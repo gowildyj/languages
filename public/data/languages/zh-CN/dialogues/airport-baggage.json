@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-airport-baggage",
+  "title": "수하물이 나오지 않을 때 신고하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "수하물이 나오지 않을 때 신고하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-airport-baggage-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您好，请问有什么需要帮助的？",
+      "translation": "안녕하세요. 무엇을 도와드릴까요?",
+      "pronunciation": "nín hǎo, qǐngwèn yǒu shénme xūyào bāngzhù de?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, qǐngwèn yǒu shénme xūyào bāngzhù de?"
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-baggage-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我的行李一直没出来。",
+      "translation": "제 짐이 계속 나오지 않아요.",
+      "pronunciation": "wǒ de xíngli yìzhí méi chūlai.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ de xíngli yìzhí méi chūlai."
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-baggage-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您有行李牌吗？",
+      "translation": "수하물표가 있으세요?",
+      "pronunciation": "nín yǒu xínglipái ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín yǒu xínglipái ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-baggage-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "有，是一个带红色绑带的黑色箱子。",
+      "translation": "네, 빨간색 끈이 달린 검은 여행 가방이에요.",
+      "pronunciation": "yǒu, shì yí ge dài hóngsè bǎngdài de hēisè xiāngzi.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu, shì yí ge dài hóngsè bǎngdài de hēisè xiāngzi."
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-baggage-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我先帮您登记一下。您住在哪家酒店？",
+      "translation": "먼저 신고를 접수해 드릴게요. 어느 호텔에 묵으세요?",
+      "pronunciation": "wǒ xiān bāng nín dēngjì yíxià. nín zhù zài nǎ jiā jiǔdiàn?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiān bāng nín dēngjì yíxià. nín zhù zài nǎ jiā jiǔdiàn?"
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-baggage-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我把酒店地址给您吧。找到了能送过去吗？",
+      "translation": "호텔 주소를 알려 드릴게요. 찾으시면 보내 주실 수 있나요?",
+      "pronunciation": "wǒ bǎ jiǔdiàn dìzhǐ gěi nín ba. zhǎo dào le néng sòng guòqu ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ bǎ jiǔdiàn dìzhǐ gěi nín ba. zhǎo dào le néng sòng guòqu ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-baggage-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "有消息我们会尽快联系您。",
+      "translation": "소식이 있으면 최대한 빨리 연락드리겠습니다.",
+      "pronunciation": "yǒu xiāoxi wǒmen huì jǐnkuài liánxì nín.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu xiāoxi wǒmen huì jǐnkuài liánxì nín."
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-baggage-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好的，能给我一个登记编号吗？",
+      "translation": "네, 접수 번호를 알려 주실 수 있나요?",
+      "pronunciation": "hǎo de, néng gěi wǒ yí ge dēngjì biānhào ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, néng gěi wǒ yí ge dēngjì biānhào ma?"
+      }
+    }
+  ]
+}

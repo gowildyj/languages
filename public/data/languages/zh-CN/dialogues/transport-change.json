@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-transport-change",
+  "title": "목적지 앞에서 하차 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "목적지 앞에서 하차 요청하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-transport-change-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "前面就是您要去的商场了。",
+      "translation": "앞에 가려는 쇼핑몰이 있어요.",
+      "pronunciation": "qiánmian jiù shì nín yào qù de shāngchǎng le.",
+      "speaker": "기사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qiánmian jiù shì nín yào qù de shāngchǎng le."
+      }
+    },
+    {
+      "id": "zh-dialogues-transport-change-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "师傅，能在门口停一下吗？",
+      "translation": "기사님, 입구에서 잠깐 세워 주실 수 있나요?",
+      "pronunciation": "shīfu, néng zài ménkǒu tíng yíxià ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shīfu, néng zài ménkǒu tíng yíxià ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-transport-change-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "门口不能停车，我在前面路边停。",
+      "translation": "입구에는 정차할 수 없어서 앞쪽 길가에 세울게요.",
+      "pronunciation": "ménkǒu bù néng tíngchē, wǒ zài qiánmian lùbiān tíng.",
+      "speaker": "기사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ménkǒu bù néng tíngchē, wǒ zài qiánmian lùbiān tíng."
+      }
+    },
+    {
+      "id": "zh-dialogues-transport-change-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，就在这儿下吧。",
+      "translation": "네, 여기서 내릴게요.",
+      "pronunciation": "hǎo, jiù zài zhèr xià ba.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, jiù zài zhèr xià ba."
+      }
+    },
+    {
+      "id": "zh-dialogues-transport-change-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "到了，别忘了拿行李。",
+      "translation": "도착했어요. 짐 잊지 마세요.",
+      "pronunciation": "dào le, bié wàng le ná xíngli.",
+      "speaker": "기사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dào le, bié wàng le ná xíngli."
+      }
+    },
+    {
+      "id": "zh-dialogues-transport-change-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "谢谢师傅，麻烦您了。",
+      "translation": "감사합니다, 기사님. 수고하셨어요.",
+      "pronunciation": "xièxie shīfu, máfan nín le.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xièxie shīfu, máfan nín le."
+      }
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-airport-baggage",
+  "title": "수하물 지연 신고하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "수하물 지연 신고하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-airport-baggage-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Buenas tardes. ¿Qué ha pasado?",
+      "translation": "안녕하세요. 무슨 일이세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-airport-baggage-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mi maleta no ha salido por la cinta.",
+      "translation": "제 가방이 수하물 벨트에서 나오지 않았어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-airport-baggage-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Tiene el resguardo de facturación?",
+      "translation": "수하물표가 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-airport-baggage-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sí, aquí está. Es una maleta azul de tamaño mediano.",
+      "translation": "네, 여기요. 중간 크기의 파란 가방이에요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-airport-baggage-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Necesito una dirección y un teléfono de contacto.",
+      "translation": "주소와 연락 가능한 전화번호가 필요합니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-airport-baggage-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Les puedo dar la dirección del hotel?",
+      "translation": "호텔 주소를 알려 드려도 되나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-airport-baggage-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sí, por supuesto. Le avisaremos cuando tengamos noticias.",
+      "translation": "네, 물론이죠. 소식이 있으면 알려 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-airport-baggage-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Gracias. ¿Me da el número de referencia?",
+      "translation": "감사합니다. 접수 번호를 알려 주시겠어요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

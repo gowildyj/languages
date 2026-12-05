@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-pharmacy",
+  "title": "약국에서 감기 증상 설명하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "약국에서 감기 증상 설명하기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
+  "items": [
+    {
+      "id": "en-dialogues-pharmacy-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hi, what can I help you with?",
+      "translation": "안녕하세요. 무엇을 도와드릴까요?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-pharmacy-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I've had a sore throat and a runny nose since yesterday.",
+      "translation": "어제부터 목이 아프고 콧물이 나요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-pharmacy-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Do you have a fever?",
+      "translation": "열이 있나요?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-pharmacy-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No, I don't think so.",
+      "translation": "아니요, 없는 것 같아요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-pharmacy-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Are you taking any medications at the moment?",
+      "translation": "현재 복용 중인 약이 있나요?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-pharmacy-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No. Could you help me find something suitable?",
+      "translation": "아니요. 저에게 맞는 약을 추천해 주실 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

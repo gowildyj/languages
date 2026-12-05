@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-pharmacy",
+  "title": "약국에서 목 통증 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "약국에서 목 통증 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-pharmacy-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "今日はどうされましたか。",
+      "translation": "오늘은 어떤 일로 오셨어요?",
+      "pronunciation": "kyō wa dō saremashita ka.",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-pharmacy-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "昨日から喉が痛いです。",
+      "translation": "어제부터 목이 아파요.",
+      "pronunciation": "kinō kara nodo ga itai desu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-pharmacy-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "熱はありますか。",
+      "translation": "열은 있으세요?",
+      "pronunciation": "netsu wa arimasu ka.",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-pharmacy-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "熱はないと思います。",
+      "translation": "열은 없는 것 같아요.",
+      "pronunciation": "netsu wa nai to omoimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-pharmacy-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "今、何か薬を飲んでいますか。",
+      "translation": "현재 복용하는 약이 있으세요?",
+      "pronunciation": "ima, nanika kusuri o nonde imasu ka.",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-pharmacy-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "いいえ。どんな薬が合うか相談したいです。",
+      "translation": "아니요. 어떤 약이 맞을지 상담하고 싶어요.",
+      "pronunciation": "iie. donna kusuri ga au ka sōdan shitai desu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

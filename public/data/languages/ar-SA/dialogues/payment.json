@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-payment",
+  "title": "카드와 현금 결제 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "카드와 현금 결제 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-payment-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "المجموع خمسة وسبعون ريالًا.",
+      "translation": "총 75리얄입니다.",
+      "pronunciation": "al-majmūʿ khamsa wa-sabʿūn riyālan.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-payment-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تقبلون البطاقات؟",
+      "translation": "카드를 받으세요?",
+      "pronunciation": "hal taqbalūn al-biṭāqāt?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-payment-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، يمكنكِ الدفع بالبطاقة.",
+      "translation": "네, 카드로 결제하실 수 있어요.",
+      "pronunciation": "naʿam, yumkinuki ad-dafʿ bil-biṭāqa.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-payment-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "لم تنجح العملية. هل أدفع نقدًا؟",
+      "translation": "결제가 되지 않았어요. 현금으로 낼까요?",
+      "pronunciation": "lam tanjaḥ al-ʿamaliyya. hal adfaʿ naqdan?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-payment-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "بالطبع، لا مشكلة.",
+      "translation": "물론이죠, 문제없어요.",
+      "pronunciation": "biṭ-ṭabʿ, lā mushkila.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-payment-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "شكرًا، أريد الإيصال أيضًا.",
+      "translation": "감사합니다. 영수증도 주세요.",
+      "pronunciation": "shukran, urīd al-īṣāl ayḍan.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

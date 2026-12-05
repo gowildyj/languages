@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-pharmacy",
+  "title": "약국에서 목 통증 설명하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "약국에서 목 통증 설명하기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-pharmacy-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, qu’est-ce qui vous amène ?",
+      "translation": "안녕하세요. 무슨 일로 오셨어요?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-pharmacy-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "J’ai mal à la gorge depuis deux jours.",
+      "translation": "이틀 전부터 목이 아파요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-pharmacy-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous avez de la fièvre ?",
+      "translation": "열이 있나요?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-pharmacy-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Non, mais j’ai du mal à avaler parce que ça fait mal.",
+      "translation": "아니요, 그런데 아파서 삼키기가 힘들어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-pharmacy-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous prenez déjà des médicaments ?",
+      "translation": "이미 복용 중인 약이 있나요?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-pharmacy-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Non. Qu’est-ce que vous me conseillez ?",
+      "translation": "아니요. 무엇을 추천하시나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

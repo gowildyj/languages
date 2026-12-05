@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-pharmacy",
+  "title": "약국에서 배가 불편하다고 설명하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "약국에서 배가 불편하다고 설명하기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-pharmacy-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị bị làm sao ạ?",
+      "translation": "어디가 불편하세요?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-pharmacy-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi bị đau bụng từ sáng nay.",
+      "translation": "오늘 아침부터 배가 아파요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-pharmacy-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị có bị sốt hoặc nôn không?",
+      "translation": "열이 나거나 구토를 하세요?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-pharmacy-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Không, nhưng tôi thấy buồn nôn.",
+      "translation": "아니요, 그런데 메스꺼워요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-pharmacy-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị có đang dùng thuốc gì không?",
+      "translation": "복용 중인 약이 있으세요?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-pharmacy-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Không. Tôi có cần đi khám bác sĩ không anh?",
+      "translation": "아니요. 병원 진료를 받아야 할까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

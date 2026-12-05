@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-transport-change",
+  "title": "잘못 탄 전철에서 환승하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "잘못 탄 전철에서 환승하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-transport-change-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "どうされましたか。",
+      "translation": "무슨 일이세요?",
+      "pronunciation": "dō saremashita ka.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-transport-change-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "新宿に行きたいんですが、反対方向に乗ってしまいました。",
+      "translation": "신주쿠에 가려는데 반대 방향으로 타 버렸어요.",
+      "pronunciation": "shinjuku ni ikitai n desu ga, hantai hōkō ni notte shimaimashita.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-transport-change-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "向かいのホームから乗り直してください。",
+      "translation": "맞은편 승강장에서 다시 타세요.",
+      "pronunciation": "mukai no hōmu kara norinaoshite kudasai.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-transport-change-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "改札を出なくてもいいですか。",
+      "translation": "개찰구를 나가지 않아도 되나요?",
+      "pronunciation": "kaisatsu o denakute mo ii desu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-transport-change-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、構内で乗り換えられます。",
+      "translation": "네, 역 내부에서 갈아타실 수 있어요.",
+      "pronunciation": "hai, kōnai de norikaeraremasu.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-transport-change-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "助かりました。ありがとうございます。",
+      "translation": "도움이 됐어요. 감사합니다.",
+      "pronunciation": "tasukarimashita. arigatō gozaimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-hotel-problem",
+  "title": "난방이 작동하지 않는 객실 해결하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "난방이 작동하지 않는 객실 해결하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-hotel-problem-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Réception, bonsoir. Je vous écoute.",
+      "translation": "프런트입니다. 안녕하세요. 말씀하세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hotel-problem-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Je suis dans la chambre 208. Le chauffage ne fonctionne pas et il fait vraiment froid.",
+      "translation": "208호에 있는데요. 난방이 작동하지 않아서 정말 추워요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-hotel-problem-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Je suis désolé. Vous avez essayé de régler le thermostat ?",
+      "translation": "죄송합니다. 온도 조절기를 조작해 보셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hotel-problem-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Oui, mais rien ne change. Pourriez-vous faire venir quelqu’un ?",
+      "translation": "네, 그런데 아무 변화가 없어요. 직원을 보내 주실 수 있을까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-hotel-problem-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Le technicien ne pourra passer que demain matin.",
+      "translation": "기술자는 내일 아침에야 올 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hotel-problem-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Dans ce cas, serait-il possible de changer de chambre ce soir ?",
+      "translation": "그렇다면 오늘 저녁에 객실을 바꿀 수 있을까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-hotel-problem-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Oui, nous avons une chambre disponible au même tarif.",
+      "translation": "네, 같은 요금의 빈 객실이 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hotel-problem-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Merci, c’est la solution qui m’arrange le mieux.",
+      "translation": "감사합니다. 그 방법이 가장 좋겠어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

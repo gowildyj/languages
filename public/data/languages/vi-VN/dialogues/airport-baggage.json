@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-airport-baggage",
+  "title": "수하물 미도착 신고하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "수하물 미도착 신고하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-airport-baggage-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị cần hỗ trợ gì ạ?",
+      "translation": "무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-airport-baggage-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi đợi mãi mà chưa thấy vali của mình.",
+      "translation": "계속 기다렸는데 제 여행 가방이 보이지 않아요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-airport-baggage-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị cho tôi xem thẻ hành lý được không?",
+      "translation": "수하물표를 보여 주시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-airport-baggage-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Đây ạ. Vali màu đen, có dây đai màu đỏ.",
+      "translation": "여기 있습니다. 빨간색 끈이 달린 검은 가방이에요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-airport-baggage-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi sẽ lập biên bản. Chị đang ở khách sạn nào?",
+      "translation": "신고서를 작성할게요. 어느 호텔에 묵으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-airport-baggage-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi gửi địa chỉ khách sạn nhé. Nếu tìm được thì có giao đến đó không?",
+      "translation": "호텔 주소를 보내 드릴게요. 찾으시면 그곳으로 보내 주시나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-airport-baggage-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bên tôi sẽ liên hệ với chị khi có thông tin mới.",
+      "translation": "새로운 소식이 있으면 연락드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-airport-baggage-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Cảm ơn anh. Cho tôi xin mã hồ sơ được không?",
+      "translation": "감사합니다. 접수 번호를 받을 수 있을까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

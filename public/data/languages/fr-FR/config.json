@@ -255,6 +255,56 @@
           "description": "박물관 마지막 입장 시간 확인하기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/fr-FR/dialogues/tour.json",
           "count": 6
+        },
+        {
+          "id": "fr-dialogues-airport-baggage",
+          "title": "파손된 여행 가방 신고하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "파손된 여행 가방 신고하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/airport-baggage.json",
+          "count": 8
+        },
+        {
+          "id": "fr-dialogues-transport-change",
+          "title": "기차가 취소되었을 때 다음 열차 문의하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "교통",
+          "description": "기차가 취소되었을 때 다음 열차 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/transport-change.json",
+          "count": 6
+        },
+        {
+          "id": "fr-dialogues-hotel-problem",
+          "title": "난방이 작동하지 않는 객실 해결하기",
+          "level": "B2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "난방이 작동하지 않는 객실 해결하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/hotel-problem.json",
+          "count": 8
+        },
+        {
+          "id": "fr-dialogues-payment",
+          "title": "비접촉 결제와 영수증",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "통신·결제",
+          "description": "비접촉 결제와 영수증 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/payment.json",
+          "count": 6
+        },
+        {
+          "id": "fr-dialogues-pharmacy",
+          "title": "약국에서 목 통증 설명하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "병원·응급상황",
+          "description": "약국에서 목 통증 설명하기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
+          "path": "data/languages/fr-FR/dialogues/pharmacy.json",
+          "count": 6
         }
       ]
     }

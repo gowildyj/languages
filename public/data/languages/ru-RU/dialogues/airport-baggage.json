@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-airport-baggage",
+  "title": "수하물이 도착하지 않았을 때",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "수하물이 도착하지 않았을 때 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-airport-baggage-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Здравствуйте. Что случилось?",
+      "translation": "안녕하세요. 무슨 일이세요?",
+      "pronunciation": "zdrástvuyte. shto sluchílas'?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-airport-baggage-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Мой чемодан так и не появился на ленте.",
+      "translation": "제 여행 가방이 결국 수하물 벨트에 나오지 않았어요.",
+      "pronunciation": "moy chemodán tak i ne payavílsya na léntye.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-airport-baggage-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "У вас есть багажная бирка?",
+      "translation": "수하물표를 가지고 계세요?",
+      "pronunciation": "u vas yest' bagázhnaya bírka?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-airport-baggage-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, вот она. Чемодан чёрный, с красным ремнём.",
+      "translation": "네, 여기 있어요. 빨간색 끈이 달린 검은 가방이에요.",
+      "pronunciation": "da, vot aná. chemodán chórnyy, s krásnym remnyóm.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-airport-baggage-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Оформим заявление. Где вы остановились?",
+      "translation": "신고서를 작성하겠습니다. 어디에 묵으세요?",
+      "pronunciation": "afórmim zayavléniye. gde vy astanavílis'?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-airport-baggage-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "В гостинице в центре. Если чемодан найдут, его доставят туда?",
+      "translation": "시내 호텔이요. 가방을 찾으면 그곳으로 보내 주시나요?",
+      "pronunciation": "v gastínitse v tséntre. yésli chemodán naydút, yevó dastávyat tudá?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-airport-baggage-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Мы свяжемся с вами, как только появится информация.",
+      "translation": "소식이 들어오는 대로 연락드리겠습니다.",
+      "pronunciation": "my svyázhemsya s vámi, kak tól'ka payávitsya infarmátsiya.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-airport-baggage-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Спасибо. Можно получить номер заявления?",
+      "translation": "감사합니다. 신고 번호를 받을 수 있을까요?",
+      "pronunciation": "spasíba. mózhna paluchít' nómer zayavléniya?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

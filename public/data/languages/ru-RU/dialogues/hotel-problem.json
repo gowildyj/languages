@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-hotel-problem",
+  "title": "객실 와이파이 문제 해결하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "객실 와이파이 문제 해결하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-hotel-problem-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Стойка регистрации, слушаю вас.",
+      "translation": "프런트입니다. 말씀하세요.",
+      "pronunciation": "stóyka registrátsii, slúshayu vas.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-problem-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Я в номере 507. Телефон подключается к Wi-Fi, но интернет не работает.",
+      "translation": "507호인데 휴대폰이 와이파이에 연결되지만 인터넷이 안 돼요.",
+      "pronunciation": "ya v nómere pyat' nol' syem'. telefón padklyucháyetsya k vay-fáyu, no internét ne rabótayet.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-hotel-problem-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Вы пробовали отключиться от сети и подключиться снова?",
+      "translation": "네트워크 연결을 끊었다가 다시 연결해 보셨어요?",
+      "pronunciation": "vy próbavali atklyuchít'sya at setí i padklyuchít'sya snóva?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-problem-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Да, несколько раз. На ноутбуке та же проблема.",
+      "translation": "네, 여러 번이요. 노트북도 같은 문제예요.",
+      "pronunciation": "da, néskal'ka raz. na nautbúke ta zhe probléma.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-hotel-problem-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Я попрошу нашего специалиста проверить соединение.",
+      "translation": "담당자에게 연결 상태를 확인해 달라고 할게요.",
+      "pronunciation": "ya paprashú násheva spetsialísta pravérit' sayedinéniye.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-problem-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Мне нужно поработать сегодня вечером. Если проблему не удастся решить, где ещё можно подключиться?",
+      "translation": "오늘 저녁에 일을 해야 해요. 해결되지 않으면 어디에서 인터넷을 사용할 수 있나요?",
+      "pronunciation": "mnye núzhna parabótat' sevodnya vécheram. yésli problému ne udástsya reshít', gde yeshchó mózhna padklyuchít'sya?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-hotel-problem-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "В холле есть отдельная сеть для гостей.",
+      "translation": "로비에 투숙객용 별도 네트워크가 있어요.",
+      "pronunciation": "v khólle yest' atdél'naya syet' dlya gastéy.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-problem-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Понятно, спасибо. Пока поработаю там.",
+      "translation": "알겠습니다. 감사합니다. 일단 거기서 일할게요.",
+      "pronunciation": "panyátna, spasíba. paká parabótayu tam.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

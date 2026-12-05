@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-payment",
+  "title": "결제 수단과 영수증 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "결제 수단과 영수증 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-payment-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "С вас восемьсот рублей.",
+      "translation": "800루블입니다.",
+      "pronunciation": "s vas vasemsót rubléy.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-payment-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Можно оплатить картой?",
+      "translation": "카드로 결제할 수 있나요?",
+      "pronunciation": "mózhna aplatít' kártay?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-payment-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, попробуйте приложить карту.",
+      "translation": "네, 카드를 태그해 보세요.",
+      "pronunciation": "da, papróbuyte prilazhít' kártu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-payment-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Не получается. Можно наличными?",
+      "translation": "안 되네요. 현금으로 낼 수 있나요?",
+      "pronunciation": "ne palucháyetsya. mózhna nalíchnymi?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-payment-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Конечно. Вот ваша сдача.",
+      "translation": "물론이죠. 여기 거스름돈입니다.",
+      "pronunciation": "kanéshna. vot vásha zdácha.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-payment-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "И чек, пожалуйста.",
+      "translation": "영수증도 주세요.",
+      "pronunciation": "i chek, pazhálusta.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

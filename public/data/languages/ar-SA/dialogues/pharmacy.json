@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-pharmacy",
+  "title": "약국에서 피부 증상 상담하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "약국에서 피부 증상 상담하기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-pharmacy-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أهلًا، كيف يمكنني مساعدتكِ؟",
+      "translation": "안녕하세요. 무엇을 도와드릴까요?",
+      "pronunciation": "ahlan, kayfa yumkinunī musāʿadatuki?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-pharmacy-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أعاني من حكة في ذراعي منذ أمس.",
+      "translation": "어제부터 팔이 가려워요.",
+      "pronunciation": "uʿānī min ḥikka fī dhirāʿī mundhu ams.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-pharmacy-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل استخدمتِ منتجًا جديدًا على الجلد؟",
+      "translation": "피부에 새 제품을 사용하셨어요?",
+      "pronunciation": "hal istakhdamti muntajan jadīdan ʿalā al-jild?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-pharmacy-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، استخدمت كريمًا جديدًا.",
+      "translation": "네, 새로운 크림을 사용했어요.",
+      "pronunciation": "naʿam, istakhdamtu krīman jadīdan.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-pharmacy-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل لديكِ حساسية معروفة؟",
+      "translation": "알고 계신 알레르기가 있으세요?",
+      "pronunciation": "hal ladayki ḥasāsiyya maʿrūfa?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-pharmacy-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "لا أعلم. هل تنصحني بمراجعة طبيب؟",
+      "translation": "잘 모르겠어요. 의사 진료를 권하시나요?",
+      "pronunciation": "lā aʿlam. hal tanṣaḥunī bimurājaʿat ṭabīb?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

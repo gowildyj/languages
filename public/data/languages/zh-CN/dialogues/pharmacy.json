@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-pharmacy",
+  "title": "약국에서 목 아프고 콧물 난다고 말하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "약국에서 목 아프고 콧물 난다고 말하기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-pharmacy-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，您哪里不舒服？",
+      "translation": "안녕하세요. 어디가 불편하세요?",
+      "pronunciation": "nín hǎo, nín nǎli bù shūfu?",
+      "speaker": "약사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, nín nǎli bù shūfu?"
+      }
+    },
+    {
+      "id": "zh-dialogues-pharmacy-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我嗓子疼，还有点儿流鼻涕。",
+      "translation": "목이 아프고 콧물도 조금 나요.",
+      "pronunciation": "wǒ sǎngzi téng, hái yǒudiǎnr liú bítì.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ sǎngzi téng, hái yǒudiǎnr liú bítì."
+      }
+    },
+    {
+      "id": "zh-dialogues-pharmacy-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有几天了？发烧吗？",
+      "translation": "며칠 됐어요? 열은 나세요?",
+      "pronunciation": "yǒu jǐ tiān le? fāshāo ma?",
+      "speaker": "약사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu jǐ tiān le? fāshāo ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-pharmacy-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "从昨天开始的，好像没有发烧。",
+      "translation": "어제부터요. 열은 없는 것 같아요.",
+      "pronunciation": "cóng zuótiān kāishǐ de, hǎoxiàng méiyǒu fāshāo.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cóng zuótiān kāishǐ de, hǎoxiàng méiyǒu fāshāo."
+      }
+    },
+    {
+      "id": "zh-dialogues-pharmacy-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您对什么药过敏吗？",
+      "translation": "어떤 약에 알레르기가 있으세요?",
+      "pronunciation": "nín duì shénme yào guòmǐn ma?",
+      "speaker": "약사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín duì shénme yào guòmǐn ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-pharmacy-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "没有已知的药物过敏。您能给我推荐一下吗？",
+      "translation": "알고 있는 약물 알레르기는 없어요. 추천해 주실 수 있나요?",
+      "pronunciation": "méiyǒu yǐzhī de yàowù guòmǐn. nín néng gěi wǒ tuījiàn yíxià ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "méiyǒu yǐzhī de yàowù guòmǐn. nín néng gěi wǒ tuījiàn yíxià ma?"
+      }
+    }
+  ]
+}

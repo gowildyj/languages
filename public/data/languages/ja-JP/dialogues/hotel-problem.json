@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-hotel-problem",
+  "title": "금연 객실에서 담배 냄새가 날 때",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "금연 객실에서 담배 냄새가 날 때 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-hotel-problem-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "フロントでございます。",
+      "translation": "프런트입니다.",
+      "pronunciation": "furonto de gozaimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-problem-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "禁煙の部屋を予約したのですが、たばこのにおいがかなり気になります。",
+      "translation": "금연 객실을 예약했는데 담배 냄새가 꽤 신경 쓰여요.",
+      "pronunciation": "kinen no heya o yoyaku shita no desu ga, tabako no nioi ga kanari ki ni narimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-hotel-problem-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "大変申し訳ございません。お部屋番号を伺ってもよろしいですか。",
+      "translation": "대단히 죄송합니다. 객실 번호를 여쭤봐도 될까요?",
+      "pronunciation": "taihen mōshiwake gozaimasen. oheya bangō o ukagatte mo yoroshii desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-problem-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "四〇六号室です。できれば別の部屋に替えていただきたいです。",
+      "translation": "406호입니다. 가능하면 다른 방으로 바꿔 주셨으면 해요.",
+      "pronunciation": "yon zero roku gōshitsu desu. dekireba betsu no heya ni kaete itadakitai desu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-hotel-problem-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "同じタイプのお部屋に空きがございます。",
+      "translation": "같은 유형의 빈 객실이 있습니다.",
+      "pronunciation": "onaji taipu no oheya ni aki ga gozaimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-problem-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "追加料金はかかりませんか。",
+      "translation": "추가 요금은 없나요?",
+      "pronunciation": "tsuika ryōkin wa kakarimasen ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-hotel-problem-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "はい、無料で変更いたします。",
+      "translation": "네, 무료로 변경해 드리겠습니다.",
+      "pronunciation": "hai, muryō de henkō itashimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-problem-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ありがとうございます。それならお願いします。",
+      "translation": "감사합니다. 그렇다면 부탁드려요.",
+      "pronunciation": "arigatō gozaimasu. sore nara onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

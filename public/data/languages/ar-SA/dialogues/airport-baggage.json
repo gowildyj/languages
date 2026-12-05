@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-airport-baggage",
+  "title": "도착하지 않은 수하물 신고하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "도착하지 않은 수하물 신고하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-airport-baggage-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "كيف يمكنني مساعدتكِ؟",
+      "translation": "어떻게 도와드릴까요?",
+      "pronunciation": "kayfa yumkinunī musāʿadatuki?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-airport-baggage-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "لم تصل حقيبتي مع بقية الأمتعة.",
+      "translation": "제 가방이 다른 수하물과 함께 도착하지 않았어요.",
+      "pronunciation": "lam taṣil ḥaqībatī maʿa baqiyyat al-amtiʿa.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-airport-baggage-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل لديكِ بطاقة الأمتعة؟",
+      "translation": "수하물표가 있으세요?",
+      "pronunciation": "hal ladayki biṭāqat al-amtiʿa?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-airport-baggage-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، هذه هي. الحقيبة سوداء وكبيرة.",
+      "translation": "네, 여기 있어요. 검고 큰 가방입니다.",
+      "pronunciation": "naʿam, hādhihi hiya. al-ḥaqība sawdāʾ wa-kabīra.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-airport-baggage-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "سأسجل بلاغًا. أحتاج إلى عنوان إقامتكِ.",
+      "translation": "신고를 접수할게요. 숙소 주소가 필요해요.",
+      "pronunciation": "sa-usajjil balāghan. aḥtāj ilā ʿunwān iqāmatiki.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-airport-baggage-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل يمكن إرسال الحقيبة إلى الفندق عند العثور عليها؟",
+      "translation": "가방을 찾으면 호텔로 보내 주실 수 있나요?",
+      "pronunciation": "hal yumkin irsāl al-ḥaqība ilā al-funduq ʿinda al-ʿuthūr ʿalayhā?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-airport-baggage-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "سنتصل بكِ عندما تتوفر معلومات جديدة.",
+      "translation": "새로운 정보가 있으면 연락드리겠습니다.",
+      "pronunciation": "sanattaṣil biki ʿindamā tatawaffar maʿlūmāt jadīda.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-airport-baggage-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "شكرًا. هل يمكنني الحصول على رقم البلاغ؟",
+      "translation": "감사합니다. 신고 번호를 받을 수 있을까요?",
+      "pronunciation": "shukran. hal yumkinunī al-ḥuṣūl ʿalā raqm al-balāgh?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

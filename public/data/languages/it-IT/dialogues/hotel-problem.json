@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-hotel-problem",
+  "title": "샤워실 온수 문제 해결하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "샤워실 온수 문제 해결하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-hotel-problem-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Reception, buonasera. Mi dica pure.",
+      "translation": "프런트입니다. 안녕하세요. 말씀하세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-hotel-problem-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Sono nella camera 306. Non esce acqua calda dalla doccia.",
+      "translation": "306호에 있는데 샤워기에서 온수가 나오지 않아요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-hotel-problem-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Mi dispiace. Ha provato a lasciarla scorrere per qualche minuto?",
+      "translation": "죄송합니다. 몇 분 동안 물을 틀어 놓아 보셨나요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-hotel-problem-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Sì, ma continua a uscire fredda. Potrebbe mandare qualcuno a controllare?",
+      "translation": "네, 그런데 계속 찬물만 나와요. 직원을 보내 확인해 주실 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-hotel-problem-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Mandiamo subito un addetto. Ci vorranno circa dieci minuti.",
+      "translation": "직원을 바로 보내겠습니다. 약 10분 걸려요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-hotel-problem-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Se non si riesce a risolvere il problema, posso cambiare camera?",
+      "translation": "문제를 해결하지 못하면 방을 바꿀 수 있을까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-hotel-problem-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Certo, abbiamo un’altra camera della stessa categoria.",
+      "translation": "물론이죠. 같은 등급의 다른 객실이 있습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-hotel-problem-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "La ringrazio. Aspetto in camera.",
+      "translation": "감사합니다. 객실에서 기다릴게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}
