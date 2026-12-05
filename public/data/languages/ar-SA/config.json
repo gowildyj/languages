@@ -972,6 +972,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "ar-dialogues-shopping-discount",
+          "title": "마트에서 할인 상품의 적용 조건 확인하기",
+          "level": "A2",
+          "description": "마트에서 할인 상품의 적용 조건 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/shopping-discount.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ar-dialogues-shopping-compare",
+          "title": "대추야자 품종과 작은 포장 비교하기",
+          "level": "A2",
+          "description": "대추야자 품종과 작은 포장 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/shopping-compare.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ar-dialogues-market-ripeness",
+          "title": "시장에서 오늘 먹을 무화과 고르기",
+          "level": "A2",
+          "description": "시장에서 오늘 먹을 무화과 고르기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/market-ripeness.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ar-dialogues-food-label",
+          "title": "유제품의 날짜와 보관 조건 확인하기",
+          "level": "B1",
+          "description": "유제품의 날짜와 보관 조건 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/food-label.json",
+          "count": 8,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ar-dialogues-cosmetics-test",
+          "title": "향수 매장에서 우드 계열 향 비교하기",
+          "level": "B1",
+          "description": "향수 매장에서 우드 계열 향 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/cosmetics-test.json",
+          "count": 8,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

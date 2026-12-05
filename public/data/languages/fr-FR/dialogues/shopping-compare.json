@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-shopping-compare",
+  "title": "치즈 원산지와 소포장 상품 비교하기",
+  "level": "A2",
+  "description": "치즈 원산지와 소포장 상품 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "fr-dialogues-shopping-compare-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, vous cherchez un fromage en particulier ?",
+      "translation": "안녕하세요, 특정 치즈를 찾으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-shopping-compare-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Je voudrais comparer ces deux fromages de chèvre.",
+      "translation": "이 두 가지 염소치즈를 비교하고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-shopping-compare-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Celui-ci est fabriqué dans la région.",
+      "translation": "이건 이 지역에서 제조했어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-shopping-compare-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous l'avez en petit format ?",
+      "translation": "작은 포장으로도 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-shopping-compare-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, voici une portion individuelle.",
+      "translation": "네, 여기 1인분 소포장이 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-shopping-compare-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Parfait, je vais essayer celui-ci.",
+      "translation": "좋아요, 이걸 맛보고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

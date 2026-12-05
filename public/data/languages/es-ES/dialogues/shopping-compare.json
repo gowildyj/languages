@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-shopping-compare",
+  "title": "올리브유 용량과 원산지 비교하기",
+  "level": "A2",
+  "description": "올리브유 용량과 원산지 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "es-dialogues-shopping-compare-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hola, ¿buscas aceite de oliva?",
+      "translation": "안녕하세요, 올리브유를 찾으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-shopping-compare-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, ¿estos dos son virgen extra?",
+      "translation": "네, 이 둘 다 엑스트라 버진인가요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-shopping-compare-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, pero son de variedades distintas.",
+      "translation": "네, 하지만 품종이 달라요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-shopping-compare-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Dónde puedo ver el origen y el tamaño de la botella?",
+      "translation": "원산지와 병 용량은 어디서 확인하나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-shopping-compare-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "En la etiqueta de atrás.",
+      "translation": "뒷면 라벨에 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-shopping-compare-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Gracias, prefiero llevarme una botella pequeña.",
+      "translation": "감사합니다. 작은 병으로 살게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

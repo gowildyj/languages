@@ -990,6 +990,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "vi-dialogues-shopping-discount",
+          "title": "마트에서 하나 사면 하나 증정 행사 확인하기",
+          "level": "A2",
+          "description": "마트에서 하나 사면 하나 증정 행사 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/shopping-discount.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "vi-dialogues-shopping-compare",
+          "title": "커피 원산지와 소포장 제품 문의하기",
+          "level": "A2",
+          "description": "커피 원산지와 소포장 제품 문의하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/shopping-compare.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "vi-dialogues-market-ripeness",
+          "title": "시장에서 망고스틴 고르기",
+          "level": "A2",
+          "description": "시장에서 망고스틴 고르기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/market-ripeness.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "vi-dialogues-food-label",
+          "title": "요구르트의 제조일자와 보관 방법 확인하기",
+          "level": "B1",
+          "description": "요구르트의 제조일자와 보관 방법 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/food-label.json",
+          "count": 8,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "vi-dialogues-cosmetics-test",
+          "title": "화장품 매장에서 립 색상과 질감 확인하기",
+          "level": "B1",
+          "description": "화장품 매장에서 립 색상과 질감 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/cosmetics-test.json",
+          "count": 8,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

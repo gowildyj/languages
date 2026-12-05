@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-cosmetics-test",
+  "title": "화장품 매장에서 핸드크림 질감 비교하기",
+  "level": "B1",
+  "description": "화장품 매장에서 핸드크림 질감 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-cosmetics-test-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Какой крем для рук вы ищете?",
+      "translation": "어떤 핸드크림을 찾으세요?",
+      "pronunciation": "kakóy krem dlya ruk vy íshchete?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-cosmetics-test-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Лёгкий крем без сильного запаха.",
+      "translation": "향이 강하지 않은 가벼운 크림이요.",
+      "pronunciation": "lyógkiy krem bez síl'nogo zápakha.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-cosmetics-test-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Могу предложить эти два варианта.",
+      "translation": "이 두 가지를 추천해 드릴 수 있어요.",
+      "pronunciation": "mogú predlozhít' éti dva variánta.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-cosmetics-test-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Можно попробовать их на тыльной стороне ладони?",
+      "translation": "손등에 발라 봐도 될까요?",
+      "pronunciation": "mózhno popróbovat' ikh na týl'noy storoné ladóni?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-cosmetics-test-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Конечно, вот образцы для тестирования.",
+      "translation": "물론이죠, 여기 테스트용 샘플이 있어요.",
+      "pronunciation": "konéchno, vot obraztsý dlya testírovaniya.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-cosmetics-test-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Я ещё хотела бы посмотреть состав каждого крема.",
+      "translation": "각 크림의 성분도 보고 싶어요.",
+      "pronunciation": "ya yeshchó khotéla by posmotrét' sostáv kázhdogo kréma.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-cosmetics-test-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Состав указан на обратной стороне коробок.",
+      "translation": "성분은 상자 뒷면에 표시되어 있어요.",
+      "pronunciation": "sostáv ukázan na obrátnoy storoné koróbok.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-cosmetics-test-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Большое спасибо, сначала сравню их.",
+      "translation": "정말 감사합니다. 먼저 비교해 볼게요.",
+      "pronunciation": "bol'shóye spasíbo, snachála sravnyú ikh.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

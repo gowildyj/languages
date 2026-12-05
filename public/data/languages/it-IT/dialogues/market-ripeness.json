@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-market-ripeness",
+  "title": "샐러드용 토마토 고르기",
+  "level": "A2",
+  "description": "샐러드용 토마토 고르기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-market-ripeness-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buongiorno, che pomodori desidera?",
+      "translation": "안녕하세요, 어떤 토마토를 원하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-market-ripeness-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Mi servono dei pomodori per un'insalata.",
+      "translation": "샐러드용 토마토가 필요해요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-market-ripeness-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Questi sono maturi ma ancora sodi.",
+      "translation": "이것들은 익었지만 아직 단단해요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-market-ripeness-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Me ne dà mezzo chilo?",
+      "translation": "500그램 주시겠어요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-market-ripeness-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Certo, glieli peso subito.",
+      "translation": "물론이죠, 바로 무게를 재 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-market-ripeness-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Grazie mille.",
+      "translation": "정말 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

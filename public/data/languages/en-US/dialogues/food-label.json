@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-food-label",
+  "title": "냉장 식품의 날짜와 보관 방법 확인하기",
+  "level": "B1",
+  "description": "냉장 식품의 날짜와 보관 방법 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "en-dialogues-food-label-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Can I help you with the yogurt?",
+      "translation": "요구르트에 관해 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-label-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Yes, I'm trying to find the date on this container.",
+      "translation": "네, 이 용기의 날짜 표시를 찾고 있어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-label-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "It's printed on the lid, right here.",
+      "translation": "뚜껑에 인쇄되어 있어요, 바로 여기요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-label-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Does it say best by or use by?",
+      "translation": "품질유지기한인가요, 사용기한인가요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-label-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "This one says best by.",
+      "translation": "이 제품은 품질유지기한이라고 표시되어 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-label-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Does it need to stay refrigerated after I buy it?",
+      "translation": "구매한 뒤 냉장 보관해야 하나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-label-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "The label says to keep it refrigerated. Follow the storage instructions.",
+      "translation": "라벨에 냉장 보관하라고 적혀 있어요. 보관 안내를 따르세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-label-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Thanks, I'll check the label before I buy it.",
+      "translation": "감사합니다. 구매 전에 라벨을 확인할게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

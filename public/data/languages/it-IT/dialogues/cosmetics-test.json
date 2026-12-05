@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-cosmetics-test",
+  "title": "향수 매장에서 향 비교하기",
+  "level": "B1",
+  "description": "향수 매장에서 향 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-cosmetics-test-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Buongiorno, che tipo di profumo preferisce?",
+      "translation": "안녕하세요, 어떤 향수를 선호하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-cosmetics-test-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mi piacciono le fragranze fresche, non troppo dolci.",
+      "translation": "너무 달지 않고 상쾌한 향을 좋아해요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-cosmetics-test-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Le propongo due fragranze agrumate.",
+      "translation": "시트러스 계열 두 가지를 추천해 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-cosmetics-test-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Posso provarle sulle strisce di carta?",
+      "translation": "종이 시향지로 테스트해도 될까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-cosmetics-test-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Certamente, le preparo due strisce separate.",
+      "translation": "물론이죠, 시향지 두 장을 따로 준비할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-cosmetics-test-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vorrei aspettare un po' per capire come cambia il profumo.",
+      "translation": "향이 어떻게 변하는지 알 수 있도록 조금 기다리고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-cosmetics-test-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Faccia pure con calma, non c'è fretta.",
+      "translation": "천천히 하세요. 서두르지 않으셔도 돼요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-cosmetics-test-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Grazie, deciderò dopo averle confrontate.",
+      "translation": "감사합니다. 비교한 후 결정할게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

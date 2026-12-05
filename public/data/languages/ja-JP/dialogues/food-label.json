@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-food-label",
+  "title": "소비기한과 상미기한 표시 확인하기",
+  "level": "B1",
+  "description": "소비기한과 상미기한 표시 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-food-label-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "何かお探しですか。",
+      "translation": "무엇을 찾으세요?",
+      "pronunciation": "nanika osagashi desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-label-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "この商品の期限を確認したいのですが。",
+      "translation": "이 상품의 기한을 확인하고 싶은데요.",
+      "pronunciation": "kono shōhin no kigen o kakunin shitai no desu ga.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-label-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "袋の裏に印字されています。",
+      "translation": "봉투 뒷면에 인쇄되어 있습니다.",
+      "pronunciation": "fukuro no ura ni inji sarete imasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-label-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "これは消費期限ではなく、賞味期限ですね。",
+      "translation": "이건 소비기한이 아니라 상미기한이군요.",
+      "pronunciation": "kore wa shōhi kigen de wa naku, shōmi kigen desu ne.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-label-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい、そのように表示されています。",
+      "translation": "네, 그렇게 표시되어 있습니다.",
+      "pronunciation": "hai, sono yō ni hyōji sarete imasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-label-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "開封後の保存方法も書いてありますか。",
+      "translation": "개봉 후 보관 방법도 적혀 있나요?",
+      "pronunciation": "kaifūgo no hozon hōhō mo kaite arimasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-label-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "こちらの注意事項をご確認ください。",
+      "translation": "이쪽 주의 사항을 확인해 주세요.",
+      "pronunciation": "kochira no chūi jikō o gokakunin kudasai.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-label-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ありがとうございます。よく読んでから買います。",
+      "translation": "감사합니다. 잘 읽어 보고 구매할게요.",
+      "pronunciation": "arigatō gozaimasu. yoku yonde kara kaimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

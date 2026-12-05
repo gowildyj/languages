@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-shopping-compare",
+  "title": "커피 원산지와 소포장 제품 문의하기",
+  "level": "A2",
+  "description": "커피 원산지와 소포장 제품 문의하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-shopping-compare-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị muốn mua cà phê loại nào ạ?",
+      "translation": "어떤 커피를 사고 싶으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-shopping-compare-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hai loại này khác nhau thế nào anh?",
+      "translation": "이 두 가지는 어떻게 다른가요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-shopping-compare-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Loại này là cà phê từ Đà Lạt, còn loại kia từ Buôn Ma Thuột.",
+      "translation": "이건 달랏산 커피이고 다른 것은 부온마투옷산이에요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-shopping-compare-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Có gói nhỏ để uống thử không?",
+      "translation": "시험 삼아 마실 작은 포장도 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-shopping-compare-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ có, đây là gói một trăm gam.",
+      "translation": "네, 여기 100그램 포장입니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-shopping-compare-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng, cho tôi mỗi loại một gói.",
+      "translation": "네, 종류별로 한 팩씩 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-shopping-discount",
+  "title": "마트에서 할인 스티커와 적용 가격 확인하기",
+  "level": "A2",
+  "description": "마트에서 할인 스티커와 적용 가격 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-shopping-discount-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "いらっしゃいませ。何かお困りですか。",
+      "translation": "어서 오세요. 도움이 필요하세요?",
+      "pronunciation": "irasshaimase. nanika okomari desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-shopping-discount-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "このお弁当は二割引きですか。",
+      "translation": "이 도시락은 20퍼센트 할인인가요?",
+      "pronunciation": "kono obentō wa niwaribiki desu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-shopping-discount-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、このシールが付いている商品が対象です。",
+      "translation": "네, 이 스티커가 붙은 상품이 대상입니다.",
+      "pronunciation": "hai, kono shīru ga tsuite iru shōhin ga taishō desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-shopping-discount-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "レジで割引になりますか。",
+      "translation": "계산대에서 할인이 적용되나요?",
+      "pronunciation": "reji de waribiki ni narimasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-shopping-discount-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、そのままお持ちください。",
+      "translation": "네, 그대로 가져가시면 됩니다.",
+      "pronunciation": "hai, sono mama omochi kudasai.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-shopping-discount-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "わかりました。ありがとうございます。",
+      "translation": "알겠습니다. 감사합니다.",
+      "pronunciation": "wakarimashita. arigatō gozaimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

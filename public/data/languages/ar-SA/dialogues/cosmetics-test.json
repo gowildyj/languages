@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-cosmetics-test",
+  "title": "향수 매장에서 우드 계열 향 비교하기",
+  "level": "B1",
+  "description": "향수 매장에서 우드 계열 향 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-cosmetics-test-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ما نوع العطور الذي تفضلينه؟",
+      "translation": "어떤 종류의 향수를 선호하세요?",
+      "pronunciation": "mā nawʿ al-ʿuṭūr alladhī tufaḍḍilīnahu?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-cosmetics-test-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "أحب الروائح الخشبية، لكنني أريد عطرًا خفيفًا.",
+      "translation": "우디 계열을 좋아하지만 가벼운 향수를 원해요.",
+      "pronunciation": "uḥibbu ar-rawāʾiḥ al-khashabiyya, lākinnanī urīdu ʿiṭran khafīfan.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-cosmetics-test-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "يمكنكِ تجربة هذين العطرين.",
+      "translation": "이 두 향수를 시험해 보실 수 있어요.",
+      "pronunciation": "yumkinuki tajribat hādhayn al-ʿiṭrayn.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-cosmetics-test-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل يمكنني تجربتهما على شريطين ورقيين منفصلين؟",
+      "translation": "별도의 종이 시향지 두 장에 테스트해 봐도 될까요?",
+      "pronunciation": "hal yumkinunī tajribatuhumā ʿalā sharīṭayn waraqiyyayn munfaṣilayn?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-cosmetics-test-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "بالطبع، سأحضرهما لكِ.",
+      "translation": "물론이죠, 준비해 드릴게요.",
+      "pronunciation": "biṭ-ṭabʿ, sa-uḥḍiruhumā laki.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-cosmetics-test-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "أريد أن أنتظر قليلًا قبل أن أختار.",
+      "translation": "고르기 전에 조금 기다리고 싶어요.",
+      "pronunciation": "urīdu an antaẓira qalīlan qabla an akhtār.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-cosmetics-test-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "خذي وقتكِ، ويمكنكِ مقارنة الرائحتين.",
+      "translation": "천천히 하세요. 두 향을 비교하실 수 있어요.",
+      "pronunciation": "khudhī waqtaki, wa-yumkinuki muqāranat ar-rāʾiḥatayn.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-cosmetics-test-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "شكرًا، أريد اختيار عطر يناسب الاستخدام اليومي.",
+      "translation": "감사합니다. 일상적으로 사용하기 좋은 향수를 고르고 싶어요.",
+      "pronunciation": "shukran, urīdu ikhtiyār ʿiṭr yunāsib al-istikhdām al-yawmī.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

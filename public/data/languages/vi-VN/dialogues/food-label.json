@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-food-label",
+  "title": "요구르트의 제조일자와 보관 방법 확인하기",
+  "level": "B1",
+  "description": "요구르트의 제조일자와 보관 방법 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-food-label-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị đang tìm thông tin gì trên hộp sữa chua ạ?",
+      "translation": "요구르트 용기에서 어떤 정보를 찾고 계세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-label-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi muốn xem ngày sản xuất và hạn sử dụng.",
+      "translation": "제조일자와 사용기한을 확인하고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-food-label-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hai ngày này được in trên nắp hộp.",
+      "translation": "두 날짜는 용기 뚜껑에 인쇄되어 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-label-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "À, còn hướng dẫn bảo quản ở đâu anh?",
+      "translation": "아, 보관 방법은 어디에 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-food-label-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ở mặt bên của hộp, cạnh bảng thành phần.",
+      "translation": "용기 옆면의 성분표 옆에 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-label-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi muốn đọc cả hướng dẫn sau khi mở nắp.",
+      "translation": "개봉 후 안내도 읽고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-food-label-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dạ, chị xem phần chữ nhỏ ở đây nhé.",
+      "translation": "네, 여기 작은 글씨 부분을 보세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-label-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Cảm ơn anh, tôi sẽ kiểm tra kỹ trước khi mua.",
+      "translation": "감사합니다. 구매하기 전에 잘 확인할게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

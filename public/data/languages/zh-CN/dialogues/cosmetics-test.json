@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-cosmetics-test",
+  "title": "화장품 매장에서 립스틱 색상 시험하기",
+  "level": "B1",
+  "description": "화장품 매장에서 립스틱 색상 시험하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-cosmetics-test-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您好，想看看什么产品？",
+      "translation": "안녕하세요, 어떤 제품을 보고 싶으세요?",
+      "pronunciation": "nín hǎo, xiǎng kànkan shénme chǎnpǐn?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, xiǎng kànkan shénme chǎnpǐn?"
+      }
+    },
+    {
+      "id": "zh-dialogues-cosmetics-test-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我想找一支日常用的口红，颜色自然一点儿。",
+      "translation": "일상적으로 쓸 자연스러운 색의 립스틱을 찾고 있어요.",
+      "pronunciation": "wǒ xiǎng zhǎo yì zhī rìcháng yòng de kǒuhóng, yánsè zìrán yìdiǎnr.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiǎng zhǎo yì zhī rìcháng yòng de kǒuhóng, yánsè zìrán yìdiǎnr."
+      }
+    },
+    {
+      "id": "zh-dialogues-cosmetics-test-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您可以看看这两个色号。",
+      "translation": "이 두 가지 색상 번호를 보세요.",
+      "pronunciation": "nín kěyǐ kànkan zhè liǎng ge sèhào.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín kěyǐ kànkan zhè liǎng ge sèhào."
+      }
+    },
+    {
+      "id": "zh-dialogues-cosmetics-test-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "有一次性的试妆工具吗？我想在手上试一下。",
+      "translation": "일회용 테스트 도구가 있나요? 손에 시험해 보고 싶어요.",
+      "pronunciation": "yǒu yícìxìng de shìzhuāng gōngjù ma? wǒ xiǎng zài shǒu shàng shì yíxià.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu yícìxìng de shìzhuāng gōngjù ma? wǒ xiǎng zài shǒu shàng shì yíxià."
+      }
+    },
+    {
+      "id": "zh-dialogues-cosmetics-test-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "有的，我给您拿两个干净的。",
+      "translation": "네, 깨끗한 것 두 개 가져다드릴게요.",
+      "pronunciation": "yǒu de, wǒ gěi nín ná liǎng ge gānjìng de.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu de, wǒ gěi nín ná liǎng ge gānjìng de."
+      }
+    },
+    {
+      "id": "zh-dialogues-cosmetics-test-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "这两支的质地有什么区别？",
+      "translation": "이 두 제품의 질감은 어떤 차이가 있나요?",
+      "pronunciation": "zhè liǎng zhī de zhìdì yǒu shénme qūbié?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhè liǎng zhī de zhìdì yǒu shénme qūbié?"
+      }
+    },
+    {
+      "id": "zh-dialogues-cosmetics-test-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "这一支是哑光的，另一支更有光泽。",
+      "translation": "이건 매트하고 다른 것은 윤기가 더 있어요.",
+      "pronunciation": "zhè yì zhī shì yǎguāng de, lìng yì zhī gèng yǒu guāngzé.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhè yì zhī shì yǎguāng de, lìng yì zhī gèng yǒu guāngzé."
+      }
+    },
+    {
+      "id": "zh-dialogues-cosmetics-test-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好的，我比较一下再决定。",
+      "translation": "네, 비교한 뒤 결정할게요.",
+      "pronunciation": "hǎo de, wǒ bǐjiào yíxià zài juédìng.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, wǒ bǐjiào yíxià zài juédìng."
+      }
+    }
+  ]
+}

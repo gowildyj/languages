@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-cosmetics-test",
+  "title": "드럭스토어에서 선크림 사용감 비교하기",
+  "level": "B1",
+  "description": "드럭스토어에서 선크림 사용감 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-cosmetics-test-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "どのような日焼け止めをお探しですか。",
+      "translation": "어떤 자외선 차단제를 찾으세요?",
+      "pronunciation": "dono yō na hiyakedome o osagashi desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-cosmetics-test-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "べたつかないものがいいです。",
+      "translation": "끈적이지 않는 것이 좋아요.",
+      "pronunciation": "betatsukanai mono ga ii desu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-cosmetics-test-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "こちらの二種類はいかがですか。",
+      "translation": "이 두 종류는 어떠세요?",
+      "pronunciation": "kochira no nishurui wa ikaga desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-cosmetics-test-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "手の甲で試してもいいですか。",
+      "translation": "손등에 테스트해 봐도 될까요?",
+      "pronunciation": "te no kō de tameshite mo ii desu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-cosmetics-test-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい、こちらのサンプルをお使いください。",
+      "translation": "네, 이 샘플을 사용해 주세요.",
+      "pronunciation": "hai, kochira no sanpuru o otsukai kudasai.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-cosmetics-test-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "香料が入っているかどうかも確認したいです。",
+      "translation": "향료가 들어 있는지도 확인하고 싶어요.",
+      "pronunciation": "kōryō ga haitte iru ka dō ka mo kakunin shitai desu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-cosmetics-test-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "成分表示はこちらにございます。",
+      "translation": "성분 표시는 이쪽에 있습니다.",
+      "pronunciation": "seibun hyōji wa kochira ni gozaimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-cosmetics-test-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ありがとうございます。比べてから決めます。",
+      "translation": "감사합니다. 비교한 뒤 결정할게요.",
+      "pronunciation": "arigatō gozaimasu. kurabete kara kimemasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

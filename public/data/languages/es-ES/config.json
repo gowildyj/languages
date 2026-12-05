@@ -981,6 +981,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "es-dialogues-shopping-discount",
+          "title": "마트에서 세 개 구매 할인 묻기",
+          "level": "A2",
+          "description": "마트에서 세 개 구매 할인 묻기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/es-ES/dialogues/shopping-discount.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "es-dialogues-shopping-compare",
+          "title": "올리브유 용량과 원산지 비교하기",
+          "level": "A2",
+          "description": "올리브유 용량과 원산지 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/es-ES/dialogues/shopping-compare.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "es-dialogues-market-ripeness",
+          "title": "시장에서 멜론 고르기",
+          "level": "A2",
+          "description": "시장에서 멜론 고르기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/es-ES/dialogues/market-ripeness.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "es-dialogues-food-label",
+          "title": "냉장 식품의 소비기한과 보관 표시 읽기",
+          "level": "B1",
+          "description": "냉장 식품의 소비기한과 보관 표시 읽기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/es-ES/dialogues/food-label.json",
+          "count": 8,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "es-dialogues-cosmetics-test",
+          "title": "립스틱 색상 비교하고 테스트하기",
+          "level": "B1",
+          "description": "립스틱 색상 비교하고 테스트하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/es-ES/dialogues/cosmetics-test.json",
+          "count": 8,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

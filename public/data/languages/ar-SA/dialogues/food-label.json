@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-food-label",
+  "title": "유제품의 날짜와 보관 조건 확인하기",
+  "level": "B1",
+  "description": "유제품의 날짜와 보관 조건 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-food-label-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل تحتاجين إلى مساعدة في قراءة الملصق؟",
+      "translation": "라벨을 읽는 데 도움이 필요하세요?",
+      "pronunciation": "hal taḥtājīna ilā musāʿada fī qirāʾat al-mulṣaq?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-label-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، أبحث عن تاريخ انتهاء الصلاحية.",
+      "translation": "네, 유효기한 표시를 찾고 있어요.",
+      "pronunciation": "naʿam, abḥathu ʿan tārīkh intihāʾ aṣ-ṣalāḥiyya.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-food-label-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "إنه مطبوع على غطاء العبوة.",
+      "translation": "용기 뚜껑에 인쇄되어 있어요.",
+      "pronunciation": "innahu maṭbūʿ ʿalā ghiṭāʾ al-ʿubwa.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-label-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "وأين توجد تعليمات التخزين؟",
+      "translation": "보관 안내는 어디에 있나요?",
+      "pronunciation": "wa-ayna tūjad taʿlīmāt at-takhzīn?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-food-label-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "على الجانب، بجانب قائمة المكونات.",
+      "translation": "옆면의 성분 목록 옆에 있어요.",
+      "pronunciation": "ʿalā al-jānib, bijānib qāʾimat al-mukawwināt.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-label-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "أريد التأكد أيضًا من تعليمات ما بعد الفتح.",
+      "translation": "개봉 후 안내도 확인하고 싶어요.",
+      "pronunciation": "urīdu at-taʾakkud ayḍan min taʿlīmāt mā baʿda al-fatḥ.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-food-label-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "اقرئي هذا الجزء من الملصق، من فضلكِ.",
+      "translation": "라벨의 이 부분을 읽어 보세요.",
+      "pronunciation": "iqraʾī hādhā al-juzʾ min al-mulṣaq, min faḍliki.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-label-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "شكرًا، سأراجع التعليمات قبل الشراء.",
+      "translation": "감사합니다. 구매 전에 안내를 확인할게요.",
+      "pronunciation": "shukran, sa-urājiʿ at-taʿlīmāt qabla ash-shirāʾ.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

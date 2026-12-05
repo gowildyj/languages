@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-shopping-compare",
+  "title": "파스타 종류와 작은 포장 비교하기",
+  "level": "A2",
+  "description": "파스타 종류와 작은 포장 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-shopping-compare-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buongiorno, cerca un tipo di pasta?",
+      "translation": "안녕하세요, 어떤 파스타를 찾으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-shopping-compare-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vorrei una pasta corta. Queste due sono uguali?",
+      "translation": "짧은 파스타를 원해요. 이 둘은 같은 제품인가요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-shopping-compare-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sono entrambe penne, ma questa è integrale.",
+      "translation": "둘 다 펜네인데 이건 통밀이에요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-shopping-compare-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Avete anche confezioni da duecentocinquanta grammi?",
+      "translation": "250그램 포장도 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-shopping-compare-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, guardi sullo scaffale qui sotto.",
+      "translation": "네, 바로 아래 진열대를 보세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-shopping-compare-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Perfetto, prendo questa confezione.",
+      "translation": "좋아요, 이 포장으로 할게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

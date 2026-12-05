@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-food-label",
+  "title": "케피르의 유효기한과 보관 방법 확인하기",
+  "level": "B1",
+  "description": "케피르의 유효기한과 보관 방법 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-food-label-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Вам помочь найти информацию на упаковке?",
+      "translation": "포장에 표시된 정보를 찾는 것을 도와드릴까요?",
+      "pronunciation": "vam pomóch' naytí informátsiyu na upakóvke?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-label-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, я ищу срок годности этого кефира.",
+      "translation": "네, 이 케피르의 유효기한을 찾고 있어요.",
+      "pronunciation": "da, ya ishchú srok gódnosti étogo kefíra.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-label-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Дата напечатана на крышке.",
+      "translation": "날짜는 뚜껑에 인쇄되어 있어요.",
+      "pronunciation": "dáta napechátana na krýshke.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-label-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "А где указаны условия хранения?",
+      "translation": "보관 조건은 어디에 표시되어 있나요?",
+      "pronunciation": "a gde ukázany uslóviya khranéniya?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-label-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "На этикетке рядом с составом.",
+      "translation": "라벨의 성분 목록 옆에 있어요.",
+      "pronunciation": "na etikétke ryádom s sostávom.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-label-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Хочу ещё проверить, как хранить продукт после вскрытия упаковки.",
+      "translation": "개봉 후 제품을 어떻게 보관해야 하는지도 확인하고 싶어요.",
+      "pronunciation": "khochú yeshchó provérit', kak khranít' prodúkt pósle vskrýtiya upakóvki.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-label-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Посмотрите вот этот раздел этикетки.",
+      "translation": "라벨의 이 부분을 보세요.",
+      "pronunciation": "posmotríte vot étot razdél etikétki.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-label-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Спасибо, я прочитаю всё перед покупкой.",
+      "translation": "감사합니다. 구매 전에 모두 읽어 볼게요.",
+      "pronunciation": "spasíbo, ya prochitáyu vsyo péred pokúpkoy.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

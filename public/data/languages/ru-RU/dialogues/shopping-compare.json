@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-shopping-compare",
+  "title": "메밀의 포장 용량과 원산지 비교하기",
+  "level": "A2",
+  "description": "메밀의 포장 용량과 원산지 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-shopping-compare-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вы ищете гречку?",
+      "translation": "메밀을 찾으세요?",
+      "pronunciation": "vy íshchete gréchku?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-shopping-compare-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, чем отличаются эти две упаковки?",
+      "translation": "네, 이 두 포장은 어떤 차이가 있나요?",
+      "pronunciation": "da, chem otlicháyutsya éti dve upakóvki?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-shopping-compare-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "У них разные производители и вес.",
+      "translation": "제조사와 무게가 달라요.",
+      "pronunciation": "u nikh ráznyye proizvodíteli i ves.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-shopping-compare-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Где указана страна происхождения?",
+      "translation": "원산지는 어디에 표시되어 있나요?",
+      "pronunciation": "gde ukázana straná proiskhozhdéniya?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-shopping-compare-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Посмотрите на обратной стороне упаковки.",
+      "translation": "포장 뒷면을 보세요.",
+      "pronunciation": "posmotríte na obrátnoy storoné upakóvki.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-shopping-compare-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Спасибо, возьму маленькую упаковку.",
+      "translation": "감사합니다. 작은 포장으로 살게요.",
+      "pronunciation": "spasíbo, voz'mú málen'kuyu upakóvku.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

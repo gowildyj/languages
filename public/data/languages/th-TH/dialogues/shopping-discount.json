@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-shopping-discount",
+  "title": "마트에서 하나 사면 하나 증정 행사 확인하기",
+  "level": "A2",
+  "description": "마트에서 하나 사면 하나 증정 행사 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-shopping-discount-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีอะไรให้ช่วยไหมครับ",
+      "translation": "무엇을 도와드릴까요?",
+      "pronunciation": "mii a-rai hâi chûai mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-shopping-discount-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "อันนี้ซื้อหนึ่งแถมหนึ่งใช่ไหมคะ",
+      "translation": "이건 하나 사면 하나를 주는 거죠?",
+      "pronunciation": "an níi sʉ́ʉ nʉ̀ng thɛ̌ɛm nʉ̀ng châi mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-shopping-discount-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ใช่ครับ เฉพาะสินค้าที่มีป้ายนี้",
+      "translation": "네, 이 표시가 붙은 상품만 해당됩니다.",
+      "pronunciation": "châi khráp, chà-phɔ́ sǐn-kháa thîi mii bpâai níi",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-shopping-discount-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เลือกรสต่างกันได้ไหมคะ",
+      "translation": "다른 맛으로 골라도 되나요?",
+      "pronunciation": "lʉ̂ak rót dtàang kan dâi mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-shopping-discount-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ ถ้าอยู่ในรายการเดียวกัน",
+      "translation": "네, 같은 행사 대상이면 돼요.",
+      "pronunciation": "dâi khráp, thâa yùu nai raai-gaan diao kan",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-shopping-discount-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "งั้นเอาสองห่อนี้ค่ะ",
+      "translation": "그럼 이 두 팩으로 할게요.",
+      "pronunciation": "ngán ao sɔ̌ɔng hɔ̀ɔ níi khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-market-ripeness",
+  "title": "시장에서 오늘 먹을 무화과 고르기",
+  "level": "A2",
+  "description": "시장에서 오늘 먹을 무화과 고르기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-market-ripeness-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تريدين بعض الفاكهة؟",
+      "translation": "과일을 원하세요?",
+      "pronunciation": "hal turīdīna baʿḍ al-fākiha?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-market-ripeness-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أريد تينًا ناضجًا لليوم.",
+      "translation": "오늘 먹을 잘 익은 무화과를 원해요.",
+      "pronunciation": "urīdu tīnan nāḍijan lil-yawm.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-market-ripeness-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هذه الثمار ناضجة وطرية.",
+      "translation": "이 과일들은 잘 익었고 부드러워요.",
+      "pronunciation": "hādhihi ath-thimār nāḍija wa-ṭariyya.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-market-ripeness-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل يمكنك اختيار خمس حبات لي؟",
+      "translation": "다섯 개 골라 주실 수 있나요?",
+      "pronunciation": "hal yumkinuka ikhtiyār khams ḥabbāt lī?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-market-ripeness-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "بالطبع، سأزنها لكِ الآن.",
+      "translation": "물론이죠, 지금 무게를 재 드릴게요.",
+      "pronunciation": "biṭ-ṭabʿ, sa-azinuhā laki al-ān.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-market-ripeness-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "شكرًا، كم السعر الإجمالي؟",
+      "translation": "감사합니다. 총 얼마인가요?",
+      "pronunciation": "shukran, kam as-siʿr al-ijmālī?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

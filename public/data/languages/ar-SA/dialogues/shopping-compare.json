@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-shopping-compare",
+  "title": "대추야자 품종과 작은 포장 비교하기",
+  "level": "A2",
+  "description": "대추야자 품종과 작은 포장 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-shopping-compare-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أي نوع من التمر تفضلين؟",
+      "translation": "어떤 종류의 대추야자를 선호하세요?",
+      "pronunciation": "ayyu nawʿ min at-tamr tufaḍḍilīn?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-shopping-compare-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ما الفرق بين هذين النوعين؟",
+      "translation": "이 두 품종의 차이가 뭐예요?",
+      "pronunciation": "mā al-farq bayna hādhayn an-nawʿayn?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-shopping-compare-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هذا طري، والآخر أقل حلاوة.",
+      "translation": "이건 부드럽고 다른 것은 덜 달아요.",
+      "pronunciation": "hādhā ṭarī, wal-ākhar aqall ḥalāwa.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-shopping-compare-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل لديكم عبوات صغيرة من النوعين؟",
+      "translation": "두 품종 모두 작은 포장이 있나요?",
+      "pronunciation": "hal ladaykum ʿubwāt ṣaghīra min an-nawʿayn?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-shopping-compare-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، هذه العبوات الصغيرة.",
+      "translation": "네, 여기 작은 포장들이 있습니다.",
+      "pronunciation": "naʿam, hādhihi al-ʿubwāt aṣ-ṣaghīra.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-shopping-compare-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ممتاز، سآخذ واحدة من كل نوع.",
+      "translation": "좋아요, 종류별로 하나씩 살게요.",
+      "pronunciation": "mumtāz, sa-ākhudhu wāḥida min kull nawʿ.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

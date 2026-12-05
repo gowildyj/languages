@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-shopping-discount",
+  "title": "마트에서 두 번째 상품 반값 행사 확인하기",
+  "level": "A2",
+  "description": "마트에서 두 번째 상품 반값 행사 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-shopping-discount-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，有什么需要帮忙的吗？",
+      "translation": "안녕하세요, 무엇을 도와드릴까요?",
+      "pronunciation": "nín hǎo, yǒu shénme xūyào bāngmáng de ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, yǒu shénme xūyào bāngmáng de ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-discount-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "这个写着第二件半价，是吗？",
+      "translation": "이거 두 번째 상품이 반값이라고 쓰여 있죠?",
+      "pronunciation": "zhège xiězhe dì èr jiàn bànjià, shì ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhège xiězhe dì èr jiàn bànjià, shì ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-discount-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "对，这几个口味都参加活动。",
+      "translation": "네, 이 맛들은 모두 행사에 포함돼요.",
+      "pronunciation": "duì, zhè jǐ ge kǒuwèi dōu cānjiā huódòng.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, zhè jǐ ge kǒuwèi dōu cānjiā huódòng."
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-discount-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "那我可以选两个不同的口味吗？",
+      "translation": "그럼 서로 다른 맛 두 개를 골라도 되나요?",
+      "pronunciation": "nà wǒ kěyǐ xuǎn liǎng ge bùtóng de kǒuwèi ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà wǒ kěyǐ xuǎn liǎng ge bùtóng de kǒuwèi ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-discount-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "可以，不用选一样的。",
+      "translation": "네, 같은 맛을 고르지 않아도 돼요.",
+      "pronunciation": "kěyǐ, bú yòng xuǎn yíyàng de.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, bú yòng xuǎn yíyàng de."
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-discount-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，那我拿这两包。",
+      "translation": "네, 그럼 이 두 봉지로 할게요.",
+      "pronunciation": "hǎo, nà wǒ ná zhè liǎng bāo.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, nà wǒ ná zhè liǎng bāo."
+      }
+    }
+  ]
+}

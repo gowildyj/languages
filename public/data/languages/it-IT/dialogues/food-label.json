@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-food-label",
+  "title": "신선 파스타 보관 방법과 기한 표시 확인하기",
+  "level": "B1",
+  "description": "신선 파스타 보관 방법과 기한 표시 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-food-label-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ha bisogno di aiuto con la pasta fresca?",
+      "translation": "신선 파스타에 관해 도움이 필요하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-label-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, vorrei controllare la data di scadenza.",
+      "translation": "네, 소비기한을 확인하고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-food-label-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "È stampata sul retro della confezione.",
+      "translation": "포장 뒷면에 인쇄되어 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-label-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "E la temperatura di conservazione dov'è indicata?",
+      "translation": "보관 온도는 어디에 표시되어 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-food-label-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Qui, accanto alle informazioni nutrizionali.",
+      "translation": "여기, 영양정보 옆에 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-label-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ci sono anche istruzioni per dopo l'apertura?",
+      "translation": "개봉 후 안내도 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-food-label-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, legga questa parte dell'etichetta.",
+      "translation": "네, 라벨의 이 부분을 읽어 보세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-label-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Grazie, controllerò tutte le indicazioni prima dell'acquisto.",
+      "translation": "감사합니다. 구매 전에 모든 안내를 확인할게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

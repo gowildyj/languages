@@ -1608,6 +1608,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "zh-dialogues-shopping-discount",
+          "title": "마트에서 두 번째 상품 반값 행사 확인하기",
+          "level": "A2",
+          "description": "마트에서 두 번째 상품 반값 행사 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/shopping-discount.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "zh-dialogues-shopping-compare",
+          "title": "차의 원산지와 소포장 제품 문의하기",
+          "level": "A2",
+          "description": "차의 원산지와 소포장 제품 문의하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/shopping-compare.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "zh-dialogues-market-ripeness",
+          "title": "시장에서 오늘 먹을 망고 고르기",
+          "level": "A2",
+          "description": "시장에서 오늘 먹을 망고 고르기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/market-ripeness.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "zh-dialogues-food-label",
+          "title": "식품 포장의 생산일자와 보관 조건 확인하기",
+          "level": "B1",
+          "description": "식품 포장의 생산일자와 보관 조건 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/food-label.json",
+          "count": 8,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "zh-dialogues-cosmetics-test",
+          "title": "화장품 매장에서 립스틱 색상 시험하기",
+          "level": "B1",
+          "description": "화장품 매장에서 립스틱 색상 시험하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/cosmetics-test.json",
+          "count": 8,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

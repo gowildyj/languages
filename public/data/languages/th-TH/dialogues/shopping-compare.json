@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-shopping-compare",
+  "title": "태국 카레 페이스트의 맛과 포장 크기 비교하기",
+  "level": "A2",
+  "description": "태국 카레 페이스트의 맛과 포장 크기 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-shopping-compare-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "กำลังหาพริกแกงอยู่หรือครับ",
+      "translation": "카레 페이스트를 찾고 계세요?",
+      "pronunciation": "gam-lang hǎa phrík-gɛɛng yùu rʉ̌ʉ khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-shopping-compare-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ค่ะ สองแบบนี้ต่างกันยังไงคะ",
+      "translation": "네, 이 두 가지는 어떻게 다른가요?",
+      "pronunciation": "khâ, sɔ̌ɔng bɛ̀ɛp níi dtàang kan yang-ngai khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-shopping-compare-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "อันนี้พริกแกงเขียวหวาน อีกอันพริกแกงแดงครับ",
+      "translation": "이건 그린카레 페이스트이고 다른 건 레드카레 페이스트예요.",
+      "pronunciation": "an níi phrík-gɛɛng khǐiao-wǎan, ìik an phrík-gɛɛng dɛɛng khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-shopping-compare-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีแบบซองเล็กไหมคะ",
+      "translation": "작은 봉지 제품도 있나요?",
+      "pronunciation": "mii bɛ̀ɛp sɔɔng lék mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-shopping-compare-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีครับ อยู่ตรงชั้นด้านล่าง",
+      "translation": "네, 아래 진열대에 있어요.",
+      "pronunciation": "mii khráp, yùu dtrong chán dâan lâang",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-shopping-compare-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขออย่างละซองค่ะ",
+      "translation": "종류별로 한 봉지씩 주세요.",
+      "pronunciation": "khɔ̌ɔ yàang lá sɔɔng khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

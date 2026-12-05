@@ -981,6 +981,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "it-dialogues-shopping-discount",
+          "title": "슈퍼에서 멤버십 할인 여부 확인하기",
+          "level": "A2",
+          "description": "슈퍼에서 멤버십 할인 여부 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/it-IT/dialogues/shopping-discount.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "it-dialogues-shopping-compare",
+          "title": "파스타 종류와 작은 포장 비교하기",
+          "level": "A2",
+          "description": "파스타 종류와 작은 포장 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/it-IT/dialogues/shopping-compare.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "it-dialogues-market-ripeness",
+          "title": "샐러드용 토마토 고르기",
+          "level": "A2",
+          "description": "샐러드용 토마토 고르기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/it-IT/dialogues/market-ripeness.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "it-dialogues-food-label",
+          "title": "신선 파스타 보관 방법과 기한 표시 확인하기",
+          "level": "B1",
+          "description": "신선 파스타 보관 방법과 기한 표시 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/it-IT/dialogues/food-label.json",
+          "count": 8,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "it-dialogues-cosmetics-test",
+          "title": "향수 매장에서 향 비교하기",
+          "level": "B1",
+          "description": "향수 매장에서 향 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/it-IT/dialogues/cosmetics-test.json",
+          "count": 8,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

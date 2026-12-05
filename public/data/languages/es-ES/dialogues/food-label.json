@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-food-label",
+  "title": "냉장 식품의 소비기한과 보관 표시 읽기",
+  "level": "B1",
+  "description": "냉장 식품의 소비기한과 보관 표시 읽기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "es-dialogues-food-label-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hola, ¿necesita ayuda?",
+      "translation": "안녕하세요, 도움이 필요하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-label-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sí, no encuentro la fecha de caducidad de este gazpacho.",
+      "translation": "네, 이 가스파초의 소비기한을 못 찾겠어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-food-label-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Está impresa en la parte superior del envase.",
+      "translation": "용기 윗부분에 인쇄되어 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-label-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Y dónde indica cómo conservarlo?",
+      "translation": "보관 방법은 어디에 표시되어 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-food-label-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "En el lateral, junto a los ingredientes.",
+      "translation": "옆면의 재료 목록 옆에 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-label-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Quiero comprobar también las instrucciones una vez abierto.",
+      "translation": "개봉 후 안내도 확인하고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-food-label-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Aquí tiene toda la información del fabricante.",
+      "translation": "여기에 제조사의 모든 정보가 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-label-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Muchas gracias. Voy a leerla antes de comprarlo.",
+      "translation": "감사합니다. 구매하기 전에 읽어 볼게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

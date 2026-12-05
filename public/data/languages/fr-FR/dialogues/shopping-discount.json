@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-shopping-discount",
+  "title": "슈퍼에서 할인 행사 적용 조건 묻기",
+  "level": "A2",
+  "description": "슈퍼에서 할인 행사 적용 조건 묻기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "fr-dialogues-shopping-discount-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, vous avez une question sur la promotion ?",
+      "translation": "안녕하세요, 할인 행사에 관해 궁금하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-shopping-discount-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, le deuxième paquet est à moitié prix ?",
+      "translation": "네, 두 번째 팩은 반값인가요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-shopping-discount-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, si vous achetez deux paquets de la même gamme.",
+      "translation": "네, 같은 제품군에서 두 팩을 구매하시면요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-shopping-discount-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Je peux prendre deux parfums différents ?",
+      "translation": "서로 다른 맛으로 사도 되나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-shopping-discount-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, ceux qui portent cette étiquette.",
+      "translation": "네, 이 표시가 붙은 제품들이요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-shopping-discount-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Très bien, je prends ceux-là.",
+      "translation": "좋습니다, 이걸로 할게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

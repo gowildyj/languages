@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-shopping-discount",
+  "title": "마트에서 묶음 할인 조건 확인하기",
+  "level": "A2",
+  "description": "마트에서 묶음 할인 조건 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "en-dialogues-shopping-discount-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hi, did you find everything okay?",
+      "translation": "안녕하세요, 필요한 물건은 모두 찾으셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-shopping-discount-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes. Are these crackers two for five dollars?",
+      "translation": "네. 이 크래커는 두 개에 5달러인가요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-shopping-discount-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "That's right, with a store rewards card.",
+      "translation": "맞아요, 매장 멤버십 카드가 있으면요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-shopping-discount-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "What if I only buy one?",
+      "translation": "하나만 사면 어떻게 되나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-shopping-discount-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Then it's the regular price.",
+      "translation": "그럼 정상 가격이에요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-shopping-discount-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Okay, I'll take two and sign up for the card.",
+      "translation": "네, 두 개 사고 멤버십에 가입할게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

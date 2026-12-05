@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-market-ripeness",
+  "title": "시장에서 오늘 먹을 망고 고르기",
+  "level": "A2",
+  "description": "시장에서 오늘 먹을 망고 고르기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-market-ripeness-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您想要什么水果？",
+      "translation": "어떤 과일을 원하세요?",
+      "pronunciation": "nín xiǎng yào shénme shuǐguǒ?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín xiǎng yào shénme shuǐguǒ?"
+      }
+    },
+    {
+      "id": "zh-dialogues-market-ripeness-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我想买几个今天就能吃的芒果。",
+      "translation": "오늘 바로 먹을 망고 몇 개를 사고 싶어요.",
+      "pronunciation": "wǒ xiǎng mǎi jǐ ge jīntiān jiù néng chī de mángguǒ.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiǎng mǎi jǐ ge jīntiān jiù néng chī de mángguǒ."
+      }
+    },
+    {
+      "id": "zh-dialogues-market-ripeness-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "这几个已经熟了。",
+      "translation": "이것들은 이미 익었어요.",
+      "pronunciation": "zhè jǐ ge yǐjīng shú le.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhè jǐ ge yǐjīng shú le."
+      }
+    },
+    {
+      "id": "zh-dialogues-market-ripeness-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "能帮我挑两个吗？",
+      "translation": "두 개 골라 주실 수 있나요?",
+      "pronunciation": "néng bāng wǒ tiāo liǎng ge ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "néng bāng wǒ tiāo liǎng ge ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-market-ripeness-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "行，我给您称一下。",
+      "translation": "네, 무게를 재 드릴게요.",
+      "pronunciation": "xíng, wǒ gěi nín chēng yíxià.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xíng, wǒ gěi nín chēng yíxià."
+      }
+    },
+    {
+      "id": "zh-dialogues-market-ripeness-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，一共多少钱？",
+      "translation": "네, 모두 얼마인가요?",
+      "pronunciation": "hǎo, yígòng duōshao qián?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, yígòng duōshao qián?"
+      }
+    }
+  ]
+}
