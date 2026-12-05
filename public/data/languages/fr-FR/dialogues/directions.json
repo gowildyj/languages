@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-directions",
+  "title": "빵집까지 가는 길 묻기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "관광·길 찾기",
+  "description": "빵집까지 가는 길 묻기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-directions-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Bonjour, vous cherchez quelque chose ?",
+      "translation": "안녕하세요. 무엇을 찾으세요?",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-directions-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Oui, une boulangerie. Il y en a une près d’ici ?",
+      "translation": "네, 빵집이요. 이 근처에 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-directions-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Oui, allez tout droit, puis tournez à gauche.",
+      "translation": "네, 직진한 다음 왼쪽으로 도세요.",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-directions-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "C’est loin ?",
+      "translation": "멀어요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-directions-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Non, à deux minutes à pied.",
+      "translation": "아니요, 걸어서 2분 거리예요.",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-directions-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Merci beaucoup !",
+      "translation": "정말 감사합니다!",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

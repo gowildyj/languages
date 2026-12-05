@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-sim-data",
+  "title": "중국 휴대폰 유심과 데이터 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "중국 휴대폰 유심과 데이터 문의하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-sim-data-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，想办什么业务？",
+      "translation": "안녕하세요. 어떤 서비스를 원하세요?",
+      "pronunciation": "nín hǎo, xiǎng bàn shénme yèwù?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, xiǎng bàn shénme yèwù?"
+      }
+    },
+    {
+      "id": "zh-dialogues-sim-data-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我想办一张手机卡，主要用来上网。",
+      "translation": "휴대폰 유심을 하나 개통하고 싶어요. 주로 인터넷용이에요.",
+      "pronunciation": "wǒ xiǎng bàn yì zhāng shǒujīkǎ, zhǔyào yòng lái shàngwǎng.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiǎng bàn yì zhāng shǒujīkǎ, zhǔyào yòng lái shàngwǎng."
+      }
+    },
+    {
+      "id": "zh-dialogues-sim-data-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您需要用多久？",
+      "translation": "얼마나 오래 사용하실 건가요?",
+      "pronunciation": "nín xūyào yòng duō jiǔ?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín xūyào yòng duō jiǔ?"
+      }
+    },
+    {
+      "id": "zh-dialogues-sim-data-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "一个星期。有短期的流量套餐吗？",
+      "translation": "일주일이요. 단기 데이터 요금제가 있나요?",
+      "pronunciation": "yí ge xīngqī. yǒu duǎnqī de liúliàng tàocān ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yí ge xīngqī. yǒu duǎnqī de liúliàng tàocān ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-sim-data-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我帮您看看。您带护照了吗？",
+      "translation": "확인해 드릴게요. 여권 가져오셨어요?",
+      "pronunciation": "wǒ bāng nín kànkan. nín dài hùzhào le ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ bāng nín kànkan. nín dài hùzhào le ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-sim-data-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "带了。办卡一共要多少钱？",
+      "translation": "가져왔어요. 개통하는 데 총 얼마인가요?",
+      "pronunciation": "dài le. bàn kǎ yígòng yào duōshao qián?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dài le. bàn kǎ yígòng yào duōshao qián?"
+      }
+    }
+  ]
+}

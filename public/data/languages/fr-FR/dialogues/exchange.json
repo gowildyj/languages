@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-exchange",
+  "title": "유로 환전과 최종 금액 확인하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "유로 환전과 최종 금액 확인하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-exchange-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, quelle devise souhaitez-vous acheter ?",
+      "translation": "안녕하세요. 어떤 통화가 필요하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-exchange-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Des euros. Je voudrais changer ces dollars.",
+      "translation": "유로요. 이 달러를 환전하고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-exchange-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Très bien, je vous indique le montant en euros.",
+      "translation": "네, 유로로 받으실 금액을 보여 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-exchange-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Les frais de change sont déjà déduits ?",
+      "translation": "환전 수수료가 이미 차감되었나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-exchange-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, c’est le montant que vous recevrez.",
+      "translation": "네, 이 금액을 받으시게 됩니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-exchange-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "D’accord. En petites coupures, si possible.",
+      "translation": "알겠습니다. 가능하면 소액권으로 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

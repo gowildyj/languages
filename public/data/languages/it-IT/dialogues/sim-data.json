@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-sim-data",
+  "title": "이탈리아 여행용 데이터 SIM 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "이탈리아 여행용 데이터 SIM 문의하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-sim-data-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buongiorno, ha bisogno di una SIM?",
+      "translation": "안녕하세요. SIM이 필요하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-sim-data-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, mi serve soprattutto per usare internet.",
+      "translation": "네, 주로 인터넷을 쓰려고요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-sim-data-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Per quanto tempo le serve?",
+      "translation": "얼마나 오래 필요하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-sim-data-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Per dieci giorni. Ci sono costi di attivazione?",
+      "translation": "열흘이요. 개통 비용이 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-sim-data-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, sono indicati qui nel riepilogo dell’offerta.",
+      "translation": "네, 여기 요금 안내에 표시되어 있습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-sim-data-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Posso vedere il costo totale prima di decidere?",
+      "translation": "결정하기 전에 총비용을 볼 수 있을까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

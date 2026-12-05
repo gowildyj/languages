@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-sim-data",
+  "title": "여행용 eSIM 구매 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "여행용 eSIM 구매 문의하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-sim-data-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "What are you looking for today?",
+      "translation": "오늘 무엇을 찾으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-sim-data-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I need an eSIM for a week's stay.",
+      "translation": "일주일 동안 사용할 eSIM이 필요해요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-sim-data-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Do you need calls and texts or just data?",
+      "translation": "통화와 문자도 필요하세요, 아니면 데이터만 필요하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-sim-data-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Just data. Is five gigabytes enough for maps and messaging?",
+      "translation": "데이터만요. 지도와 메시지를 쓰기에 5GB면 충분할까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-sim-data-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "It depends on how much you use. You can buy more data later.",
+      "translation": "사용량에 따라 달라요. 나중에 데이터를 추가로 구매할 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-sim-data-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Great. Can you help me set it up?",
+      "translation": "좋아요. 설정하는 것 좀 도와주실 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

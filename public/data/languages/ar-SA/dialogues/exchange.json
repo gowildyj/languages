@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-exchange",
+  "title": "리얄로 환전하고 수수료 확인하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "리얄로 환전하고 수수료 확인하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-exchange-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ما العملة التي تريدينها؟",
+      "translation": "어떤 통화가 필요하세요?",
+      "pronunciation": "mā al-ʿumla allatī turīdīnahā?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-exchange-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أريد تحويل هذه الدولارات إلى ريالات سعودية.",
+      "translation": "이 달러를 사우디 리얄로 환전하고 싶어요.",
+      "pronunciation": "urīd taḥwīl hādhihi ad-dūlārāt ilā riyālāt saʿūdiyya.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-exchange-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، سأحسب المبلغ.",
+      "translation": "네, 금액을 계산해 드릴게요.",
+      "pronunciation": "ḥasanan, sa-aḥsub al-mablagh.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-exchange-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل هذا المبلغ بعد خصم الرسوم؟",
+      "translation": "수수료를 차감한 금액인가요?",
+      "pronunciation": "hal hādhā al-mablagh baʿda khaṣm ar-rusūm?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-exchange-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، هذا هو المبلغ النهائي.",
+      "translation": "네, 최종 금액입니다.",
+      "pronunciation": "naʿam, hādhā huwa al-mablagh an-nihāʾī.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-exchange-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ممتاز، أريد بعض الأوراق النقدية الصغيرة أيضًا.",
+      "translation": "좋아요. 소액권도 좀 주세요.",
+      "pronunciation": "mumtāz, urīd baʿḍ al-awrāq an-naqdiyya aṣ-ṣaghīra ayḍan.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

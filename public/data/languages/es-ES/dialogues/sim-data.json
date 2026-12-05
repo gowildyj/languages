@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-sim-data",
+  "title": "선불 데이터 요금제 고르기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "선불 데이터 요금제 고르기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-sim-data-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hola, ¿en qué puedo ayudarla?",
+      "translation": "안녕하세요. 무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-sim-data-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Busco una tarjeta SIM de prepago con internet.",
+      "translation": "인터넷을 쓸 수 있는 선불 SIM을 찾고 있어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-sim-data-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Cuánto tiempo va a estar aquí?",
+      "translation": "여기에 얼마나 계실 건가요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-sim-data-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dos semanas. ¿Hay algún plan sin renovación automática?",
+      "translation": "2주요. 자동 갱신되지 않는 요금제가 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-sim-data-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, tenemos uno que puede recargar cuando quiera.",
+      "translation": "네, 원하실 때 충전할 수 있는 요금제가 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-sim-data-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Genial. ¿Qué necesito para darlo de alta?",
+      "translation": "좋아요. 개통하려면 무엇이 필요한가요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

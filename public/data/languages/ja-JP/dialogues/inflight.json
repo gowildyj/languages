@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-inflight",
+  "title": "기내에서 녹차와 담요 요청하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "기내에서 녹차와 담요 요청하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-inflight-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "お飲み物はいかがですか。",
+      "translation": "음료 드시겠어요?",
+      "pronunciation": "onomimono wa ikaga desu ka.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-inflight-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "温かいお茶をお願いします。",
+      "translation": "따뜻한 차 부탁드립니다.",
+      "pronunciation": "atatakai ocha o onegai shimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-inflight-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "緑茶でよろしいですか。",
+      "translation": "녹차로 드릴까요?",
+      "pronunciation": "ryokucha de yoroshii desu ka.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-inflight-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい。毛布もいただけますか。",
+      "translation": "네. 담요도 받을 수 있을까요?",
+      "pronunciation": "hai. mōfu mo itadakemasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-inflight-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "かしこまりました。",
+      "translation": "알겠습니다.",
+      "pronunciation": "kashikomarimashita.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-inflight-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ありがとうございます。",
+      "translation": "감사합니다.",
+      "pronunciation": "arigatō gozaimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-immigration",
+  "title": "태국 입국 목적과 숙소 설명하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "태국 입국 목적과 숙소 설명하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-immigration-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มาประเทศไทยทำอะไรครับ",
+      "translation": "태국에 어떤 일로 오셨어요?",
+      "pronunciation": "maa bprà-thêet thai tham a-rai khráp",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-immigration-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มาเที่ยวค่ะ",
+      "translation": "여행하러 왔어요.",
+      "pronunciation": "maa thîiao khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-immigration-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "จะอยู่กี่วันครับ",
+      "translation": "며칠 동안 머무르실 건가요?",
+      "pronunciation": "jà yùu gìi wan khráp",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-immigration-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ห้าวันค่ะ",
+      "translation": "5일이요.",
+      "pronunciation": "hâa wan khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-immigration-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "พักที่ไหนครับ",
+      "translation": "어디에 묵으세요?",
+      "pronunciation": "phák thîi nǎi khráp",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-immigration-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "พักที่โรงแรมในกรุงเทพฯ ค่ะ นี่ใบจองโรงแรมค่ะ",
+      "translation": "방콕의 호텔에 묵어요. 여기 호텔 예약 확인서예요.",
+      "pronunciation": "phák thîi roong-rɛɛm nai grung-thêep khâ, nîi bai jɔɔng roong-rɛɛm khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

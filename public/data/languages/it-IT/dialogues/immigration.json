@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-immigration",
+  "title": "이탈리아 여행 목적과 숙소 설명하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "이탈리아 여행 목적과 숙소 설명하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-immigration-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buongiorno. Qual è il motivo del viaggio?",
+      "translation": "안녕하세요. 여행 목적이 무엇인가요?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-immigration-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sono qui per turismo.",
+      "translation": "관광하러 왔어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-immigration-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Quanto tempo si ferma in Italia?",
+      "translation": "이탈리아에 얼마나 머무르세요?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-immigration-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Una settimana.",
+      "translation": "일주일이요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-immigration-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dove alloggerà?",
+      "translation": "어디에 묵으실 예정인가요?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-immigration-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "In un albergo a Roma. Ho la prenotazione qui.",
+      "translation": "로마의 호텔이요. 여기 예약 내역이 있어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

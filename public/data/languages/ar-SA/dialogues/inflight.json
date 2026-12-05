@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-inflight",
+  "title": "기내에서 차 요청하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "기내에서 차 요청하기 상황에서 필요한 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-inflight-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "هل تريدين شيئًا للشرب؟",
+      "translation": "마실 것을 드릴까요?",
+      "pronunciation": "hal turīdīn shayʾan lish-shurb?",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-inflight-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "شاي، من فضلك.",
+      "translation": "차 주세요.",
+      "pronunciation": "shāy, min faḍlika.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-inflight-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "مع السكر أم من دونه؟",
+      "translation": "설탕을 넣을까요, 빼 드릴까요?",
+      "pronunciation": "maʿa as-sukkar am min dūnihi?",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-inflight-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "من دون سكر، وقليل من الحليب.",
+      "translation": "설탕 없이 우유는 조금 넣어 주세요.",
+      "pronunciation": "min dūn sukkar, wa-qalīl min al-ḥalīb.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-inflight-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "تفضلي.",
+      "translation": "여기 있습니다.",
+      "pronunciation": "tafaḍḍalī.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-inflight-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "شكرًا جزيلًا.",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "shukran jazīlan.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

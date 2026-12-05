@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-immigration",
+  "title": "베트남 입국 목적과 체류 기간 설명하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "베트남 입국 목적과 체류 기간 설명하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-immigration-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị đến Việt Nam làm gì?",
+      "translation": "베트남에 어떤 일로 오셨어요?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-immigration-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi đến du lịch.",
+      "translation": "여행하러 왔어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-immigration-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị ở lại bao lâu?",
+      "translation": "얼마나 머무르실 건가요?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-immigration-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sáu ngày ạ.",
+      "translation": "6일이요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-immigration-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị sẽ ở đâu?",
+      "translation": "어디에 묵으실 예정인가요?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-immigration-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi ở khách sạn tại Đà Nẵng. Đây là xác nhận đặt phòng.",
+      "translation": "다낭의 호텔에 묵어요. 여기 예약 확인서입니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

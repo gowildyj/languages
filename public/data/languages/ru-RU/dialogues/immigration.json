@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-immigration",
+  "title": "입국심사에서 관광 목적 설명하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "입국심사에서 관광 목적 설명하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-immigration-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Какова цель вашего визита?",
+      "translation": "방문 목적이 무엇인가요?",
+      "pronunciation": "kakavá tsel' vásheva vizíta?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-immigration-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Туризм. Я приехала в отпуск.",
+      "translation": "관광이요. 휴가로 왔어요.",
+      "pronunciation": "turízm. ya priyékhala v ótpusk.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-immigration-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "На сколько дней вы приехали?",
+      "translation": "며칠 동안 오셨나요?",
+      "pronunciation": "na skól'ka dney vy priyékhali?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-immigration-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "На семь дней.",
+      "translation": "7일 동안이요.",
+      "pronunciation": "na syem' dney.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-immigration-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Где вы будете жить?",
+      "translation": "어디에 묵으실 건가요?",
+      "pronunciation": "gde vy búditye zhit'?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-immigration-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "В гостинице. Вот подтверждение бронирования.",
+      "translation": "호텔이요. 여기 예약 확인서가 있습니다.",
+      "pronunciation": "v gastínitse. vot padtverzhdéniye braníravaniya.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-sim-data",
+  "title": "태국 관광용 유심 요금제 확인하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "태국 관광용 유심 요금제 확인하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-sim-data-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "สนใจซิมสำหรับนักท่องเที่ยวไหมครับ",
+      "translation": "관광객용 유심에 관심 있으세요?",
+      "pronunciation": "sǒn-jai sim sǎm-ràp nák-thɔ̂ng-thîiao mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-sim-data-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ค่ะ อยู่ที่นี่หนึ่งอาทิตย์ค่ะ",
+      "translation": "네, 여기 일주일 머물러요.",
+      "pronunciation": "khâ, yùu thîi nîi nʉ̀ng aa-thít khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-sim-data-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ใช้เน็ตอย่างเดียวหรือโทรด้วยครับ",
+      "translation": "인터넷만 사용하세요, 통화도 하세요?",
+      "pronunciation": "chái nét yàang diao rʉ̌ʉ thoo dûai khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-sim-data-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ใช้เน็ตอย่างเดียวค่ะ แพ็กเกจนี้ใช้ได้กี่วันคะ",
+      "translation": "인터넷만 써요. 이 요금제는 며칠 동안 사용할 수 있나요?",
+      "pronunciation": "chái nét yàang diao khâ, phɛ́k-kèet níi chái dâi gìi wan khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-sim-data-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เจ็ดวันครับ",
+      "translation": "7일입니다.",
+      "pronunciation": "jèt wan khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-sim-data-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ดีเลยค่ะ ช่วยเปิดใช้งานให้หน่อยได้ไหมคะ",
+      "translation": "좋네요. 개통 좀 도와주실 수 있나요?",
+      "pronunciation": "dii loei khâ, chûai pə̀ət chái-ngaan hâi nɔ̀i dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

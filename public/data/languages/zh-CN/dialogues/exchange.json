@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-exchange",
+  "title": "위안화로 환전하고 소액권 받기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "위안화로 환전하고 소액권 받기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-exchange-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，请问您要换什么货币？",
+      "translation": "안녕하세요. 어떤 통화로 환전하시겠어요?",
+      "pronunciation": "nín hǎo, qǐngwèn nín yào huàn shénme huòbì?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, qǐngwèn nín yào huàn shénme huòbì?"
+      }
+    },
+    {
+      "id": "zh-dialogues-exchange-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我想把这些美元换成人民币。",
+      "translation": "이 미국 달러를 위안화로 바꾸고 싶어요.",
+      "pronunciation": "wǒ xiǎng bǎ zhèxiē měiyuán huàn chéng rénmínbì.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiǎng bǎ zhèxiē měiyuán huàn chéng rénmínbì."
+      }
+    },
+    {
+      "id": "zh-dialogues-exchange-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好的，我先给您算一下。",
+      "translation": "네, 먼저 계산해 드릴게요.",
+      "pronunciation": "hǎo de, wǒ xiān gěi nín suàn yíxià.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, wǒ xiān gěi nín suàn yíxià."
+      }
+    },
+    {
+      "id": "zh-dialogues-exchange-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "这个金额已经扣除手续费了吗？",
+      "translation": "이 금액은 이미 수수료를 뺀 건가요?",
+      "pronunciation": "zhège jīn'é yǐjīng kòuchú shǒuxùfèi le ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhège jīn'é yǐjīng kòuchú shǒuxùfèi le ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-exchange-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "对，这是您实际能拿到的钱。",
+      "translation": "네, 실제로 받으실 금액입니다.",
+      "pronunciation": "duì, zhè shì nín shíjì néng ná dào de qián.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, zhè shì nín shíjì néng ná dào de qián."
+      }
+    },
+    {
+      "id": "zh-dialogues-exchange-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，能给我一些小面额的纸币吗？",
+      "translation": "좋아요, 소액권을 좀 주실 수 있나요?",
+      "pronunciation": "hǎo, néng gěi wǒ yìxiē xiǎo miàn'é de zhǐbì ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, néng gěi wǒ yìxiē xiǎo miàn'é de zhǐbì ma?"
+      }
+    }
+  ]
+}

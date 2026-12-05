@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-inflight",
+  "title": "기내에서 담요 요청하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "기내에서 담요 요청하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-inflight-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Vous désirez quelque chose ?",
+      "translation": "무엇이 필요하세요?",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-inflight-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Oui, une couverture, s’il vous plaît. J’ai un peu froid.",
+      "translation": "네, 담요 하나 주세요. 조금 추워요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-inflight-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Bien sûr, je vous en apporte une.",
+      "translation": "물론이죠. 가져다드릴게요.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-inflight-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Merci. Et un verre d’eau, s’il vous plaît.",
+      "translation": "감사합니다. 물 한 잔도 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-inflight-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Voilà, madame.",
+      "translation": "여기 있습니다, 손님.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-inflight-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Merci beaucoup.",
+      "translation": "정말 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

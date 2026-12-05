@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-exchange",
+  "title": "엔화 환전과 소액권 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "엔화 환전과 소액권 요청하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-exchange-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "いらっしゃいませ。どの通貨を両替されますか。",
+      "translation": "어서 오세요. 어떤 통화를 환전하시겠어요?",
+      "pronunciation": "irasshaimase. dono tsūka o ryōgae saremasu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-exchange-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "米ドルを日本円に替えたいです。",
+      "translation": "미국 달러를 일본 엔화로 바꾸고 싶어요.",
+      "pronunciation": "beidoru o nihon en ni kaetai desu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-exchange-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "こちらが受取金額です。",
+      "translation": "여기에 받으실 금액이 표시되어 있습니다.",
+      "pronunciation": "kochira ga uketori kingaku desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-exchange-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "手数料は引かれていますか。",
+      "translation": "수수료가 차감된 금액인가요?",
+      "pronunciation": "tesūryō wa hikarete imasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-exchange-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、手数料を引いた金額です。",
+      "translation": "네, 수수료를 뺀 금액입니다.",
+      "pronunciation": "hai, tesūryō o hiita kingaku desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-exchange-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "では、千円札も何枚かお願いします。",
+      "translation": "그럼 천 엔짜리 지폐도 몇 장 부탁드립니다.",
+      "pronunciation": "dewa, sen'ensatsu mo nanmai ka onegai shimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

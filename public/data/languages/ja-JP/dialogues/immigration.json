@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-immigration",
+  "title": "입국심사에서 체류 기간 설명하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "입국심사에서 체류 기간 설명하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-immigration-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "日本に来た目的は何ですか。",
+      "translation": "일본에 오신 목적은 무엇인가요?",
+      "pronunciation": "nihon ni kita mokuteki wa nan desu ka.",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-immigration-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "観光です。",
+      "translation": "관광입니다.",
+      "pronunciation": "kankō desu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-immigration-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "何日間滞在しますか。",
+      "translation": "며칠 동안 체류하실 건가요?",
+      "pronunciation": "nan-nichikan taizai shimasu ka.",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-immigration-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "五日間です。",
+      "translation": "5일 동안이요.",
+      "pronunciation": "itsukakan desu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-immigration-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "どちらに泊まりますか。",
+      "translation": "어디에 묵으시나요?",
+      "pronunciation": "dochira ni tomarimasu ka.",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-immigration-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "大阪のホテルです。予約確認書はこちらです。",
+      "translation": "오사카의 호텔입니다. 예약 확인서는 여기 있습니다.",
+      "pronunciation": "ōsaka no hoteru desu. yoyaku kakuninsho wa kochira desu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

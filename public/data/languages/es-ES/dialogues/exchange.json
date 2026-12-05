@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-exchange",
+  "title": "환전할 금액과 수수료 확인하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "환전할 금액과 수수료 확인하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-exchange-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buenas tardes. ¿Qué desea cambiar?",
+      "translation": "안녕하세요. 어떤 통화를 바꾸시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-exchange-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tengo dólares y necesito euros.",
+      "translation": "달러가 있는데 유로가 필요해요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-exchange-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Le puedo hacer un cálculo antes de cambiar el dinero.",
+      "translation": "환전하기 전에 금액을 계산해 드릴 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-exchange-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vale. ¿Cuánto me quedaría después de la comisión?",
+      "translation": "네. 수수료를 빼면 얼마를 받을 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-exchange-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "El importe final es el que aparece aquí.",
+      "translation": "여기에 표시된 금액이 최종 금액입니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-exchange-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "De acuerdo, me parece bien.",
+      "translation": "알겠습니다. 괜찮네요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

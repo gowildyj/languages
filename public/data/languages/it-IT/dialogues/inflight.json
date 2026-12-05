@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-inflight",
+  "title": "기내에서 커피 주문하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "기내에서 커피 주문하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "it-dialogues-inflight-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Desidera qualcosa da bere?",
+      "translation": "마실 것 드시겠어요?",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-inflight-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Un caffè, per favore.",
+      "translation": "커피 한 잔 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-inflight-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Con latte o senza?",
+      "translation": "우유를 넣을까요, 빼 드릴까요?",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-inflight-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Senza latte e senza zucchero.",
+      "translation": "우유와 설탕 없이 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-inflight-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ecco a Lei.",
+      "translation": "여기 있습니다.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-inflight-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Grazie mille.",
+      "translation": "정말 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

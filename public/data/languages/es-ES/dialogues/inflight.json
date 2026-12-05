@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-inflight",
+  "title": "기내식 종류 선택하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "기내식 종류 선택하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "es-dialogues-inflight-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¿Pollo o pasta?",
+      "translation": "닭고기와 파스타 중 무엇을 드릴까요?",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-inflight-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "La pasta, por favor. ¿Lleva carne?",
+      "translation": "파스타 주세요. 고기가 들어 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-inflight-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "No, lleva tomate y queso.",
+      "translation": "아니요, 토마토와 치즈가 들어 있어요.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-inflight-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Perfecto. Y agua sin gas, por favor.",
+      "translation": "좋아요. 탄산 없는 물도 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-inflight-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Aquí tiene.",
+      "translation": "여기 있습니다.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-inflight-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Muchas gracias.",
+      "translation": "정말 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

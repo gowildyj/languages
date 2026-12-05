@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-immigration",
+  "title": "입국심사에서 여행 목적 설명하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "입국심사에서 여행 목적 설명하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-immigration-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "What's the purpose of your visit?",
+      "translation": "방문 목적이 무엇인가요?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-immigration-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I'm here on vacation.",
+      "translation": "휴가로 왔어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-immigration-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "How long are you staying?",
+      "translation": "얼마나 머무르실 건가요?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-immigration-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "For a week.",
+      "translation": "일주일이요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-immigration-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Where will you be staying?",
+      "translation": "어디에 묵으실 예정인가요?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-immigration-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "At a hotel in Boston.",
+      "translation": "보스턴에 있는 호텔에 묵을 예정이에요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

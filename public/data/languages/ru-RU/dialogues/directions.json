@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-directions",
+  "title": "가까운 지하철역 찾기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "관광·길 찾기",
+  "description": "가까운 지하철역 찾기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-directions-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Вы что-то ищете?",
+      "translation": "무엇을 찾으세요?",
+      "pronunciation": "vy shto-ta íshchete?",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-directions-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Да, где ближайшая станция метро?",
+      "translation": "네, 가장 가까운 지하철역이 어디예요?",
+      "pronunciation": "da, gde blizháyshaya stántsiya metró?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-directions-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Идите прямо, потом налево.",
+      "translation": "직진한 다음 왼쪽으로 가세요.",
+      "pronunciation": "idíte pryáma, patóm naléva.",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-directions-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Далеко отсюда?",
+      "translation": "여기서 멀어요?",
+      "pronunciation": "dalekó atsyúda?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-directions-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Нет, минут пять пешком.",
+      "translation": "아니요, 걸어서 5분 정도예요.",
+      "pronunciation": "nyet, minút pyat' peshkóm.",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-directions-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Спасибо большое.",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "spasíba bal'shóye.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

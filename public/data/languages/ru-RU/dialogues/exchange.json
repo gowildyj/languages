@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-exchange",
+  "title": "루블 환전과 소액권 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "루블 환전과 소액권 문의하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-exchange-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Здравствуйте. Какую валюту хотите обменять?",
+      "translation": "안녕하세요. 어떤 통화를 환전하시겠어요?",
+      "pronunciation": "zdrástvuyte. kakúyu valyútu khatíte abmenyát'?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-exchange-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хочу обменять доллары на рубли.",
+      "translation": "달러를 루블로 바꾸고 싶어요.",
+      "pronunciation": "khachú abmenyát' dóllary na rublí.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-exchange-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вот сумма, которую вы получите.",
+      "translation": "받으실 금액이 여기 있습니다.",
+      "pronunciation": "vot súmma, katóruyu vy palúchitye.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-exchange-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Это уже с учётом комиссии?",
+      "translation": "이미 수수료를 반영한 금액인가요?",
+      "pronunciation": "éta uzhé s uchótam kamíssii?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-exchange-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, это окончательная сумма.",
+      "translation": "네, 최종 금액입니다.",
+      "pronunciation": "da, éta akanchátel'naya súmma.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-exchange-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо. Можно часть мелкими купюрами?",
+      "translation": "알겠습니다. 일부는 소액권으로 받을 수 있을까요?",
+      "pronunciation": "kharashó. mózhna chast' mélkimi kupyúrami?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

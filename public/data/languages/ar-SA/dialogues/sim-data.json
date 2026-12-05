@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-sim-data",
+  "title": "여행용 데이터 요금제 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "여행용 데이터 요금제 문의하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-sim-data-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أهلًا، كيف يمكنني مساعدتكِ؟",
+      "translation": "안녕하세요. 무엇을 도와드릴까요?",
+      "pronunciation": "ahlan, kayfa yumkinunī musāʿadatuki?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-sim-data-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أريد شريحة هاتف للإنترنت.",
+      "translation": "인터넷용 휴대폰 SIM이 필요해요.",
+      "pronunciation": "urīd sharīḥat hātif lil-intarnit.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-sim-data-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "كم ستبقين هنا؟",
+      "translation": "여기에 얼마나 머무르세요?",
+      "pronunciation": "kam satabqayna hunā?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-sim-data-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "عشرة أيام. هل يمكنني شراء بيانات إضافية لاحقًا؟",
+      "translation": "열흘이요. 나중에 데이터를 추가 구매할 수 있나요?",
+      "pronunciation": "ʿasharat ayyām. hal yumkinunī shirāʾ bayānāt iḍāfiyya lāḥiqan?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-sim-data-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، يمكنكِ ذلك من خلال التطبيق.",
+      "translation": "네, 앱을 통해서 가능해요.",
+      "pronunciation": "naʿam, yumkinuki dhālika min khilāl at-taṭbīq.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-sim-data-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "جيد. هل يمكنك مساعدتي في تفعيل الشريحة؟",
+      "translation": "좋아요. SIM 활성화를 도와주실 수 있나요?",
+      "pronunciation": "jayyid. hal yumkinuka musāʿadatī fī tafʿīl ash-sharīḥa?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-directions",
+  "title": "역에서 엘리베이터 위치 찾기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "관광·길 찾기",
+  "description": "역에서 엘리베이터 위치 찾기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-directions-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "何かお困りですか。",
+      "translation": "무엇이 불편하세요?",
+      "pronunciation": "nanika okomari desu ka.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-directions-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "エレベーターはどこですか。",
+      "translation": "엘리베이터는 어디예요?",
+      "pronunciation": "erebētā wa doko desu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-directions-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "あの改札の右側にあります。",
+      "translation": "저 개찰구 오른쪽에 있어요.",
+      "pronunciation": "ano kaisatsu no migigawa ni arimasu.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-directions-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "この階にありますか。",
+      "translation": "이 층에 있나요?",
+      "pronunciation": "kono kai ni arimasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-directions-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい、階段の手前です。",
+      "translation": "네, 계단 바로 앞에 있어요.",
+      "pronunciation": "hai, kaidan no temae desu.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-directions-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ありがとうございます。",
+      "translation": "감사합니다.",
+      "pronunciation": "arigatō gozaimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

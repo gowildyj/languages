@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-sim-data",
+  "title": "여행용 eSIM 호환 여부 확인하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "여행용 eSIM 호환 여부 확인하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-sim-data-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "いらっしゃいませ。何かお探しですか。",
+      "translation": "어서 오세요. 찾으시는 것이 있으세요?",
+      "pronunciation": "irasshaimase. nanika osagashi desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-sim-data-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "旅行用のeSIMを探しています。",
+      "translation": "여행용 eSIM을 찾고 있어요.",
+      "pronunciation": "ryokōyō no īshimu o sagashite imasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-sim-data-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "何日間ご利用ですか。",
+      "translation": "며칠 동안 사용하시나요?",
+      "pronunciation": "nan-nichikan goriyō desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-sim-data-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "一週間です。このスマホで使えますか。",
+      "translation": "일주일이요. 이 스마트폰에서 사용할 수 있나요?",
+      "pronunciation": "isshūkan desu. kono sumaho de tsukaemasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-sim-data-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "対応機種かどうか確認しますね。",
+      "translation": "지원 기종인지 확인해 볼게요.",
+      "pronunciation": "taiō kishu ka dō ka kakunin shimasu ne.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-sim-data-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "お願いします。設定も手伝っていただけますか。",
+      "translation": "부탁드립니다. 설정도 도와주실 수 있나요?",
+      "pronunciation": "onegai shimasu. settei mo tetsudatte itadakemasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}
