@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-food-recommend",
+  "title": "현지 태국 음식 추천받기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "현지 태국 음식 추천받기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-food-recommend-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "รับอะไรดีครับ",
+      "translation": "무엇을 드릴까요?",
+      "pronunciation": "ráp a-rai dii khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-recommend-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ร้านนี้มีเมนูแนะนำอะไรบ้างคะ",
+      "translation": "이 식당에 추천 메뉴가 뭐가 있나요?",
+      "pronunciation": "ráan níi mii mee-nuu nɛ́-nam a-rai bâang khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-food-recommend-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "แนะนำแกงเขียวหวานไก่ครับ",
+      "translation": "닭고기 그린커리를 추천합니다.",
+      "pronunciation": "nɛ́-nam gɛɛng khǐiao-wǎan kài khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-recommend-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เผ็ดมากไหมคะ",
+      "translation": "많이 매워요?",
+      "pronunciation": "phèt mâak mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-food-recommend-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เผ็ดนิดหน่อยครับ สั่งเผ็ดน้อยได้",
+      "translation": "조금 매워요. 덜 맵게 주문할 수 있어요.",
+      "pronunciation": "phèt nít-nɔ̀i khráp, sàng phèt nɔ́ɔi dâi",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-recommend-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "งั้นขอเผ็ดน้อยนะคะ",
+      "translation": "그럼 덜 맵게 주세요.",
+      "pronunciation": "ngán khɔ̌ɔ phèt nɔ́ɔi ná khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

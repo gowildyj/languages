@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-food-recommend",
+  "title": "정식 식당에서 추천받기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "정식 식당에서 추천받기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-food-recommend-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "いらっしゃいませ。ご注文はお決まりですか。",
+      "translation": "어서 오세요. 주문하시겠어요?",
+      "pronunciation": "irasshaimase. gochūmon wa okimari desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-recommend-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "まだです。おすすめは何ですか。",
+      "translation": "아직이요. 추천 메뉴는 무엇인가요?",
+      "pronunciation": "mada desu. osusume wa nan desu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-recommend-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "今日は焼き魚定食がおすすめです。",
+      "translation": "오늘은 생선구이 정식을 추천합니다.",
+      "pronunciation": "kyō wa yakizakana teishoku ga osusume desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-recommend-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ご飯とお味噌汁も付きますか。",
+      "translation": "밥과 된장국도 함께 나오나요?",
+      "pronunciation": "gohan to omisoshiru mo tsukimasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-recommend-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、小鉢も付きますよ。",
+      "translation": "네, 작은 반찬도 나와요.",
+      "pronunciation": "hai, kobachi mo tsukimasu yo.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-recommend-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "じゃあ、それをお願いします。",
+      "translation": "그럼 그걸로 주세요.",
+      "pronunciation": "jā, sore o onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

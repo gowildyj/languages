@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-food-add-order",
+  "title": "생채소와 라임 추가 주문하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "생채소와 라임 추가 주문하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "vi-dialogues-food-add-order-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị cần thêm gì không ạ?",
+      "translation": "더 필요한 것이 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-add-order-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Cho tôi thêm một đĩa rau sống nhé.",
+      "translation": "생채소 한 접시 더 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-food-add-order-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ. Chị có cần thêm giá không?",
+      "translation": "네. 숙주도 더 필요하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-add-order-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Có ạ, thêm vài miếng chanh nữa nhé.",
+      "translation": "네, 라임 몇 조각도 더 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-food-add-order-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ được, tôi mang ra ngay.",
+      "translation": "네, 바로 가져다드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-add-order-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Cảm ơn anh nhiều.",
+      "translation": "정말 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

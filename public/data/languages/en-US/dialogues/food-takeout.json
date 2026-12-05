@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-food-takeout",
+  "title": "남은 음식 포장하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "남은 음식 포장하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-food-takeout-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "How was everything?",
+      "translation": "음식은 어떠셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-takeout-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "It was great. Could I get a box for this?",
+      "translation": "정말 맛있었어요. 이거 포장할 상자 주시겠어요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-takeout-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Of course. I'll bring you one.",
+      "translation": "물론이죠. 하나 가져다드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-takeout-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Thanks. And the check, please.",
+      "translation": "감사합니다. 계산서도 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-takeout-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sure. Be right back.",
+      "translation": "네. 곧 올게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-takeout-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Thank you!",
+      "translation": "감사합니다!",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

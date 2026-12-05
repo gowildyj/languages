@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-cafe-custom",
+  "title": "아이스 라테의 우유와 얼음 조절하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "카페",
+  "description": "아이스 라테의 우유와 얼음 조절하기 상황에서 필요한 표현을 익혀요. 제공 옵션과 추가 요금은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-cafe-custom-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hi! What can I get started for you?",
+      "translation": "안녕하세요! 무엇을 준비해 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-cafe-custom-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "A medium iced latte with oat milk, please.",
+      "translation": "중간 사이즈 아이스 라테를 오트밀크로 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-cafe-custom-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Would you like any syrup in that?",
+      "translation": "시럽도 넣어 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-cafe-custom-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No syrup, thanks. And light ice, please.",
+      "translation": "시럽은 빼주세요. 얼음도 조금만 넣어 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-cafe-custom-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "You got it. Anything else?",
+      "translation": "네, 알겠습니다. 더 필요하신 건요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-cafe-custom-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "That's all, thanks.",
+      "translation": "이게 다예요, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

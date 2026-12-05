@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-market-prepare",
+  "title": "시장에서 멜론 고르기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "시장에서 멜론 고르기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-market-prepare-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour madame, je vous sers ?",
+      "translation": "안녕하세요, 무엇을 드릴까요?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-market-prepare-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Je cherche un melon pour ce soir.",
+      "translation": "오늘 저녁에 먹을 멜론을 찾고 있어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-market-prepare-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Celui-ci est bien mûr, il sent très bon.",
+      "translation": "이건 잘 익었고 향도 아주 좋아요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-market-prepare-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous pouvez me le couper en deux ?",
+      "translation": "반으로 잘라 주실 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-market-prepare-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bien sûr, je vous l’emballe aussi.",
+      "translation": "물론이죠. 포장도 해 드릴게요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-market-prepare-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Merci beaucoup.",
+      "translation": "정말 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

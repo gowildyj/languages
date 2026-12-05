@@ -978,6 +978,56 @@
           "description": "공중화장실 찾기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/zh-CN/dialogues/directions.json",
           "count": 6
+        },
+        {
+          "id": "zh-dialogues-food-recommend",
+          "title": "현지 산둥 음식 추천받기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "현지 산둥 음식 추천받기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/food-recommend.json",
+          "count": 6
+        },
+        {
+          "id": "zh-dialogues-market-prepare",
+          "title": "시장에서 파인애플 손질 요청하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "쇼핑·시장",
+          "description": "시장에서 파인애플 손질 요청하기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/market-prepare.json",
+          "count": 6
+        },
+        {
+          "id": "zh-dialogues-cafe-custom",
+          "title": "밀크티 당도와 얼음 선택하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "카페",
+          "description": "밀크티 당도와 얼음 선택하기 상황에서 필요한 표현을 익혀요. 제공 옵션과 추가 요금은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/cafe-custom.json",
+          "count": 6
+        },
+        {
+          "id": "zh-dialogues-food-takeout",
+          "title": "남은 만두 포장하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "남은 만두 포장하기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/food-takeout.json",
+          "count": 6
+        },
+        {
+          "id": "zh-dialogues-food-add-order",
+          "title": "쌀밥과 식기 추가 요청하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "쌀밥과 식기 추가 요청하기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/food-add-order.json",
+          "count": 6
         }
       ]
     }

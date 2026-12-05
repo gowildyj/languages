@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-market-prepare",
+  "title": "망고를 먹기 좋게 잘라 달라고 하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "망고를 먹기 좋게 잘라 달라고 하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-market-prepare-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "รับมะม่วงไหมครับ",
+      "translation": "망고 사실래요?",
+      "pronunciation": "ráp má-mûang mǎi khráp",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-market-prepare-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีมะม่วงสุกหวาน ๆ ไหมคะ",
+      "translation": "달고 잘 익은 망고 있나요?",
+      "pronunciation": "mii má-mûang sùk wǎan wǎan mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-market-prepare-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีครับ ลูกนี้หวานมาก",
+      "translation": "네, 이게 아주 달아요.",
+      "pronunciation": "mii khráp, lûuk níi wǎan mâak",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-market-prepare-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ช่วยปอกแล้วหั่นให้หน่อยได้ไหมคะ",
+      "translation": "껍질을 벗겨서 잘라 주실 수 있나요?",
+      "pronunciation": "chûai bpɔ̀ɔk lɛ́ɛo hàn hâi nɔ̀i dâi mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-market-prepare-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ ใส่กล่องให้นะครับ",
+      "translation": "네, 용기에 담아 드릴게요.",
+      "pronunciation": "dâi khráp, sài glɔ̀ng hâi ná khráp",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-market-prepare-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอบคุณค่ะ เอาลูกนี้ค่ะ",
+      "translation": "감사합니다, 이걸로 주세요.",
+      "pronunciation": "khɔ̀ɔp-khun khâ, ao lûuk níi khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

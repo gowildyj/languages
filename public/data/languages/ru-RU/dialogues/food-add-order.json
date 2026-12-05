@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-food-add-order",
+  "title": "사워크림과 빵 추가 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "사워크림과 빵 추가 요청하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-food-add-order-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вам что-нибудь ещё принести?",
+      "translation": "더 가져다드릴 것이 있나요?",
+      "pronunciation": "vam shto-nibud' yeshchó prinestí?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-add-order-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, можно ещё немного сметаны?",
+      "translation": "네, 사워크림을 조금 더 주실 수 있나요?",
+      "pronunciation": "da, mózhna yeshchó nemnógo smetány?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-add-order-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Конечно. Хлеб тоже принести?",
+      "translation": "물론이죠. 빵도 가져다드릴까요?",
+      "pronunciation": "konéchno. khleb tózhe prinestí?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-add-order-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, два кусочка ржаного хлеба, пожалуйста.",
+      "translation": "네, 호밀빵 두 조각 주세요.",
+      "pronunciation": "da, dva kusóchka rzhanógo khléba, pazhálusta.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-add-order-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо, сейчас принесу.",
+      "translation": "네, 바로 가져다드릴게요.",
+      "pronunciation": "khoroshó, seychás prinesú.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-add-order-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Большое спасибо.",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "bol'shóye spasíba.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -346,6 +346,56 @@
           "description": "가까운 지하철역 찾기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/ru-RU/dialogues/directions.json",
           "count": 6
+        },
+        {
+          "id": "ru-dialogues-food-recommend",
+          "title": "현지 식당에서 수프 추천받기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "현지 식당에서 수프 추천받기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/food-recommend.json",
+          "count": 6
+        },
+        {
+          "id": "ru-dialogues-market-prepare",
+          "title": "시장에서 살구 고르기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "쇼핑·시장",
+          "description": "시장에서 살구 고르기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/market-prepare.json",
+          "count": 6
+        },
+        {
+          "id": "ru-dialogues-cafe-custom",
+          "title": "라프 커피의 당도 조절하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "카페",
+          "description": "라프 커피의 당도 조절하기 상황에서 필요한 표현을 익혀요. 제공 옵션과 추가 요금은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/cafe-custom.json",
+          "count": 6
+        },
+        {
+          "id": "ru-dialogues-food-takeout",
+          "title": "피로시키 포장하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "피로시키 포장하기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/food-takeout.json",
+          "count": 6
+        },
+        {
+          "id": "ru-dialogues-food-add-order",
+          "title": "사워크림과 빵 추가 요청하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "사워크림과 빵 추가 요청하기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/food-add-order.json",
+          "count": 6
         }
       ]
     }

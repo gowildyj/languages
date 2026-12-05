@@ -355,6 +355,56 @@
           "description": "광장 위치 물어보기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/es-ES/dialogues/directions.json",
           "count": 6
+        },
+        {
+          "id": "es-dialogues-food-recommend",
+          "title": "타파스 바에서 추천받기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "타파스 바에서 추천받기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/es-ES/dialogues/food-recommend.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-market-prepare",
+          "title": "시장에서 치즈 맛보고 구매하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "쇼핑·시장",
+          "description": "시장에서 치즈 맛보고 구매하기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/es-ES/dialogues/market-prepare.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-cafe-custom",
+          "title": "아이스 커피와 우유 주문하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "카페",
+          "description": "아이스 커피와 우유 주문하기 상황에서 필요한 표현을 익혀요. 제공 옵션과 추가 요금은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/cafe-custom.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-food-takeout",
+          "title": "남은 토르티야 포장하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "남은 토르티야 포장하기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/es-ES/dialogues/food-takeout.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-food-add-order",
+          "title": "타파스와 빵 추가 주문하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "타파스와 빵 추가 주문하기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/es-ES/dialogues/food-add-order.json",
+          "count": 6
         }
       ]
     }

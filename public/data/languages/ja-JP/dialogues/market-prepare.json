@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-market-prepare",
+  "title": "과일 가게에서 복숭아 고르기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "과일 가게에서 복숭아 고르기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-market-prepare-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "いらっしゃいませ。桃はいかがですか。",
+      "translation": "어서 오세요. 복숭아 어떠세요?",
+      "pronunciation": "irasshaimase. momo wa ikaga desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-market-prepare-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "今日食べるなら、どれがいいですか。",
+      "translation": "오늘 먹으려면 어떤 게 좋을까요?",
+      "pronunciation": "kyō taberu nara, dore ga ii desu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-market-prepare-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "こちらが食べ頃ですよ。",
+      "translation": "이쪽이 먹기 좋게 익었어요.",
+      "pronunciation": "kochira ga tabegoro desu yo.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-market-prepare-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "じゃあ、二つください。",
+      "translation": "그럼 두 개 주세요.",
+      "pronunciation": "jā, futatsu kudasai.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-market-prepare-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "袋にお入れしますね。",
+      "translation": "봉투에 담아 드릴게요.",
+      "pronunciation": "fukuro ni oire shimasu ne.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-market-prepare-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "お願いします。",
+      "translation": "부탁드립니다.",
+      "pronunciation": "onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

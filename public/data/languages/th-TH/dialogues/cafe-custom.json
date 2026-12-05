@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-cafe-custom",
+  "title": "태국 밀크티 당도와 얼음 조절하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "카페",
+  "description": "태국 밀크티 당도와 얼음 조절하기 상황에서 필요한 표현을 익혀요. 제공 옵션과 추가 요금은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-cafe-custom-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "รับเครื่องดื่มอะไรดีครับ",
+      "translation": "어떤 음료 드릴까요?",
+      "pronunciation": "ráp khrʉ̂ang-dʉ̀ʉm a-rai dii khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-cafe-custom-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอชาไทยเย็นแก้วนึงค่ะ",
+      "translation": "아이스 타이 밀크티 한 잔 주세요.",
+      "pronunciation": "khɔ̌ɔ chaa thai yen gɛ̂ɛo nʉng khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-cafe-custom-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เอาหวานระดับไหนครับ",
+      "translation": "당도는 어느 정도로 드릴까요?",
+      "pronunciation": "ao wǎan rá-dàp nǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-cafe-custom-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "หวานน้อยค่ะ น้ำแข็งน้อยด้วยนะคะ",
+      "translation": "덜 달게요. 얼음도 적게 넣어 주세요.",
+      "pronunciation": "wǎan nɔ́ɔi khâ, náam-khɛ̌ng nɔ́ɔi dûai ná khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-cafe-custom-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ รับอะไรเพิ่มไหมครับ",
+      "translation": "네, 더 필요한 것이 있으세요?",
+      "pronunciation": "dâi khráp, ráp a-rai phə̂əm mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-cafe-custom-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ไม่แล้วค่ะ ขอบคุณค่ะ",
+      "translation": "없어요, 감사합니다.",
+      "pronunciation": "mâi lɛ́ɛo khâ, khɔ̀ɔp-khun khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

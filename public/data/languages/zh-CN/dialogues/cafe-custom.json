@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-cafe-custom",
+  "title": "밀크티 당도와 얼음 선택하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "카페",
+  "description": "밀크티 당도와 얼음 선택하기 상황에서 필요한 표현을 익혀요. 제공 옵션과 추가 요금은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-cafe-custom-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，喝点什么？",
+      "translation": "안녕하세요, 무엇을 드시겠어요?",
+      "pronunciation": "nín hǎo, hē diǎn shénme?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, hē diǎn shénme?"
+      }
+    },
+    {
+      "id": "zh-dialogues-cafe-custom-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "来一杯珍珠奶茶，中杯。",
+      "translation": "펄 밀크티 중간 사이즈 한 잔 주세요.",
+      "pronunciation": "lái yì bēi zhēnzhū nǎichá, zhōngbēi.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lái yì bēi zhēnzhū nǎichá, zhōngbēi."
+      }
+    },
+    {
+      "id": "zh-dialogues-cafe-custom-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "甜度和冰量怎么选？",
+      "translation": "당도와 얼음 양은 어떻게 하시겠어요?",
+      "pronunciation": "tiándù hé bīngliàng zěnme xuǎn?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tiándù hé bīngliàng zěnme xuǎn?"
+      }
+    },
+    {
+      "id": "zh-dialogues-cafe-custom-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "三分糖，少冰。珍珠能多加一点儿吗？",
+      "translation": "당도 30%, 얼음 적게요. 펄을 조금 더 넣어 주실 수 있나요?",
+      "pronunciation": "sān fēn táng, shǎo bīng. zhēnzhū néng duō jiā yìdiǎnr ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "sān fēn táng, shǎo bīng. zhēnzhū néng duō jiā yìdiǎnr ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-cafe-custom-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "可以，加珍珠要多收两块钱。",
+      "translation": "가능해요. 펄 추가는 2위안 더 받아요.",
+      "pronunciation": "kěyǐ, jiā zhēnzhū yào duō shōu liǎng kuài qián.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, jiā zhēnzhū yào duō shōu liǎng kuài qián."
+      }
+    },
+    {
+      "id": "zh-dialogues-cafe-custom-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "没问题，就这样吧。",
+      "translation": "괜찮아요, 그렇게 주세요.",
+      "pronunciation": "méi wèntí, jiù zhèyàng ba.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "méi wèntí, jiù zhèyàng ba."
+      }
+    }
+  ]
+}

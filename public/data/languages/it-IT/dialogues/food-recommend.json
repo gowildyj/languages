@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-food-recommend",
+  "title": "트라토리아에서 현지 파스타 추천받기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "트라토리아에서 현지 파스타 추천받기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "it-dialogues-food-recommend-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ha già deciso cosa prendere?",
+      "translation": "무엇을 드실지 정하셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-recommend-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Non ancora. Quale pasta mi consiglia?",
+      "translation": "아직이요. 어떤 파스타를 추천하세요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-food-recommend-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oggi abbiamo le trofie al pesto.",
+      "translation": "오늘은 페스토를 곁들인 트로피에 파스타가 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-recommend-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Il pesto è fatto in casa?",
+      "translation": "페스토는 직접 만드나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-food-recommend-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, lo prepariamo noi con il basilico fresco.",
+      "translation": "네, 신선한 바질로 저희가 직접 만들어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-recommend-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Allora prendo quelle, grazie.",
+      "translation": "그럼 그걸로 할게요. 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

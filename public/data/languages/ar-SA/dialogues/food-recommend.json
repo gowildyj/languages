@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-food-recommend",
+  "title": "아랍 식당에서 현지 요리 추천받기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "아랍 식당에서 현지 요리 추천받기 상황에서 필요한 표현을 익혀요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
+  "items": [
+    {
+      "id": "ar-dialogues-food-recommend-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل اخترتِ ما تريدين؟",
+      "translation": "무엇을 드실지 고르셨어요?",
+      "pronunciation": "hal ikhtarti mā turīdīn?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-recommend-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ليس بعد. ما الطبق الذي تنصحني به؟",
+      "translation": "아직이요. 어떤 요리를 추천하세요?",
+      "pronunciation": "laysa baʿd. mā aṭ-ṭabaq alladhī tanṣaḥunī bihi?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-food-recommend-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أنصحكِ بالكبسة بالدجاج.",
+      "translation": "닭고기 캅사를 추천합니다.",
+      "pronunciation": "anṣaḥuki bil-kabsa bid-dajāj.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-recommend-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تكفي لشخصين؟",
+      "translation": "두 사람이 먹기에 충분한가요?",
+      "pronunciation": "hal takfī lishakhṣayn?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-food-recommend-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، الكمية كبيرة.",
+      "translation": "네, 양이 많아요.",
+      "pronunciation": "naʿam, al-kammiyya kabīra.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-recommend-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، سنطلب طبقًا واحدًا.",
+      "translation": "좋아요, 한 접시 주문할게요.",
+      "pronunciation": "ḥasanan, sanaṭlub ṭabaqan wāḥidan.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

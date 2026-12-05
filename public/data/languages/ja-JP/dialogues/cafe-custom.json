@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-cafe-custom",
+  "title": "아이스 말차 라테 옵션 선택하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "카페",
+  "description": "아이스 말차 라테 옵션 선택하기 상황에서 필요한 표현을 익혀요. 제공 옵션과 추가 요금은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-cafe-custom-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ご注文をどうぞ。",
+      "translation": "주문해 주세요.",
+      "pronunciation": "gochūmon o dōzo.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-cafe-custom-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "アイス抹茶ラテを一つお願いします。",
+      "translation": "아이스 말차 라테 하나 주세요.",
+      "pronunciation": "aisu matcha rate o hitotsu onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-cafe-custom-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "サイズはいかがなさいますか。",
+      "translation": "크기는 어떻게 하시겠어요?",
+      "pronunciation": "saizu wa ikaga nasaimasu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-cafe-custom-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Mサイズで。氷少なめにできますか。",
+      "translation": "M 사이즈로요. 얼음은 적게 넣어 주실 수 있나요?",
+      "pronunciation": "emu saizu de. kōri sukuname ni dekimasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-cafe-custom-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、できます。",
+      "translation": "네, 가능합니다.",
+      "pronunciation": "hai, dekimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-cafe-custom-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "甘さも控えめでお願いします。",
+      "translation": "단맛도 조금 줄여 주세요.",
+      "pronunciation": "amasa mo hikaeme de onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

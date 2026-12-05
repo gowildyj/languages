@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-cafe-custom",
+  "title": "카푸치노를 미지근하게 주문하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "카페",
+  "description": "카푸치노를 미지근하게 주문하기 상황에서 필요한 표현을 익혀요. 제공 옵션과 추가 요금은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-cafe-custom-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buongiorno, cosa prende?",
+      "translation": "안녕하세요, 무엇을 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-cafe-custom-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Un cappuccino, per favore.",
+      "translation": "카푸치노 한 잔 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-cafe-custom-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Lo prende qui al banco?",
+      "translation": "여기 카운터에서 드시나요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-cafe-custom-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì. Può farlo tiepido, non troppo caldo?",
+      "translation": "네. 너무 뜨겁지 않게 미지근하게 해 주실 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-cafe-custom-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Certo. Desidera anche un cornetto?",
+      "translation": "물론이죠. 코르네토도 드시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-cafe-custom-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No, grazie. Solo il cappuccino.",
+      "translation": "아니요, 감사합니다. 카푸치노만요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

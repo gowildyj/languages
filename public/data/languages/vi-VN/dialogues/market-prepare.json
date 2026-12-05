@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-market-prepare",
+  "title": "잭프루트 손질 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "잭프루트 손질 요청하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "vi-dialogues-market-prepare-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị mua mít không ạ?",
+      "translation": "잭프루트 사실래요?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-market-prepare-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Mít này chín chưa anh?",
+      "translation": "이 잭프루트는 잘 익었나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-market-prepare-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chín rồi, thơm lắm chị ạ.",
+      "translation": "잘 익었고 향도 아주 좋아요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-market-prepare-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Anh tách múi sẵn giúp tôi được không?",
+      "translation": "과육을 미리 분리해 주실 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-market-prepare-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Được chứ. Chị lấy bao nhiêu?",
+      "translation": "물론이죠. 얼마나 드릴까요?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-market-prepare-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Cho tôi nửa ký nhé.",
+      "translation": "500g 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

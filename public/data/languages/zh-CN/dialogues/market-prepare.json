@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-market-prepare",
+  "title": "시장에서 파인애플 손질 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "시장에서 파인애플 손질 요청하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-market-prepare-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，买菠萝吗？",
+      "translation": "안녕하세요, 파인애플 사실래요?",
+      "pronunciation": "nín hǎo, mǎi bōluó ma?",
+      "speaker": "상인",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, mǎi bōluó ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-market-prepare-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "这个甜不甜？",
+      "translation": "이거 달아요?",
+      "pronunciation": "zhège tián bu tián?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhège tián bu tián?"
+      }
+    },
+    {
+      "id": "zh-dialogues-market-prepare-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "甜，已经熟了。",
+      "translation": "달아요, 이미 익었어요.",
+      "pronunciation": "tián, yǐjīng shú le.",
+      "speaker": "상인",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tián, yǐjīng shú le."
+      }
+    },
+    {
+      "id": "zh-dialogues-market-prepare-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "能帮我削皮，切成小块吗？",
+      "translation": "껍질을 벗기고 작은 조각으로 잘라 주실 수 있나요?",
+      "pronunciation": "néng bāng wǒ xiāopí, qiē chéng xiǎokuài ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "néng bāng wǒ xiāopí, qiē chéng xiǎokuài ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-market-prepare-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "可以，给您装盒里。",
+      "translation": "네, 용기에 담아 드릴게요.",
+      "pronunciation": "kěyǐ, gěi nín zhuāng hé lǐ.",
+      "speaker": "상인",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, gěi nín zhuāng hé lǐ."
+      }
+    },
+    {
+      "id": "zh-dialogues-market-prepare-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，谢谢！",
+      "translation": "네, 감사합니다!",
+      "pronunciation": "hǎo, xièxie!",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, xièxie!"
+      }
+    }
+  ]
+}

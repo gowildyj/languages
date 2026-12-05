@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-food-add-order",
+  "title": "감자튀김과 소스 추가 주문하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "감자튀김과 소스 추가 주문하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-food-add-order-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Can I get you anything else?",
+      "translation": "더 필요한 게 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-add-order-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Could we get another order of fries?",
+      "translation": "감자튀김 한 접시 더 주문할 수 있을까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-add-order-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sure. Regular or sweet potato fries?",
+      "translation": "네. 일반 감자튀김으로요, 고구마튀김으로요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-add-order-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Regular, please. And some extra ketchup.",
+      "translation": "일반 감자튀김으로요. 케첩도 좀 더 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-add-order-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No problem. I'll put that in for you.",
+      "translation": "문제없어요. 주문 넣어 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-add-order-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Great, thank you.",
+      "translation": "좋아요, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

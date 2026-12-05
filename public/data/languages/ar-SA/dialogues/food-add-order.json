@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-food-add-order",
+  "title": "후무스와 빵 추가 주문하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "후무스와 빵 추가 주문하기 상황에서 필요한 표현을 익혀요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
+  "items": [
+    {
+      "id": "ar-dialogues-food-add-order-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تريدين شيئًا آخر؟",
+      "translation": "더 필요한 게 있으세요?",
+      "pronunciation": "hal turīdīn shayʾan ākhar?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-add-order-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، طبق حمص آخر، من فضلك.",
+      "translation": "네, 후무스 한 접시 더 주세요.",
+      "pronunciation": "naʿam, ṭabaq ḥummuṣ ākhar, min faḍlika.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-food-add-order-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تريدين خبزًا أيضًا؟",
+      "translation": "빵도 드릴까요?",
+      "pronunciation": "hal turīdīn khubzan ayḍan?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-add-order-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، قطعتين من الخبز، وقليلًا من زيت الزيتون.",
+      "translation": "네, 빵 두 조각과 올리브유도 조금 주세요.",
+      "pronunciation": "naʿam, qiṭʿatayn min al-khubz, wa-qalīlan min zayt az-zaytūn.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-food-add-order-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، سأحضرها الآن.",
+      "translation": "네, 지금 가져다드릴게요.",
+      "pronunciation": "ḥasanan, sa-uḥḍiruhā al-ān.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-add-order-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "شكرًا جزيلًا.",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "shukran jazīlan.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

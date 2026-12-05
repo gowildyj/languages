@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-market-prepare",
+  "title": "시장에서 올리브 여러 종류 구매하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "시장에서 올리브 여러 종류 구매하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "it-dialogues-market-prepare-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buongiorno, desidera?",
+      "translation": "안녕하세요, 무엇을 드릴까요?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-market-prepare-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Posso assaggiare queste olive verdi?",
+      "translation": "이 초록 올리브를 맛봐도 될까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-market-prepare-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Certo. Sono piuttosto delicate.",
+      "translation": "물론이죠. 맛이 꽤 부드러워요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-market-prepare-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Mi piacciono. Me ne dà due etti?",
+      "translation": "마음에 들어요. 200g 주시겠어요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-market-prepare-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Va bene. Le metto in un contenitore?",
+      "translation": "네. 용기에 담아 드릴까요?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-market-prepare-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, grazie mille.",
+      "translation": "네, 정말 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

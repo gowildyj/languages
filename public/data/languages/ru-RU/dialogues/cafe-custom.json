@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-cafe-custom",
+  "title": "라프 커피의 당도 조절하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "카페",
+  "description": "라프 커피의 당도 조절하기 상황에서 필요한 표현을 익혀요. 제공 옵션과 추가 요금은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-cafe-custom-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Добрый день! Что будете пить?",
+      "translation": "안녕하세요! 무엇을 마시겠어요?",
+      "pronunciation": "dóbryy den'! shto búdete pit'?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-cafe-custom-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Можно раф, пожалуйста?",
+      "translation": "라프 커피 한 잔 주시겠어요?",
+      "pronunciation": "mózhna raf, pazhálusta?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-cafe-custom-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ванильный или классический?",
+      "translation": "바닐라로요, 클래식으로요?",
+      "pronunciation": "vaníl'nyy íli klassícheskiy?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-cafe-custom-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ванильный, но не очень сладкий.",
+      "translation": "바닐라로요, 그런데 너무 달지 않게요.",
+      "pronunciation": "vaníl'nyy, no ne óchen' sládkiy.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-cafe-custom-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо. Вам с собой или здесь?",
+      "translation": "알겠습니다. 포장이세요, 여기서 드세요?",
+      "pronunciation": "khoroshó. vam s sobóy íli zdes'?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-cafe-custom-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Здесь, спасибо.",
+      "translation": "여기서 마실게요, 감사합니다.",
+      "pronunciation": "zdes', spasíba.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

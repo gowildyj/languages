@@ -364,6 +364,56 @@
           "description": "시장까지 가는 길 물어보기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/vi-VN/dialogues/directions.json",
           "count": 6
+        },
+        {
+          "id": "vi-dialogues-food-recommend",
+          "title": "후에식 국수 추천받기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "후에식 국수 추천받기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/food-recommend.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-market-prepare",
+          "title": "잭프루트 손질 요청하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "쇼핑·시장",
+          "description": "잭프루트 손질 요청하기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/market-prepare.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-cafe-custom",
+          "title": "연유 커피를 진하고 덜 달게 주문하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "카페",
+          "description": "연유 커피를 진하고 덜 달게 주문하기 상황에서 필요한 표현을 익혀요. 제공 옵션과 추가 요금은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/cafe-custom.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-food-takeout",
+          "title": "반미 포장 주문하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "반미 포장 주문하기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/food-takeout.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-food-add-order",
+          "title": "생채소와 라임 추가 주문하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "생채소와 라임 추가 주문하기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/food-add-order.json",
+          "count": 6
         }
       ]
     }

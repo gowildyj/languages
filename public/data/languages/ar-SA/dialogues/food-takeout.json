@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-food-takeout",
+  "title": "팔라펠 샌드위치 포장 주문하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "팔라펠 샌드위치 포장 주문하기 상황에서 필요한 표현을 익혀요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
+  "items": [
+    {
+      "id": "ar-dialogues-food-takeout-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ماذا تريدين؟",
+      "translation": "무엇을 드릴까요?",
+      "pronunciation": "mādhā turīdīn?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-takeout-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "شطيرتي فلافل، من فضلك.",
+      "translation": "팔라펠 샌드위치 두 개 주세요.",
+      "pronunciation": "shaṭīratay falāfil, min faḍlika.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-food-takeout-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "للأكل هنا أم للسفري؟",
+      "translation": "여기서 드시나요, 포장하시나요?",
+      "pronunciation": "lil-akl hunā am lis-safarī?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-takeout-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "للسفري، من فضلك.",
+      "translation": "포장이요.",
+      "pronunciation": "lis-safarī, min faḍlika.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-food-takeout-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "حسنًا، لحظة من فضلكِ.",
+      "translation": "네, 잠시만요.",
+      "pronunciation": "ḥasanan, laḥẓa min faḍliki.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-takeout-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "شكرًا.",
+      "translation": "감사합니다.",
+      "pronunciation": "shukran.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

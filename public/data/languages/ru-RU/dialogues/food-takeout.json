@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-food-takeout",
+  "title": "피로시키 포장하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "피로시키 포장하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-food-takeout-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Здравствуйте! Какие пирожки вам дать?",
+      "translation": "안녕하세요! 어떤 피로시키를 드릴까요?",
+      "pronunciation": "zdrástvuyte! kakíye pirozhkí vam dat'?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-takeout-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Два с капустой, пожалуйста.",
+      "translation": "양배추 소 두 개 주세요.",
+      "pronunciation": "dva s kapústoy, pazhálusta.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-takeout-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Здесь будете есть или с собой?",
+      "translation": "여기서 드세요, 포장하세요?",
+      "pronunciation": "zdes' búdete yest' íli s sobóy?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-takeout-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "С собой, пожалуйста.",
+      "translation": "포장이요.",
+      "pronunciation": "s sobóy, pazhálusta.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-takeout-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Вот, держите.",
+      "translation": "여기 있습니다.",
+      "pronunciation": "vot, derzhíte.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-takeout-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Спасибо!",
+      "translation": "감사합니다!",
+      "pronunciation": "spasíba!",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

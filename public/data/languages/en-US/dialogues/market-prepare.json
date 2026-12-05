@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-market-prepare",
+  "title": "파머스 마켓에서 복숭아 고르기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "파머스 마켓에서 복숭아 고르기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-market-prepare-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hi there! Looking for anything in particular?",
+      "translation": "안녕하세요! 특별히 찾으시는 게 있나요?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-market-prepare-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Which peaches are ready to eat today?",
+      "translation": "오늘 바로 먹기 좋은 복숭아는 어느 건가요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-market-prepare-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "These yellow ones are nice and ripe.",
+      "translation": "이 노란 것들이 잘 익었어요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-market-prepare-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Could I get four of those?",
+      "translation": "그걸로 네 개 주시겠어요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-market-prepare-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sure. Would you like a bag?",
+      "translation": "네. 봉투에 담아 드릴까요?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-market-prepare-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes, please. Thanks!",
+      "translation": "네, 부탁해요. 감사합니다!",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

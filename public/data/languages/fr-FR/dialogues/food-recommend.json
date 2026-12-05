@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-food-recommend",
+  "title": "비스트로에서 오늘의 요리 추천받기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "비스트로에서 오늘의 요리 추천받기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-food-recommend-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, vous avez choisi ?",
+      "translation": "안녕하세요, 고르셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-food-recommend-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Pas encore. Qu’est-ce que vous conseillez aujourd’hui ?",
+      "translation": "아직이요. 오늘은 어떤 요리를 추천하세요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-food-recommend-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "On a une tarte aux poireaux avec une petite salade.",
+      "translation": "리크(서양 대파) 타르트와 작은 샐러드가 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-food-recommend-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Elle est servie chaude ?",
+      "translation": "따뜻하게 나오나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-food-recommend-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, elle sort du four.",
+      "translation": "네, 오븐에서 갓 나왔어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-food-recommend-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Parfait, je vais prendre ça.",
+      "translation": "좋아요, 그걸로 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}
