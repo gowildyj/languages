@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-inflight-meal",
+  "title": "기내식 선택과 특별식 확인",
+  "level": "B1",
+  "description": "기내식 선택과 특별식 확인 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-inflight-meal-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Preferisce il pollo o la pasta?",
+      "translation": "닭고기와 파스타 중 무엇을 드릴까요?",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-inflight-meal-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Avevo richiesto un pasto vegetariano. Può controllare?",
+      "translation": "채식 특별식을 신청했는데요. 확인해 주시겠어요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-inflight-meal-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mi dice il numero del suo posto?",
+      "translation": "좌석 번호를 알려 주시겠어요?",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-inflight-meal-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ventidue A. Vorrei sapere anche se il pasto contiene uova.",
+      "translation": "22A요. 기내식에 달걀이 들어 있는지도 알고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-inflight-meal-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Controllo la lista dei pasti e le informazioni sugli ingredienti.",
+      "translation": "기내식 목록과 성분 정보를 확인할게요.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-inflight-meal-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Se non fosse disponibile, ci sarebbe un'altra possibilità?",
+      "translation": "이용할 수 없다면 다른 선택지가 있을까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-inflight-meal-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vediamo cosa abbiamo a bordo e quali ingredienti sono indicati.",
+      "translation": "기내에 어떤 음식이 있고 성분이 어떻게 표시되어 있는지 확인해 봅시다.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-inflight-meal-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Grazie, aspetto prima di scegliere.",
+      "translation": "감사합니다. 선택하기 전에 기다릴게요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

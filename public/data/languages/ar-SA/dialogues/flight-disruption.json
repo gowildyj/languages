@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-flight-disruption",
+  "title": "항공편 지연과 환승 대안 문의하기",
+  "level": "B2",
+  "description": "항공편 지연과 환승 대안 문의하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-flight-disruption-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "كيف يمكنني مساعدتكِ؟",
+      "translation": "무엇을 도와드릴까요?",
+      "pronunciation": "kayfa yumkinunī musāʿadatuki?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-flight-disruption-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "تأخرت رحلتي، وأخشى أن تفوتني رحلة الربط.",
+      "translation": "항공편이 지연되어 연결편을 놓칠까 걱정돼요.",
+      "pronunciation": "taʾakhkharat riḥlatī, wa-akhshā an tafūtanī riḥlat ar-rabṭ.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-flight-disruption-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "هل الرحلتان ضمن الحجز نفسه؟",
+      "translation": "두 항공편이 동일한 예약에 포함되어 있나요?",
+      "pronunciation": "hal ar-riḥlatān ḍimna al-ḥajz nafsihi?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-flight-disruption-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "نعم، هل يمكنك التحقق من الرحلات البديلة المتاحة؟",
+      "translation": "네, 이용할 수 있는 대체편을 확인해 주시겠어요?",
+      "pronunciation": "naʿam, hal yumkinuka at-taḥaqquq min ar-riḥlāt al-badīla al-mutāḥa?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-flight-disruption-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "سأراجع مواعيد الرحلات وتوفر المقاعد.",
+      "translation": "항공편 시간과 빈 좌석을 확인할게요.",
+      "pronunciation": "sa-urājiʿ mawāʿīd ar-riḥlāt wa-tawaffur al-maqāʿid.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-flight-disruption-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "هل سأحتاج إلى استلام أمتعتي وإعادة تسجيلها؟",
+      "translation": "짐을 찾고 다시 부쳐야 하나요?",
+      "pronunciation": "hal sa-aḥtāju ilā istilām amtiʿatī wa-iʿādat tasjīlihā?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-flight-disruption-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "هذا يعتمد على مسار الرحلة الجديد. سأتحقق من ذلك.",
+      "translation": "새 일정에 따라 달라요. 확인하겠습니다.",
+      "pronunciation": "hādhā yaʿtamid ʿalā masār ar-riḥla al-jadīd. sa-ataḥaqqaq min dhālika.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-flight-disruption-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "أرجو أن تخبرني بأي رسوم إضافية قبل تغيير الحجز.",
+      "translation": "예약 변경 전에 추가 요금이 있으면 알려 주세요.",
+      "pronunciation": "arjū an tukhbiranī bi-ayyi rusūm iḍāfiyya qabla taghyīr al-ḥajz.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-flight-disruption-9",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "بالتأكيد، سنراجع الخيارات معًا.",
+      "translation": "물론이죠, 선택지를 함께 검토하겠습니다.",
+      "pronunciation": "bit-taʾkīd, sanurājiʿ al-khiyārāt maʿan.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-flight-disruption-10",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "شكرًا، أريد الوصول في أقرب وقت ممكن.",
+      "translation": "감사합니다. 가능한 한 빨리 도착하고 싶어요.",
+      "pronunciation": "shukran, urīdu al-wuṣūl fī aqrab waqt mumkin.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

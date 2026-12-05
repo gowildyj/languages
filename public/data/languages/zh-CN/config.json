@@ -1663,6 +1663,61 @@
           "themes": [
             "shopping"
           ]
+        },
+        {
+          "id": "zh-dialogues-airport-excess",
+          "title": "초과 수하물 무게와 요금 확인하기",
+          "level": "A2",
+          "description": "초과 수하물 무게와 요금 확인하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/airport-excess.json",
+          "count": 6,
+          "themes": [
+            "airport"
+          ]
+        },
+        {
+          "id": "zh-dialogues-airport-security",
+          "title": "보안검색대에서 노트북 처리 방법 묻기",
+          "level": "A2",
+          "description": "보안검색대에서 노트북 처리 방법 묻기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/airport-security.json",
+          "count": 6,
+          "themes": [
+            "airport"
+          ]
+        },
+        {
+          "id": "zh-dialogues-airport-gate",
+          "title": "탑승구 변경과 위치 묻기",
+          "level": "A1",
+          "description": "탑승구 변경과 위치 묻기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/airport-gate.json",
+          "count": 6,
+          "themes": [
+            "airport"
+          ]
+        },
+        {
+          "id": "zh-dialogues-flight-disruption",
+          "title": "항공편 지연과 연결편 변경 문의하기",
+          "level": "B2",
+          "description": "항공편 지연과 연결편 변경 문의하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/flight-disruption.json",
+          "count": 10,
+          "themes": [
+            "airport"
+          ]
+        },
+        {
+          "id": "zh-dialogues-inflight-meal",
+          "title": "기내 채식 특별식 확인하기",
+          "level": "B1",
+          "description": "기내 채식 특별식 확인하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/inflight-meal.json",
+          "count": 8,
+          "themes": [
+            "airport"
+          ]
         }
       ]
     }

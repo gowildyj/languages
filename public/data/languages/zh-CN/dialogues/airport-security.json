@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-airport-security",
+  "title": "보안검색대에서 노트북 처리 방법 묻기",
+  "level": "A2",
+  "description": "보안검색대에서 노트북 처리 방법 묻기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-airport-security-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "请把随身行李放在托盘里。",
+      "translation": "기내 반입 짐을 바구니에 넣어 주세요.",
+      "pronunciation": "qǐng bǎ suíshēn xíngli fàng zài tuōpán lǐ.",
+      "speaker": "보안검색 직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qǐng bǎ suíshēn xíngli fàng zài tuōpán lǐ."
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-security-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "笔记本电脑需要拿出来吗？",
+      "translation": "노트북을 꺼내야 하나요?",
+      "pronunciation": "bǐjìběn diànnǎo xūyào ná chūlai ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bǐjìběn diànnǎo xūyào ná chūlai ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-security-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "这个通道需要，请看这里的提示。",
+      "translation": "이 검색대에서는 필요해요. 여기 안내를 보세요.",
+      "pronunciation": "zhège tōngdào xūyào, qǐng kàn zhèlǐ de tíshì.",
+      "speaker": "보안검색 직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhège tōngdào xūyào, qǐng kàn zhèlǐ de tíshì."
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-security-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "要单独放在一个托盘里吗？",
+      "translation": "별도의 바구니에 넣어야 하나요?",
+      "pronunciation": "yào dāndú fàng zài yí ge tuōpán lǐ ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yào dāndú fàng zài yí ge tuōpán lǐ ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-security-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "对，请按现场工作人员的指示操作。",
+      "translation": "네, 현장 직원의 안내를 따라 주세요.",
+      "pronunciation": "duì, qǐng àn xiànchǎng gōngzuò rényuán de zhǐshì cāozuò.",
+      "speaker": "보안검색 직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, qǐng àn xiànchǎng gōngzuò rényuán de zhǐshì cāozuò."
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-security-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好的，谢谢。",
+      "translation": "네, 감사합니다.",
+      "pronunciation": "hǎo de, xièxie.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, xièxie."
+      }
+    }
+  ]
+}

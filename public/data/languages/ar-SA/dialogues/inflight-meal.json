@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-inflight-meal",
+  "title": "기내식의 알레르기 관련 정보 요청하기",
+  "level": "B1",
+  "description": "기내식의 알레르기 관련 정보 요청하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-inflight-meal-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل تفضلين وجبة الدجاج أم الأرز بالخضار؟",
+      "translation": "닭고기 기내식과 채소밥 중 어느 것을 선호하세요?",
+      "pronunciation": "hal tufaḍḍilīna wajbat ad-dajāj am al-aruzz bil-khuḍār?",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-inflight-meal-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "لدي حساسية من السمسم. هل يمكنني الاطلاع على المكونات؟",
+      "translation": "참깨 알레르기가 있어요. 성분을 볼 수 있나요?",
+      "pronunciation": "ladayya ḥasāsiyya min as-simsim. hal yumkinunī al-iṭṭilāʿ ʿalā al-mukawwināt?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-inflight-meal-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "سأبحث عن المعلومات المتوفرة لدينا.",
+      "translation": "저희가 가진 정보를 찾아볼게요.",
+      "pronunciation": "sa-abḥathu ʿan al-maʿlūmāt al-mutawaffira ladaynā.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-inflight-meal-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "أريد أيضًا معرفة ما إذا كان هناك تحذير من آثار السمسم.",
+      "translation": "참깨 미량 혼입 경고가 있는지도 알고 싶어요.",
+      "pronunciation": "urīdu ayḍan maʿrifat mā idhā kāna hunāka taḥdhīr min āthār as-simsim.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-inflight-meal-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "سأريكِ ما هو مكتوب على العبوة.",
+      "translation": "포장에 적힌 것을 보여 드릴게요.",
+      "pronunciation": "sa-urīki mā huwa maktūb ʿalā al-ʿubwa.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-inflight-meal-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "إذا لم تكن المعلومات كافية، فلن أتناول هذه الوجبة.",
+      "translation": "정보가 충분하지 않다면 이 기내식을 먹지 않을게요.",
+      "pronunciation": "idhā lam takun al-maʿlūmāt kāfiya, falan atanāwala hādhihi al-wajba.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-inflight-meal-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "أتفهم ذلك، وسأتحقق من الخيارات الأخرى.",
+      "translation": "이해합니다. 다른 선택지도 확인할게요.",
+      "pronunciation": "atafahham dhālika, wa-sa-ataḥaqqaq min al-khiyārāt al-ukhrā.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-inflight-meal-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "شكرًا على مساعدتك.",
+      "translation": "도와주셔서 감사합니다.",
+      "pronunciation": "shukran ʿalā musāʿadatika.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

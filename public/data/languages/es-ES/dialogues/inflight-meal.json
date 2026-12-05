@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-inflight-meal",
+  "title": "기내식 알레르기 정보 확인하기",
+  "level": "B1",
+  "description": "기내식 알레르기 정보 확인하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "es-dialogues-inflight-meal-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Qué menú prefiere?",
+      "translation": "어떤 메뉴를 선호하세요?",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-inflight-meal-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Antes de elegir, tengo que avisarle de que soy alérgica a los frutos secos.",
+      "translation": "고르기 전에 견과류 알레르기가 있다고 알려 드려야 해요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-inflight-meal-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Gracias por avisar. Voy a consultar la información disponible.",
+      "translation": "알려 주셔서 감사합니다. 이용 가능한 정보를 확인할게요.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-inflight-meal-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Podría comprobar los ingredientes y si hay advertencias de trazas?",
+      "translation": "성분과 미량 혼입 경고가 있는지 확인해 주시겠어요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-inflight-meal-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Le mostraré lo que indica el envase.",
+      "translation": "포장에 표시된 내용을 보여 드릴게요.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-inflight-meal-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Si no se puede confirmar, prefiero no comer ese plato.",
+      "translation": "확인할 수 없다면 그 요리는 먹지 않는 게 좋겠어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-inflight-meal-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Lo entiendo. Comprobaré si tenemos otra opción con información suficiente.",
+      "translation": "이해합니다. 충분한 정보가 있는 다른 메뉴가 있는지 확인할게요.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-inflight-meal-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Gracias por su ayuda.",
+      "translation": "도와주셔서 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

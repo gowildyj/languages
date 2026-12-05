@@ -1027,6 +1027,61 @@
           "themes": [
             "shopping"
           ]
+        },
+        {
+          "id": "ar-dialogues-airport-excess",
+          "title": "추가 수하물 허용량 문의하기",
+          "level": "A2",
+          "description": "추가 수하물 허용량 문의하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/airport-excess.json",
+          "count": 6,
+          "themes": [
+            "airport"
+          ]
+        },
+        {
+          "id": "ar-dialogues-airport-security",
+          "title": "보안검색대에서 소지품 안내 확인하기",
+          "level": "A2",
+          "description": "보안검색대에서 소지품 안내 확인하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/airport-security.json",
+          "count": 6,
+          "themes": [
+            "airport"
+          ]
+        },
+        {
+          "id": "ar-dialogues-airport-gate",
+          "title": "변경된 탑승구 위치 묻기",
+          "level": "A1",
+          "description": "변경된 탑승구 위치 묻기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/airport-gate.json",
+          "count": 6,
+          "themes": [
+            "airport"
+          ]
+        },
+        {
+          "id": "ar-dialogues-flight-disruption",
+          "title": "항공편 지연과 환승 대안 문의하기",
+          "level": "B2",
+          "description": "항공편 지연과 환승 대안 문의하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/flight-disruption.json",
+          "count": 10,
+          "themes": [
+            "airport"
+          ]
+        },
+        {
+          "id": "ar-dialogues-inflight-meal",
+          "title": "기내식의 알레르기 관련 정보 요청하기",
+          "level": "B1",
+          "description": "기내식의 알레르기 관련 정보 요청하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/inflight-meal.json",
+          "count": 8,
+          "themes": [
+            "airport"
+          ]
         }
       ]
     }

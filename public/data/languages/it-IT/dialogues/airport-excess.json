@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-airport-excess",
+  "title": "수하물 허용량과 추가 구매 확인",
+  "level": "A2",
+  "description": "수하물 허용량과 추가 구매 확인 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-airport-excess-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buongiorno, quanti bagagli deve imbarcare?",
+      "translation": "안녕하세요, 수하물을 몇 개 부치시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-airport-excess-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Due valigie. Il mio biglietto ne include solo una?",
+      "translation": "가방 두 개요. 제 항공권에는 하나만 포함되어 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-airport-excess-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Controllo subito la sua prenotazione.",
+      "translation": "예약을 바로 확인할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-airport-excess-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Quanto costa aggiungere la seconda valigia?",
+      "translation": "두 번째 가방을 추가하면 얼마인가요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-airport-excess-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Le mostro il prezzo previsto per questa tratta.",
+      "translation": "이 구간에 적용되는 가격을 보여 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-airport-excess-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Grazie, vorrei controllarlo prima di pagare.",
+      "translation": "감사합니다. 결제 전에 확인하고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

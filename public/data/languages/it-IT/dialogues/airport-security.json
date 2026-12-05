@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-airport-security",
+  "title": "보안검색대에서 노트북과 가방 안내 확인",
+  "level": "A2",
+  "description": "보안검색대에서 노트북과 가방 안내 확인 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-airport-security-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Metta la borsa nella vaschetta, per favore.",
+      "translation": "가방을 바구니에 넣어 주세요.",
+      "speaker": "보안검색 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-airport-security-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Devo togliere il computer dalla borsa?",
+      "translation": "컴퓨터를 가방에서 꺼내야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-airport-security-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, in questa corsia va estratto.",
+      "translation": "네, 이 검색대에서는 꺼내야 합니다.",
+      "speaker": "보안검색 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-airport-security-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Lo metto in una vaschetta separata?",
+      "translation": "별도 바구니에 넣을까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-airport-security-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Esatto, segua le indicazioni dell'addetto.",
+      "translation": "맞습니다, 담당자의 안내를 따라 주세요.",
+      "speaker": "보안검색 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-airport-security-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Va bene, grazie.",
+      "translation": "알겠습니다, 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

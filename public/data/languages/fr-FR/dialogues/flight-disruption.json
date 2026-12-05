@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-flight-disruption",
+  "title": "결항 후 대체 항공편과 비용 문의",
+  "level": "B2",
+  "description": "결항 후 대체 항공편과 비용 문의 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "fr-dialogues-flight-disruption-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Bonjour, votre vol a été annulé.",
+      "translation": "안녕하세요, 항공편이 결항되었습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-flight-disruption-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Est-ce que vous pourriez me proposer un autre vol aujourd'hui ?",
+      "translation": "오늘 다른 항공편을 제안해 주실 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-flight-disruption-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Je vais consulter les places disponibles.",
+      "translation": "남은 좌석을 확인할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-flight-disruption-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Si ce n'est pas possible, quelles sont les options pour demain ?",
+      "translation": "오늘 불가능하다면 내일은 어떤 선택지가 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-flight-disruption-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Je vais aussi vérifier les départs de demain matin.",
+      "translation": "내일 아침 출발편도 확인하겠습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-flight-disruption-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Pourriez-vous m'expliquer les conditions de réacheminement et les frais éventuels ?",
+      "translation": "대체편 이용 조건과 발생할 수 있는 비용을 설명해 주시겠어요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-flight-disruption-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Oui, nous allons examiner votre dossier avant de confirmer quoi que ce soit.",
+      "translation": "네, 무엇이든 확정하기 전에 예약 내역을 검토하겠습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-flight-disruption-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Je voudrais également une confirmation écrite de l'annulation.",
+      "translation": "결항에 관한 서면 확인서도 받고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-flight-disruption-9",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Je vais voir comment vous la transmettre.",
+      "translation": "어떻게 전달할 수 있는지 확인할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-flight-disruption-10",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Merci, cela me permettra de prévenir mon hôtel.",
+      "translation": "감사합니다. 그러면 호텔에 연락할 수 있겠네요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

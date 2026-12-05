@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-flight-disruption",
+  "title": "항공편 지연과 연결편 변경 문의하기",
+  "level": "B2",
+  "description": "항공편 지연과 연결편 변경 문의하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-flight-disruption-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "您好，请问有什么需要？",
+      "translation": "안녕하세요, 무엇이 필요하세요?",
+      "pronunciation": "nín hǎo, qǐngwèn yǒu shénme xūyào?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, qǐngwèn yǒu shénme xūyào?"
+      }
+    },
+    {
+      "id": "zh-dialogues-flight-disruption-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "我的航班延误了，我担心赶不上下一班飞机。",
+      "translation": "항공편이 지연됐어요. 다음 비행기를 놓칠까 걱정돼요.",
+      "pronunciation": "wǒ de hángbān yánwù le, wǒ dānxīn gǎn bu shàng xià yì bān fēijī.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ de hángbān yánwù le, wǒ dānxīn gǎn bu shàng xià yì bān fēijī."
+      }
+    },
+    {
+      "id": "zh-dialogues-flight-disruption-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "这两段航程是在同一个订单里吗？",
+      "translation": "두 구간이 같은 예약에 포함되어 있나요?",
+      "pronunciation": "zhè liǎng duàn hángchéng shì zài tóng yí ge dìngdān lǐ ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhè liǎng duàn hángchéng shì zài tóng yí ge dìngdān lǐ ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-flight-disruption-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "是的，能帮我看看有没有其他航班可以改签吗？",
+      "translation": "네, 변경 가능한 다른 항공편이 있는지 확인해 주실 수 있나요?",
+      "pronunciation": "shì de, néng bāng wǒ kànkan yǒu méiyǒu qítā hángbān kěyǐ gǎiqiān ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shì de, néng bāng wǒ kànkan yǒu méiyǒu qítā hángbān kěyǐ gǎiqiān ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-flight-disruption-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "我先查一下后续航班的座位情况。",
+      "translation": "먼저 이후 항공편의 좌석 상황을 확인할게요.",
+      "pronunciation": "wǒ xiān chá yíxià hòuxù hángbān de zuòwèi qíngkuàng.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiān chá yíxià hòuxù hángbān de zuòwèi qíngkuàng."
+      }
+    },
+    {
+      "id": "zh-dialogues-flight-disruption-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "如果改签了，托运行李需要重新办理托运吗？",
+      "translation": "항공편을 변경하면 위탁 수하물을 다시 부쳐야 하나요?",
+      "pronunciation": "rúguǒ gǎiqiān le, tuōyùn xíngli xūyào chóngxīn bànlǐ tuōyùn ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rúguǒ gǎiqiān le, tuōyùn xíngli xūyào chóngxīn bànlǐ tuōyùn ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-flight-disruption-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "要根据新的行程来确认，我会帮您核实。",
+      "translation": "새 일정에 따라 확인해야 해요. 확인해 드릴게요.",
+      "pronunciation": "yào gēnjù xīn de xíngchéng lái quèrèn, wǒ huì bāng nín héshí.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yào gēnjù xīn de xíngchéng lái quèrèn, wǒ huì bāng nín héshí."
+      }
+    },
+    {
+      "id": "zh-dialogues-flight-disruption-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "麻烦您也告诉我改签是否需要额外付费。",
+      "translation": "변경할 때 추가 요금이 필요한지도 알려 주세요.",
+      "pronunciation": "máfan nín yě gàosu wǒ gǎiqiān shìfǒu xūyào éwài fùfèi.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "máfan nín yě gàosu wǒ gǎiqiān shìfǒu xūyào éwài fùfèi."
+      }
+    },
+    {
+      "id": "zh-dialogues-flight-disruption-9",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "好的，我们先确认所有条件，再办理改签。",
+      "translation": "네, 모든 조건을 먼저 확인하고 변경하겠습니다.",
+      "pronunciation": "hǎo de, wǒmen xiān quèrèn suǒyǒu tiáojiàn, zài bànlǐ gǎiqiān.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, wǒmen xiān quèrèn suǒyǒu tiáojiàn, zài bànlǐ gǎiqiān."
+      }
+    },
+    {
+      "id": "zh-dialogues-flight-disruption-10",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "谢谢，我希望尽量早点儿到达目的地。",
+      "translation": "감사합니다. 가능한 한 일찍 목적지에 도착하고 싶어요.",
+      "pronunciation": "xièxie, wǒ xīwàng jǐnliàng zǎodiǎnr dàodá mùdìdì.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xièxie, wǒ xīwàng jǐnliàng zǎodiǎnr dàodá mùdìdì."
+      }
+    }
+  ]
+}

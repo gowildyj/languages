@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-inflight-meal",
+  "title": "기내 채식 특별식 확인하기",
+  "level": "B1",
+  "description": "기내 채식 특별식 확인하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-inflight-meal-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您好，请问您要鸡肉饭还是面条？",
+      "translation": "안녕하세요, 닭고기 덮밥과 국수 중 무엇을 드릴까요?",
+      "pronunciation": "nín hǎo, qǐngwèn nín yào jīròufàn háishi miàntiáo?",
+      "speaker": "승무원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, qǐngwèn nín yào jīròufàn háishi miàntiáo?"
+      }
+    },
+    {
+      "id": "zh-dialogues-inflight-meal-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我提前申请了素食餐，能帮我确认一下吗？",
+      "translation": "채식 기내식을 미리 신청했는데 확인해 주실 수 있나요?",
+      "pronunciation": "wǒ tíqián shēnqǐng le sùshícān, néng bāng wǒ quèrèn yíxià ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ tíqián shēnqǐng le sùshícān, néng bāng wǒ quèrèn yíxià ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-inflight-meal-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好的，请问您的座位号是多少？",
+      "translation": "네, 좌석 번호가 어떻게 되세요?",
+      "pronunciation": "hǎo de, qǐngwèn nín de zuòwèihào shì duōshao?",
+      "speaker": "승무원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, qǐngwèn nín de zuòwèihào shì duōshao?"
+      }
+    },
+    {
+      "id": "zh-dialogues-inflight-meal-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "二十二排A座。我不吃肉、鱼和鸡蛋，但是可以吃奶制品。",
+      "translation": "22열 A석이에요. 고기, 생선, 달걀은 먹지 않지만 유제품은 먹어요.",
+      "pronunciation": "èrshí'èr pái A zuò. wǒ bù chī ròu, yú hé jīdàn, dànshì kěyǐ chī nǎizhìpǐn.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "èrshí'èr pái A zuò. wǒ bù chī ròu, yú hé jīdàn, dànshì kěyǐ chī nǎizhìpǐn."
+      }
+    },
+    {
+      "id": "zh-dialogues-inflight-meal-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我查一下餐食记录，再确认一下配料。",
+      "translation": "기내식 신청 기록을 보고 원재료를 확인할게요.",
+      "pronunciation": "wǒ chá yíxià cānshí jìlù, zài quèrèn yíxià pèiliào.",
+      "speaker": "승무원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ chá yíxià cānshí jìlù, zài quèrèn yíxià pèiliào."
+      }
+    },
+    {
+      "id": "zh-dialogues-inflight-meal-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "如果没有我预订的餐食，还有别的选择吗？",
+      "translation": "예약한 식사가 없다면 다른 선택지가 있나요?",
+      "pronunciation": "rúguǒ méiyǒu wǒ yùdìng de cānshí, hái yǒu bié de xuǎnzé ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rúguǒ méiyǒu wǒ yùdìng de cānshí, hái yǒu bié de xuǎnzé ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-inflight-meal-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我看看机上还有哪些餐食，以及能提供的配料信息。",
+      "translation": "기내에 어떤 식사가 남아 있는지, 제공 가능한 원재료 정보를 확인할게요.",
+      "pronunciation": "wǒ kànkan jīshàng hái yǒu nǎxiē cānshí, yǐjí néng tígōng de pèiliào xìnxī.",
+      "speaker": "승무원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ kànkan jīshàng hái yǒu nǎxiē cānshí, yǐjí néng tígōng de pèiliào xìnxī."
+      }
+    },
+    {
+      "id": "zh-dialogues-inflight-meal-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好的，麻烦您了。",
+      "translation": "네, 감사합니다.",
+      "pronunciation": "hǎo de, máfan nín le.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, máfan nín le."
+      }
+    }
+  ]
+}

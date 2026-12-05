@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-inflight-meal",
+  "title": "기내 채식 특별식 신청 확인",
+  "level": "B1",
+  "description": "기내 채식 특별식 신청 확인 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-inflight-meal-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị dùng cơm gà hay mì ạ?",
+      "translation": "닭고기밥과 국수 중 무엇을 드시겠어요?",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-inflight-meal-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi đã đặt suất ăn chay trước chuyến bay. Anh kiểm tra giúp tôi nhé.",
+      "translation": "비행 전에 채식 기내식을 신청했어요. 확인해 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-inflight-meal-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dạ, số ghế của chị là bao nhiêu ạ?",
+      "translation": "네, 좌석 번호가 어떻게 되세요?",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-inflight-meal-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hai mươi hai A. Tôi không ăn thịt, cá hay trứng, nhưng dùng được sữa.",
+      "translation": "22A요. 고기, 생선, 달걀은 먹지 않지만 유제품은 먹을 수 있어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-inflight-meal-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi sẽ kiểm tra danh sách suất ăn và thông tin thành phần.",
+      "translation": "기내식 목록과 성분 정보를 확인할게요.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-inflight-meal-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Nếu không có suất tôi đã đặt, còn lựa chọn nào khác không anh?",
+      "translation": "신청한 기내식이 없다면 다른 선택지가 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-inflight-meal-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Để tôi xem còn món nào và thông tin thành phần của từng món nhé.",
+      "translation": "남은 음식과 각 음식의 성분 정보를 확인해 볼게요.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-inflight-meal-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vâng, cảm ơn anh đã giúp.",
+      "translation": "네, 도와주셔서 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

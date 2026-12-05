@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-inflight-meal",
+  "title": "기내식 성분과 땅콩 알레르기 확인",
+  "level": "B1",
+  "description": "기내식 성분과 땅콩 알레르기 확인 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-inflight-meal-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "รับข้าวไก่หรือก๋วยเตี๋ยวดีครับ",
+      "translation": "닭고기밥과 국수 중 무엇을 드릴까요?",
+      "pronunciation": "ráp khâao gài rʉ̌ʉ gǔai-dtǐiao dii khráp",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-inflight-meal-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "แพ้ถั่วลิสงค่ะ ขอเช็กส่วนผสมก่อนได้ไหมคะ",
+      "translation": "땅콩 알레르기가 있어요. 먼저 성분을 확인해도 될까요?",
+      "pronunciation": "phɛ́ɛ thùa-lí-sǒng khâ, khɔ̌ɔ chék sùan-phà-sǒm kɔ̀ɔn dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-inflight-meal-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ได้ครับ ผมจะดูข้อมูลที่เรามีให้",
+      "translation": "네, 저희가 가진 정보를 확인해 드릴게요.",
+      "pronunciation": "dâi khráp, phǒm jà duu khɔ̂ɔ-muun thîi rao mii hâi",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-inflight-meal-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ช่วยดูด้วยนะคะว่ามีคำเตือนเรื่องอาจมีถั่วลิสงปนอยู่ไหม",
+      "translation": "땅콩이 섞여 있을 수 있다는 경고도 있는지 확인해 주세요.",
+      "pronunciation": "chûai duu dûai ná khá wâa mii kham-dtʉan rʉ̂ang àat mii thùa-lí-sǒng bpon yùu mǎi",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-inflight-meal-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ผมจะให้ดูข้อมูลบนฉลากครับ",
+      "translation": "라벨의 정보를 보여 드릴게요.",
+      "pronunciation": "phǒm jà hâi duu khɔ̂ɔ-muun bon chà-làak khráp",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-inflight-meal-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ถ้ายืนยันไม่ได้ ขอไม่รับอาหารจานนี้นะคะ",
+      "translation": "확인할 수 없다면 이 음식은 받지 않을게요.",
+      "pronunciation": "thâa yʉʉn-yan mâi dâi, khɔ̌ɔ mâi ráp aa-hǎan jaan níi ná khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-inflight-meal-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เข้าใจครับ ผมจะเช็กว่ามีทางเลือกอื่นไหม",
+      "translation": "이해합니다. 다른 선택지가 있는지 확인할게요.",
+      "pronunciation": "khâo-jai khráp, phǒm jà chék wâa mii thaang-lʉ̂ak ʉ̀ʉn mǎi",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-inflight-meal-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอบคุณมากค่ะ",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "khɔ̀ɔp-khun mâak khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

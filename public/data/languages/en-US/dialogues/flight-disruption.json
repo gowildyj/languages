@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-flight-disruption",
+  "title": "항공편 지연으로 연결편 놓칠 때 대안 문의",
+  "level": "B2",
+  "description": "항공편 지연으로 연결편 놓칠 때 대안 문의 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "en-dialogues-flight-disruption-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "How can I help you today?",
+      "translation": "무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-flight-disruption-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "My flight is delayed, and I'm worried I'll miss my connection.",
+      "translation": "항공편이 지연되어 연결편을 놓칠까 걱정돼요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-flight-disruption-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Are both flights on the same reservation?",
+      "translation": "두 항공편이 같은 예약에 포함되어 있나요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-flight-disruption-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Yes. Could you check what alternatives are available?",
+      "translation": "네. 가능한 대안을 확인해 주실 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-flight-disruption-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "I'll look for later flights to your final destination.",
+      "translation": "최종 목적지로 가는 더 늦은 항공편을 알아볼게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-flight-disruption-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Would I need to collect and recheck my suitcase?",
+      "translation": "짐을 찾아 다시 부쳐야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-flight-disruption-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "That depends on the new itinerary. I'll confirm the baggage arrangements before we make any changes.",
+      "translation": "새 일정에 따라 달라요. 변경 전에 수하물 처리 방법을 확인할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-flight-disruption-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Thank you. Please let me know about any additional costs as well.",
+      "translation": "감사합니다. 추가 비용도 알려 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-flight-disruption-9",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Of course. We'll review the options together.",
+      "translation": "물론이죠. 선택지를 함께 검토할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-flight-disruption-10",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Great. I'd prefer the earliest available arrival.",
+      "translation": "좋아요. 가능한 한 빨리 도착하는 편이 좋아요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

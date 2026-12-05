@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-inflight-meal",
+  "title": "기내식 재료와 유제품 확인",
+  "level": "B1",
+  "description": "기내식 재료와 유제품 확인 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "fr-dialogues-inflight-meal-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vous préférez le poisson ou les pâtes ?",
+      "translation": "생선과 파스타 중 어느 것이 좋으세요?",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-inflight-meal-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Les pâtes, mais la sauce contient-elle de la viande ?",
+      "translation": "파스타요. 그런데 소스에 고기가 들어 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-inflight-meal-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je vais vérifier les informations sur le repas.",
+      "translation": "기내식 정보를 확인해 볼게요.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-inflight-meal-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Merci. Je mange des produits laitiers, mais pas de viande ni de poisson.",
+      "translation": "감사합니다. 유제품은 먹지만 고기와 생선은 먹지 않아요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-inflight-meal-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je peux vous montrer les ingrédients indiqués sur l'emballage.",
+      "translation": "포장에 표시된 성분을 보여 드릴 수 있어요.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-inflight-meal-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Est-ce qu'il y a une autre option si celle-ci ne me convient pas ?",
+      "translation": "이게 맞지 않으면 다른 선택지가 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-inflight-meal-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je vais regarder ce qu'il nous reste.",
+      "translation": "남은 메뉴를 확인할게요.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-inflight-meal-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Merci, c'est très gentil.",
+      "translation": "감사합니다. 정말 친절하시네요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

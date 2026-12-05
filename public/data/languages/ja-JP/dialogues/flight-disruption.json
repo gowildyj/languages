@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-flight-disruption",
+  "title": "결항과 다음 항공편 변경 문의하기",
+  "level": "B2",
+  "description": "결항과 다음 항공편 변경 문의하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-flight-disruption-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "申し訳ございません。ご予約の便は欠航になりました。",
+      "translation": "죄송합니다. 예약하신 항공편이 결항됐습니다.",
+      "pronunciation": "mōshiwake gozaimasen. goyoyaku no bin wa kekkō ni narimashita.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-flight-disruption-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "今日中に目的地に着ける別の便はありますか。",
+      "translation": "오늘 안에 목적지에 도착할 수 있는 다른 항공편이 있나요?",
+      "pronunciation": "kyōjū ni mokutekichi ni tsukeru betsu no bin wa arimasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-flight-disruption-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "空席状況をお調べします。",
+      "translation": "빈 좌석 상황을 확인하겠습니다.",
+      "pronunciation": "kūseki jōkyō o oshirabe shimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-flight-disruption-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "もし明日になる場合、宿泊についてどのような案内がありますか。",
+      "translation": "내일 출발하게 된다면 숙박에 관한 어떤 안내가 있나요?",
+      "pronunciation": "moshi ashita ni naru baai, shukuhaku ni tsuite dono yō na annai ga arimasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-flight-disruption-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "お客様の予約条件と今回の運航状況を確認いたします。",
+      "translation": "예약 조건과 이번 운항 상황을 확인하겠습니다.",
+      "pronunciation": "okyakusama no yoyaku jōken to konkai no unkō jōkyō o kakunin itashimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-flight-disruption-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "預けた荷物を受け取る必要があるかも教えていただけますか。",
+      "translation": "부친 짐을 찾아야 하는지도 알려 주시겠어요?",
+      "pronunciation": "azuketa nimotsu o uketoru hitsuyō ga aru ka mo oshiete itadakemasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-flight-disruption-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "はい、新しい旅程と合わせて確認します。",
+      "translation": "네, 새로운 일정과 함께 확인하겠습니다.",
+      "pronunciation": "hai, atarashii ryotei to awasete kakunin shimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-flight-disruption-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "追加料金が発生する場合は、手続きの前に教えてください。",
+      "translation": "추가 요금이 발생한다면 처리 전에 알려 주세요.",
+      "pronunciation": "tsuika ryōkin ga hassei suru baai wa, tetsuzuki no mae ni oshiete kudasai.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-flight-disruption-9",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "かしこまりました。選択肢をご案内いたします。",
+      "translation": "알겠습니다. 선택지를 안내하겠습니다.",
+      "pronunciation": "kashikomarimashita. sentakushi o goannai itashimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-flight-disruption-10",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ありがとうございます。よろしくお願いします。",
+      "translation": "감사합니다. 부탁드립니다.",
+      "pronunciation": "arigatō gozaimasu. yoroshiku onegai shimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

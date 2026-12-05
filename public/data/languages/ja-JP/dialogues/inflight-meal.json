@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-inflight-meal",
+  "title": "기내식 재료와 다른 메뉴 확인하기",
+  "level": "B1",
+  "description": "기내식 재료와 다른 메뉴 확인하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-inflight-meal-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "お食事はお魚とお肉のどちらになさいますか。",
+      "translation": "기내식은 생선과 고기 중 어느 것으로 하시겠어요?",
+      "pronunciation": "oshokuji wa osakana to oniku no dochira ni nasaimasu ka.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-inflight-meal-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "事前にベジタリアンミールをお願いしたのですが。",
+      "translation": "미리 채식 기내식을 신청했는데요.",
+      "pronunciation": "jizen ni bejitarian mīru o onegai shita no desu ga.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-inflight-meal-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "お座席番号を確認させていただけますか。",
+      "translation": "좌석 번호를 확인해도 될까요?",
+      "pronunciation": "ozaseki bangō o kakunin sasete itadakemasu ka.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-inflight-meal-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "二十二Aです。魚のだしも入っていないか確認したいです。",
+      "translation": "22A입니다. 생선 육수도 들어 있지 않은지 확인하고 싶어요.",
+      "pronunciation": "nijūni ē desu. sakana no dashi mo haitte inai ka kakunin shitai desu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-inflight-meal-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "お食事の記録と原材料の情報を確認いたします。",
+      "translation": "기내식 신청 기록과 원재료 정보를 확인하겠습니다.",
+      "pronunciation": "oshokuji no kiroku to genzairyō no jōhō o kakunin itashimasu.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-inflight-meal-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "もし用意されていなければ、ほかに選べるものはありますか。",
+      "translation": "준비되어 있지 않다면 다른 선택지가 있나요?",
+      "pronunciation": "moshi yōi sarete inakereba, hoka ni eraberu mono wa arimasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-inflight-meal-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "機内にあるものと原材料表示を確認しますね。",
+      "translation": "기내에 있는 음식과 원재료 표시를 확인할게요.",
+      "pronunciation": "kinai ni aru mono to genzairyō hyōji o kakunin shimasu ne.",
+      "speaker": "승무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-inflight-meal-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ありがとうございます。確認してから決めます。",
+      "translation": "감사합니다. 확인한 뒤 결정할게요.",
+      "pronunciation": "arigatō gozaimasu. kakunin shite kara kimemasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

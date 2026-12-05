@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-airport-gate",
+  "title": "변경된 탑승구 찾기",
+  "level": "A1",
+  "description": "변경된 탑승구 찾기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-airport-gate-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Вам помочь?",
+      "translation": "도와드릴까요?",
+      "pronunciation": "vam pomóch'?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-airport-gate-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Где выход на посадку номер десять?",
+      "translation": "10번 탑승구는 어디인가요?",
+      "pronunciation": "gde výkhod na posádku nómer désyat'?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-airport-gate-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Выход изменился. Теперь номер восемнадцать.",
+      "translation": "탑승구가 변경됐어요. 이제 18번입니다.",
+      "pronunciation": "výkhod izmenílsya. tepér' nómer vosemnádtsat'.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-airport-gate-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Это далеко отсюда?",
+      "translation": "여기서 먼가요?",
+      "pronunciation": "éto dalekó otsyúda?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-airport-gate-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Нет, идите прямо.",
+      "translation": "아니요, 직진하세요.",
+      "pronunciation": "nyet, idíte pryámo.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-airport-gate-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Большое спасибо.",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "bol'shóye spasíbo.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

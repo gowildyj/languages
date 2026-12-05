@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-airport-excess",
+  "title": "위탁 수하물 초과 요금 확인하기",
+  "level": "A2",
+  "description": "위탁 수하물 초과 요금 확인하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-airport-excess-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "お荷物が重量制限を超えています。",
+      "translation": "수하물이 무게 제한을 초과했습니다.",
+      "pronunciation": "onimotsu ga jūryō seigen o koete imasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-airport-excess-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "何キロ超えていますか。",
+      "translation": "몇 킬로그램 초과했나요?",
+      "pronunciation": "nan kiro koete imasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-airport-excess-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "二キロです。",
+      "translation": "2킬로그램입니다.",
+      "pronunciation": "ni kiro desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-airport-excess-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "超過料金はいくらですか。",
+      "translation": "초과 요금은 얼마인가요?",
+      "pronunciation": "chōka ryōkin wa ikura desu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-airport-excess-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "航空券の条件を確認いたします。",
+      "translation": "항공권 조건을 확인하겠습니다.",
+      "pronunciation": "kōkūken no jōken o kakunin itashimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-airport-excess-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、お願いします。",
+      "translation": "네, 부탁드립니다.",
+      "pronunciation": "hai, onegai shimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

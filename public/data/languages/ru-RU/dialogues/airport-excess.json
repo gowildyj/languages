@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-airport-excess",
+  "title": "초과 수하물 무게 확인하기",
+  "level": "A2",
+  "description": "초과 수하물 무게 확인하기 상황에서 필요한 표현을 익혀요. 요금·절차·운항 및 서비스 조건은 학습용 가상 예시이며 실제 안내는 항공사와 현장 담당자에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-airport-excess-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ваш багаж превышает допустимый вес.",
+      "translation": "수하물이 허용 무게를 초과합니다.",
+      "pronunciation": "vash bagázh prevysháyet dopustímyy ves.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-airport-excess-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "На сколько килограммов?",
+      "translation": "몇 킬로그램 초과했나요?",
+      "pronunciation": "na skól'ko kilográmmov?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-airport-excess-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "На два килограмма.",
+      "translation": "2킬로그램입니다.",
+      "pronunciation": "na dva kilográmma.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-airport-excess-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Сколько нужно доплатить за перевес?",
+      "translation": "초과 수하물 요금을 얼마나 더 내야 하나요?",
+      "pronunciation": "skól'ko núzhno doplatít' za perevés?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-airport-excess-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Я проверю тариф по вашему билету.",
+      "translation": "항공권에 적용되는 요금을 확인할게요.",
+      "pronunciation": "ya provéryu taríf po váshemu bilétu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-airport-excess-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо, скажите мне до оплаты, пожалуйста.",
+      "translation": "네, 결제 전에 알려 주세요.",
+      "pronunciation": "khoroshó, skazhíte mne do opláty, pozháluysta.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}
