@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-weather-cancel",
+  "title": "모래바람으로 취소된 사막 투어 대안 문의하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "모래바람으로 취소된 사막 투어 대안 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-weather-cancel-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "نعتذر، ألغينا رحلة اليوم بسبب العاصفة الرملية.",
+      "translation": "죄송합니다. 모래폭풍으로 오늘 투어를 취소했습니다.",
+      "pronunciation": "naʿtadhir, alghaynā riḥlat al-yawm bisabab al-ʿāṣifa ar-ramliyya.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-weather-cancel-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "أتفهم ذلك. هل من الممكن تأجيل الرحلة إلى الغد؟",
+      "translation": "이해합니다. 내일로 투어를 연기할 수 있나요?",
+      "pronunciation": "atafahham dhālika. hal min al-mumkin taʾjīl ar-riḥla ilā al-ghad?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-weather-cancel-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "يتوقف ذلك على حالة الطقس.",
+      "translation": "날씨에 따라 달라요.",
+      "pronunciation": "yatawaqqaf dhālika ʿalā ḥālat aṭ-ṭaqs.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-weather-cancel-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "لدينا رحلة طيران غدًا مساءً، ولا نريد المخاطرة بالتأخر.",
+      "translation": "내일 저녁 비행기가 있어서 늦을 위험을 감수하고 싶지 않아요.",
+      "pronunciation": "ladaynā riḥlat ṭayarān ghadan masāʾan, wa-lā nurīd al-mukhāṭara bit-taʾakhkhur.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-weather-cancel-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "في هذه الحالة، يمكننا إعادة المبلغ المدفوع.",
+      "translation": "그렇다면 결제 금액을 돌려 드릴 수 있어요.",
+      "pronunciation": "fī hādhihi al-ḥāla, yumkinunā iʿādat al-mablagh al-madfūʿ.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-weather-cancel-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "هل يمكن استرداد المبلغ إلى البطاقة التي استخدمتها؟",
+      "translation": "제가 사용한 카드로 환불할 수 있나요?",
+      "pronunciation": "hal yumkin istirdād al-mablagh ilā al-biṭāqa allatī istakhdamtuhā?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-weather-cancel-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "نعم، وسنرسل إليكِ تأكيدًا بالبريد الإلكتروني.",
+      "translation": "네, 이메일로 확인서도 보내 드리겠습니다.",
+      "pronunciation": "naʿam, wa-sanursil ilayki taʾkīdan bil-barīd al-iliktrūnī.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-weather-cancel-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "شكرًا جزيلًا، هذا مناسب لنا.",
+      "translation": "정말 감사합니다. 그게 저희에게 좋겠어요.",
+      "pronunciation": "shukran jazīlan, hādhā munāsib lanā.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-shopping-return",
+  "title": "불량 샌들 환불 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "불량 샌들 환불 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "es-dialogues-shopping-return-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hola, ¿qué le ocurre?",
+      "translation": "안녕하세요, 무슨 일이세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-shopping-return-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Compré estas sandalias ayer y se ha roto una tira.",
+      "translation": "어제 이 샌들을 샀는데 끈 하나가 끊어졌어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-shopping-return-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Tiene el tique de compra?",
+      "translation": "구매 영수증이 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-shopping-return-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí. ¿Me pueden devolver el dinero?",
+      "translation": "네. 환불해 주실 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-shopping-return-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Déjeme comprobar el estado del producto.",
+      "translation": "상품 상태를 확인할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-shopping-return-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Claro, aquí las tiene.",
+      "translation": "네, 여기 있습니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-shopping-return",
+  "title": "잘 맞지 않는 옷 교환하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "잘 맞지 않는 옷 교환하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-shopping-return-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，请问有什么问题？",
+      "translation": "안녕하세요, 어떤 문제가 있으세요?",
+      "pronunciation": "nín hǎo, qǐngwèn yǒu shénme wèntí?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, qǐngwèn yǒu shénme wèntí?"
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-return-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "昨天买的这件衣服有点儿小。",
+      "translation": "어제 산 이 옷이 좀 작아요.",
+      "pronunciation": "zuótiān mǎi de zhè jiàn yīfu yǒudiǎnr xiǎo.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zuótiān mǎi de zhè jiàn yīfu yǒudiǎnr xiǎo."
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-return-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您带小票了吗？",
+      "translation": "영수증을 가져오셨어요?",
+      "pronunciation": "nín dài xiǎopiào le ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín dài xiǎopiào le ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-return-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "带了，能换大一号的吗？",
+      "translation": "가져왔어요, 한 사이즈 큰 것으로 교환할 수 있나요?",
+      "pronunciation": "dài le, néng huàn dà yí hào de ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dài le, néng huàn dà yí hào de ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-return-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我帮您看看有没有货。",
+      "translation": "재고가 있는지 확인해 드릴게요.",
+      "pronunciation": "wǒ bāng nín kànkan yǒu méiyǒu huò.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ bāng nín kànkan yǒu méiyǒu huò."
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-return-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，谢谢，我想要同样的颜色。",
+      "translation": "네, 감사합니다. 같은 색상으로 원해요.",
+      "pronunciation": "hǎo, xièxie, wǒ xiǎng yào tóngyàng de yánsè.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, xièxie, wǒ xiǎng yào tóngyàng de yánsè."
+      }
+    }
+  ]
+}

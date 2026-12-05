@@ -455,6 +455,56 @@
           "description": "해변 파라솔과 선베드 대여하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/it-IT/dialogues/equipment-rental.json",
           "count": 6
+        },
+        {
+          "id": "it-dialogues-sight-ticket",
+          "title": "미술관 입장권과 할인 여부 묻기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "관광·길 찾기",
+          "description": "미술관 입장권과 할인 여부 묻기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/it-IT/dialogues/sight-ticket.json",
+          "count": 6
+        },
+        {
+          "id": "it-dialogues-reservation-change",
+          "title": "가이드 투어 시간 변경하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "관광·길 찾기",
+          "description": "가이드 투어 시간 변경하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/it-IT/dialogues/reservation-change.json",
+          "count": 8
+        },
+        {
+          "id": "it-dialogues-weather-cancel",
+          "title": "악천후로 취소된 섬 투어 대안 문의",
+          "level": "B2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "악천후로 취소된 섬 투어 대안 문의 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/it-IT/dialogues/weather-cancel.json",
+          "count": 8
+        },
+        {
+          "id": "it-dialogues-shopping-return",
+          "title": "가죽 지갑의 불량 부분 설명하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "쇼핑·시장",
+          "description": "가죽 지갑의 불량 부분 설명하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/it-IT/dialogues/shopping-return.json",
+          "count": 6
+        },
+        {
+          "id": "it-dialogues-tax-free",
+          "title": "쇼핑 후 세금 환급 서류 문의하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "쇼핑·시장",
+          "description": "쇼핑 후 세금 환급 서류 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/it-IT/dialogues/tax-free.json",
+          "count": 6
         }
       ]
     }

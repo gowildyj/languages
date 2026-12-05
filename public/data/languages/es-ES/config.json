@@ -455,6 +455,56 @@
           "description": "스노클링 장비 크기 확인하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/es-ES/dialogues/equipment-rental.json",
           "count": 6
+        },
+        {
+          "id": "es-dialogues-sight-ticket",
+          "title": "대성당 입장권 구매하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "관광·길 찾기",
+          "description": "대성당 입장권 구매하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/es-ES/dialogues/sight-ticket.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-reservation-change",
+          "title": "플라멩코 공연 예약 변경하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "관광·길 찾기",
+          "description": "플라멩코 공연 예약 변경하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/es-ES/dialogues/reservation-change.json",
+          "count": 8
+        },
+        {
+          "id": "es-dialogues-weather-cancel",
+          "title": "강풍으로 취소된 해안 투어 환불받기",
+          "level": "B2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "강풍으로 취소된 해안 투어 환불받기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/es-ES/dialogues/weather-cancel.json",
+          "count": 8
+        },
+        {
+          "id": "es-dialogues-shopping-return",
+          "title": "불량 샌들 환불 문의하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "쇼핑·시장",
+          "description": "불량 샌들 환불 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/es-ES/dialogues/shopping-return.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-tax-free",
+          "title": "면세 서류 발급 문의하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "쇼핑·시장",
+          "description": "면세 서류 발급 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/es-ES/dialogues/tax-free.json",
+          "count": 6
         }
       ]
     }

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-sight-ticket",
+  "title": "수족관 입장권 구매하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "관광·길 찾기",
+  "description": "수족관 입장권 구매하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-sight-ticket-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "何名様ですか。",
+      "translation": "몇 분이세요?",
+      "pronunciation": "nanmei sama desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-sight-ticket-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "大人二枚お願いします。",
+      "translation": "성인 표 두 장 주세요.",
+      "pronunciation": "otona nimai onegai shimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-sight-ticket-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "館内マップもご利用になりますか。",
+      "translation": "관내 지도도 이용하시겠어요?",
+      "pronunciation": "kannai mappu mo goriyō ni narimasu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-sight-ticket-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい、英語版はありますか。",
+      "translation": "네, 영어판도 있나요?",
+      "pronunciation": "hai, eigoban wa arimasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-sight-ticket-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい、こちらです。",
+      "translation": "네, 여기 있습니다.",
+      "pronunciation": "hai, kochira desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-sight-ticket-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ありがとうございます。",
+      "translation": "감사합니다.",
+      "pronunciation": "arigatō gozaimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

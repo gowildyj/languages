@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-tax-free",
+  "title": "관광객 부가세 환급 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "관광객 부가세 환급 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-tax-free-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "จะชำระเงินด้วยบัตรใช่ไหมครับ",
+      "translation": "카드로 결제하시겠죠?",
+      "pronunciation": "jà cham-rá ngoen dûai bàt châi mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-tax-free-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ใช่ค่ะ ร้านนี้ขอคืนภาษีสำหรับนักท่องเที่ยวได้ไหมคะ",
+      "translation": "네, 이 매장은 관광객 세금 환급을 신청할 수 있나요?",
+      "pronunciation": "châi khâ, ráan níi khɔ̌ɔ khʉʉn phaa-sǐi sǎm-ràp nák-thɔ̂ng-thîiao dâi mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-tax-free-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอตรวจสอบเงื่อนไขก่อนนะครับ",
+      "translation": "조건을 먼저 확인할게요.",
+      "pronunciation": "khɔ̌ɔ dtrùat-sɔ̀ɔp ngʉ̂an-khǎi kɔ̀ɔn ná khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-tax-free-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ต้องใช้พาสปอร์ตไหมคะ",
+      "translation": "여권이 필요한가요?",
+      "pronunciation": "dtɔ̂ng chái phaat-sà-bpɔ̀ɔt mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-tax-free-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ครับ ขอพาสปอร์ตกับใบเสร็จด้วยครับ",
+      "translation": "네, 여권과 영수증 부탁드립니다.",
+      "pronunciation": "khráp, khɔ̌ɔ phaat-sà-bpɔ̀ɔt kàp bai-sèt dûai khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-tax-free-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ค่ะ นี่ค่ะ",
+      "translation": "네, 여기 있습니다.",
+      "pronunciation": "dâi khâ, nîi khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

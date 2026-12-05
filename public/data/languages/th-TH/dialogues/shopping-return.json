@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-shopping-return",
+  "title": "쇼핑몰에서 셔츠 사이즈 교환하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "쇼핑몰에서 셔츠 사이즈 교환하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-shopping-return-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีอะไรให้ช่วยไหมครับ",
+      "translation": "무엇을 도와드릴까요?",
+      "pronunciation": "mii a-rai hâi chûai mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-shopping-return-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ซื้อเสื้อตัวนี้เมื่อวาน แต่ใส่แล้วเล็กไปค่ะ",
+      "translation": "어제 이 셔츠를 샀는데 입어 보니 너무 작아요.",
+      "pronunciation": "sʉ́ʉ sʉ̂a dtua níi mʉ̂a-waan, dtɛ̀ɛ sài lɛ́ɛo lék pai khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-shopping-return-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีใบเสร็จไหมครับ",
+      "translation": "영수증 있으세요?",
+      "pronunciation": "mii bai-sèt mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-shopping-return-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีค่ะ ขอเปลี่ยนเป็นไซซ์ใหญ่ขึ้นได้ไหมคะ",
+      "translation": "네, 더 큰 사이즈로 바꿀 수 있나요?",
+      "pronunciation": "mii khâ, khɔ̌ɔ bplìian bpen sai yài khʉ̂n dâi mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-shopping-return-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เดี๋ยวเช็กของให้ครับ",
+      "translation": "재고를 확인해 드릴게요.",
+      "pronunciation": "dǐao chék khɔ̌ɔng hâi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-shopping-return-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอบคุณค่ะ ขอสีเดิมนะคะ",
+      "translation": "감사합니다. 같은 색으로 부탁드려요.",
+      "pronunciation": "khɔ̀ɔp-khun khâ, khɔ̌ɔ sǐi dəəm ná khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

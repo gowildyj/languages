@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-shopping-return",
+  "title": "겨울 장갑 교환 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "겨울 장갑 교환 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-shopping-return-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Здравствуйте, что случилось?",
+      "translation": "안녕하세요, 무슨 일이세요?",
+      "pronunciation": "zdrávstvuyte, shto sluchílos'?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-shopping-return-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Я вчера купила эти перчатки, но они мне малы.",
+      "translation": "어제 이 장갑을 샀는데 저한테 작아요.",
+      "pronunciation": "ya vcherá kupíla éti perchátki, no oní mne malý.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-shopping-return-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "У вас сохранился чек?",
+      "translation": "영수증을 가지고 계세요?",
+      "pronunciation": "u vas sokhranílsya chek?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-shopping-return-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да. Можно обменять их на размер побольше?",
+      "translation": "네. 더 큰 사이즈로 교환할 수 있나요?",
+      "pronunciation": "da. mózhno obmenyát' ikh na razmér poból'she?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-shopping-return-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Сейчас проверю, есть ли такой размер.",
+      "translation": "해당 사이즈가 있는지 확인할게요.",
+      "pronunciation": "seychás provéryu, yest' li takóy razmér.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-shopping-return-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо, спасибо.",
+      "translation": "알겠습니다, 감사합니다.",
+      "pronunciation": "khoroshó, spasíbo.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

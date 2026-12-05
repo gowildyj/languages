@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-sight-ticket",
+  "title": "박물관 입장권 구매하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "관광·길 찾기",
+  "description": "박물관 입장권 구매하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-sight-ticket-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "كم تذكرة تريدين؟",
+      "translation": "표 몇 장 원하세요?",
+      "pronunciation": "kam tadhkira turīdīn?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-sight-ticket-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "تذكرتين للكبار، من فضلك.",
+      "translation": "성인 표 두 장 주세요.",
+      "pronunciation": "tadhkiratayn lil-kibār, min faḍlika.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-sight-ticket-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "هل تحتاجين إلى خريطة المتحف؟",
+      "translation": "박물관 지도가 필요하세요?",
+      "pronunciation": "hal taḥtājīn ilā kharīṭat al-matḥaf?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-sight-ticket-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "نعم، هل توجد خريطة باللغة الإنجليزية؟",
+      "translation": "네, 영어 지도가 있나요?",
+      "pronunciation": "naʿam, hal tūjad kharīṭa bil-lugha al-inglīziyya?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-sight-ticket-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "نعم، تفضلي.",
+      "translation": "네, 여기 있습니다.",
+      "pronunciation": "naʿam, tafaḍḍalī.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-sight-ticket-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "شكرًا لك.",
+      "translation": "감사합니다.",
+      "pronunciation": "shukran laka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

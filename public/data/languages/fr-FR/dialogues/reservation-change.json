@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-reservation-change",
+  "title": "센강 유람선 예약 날짜 변경하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "관광·길 찾기",
+  "description": "센강 유람선 예약 날짜 변경하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "fr-dialogues-reservation-change-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bonjour, vous avez déjà une réservation ?",
+      "translation": "안녕하세요, 이미 예약하셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-reservation-change-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, pour la croisière de samedi, mais je voudrais changer de date.",
+      "translation": "네, 토요일 유람선을 예약했는데 날짜를 바꾸고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-reservation-change-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vous préféreriez quel jour ?",
+      "translation": "어느 날이 더 좋으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-reservation-change-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dimanche, si possible, en fin d'après-midi.",
+      "translation": "가능하면 일요일 늦은 오후요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-reservation-change-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Il reste de la place à dix-sept heures.",
+      "translation": "오후 5시에 자리가 남아 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-reservation-change-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Est-ce que le tarif est le même ?",
+      "translation": "요금은 같은가요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-reservation-change-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, je vous envoie une nouvelle confirmation.",
+      "translation": "네, 새 예약 확인서를 보내 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-reservation-change-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Parfait, merci pour votre aide.",
+      "translation": "좋아요, 도와주셔서 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

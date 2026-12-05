@@ -455,6 +455,56 @@
           "description": "전기 자전거 대여 시간 확인하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/fr-FR/dialogues/equipment-rental.json",
           "count": 6
+        },
+        {
+          "id": "fr-dialogues-sight-ticket",
+          "title": "기념관 입장권과 안내 책자 구매하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "관광·길 찾기",
+          "description": "기념관 입장권과 안내 책자 구매하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/fr-FR/dialogues/sight-ticket.json",
+          "count": 6
+        },
+        {
+          "id": "fr-dialogues-reservation-change",
+          "title": "센강 유람선 예약 날짜 변경하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "관광·길 찾기",
+          "description": "센강 유람선 예약 날짜 변경하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/fr-FR/dialogues/reservation-change.json",
+          "count": 8
+        },
+        {
+          "id": "fr-dialogues-weather-cancel",
+          "title": "우천으로 취소된 정원 투어 환불 요청",
+          "level": "B2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "우천으로 취소된 정원 투어 환불 요청 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/fr-FR/dialogues/weather-cancel.json",
+          "count": 8
+        },
+        {
+          "id": "fr-dialogues-shopping-return",
+          "title": "스웨터를 다른 색상으로 교환하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "쇼핑·시장",
+          "description": "스웨터를 다른 색상으로 교환하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/fr-FR/dialogues/shopping-return.json",
+          "count": 6
+        },
+        {
+          "id": "fr-dialogues-tax-free",
+          "title": "백화점에서 세금 환급 문의하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "쇼핑·시장",
+          "description": "백화점에서 세금 환급 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/fr-FR/dialogues/tax-free.json",
+          "count": 6
         }
       ]
     }

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-shopping-return",
+  "title": "불량 가방 교환하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "불량 가방 교환하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-shopping-return-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "كيف يمكنني مساعدتكِ؟",
+      "translation": "어떻게 도와드릴까요?",
+      "pronunciation": "kayfa yumkinunī musāʿadatuki?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-shopping-return-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "اشتريت هذه الحقيبة أمس، لكن السحاب لا يعمل.",
+      "translation": "어제 이 가방을 샀는데 지퍼가 작동하지 않아요.",
+      "pronunciation": "ishtaraytu hādhihi al-ḥaqība ams, lākinna as-saḥḥāb lā yaʿmal.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-shopping-return-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل لديكِ إيصال الشراء؟",
+      "translation": "구매 영수증이 있으세요?",
+      "pronunciation": "hal ladayki īṣāl ash-shirāʾ?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-shopping-return-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم. هل يمكنني استبدالها بأخرى من النوع نفسه؟",
+      "translation": "네. 같은 종류의 다른 제품으로 교환할 수 있나요?",
+      "pronunciation": "naʿam. hal yumkinunī istibdāluhā bi-ukhrā min an-nawʿ nafsihi?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-shopping-return-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "سأتحقق من توفرها.",
+      "translation": "재고가 있는지 확인할게요.",
+      "pronunciation": "sa-ataḥaqqaq min tawaffurihā.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-shopping-return-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "شكرًا لك.",
+      "translation": "감사합니다.",
+      "pronunciation": "shukran laka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

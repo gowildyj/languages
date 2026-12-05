@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-reservation-change",
+  "title": "관광지 예약 날짜 변경하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "관광·길 찾기",
+  "description": "관광지 예약 날짜 변경하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-reservation-change-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您好，请问有什么需要？",
+      "translation": "안녕하세요, 무엇이 필요하세요?",
+      "pronunciation": "nín hǎo, qǐngwèn yǒu shénme xūyào?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, qǐngwèn yǒu shénme xūyào?"
+      }
+    },
+    {
+      "id": "zh-dialogues-reservation-change-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我预约了明天的门票，但是行程有变。",
+      "translation": "내일 입장권을 예약했는데 일정이 바뀌었어요.",
+      "pronunciation": "wǒ yùyuē le míngtiān de ménpiào, dànshì xíngchéng yǒu biàn.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ yùyuē le míngtiān de ménpiào, dànshì xíngchéng yǒu biàn."
+      }
+    },
+    {
+      "id": "zh-dialogues-reservation-change-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您想改到哪一天？",
+      "translation": "어느 날로 변경하시겠어요?",
+      "pronunciation": "nín xiǎng gǎi dào nǎ yì tiān?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín xiǎng gǎi dào nǎ yì tiān?"
+      }
+    },
+    {
+      "id": "zh-dialogues-reservation-change-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "后天上午还有票吗？",
+      "translation": "모레 오전에 표가 있나요?",
+      "pronunciation": "hòutiān shàngwǔ hái yǒu piào ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hòutiān shàngwǔ hái yǒu piào ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-reservation-change-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "有的，我可以帮您改一下。",
+      "translation": "네, 변경해 드릴 수 있어요.",
+      "pronunciation": "yǒu de, wǒ kěyǐ bāng nín gǎi yíxià.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu de, wǒ kěyǐ bāng nín gǎi yíxià."
+      }
+    },
+    {
+      "id": "zh-dialogues-reservation-change-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "需要重新付款吗？",
+      "translation": "다시 결제해야 하나요?",
+      "pronunciation": "xūyào chóngxīn fùkuǎn ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xūyào chóngxīn fùkuǎn ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-reservation-change-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "不用，改好以后您会收到新的确认信息。",
+      "translation": "아니요, 변경 후 새 확인 정보를 받으실 거예요.",
+      "pronunciation": "bú yòng, gǎi hǎo yǐhòu nín huì shōu dào xīn de quèrèn xìnxī.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bú yòng, gǎi hǎo yǐhòu nín huì shōu dào xīn de quèrèn xìnxī."
+      }
+    },
+    {
+      "id": "zh-dialogues-reservation-change-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "太好了，麻烦您了。",
+      "translation": "정말 좋네요, 수고 부탁드립니다.",
+      "pronunciation": "tài hǎo le, máfan nín le.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tài hǎo le, máfan nín le."
+      }
+    }
+  ]
+}

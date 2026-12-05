@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-reservation-change",
+  "title": "메콩강 투어 픽업 시간 변경하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "관광·길 찾기",
+  "description": "메콩강 투어 픽업 시간 변경하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-reservation-change-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị đã đặt tour rồi phải không ạ?",
+      "translation": "투어를 이미 예약하셨죠?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-reservation-change-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vâng, tôi đặt tour ngày mai, nhưng muốn đổi giờ đón.",
+      "translation": "네, 내일 투어를 예약했는데 픽업 시간을 바꾸고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-reservation-change-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị muốn được đón lúc mấy giờ?",
+      "translation": "몇 시에 픽업받고 싶으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-reservation-change-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Khoảng tám giờ được không anh?",
+      "translation": "8시쯤 가능할까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-reservation-change-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tour ghép khởi hành lúc bảy giờ. Tour riêng thì có thể đón lúc tám giờ.",
+      "translation": "조인 투어는 7시에 출발해요. 단독 투어는 8시에 픽업 가능해요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-reservation-change-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Nếu đổi sang tour riêng thì phải trả thêm bao nhiêu?",
+      "translation": "단독 투어로 바꾸면 얼마를 더 내야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-reservation-change-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Để tôi kiểm tra giá và báo lại cho chị nhé.",
+      "translation": "가격을 확인해서 다시 알려 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-reservation-change-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vâng, cho tôi xem giá trước khi quyết định nhé.",
+      "translation": "네, 결정하기 전에 가격을 알려 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

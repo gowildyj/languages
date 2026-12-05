@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-reservation-change",
+  "title": "플라멩코 공연 예약 변경하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "관광·길 찾기",
+  "description": "플라멩코 공연 예약 변경하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "es-dialogues-reservation-change-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Buenas tardes, ¿en qué puedo ayudarla?",
+      "translation": "안녕하세요, 무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-reservation-change-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tengo dos entradas para el espectáculo de flamenco de esta noche.",
+      "translation": "오늘 밤 플라멩코 공연 표 두 장이 있어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-reservation-change-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Hay algún problema con la reserva?",
+      "translation": "예약에 문제가 있나요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-reservation-change-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sí, no llegaremos a tiempo. ¿Podríamos ir a la función de mañana?",
+      "translation": "네, 제시간에 못 갈 것 같아요. 내일 공연으로 바꿀 수 있을까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-reservation-change-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mañana hay sitio en la función de las ocho.",
+      "translation": "내일 8시 공연에 자리가 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-reservation-change-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Podemos mantener la misma categoría de asientos?",
+      "translation": "같은 등급의 좌석을 유지할 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-reservation-change-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sí, voy a modificar la reserva.",
+      "translation": "네, 예약을 변경할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-reservation-change-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Estupendo, gracias por su ayuda.",
+      "translation": "좋아요, 도와주셔서 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

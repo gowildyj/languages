@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-reservation-change",
+  "title": "유적지 가이드 투어 시간 변경하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "관광·길 찾기",
+  "description": "유적지 가이드 투어 시간 변경하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-reservation-change-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل لديكِ حجز مسبق؟",
+      "translation": "미리 예약하셨어요?",
+      "pronunciation": "hal ladayki ḥajz musbaq?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-reservation-change-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، حجزت جولة صباح الغد، لكنني أريد تغيير الموعد.",
+      "translation": "네, 내일 아침 투어를 예약했는데 시간을 바꾸고 싶어요.",
+      "pronunciation": "naʿam, ḥajaztu jawla ṣabāḥ al-ghad, lākinnanī urīd taghyīr al-mawʿid.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-reservation-change-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ما الوقت الذي يناسبكِ؟",
+      "translation": "어떤 시간이 편하세요?",
+      "pronunciation": "mā al-waqt alladhī yunāsibuki?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-reservation-change-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل توجد جولة بعد الظهر؟",
+      "translation": "오후 투어가 있나요?",
+      "pronunciation": "hal tūjad jawla baʿda aẓ-ẓuhr?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-reservation-change-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، هناك جولة في الرابعة.",
+      "translation": "네, 4시 투어가 있어요.",
+      "pronunciation": "naʿam, hunāka jawla fī ar-rābiʿa.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-reservation-change-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل هناك رسوم لتغيير الموعد؟",
+      "translation": "예약 변경 수수료가 있나요?",
+      "pronunciation": "hal hunāka rusūm litaghyīr al-mawʿid?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-reservation-change-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "لا، سأرسل إليكِ تأكيد الحجز الجديد.",
+      "translation": "아니요, 새 예약 확인서를 보내 드릴게요.",
+      "pronunciation": "lā, sa-ursil ilayki taʾkīd al-ḥajz al-jadīd.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-reservation-change-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ممتاز، شكرًا على مساعدتك.",
+      "translation": "좋아요, 도와주셔서 감사합니다.",
+      "pronunciation": "mumtāz, shukran ʿalā musāʿadatika.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

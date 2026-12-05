@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-tax-free",
+  "title": "공항 면세점에서 향수 구매하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "공항 면세점에서 향수 구매하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "en-dialogues-tax-free-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hi! Are you looking for anything specific?",
+      "translation": "안녕하세요! 특별히 찾으시는 게 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-tax-free-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Do you have this perfume in a smaller bottle?",
+      "translation": "이 향수 작은 용량도 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-tax-free-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes, there's a thirty-milliliter bottle.",
+      "translation": "네, 30밀리리터짜리가 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-tax-free-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Can I take it on my connecting flight?",
+      "translation": "환승 항공편에 가져갈 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-tax-free-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "That depends on your transfer airport. Let's check the restrictions.",
+      "translation": "환승 공항에 따라 달라요. 제한 사항을 확인해 봐요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-tax-free-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Okay. I'll show you my itinerary.",
+      "translation": "네. 제 여정을 보여 드릴게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-weather-cancel",
+  "title": "우천으로 취소된 섬 투어 환불 요청하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "우천으로 취소된 섬 투어 환불 요청하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-weather-cancel-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Chị ơi, hôm nay tour ra đảo phải hủy vì thời tiết xấu.",
+      "translation": "손님, 오늘 섬 투어는 악천후로 취소됐어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-weather-cancel-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Tiếc quá. Ngày mai bên anh có tổ chức lại tour không?",
+      "translation": "아쉽네요. 내일 다시 투어를 진행하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-weather-cancel-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Còn tùy tình hình thời tiết. Bên tôi sẽ thông báo sau.",
+      "translation": "날씨에 따라 달라요. 나중에 알려 드리겠습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-weather-cancel-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Mai tôi đã có lịch đi nơi khác, nên không thể chờ được.",
+      "translation": "내일은 다른 곳에 갈 일정이 있어서 기다릴 수 없어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-weather-cancel-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Vậy bên tôi có thể làm thủ tục hoàn tiền cho chị.",
+      "translation": "그러면 환불 절차를 진행해 드릴 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-weather-cancel-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Tôi đặt qua ứng dụng. Tôi cần yêu cầu hoàn tiền trên đó không?",
+      "translation": "앱을 통해 예약했어요. 앱에서 환불을 요청해야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-weather-cancel-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Để tôi kiểm tra đơn đặt và hướng dẫn chị làm đúng quy trình.",
+      "translation": "예약 내역을 확인하고 올바른 절차를 안내해 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-weather-cancel-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Vâng, cảm ơn anh đã hỗ trợ.",
+      "translation": "네, 도와주셔서 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

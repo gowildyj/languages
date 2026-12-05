@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-reservation-change",
+  "title": "극장 공연 예약 변경 문의하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "관광·길 찾기",
+  "description": "극장 공연 예약 변경 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-reservation-change-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Здравствуйте. Чем могу помочь?",
+      "translation": "안녕하세요. 무엇을 도와드릴까요?",
+      "pronunciation": "zdrávstvuyte. chem mogú pomóch'?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-reservation-change-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "У меня два билета на балет на сегодняшний вечер, но мы не успеваем.",
+      "translation": "오늘 저녁 발레 표 두 장이 있는데 제시간에 도착하지 못할 것 같아요.",
+      "pronunciation": "u menyá dva biléta na balét na segódnyashniy vécher, no my ne uspeváyem.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-reservation-change-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Вы хотите перенести посещение на другой день?",
+      "translation": "다른 날짜로 방문 일정을 옮기시겠어요?",
+      "pronunciation": "vy khotíte perenestí poseshchéniye na drugóy den'?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-reservation-change-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, если это возможно. Есть места на завтра?",
+      "translation": "네, 가능하다면요. 내일 자리가 있나요?",
+      "pronunciation": "da, yésli éto vozmózhno. yest' mestá na závtra?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-reservation-change-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Есть места в другом ряду.",
+      "translation": "다른 열에 자리가 있어요.",
+      "pronunciation": "yest' mestá v drugóm ryadú.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-reservation-change-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Нужно будет доплатить за обмен?",
+      "translation": "교환하려면 추가 요금을 내야 하나요?",
+      "pronunciation": "núzhno búdet doplatít' za obmén?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-reservation-change-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Я проверю условия обмена ваших билетов.",
+      "translation": "표 교환 조건을 확인하겠습니다.",
+      "pronunciation": "ya provéryu uslóviya obména váshikh bilétov.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-reservation-change-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Хорошо, спасибо за помощь.",
+      "translation": "알겠습니다, 도와주셔서 감사합니다.",
+      "pronunciation": "khoroshó, spasíbo za pómoshch'.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-tax-free",
+  "title": "백화점에서 세금 환급 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "백화점에서 세금 환급 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "fr-dialogues-tax-free-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, vous avez trouvé ce qu'il vous fallait ?",
+      "translation": "안녕하세요, 필요한 것을 찾으셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-tax-free-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui. Est-ce que cet achat peut bénéficier de la détaxe ?",
+      "translation": "네. 이 구매 건은 세금 환급을 받을 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-tax-free-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Cela dépend de votre résidence et du montant de vos achats.",
+      "translation": "거주지와 구매 금액에 따라 달라요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-tax-free-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Je réside en Corée du Sud. Quels documents faut-il ?",
+      "translation": "한국에 거주해요. 어떤 서류가 필요하나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-tax-free-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Présentez votre passeport au service détaxe, ils vérifieront les conditions.",
+      "translation": "세금 환급 창구에 여권을 보여 주세요. 조건을 확인해 줄 거예요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-tax-free-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "D'accord, où se trouve ce service ?",
+      "translation": "알겠습니다. 그 창구는 어디에 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

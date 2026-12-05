@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-tax-free",
+  "title": "공항 면세점에서 화장품 구매와 환승 조건 확인하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "공항 면세점에서 화장품 구매와 환승 조건 확인하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-tax-free-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вам помочь с выбором?",
+      "translation": "고르는 것을 도와드릴까요?",
+      "pronunciation": "vam pomóch' s výborom?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-tax-free-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, хочу купить этот крем. Можно взять его на рейс с пересадкой?",
+      "translation": "네, 이 크림을 사고 싶어요. 환승 항공편에 가지고 갈 수 있나요?",
+      "pronunciation": "da, khochú kupít' étot krem. mózhno vzyat' yevó na reys s peresádkoy?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-tax-free-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Это зависит от правил аэропорта пересадки.",
+      "translation": "환승 공항 규정에 따라 달라요.",
+      "pronunciation": "éto zavísit ot právil aeroportá peresádki.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-tax-free-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Можете помочь мне их проверить?",
+      "translation": "규정을 확인하도록 도와주실 수 있나요?",
+      "pronunciation": "mózhete pomóch' mne ikh provérit'?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-tax-free-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, покажите ваш маршрут, пожалуйста.",
+      "translation": "네, 여정을 보여 주세요.",
+      "pronunciation": "da, pokazhíte vash marshrút, pozháluysta.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-tax-free-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Конечно, вот он.",
+      "translation": "물론이죠, 여기 있습니다.",
+      "pronunciation": "konéchno, vot on.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

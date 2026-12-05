@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-tax-free",
+  "title": "백화점에서 출국 세금 환급 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "백화점에서 출국 세금 환급 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-tax-free-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，需要帮忙吗？",
+      "translation": "안녕하세요, 도움이 필요하세요?",
+      "pronunciation": "nín hǎo, xūyào bāngmáng ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, xūyào bāngmáng ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-tax-free-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "请问，这家店可以办理离境退税吗？",
+      "translation": "이 매장은 출국 세금 환급을 처리할 수 있나요?",
+      "pronunciation": "qǐngwèn, zhè jiā diàn kěyǐ bànlǐ líjìng tuìshuì ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qǐngwèn, zhè jiā diàn kěyǐ bànlǐ líjìng tuìshuì ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-tax-free-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "可以先帮您确认一下是否符合条件。",
+      "translation": "조건에 해당하는지 먼저 확인해 드릴 수 있어요.",
+      "pronunciation": "kěyǐ xiān bāng nín quèrèn yíxià shìfǒu fúhé tiáojiàn.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ xiān bāng nín quèrèn yíxià shìfǒu fúhé tiáojiàn."
+      }
+    },
+    {
+      "id": "zh-dialogues-tax-free-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "需要出示护照吗？",
+      "translation": "여권을 보여 드려야 하나요?",
+      "pronunciation": "xūyào chūshì hùzhào ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xūyào chūshì hùzhào ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-tax-free-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您带上护照和购物小票去退税服务台咨询吧。",
+      "translation": "여권과 구매 영수증을 가지고 세금 환급 창구에 문의하세요.",
+      "pronunciation": "nín dàishang hùzhào hé gòuwù xiǎopiào qù tuìshuì fúwùtái zīxún ba.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín dàishang hùzhào hé gòuwù xiǎopiào qù tuìshuì fúwùtái zīxún ba."
+      }
+    },
+    {
+      "id": "zh-dialogues-tax-free-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好的，服务台在哪儿？",
+      "translation": "네, 창구가 어디에 있나요?",
+      "pronunciation": "hǎo de, fúwùtái zài nǎr?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, fúwùtái zài nǎr?"
+      }
+    }
+  ]
+}

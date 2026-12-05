@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-sight-ticket",
+  "title": "궁전 박물관 입장권 구매하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "관광·길 찾기",
+  "description": "궁전 박물관 입장권 구매하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-sight-ticket-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Сколько билетов вам нужно?",
+      "translation": "표 몇 장 필요하세요?",
+      "pronunciation": "skól'ko bilétov vam núzhno?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-sight-ticket-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Два взрослых билета, пожалуйста.",
+      "translation": "성인 표 두 장 주세요.",
+      "pronunciation": "dva vzróslykh biléta, pozháluysta.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-sight-ticket-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Вам нужен план музея?",
+      "translation": "박물관 안내도가 필요하세요?",
+      "pronunciation": "vam núzhen plan muzéya?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-sight-ticket-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Да, есть на английском?",
+      "translation": "네, 영어로 된 것도 있나요?",
+      "pronunciation": "da, yest' na anglíyskom?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-sight-ticket-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Да, вот, пожалуйста.",
+      "translation": "네, 여기 있습니다.",
+      "pronunciation": "da, vot, pozháluysta.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-sight-ticket-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Спасибо большое!",
+      "translation": "정말 감사합니다!",
+      "pronunciation": "spasíbo bol'shóye!",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}
