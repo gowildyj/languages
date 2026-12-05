@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-delivery-missing",
+  "title": "배달에서 빠진 차옌 문의하기",
+  "level": "B1",
+  "description": "받은 음식에 타이 아이스티가 빠져 있어 가게에 연락하고 환불을 받아요.",
+  "items": [
+    {
+      "id": "th-dialogues-delivery-missing-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "สวัสดีค่ะ เพิ่งได้รับอาหาร แต่ชาเย็นไม่มาค่ะ",
+      "translation": "안녕하세요, 방금 음식을 받았는데 타이 아이스티가 안 왔어요.",
+      "pronunciation": "sa-wàt-dii khâ, phôeng dâi ráp aa-hǎan, tɛ̀ɛ chaa-yen mâi maa khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-delivery-missing-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอโทษจริง ๆ ค่ะ ขอเลขออเดอร์หน่อยได้ไหมคะ",
+      "translation": "정말 죄송해요. 주문 번호를 알려 주실 수 있나요?",
+      "pronunciation": "khɔ̌ɔ-thôot jing jing khâ, khɔ̌ɔ lêek ɔɔ-dôoe nɔ̀i dâi mǎi khá",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-delivery-missing-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เลขเจ็ดสองหนึ่งค่ะ",
+      "translation": "721번이에요.",
+      "pronunciation": "lêek jèt sɔ̌ɔng nùeng khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-delivery-missing-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เจอแล้วค่ะ จะให้ส่งไปใหม่ หรือคืนเงินดีคะ",
+      "translation": "찾았어요. 다시 보내 드릴까요, 환불해 드릴까요?",
+      "pronunciation": "joe lɛ́ɛo khâ, jà hâi sòng pai mài rǔue khuen ngoen dii khá",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-delivery-missing-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "คืนเงินดีกว่าค่ะ",
+      "translation": "환불이 낫겠어요.",
+      "pronunciation": "khuen ngoen dii kwàa khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-delivery-missing-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ได้ค่ะ จะโอนคืนภายในวันนี้นะคะ",
+      "translation": "네, 오늘 안에 계좌로 돌려 드릴게요.",
+      "pronunciation": "dâi khâ, jà oon khuen phaai-nai wan-níi ná khá",
+      "speaker": "직원",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-delivery-missing",
+  "title": "배달에서 빠진 소스 문의하기",
+  "level": "B1",
+  "description": "받은 주문에 소스가 빠져 있어 가게에 전화하고 환불을 받아요.",
+  "items": [
+    {
+      "id": "ru-dialogues-delivery-missing-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Здравствуйте, мне только что привезли заказ, но не хватает соуса.",
+      "translation": "안녕하세요, 방금 주문이 왔는데 소스가 빠졌어요.",
+      "pronunciation": "zdrástvuytye, mnye tól'ka shto privizlí zakás, no ni khvatáyet sóusa.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-delivery-missing-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Извините, пожалуйста. Назовите номер заказа.",
+      "translation": "죄송합니다. 주문 번호를 말씀해 주세요.",
+      "pronunciation": "izvinítye, pazhálusta. nazavítye nómir zakáza.",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-delivery-missing-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Номер триста восемь.",
+      "translation": "308번이에요.",
+      "pronunciation": "nómir trísta vósim'.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-delivery-missing-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, вижу. Можем привезти соус или вернуть деньги.",
+      "translation": "네, 확인했어요. 소스를 가져다 드리거나 환불해 드릴 수 있어요.",
+      "pronunciation": "da, vízhu. mózhim privistí sóus íli virnút' dén'gi.",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-delivery-missing-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Верните, пожалуйста, деньги.",
+      "translation": "환불해 주세요.",
+      "pronunciation": "virnítye, pazhálusta, dén'gi.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-delivery-missing-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Хорошо, деньги придут на карту в течение трёх дней.",
+      "translation": "알겠습니다, 3일 안에 카드로 환불될 거예요.",
+      "pronunciation": "kharashó, dén'gi pridút na kártu f tichéniye tryokh dnyey.",
+      "speaker": "직원",
+      "speakerGender": "female"
+    }
+  ]
+}

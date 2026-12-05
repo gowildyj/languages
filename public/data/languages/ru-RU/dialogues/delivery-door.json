@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-delivery-door",
+  "title": "배달원에게 인터폰 번호 알려 주기",
+  "level": "A1",
+  "description": "현관 앞에 도착한 배달원에게 인터폰 번호와 층, 호수를 알려 줘요.",
+  "items": [
+    {
+      "id": "ru-dialogues-delivery-door-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Здравствуйте, я курьер. Я у вашего подъезда.",
+      "translation": "안녕하세요, 배달원이에요. 건물 현관 앞에 있어요.",
+      "pronunciation": "zdrástvuytye, ya kur'yér. ya u váshevo pad'yézda.",
+      "speaker": "배달 기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-delivery-door-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Здравствуйте! Код домофона — сорок пять.",
+      "translation": "안녕하세요! 인터폰 번호는 45예요.",
+      "pronunciation": "zdrástvuytye! kod damafóna — sórak pyat'.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "note": "러시아 아파트는 현관 인터폰(домофон)에 호수를 눌러 불러요."
+    },
+    {
+      "id": "ru-dialogues-delivery-door-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Какой этаж?",
+      "translation": "몇 층이에요?",
+      "pronunciation": "kakóy etázh?",
+      "speaker": "배달 기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-delivery-door-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Пятый этаж, квартира двадцать.",
+      "translation": "5층 20호예요.",
+      "pronunciation": "pyátyy etázh, kvartíra dvátsat'.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-delivery-door-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Хорошо, сейчас поднимусь.",
+      "translation": "알겠어요, 지금 올라갈게요.",
+      "pronunciation": "kharashó, seychás padnimús'.",
+      "speaker": "배달 기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-delivery-door-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Спасибо большое!",
+      "translation": "정말 감사합니다!",
+      "pronunciation": "spasíba bal'shóye!",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

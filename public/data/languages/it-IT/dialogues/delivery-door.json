@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-delivery-door",
+  "title": "배달 기사에게 층과 호수 알려 주기",
+  "level": "A1",
+  "description": "건물 정문에 도착한 기사에게 문을 열어 주고 봉투를 문 앞에 두라고 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-delivery-door-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Buonasera, sono il rider. Sono al portone.",
+      "translation": "안녕하세요, 배달 기사예요. 건물 정문에 와 있어요.",
+      "speaker": "배달 기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-delivery-door-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ah, grazie! Le apro subito.",
+      "translation": "아, 감사해요! 바로 열어 드릴게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-delivery-door-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "A che piano?",
+      "translation": "몇 층이에요?",
+      "speaker": "배달 기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-delivery-door-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Al secondo piano, interno 5.",
+      "translation": "한국식 3층, 5호예요.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "note": "이탈리아는 지상층이 piano terra라서 secondo piano는 한국식 3층이에요."
+    },
+    {
+      "id": "it-dialogues-delivery-door-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Lascio il sacchetto davanti alla porta?",
+      "translation": "봉투는 문 앞에 둘까요?",
+      "speaker": "배달 기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-delivery-door-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sì, va benissimo. Grazie mille!",
+      "translation": "네, 아주 좋아요. 정말 감사합니다!",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

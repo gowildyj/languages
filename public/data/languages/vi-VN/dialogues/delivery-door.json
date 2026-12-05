@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-delivery-door",
+  "title": "프런트에 배달 맡기기",
+  "level": "A1",
+  "description": "아파트 로비에 도착한 배달원에게 프런트에 맡겨 달라고 하고 호수를 알려 줘요.",
+  "items": [
+    {
+      "id": "vi-dialogues-delivery-door-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Alô, chị ơi, em là shipper giao đồ ăn ạ. Em đang ở dưới sảnh.",
+      "translation": "여보세요, 음식 배달원이에요. 로비에 와 있어요.",
+      "speaker": "배달 기사",
+      "speakerGender": "male",
+      "note": "배달원은 보통 shipper라고 해요. 기사가 자신을 em, 손님을 chị라고 불러요."
+    },
+    {
+      "id": "vi-dialogues-delivery-door-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Em để ở quầy lễ tân giúp chị nhé.",
+      "translation": "프런트에 맡겨 줄래요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-delivery-door-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Dạ, chị ở phòng nào ạ?",
+      "translation": "네, 몇 호세요?",
+      "speaker": "배달 기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-delivery-door-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Phòng 1205, tên Kim.",
+      "translation": "1205호, 이름은 김이에요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-delivery-door-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Dạ, em gửi rồi ạ. Chị xuống lấy nhé.",
+      "translation": "네, 맡겼어요. 내려와서 가져가세요.",
+      "speaker": "배달 기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-delivery-door-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Cảm ơn em nhiều!",
+      "translation": "정말 고마워요!",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

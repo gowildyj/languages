@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-delivery-order",
+  "title": "전화로 쏨땀 배달 주문하기",
+  "level": "A2",
+  "description": "쏨땀 가게에 전화해 안 맵게 주문하고 주소와 가격을 확인해요.",
+  "items": [
+    {
+      "id": "th-dialogues-delivery-order-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ร้านส้มตำป้านิด สวัสดีครับ",
+      "translation": "니드 아주머니 쏨땀 가게입니다, 안녕하세요.",
+      "pronunciation": "ráan sôm-tam pâa nít, sa-wàt-dii khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-delivery-order-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "สวัสดีค่ะ จะสั่งอาหารให้มาส่งที่บ้านค่ะ",
+      "translation": "안녕하세요, 집으로 배달 주문하려고요.",
+      "pronunciation": "sa-wàt-dii khâ, jà sàng aa-hǎan hâi maa sòng thîi bâan khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-delivery-order-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "รับอะไรดีครับ",
+      "translation": "무엇을 드릴까요?",
+      "pronunciation": "ráp a-rai dii khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-delivery-order-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ส้มตำไทยหนึ่ง ไก่ย่างหนึ่ง ข้าวเหนียวสอง ไม่เผ็ดนะคะ",
+      "translation": "쏨땀 타이 하나, 까이양 하나, 찹쌀밥 둘이요. 안 맵게 해 주세요.",
+      "pronunciation": "sôm-tam thai nùeng, kài-yâang nùeng, khâao-nǐao sɔ̌ɔng, mâi phèt ná khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-delivery-order-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ที่อยู่ที่ไหนครับ",
+      "translation": "주소가 어디예요?",
+      "pronunciation": "thîi-yùu thîi nǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-delivery-order-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ซอยสุขุมวิทสามสิบเอ็ด คอนโดเดอะพาร์คค่ะ",
+      "translation": "수쿰윗 31번 골목, 더 파크 콘도예요.",
+      "pronunciation": "sɔɔi sù-khǔm-wít sǎam-sìp-èt, khon-doo doe phâak khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-delivery-order-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ทั้งหมดสองร้อยสามสิบบาท ประมาณครึ่งชั่วโมงครับ",
+      "translation": "모두 230바트이고 30분쯤 걸려요.",
+      "pronunciation": "tháng-mòt sɔ̌ɔng rɔ́ɔi sǎam-sìp bàat, pra-maan khrûeng chûa-moong khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-delivery-missing",
+  "title": "배달에서 빠진 밀크티 문의하기",
+  "level": "B1",
+  "description": "받은 배달에 밀크티가 빠져 있어 가게에 연락하고 환불을 받아요.",
+  "items": [
+    {
+      "id": "zh-dialogues-delivery-missing-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "你好，我刚收到外卖，可是少了一杯奶茶。",
+      "translation": "안녕하세요, 방금 배달을 받았는데 밀크티 한 잔이 빠졌어요.",
+      "pronunciation": "nǐ hǎo, wǒ gāng shōu dào wàimài, kěshì shǎo le yì bēi nǎichá.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ hǎo, wǒ gāng shōu dào wàimài, kěshì shǎo le yì bēi nǎichá."
+      }
+    },
+    {
+      "id": "zh-dialogues-delivery-missing-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "真不好意思！请问您的订单号是多少？",
+      "translation": "정말 죄송해요! 주문 번호가 어떻게 되세요?",
+      "pronunciation": "zhēn bù hǎoyìsi! qǐngwèn nín de dìngdān hào shì duōshao?",
+      "speaker": "직원",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhēn bù hǎoyìsi! qǐngwèn nín de dìngdān hào shì duōshao?"
+      }
+    },
+    {
+      "id": "zh-dialogues-delivery-missing-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "尾号是六八三一。",
+      "translation": "끝자리가 6831이에요.",
+      "pronunciation": "wěihào shì liù bā sān yāo.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "note": "번호를 하나씩 읽을 때 1은 yāo라고 해요.",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wěihào shì liù bā sān yāo."
+      }
+    },
+    {
+      "id": "zh-dialogues-delivery-missing-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "查到了，我们马上给您补送，还是给您退款？",
+      "translation": "확인했어요. 바로 다시 보내 드릴까요, 아니면 환불해 드릴까요?",
+      "pronunciation": "chá dào le, wǒmen mǎshàng gěi nín bǔ sòng, háishi gěi nín tuìkuǎn?",
+      "speaker": "직원",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chá dào le, wǒmen mǎshàng gěi nín bǔ sòng, háishi gěi nín tuìkuǎn?"
+      }
+    },
+    {
+      "id": "zh-dialogues-delivery-missing-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "退款吧，谢谢。",
+      "translation": "환불해 주세요, 감사합니다.",
+      "pronunciation": "tuìkuǎn ba, xièxie.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tuìkuǎn ba, xièxie."
+      }
+    },
+    {
+      "id": "zh-dialogues-delivery-missing-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好的，钱会原路退回，请注意查收。",
+      "translation": "네, 결제하신 수단으로 환불되니 확인해 주세요.",
+      "pronunciation": "hǎo de, qián huì yuán lù tuìhuí, qǐng zhùyì cháshōu.",
+      "speaker": "직원",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, qián huì yuán lù tuìhuí, qǐng zhùyì cháshōu."
+      }
+    }
+  ]
+}

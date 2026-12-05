@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-delivery-missing",
+  "title": "배달에서 빠진 메뉴 문의하기",
+  "level": "B1",
+  "description": "받은 음식에 감자튀김이 빠져 있어 가게에 전화하고 환불을 받아요.",
+  "items": [
+    {
+      "id": "en-dialogues-delivery-missing-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hi, I just got my order, but the fries are missing.",
+      "translation": "안녕하세요, 방금 주문한 걸 받았는데 감자튀김이 빠졌어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-delivery-missing-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "I’m so sorry about that. Can I have your order number?",
+      "translation": "정말 죄송합니다. 주문 번호를 알려 주시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-delivery-missing-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "It’s 5821.",
+      "translation": "5821이에요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-delivery-missing-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "I see it. We can send the fries now or refund them to your card.",
+      "translation": "확인됐어요. 지금 감자튀김을 보내 드리거나 카드로 환불해 드릴 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-delivery-missing-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "A refund is fine. I don’t want to wait again.",
+      "translation": "환불이 좋겠어요. 또 기다리고 싶지 않아서요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-delivery-missing-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "No problem. You’ll see it in three to five business days.",
+      "translation": "알겠습니다. 영업일 기준 3~5일 안에 들어올 거예요.",
+      "speaker": "직원",
+      "speakerGender": "female"
+    }
+  ]
+}

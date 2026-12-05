@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-delivery-missing",
+  "title": "배달에서 빠진 빵 문의하기",
+  "level": "B1",
+  "description": "받은 주문에 빵이 빠져 있어 식당에 전화하고 환불을 받아요.",
+  "items": [
+    {
+      "id": "ar-dialogues-delivery-missing-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "مرحبًا، وصلني الطلب الآن، لكن ينقصه الخبز.",
+      "translation": "안녕하세요, 방금 주문이 왔는데 빵이 빠졌어요.",
+      "pronunciation": "marḥaban, waṣalanī aṭ-ṭalab al-ān, lākin yanquṣuhu al-khubz.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-delivery-missing-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعتذر جدًا. ما رقم الطلب؟",
+      "translation": "정말 죄송합니다. 주문 번호가 뭐예요?",
+      "pronunciation": "naʿtadhiru jiddan. mā raqm aṭ-ṭalab?",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-delivery-missing-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "رقم الطلب 614.",
+      "translation": "614번이에요.",
+      "pronunciation": "raqm aṭ-ṭalab sittumiʾa wa-arbaʿata ʿashar.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-delivery-missing-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، نسيناه. هل نرسله الآن أم نعيد لكِ المبلغ؟",
+      "translation": "네, 저희가 빠뜨렸어요. 지금 보내 드릴까요, 환불해 드릴까요?",
+      "pronunciation": "naʿam, nasīnāhu. hal nursiluhu al-ān am nuʿīdu laki al-mablagh?",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-delivery-missing-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "أفضّل استرداد المبلغ.",
+      "translation": "환불받는 게 좋겠어요.",
+      "pronunciation": "ufaḍḍilu istirdād al-mablagh.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-delivery-missing-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "حسنًا، سيصلك المبلغ خلال يومين.",
+      "translation": "알겠습니다, 이틀 안에 환불될 거예요.",
+      "pronunciation": "ḥasanan, sa-yaṣiluki al-mablagh khilāla yawmayn.",
+      "speaker": "직원",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -675,6 +675,39 @@
           "themes": [
             "restaurant"
           ]
+        },
+        {
+          "id": "fr-dialogues-delivery-door",
+          "title": "배달원에게 현관 비밀번호 알려 주기",
+          "level": "A1",
+          "description": "건물 아래에 도착한 배달원에게 현관 비밀번호와 층을 알려 줘요.",
+          "path": "data/languages/fr-FR/dialogues/delivery-door.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "fr-dialogues-delivery-order",
+          "title": "전화로 피자 배달 주문하기",
+          "level": "A2",
+          "description": "피자집에 전화해 메뉴와 주소를 말하고 받을 때 카드로 낸다고 해요.",
+          "path": "data/languages/fr-FR/dialogues/delivery-order.json",
+          "count": 7,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "fr-dialogues-delivery-missing",
+          "title": "배달에서 빠진 디저트 문의하기",
+          "level": "B1",
+          "description": "받은 주문에 디저트가 빠져 있어 가게에 전화하고 환불을 받아요.",
+          "path": "data/languages/fr-FR/dialogues/delivery-missing.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
         }
       ]
     }

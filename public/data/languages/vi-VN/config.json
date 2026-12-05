@@ -684,6 +684,39 @@
           "themes": [
             "restaurant"
           ]
+        },
+        {
+          "id": "vi-dialogues-delivery-door",
+          "title": "프런트에 배달 맡기기",
+          "level": "A1",
+          "description": "아파트 로비에 도착한 배달원에게 프런트에 맡겨 달라고 하고 호수를 알려 줘요.",
+          "path": "data/languages/vi-VN/dialogues/delivery-door.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "vi-dialogues-delivery-order",
+          "title": "전화로 쌀국수 배달 주문하기",
+          "level": "A2",
+          "description": "쌀국수집에 전화해 메뉴와 주소를 말하고 가격과 걸리는 시간을 들어요.",
+          "path": "data/languages/vi-VN/dialogues/delivery-order.json",
+          "count": 7,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "vi-dialogues-delivery-missing",
+          "title": "배달에서 빠진 짜조 문의하기",
+          "level": "B1",
+          "description": "받은 음식에 짜조 하나가 빠져 있어 가게에 전화하고 환불을 받아요.",
+          "path": "data/languages/vi-VN/dialogues/delivery-missing.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
         }
       ]
     }

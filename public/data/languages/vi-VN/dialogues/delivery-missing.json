@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-delivery-missing",
+  "title": "배달에서 빠진 짜조 문의하기",
+  "level": "B1",
+  "description": "받은 음식에 짜조 하나가 빠져 있어 가게에 전화하고 환불을 받아요.",
+  "items": [
+    {
+      "id": "vi-dialogues-delivery-missing-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Alô, tôi vừa nhận đồ ăn nhưng thiếu một phần chả giò.",
+      "translation": "여보세요, 방금 음식을 받았는데 짜조 하나가 빠졌어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-delivery-missing-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dạ, em xin lỗi chị. Chị cho em xin mã đơn hàng ạ.",
+      "translation": "죄송합니다. 주문 번호 알려 주시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-delivery-missing-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mã đơn là 397.",
+      "translation": "주문 번호는 397이에요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-delivery-missing-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dạ đúng rồi, bên em bị sót. Chị muốn giao bù hay hoàn tiền ạ?",
+      "translation": "네 맞아요, 저희가 빠뜨렸어요. 다시 보내 드릴까요, 환불해 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-delivery-missing-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hoàn tiền giúp tôi nhé.",
+      "translation": "환불해 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-delivery-missing-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dạ, em sẽ chuyển khoản lại cho chị trong hôm nay ạ.",
+      "translation": "네, 오늘 안에 계좌로 돌려 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "female"
+    }
+  ]
+}

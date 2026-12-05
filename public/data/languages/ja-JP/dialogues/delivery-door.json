@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-delivery-door",
+  "title": "문 앞 배달(置き配) 부탁하기",
+  "level": "A1",
+  "description": "맨션 입구에 도착한 배달원에게 문을 열어 주고 문 앞에 두라고 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-delivery-door-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "こんにちは、お届けに参りました。マンションの入口にいます。",
+      "translation": "안녕하세요, 배달 왔습니다. 맨션 입구에 있어요.",
+      "pronunciation": "konnichiwa, otodoke ni mairimashita. manshon no iriguchi ni imasu.",
+      "speaker": "배달 기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-delivery-door-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい、今開けます。",
+      "translation": "네, 지금 열게요.",
+      "pronunciation": "hai, ima akemasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-delivery-door-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "何号室ですか。",
+      "translation": "몇 호실이에요?",
+      "pronunciation": "nangōshitsu desu ka.",
+      "speaker": "배달 기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-delivery-door-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "405号室です。ドアの前に置いてください。",
+      "translation": "405호예요. 문 앞에 두세요.",
+      "pronunciation": "yonhyaku go gōshitsu desu. doa no mae ni oite kudasai.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-delivery-door-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "かしこまりました。置き配で失礼します。",
+      "translation": "알겠습니다. 문 앞에 두고 가겠습니다.",
+      "pronunciation": "kashikomarimashita. okihai de shitsurei shimasu.",
+      "speaker": "배달 기사",
+      "speakerGender": "male",
+      "note": "置き配는 문 앞에 두고 가는 배달 방식이에요."
+    },
+    {
+      "id": "ja-dialogues-delivery-door-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ありがとうございます。",
+      "translation": "감사합니다.",
+      "pronunciation": "arigatō gozaimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-delivery-order",
+  "title": "전화로 피자 배달 주문하기",
+  "level": "A2",
+  "description": "피자집에 전화해 피자 두 판을 주문하고 주소와 인터폰 이름을 알려 줘요.",
+  "items": [
+    {
+      "id": "it-dialogues-delivery-order-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Pizzeria Bella Napoli, buonasera!",
+      "translation": "벨라 나폴리 피자집입니다, 안녕하세요!",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-delivery-order-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buonasera, vorrei ordinare a domicilio.",
+      "translation": "안녕하세요, 배달 주문하고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-delivery-order-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Certo, cosa le porto?",
+      "translation": "네, 뭘 가져다 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-delivery-order-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Una margherita e una diavola, per favore.",
+      "translation": "마르게리타 하나와 디아볼라 하나 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-delivery-order-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Mi dà l’indirizzo?",
+      "translation": "주소 알려 주시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-delivery-order-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Via Garibaldi 8, citofono Kim.",
+      "translation": "가리발디 거리 8번지, 인터폰 이름은 김이에요.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "note": "이탈리아 건물은 인터폰(citofono)에 사는 사람 이름이 적혀 있어요."
+    },
+    {
+      "id": "it-dialogues-delivery-order-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Perfetto. Sono diciotto euro, arriva tra mezz’ora.",
+      "translation": "좋습니다. 18유로이고 30분 뒤에 도착해요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

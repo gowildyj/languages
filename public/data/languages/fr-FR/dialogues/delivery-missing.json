@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-delivery-missing",
+  "title": "배달에서 빠진 디저트 문의하기",
+  "level": "B1",
+  "description": "받은 주문에 디저트가 빠져 있어 가게에 전화하고 환불을 받아요.",
+  "items": [
+    {
+      "id": "fr-dialogues-delivery-missing-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bonjour, je viens de recevoir ma commande, mais il manque le dessert.",
+      "translation": "안녕하세요, 방금 주문을 받았는데 디저트가 빠졌어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-delivery-missing-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oh, je suis désolée. Vous avez le numéro de commande ?",
+      "translation": "아, 죄송합니다. 주문 번호 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-delivery-missing-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, c’est le 307.",
+      "translation": "네, 307번이에요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-delivery-missing-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Effectivement, il a été oublié. On peut vous le livrer tout de suite ou vous rembourser.",
+      "translation": "정말 빠졌네요. 바로 배달해 드리거나 환불해 드릴 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-delivery-missing-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je préfère un remboursement, s’il vous plaît.",
+      "translation": "환불로 해 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-delivery-missing-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "C’est noté. Vous le verrez sur votre compte d’ici quelques jours.",
+      "translation": "접수됐어요. 며칠 안에 계좌에 들어올 거예요.",
+      "speaker": "직원",
+      "speakerGender": "female"
+    }
+  ]
+}

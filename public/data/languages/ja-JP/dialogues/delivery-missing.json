@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-delivery-missing",
+  "title": "배달에서 빠진 메뉴 문의하기",
+  "level": "B1",
+  "description": "도착한 주문에 감자튀김이 빠져 있어 가게에 전화하고 환불을 받아요.",
+  "items": [
+    {
+      "id": "ja-dialogues-delivery-missing-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "すみません、さっき届いた注文に、ポテトが入っていなかったんですが。",
+      "translation": "실례합니다, 방금 도착한 주문에 감자튀김이 들어 있지 않았는데요.",
+      "pronunciation": "sumimasen, sakki todoita chūmon ni, poteto ga haitte inakatta n desu ga.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-delivery-missing-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "大変申し訳ございません。注文番号を教えていただけますか。",
+      "translation": "정말 죄송합니다. 주문 번호를 알려 주시겠어요?",
+      "pronunciation": "taihen mōshiwake gozaimasen. chūmon bangō o oshiete itadakemasu ka.",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-delivery-missing-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "1052番です。",
+      "translation": "1052번이에요.",
+      "pronunciation": "sen gojū ni ban desu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-delivery-missing-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "確認いたしました。すぐにお届けするか、返金するか、どちらがよろしいですか。",
+      "translation": "확인했습니다. 바로 다시 보내 드릴지 환불해 드릴지 어느 쪽이 좋으세요?",
+      "pronunciation": "kakunin itashimashita. sugu ni otodoke suru ka, henkin suru ka, dochira ga yoroshii desu ka.",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-delivery-missing-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "返金でお願いします。",
+      "translation": "환불로 부탁드려요.",
+      "pronunciation": "henkin de onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-delivery-missing-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "かしこまりました。数日以内にカードに返金されます。",
+      "translation": "알겠습니다. 며칠 안에 카드로 환불됩니다.",
+      "pronunciation": "kashikomarimashita. sūjitsu inai ni kādo ni henkin saremasu.",
+      "speaker": "직원",
+      "speakerGender": "female"
+    }
+  ]
+}
