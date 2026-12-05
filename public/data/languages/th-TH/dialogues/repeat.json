@@ -16,11 +16,7 @@
       "translation": "어느 나라에서 오셨어요?",
       "pronunciation": "maa jàak bprà-thêet nǎi khráp",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "th-dialogues-repeat-2",
@@ -31,11 +27,7 @@
       "translation": "죄송한데 한 번 더 말씀해 주실 수 있나요?",
       "pronunciation": "khɔ̌ɔ-thôot khâ, phûut ìik khráng dâi mǎi khá",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "th-dialogues-repeat-3",
@@ -46,11 +38,7 @@
       "translation": "네, 어느 나라에서 오셨어요?",
       "pronunciation": "dâi khráp, maa jàak bprà-thêet nǎi khráp",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "th-dialogues-repeat-4",
@@ -61,11 +49,7 @@
       "translation": "한국에서 왔어요.",
       "pronunciation": "maa jàak kao-lǐi khâ",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "th-dialogues-repeat-5",
@@ -76,11 +60,7 @@
       "translation": "아, 한국(남한)이군요, 맞죠?",
       "pronunciation": "ɔ̌ɔ, kao-lǐi tâi châi mǎi khráp",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "th-dialogues-repeat-6",
@@ -91,11 +71,7 @@
       "translation": "네, 감사합니다.",
       "pronunciation": "châi khâ, khɔ̀ɔp-khun khâ",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

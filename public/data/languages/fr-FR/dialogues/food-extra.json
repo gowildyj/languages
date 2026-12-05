@@ -15,11 +15,7 @@
       "text": "Qu’est-ce que je vous sers ?",
       "translation": "무엇을 드릴까요?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "카페"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "fr-dialogues-food-extra-2",
@@ -29,11 +25,7 @@
       "text": "Une crêpe au sucre et au citron, s’il vous plaît.",
       "translation": "설탕과 레몬 크레프 하나 주세요.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "카페"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "fr-dialogues-food-extra-3",
@@ -43,11 +35,7 @@
       "text": "Très bien.",
       "translation": "네, 알겠습니다.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "카페"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "fr-dialogues-food-extra-4",
@@ -57,11 +45,7 @@
       "text": "Vous pouvez mettre un peu plus de citron et moins de sucre ?",
       "translation": "레몬은 좀 더 넣고 설탕은 적게 넣어 주실 수 있나요?",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "카페"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "fr-dialogues-food-extra-5",
@@ -71,11 +55,7 @@
       "text": "Oui, bien sûr.",
       "translation": "네, 물론이죠.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "카페"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "fr-dialogues-food-extra-6",
@@ -85,11 +65,7 @@
       "text": "Merci beaucoup !",
       "translation": "정말 감사합니다!",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "카페"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

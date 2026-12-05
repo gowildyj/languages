@@ -16,11 +16,7 @@
       "translation": "두 분 주문하시겠어요?",
       "pronunciation": "hal antumā jāhizatān liṭ-ṭalab?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ar-dialogues-food-side-2",
@@ -31,11 +27,7 @@
       "translation": "네, 닭고기 샤와르마 샌드위치 두 개 주세요.",
       "pronunciation": "naʿam, nurīd shaṭīratay shāwarmā ad-dajāj.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "ar-dialogues-food-side-3",
@@ -46,11 +38,7 @@
       "translation": "마늘 소스를 넣어 드릴까요?",
       "pronunciation": "hal uḍīf ṣalṣat ath-thūm?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ar-dialogues-food-side-4",
@@ -61,11 +49,7 @@
       "translation": "소스를 별도 용기에 주실 수 있나요? 친구는 마늘을 좋아하지 않아요.",
       "pronunciation": "hal yumkinuka taqdīm aṣ-ṣalṣa fī ʿulba munfaṣila? ṣadīqatī lā tuḥibb ath-thūm.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "ar-dialogues-food-side-5",
@@ -76,11 +60,7 @@
       "translation": "물론이죠. 따로 담아 드릴게요.",
       "pronunciation": "bit-taʾkīd, sa-aḍaʿuhā jāniban.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ar-dialogues-food-side-6",
@@ -91,11 +71,7 @@
       "translation": "좋아요, 감사합니다.",
       "pronunciation": "mumtāz, shukran.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

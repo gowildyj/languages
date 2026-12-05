@@ -15,11 +15,7 @@
       "text": "Vous souhaitez une entrée ?",
       "translation": "전채 요리를 드시겠어요?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "fr-dialogues-food-side-2",
@@ -29,11 +25,7 @@
       "text": "Oui, on va partager la salade de chèvre chaud.",
       "translation": "네, 따뜻한 염소 치즈 샐러드를 나눠 먹을게요.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "fr-dialogues-food-side-3",
@@ -43,11 +35,7 @@
       "text": "Très bien. Elle est servie avec des noix et une vinaigrette.",
       "translation": "네. 호두와 비네그레트 드레싱이 함께 나와요.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "fr-dialogues-food-side-4",
@@ -57,11 +45,7 @@
       "text": "Est-ce qu’on pourrait avoir les noix et la vinaigrette à part ?",
       "translation": "호두와 드레싱을 따로 받을 수 있을까요?",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "fr-dialogues-food-side-5",
@@ -71,11 +55,7 @@
       "text": "Bien sûr, je le précise en cuisine.",
       "translation": "물론이죠. 주방에 전달할게요.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "fr-dialogues-food-side-6",
@@ -85,11 +65,7 @@
       "text": "Merci, comme ça chacun pourra en mettre à son goût.",
       "translation": "감사합니다. 그러면 각자 취향대로 넣을 수 있겠네요.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

@@ -16,11 +16,7 @@
       "translation": "무엇을 드릴까요?",
       "pronunciation": "ráp a-rai dii khráp",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "길거리 음식"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "th-dialogues-food-without-2",
@@ -31,11 +27,7 @@
       "translation": "카오만까이 하나 주세요. 고수는 빼주세요.",
       "pronunciation": "khɔ̌ɔ khâao man kài, mâi sài phàk chii khâ",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "길거리 음식"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "th-dialogues-food-without-3",
@@ -46,11 +38,7 @@
       "translation": "찍어 먹는 소스는 드릴까요?",
       "pronunciation": "ao náam jîm mǎi khráp",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "길거리 음식"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "th-dialogues-food-without-4",
@@ -61,11 +49,7 @@
       "translation": "네, 주세요.",
       "pronunciation": "ao khâ",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "길거리 음식"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "th-dialogues-food-without-5",
@@ -76,11 +60,7 @@
       "translation": "마실 물도 드릴까요?",
       "pronunciation": "ráp náam dʉ̀ʉm dûai mǎi khráp",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "길거리 음식"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "th-dialogues-food-without-6",
@@ -91,11 +71,7 @@
       "translation": "네, 감사합니다.",
       "pronunciation": "ao khâ, khɔ̀ɔp-khun khâ",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "길거리 음식"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

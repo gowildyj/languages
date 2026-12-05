@@ -15,11 +15,7 @@
       "text": "Chị đến từ đâu ạ?",
       "translation": "어디에서 오셨어요?",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "vi-dialogues-repeat-2",
@@ -29,11 +25,7 @@
       "text": "Anh nói lại chậm hơn được không ạ?",
       "translation": "좀 더 천천히 다시 말씀해 주실 수 있나요?",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "vi-dialogues-repeat-3",
@@ -43,11 +35,7 @@
       "text": "Dạ, chị đến từ đâu ạ?",
       "translation": "네, 어디에서 오셨어요?",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "vi-dialogues-repeat-4",
@@ -57,11 +45,7 @@
       "text": "Tôi đến từ Hàn Quốc.",
       "translation": "한국에서 왔어요.",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "vi-dialogues-repeat-5",
@@ -71,11 +55,7 @@
       "text": "À, Hàn Quốc!",
       "translation": "아, 한국이요!",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "vi-dialogues-repeat-6",
@@ -85,11 +65,7 @@
       "text": "Vâng, cảm ơn anh.",
       "translation": "네, 감사합니다.",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

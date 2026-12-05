@@ -15,11 +15,7 @@
       "text": "Chị ăn bánh mì gì ạ?",
       "translation": "어떤 반미 드릴까요?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "길거리 음식"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "vi-dialogues-food-without-2",
@@ -29,11 +25,7 @@
       "text": "Cho tôi một ổ bánh mì trứng, không ngò rí nhé.",
       "translation": "달걀 반미 하나 주세요. 고수는 빼주세요.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "길거리 음식"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "vi-dialogues-food-without-3",
@@ -43,11 +35,7 @@
       "text": "Chị có ăn ớt không ạ?",
       "translation": "고추는 드세요?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "길거리 음식"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "vi-dialogues-food-without-4",
@@ -57,11 +45,7 @@
       "text": "Không ớt luôn nhé.",
       "translation": "고추도 빼주세요.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "길거리 음식"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "vi-dialogues-food-without-5",
@@ -71,11 +55,7 @@
       "text": "Dạ, chị đợi một chút nhé.",
       "translation": "네, 잠시만 기다려 주세요.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "길거리 음식"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "vi-dialogues-food-without-6",
@@ -85,11 +65,7 @@
       "text": "Cảm ơn anh.",
       "translation": "감사합니다.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "길거리 음식"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

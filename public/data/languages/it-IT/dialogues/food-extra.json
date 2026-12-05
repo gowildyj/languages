@@ -15,11 +15,7 @@
       "text": "Tutto bene con la pasta?",
       "translation": "파스타는 괜찮으세요?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "it-dialogues-food-extra-2",
@@ -29,11 +25,7 @@
       "text": "Sì, è molto buona. Posso avere un po’ più di parmigiano?",
       "translation": "네, 아주 맛있어요. 파르미자노를 조금 더 주실 수 있나요?",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "it-dialogues-food-extra-3",
@@ -43,11 +35,7 @@
       "text": "Certo, glielo porto subito.",
       "translation": "물론이죠. 바로 가져다드릴게요.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "it-dialogues-food-extra-4",
@@ -57,11 +45,7 @@
       "text": "Grazie. E anche un po’ di pepe, per favore.",
       "translation": "감사합니다. 후추도 조금 주세요.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "it-dialogues-food-extra-5",
@@ -71,11 +55,7 @@
       "text": "Ecco a Lei.",
       "translation": "여기 있습니다.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "it-dialogues-food-extra-6",
@@ -85,11 +65,7 @@
       "text": "Grazie mille!",
       "translation": "정말 감사합니다!",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

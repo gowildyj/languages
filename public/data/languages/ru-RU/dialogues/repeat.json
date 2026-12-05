@@ -16,11 +16,7 @@
       "translation": "어디에서 오셨어요?",
       "pronunciation": "atkúda vy?",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ru-dialogues-repeat-2",
@@ -31,11 +27,7 @@
       "translation": "죄송한데 다시 말씀해 주세요.",
       "pronunciation": "izviníte, pavtaríte, pazhálusta.",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "ru-dialogues-repeat-3",
@@ -46,11 +38,7 @@
       "translation": "물론이죠. 어디에서 오셨어요?",
       "pronunciation": "kanéshna. atkúda vy?",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ru-dialogues-repeat-4",
@@ -61,11 +49,7 @@
       "translation": "저는 한국에서 왔어요.",
       "pronunciation": "ya iz yúzhnay karéi.",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "ru-dialogues-repeat-5",
@@ -76,11 +60,7 @@
       "translation": "반가워요!",
       "pronunciation": "óchen' priyátna!",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ru-dialogues-repeat-6",
@@ -91,11 +71,7 @@
       "translation": "저도요!",
       "pronunciation": "mnye tózhe!",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

@@ -16,11 +16,7 @@
       "translation": "더 필요한 것은 없으세요?",
       "pronunciation": "hal turīdīn shayʾan ākhar?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ar-dialogues-food-extra-2",
@@ -31,11 +27,7 @@
       "translation": "네, 후무스에 올리브유를 더 넣어 주실 수 있나요?",
       "pronunciation": "naʿam, hal yumkin iḍāfat al-mazīd min zayt az-zaytūn ilā al-ḥummuṣ?",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "ar-dialogues-food-extra-3",
@@ -46,11 +38,7 @@
       "translation": "물론이죠. 빵도 드릴까요?",
       "pronunciation": "ṭabʿan. hal turīdīn khubzan ayḍan?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ar-dialogues-food-extra-4",
@@ -61,11 +49,7 @@
       "translation": "네, 빵 한 조각 더 주세요.",
       "pronunciation": "naʿam, qiṭʿa ukhrā min al-khubz, min faḍlika.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "ar-dialogues-food-extra-5",
@@ -76,11 +60,7 @@
       "translation": "네, 바로 가져다드릴게요.",
       "pronunciation": "ḥasanan, sa-uḥḍiruhu ḥālan.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ar-dialogues-food-extra-6",
@@ -91,11 +71,7 @@
       "translation": "정말 감사합니다.",
       "pronunciation": "shukran jazīlan.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

@@ -16,11 +16,7 @@
       "translation": "주문하시겠어요?",
       "pronunciation": "go-chūmon wa okimari desu ka.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ja-dialogues-food-without-2",
@@ -31,11 +27,7 @@
       "translation": "기쓰네 우동 하나 주세요. 파는 빼주세요.",
       "pronunciation": "kitsune udon o hitotsu, negi nuki de onegai shimasu.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "ja-dialogues-food-without-3",
@@ -46,11 +38,7 @@
       "translation": "알겠습니다.",
       "pronunciation": "kashikomarimashita.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ja-dialogues-food-without-4",
@@ -61,11 +49,7 @@
       "translation": "물도 주세요.",
       "pronunciation": "omizu mo onegai shimasu.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "ja-dialogues-food-without-5",
@@ -76,11 +60,7 @@
       "translation": "네, 잠시만 기다려 주세요.",
       "pronunciation": "hai, shōshō omachi kudasai.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ja-dialogues-food-without-6",
@@ -91,11 +71,7 @@
       "translation": "감사합니다.",
       "pronunciation": "arigatō gozaimasu.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

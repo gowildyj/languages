@@ -15,11 +15,7 @@
       "text": "¿Qué le pongo?",
       "translation": "무엇을 드릴까요?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "es-dialogues-food-without-2",
@@ -29,11 +25,7 @@
       "text": "Un pincho de tortilla, por favor. ¿Tiene sin cebolla?",
       "translation": "토르티야 한 조각 주세요. 양파 없는 것도 있나요?",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "es-dialogues-food-without-3",
@@ -43,11 +35,7 @@
       "text": "Sí, tenemos de las dos.",
       "translation": "네, 두 종류 다 있어요.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "es-dialogues-food-without-4",
@@ -57,11 +45,7 @@
       "text": "Pues sin cebolla, por favor.",
       "translation": "그럼 양파 없는 걸로 주세요.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "es-dialogues-food-without-5",
@@ -71,11 +55,7 @@
       "text": "¿Algo de beber?",
       "translation": "마실 것은요?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "es-dialogues-food-without-6",
@@ -85,11 +65,7 @@
       "text": "Agua, gracias.",
       "translation": "물 주세요, 감사합니다.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

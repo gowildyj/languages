@@ -15,11 +15,7 @@
       "text": "Ha già scelto?",
       "translation": "고르셨어요?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "it-dialogues-food-without-2",
@@ -29,11 +25,7 @@
       "text": "Una pizza alle verdure, senza olive, per favore.",
       "translation": "채소 피자 하나 주세요. 올리브는 빼주세요.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "it-dialogues-food-without-3",
@@ -43,11 +35,7 @@
       "text": "Va bene. Con la mozzarella?",
       "translation": "네. 모차렐라는 넣어 드릴까요?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "it-dialogues-food-without-4",
@@ -57,11 +45,7 @@
       "text": "Sì, grazie.",
       "translation": "네, 감사합니다.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "it-dialogues-food-without-5",
@@ -71,11 +55,7 @@
       "text": "Da bere?",
       "translation": "마실 것은요?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "it-dialogues-food-without-6",
@@ -85,11 +65,7 @@
       "text": "Acqua naturale, per favore.",
       "translation": "탄산 없는 물 주세요.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

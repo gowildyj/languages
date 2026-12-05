@@ -16,11 +16,7 @@
       "translation": "어디에서 오셨어요?",
       "pronunciation": "dochira kara kimashita ka.",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ja-dialogues-repeat-2",
@@ -31,11 +27,7 @@
       "translation": "죄송한데 한 번 더 말씀해 주세요.",
       "pronunciation": "sumimasen, mō ichido onegai shimasu.",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "ja-dialogues-repeat-3",
@@ -46,11 +38,7 @@
       "translation": "어디에서 오셨어요?",
       "pronunciation": "dochira kara kimashita ka.",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ja-dialogues-repeat-4",
@@ -61,11 +49,7 @@
       "translation": "한국에서 왔어요.",
       "pronunciation": "kankoku kara kimashita.",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "ja-dialogues-repeat-5",
@@ -76,11 +60,7 @@
       "translation": "그렇군요.",
       "pronunciation": "sō nan desu ne.",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ja-dialogues-repeat-6",
@@ -91,11 +71,7 @@
       "translation": "감사합니다.",
       "pronunciation": "arigatō gozaimasu.",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

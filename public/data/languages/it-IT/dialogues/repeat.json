@@ -15,11 +15,7 @@
       "text": "Di dov’è?",
       "translation": "어디 출신이세요?",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "it-dialogues-repeat-2",
@@ -29,11 +25,7 @@
       "text": "Scusi, può ripetere più lentamente?",
       "translation": "죄송한데 좀 더 천천히 다시 말씀해 주시겠어요?",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "it-dialogues-repeat-3",
@@ -43,11 +35,7 @@
       "text": "Certo. Di dov’è?",
       "translation": "물론이죠. 어디 출신이세요?",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "it-dialogues-repeat-4",
@@ -57,11 +45,7 @@
       "text": "Sono coreana.",
       "translation": "저는 한국 사람이에요.",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "it-dialogues-repeat-5",
@@ -71,11 +55,7 @@
       "text": "Ah, piacere!",
       "translation": "아, 반가워요!",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "it-dialogues-repeat-6",
@@ -85,11 +65,7 @@
       "text": "Piacere mio!",
       "translation": "저도 반가워요!",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

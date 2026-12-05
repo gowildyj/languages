@@ -15,11 +15,7 @@
       "text": "Hai chị dùng gì ạ?",
       "translation": "두 분 무엇을 드릴까요?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "vi-dialogues-food-side-2",
@@ -29,11 +25,7 @@
       "text": "Cho chúng tôi hai suất bún chả nhé.",
       "translation": "분짜 두 인분 주세요.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "vi-dialogues-food-side-3",
@@ -43,11 +35,7 @@
       "text": "Bún chả có rau sống ăn kèm ạ.",
       "translation": "분짜에 생채소와 허브가 함께 나와요.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "vi-dialogues-food-side-4",
@@ -57,25 +45,17 @@
       "text": "Anh để riêng rau mùi giúp tôi được không? Bạn tôi không ăn được rau mùi.",
       "translation": "고수를 따로 담아 주실 수 있나요? 친구가 고수를 못 먹어요.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "vi-dialogues-food-side-5",
       "locale": "vi-VN",
       "type": "dialogues",
       "level": "B1",
-      "text": "Dạ được, em để rau mùi ra một đĩa riêng nhé.",
+      "text": "Dạ được, tôi để rau mùi ra một đĩa riêng nhé.",
       "translation": "네, 고수는 별도 접시에 담아 드릴게요.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "vi-dialogues-food-side-6",
@@ -85,11 +65,7 @@
       "text": "Cảm ơn, như vậy là được rồi.",
       "translation": "감사합니다, 그렇게 해 주시면 돼요.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

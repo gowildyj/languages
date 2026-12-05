@@ -15,11 +15,7 @@
       "text": "¿Qué va a desayunar?",
       "translation": "아침으로 무엇을 드시겠어요?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "카페"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "es-dialogues-food-extra-2",
@@ -29,11 +25,7 @@
       "text": "Una tostada con tomate y un café con leche.",
       "translation": "토마토 토스트 하나와 카페 콘 레체 주세요.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "카페"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "es-dialogues-food-extra-3",
@@ -43,11 +35,7 @@
       "text": "Muy bien.",
       "translation": "네.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "카페"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "es-dialogues-food-extra-4",
@@ -57,11 +45,7 @@
       "text": "¿Me puede poner un poco más de tomate y poco aceite?",
       "translation": "토마토는 조금 더, 기름은 적게 넣어 주실 수 있나요?",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "카페"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "es-dialogues-food-extra-5",
@@ -71,11 +55,7 @@
       "text": "Claro, sin problema.",
       "translation": "물론이죠, 문제없어요.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "카페"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "es-dialogues-food-extra-6",
@@ -85,11 +65,7 @@
       "text": "Muchas gracias.",
       "translation": "정말 감사합니다.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "카페"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

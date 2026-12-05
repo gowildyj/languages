@@ -15,11 +15,7 @@
       "text": "Chị ăn phở bò hay phở gà ạ?",
       "translation": "소고기 쌀국수 드세요, 닭고기 쌀국수 드세요?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "vi-dialogues-food-extra-2",
@@ -29,11 +25,7 @@
       "text": "Cho tôi một tô phở bò nhé.",
       "translation": "소고기 쌀국수 한 그릇 주세요.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "vi-dialogues-food-extra-3",
@@ -43,11 +35,7 @@
       "text": "Chị có ăn hành không ạ?",
       "translation": "파는 드세요?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "vi-dialogues-food-extra-4",
@@ -57,11 +45,7 @@
       "text": "Có, cho tôi nhiều ngò rí và ít hành tây thôi nhé.",
       "translation": "네, 고수는 많이 넣고 양파는 조금만 넣어 주세요.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "vi-dialogues-food-extra-5",
@@ -71,11 +55,7 @@
       "text": "Dạ được. Chị có dùng thêm giá không?",
       "translation": "네, 가능합니다. 숙주도 더 드릴까요?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "vi-dialogues-food-extra-6",
@@ -85,11 +65,7 @@
       "text": "Có, cảm ơn anh.",
       "translation": "네, 감사합니다.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

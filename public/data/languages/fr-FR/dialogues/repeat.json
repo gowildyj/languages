@@ -15,11 +15,7 @@
       "text": "Vous habitez où ?",
       "translation": "어디에 사세요?",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "fr-dialogues-repeat-2",
@@ -29,11 +25,7 @@
       "text": "Pardon, vous pouvez répéter ?",
       "translation": "죄송한데 다시 말씀해 주시겠어요?",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "fr-dialogues-repeat-3",
@@ -43,11 +35,7 @@
       "text": "Bien sûr. Vous habitez où ?",
       "translation": "물론이죠. 어디에 사세요?",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "fr-dialogues-repeat-4",
@@ -57,11 +45,7 @@
       "text": "À Séoul, en Corée du Sud.",
       "translation": "한국 서울에 살아요.",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "fr-dialogues-repeat-5",
@@ -71,11 +55,7 @@
       "text": "Ah, d’accord !",
       "translation": "아, 그렇군요!",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "fr-dialogues-repeat-6",
@@ -85,11 +65,7 @@
       "text": "Merci !",
       "translation": "감사합니다!",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

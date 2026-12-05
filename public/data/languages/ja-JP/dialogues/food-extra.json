@@ -16,11 +16,7 @@
       "translation": "주문해 주세요.",
       "pronunciation": "go-chūmon o dōzo.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ja-dialogues-food-extra-2",
@@ -31,11 +27,7 @@
       "translation": "간장 라멘 하나 주세요.",
       "pronunciation": "shōyu rāmen o hitotsu onegai shimasu.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "ja-dialogues-food-extra-3",
@@ -46,11 +38,7 @@
       "translation": "면의 단단한 정도는 어떻게 해 드릴까요?",
       "pronunciation": "men no katasa wa ikaga nasaimasu ka.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ja-dialogues-food-extra-4",
@@ -61,11 +49,7 @@
       "translation": "조금 단단하게요. 파는 많이 넣어 주실 수 있나요?",
       "pronunciation": "katame de. negi o ōme ni dekimasu ka.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "ja-dialogues-food-extra-5",
@@ -76,11 +60,7 @@
       "translation": "네, 가능해요.",
       "pronunciation": "hai, dekimasu yo.",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ja-dialogues-food-extra-6",
@@ -91,11 +71,7 @@
       "translation": "그럼 그렇게 해 주세요.",
       "pronunciation": "jā, sore de onegai shimasu.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

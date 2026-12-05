@@ -16,11 +16,7 @@
       "translation": "무엇을 주문하시겠어요?",
       "pronunciation": "shto búditye zakázyvat'?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ru-dialogues-food-without-2",
@@ -31,11 +27,7 @@
       "translation": "채소 샐러드 하나 주세요. 양파는 빼주세요.",
       "pronunciation": "avashchnóy salát byez lúka, pazhálusta.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "ru-dialogues-food-without-3",
@@ -46,11 +38,7 @@
       "translation": "오이는 그대로 넣어 드릴까요?",
       "pronunciation": "agurtsý astávit'?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ru-dialogues-food-without-4",
@@ -61,11 +49,7 @@
       "translation": "네, 부탁해요.",
       "pronunciation": "da, pazhálusta.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "ru-dialogues-food-without-5",
@@ -76,11 +60,7 @@
       "translation": "마실 것은요?",
       "pronunciation": "shto-nibút' pit' búditye?",
       "speaker": "직원",
-      "speakerGender": "male",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "ru-dialogues-food-without-6",
@@ -91,11 +71,7 @@
       "translation": "탄산 없는 물 주세요, 감사합니다.",
       "pronunciation": "vódu byez gáza, spasíba.",
       "speaker": "손님",
-      "speakerGender": "female",
-      "tags": [
-        "여행회화",
-        "식당"
-      ]
+      "speakerGender": "female"
     }
   ]
 }

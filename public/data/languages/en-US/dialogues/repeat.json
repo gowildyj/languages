@@ -15,11 +15,7 @@
       "text": "Where are you staying?",
       "translation": "어디에 묵고 계세요?",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "en-dialogues-repeat-2",
@@ -29,11 +25,7 @@
       "text": "Sorry, could you say that again?",
       "translation": "죄송한데 다시 말씀해 주시겠어요?",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "en-dialogues-repeat-3",
@@ -43,11 +35,7 @@
       "text": "Sure. Where are you staying?",
       "translation": "물론이죠. 어디에 묵고 계세요?",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "en-dialogues-repeat-4",
@@ -57,11 +45,7 @@
       "text": "At a hotel downtown.",
       "translation": "시내 호텔에 묵고 있어요.",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     },
     {
       "id": "en-dialogues-repeat-5",
@@ -71,11 +55,7 @@
       "text": "Oh, nice!",
       "translation": "아, 좋네요!",
       "speaker": "상대방",
-      "speakerGender": "male",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "male"
     },
     {
       "id": "en-dialogues-repeat-6",
@@ -85,11 +65,7 @@
       "text": "Thanks for repeating that.",
       "translation": "다시 말씀해 주셔서 감사해요.",
       "speaker": "학습자",
-      "speakerGender": "female",
-      "tags": [
-        "기본회화",
-        "의사소통"
-      ]
+      "speakerGender": "female"
     }
   ]
 }
