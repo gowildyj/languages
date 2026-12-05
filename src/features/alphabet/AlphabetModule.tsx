@@ -34,14 +34,13 @@ function LetterTile({ item, selected, onSelect, columns }: { item: LessonItem; s
   const view = useView()
   const consonantClass = classOf(item)
   const playing = state === 'active' || state === 'paused'
-  return <button type="button" data-follow={item.id} aria-label={`${item.text} ${item.pronunciation ?? ''} 듣기`} aria-pressed={selected}
+  return <button type="button" data-follow={item.id} aria-label={`${item.text} ${item.pronunciation ?? ''}${obsolete(item) ? ' (현재 쓰지 않는 문자)' : ''} 듣기`} aria-pressed={selected}
     onClick={() => { playTrack(toTrack(item)); onSelect() }}
     className={cx('press relative flex aspect-square w-full min-w-0 flex-col items-center justify-center', columns >= 5 ? 'p-1' : 'p-2',
       (playing || selected) && '!border-mod !bg-mod-soft', obsolete(item) && 'opacity-50')}>
     {consonantClass && <span aria-hidden className={cx('absolute top-2.5 left-2.5 size-2.5 rounded-full', THAI_CLASS[consonantClass].dot)} />}
     <span lang={item.locale} className={cx('study-text leading-none font-bold whitespace-nowrap', glyphSize(item.text, columns), playing && 'text-mod-ink')}>{item.text}</span>
     {view.pronunciation && item.pronunciation && <span lang={item.locale} className={cx('study-text max-w-full truncate font-medium text-ink-2', columns >= 5 ? 'mt-1.5 text-[11px]' : 'mt-2 text-xs')}>{item.pronunciation}</span>}
-    {obsolete(item) && <span className="mt-0.5 text-[11px] font-bold text-ink-3">현재 미사용</span>}
   </button>
 }
 

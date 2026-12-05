@@ -17,7 +17,8 @@ function cached<T>(key: string, load: () => Promise<T>): Promise<T> {
 }
 
 async function read(path: string): Promise<unknown> {
-  const response = await fetch(asset(path))
+  // Revalidate with the server (a cheap 304 when unchanged) so a new deploy shows up without waiting out the HTTP cache.
+  const response = await fetch(asset(path), { cache: 'no-cache' })
   if (!response.ok) throw new Error(`학습 데이터를 불러오지 못했습니다: ${path}`)
   return response.json()
 }
