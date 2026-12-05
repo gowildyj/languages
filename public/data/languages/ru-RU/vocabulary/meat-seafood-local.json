@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-meat-seafood-local",
+  "title": "육류 부위·시장 해산물",
+  "level": "A2",
+  "description": "육류 부위·시장 해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-meat-seafood-local-1",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "свиная грудинка",
+      "translation": "돼지 삼겹 부위",
+      "pronunciation": "svináya grudínka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "свина́я груди́нка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Нарежьте грудинку тонкими ломтиками, пожалуйста.",
+          "translation": "삼겹 부위를 얇게 썰어 주세요.",
+          "pronunciation": "narézh'te grudínku tónkimi lómtikami, pozháluysta."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-meat-seafood-local-2",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "фарш",
+      "translation": "다진 고기",
+      "pronunciation": "farsh",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "фарш",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Этот фарш из говядины?",
+          "translation": "이 다진 고기는 소고기인가요?",
+          "pronunciation": "étot farsh iz govyádiny?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-meat-seafood-local-3",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "куриная грудка",
+      "translation": "닭가슴살",
+      "pronunciation": "kurínaya grúdka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "кури́ная гру́дка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Есть куриная грудка без кожи?",
+          "translation": "껍질 없는 닭가슴살이 있나요?",
+          "pronunciation": "yest' kurínaya grúdka bez kózhi?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-meat-seafood-local-4",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "куриное крылышко",
+      "translation": "닭날개",
+      "pronunciation": "kurínoye krýlyshko",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "кури́ное кры́лышко",
+        "gender": "neuter"
+      },
+      "examples": [
+        {
+          "text": "Дайте четыре куриных крылышка.",
+          "translation": "닭날개 네 개 주세요.",
+          "pronunciation": "dáyte chetýre kurínykh krýlyshka."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-meat-seafood-local-5",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "форель",
+      "translation": "송어",
+      "pronunciation": "forél'",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "форе́ль",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Можете почистить эту форель?",
+          "translation": "이 송어를 손질해 주실 수 있나요?",
+          "pronunciation": "mózhete pochístit' étu forél'?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-meat-seafood-local-6",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "треска",
+      "translation": "대구",
+      "pronunciation": "treská",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "треска́",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Мне нужно филе трески без кожи.",
+          "translation": "껍질 없는 대구 필레가 필요해요.",
+          "pronunciation": "mne núzhno filé treskí bez kózhi."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-meat-seafood-local-7",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "устрица",
+      "translation": "굴",
+      "pronunciation": "ústritsa",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "у́стрица",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Эти устрицы подают сырыми?",
+          "translation": "이 굴은 생으로 나오나요?",
+          "pronunciation": "éti ústritsy podayút syrými?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-meat-seafood-local-8",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "морской гребешок",
+      "translation": "가리비",
+      "pronunciation": "morskóy grebeshók",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "морско́й гребешо́к",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Дайте шесть морских гребешков.",
+          "translation": "가리비 여섯 개 주세요.",
+          "pronunciation": "dáyte shest' morskíkh grebeshkóv."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-meat-seafood-local-9",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "мидия",
+      "translation": "홍합",
+      "pronunciation": "mídiya",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "ми́дия",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Эти мидии уже очищены?",
+          "translation": "이 홍합은 이미 손질되어 있나요?",
+          "pronunciation": "éti mídii uzhé ochíshcheny?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-meat-seafood-local-10",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "сельдь",
+      "translation": "청어",
+      "pronunciation": "sel'd'",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "сельдь",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Эта сельдь свежая или солёная?",
+          "translation": "이 청어는 생물인가요, 염장한 건가요?",
+          "pronunciation": "éta sel'd' svézhaya íli solyónaya?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-vocabulary-meat-seafood-basics",
+  "title": "기본 육류·생선·해산물",
+  "level": "A1",
+  "description": "기본 육류·생선·해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "fr-vocabulary-meat-seafood-basics-1",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le bœuf",
+      "translation": "소고기",
+      "pronunciation": "/lə bœf/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Ce plat contient-il du bœuf ?",
+          "translation": "이 요리에 소고기가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-meat-seafood-basics-2",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le porc",
+      "translation": "돼지고기",
+      "pronunciation": "/lə pɔʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Il y a du porc dans cette soupe ?",
+          "translation": "이 수프에 돼지고기가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-meat-seafood-basics-3",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’agneau",
+      "translation": "양고기",
+      "pronunciation": "/la.ɲo/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je voudrais de l’agneau grillé.",
+          "translation": "구운 양고기를 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-meat-seafood-basics-4",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le canard",
+      "translation": "오리고기",
+      "pronunciation": "/lə ka.naʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Vous servez du canard ?",
+          "translation": "오리고기 요리가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-meat-seafood-basics-5",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le jambon",
+      "translation": "햄",
+      "pronunciation": "/lə ʒɑ̃.bɔ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Sans jambon, s’il vous plaît.",
+          "translation": "햄은 빼 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-meat-seafood-basics-6",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la saucisse",
+      "translation": "소시지",
+      "pronunciation": "/la so.sis/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "C’est quelle sorte de saucisse ?",
+          "translation": "이건 어떤 소시지인가요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-meat-seafood-basics-7",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le saumon",
+      "translation": "연어",
+      "pronunciation": "/lə so.mɔ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je prends le saumon.",
+          "translation": "연어로 할게요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-meat-seafood-basics-8",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le thon",
+      "translation": "참치",
+      "pronunciation": "/lə tɔ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Le thon est-il cuit ?",
+          "translation": "참치는 익힌 건가요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-meat-seafood-basics-9",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le crabe",
+      "translation": "게",
+      "pronunciation": "/lə kʁab/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Combien coûte ce crabe ?",
+          "translation": "이 게는 얼마예요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-meat-seafood-basics-10",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le homard",
+      "translation": "바닷가재",
+      "pronunciation": "/lə ɔ.maʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Vous avez du homard aujourd’hui ?",
+          "translation": "오늘 바닷가재가 있나요?"
+        }
+      ]
+    }
+  ]
+}

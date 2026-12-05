@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-meat-seafood-local",
+  "title": "육류 부위·시장 해산물",
+  "level": "A2",
+  "description": "육류 부위·시장 해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "zh-vocabulary-meat-seafood-local-1",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "五花肉",
+      "translation": "삼겹살",
+      "pronunciation": "wǔhuāròu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǔhuāròu"
+      },
+      "examples": [
+        {
+          "text": "五花肉能切薄一点儿吗？",
+          "translation": "삼겹살을 좀 더 얇게 썰어 주실 수 있나요?",
+          "pronunciation": "wǔhuāròu néng qiē báo yìdiǎnr ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-2",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "猪里脊",
+      "translation": "돼지 등심·안심류",
+      "pronunciation": "zhūlǐji",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhūlǐji"
+      },
+      "examples": [
+        {
+          "text": "给我称半斤猪里脊。",
+          "translation": "돼지 안심 250g 주세요.",
+          "pronunciation": "gěi wǒ chēng bàn jīn zhūlǐji."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-3",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "排骨",
+      "translation": "갈비",
+      "pronunciation": "páigǔ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "páigǔ"
+      },
+      "examples": [
+        {
+          "text": "排骨能帮我剁成小块吗？",
+          "translation": "갈비를 작은 조각으로 잘라 주실 수 있나요?",
+          "pronunciation": "páigǔ néng bāng wǒ duò chéng xiǎo kuài ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-4",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "牛腩",
+      "translation": "소 양지 부위",
+      "pronunciation": "niúnǎn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "niúnǎn"
+      },
+      "examples": [
+        {
+          "text": "我想买一斤牛腩。",
+          "translation": "소 양지 500g을 사고 싶어요.",
+          "pronunciation": "wǒ xiǎng mǎi yì jīn niúnǎn."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-5",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "羊排",
+      "translation": "양갈비",
+      "pronunciation": "yángpái",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yángpái"
+      },
+      "examples": [
+        {
+          "text": "羊排可以烤着吃吗？",
+          "translation": "양갈비는 구워 먹을 수 있나요?",
+          "pronunciation": "yángpái kěyǐ kǎozhe chī ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-6",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "鸡翅",
+      "translation": "닭날개",
+      "pronunciation": "jīchì",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jīchì",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "来一份烤鸡翅。",
+          "translation": "구운 닭날개 한 접시 주세요.",
+          "pronunciation": "lái yí fèn kǎo jīchì."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-7",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "鸡腿",
+      "translation": "닭다리",
+      "pronunciation": "jītuǐ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jītuǐ",
+        "measureWord": "只"
+      },
+      "examples": [
+        {
+          "text": "给我两只鸡腿吧。",
+          "translation": "닭다리 두 개 주세요.",
+          "pronunciation": "gěi wǒ liǎng zhī jītuǐ ba."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-8",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "鸡胸肉",
+      "translation": "닭가슴살",
+      "pronunciation": "jīxiōngròu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jīxiōngròu"
+      },
+      "examples": [
+        {
+          "text": "有去皮的鸡胸肉吗？",
+          "translation": "껍질을 제거한 닭가슴살이 있나요?",
+          "pronunciation": "yǒu qùpí de jīxiōngròu ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-9",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "鲈鱼",
+      "translation": "농어",
+      "pronunciation": "lúyú",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lúyú",
+        "measureWord": "条"
+      },
+      "examples": [
+        {
+          "text": "这条鲈鱼能帮我处理一下吗？",
+          "translation": "이 농어를 손질해 주실 수 있나요?",
+          "pronunciation": "zhè tiáo lúyú néng bāng wǒ chǔlǐ yíxià ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-10",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "鲅鱼",
+      "translation": "삼치",
+      "pronunciation": "bàyú",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bàyú",
+        "measureWord": "条"
+      },
+      "examples": [
+        {
+          "text": "鲅鱼多少钱一斤？",
+          "translation": "삼치는 500g에 얼마예요?",
+          "pronunciation": "bàyú duōshao qián yì jīn?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-11",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "带鱼",
+      "translation": "갈치",
+      "pronunciation": "dàiyú",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàiyú",
+        "measureWord": "条"
+      },
+      "examples": [
+        {
+          "text": "带鱼能切成段吗？",
+          "translation": "갈치를 토막 내 주실 수 있나요?",
+          "pronunciation": "dàiyú néng qiē chéng duàn ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-12",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "黄花鱼",
+      "translation": "조기류",
+      "pronunciation": "huánghuāyú",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "huánghuāyú",
+        "measureWord": "条"
+      },
+      "examples": [
+        {
+          "text": "我想买两条黄花鱼。",
+          "translation": "조기 두 마리를 사고 싶어요.",
+          "pronunciation": "wǒ xiǎng mǎi liǎng tiáo huánghuāyú."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-13",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "三文鱼",
+      "translation": "연어",
+      "pronunciation": "sānwényú",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "sānwényú"
+      },
+      "examples": [
+        {
+          "text": "三文鱼有去皮的吗？",
+          "translation": "껍질을 제거한 연어가 있나요?",
+          "pronunciation": "sānwényú yǒu qùpí de ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-14",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "扇贝",
+      "translation": "가리비",
+      "pronunciation": "shànbèi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shànbèi",
+        "measureWord": "只"
+      },
+      "examples": [
+        {
+          "text": "这些扇贝多少钱一斤？",
+          "translation": "이 가리비는 500g에 얼마예요?",
+          "pronunciation": "zhèxiē shànbèi duōshao qián yì jīn?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-15",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "蛤蜊",
+      "translation": "조개(바지락 등)",
+      "pronunciation": "gélí",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gélí"
+      },
+      "examples": [
+        {
+          "text": "蛤蜊已经吐过沙了吗？",
+          "translation": "조개는 이미 해감한 건가요?",
+          "pronunciation": "gélí yǐjīng tǔguo shā le ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-16",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "海蛎子",
+      "translation": "굴(중국 북부 연해 지역 표현)",
+      "pronunciation": "hǎilìzi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎilìzi",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "老板，海蛎子怎么卖？",
+          "translation": "사장님, 굴은 어떻게 판매하세요?",
+          "pronunciation": "lǎobǎn, hǎilìzi zěnme mài?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-17",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "梭子蟹",
+      "translation": "꽃게",
+      "pronunciation": "suōzixiè",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "suōzixiè",
+        "measureWord": "只"
+      },
+      "examples": [
+        {
+          "text": "这只梭子蟹有多重？",
+          "translation": "이 꽃게는 무게가 얼마나 나가요?",
+          "pronunciation": "zhè zhī suōzixiè yǒu duō zhòng?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-18",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "皮皮虾",
+      "translation": "갯가재",
+      "pronunciation": "pípíxiā",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "pípíxiā",
+        "measureWord": "只"
+      },
+      "examples": [
+        {
+          "text": "皮皮虾是今天到的吗？",
+          "translation": "갯가재는 오늘 들어온 건가요?",
+          "pronunciation": "pípíxiā shì jīntiān dào de ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-19",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "鲍鱼",
+      "translation": "전복",
+      "pronunciation": "bàoyú",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bàoyú",
+        "measureWord": "只"
+      },
+      "examples": [
+        {
+          "text": "给我挑四只鲍鱼。",
+          "translation": "전복 네 마리를 골라 주세요.",
+          "pronunciation": "gěi wǒ tiāo sì zhī bàoyú."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-meat-seafood-local-20",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "虾仁",
+      "translation": "껍질 벗긴 새우살",
+      "pronunciation": "xiārén",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiārén"
+      },
+      "examples": [
+        {
+          "text": "虾仁是冷冻的还是新鲜的？",
+          "translation": "새우살은 냉동인가요, 생물인가요?",
+          "pronunciation": "xiārén shì lěngdòng de háishi xīnxiān de ma?"
+        }
+      ]
+    }
+  ]
+}

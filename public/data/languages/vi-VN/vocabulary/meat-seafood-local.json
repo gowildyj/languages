@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-meat-seafood-local",
+  "title": "육류 부위·시장 해산물",
+  "level": "A2",
+  "description": "육류 부위·시장 해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-meat-seafood-local-1",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "thịt ba chỉ",
+      "translation": "삼겹살",
+      "note": "thịt ba rọi라고도 해요.",
+      "examples": [
+        {
+          "text": "Thái thịt ba chỉ mỏng giúp tôi nhé.",
+          "translation": "삼겹살을 얇게 썰어 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-meat-seafood-local-2",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "thịt băm",
+      "translation": "다진 고기",
+      "examples": [
+        {
+          "text": "Thịt băm này là thịt bò phải không?",
+          "translation": "이 다진 고기는 소고기인가요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-meat-seafood-local-3",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ức gà",
+      "translation": "닭가슴살",
+      "examples": [
+        {
+          "text": "Có ức gà bỏ da không?",
+          "translation": "껍질 없는 닭가슴살이 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-meat-seafood-local-4",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "cánh gà",
+      "translation": "닭날개",
+      "examples": [
+        {
+          "text": "Cho tôi bốn cái cánh gà.",
+          "translation": "닭날개 네 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-meat-seafood-local-5",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "cá thu",
+      "translation": "고등어류·삼치류",
+      "examples": [
+        {
+          "text": "Làm sạch con cá thu này giúp tôi nhé.",
+          "translation": "이 생선을 손질해 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-meat-seafood-local-6",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "cá basa",
+      "translation": "바사·메기류",
+      "examples": [
+        {
+          "text": "Cho tôi hai miếng phi lê cá basa.",
+          "translation": "바사 필레 두 조각 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-meat-seafood-local-7",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "hàu",
+      "translation": "굴",
+      "examples": [
+        {
+          "text": "Hàu này ăn sống hay nướng?",
+          "translation": "이 굴은 생으로 먹나요, 구워 먹나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-meat-seafood-local-8",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "sò điệp",
+      "translation": "가리비",
+      "examples": [
+        {
+          "text": "Cho tôi sáu con sò điệp.",
+          "translation": "가리비 여섯 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-meat-seafood-local-9",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "nghêu",
+      "translation": "조개·대합류",
+      "note": "북부에서는 ngao라고 많이 해요.",
+      "examples": [
+        {
+          "text": "Nghêu đã được ngâm cho nhả cát chưa?",
+          "translation": "조개는 해감했나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-meat-seafood-local-10",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "tôm hùm",
+      "translation": "바닷가재",
+      "examples": [
+        {
+          "text": "Tôm hùm này nặng bao nhiêu?",
+          "translation": "이 바닷가재는 무게가 얼마나 나가요?"
+        }
+      ]
+    }
+  ]
+}

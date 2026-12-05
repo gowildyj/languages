@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-meat-seafood-basics",
+  "title": "기본 육류·생선·해산물",
+  "level": "A1",
+  "description": "기본 육류·생선·해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-meat-seafood-basics-1",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "لحم البقر",
+      "translation": "소고기",
+      "pronunciation": "laḥm al-baqar",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل في هذا الطبق لحم بقر؟",
+          "translation": "이 요리에 소고기가 들어 있나요?",
+          "pronunciation": "hal fī hādhā aṭ-ṭabaq laḥm baqar?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-meat-seafood-basics-2",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "لحم الخنزير",
+      "translation": "돼지고기",
+      "pronunciation": "laḥm al-khinzīr",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "لا آكل لحم الخنزير.",
+          "translation": "돼지고기는 먹지 않아요.",
+          "pronunciation": "lā ākulu laḥm al-khinzīr."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-meat-seafood-basics-3",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "لحم الضأن",
+      "translation": "양고기",
+      "pronunciation": "laḥm aḍ-ḍaʾn",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد لحم ضأن مشويًا.",
+          "translation": "구운 양고기를 주세요.",
+          "pronunciation": "urīdu laḥm ḍaʾn mashwiyyan."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-meat-seafood-basics-4",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "لحم الماعز",
+      "translation": "염소고기",
+      "pronunciation": "laḥm al-māʿiz",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل هذا لحم ماعز؟",
+          "translation": "이것은 염소고기인가요?",
+          "pronunciation": "hal hādhā laḥm māʿiz?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-meat-seafood-basics-5",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "لحم الإبل",
+      "translation": "낙타고기",
+      "pronunciation": "laḥm al-ibil",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل تقدمون لحم الإبل؟",
+          "translation": "낙타고기 요리가 있나요?",
+          "pronunciation": "hal tuqaddimūna laḥm al-ibil?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-meat-seafood-basics-6",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "نقانق",
+      "translation": "소시지",
+      "pronunciation": "naqāniq",
+      "examples": [
+        {
+          "text": "هل هذه النقانق من لحم البقر؟",
+          "translation": "이 소시지는 소고기로 만들었나요?",
+          "pronunciation": "hal hādhihi an-naqāniq min laḥm al-baqar?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-meat-seafood-basics-7",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "سلمون",
+      "translation": "연어",
+      "pronunciation": "salmūn",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد السلمون المشوي.",
+          "translation": "연어구이를 주세요.",
+          "pronunciation": "urīdu as-salmūn al-mashwī."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-meat-seafood-basics-8",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "تونة",
+      "translation": "참치",
+      "pronunciation": "tūna",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "هل التونة مطبوخة؟",
+          "translation": "참치는 익힌 건가요?",
+          "pronunciation": "hal at-tūna maṭbūkha?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-meat-seafood-basics-9",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "سرطان البحر",
+      "translation": "게",
+      "pronunciation": "saraṭān al-baḥr",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "بكم سرطان البحر؟",
+          "translation": "게는 얼마예요?",
+          "pronunciation": "bikam saraṭān al-baḥr?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-meat-seafood-basics-10",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "أخطبوط",
+      "translation": "문어",
+      "pronunciation": "ukhṭubūṭ",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل لديكم أخطبوط اليوم؟",
+          "translation": "오늘 문어가 있나요?",
+          "pronunciation": "hal ladaykum ukhṭubūṭ al-yawm?"
+        }
+      ]
+    }
+  ]
+}

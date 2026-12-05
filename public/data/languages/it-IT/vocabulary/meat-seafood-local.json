@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "it-vocabulary-meat-seafood-local",
+  "title": "육류 부위·시장 해산물",
+  "level": "A2",
+  "description": "육류 부위·시장 해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "it-vocabulary-meat-seafood-local-1",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la pancetta",
+      "translation": "삼겹살·판체타",
+      "pronunciation": "/la panˈtʃetta/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Può tagliare la pancetta a fette sottili?",
+          "translation": "판체타를 얇게 썰어 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-meat-seafood-local-2",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la bistecca",
+      "translation": "스테이크",
+      "pronunciation": "/la biˈstekka/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Vorrei una bistecca al sangue.",
+          "translation": "스테이크 레어로 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-meat-seafood-local-3",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il petto di pollo",
+      "translation": "닭가슴살",
+      "pronunciation": "/il ˈpɛtto di ˈpɔllo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Mi dà due petti di pollo?",
+          "translation": "닭가슴살 두 조각 주시겠어요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-meat-seafood-local-4",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la carne macinata",
+      "translation": "다진 고기",
+      "pronunciation": "/la ˈkarne matʃiˈnata/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Questa carne macinata è di manzo?",
+          "translation": "이 다진 고기는 소고기인가요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-meat-seafood-local-5",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il merluzzo",
+      "translation": "대구",
+      "pronunciation": "/il merˈluttso/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Vorrei un filetto di merluzzo senza pelle.",
+          "translation": "껍질 없는 대구 필레 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-meat-seafood-local-6",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "l’orata",
+      "translation": "길트헤드 도미",
+      "pronunciation": "/loˈrata/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Può pulire questa orata?",
+          "translation": "이 도미를 손질해 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-meat-seafood-local-7",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "l’ostrica",
+      "translation": "굴",
+      "pronunciation": "/ˈlɔstrika/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Le ostriche vengono servite crude?",
+          "translation": "굴은 생으로 제공되나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-meat-seafood-local-8",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la capasanta",
+      "translation": "가리비",
+      "pronunciation": "/la kapaˈsanta/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Vorrei sei capesante.",
+          "translation": "가리비 여섯 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-meat-seafood-local-9",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la vongola",
+      "translation": "조개(바지락 등)",
+      "pronunciation": "/la ˈvoŋɡola/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Mi dà mezzo chilo di vongole?",
+          "translation": "조개 500g 주시겠어요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-meat-seafood-local-10",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la cozza",
+      "translation": "홍합",
+      "pronunciation": "/la ˈkɔttsa/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Le cozze sono già pulite?",
+          "translation": "홍합은 이미 손질되어 있나요?"
+        }
+      ]
+    }
+  ]
+}

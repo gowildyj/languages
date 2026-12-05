@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-meat-seafood-local",
+  "title": "육류 부위·시장 해산물",
+  "level": "A2",
+  "description": "육류 부위·시장 해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "th-vocabulary-meat-seafood-local-1",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "หมูสามชั้น",
+      "translation": "삼겹살",
+      "pronunciation": "mǔu sǎam-chán",
+      "examples": [
+        {
+          "text": "ช่วยหั่นหมูสามชั้นบาง ๆ ให้หน่อยค่ะ",
+          "translation": "삼겹살을 얇게 썰어 주세요.",
+          "pronunciation": "chûai hàn mǔu sǎam-chán baang baang hâi nɔ̀i khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-meat-seafood-local-2",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "หมูสับ",
+      "translation": "다진 돼지고기",
+      "pronunciation": "mǔu sàp",
+      "examples": [
+        {
+          "text": "ขอหมูสับครึ่งกิโลค่ะ",
+          "translation": "다진 돼지고기 500g 주세요.",
+          "pronunciation": "khɔ̌ɔ mǔu sàp khrʉ̂ng gì-loo khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-meat-seafood-local-3",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "อกไก่",
+      "translation": "닭가슴살",
+      "pronunciation": "òk-gài",
+      "examples": [
+        {
+          "text": "มีอกไก่ไม่ติดหนังไหมคะ",
+          "translation": "껍질 없는 닭가슴살이 있나요?",
+          "pronunciation": "mii òk-gài mâi dtìt nǎng mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-meat-seafood-local-4",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ปีกไก่",
+      "translation": "닭날개",
+      "pronunciation": "bpìik-gài",
+      "examples": [
+        {
+          "text": "ขอปีกไก่สี่ชิ้นค่ะ",
+          "translation": "닭날개 네 조각 주세요.",
+          "pronunciation": "khɔ̌ɔ bpìik-gài sìi chín khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-meat-seafood-local-5",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ปลากะพง",
+      "translation": "농어류",
+      "pronunciation": "bplaa gà-phong",
+      "examples": [
+        {
+          "text": "ช่วยทำความสะอาดปลากะพงตัวนี้ให้หน่อยค่ะ",
+          "translation": "이 농어를 손질해 주세요.",
+          "pronunciation": "chûai tham khwaam-sà-àat bplaa gà-phong dtua níi hâi nɔ̀i khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-meat-seafood-local-6",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ปลาทู",
+      "translation": "짧은고등어·태국 고등어",
+      "pronunciation": "bplaa thuu",
+      "examples": [
+        {
+          "text": "ปลาทูตัวละเท่าไหร่คะ",
+          "translation": "이 고등어는 한 마리에 얼마예요?",
+          "pronunciation": "bplaa thuu dtua lá thâo-rài khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-meat-seafood-local-7",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "หอยนางรม",
+      "translation": "굴",
+      "pronunciation": "hɔ̌i naang-rom",
+      "examples": [
+        {
+          "text": "หอยนางรมนี้เสิร์ฟดิบหรือสุกคะ",
+          "translation": "이 굴은 생으로 나오나요, 익혀서 나오나요?",
+          "pronunciation": "hɔ̌i naang-rom níi sə̀əp dìp rʉ̌ʉ sùk khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-meat-seafood-local-8",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "หอยเชลล์",
+      "translation": "가리비",
+      "pronunciation": "hɔ̌i chen",
+      "examples": [
+        {
+          "text": "ขอหอยเชลล์หกตัวค่ะ",
+          "translation": "가리비 여섯 개 주세요.",
+          "pronunciation": "khɔ̌ɔ hɔ̌i chen hòk dtua khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-meat-seafood-local-9",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "หอยลาย",
+      "translation": "바지락류",
+      "pronunciation": "hɔ̌i laai",
+      "examples": [
+        {
+          "text": "หอยลายล้างทรายออกแล้วหรือยังคะ",
+          "translation": "조개는 모래를 씻어 냈나요?",
+          "pronunciation": "hɔ̌i laai láang saai ɔ̀ɔk lɛ́ɛo rʉ̌ʉ yang khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-meat-seafood-local-10",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "หอยแมลงภู่",
+      "translation": "홍합",
+      "pronunciation": "hɔ̌i má-lɛɛng-phûu",
+      "examples": [
+        {
+          "text": "ขอหอยแมลงภู่ครึ่งกิโลค่ะ",
+          "translation": "홍합 500g 주세요.",
+          "pronunciation": "khɔ̌ɔ hɔ̌i má-lɛɛng-phûu khrʉ̂ng gì-loo khâ"
+        }
+      ]
+    }
+  ]
+}

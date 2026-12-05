@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "en-vocabulary-meat-seafood-local",
+  "title": "육류 부위·시장 해산물",
+  "level": "A2",
+  "description": "육류 부위·시장 해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "en-vocabulary-meat-seafood-local-1",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ribeye steak",
+      "translation": "꽃등심 스테이크",
+      "pronunciation": "/ˈrɪbˌaɪ steɪk/",
+      "examples": [
+        {
+          "text": "I'd like a ribeye steak, medium rare.",
+          "translation": "꽃등심 스테이크 미디엄 레어로 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-meat-seafood-local-2",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "pork belly",
+      "translation": "삼겹살",
+      "pronunciation": "/pɔrk ˈbɛli/",
+      "examples": [
+        {
+          "text": "Could you slice the pork belly thinly?",
+          "translation": "삼겹살을 얇게 썰어 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-meat-seafood-local-3",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "chicken breast",
+      "translation": "닭가슴살",
+      "pronunciation": "/ˈtʃɪkən brɛst/",
+      "examples": [
+        {
+          "text": "I'll take a pound of chicken breast.",
+          "translation": "닭가슴살 1파운드 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-meat-seafood-local-4",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ground beef",
+      "translation": "다진 소고기",
+      "pronunciation": "/ɡraʊnd bif/",
+      "examples": [
+        {
+          "text": "I need half a pound of ground beef.",
+          "translation": "다진 소고기 반 파운드가 필요해요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-meat-seafood-local-5",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "cod",
+      "translation": "대구",
+      "pronunciation": "/kɑd/",
+      "examples": [
+        {
+          "text": "Could you remove the skin from the cod?",
+          "translation": "대구 껍질을 제거해 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-meat-seafood-local-6",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "trout",
+      "translation": "송어",
+      "pronunciation": "/traʊt/",
+      "examples": [
+        {
+          "text": "Can you clean this trout for me?",
+          "translation": "이 송어를 손질해 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-meat-seafood-local-7",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "oyster",
+      "translation": "굴",
+      "pronunciation": "/ˈɔɪstɚ/",
+      "examples": [
+        {
+          "text": "Are these oysters served cooked or raw?",
+          "translation": "이 굴은 익혀서 나오나요, 생으로 나오나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-meat-seafood-local-8",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "scallop",
+      "translation": "가리비",
+      "pronunciation": "/ˈskæləp/",
+      "examples": [
+        {
+          "text": "How much are the scallops per pound?",
+          "translation": "가리비는 1파운드에 얼마예요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-meat-seafood-local-9",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "clam",
+      "translation": "조개(대합류)",
+      "pronunciation": "/klæm/",
+      "examples": [
+        {
+          "text": "Are the clams sold by the pound?",
+          "translation": "조개는 파운드 단위로 파나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-meat-seafood-local-10",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "mussel",
+      "translation": "홍합",
+      "pronunciation": "/ˈmʌsəl/",
+      "examples": [
+        {
+          "text": "Do these mussels come with their shells?",
+          "translation": "이 홍합은 껍데기째 판매하나요?"
+        }
+      ]
+    }
+  ]
+}

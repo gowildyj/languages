@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-meat-seafood-basics",
+  "title": "기본 육류·생선·해산물",
+  "level": "A1",
+  "description": "기본 육류·생선·해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "th-vocabulary-meat-seafood-basics-1",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "เนื้อวัว",
+      "translation": "소고기",
+      "pronunciation": "nʉ́a-wua",
+      "examples": [
+        {
+          "text": "จานนี้มีเนื้อวัวไหมคะ",
+          "translation": "이 요리에 소고기가 들어 있나요?",
+          "pronunciation": "jaan níi mii nʉ́a-wua mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-meat-seafood-basics-2",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "เนื้อหมู",
+      "translation": "돼지고기",
+      "pronunciation": "nʉ́a-mǔu",
+      "examples": [
+        {
+          "text": "ไม่กินเนื้อหมูค่ะ",
+          "translation": "돼지고기는 먹지 않아요.",
+          "pronunciation": "mâi gin nʉ́a-mǔu khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-meat-seafood-basics-3",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "เนื้อแกะ",
+      "translation": "양고기",
+      "pronunciation": "nʉ́a-gɛ̀",
+      "examples": [
+        {
+          "text": "มีเนื้อแกะไหมคะ",
+          "translation": "양고기가 있나요?",
+          "pronunciation": "mii nʉ́a-gɛ̀ mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-meat-seafood-basics-4",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "เนื้อเป็ด",
+      "translation": "오리고기",
+      "pronunciation": "nʉ́a-bpèt",
+      "examples": [
+        {
+          "text": "มีเมนูเนื้อเป็ดไหมคะ",
+          "translation": "오리고기 메뉴가 있나요?",
+          "pronunciation": "mii mee-nuu nʉ́a-bpèt mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-meat-seafood-basics-5",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "เบคอน",
+      "translation": "베이컨",
+      "pronunciation": "bee-khɔ̂ɔn",
+      "examples": [
+        {
+          "text": "ไม่เอาเบคอนค่ะ",
+          "translation": "베이컨은 빼 주세요.",
+          "pronunciation": "mâi ao bee-khɔ̂ɔn khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-meat-seafood-basics-6",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ไส้กรอก",
+      "translation": "소시지",
+      "pronunciation": "sâi-grɔ̀ɔk",
+      "examples": [
+        {
+          "text": "ไส้กรอกนี้เผ็ดไหมคะ",
+          "translation": "이 소시지는 매운가요?",
+          "pronunciation": "sâi-grɔ̀ɔk níi phèt mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-meat-seafood-basics-7",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ปลาแซลมอน",
+      "translation": "연어",
+      "pronunciation": "bplaa sɛɛn-mɔ̂ɔn",
+      "examples": [
+        {
+          "text": "ขอปลาแซลมอนย่างค่ะ",
+          "translation": "연어구이 주세요.",
+          "pronunciation": "khɔ̌ɔ bplaa sɛɛn-mɔ̂ɔn yâang khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-meat-seafood-basics-8",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ปลาทูน่า",
+      "translation": "참치",
+      "pronunciation": "bplaa thuu-nâa",
+      "examples": [
+        {
+          "text": "ปลาทูน่าสุกแล้วไหมคะ",
+          "translation": "참치는 익었나요?",
+          "pronunciation": "bplaa thuu-nâa sùk lɛ́ɛo mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-meat-seafood-basics-9",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ปู",
+      "translation": "게",
+      "pronunciation": "bpuu",
+      "examples": [
+        {
+          "text": "ปูตัวนี้ราคาเท่าไหร่คะ",
+          "translation": "이 게는 얼마예요?",
+          "pronunciation": "bpuu dtua níi raa-khaa thâo-rài khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-meat-seafood-basics-10",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "กุ้งมังกร",
+      "translation": "바닷가재류",
+      "pronunciation": "gûng mang-gɔɔn",
+      "examples": [
+        {
+          "text": "วันนี้มีกุ้งมังกรไหมคะ",
+          "translation": "오늘 바닷가재가 있나요?",
+          "pronunciation": "wan-níi mii gûng mang-gɔɔn mǎi khá"
+        }
+      ]
+    }
+  ]
+}

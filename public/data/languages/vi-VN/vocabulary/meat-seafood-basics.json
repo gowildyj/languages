@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-meat-seafood-basics",
+  "title": "기본 육류·생선·해산물",
+  "level": "A1",
+  "description": "기본 육류·생선·해산물 어휘와 시장 구매·식당 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-meat-seafood-basics-1",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "thịt bò",
+      "translation": "소고기",
+      "examples": [
+        {
+          "text": "Món này có thịt bò không?",
+          "translation": "이 요리에 소고기가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-meat-seafood-basics-2",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "thịt heo",
+      "translation": "돼지고기",
+      "note": "북부에서는 thịt lợn이라고 많이 해요.",
+      "examples": [
+        {
+          "text": "Tôi không ăn thịt heo.",
+          "translation": "돼지고기는 먹지 않아요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-meat-seafood-basics-3",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "thịt cừu",
+      "translation": "양고기",
+      "examples": [
+        {
+          "text": "Ở đây có thịt cừu không?",
+          "translation": "여기에 양고기가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-meat-seafood-basics-4",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "thịt vịt",
+      "translation": "오리고기",
+      "examples": [
+        {
+          "text": "Cho tôi một phần thịt vịt.",
+          "translation": "오리고기 1인분 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-meat-seafood-basics-5",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "thịt xông khói",
+      "translation": "훈제 고기·베이컨",
+      "examples": [
+        {
+          "text": "Đừng cho thịt xông khói nhé.",
+          "translation": "훈제 고기는 빼 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-meat-seafood-basics-6",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "xúc xích",
+      "translation": "소시지",
+      "examples": [
+        {
+          "text": "Xúc xích này làm từ thịt gì?",
+          "translation": "이 소시지는 어떤 고기로 만들었나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-meat-seafood-basics-7",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "cá hồi",
+      "translation": "연어",
+      "examples": [
+        {
+          "text": "Cho tôi một phần cá hồi nướng.",
+          "translation": "연어구이 1인분 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-meat-seafood-basics-8",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "cá ngừ",
+      "translation": "참치",
+      "examples": [
+        {
+          "text": "Cá ngừ này đã chín chưa?",
+          "translation": "이 참치는 익었나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-meat-seafood-basics-9",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "cua",
+      "translation": "게",
+      "examples": [
+        {
+          "text": "Cua này bao nhiêu một ký?",
+          "translation": "이 게는 1kg에 얼마예요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-meat-seafood-basics-10",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "bạch tuộc",
+      "translation": "문어",
+      "examples": [
+        {
+          "text": "Ở đây có bạch tuộc không?",
+          "translation": "여기에 문어가 있나요?"
+        }
+      ]
+    }
+  ]
+}
