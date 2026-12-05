@@ -826,6 +826,19 @@
             "shopping",
             "restaurant"
           ]
+        },
+        {
+          "id": "zh-vocabulary-cooking-preparation-taste-texture",
+          "title": "조리 방법·맛·식감",
+          "level": "A2",
+          "description": "조리 방법·맛·식감 어휘와 실제 주문·조리에 활용하는 예문을 익혀요.",
+          "path": "data/languages/zh-CN/vocabulary/cooking-preparation-taste-texture.json",
+          "count": 20,
+          "examples": 20,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
         }
       ]
     },

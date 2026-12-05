@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "en-vocabulary-cooking-taste-texture",
+  "title": "맛·식감·음식 상태",
+  "level": "A2",
+  "description": "맛·식감·음식 상태 어휘와 실제 주문·조리에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "en-vocabulary-cooking-taste-texture-1",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "sweet",
+      "translation": "달다",
+      "pronunciation": "/swiːt/",
+      "examples": [
+        {
+          "text": "This sauce is too sweet for me.",
+          "translation": "이 소스는 제게 너무 달아요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-cooking-taste-texture-2",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "salty",
+      "translation": "짜다",
+      "pronunciation": "/ˈsɔːlti/",
+      "examples": [
+        {
+          "text": "The soup is a little salty.",
+          "translation": "수프가 조금 짜요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-cooking-taste-texture-3",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "sour",
+      "translation": "시다",
+      "pronunciation": "/ˈsaʊər/",
+      "examples": [
+        {
+          "text": "Is this dressing sour?",
+          "translation": "이 드레싱은 신맛이 나나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-cooking-taste-texture-4",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "bitter",
+      "translation": "쓰다",
+      "pronunciation": "/ˈbɪtər/",
+      "examples": [
+        {
+          "text": "The coffee tastes bitter.",
+          "translation": "커피가 쓴맛이 나요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-cooking-taste-texture-5",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "spicy",
+      "translation": "맵다",
+      "pronunciation": "/ˈspaɪsi/",
+      "examples": [
+        {
+          "text": "Can you make it less spicy?",
+          "translation": "덜 맵게 만들어 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-cooking-taste-texture-6",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "crispy",
+      "translation": "바삭하다",
+      "pronunciation": "/ˈkrɪspi/",
+      "examples": [
+        {
+          "text": "The potatoes are nice and crispy.",
+          "translation": "감자가 아주 바삭해요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-cooking-taste-texture-7",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "chewy",
+      "translation": "쫄깃하다·씹는 맛이 있다",
+      "pronunciation": "/ˈtʃuːi/",
+      "examples": [
+        {
+          "text": "These rice cakes are chewy.",
+          "translation": "이 떡은 쫄깃해요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-cooking-taste-texture-8",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "tender",
+      "translation": "부드럽다·연하다",
+      "pronunciation": "/ˈtendər/",
+      "examples": [
+        {
+          "text": "Is the meat tender?",
+          "translation": "고기가 부드러운가요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-cooking-taste-texture-9",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "crunchy",
+      "translation": "아삭하다·오독오독하다",
+      "pronunciation": "/ˈkrʌntʃi/",
+      "examples": [
+        {
+          "text": "The carrots are still crunchy.",
+          "translation": "당근이 아직 아삭해요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-cooking-taste-texture-10",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "undercooked",
+      "translation": "덜 익다",
+      "pronunciation": "/ˌʌndərˈkʊkt/",
+      "examples": [
+        {
+          "text": "I think the rice is undercooked.",
+          "translation": "밥이 덜 익은 것 같아요."
+        }
+      ]
+    }
+  ]
+}

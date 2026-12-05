@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-cooking-preparation",
+  "title": "조리 방법·재료 손질",
+  "level": "A2",
+  "description": "조리 방법·재료 손질 어휘와 실제 주문·조리에 활용하는 예문을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-cooking-preparation-1",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "سلق",
+      "translation": "삶기·삶다(동명사)",
+      "pronunciation": "salq",
+      "examples": [
+        {
+          "text": "هل يمكن سلق البطاطس؟",
+          "translation": "감자를 삶을 수 있나요?",
+          "pronunciation": "hal yumkin salq al-baṭāṭis?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cooking-preparation-2",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "طهي على البخار",
+      "translation": "찌기",
+      "pronunciation": "ṭahy ʿalā al-bukhār",
+      "examples": [
+        {
+          "text": "أفضل طهي الخضار على البخار.",
+          "translation": "저는 채소를 찌는 것을 선호해요.",
+          "pronunciation": "ufaḍḍilu ṭahy al-khuḍār ʿalā al-bukhār."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cooking-preparation-3",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "شوي",
+      "translation": "굽기",
+      "pronunciation": "shayy",
+      "examples": [
+        {
+          "text": "هل يمكن شوي الفطر؟",
+          "translation": "버섯을 구울 수 있나요?",
+          "pronunciation": "hal yumkin shayy al-fiṭr?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cooking-preparation-4",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "قلي",
+      "translation": "튀기기·기름에 지지기",
+      "pronunciation": "qaly",
+      "examples": [
+        {
+          "text": "ما الزيت المستخدم في قلي البطاطس؟",
+          "translation": "감자를 튀길 때 어떤 기름을 쓰나요?",
+          "pronunciation": "mā az-zayt al-mustakhdam fī qaly al-baṭāṭis?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cooking-preparation-5",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "تشويح",
+      "translation": "기름에 가볍게 볶기",
+      "pronunciation": "tashwīḥ",
+      "examples": [
+        {
+          "text": "نبدأ بتشويح البصل في الزيت.",
+          "translation": "먼저 양파를 기름에 볶아요.",
+          "pronunciation": "nabdaʾu bi-tashwīḥ al-baṣal fī az-zayt."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cooking-preparation-6",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "خبز في الفرن",
+      "translation": "오븐에 굽기",
+      "pronunciation": "khabz fī al-furn",
+      "examples": [
+        {
+          "text": "كم يستغرق خبز العجين في الفرن؟",
+          "translation": "반죽을 오븐에 굽는 데 얼마나 걸리나요?",
+          "pronunciation": "kam yastaghriqu khabz al-ʿajīn fī al-furn?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cooking-preparation-7",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "تقشير",
+      "translation": "껍질 벗기기",
+      "pronunciation": "taqshīr",
+      "examples": [
+        {
+          "text": "هل يمكن تقشير هذه التفاحة؟",
+          "translation": "이 사과 껍질을 벗겨 주실 수 있나요?",
+          "pronunciation": "hal yumkin taqshīr hādhihi at-tuffāḥa?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cooking-preparation-8",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "تقطيع إلى شرائح",
+      "translation": "얇게 썰기",
+      "pronunciation": "taqṭīʿ ilā sharāʾiḥ",
+      "examples": [
+        {
+          "text": "هل يمكن تقطيع الجبن إلى شرائح رقيقة؟",
+          "translation": "치즈를 얇게 썰어 주실 수 있나요?",
+          "pronunciation": "hal yumkin taqṭīʿ al-jubn ilā sharāʾiḥ raqīqa?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cooking-preparation-9",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "فرم",
+      "translation": "잘게 다지기",
+      "pronunciation": "farm",
+      "examples": [
+        {
+          "text": "يجب فرم الثوم أولا.",
+          "translation": "먼저 마늘을 다져야 해요.",
+          "pronunciation": "yajibu farm ath-thūm awwalan."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cooking-preparation-10",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "طهي على نار هادئة",
+      "translation": "약한 불로 조리하기",
+      "pronunciation": "ṭahy ʿalā nār hādiʾa",
+      "examples": [
+        {
+          "text": "اترك الحساء يطهى على نار هادئة.",
+          "translation": "수프를 약한 불로 끓이세요.",
+          "pronunciation": "utruk al-ḥasāʾ yuṭhā ʿalā nār hādiʾa."
+        }
+      ]
+    }
+  ]
+}

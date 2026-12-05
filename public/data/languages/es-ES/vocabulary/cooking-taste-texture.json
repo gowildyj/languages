@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-cooking-taste-texture",
+  "title": "맛·식감·음식 상태",
+  "level": "A2",
+  "description": "맛·식감·음식 상태 어휘와 실제 주문·조리에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "es-vocabulary-cooking-taste-texture-1",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "dulce",
+      "translation": "달다",
+      "pronunciation": "/ˈdulθe/",
+      "examples": [
+        {
+          "text": "Este postre es demasiado dulce.",
+          "translation": "이 디저트는 너무 달아요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cooking-taste-texture-2",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "salado",
+      "translation": "짜다",
+      "pronunciation": "/saˈlaðo/",
+      "examples": [
+        {
+          "text": "El caldo está un poco salado.",
+          "translation": "육수가 조금 짜요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cooking-taste-texture-3",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ácido",
+      "translation": "시다·산미가 있다",
+      "pronunciation": "/ˈaθiðo/",
+      "examples": [
+        {
+          "text": "Este zumo es bastante ácido.",
+          "translation": "이 주스는 꽤 시어요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cooking-taste-texture-4",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "amargo",
+      "translation": "쓰다",
+      "pronunciation": "/aˈmaɾɣo/",
+      "examples": [
+        {
+          "text": "El café está un poco amargo.",
+          "translation": "커피가 조금 써요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cooking-taste-texture-5",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "picante",
+      "translation": "맵다",
+      "pronunciation": "/piˈkante/",
+      "examples": [
+        {
+          "text": "¿Podéis hacerlo menos picante?",
+          "translation": "덜 맵게 만들어 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cooking-taste-texture-6",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "crujiente",
+      "translation": "바삭하다·아삭하다",
+      "pronunciation": "/kɾuˈxjente/",
+      "examples": [
+        {
+          "text": "Las patatas están muy crujientes.",
+          "translation": "감자가 아주 바삭해요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cooking-taste-texture-7",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "esponjoso",
+      "translation": "폭신하다",
+      "pronunciation": "/esponˈxoso/",
+      "examples": [
+        {
+          "text": "El bizcocho está muy esponjoso.",
+          "translation": "스펀지케이크가 아주 폭신해요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cooking-taste-texture-8",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "tierno",
+      "translation": "연하다·부드럽다",
+      "pronunciation": "/ˈtjeɾno/",
+      "examples": [
+        {
+          "text": "La carne está muy tierna.",
+          "translation": "고기가 아주 부드러워요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cooking-taste-texture-9",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "jugoso",
+      "translation": "즙이 많다·촉촉하다",
+      "pronunciation": "/xuˈɣoso/",
+      "examples": [
+        {
+          "text": "El melocotón está muy jugoso.",
+          "translation": "복숭아가 과즙이 많아요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cooking-taste-texture-10",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "poco hecho",
+      "translation": "덜 익힌·레어",
+      "pronunciation": "/ˈpoko ˈetʃo/",
+      "examples": [
+        {
+          "text": "Prefiero el filete poco hecho.",
+          "translation": "저는 스테이크를 레어로 먹는 것을 선호해요."
+        }
+      ]
+    }
+  ]
+}

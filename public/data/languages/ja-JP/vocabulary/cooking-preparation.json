@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-cooking-preparation",
+  "title": "조리 방법·재료 손질",
+  "level": "A2",
+  "description": "조리 방법·재료 손질 어휘와 실제 주문·조리에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-cooking-preparation-1",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "茹でる",
+      "translation": "삶다",
+      "pronunciation": "ゆでる · yuderu",
+      "examples": [
+        {
+          "text": "野菜を茹でてください。",
+          "translation": "채소를 삶아 주세요.",
+          "pronunciation": "yasai o yudete kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cooking-preparation-2",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "蒸す",
+      "translation": "찌다",
+      "pronunciation": "むす · musu",
+      "examples": [
+        {
+          "text": "この魚を蒸してもらえますか。",
+          "translation": "이 생선을 쪄 주실 수 있나요?",
+          "pronunciation": "kono sakana o mushite moraemasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cooking-preparation-3",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "焼く",
+      "translation": "굽다",
+      "pronunciation": "やく · yaku",
+      "examples": [
+        {
+          "text": "魚を塩で焼いてください。",
+          "translation": "생선을 소금으로 간해 구워 주세요.",
+          "pronunciation": "sakana o shio de yaite kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cooking-preparation-4",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "揚げる",
+      "translation": "튀기다",
+      "pronunciation": "あげる · ageru",
+      "examples": [
+        {
+          "text": "この野菜は油で揚げますか。",
+          "translation": "이 채소는 기름에 튀기나요?",
+          "pronunciation": "kono yasai wa abura de agemasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cooking-preparation-5",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "炒める",
+      "translation": "볶다",
+      "pronunciation": "いためる · itameru",
+      "examples": [
+        {
+          "text": "野菜をにんにくと一緒に炒めます。",
+          "translation": "채소를 마늘과 함께 볶아요.",
+          "pronunciation": "yasai o ninniku to issho ni itamemasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cooking-preparation-6",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "煮る",
+      "translation": "끓여 익히다·조리다",
+      "pronunciation": "にる · niru",
+      "examples": [
+        {
+          "text": "豆を柔らかくなるまで煮ます。",
+          "translation": "콩을 부드러워질 때까지 끓여요.",
+          "pronunciation": "mame o yawarakaku naru made nimasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cooking-preparation-7",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "皮をむく",
+      "translation": "껍질을 벗기다",
+      "pronunciation": "かわをむく · kawa o muku",
+      "examples": [
+        {
+          "text": "りんごの皮をむいてください。",
+          "translation": "사과 껍질을 벗겨 주세요.",
+          "pronunciation": "ringo no kawa o muite kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cooking-preparation-8",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "薄切りにする",
+      "translation": "얇게 썰다",
+      "pronunciation": "うすぎりにする · usugiri ni suru",
+      "examples": [
+        {
+          "text": "豚肉を薄切りにしてください。",
+          "translation": "돼지고기를 얇게 썰어 주세요.",
+          "pronunciation": "butaniku o usugiri ni shite kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cooking-preparation-9",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "みじん切りにする",
+      "translation": "잘게 다지다",
+      "pronunciation": "みじんぎりにする · mijingiri ni suru",
+      "examples": [
+        {
+          "text": "玉ねぎをみじん切りにします。",
+          "translation": "양파를 잘게 다져요.",
+          "pronunciation": "tamanegi o mijingiri ni shimasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cooking-preparation-10",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "下処理する",
+      "translation": "밑손질하다",
+      "pronunciation": "したしょりする · shitashori suru",
+      "examples": [
+        {
+          "text": "魚を下処理してもらえますか。",
+          "translation": "생선을 밑손질해 주실 수 있나요?",
+          "pronunciation": "sakana o shitashori shite moraemasu ka."
+        }
+      ]
+    }
+  ]
+}

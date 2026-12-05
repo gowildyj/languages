@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "it-vocabulary-cooking-taste-texture",
+  "title": "맛·식감·음식 상태",
+  "level": "A2",
+  "description": "맛·식감·음식 상태 어휘와 실제 주문·조리에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "it-vocabulary-cooking-taste-texture-1",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "dolce",
+      "translation": "달다",
+      "pronunciation": "/ˈdoltʃe/",
+      "examples": [
+        {
+          "text": "Questa bevanda è troppo dolce.",
+          "translation": "이 음료는 너무 달아요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cooking-taste-texture-2",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "salato",
+      "translation": "짜다",
+      "pronunciation": "/saˈlato/",
+      "examples": [
+        {
+          "text": "Il risotto è un po’ salato.",
+          "translation": "리소토가 조금 짜요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cooking-taste-texture-3",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "aspro",
+      "translation": "시다",
+      "pronunciation": "/ˈaspro/",
+      "examples": [
+        {
+          "text": "Questo limone è molto aspro.",
+          "translation": "이 레몬은 매우 시어요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cooking-taste-texture-4",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "amaro",
+      "translation": "쓰다",
+      "pronunciation": "/aˈmaro/",
+      "examples": [
+        {
+          "text": "Il caffè è un po’ amaro.",
+          "translation": "커피가 조금 써요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cooking-taste-texture-5",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "piccante",
+      "translation": "맵다",
+      "pronunciation": "/pikˈkante/",
+      "examples": [
+        {
+          "text": "Si può fare meno piccante?",
+          "translation": "덜 맵게 만들 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cooking-taste-texture-6",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "croccante",
+      "translation": "바삭하다·아삭하다",
+      "pronunciation": "/krokˈkante/",
+      "examples": [
+        {
+          "text": "La focaccia è croccante fuori.",
+          "translation": "포카치아 겉이 바삭해요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cooking-taste-texture-7",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "soffice",
+      "translation": "폭신하다",
+      "pronunciation": "/ˈsɔffitʃe/",
+      "examples": [
+        {
+          "text": "Questo pane è molto soffice.",
+          "translation": "이 빵은 아주 폭신해요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cooking-taste-texture-8",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "tenero",
+      "translation": "연하다·부드럽다",
+      "pronunciation": "/ˈtɛnero/",
+      "examples": [
+        {
+          "text": "La carne è davvero tenera.",
+          "translation": "고기가 정말 부드러워요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cooking-taste-texture-9",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "al dente",
+      "translation": "알덴테·씹는 맛이 있게 익힌",
+      "pronunciation": "/al ˈdɛnte/",
+      "examples": [
+        {
+          "text": "Vorrei la pasta al dente.",
+          "translation": "파스타를 알덴테로 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cooking-taste-texture-10",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "poco cotto",
+      "translation": "덜 익다",
+      "pronunciation": "/ˈpɔko ˈkɔtto/",
+      "examples": [
+        {
+          "text": "Il riso mi sembra poco cotto.",
+          "translation": "밥이 덜 익은 것 같아요."
+        }
+      ]
+    }
+  ]
+}

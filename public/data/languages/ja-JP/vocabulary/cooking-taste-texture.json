@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-cooking-taste-texture",
+  "title": "맛·식감·음식 상태",
+  "level": "A2",
+  "description": "맛·식감·음식 상태 어휘와 실제 주문·조리에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-cooking-taste-texture-1",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "甘い",
+      "translation": "달다",
+      "pronunciation": "あまい · amai",
+      "examples": [
+        {
+          "text": "このお茶は少し甘いです。",
+          "translation": "이 차는 조금 달아요.",
+          "pronunciation": "kono ocha wa sukoshi amai desu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cooking-taste-texture-2",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "しょっぱい",
+      "translation": "짜다",
+      "pronunciation": "shoppai",
+      "examples": [
+        {
+          "text": "このスープはしょっぱいです。",
+          "translation": "이 수프는 짜요.",
+          "pronunciation": "kono sūpu wa shoppai desu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cooking-taste-texture-3",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "酸っぱい",
+      "translation": "시다",
+      "pronunciation": "すっぱい · suppai",
+      "examples": [
+        {
+          "text": "このみかんは酸っぱいです。",
+          "translation": "이 귤은 시어요.",
+          "pronunciation": "kono mikan wa suppai desu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cooking-taste-texture-4",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "苦い",
+      "translation": "쓰다",
+      "pronunciation": "にがい · nigai",
+      "examples": [
+        {
+          "text": "このコーヒーは苦いです。",
+          "translation": "이 커피는 써요.",
+          "pronunciation": "kono kōhī wa nigai desu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cooking-taste-texture-5",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "辛い",
+      "translation": "맵다",
+      "pronunciation": "からい · karai",
+      "examples": [
+        {
+          "text": "これはどのくらい辛いですか。",
+          "translation": "이것은 얼마나 맵나요?",
+          "pronunciation": "kore wa dono kurai karai desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cooking-taste-texture-6",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "サクサク",
+      "translation": "바삭바삭하다",
+      "pronunciation": "sakusaku",
+      "examples": [
+        {
+          "text": "この天ぷらはサクサクしています。",
+          "translation": "이 튀김은 바삭바삭해요.",
+          "pronunciation": "kono tenpura wa sakusaku shite imasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cooking-taste-texture-7",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "もちもち",
+      "translation": "쫄깃쫄깃하다",
+      "pronunciation": "mochimochi",
+      "examples": [
+        {
+          "text": "このお餅はもちもちしています。",
+          "translation": "이 떡은 쫄깃쫄깃해요.",
+          "pronunciation": "kono omochi wa mochimochi shite imasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cooking-taste-texture-8",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "柔らかい",
+      "translation": "부드럽다·연하다",
+      "pronunciation": "やわらかい · yawarakai",
+      "examples": [
+        {
+          "text": "この肉は柔らかいです。",
+          "translation": "이 고기는 부드러워요.",
+          "pronunciation": "kono niku wa yawarakai desu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cooking-taste-texture-9",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "シャキシャキ",
+      "translation": "아삭아삭하다",
+      "pronunciation": "shakishaki",
+      "examples": [
+        {
+          "text": "野菜がシャキシャキしています。",
+          "translation": "채소가 아삭아삭해요.",
+          "pronunciation": "yasai ga shakishaki shite imasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cooking-taste-texture-10",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "生焼け",
+      "translation": "속까지 익지 않은 상태",
+      "pronunciation": "なまやけ · namayake",
+      "examples": [
+        {
+          "text": "中が生焼けのようです。",
+          "translation": "속이 덜 익은 것 같아요.",
+          "pronunciation": "naka ga namayake no yō desu."
+        }
+      ]
+    }
+  ]
+}

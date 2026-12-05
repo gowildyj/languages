@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-vocabulary-cooking-preparation",
+  "title": "조리 방법·재료 손질",
+  "level": "A2",
+  "description": "조리 방법·재료 손질 어휘와 실제 주문·조리에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "fr-vocabulary-cooking-preparation-1",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "faire bouillir",
+      "translation": "끓이다·삶다",
+      "pronunciation": "/fɛʁ bujiʁ/",
+      "examples": [
+        {
+          "text": "Il faut faire bouillir l’eau.",
+          "translation": "물을 끓여야 해요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-cooking-preparation-2",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "cuire à la vapeur",
+      "translation": "찌다",
+      "pronunciation": "/kɥiʁ a la vapœʁ/",
+      "examples": [
+        {
+          "text": "Vous pouvez cuire les légumes à la vapeur ?",
+          "translation": "채소를 쪄 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-cooking-preparation-3",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "griller",
+      "translation": "굽다",
+      "pronunciation": "/ɡʁije/",
+      "examples": [
+        {
+          "text": "Vous pouvez griller les champignons ?",
+          "translation": "버섯을 구워 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-cooking-preparation-4",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "frire",
+      "translation": "튀기다",
+      "pronunciation": "/fʁiʁ/",
+      "examples": [
+        {
+          "text": "Vous faites frire les pommes de terre ?",
+          "translation": "감자를 튀기나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-cooking-preparation-5",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "faire revenir",
+      "translation": "기름에 살짝 볶다",
+      "pronunciation": "/fɛʁ ʁəvəniʁ/",
+      "examples": [
+        {
+          "text": "Je fais revenir les oignons dans l’huile.",
+          "translation": "양파를 기름에 볶아요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-cooking-preparation-6",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "cuire au four",
+      "translation": "오븐에 굽다",
+      "pronunciation": "/kɥiʁ o fuʁ/",
+      "examples": [
+        {
+          "text": "Il faut cuire le pain au four.",
+          "translation": "빵을 오븐에 구워야 해요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-cooking-preparation-7",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "éplucher",
+      "translation": "껍질을 벗기다",
+      "pronunciation": "/eplyʃe/",
+      "examples": [
+        {
+          "text": "Vous pouvez éplucher cette pomme ?",
+          "translation": "이 사과 껍질을 벗겨 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-cooking-preparation-8",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "couper en tranches",
+      "translation": "얇게 썰다",
+      "pronunciation": "/kupe ɑ̃ tʁɑ̃ʃ/",
+      "examples": [
+        {
+          "text": "Vous pouvez couper le fromage en tranches ?",
+          "translation": "치즈를 얇게 썰어 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-cooking-preparation-9",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "hacher",
+      "translation": "잘게 다지다",
+      "pronunciation": "/aʃe/",
+      "examples": [
+        {
+          "text": "Il faut hacher l’ail.",
+          "translation": "마늘을 다져야 해요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-cooking-preparation-10",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "mijoter",
+      "translation": "약한 불로 천천히 끓이다",
+      "pronunciation": "/miʒɔte/",
+      "examples": [
+        {
+          "text": "Laissez mijoter la soupe dix minutes.",
+          "translation": "수프를 약한 불로 10분간 끓이세요."
+        }
+      ]
+    }
+  ]
+}

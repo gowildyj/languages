@@ -291,6 +291,32 @@
             "shopping",
             "restaurant"
           ]
+        },
+        {
+          "id": "en-vocabulary-cooking-preparation",
+          "title": "조리 방법·재료 손질",
+          "level": "A2",
+          "description": "조리 방법·재료 손질 어휘와 실제 주문·조리에 활용하는 예문을 익혀요.",
+          "path": "data/languages/en-US/vocabulary/cooking-preparation.json",
+          "count": 10,
+          "examples": 10,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
+        },
+        {
+          "id": "en-vocabulary-cooking-taste-texture",
+          "title": "맛·식감·음식 상태",
+          "level": "A2",
+          "description": "맛·식감·음식 상태 어휘와 실제 주문·조리에 활용하는 예문을 익혀요.",
+          "path": "data/languages/en-US/vocabulary/cooking-taste-texture.json",
+          "count": 10,
+          "examples": 10,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
         }
       ]
     },

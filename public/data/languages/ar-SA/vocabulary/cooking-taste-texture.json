@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-cooking-taste-texture",
+  "title": "맛·식감·음식 상태",
+  "level": "A2",
+  "description": "맛·식감·음식 상태 어휘와 실제 주문·조리에 활용하는 예문을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-cooking-taste-texture-1",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "حلو",
+      "translation": "달다",
+      "pronunciation": "ḥulw",
+      "examples": [
+        {
+          "text": "هذا الشاي حلو جدا.",
+          "translation": "이 차는 아주 달아요.",
+          "pronunciation": "hādhā ash-shāy ḥulw jiddan."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cooking-taste-texture-2",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "مالح",
+      "translation": "짜다",
+      "pronunciation": "māliḥ",
+      "examples": [
+        {
+          "text": "هذا الحساء مالح قليلا.",
+          "translation": "이 수프는 조금 짜요.",
+          "pronunciation": "hādhā al-ḥasāʾ māliḥ qalīlan."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cooking-taste-texture-3",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "حامض",
+      "translation": "시다",
+      "pronunciation": "ḥāmiḍ",
+      "examples": [
+        {
+          "text": "هذا العصير حامض.",
+          "translation": "이 주스는 시어요.",
+          "pronunciation": "hādhā al-ʿaṣīr ḥāmiḍ."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cooking-taste-texture-4",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "مر",
+      "translation": "쓰다",
+      "pronunciation": "murr",
+      "examples": [
+        {
+          "text": "القهوة مرة قليلا.",
+          "translation": "커피가 조금 써요.",
+          "pronunciation": "al-qahwa murra qalīlan."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cooking-taste-texture-5",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "حار",
+      "translation": "맵다·뜨겁다",
+      "pronunciation": "ḥārr",
+      "examples": [
+        {
+          "text": "هل هذا الطبق حار؟",
+          "translation": "이 요리는 맵나요?",
+          "pronunciation": "hal hādhā aṭ-ṭabaq ḥārr?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cooking-taste-texture-6",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "مقرمش",
+      "translation": "바삭하다",
+      "pronunciation": "muqarmish",
+      "examples": [
+        {
+          "text": "الخبز مقرمش من الخارج.",
+          "translation": "빵 겉이 바삭해요.",
+          "pronunciation": "al-khubz muqarmish min al-khārij."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cooking-taste-texture-7",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "طري",
+      "translation": "부드럽다·연하다",
+      "pronunciation": "ṭarī",
+      "examples": [
+        {
+          "text": "هذا اللحم طري جدا.",
+          "translation": "이 고기는 아주 부드러워요.",
+          "pronunciation": "hādhā al-laḥm ṭarī jiddan."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cooking-taste-texture-8",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "مطاطي",
+      "translation": "질기고 탄력이 있다",
+      "pronunciation": "maṭāṭī",
+      "examples": [
+        {
+          "text": "قوام هذه الحلوى مطاطي قليلا.",
+          "translation": "이 과자는 식감에 탄력이 있어요.",
+          "pronunciation": "qiwām hādhihi al-ḥalwā maṭāṭī qalīlan."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cooking-taste-texture-9",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "طازج",
+      "translation": "신선하다",
+      "pronunciation": "ṭāzij",
+      "examples": [
+        {
+          "text": "هل هذا الخبز طازج؟",
+          "translation": "이 빵은 신선한가요?",
+          "pronunciation": "hal hādhā al-khubz ṭāzij?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cooking-taste-texture-10",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "غير ناضج تماما",
+      "translation": "완전히 익지 않다",
+      "pronunciation": "ghayr nāḍij tamāman",
+      "examples": [
+        {
+          "text": "يبدو أن الأرز غير ناضج تماما.",
+          "translation": "밥이 완전히 익지 않은 것 같아요.",
+          "pronunciation": "yabdū anna al-aruzz ghayr nāḍij tamāman."
+        }
+      ]
+    }
+  ]
+}
