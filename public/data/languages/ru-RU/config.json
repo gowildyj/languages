@@ -697,6 +697,281 @@
           "themes": [
             "delivery"
           ]
+        },
+        {
+          "id": "ru-dialogues-rail-ticket",
+          "title": "도시간 열차 승차권과 침대 선택하기",
+          "level": "A2",
+          "description": "도시간 열차 승차권과 침대 선택하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/ru-RU/dialogues/rail-ticket.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "ru-dialogues-bus-stop",
+          "title": "버스 정류장 수 확인하기",
+          "level": "A1",
+          "description": "버스 정류장 수 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/ru-RU/dialogues/bus-stop.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "ru-dialogues-transit-card",
+          "title": "지하철 교통카드 구매와 충전하기",
+          "level": "A2",
+          "description": "지하철 교통카드 구매와 충전하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/ru-RU/dialogues/transit-card.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "ru-dialogues-car-rental",
+          "title": "겨울철 렌터카 장비와 보험 확인하기",
+          "level": "B1",
+          "description": "겨울철 렌터카 장비와 보험 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/ru-RU/dialogues/car-rental.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "ru-dialogues-airport-transfer",
+          "title": "공항행 급행열차와 터미널 확인하기",
+          "level": "B1",
+          "description": "공항행 급행열차와 터미널 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/ru-RU/dialogues/airport-transfer.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "ru-dialogues-hotel-book",
+          "title": "트윈룸과 난방 시설 확인하기",
+          "level": "A2",
+          "description": "트윈룸과 난방 시설 확인하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/hotel-book.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ru-dialogues-hotel-early",
+          "title": "일찍 도착해 입실 가능한 객실 문의하기",
+          "level": "A2",
+          "description": "일찍 도착해 입실 가능한 객실 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/hotel-early.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ru-dialogues-hotel-late",
+          "title": "야간열차 출발 전 체크아웃 연장 문의하기",
+          "level": "B1",
+          "description": "야간열차 출발 전 체크아웃 연장 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/hotel-late.json",
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ru-dialogues-hotel-laundry",
+          "title": "호텔 세탁 서비스에서 옷 다림질 요청하기",
+          "level": "A2",
+          "description": "호텔 세탁 서비스에서 옷 다림질 요청하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/hotel-laundry.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ru-dialogues-hotel-housekeeping",
+          "title": "침대에 추가 담요 요청하기",
+          "level": "A1",
+          "description": "침대에 추가 담요 요청하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/hotel-housekeeping.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ru-dialogues-convenience-store",
+          "title": "동네 상점에서 생수와 봉투 구매하기",
+          "level": "A1",
+          "description": "동네 상점에서 생수와 봉투 구매하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/convenience-store.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ru-dialogues-laundry-shop",
+          "title": "드라이클리닝 가게에서 겨울 코트 맡기기",
+          "level": "A2",
+          "description": "드라이클리닝 가게에서 겨울 코트 맡기기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/laundry-shop.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ru-dialogues-haircut",
+          "title": "미용실에서 머리 길이 유지하기",
+          "level": "A2",
+          "description": "미용실에서 머리 길이 유지하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/haircut.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ru-dialogues-post-office",
+          "title": "우체국에서 해외 소포 배송비 알아보기",
+          "level": "A2",
+          "description": "우체국에서 해외 소포 배송비 알아보기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/post-office.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "ru-dialogues-household-shopping",
+          "title": "마트에서 휴대용 손 세정제 찾기",
+          "level": "A2",
+          "description": "마트에서 휴대용 손 세정제 찾기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/household-shopping.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ru-dialogues-family",
+          "title": "가족과 형제자매 이야기하기",
+          "level": "A1",
+          "description": "가족과 형제자매 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/family.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "ru-dialogues-occupation",
+          "title": "직업과 재택근무 이야기하기",
+          "level": "A2",
+          "description": "직업과 재택근무 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/occupation.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ru-dialogues-hobby-talk",
+          "title": "겨울 스포츠 취미 이야기하기",
+          "level": "A1",
+          "description": "겨울 스포츠 취미 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/hobby-talk.json",
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "ru-dialogues-daily-routine",
+          "title": "평일 아침과 출근 이야기하기",
+          "level": "A2",
+          "description": "평일 아침과 출근 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/daily-routine.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "ru-dialogues-weekend-plan",
+          "title": "주말 공연 관람 약속 잡기",
+          "level": "B1",
+          "description": "주말 공연 관람 약속 잡기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/weekend-plan.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "ru-dialogues-social-smalltalk",
+          "title": "책 모임에서 새로운 사람과 대화하기",
+          "level": "A2",
+          "description": "책 모임에서 새로운 사람과 대화하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ru-RU/dialogues/social-smalltalk.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ru-dialogues-travel-experience",
+          "title": "상트페테르부르크 여행 경험 이야기하기",
+          "level": "B1",
+          "description": "상트페테르부르크 여행 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ru-RU/dialogues/travel-experience.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "ru-dialogues-culture-talk",
+          "title": "러시아에서 손님으로 초대받았을 때 문화 이야기하기",
+          "level": "B2",
+          "description": "러시아에서 손님으로 초대받았을 때 문화 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ru-RU/dialogues/culture-talk.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ru-dialogues-language-exchange",
+          "title": "러시아어 격변화와 말하기 연습하기",
+          "level": "B1",
+          "description": "러시아어 격변화와 말하기 연습하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ru-RU/dialogues/language-exchange.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ru-dialogues-keep-in-touch",
+          "title": "메신저 연락처 교환하기",
+          "level": "A2",
+          "description": "메신저 연락처 교환하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ru-RU/dialogues/keep-in-touch.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

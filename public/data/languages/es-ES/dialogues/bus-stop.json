@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-bus-stop",
+  "title": "시내버스에서 정류장 물어보기",
+  "level": "A1",
+  "description": "시내버스에서 정류장 물어보기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "es-dialogues-bus-stop-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Hola, ¿adónde vas?",
+      "translation": "안녕하세요, 어디로 가세요?",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-bus-stop-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Al mercado central. ¿Pasa por allí?",
+      "translation": "중앙시장이요. 이 버스가 거기를 지나가나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-bus-stop-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sí, son cinco paradas.",
+      "translation": "네, 다섯 정거장이에요.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-bus-stop-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¿Me avisa cuando lleguemos?",
+      "translation": "도착하면 알려 주실래요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-bus-stop-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Vale, te aviso.",
+      "translation": "네, 알려 드릴게요.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-bus-stop-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Muchas gracias.",
+      "translation": "정말 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

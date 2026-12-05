@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-language-exchange",
+  "title": "러시아어 격변화와 말하기 연습하기",
+  "level": "B1",
+  "description": "러시아어 격변화와 말하기 연습하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "ru-dialogues-language-exchange-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Что тебе труднее всего даётся в русском языке?",
+      "translation": "러시아어에서 뭐가 가장 어려워?",
+      "pronunciation": "shto tebé trudnéye vsevó dayótsya v rússkom yazyké?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-language-exchange-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Падежи. Когда говорю, не всегда успеваю выбрать правильную форму.",
+      "translation": "격변화야. 말할 때 항상 올바른 형태를 빨리 고르지 못해.",
+      "pronunciation": "padezhí. kogdá govoryú, ne vsegdá uspeváyu výbrat' právil'nuyu fórmu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-language-exchange-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ты учишь правила или стараешься запоминать целые фразы?",
+      "translation": "규칙을 공부해, 아니면 표현 전체를 외우려고 해?",
+      "pronunciation": "ty úchish' právila íli staráyesh'sya zapominát' tsélyye frázy?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-language-exchange-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "И то и другое, но мне не хватает практики.",
+      "translation": "둘 다 하지만 연습이 부족해.",
+      "pronunciation": "i to i drugóye, no mne ne khvatáyet práktiki.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-language-exchange-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Давай разыграем диалог в магазине.",
+      "translation": "가게에서의 대화를 역할극으로 해 보자.",
+      "pronunciation": "daváy razygráyem dialóg v magazíne.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-language-exchange-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Хорошо. Исправляй меня, если я ошибусь.",
+      "translation": "좋아. 내가 틀리면 고쳐 줘.",
+      "pronunciation": "khoroshó. ispravlyáy menyá, yésli ya oshibús'.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-language-exchange-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Договорились. Сначала дай себе время закончить фразу.",
+      "translation": "좋아. 먼저 문장을 끝까지 말할 시간을 가져.",
+      "pronunciation": "dogovorílis'. snachála day sebé vrémya zakónchit' frázu.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-language-exchange-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Спасибо, так я буду меньше волноваться.",
+      "translation": "고마워, 그러면 긴장을 덜 하겠어.",
+      "pronunciation": "spasíbo, tak ya búdu mén'she volnovát'sya.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

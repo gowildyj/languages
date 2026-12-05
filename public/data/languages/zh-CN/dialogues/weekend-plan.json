@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-weekend-plan",
+  "title": "주말 공원 산책과 식사 약속",
+  "level": "B1",
+  "description": "주말 공원 산책과 식사 약속 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-weekend-plan-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "你这周末有什么安排吗？",
+      "translation": "이번 주말에 무슨 계획 있어요?",
+      "pronunciation": "nǐ zhè zhōumò yǒu shénme ānpái ma?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ zhè zhōumò yǒu shénme ānpái ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-weekend-plan-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "还没有，我想找个地方走走。",
+      "translation": "아직 없어요. 어디 좀 산책하고 싶어요.",
+      "pronunciation": "hái méiyǒu, wǒ xiǎng zhǎo ge dìfang zǒuzou.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hái méiyǒu, wǒ xiǎng zhǎo ge dìfang zǒuzou."
+      }
+    },
+    {
+      "id": "zh-dialogues-weekend-plan-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "要不要一起去公园？",
+      "translation": "같이 공원에 갈래요?",
+      "pronunciation": "yào bu yào yìqǐ qù gōngyuán?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yào bu yào yìqǐ qù gōngyuán?"
+      }
+    },
+    {
+      "id": "zh-dialogues-weekend-plan-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好啊，最好找个离地铁站近一点儿的。",
+      "translation": "좋아요. 지하철역에서 좀 가까운 곳이면 좋겠어요.",
+      "pronunciation": "hǎo a, zuìhǎo zhǎo ge lí dìtiězhàn jìn yìdiǎnr de.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo a, zuìhǎo zhǎo ge lí dìtiězhàn jìn yìdiǎnr de."
+      }
+    },
+    {
+      "id": "zh-dialogues-weekend-plan-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "那我们上午十点在地铁口见吧。",
+      "translation": "그럼 오전 10시에 지하철 입구에서 만나요.",
+      "pronunciation": "nà wǒmen shàngwǔ shí diǎn zài dìtiěkǒu jiàn ba.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà wǒmen shàngwǔ shí diǎn zài dìtiěkǒu jiàn ba."
+      }
+    },
+    {
+      "id": "zh-dialogues-weekend-plan-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "可以，逛完以后一起吃午饭怎么样？",
+      "translation": "좋아요. 둘러보고 같이 점심 먹는 건 어때요?",
+      "pronunciation": "kěyǐ, guàng wán yǐhòu yìqǐ chī wǔfàn zěnmeyàng?",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, guàng wán yǐhòu yìqǐ chī wǔfàn zěnmeyàng?"
+      }
+    },
+    {
+      "id": "zh-dialogues-weekend-plan-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "没问题，我看看附近有什么好吃的。",
+      "translation": "좋아요. 근처에 뭐 맛있는 게 있는지 볼게요.",
+      "pronunciation": "méi wèntí, wǒ kànkan fùjìn yǒu shénme hǎochī de.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "méi wèntí, wǒ kànkan fùjìn yǒu shénme hǎochī de."
+      }
+    },
+    {
+      "id": "zh-dialogues-weekend-plan-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "太好了，到时候见！",
+      "translation": "좋네요, 그때 봐요!",
+      "pronunciation": "tài hǎo le, dào shíhou jiàn!",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tài hǎo le, dào shíhou jiàn!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-car-rental",
+  "title": "렌터카 인수 전 기존 흠집 기록하기",
+  "level": "B1",
+  "description": "렌터카 인수 전 기존 흠집 기록하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "es-dialogues-car-rental-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Aquí tiene las llaves. Su coche está fuera.",
+      "translation": "여기 열쇠입니다. 차는 밖에 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-car-rental-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Antes de salir, me gustaría revisar el coche con usted.",
+      "translation": "출발하기 전에 함께 차량을 확인하고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-car-rental-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Por supuesto, vamos a comprobarlo.",
+      "translation": "물론이죠, 확인해 봅시다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-car-rental-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hay un arañazo en la puerta. ¿Está anotado en el contrato?",
+      "translation": "문에 흠집이 있어요. 계약서에 기록되어 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-car-rental-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "No lo veo. Lo añadiré al parte de daños.",
+      "translation": "보이지 않네요. 손상 기록에 추가하겠습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-car-rental-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Puedo hacer unas fotos para tener constancia?",
+      "translation": "기록용으로 사진을 몇 장 찍어도 되나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-car-rental-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Claro, y le enviaré una copia del parte actualizado.",
+      "translation": "물론이죠, 수정된 기록 사본도 보내 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-car-rental-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Perfecto. Gracias por comprobarlo conmigo.",
+      "translation": "좋습니다. 같이 확인해 주셔서 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

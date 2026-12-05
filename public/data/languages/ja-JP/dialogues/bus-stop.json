@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-bus-stop",
+  "title": "버스 하차 버튼 누르기",
+  "level": "A1",
+  "description": "버스 하차 버튼 누르기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-bus-stop-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "どちらまで行かれますか。",
+      "translation": "어디까지 가시나요?",
+      "pronunciation": "dochira made ikaremasu ka.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-bus-stop-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "このバスは市役所に行きますか。",
+      "translation": "이 버스는 시청에 가나요?",
+      "pronunciation": "kono basu wa shiyakusho ni ikimasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-bus-stop-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい、次の次の停留所です。",
+      "translation": "네, 다다음 정류장이에요.",
+      "pronunciation": "hai, tsugi no tsugi no teiryūjo desu.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-bus-stop-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "降りるときはこのボタンを押すんですか。",
+      "translation": "내릴 때는 이 버튼을 누르나요?",
+      "pronunciation": "oriru toki wa kono botan o osu n desu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-bus-stop-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい、停留所の案内があったら押してください。",
+      "translation": "네, 정류장 안내가 나오면 눌러 주세요.",
+      "pronunciation": "hai, teiryūjo no annai ga attara oshite kudasai.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-bus-stop-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "わかりました。ありがとうございます。",
+      "translation": "알겠습니다. 감사합니다.",
+      "pronunciation": "wakarimashita. arigatō gozaimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

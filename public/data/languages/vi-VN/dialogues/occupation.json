@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-occupation",
+  "title": "직업과 근무 시간 이야기하기",
+  "level": "A2",
+  "description": "직업과 근무 시간 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "vi-dialogues-occupation-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bạn làm nghề gì?",
+      "translation": "무슨 일을 하세요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-occupation-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Mình là kế toán.",
+      "translation": "회계 담당자예요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-occupation-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bạn làm việc ở đâu?",
+      "translation": "어디서 일하세요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-occupation-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Mình làm ở một công ty nhỏ.",
+      "translation": "작은 회사에서 일해요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-occupation-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bạn có làm việc vào thứ Bảy không?",
+      "translation": "토요일에도 일하세요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-occupation-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Thỉnh thoảng, khi có nhiều việc.",
+      "translation": "일이 많을 때 가끔요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

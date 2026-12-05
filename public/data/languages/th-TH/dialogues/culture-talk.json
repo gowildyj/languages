@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-culture-talk",
+  "title": "태국의 와이 인사와 상황별 예절 이야기하기",
+  "level": "B2",
+  "description": "태국의 와이 인사와 상황별 예절 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "th-dialogues-culture-talk-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "อยู่เมืองไทยแล้วสังเกตเห็นอะไรเกี่ยวกับการทักทายบ้างไหมครับ",
+      "translation": "태국에 있으면서 인사 방식에 관해 알아차린 것이 있나요?",
+      "pronunciation": "yùu mʉang thai lɛ́ɛo sǎng-gèet hěn a-rai gìao gàp gaan thák-thaai bâang mǎi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-culture-talk-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "สังเกตว่าบางคนยกมือไหว้ตอนทักทายกันค่ะ",
+      "translation": "어떤 사람들이 인사할 때 두 손을 모아 와이를 하는 걸 봤어요.",
+      "pronunciation": "sǎng-gèet wâa baang khon yók mʉʉ wâai dtɔɔn thák-thaai kan khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-culture-talk-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ใช่ครับ แต่การไหว้ก็ขึ้นอยู่กับอายุ ความสัมพันธ์ และสถานการณ์",
+      "translation": "네, 하지만 와이는 나이, 관계, 상황에 따라 달라져요.",
+      "pronunciation": "châi khráp, dtɛ̀ɛ gaan wâai kɔ̂ɔ khʉ̂n yùu gàp aa-yú, khwaam sǎm-phan lɛ́ sà-thǎa-na-gaan",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-culture-talk-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ที่เกาหลีก็มีการก้มศีรษะเพื่อทักทาย แต่รายละเอียดต่างกันค่ะ",
+      "translation": "한국에서도 고개를 숙여 인사하지만 세부적인 방식은 달라요.",
+      "pronunciation": "thîi gao-lǐi kɔ̂ɔ mii gaan gôm sǐi-sà phʉ̂a thák-thaai, dtɛ̀ɛ raai-lá-ìiat dtàang kan khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-culture-talk-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ถ้าเป็นเพื่อนสนิท บางทีก็แค่ทักกันด้วยคำพูดครับ",
+      "translation": "친한 친구라면 말로만 인사하는 경우도 있어요.",
+      "pronunciation": "thâa bpen phʉ̂an sà-nìt, baang thii kɔ̂ɔ khɛ̂ɛ thák kan dûai kham-phûut khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-culture-talk-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ถ้าไม่แน่ใจว่าควรไหว้ไหม ถามได้ไหมคะ",
+      "translation": "와이를 해야 하는지 확실하지 않으면 물어봐도 되나요?",
+      "pronunciation": "thâa mâi nɛ̂ɛ-jai wâa khuan wâai mǎi, thǎam dâi mǎi khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-culture-talk-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ได้ครับ สังเกตสถานการณ์และแสดงความสุภาพไว้ก่อนก็ดี",
+      "translation": "네, 상황을 관찰하고 우선 예의를 갖추는 것도 좋아요.",
+      "pronunciation": "dâi khráp, sǎng-gèet sà-thǎa-na-gaan lɛ́ sà-dɛɛng khwaam sù-phâap wái kɔ̀ɔn kɔ̂ɔ dii",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-culture-talk-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "เข้าใจแล้วค่ะ ไม่ใช่แค่จำท่าทาง แต่ต้องเข้าใจบริบทด้วย",
+      "translation": "이해했어요. 동작만 외우는 게 아니라 맥락도 이해해야 하네요.",
+      "pronunciation": "khâo-jai lɛ́ɛo khâ, mâi châi khɛ̂ɛ jam thâa-thaang, dtɛ̀ɛ dtɔ̂ng khâo-jai bɔɔ-rí-bòt dûai",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

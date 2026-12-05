@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-travel-experience",
+  "title": "태국 북부 여행 경험 이야기하기",
+  "level": "B1",
+  "description": "태국 북부 여행 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "th-dialogues-travel-experience-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ไปเที่ยวเชียงใหม่มาเป็นยังไงบ้างครับ",
+      "translation": "치앙마이 여행은 어땠어요?",
+      "pronunciation": "pai thîiao chiiang-mài maa bpen yang-ngai bâang khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-travel-experience-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "สนุกมากค่ะ ชอบบรรยากาศตอนเช้าที่นั่น",
+      "translation": "정말 즐거웠어요. 그곳의 아침 분위기가 좋았어요.",
+      "pronunciation": "sà-nùk mâak khâ, chɔ̂ɔp ban-yaa-gàat dtɔɔn cháao thîi nân",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-travel-experience-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ได้ไปเดินตลาดเช้าบ้างไหมครับ",
+      "translation": "아침 시장도 돌아봤어요?",
+      "pronunciation": "dâi pai doen dtà-làat cháao bâang mǎi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-travel-experience-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ไปค่ะ ได้ลองชิมข้าวซอยด้วย",
+      "translation": "갔어요. 카오소이도 먹어 봤어요.",
+      "pronunciation": "pai khâ, dâi lɔɔng chim khâao-sɔɔi dûai",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-travel-experience-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "แล้วชอบอะไรที่สุดในทริปนี้ครับ",
+      "translation": "이번 여행에서 가장 좋았던 것은 뭐예요?",
+      "pronunciation": "lɛ́ɛo chɔ̂ɔp a-rai thîi-sùt nai thríp níi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-travel-experience-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ชอบที่ได้คุยกับคนท้องถิ่นค่ะ ทุกคนช่วยอธิบายเรื่องอาหารให้ฟัง",
+      "translation": "현지인들과 이야기한 것이 좋았어요. 다들 음식에 대해 설명해 주셨어요.",
+      "pronunciation": "chɔ̂ɔp thîi dâi khui gàp khon thɔ́ɔng-thìn khâ, thúk khon chûai à-thí-baai rʉ̂ang aa-hǎan hâi fang",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-travel-experience-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "อยากกลับไปอีกไหมครับ",
+      "translation": "다시 가고 싶으세요?",
+      "pronunciation": "yàak glàp pai ìik mǎi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-travel-experience-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "อยากค่ะ คราวหน้าอยากอยู่นานกว่านี้",
+      "translation": "가고 싶어요. 다음에는 더 오래 머물고 싶어요.",
+      "pronunciation": "yàak khâ, khraao nâa yàak yùu naan gwàa níi",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

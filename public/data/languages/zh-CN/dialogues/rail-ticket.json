@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-rail-ticket",
+  "title": "고속철도 표와 좌석 선택하기",
+  "level": "A2",
+  "description": "고속철도 표와 좌석 선택하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-rail-ticket-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，您要去哪儿？",
+      "translation": "안녕하세요, 어디로 가세요?",
+      "pronunciation": "nín hǎo, nín yào qù nǎr?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, nín yào qù nǎr?"
+      }
+    },
+    {
+      "id": "zh-dialogues-rail-ticket-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我想买一张去青岛的高铁票。",
+      "translation": "칭다오행 고속철도 표 한 장을 사고 싶어요.",
+      "pronunciation": "wǒ xiǎng mǎi yì zhāng qù Qīngdǎo de gāotiě piào.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiǎng mǎi yì zhāng qù Qīngdǎo de gāotiě piào."
+      }
+    },
+    {
+      "id": "zh-dialogues-rail-ticket-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您要上午的还是下午的？",
+      "translation": "오전 표로요, 오후 표로요?",
+      "pronunciation": "nín yào shàngwǔ de háishi xiàwǔ de?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín yào shàngwǔ de háishi xiàwǔ de?"
+      }
+    },
+    {
+      "id": "zh-dialogues-rail-ticket-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "上午的，最好是十点以后。",
+      "translation": "오전이요. 10시 이후면 좋겠어요.",
+      "pronunciation": "shàngwǔ de, zuìhǎo shì shí diǎn yǐhòu.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shàngwǔ de, zuìhǎo shì shí diǎn yǐhòu."
+      }
+    },
+    {
+      "id": "zh-dialogues-rail-ticket-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "十点半的车还有二等座。",
+      "translation": "10시 반 열차에 2등석이 남아 있어요.",
+      "pronunciation": "shí diǎn bàn de chē hái yǒu èrděngzuò.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shí diǎn bàn de chē hái yǒu èrděngzuò."
+      }
+    },
+    {
+      "id": "zh-dialogues-rail-ticket-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，能选靠窗的座位吗？",
+      "translation": "좋아요, 창가 자리를 선택할 수 있나요?",
+      "pronunciation": "hǎo, néng xuǎn kào chuāng de zuòwèi ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, néng xuǎn kào chuāng de zuòwèi ma?"
+      }
+    }
+  ]
+}

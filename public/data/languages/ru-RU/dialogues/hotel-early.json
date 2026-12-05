@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-hotel-early",
+  "title": "일찍 도착해 입실 가능한 객실 문의하기",
+  "level": "A2",
+  "description": "일찍 도착해 입실 가능한 객실 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-hotel-early-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Добрый день. Вы бронировали номер?",
+      "translation": "안녕하세요. 객실을 예약하셨어요?",
+      "pronunciation": "dóbryy den'. vy bronírovali nómer?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-early-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, но я приехала раньше. Можно уже заселиться?",
+      "translation": "네, 그런데 일찍 도착했어요. 지금 체크인할 수 있나요?",
+      "pronunciation": "da, no ya priyékhala rán'she. mózhno uzhé zaselít'sya?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-hotel-early-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ваш номер ещё убирают.",
+      "translation": "객실은 아직 청소 중이에요.",
+      "pronunciation": "vash nómer yeshchó ubiráyut.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-early-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Когда он будет готов?",
+      "translation": "언제 준비되나요?",
+      "pronunciation": "kogdá on búdet gotóv?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-hotel-early-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Я сообщу вам, как только он будет готов.",
+      "translation": "준비되는 대로 알려 드릴게요.",
+      "pronunciation": "ya soobshchú vam, kak tól'ko on búdet gotóv.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-early-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо, я подожду в холле.",
+      "translation": "네, 로비에서 기다릴게요.",
+      "pronunciation": "khoroshó, ya podozhdú v khólle.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

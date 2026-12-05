@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-hotel-early",
+  "title": "일찍 도착한 후 체크인 가능 여부 문의하기",
+  "level": "A2",
+  "description": "일찍 도착한 후 체크인 가능 여부 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-hotel-early-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أهلًا بكِ، هل لديكِ حجز؟",
+      "translation": "어서 오세요, 예약하셨어요?",
+      "pronunciation": "ahlan biki, hal ladayki ḥajz?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-early-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، وصلت قبل موعد تسجيل الوصول.",
+      "translation": "네, 체크인 시간 전에 도착했어요.",
+      "pronunciation": "naʿam, waṣaltu qabla mawʿid tasjīl al-wuṣūl.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-hotel-early-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "الغرفة ليست جاهزة بعد.",
+      "translation": "객실이 아직 준비되지 않았어요.",
+      "pronunciation": "al-ghurfa laysat jāhiza baʿd.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-early-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "متى يمكنني الدخول إلى الغرفة؟",
+      "translation": "언제 객실에 들어갈 수 있나요?",
+      "pronunciation": "matā yumkinunī ad-dukhūl ilā al-ghurfa?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-hotel-early-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "سأخبركِ عندما تصبح جاهزة.",
+      "translation": "준비되면 알려 드릴게요.",
+      "pronunciation": "sa-ukhbiruki ʿindamā tuṣbiḥ jāhiza.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-early-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، سأنتظر في الردهة.",
+      "translation": "알겠습니다. 로비에서 기다릴게요.",
+      "pronunciation": "ḥasanan, sa-antaẓir fī ar-radha",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

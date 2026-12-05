@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-rail-ticket",
+  "title": "신칸센 지정석 구매하기",
+  "level": "A2",
+  "description": "신칸센 지정석 구매하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-rail-ticket-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "どちらまで行かれますか。",
+      "translation": "어디까지 가시나요?",
+      "pronunciation": "dochira made ikaremasu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-rail-ticket-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "京都までの新幹線の切符をお願いします。",
+      "translation": "교토까지 가는 신칸센 표 주세요.",
+      "pronunciation": "kyōto made no shinkansen no kippu o onegai shimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-rail-ticket-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "指定席と自由席、どちらにしますか。",
+      "translation": "지정석과 자유석 중 어느 쪽으로 하시겠어요?",
+      "pronunciation": "shiteiseki to jiyūseki, dochira ni shimasu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-rail-ticket-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "指定席でお願いします。窓側は空いていますか。",
+      "translation": "지정석으로 부탁드립니다. 창가 자리가 있나요?",
+      "pronunciation": "shiteiseki de onegai shimasu. madogawa wa aite imasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-rail-ticket-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、十時発の列車に空きがあります。",
+      "translation": "네, 10시 출발 열차에 자리가 있습니다.",
+      "pronunciation": "hai, jūji hatsu no ressha ni aki ga arimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-rail-ticket-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "では、その列車でお願いします。",
+      "translation": "그럼 그 열차로 부탁드립니다.",
+      "pronunciation": "dewa, sono ressha de onegai shimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-family",
+  "title": "형제자매와 가족 이야기하기",
+  "level": "A1",
+  "description": "형제자매와 가족 이야기하기 상황에서 자연스러운 일상 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-family-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "هل لديكِ إخوة أو أخوات؟",
+      "translation": "형제자매가 있으세요?",
+      "pronunciation": "hal ladayki ikhwa aw akhawāt?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-family-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "نعم، لدي أخت أصغر مني.",
+      "translation": "네, 여동생이 있어요.",
+      "pronunciation": "naʿam, ladayya ukht aṣghar minnī.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-family-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "هل تعيش معكِ؟",
+      "translation": "동생은 함께 사나요?",
+      "pronunciation": "hal taʿīsh maʿaki?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-family-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "لا، تعيش في مدينة أخرى.",
+      "translation": "아니요, 다른 도시에 살아요.",
+      "pronunciation": "lā, taʿīsh fī madīna ukhrā.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-family-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "هل تتواصلان كثيرًا؟",
+      "translation": "자주 연락하세요?",
+      "pronunciation": "hal tatawāṣalān kathīran?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-family-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "نعم، نتحدث كل أسبوع.",
+      "translation": "네, 매주 이야기해요.",
+      "pronunciation": "naʿam, nataḥaddath kulla usbūʿ.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

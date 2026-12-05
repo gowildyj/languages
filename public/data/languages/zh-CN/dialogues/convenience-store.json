@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-convenience-store",
+  "title": "편의점에서 주먹밥 데우기",
+  "level": "A1",
+  "description": "편의점에서 주먹밥 데우기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-convenience-store-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "您好，需要袋子吗？",
+      "translation": "안녕하세요, 봉투 필요하세요?",
+      "pronunciation": "nín hǎo, xūyào dàizi ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, xūyào dàizi ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-convenience-store-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "不用，谢谢。这个饭团能加热吗？",
+      "translation": "아니요, 감사합니다. 이 주먹밥을 데울 수 있나요?",
+      "pronunciation": "bú yòng, xièxie. zhège fàntuán néng jiārè ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bú yòng, xièxie. zhège fàntuán néng jiārè ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-convenience-store-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "可以，我帮您加热。",
+      "translation": "네, 데워 드릴게요.",
+      "pronunciation": "kěyǐ, wǒ bāng nín jiārè.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, wǒ bāng nín jiārè."
+      }
+    },
+    {
+      "id": "zh-dialogues-convenience-store-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "再给我一瓶水吧。",
+      "translation": "물 한 병도 주세요.",
+      "pronunciation": "zài gěi wǒ yì píng shuǐ ba.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zài gěi wǒ yì píng shuǐ ba."
+      }
+    },
+    {
+      "id": "zh-dialogues-convenience-store-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "好，一起结账。",
+      "translation": "네, 함께 계산할게요.",
+      "pronunciation": "hǎo, yìqǐ jiézhàng.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, yìqǐ jiézhàng."
+      }
+    },
+    {
+      "id": "zh-dialogues-convenience-store-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "谢谢！",
+      "translation": "감사합니다!",
+      "pronunciation": "xièxie!",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xièxie!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-rail-ticket",
+  "title": "치앙마이행 야간열차 침대 예약하기",
+  "level": "A2",
+  "description": "치앙마이행 야간열차 침대 예약하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-rail-ticket-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "จะเดินทางไปไหนครับ",
+      "translation": "어디로 가시겠어요?",
+      "pronunciation": "jà doen-thaang pai nǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-rail-ticket-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอตั๋วรถไฟไปเชียงใหม่หนึ่งใบค่ะ",
+      "translation": "치앙마이행 기차표 한 장 주세요.",
+      "pronunciation": "khɔ̌ɔ dtǔa rót-fai pai chiiang-mài nʉ̀ng bai khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-rail-ticket-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เดินทางวันไหนครับ",
+      "translation": "어느 날 출발하시겠어요?",
+      "pronunciation": "doen-thaang wan nǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-rail-ticket-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "พรุ่งนี้ค่ะ มีรถไฟตู้นอนไหมคะ",
+      "translation": "내일이요. 침대 열차가 있나요?",
+      "pronunciation": "phrûng-níi khâ, mii rót-fai dtûu-nɔɔn mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-rail-ticket-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีครับ ต้องการเตียงบนหรือเตียงล่างครับ",
+      "translation": "네, 위층 침대와 아래층 침대 중 어느 것을 원하세요?",
+      "pronunciation": "mii khráp, dtɔ̂ng-gaan dtiiang bon rʉ̌ʉ dtiiang lâang khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-rail-ticket-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอเตียงล่างค่ะ",
+      "translation": "아래층 침대로 주세요.",
+      "pronunciation": "khɔ̌ɔ dtiiang lâang khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

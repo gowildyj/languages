@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-haircut",
+  "title": "미용실에서 길이 유지하고 끝만 다듬기",
+  "level": "A2",
+  "description": "미용실에서 길이 유지하고 끝만 다듬기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-haircut-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，今天想怎么剪？",
+      "translation": "안녕하세요, 오늘 어떻게 자르고 싶으세요?",
+      "pronunciation": "nín hǎo, jīntiān xiǎng zěnme jiǎn?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, jīntiān xiǎng zěnme jiǎn?"
+      }
+    },
+    {
+      "id": "zh-dialogues-haircut-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我想修一下发尾，不要剪太短。",
+      "translation": "머리 끝부분만 다듬고 싶어요. 너무 짧게 자르지 말아 주세요.",
+      "pronunciation": "wǒ xiǎng xiū yíxià fàwěi, bú yào jiǎn tài duǎn.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiǎng xiū yíxià fàwěi, bú yào jiǎn tài duǎn."
+      }
+    },
+    {
+      "id": "zh-dialogues-haircut-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "剪两厘米左右，可以吗？",
+      "translation": "2센티미터 정도 자를까요?",
+      "pronunciation": "jiǎn liǎng límǐ zuǒyòu, kěyǐ ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiǎn liǎng límǐ zuǒyòu, kěyǐ ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-haircut-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "可以，刘海也稍微修一下。",
+      "translation": "네, 앞머리도 조금만 다듬어 주세요.",
+      "pronunciation": "kěyǐ, liúhǎi yě shāowēi xiū yíxià.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, liúhǎi yě shāowēi xiū yíxià."
+      }
+    },
+    {
+      "id": "zh-dialogues-haircut-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好的，我先给您看一下长度。",
+      "translation": "네, 먼저 길이를 보여 드릴게요.",
+      "pronunciation": "hǎo de, wǒ xiān gěi nín kàn yíxià chángdù.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, wǒ xiān gěi nín kàn yíxià chángdù."
+      }
+    },
+    {
+      "id": "zh-dialogues-haircut-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，就这个长度。",
+      "translation": "네, 이 길이로 해 주세요.",
+      "pronunciation": "hǎo, jiù zhège chángdù.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, jiù zhège chángdù."
+      }
+    }
+  ]
+}

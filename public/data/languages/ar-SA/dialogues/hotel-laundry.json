@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-hotel-laundry",
+  "title": "세탁물 수거와 가격 확인하기",
+  "level": "A2",
+  "description": "세탁물 수거와 가격 확인하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-hotel-laundry-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تريدين استخدام خدمة غسيل الملابس؟",
+      "translation": "세탁 서비스를 이용하시겠어요?",
+      "pronunciation": "hal turīdīna istikhdām khidmat ghasl al-malābis?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-laundry-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، لدي ثلاثة قمصان.",
+      "translation": "네, 셔츠 세 장이 있어요.",
+      "pronunciation": "naʿam, ladayya thalāthat qumṣān.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-hotel-laundry-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ضعيها في كيس الغسيل الموجود في الغرفة.",
+      "translation": "객실에 있는 세탁물 봉투에 넣어 주세요.",
+      "pronunciation": "ḍaʿīhā fī kīs al-ghasīl al-mawjūd fī al-ghurfa.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-laundry-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل السعر للقطعة الواحدة؟",
+      "translation": "옷 한 벌당 가격인가요?",
+      "pronunciation": "hal as-siʿr lil-qiṭʿa al-wāḥida?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-hotel-laundry-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، وهذه قائمة الأسعار.",
+      "translation": "네, 여기 가격표입니다.",
+      "pronunciation": "naʿam, wa-hādhihi qāʾimat al-asʿār.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-laundry-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، متى يمكنني استلامها؟",
+      "translation": "알겠습니다. 언제 받을 수 있나요?",
+      "pronunciation": "ḥasanan, matā yumkinunī istilāmuhā?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

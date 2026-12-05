@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-hotel-housekeeping",
+  "title": "객실에서 칫솔과 슬리퍼 요청하기",
+  "level": "A1",
+  "description": "객실에서 칫솔과 슬리퍼 요청하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-hotel-housekeeping-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "何かお持ちしましょうか。",
+      "translation": "무엇을 가져다드릴까요?",
+      "pronunciation": "nanika omochi shimashō ka.",
+      "speaker": "객실 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-housekeeping-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "歯ブラシを二本お願いします。",
+      "translation": "칫솔 두 개 부탁드립니다.",
+      "pronunciation": "haburashi o nihon onegai shimasu.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-hotel-housekeeping-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "かしこまりました。ほかにございますか。",
+      "translation": "알겠습니다. 더 필요한 것이 있으세요?",
+      "pronunciation": "kashikomarimashita. hoka ni gozaimasu ka.",
+      "speaker": "객실 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-housekeeping-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "スリッパも二足お願いします。",
+      "translation": "슬리퍼도 두 켤레 부탁드립니다.",
+      "pronunciation": "surippa mo nisoku onegai shimasu.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-hotel-housekeeping-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい、こちらをどうぞ。",
+      "translation": "네, 여기 있습니다.",
+      "pronunciation": "hai, kochira o dōzo.",
+      "speaker": "객실 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-housekeeping-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ありがとうございます。",
+      "translation": "감사합니다.",
+      "pronunciation": "arigatō gozaimasu.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

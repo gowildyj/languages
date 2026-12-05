@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-language-exchange",
+  "title": "스페인어 대화 속도와 표현 연습하기",
+  "level": "B1",
+  "description": "스페인어 대화 속도와 표현 연습하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "es-dialogues-language-exchange-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Qué te resulta más difícil del español?",
+      "translation": "스페인어에서 뭐가 가장 어려워?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-language-exchange-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Entender a la gente cuando habla deprisa.",
+      "translation": "사람들이 빨리 말할 때 이해하는 거.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-language-exchange-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Practicas con vídeos o conversaciones reales?",
+      "translation": "영상이나 실제 대화로 연습해?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-language-exchange-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sí, pero a veces las expresiones son distintas de las del libro.",
+      "translation": "응, 하지만 가끔 교재 표현과 달라.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-language-exchange-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Podemos practicar situaciones cotidianas.",
+      "translation": "일상 상황을 연습해 보자.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-language-exchange-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Me vendría bien aprender a pedir las cosas de forma natural.",
+      "translation": "자연스럽게 요청하는 법을 배우면 도움이 될 거야.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-language-exchange-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vale, yo hago de camarero y tú haces el pedido.",
+      "translation": "좋아, 내가 직원 역할을 하고 네가 주문해 봐.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-language-exchange-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Perfecto. Corrígeme si digo algo raro.",
+      "translation": "좋아. 이상하게 말하면 고쳐 줘.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

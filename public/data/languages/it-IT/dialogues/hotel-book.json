@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-hotel-book",
+  "title": "호텔 커넥팅룸 예약 문의하기",
+  "level": "A2",
+  "description": "호텔 커넥팅룸 예약 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-hotel-book-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buongiorno, come posso aiutarla?",
+      "translation": "안녕하세요, 무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-hotel-book-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vorrei prenotare due camere per la mia famiglia.",
+      "translation": "가족을 위해 객실 두 개를 예약하고 싶어요.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-hotel-book-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Per quante persone in tutto?",
+      "translation": "총 몇 명이세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-hotel-book-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Quattro adulti. Avete camere comunicanti?",
+      "translation": "성인 네 명이에요. 연결된 객실이 있나요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-hotel-book-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Controllo la disponibilità per le sue date.",
+      "translation": "요청하신 날짜의 가능 여부를 확인할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-hotel-book-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Grazie. Vorrei sapere anche il prezzo totale.",
+      "translation": "감사합니다. 총가격도 알고 싶어요.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

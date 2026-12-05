@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-haircut",
+  "title": "미용실에서 샴푸와 커트 요청하기",
+  "level": "A2",
+  "description": "미용실에서 샴푸와 커트 요청하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-haircut-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, qu'est-ce qu'on fait aujourd'hui ?",
+      "translation": "안녕하세요, 오늘 어떻게 해 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-haircut-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Un shampoing et une coupe, s'il vous plaît.",
+      "translation": "샴푸와 커트 부탁드려요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-haircut-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous voulez raccourcir de combien ?",
+      "translation": "얼마나 짧게 자르고 싶으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-haircut-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Deux centimètres, pas plus. Je garde la longueur.",
+      "translation": "2센티미터 이상 자르지 말아 주세요. 길이를 유지할게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-haircut-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "D'accord, je vous montre.",
+      "translation": "알겠습니다. 보여 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-haircut-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, comme ça, c'est très bien.",
+      "translation": "네, 그 정도면 좋아요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

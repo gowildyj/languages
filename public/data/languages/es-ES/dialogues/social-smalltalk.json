@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-social-smalltalk",
+  "title": "요리 수업에서 현지인과 친해지기",
+  "level": "A2",
+  "description": "요리 수업에서 현지인과 친해지기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "es-dialogues-social-smalltalk-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Es la primera vez que vienes a este curso?",
+      "translation": "이 수업에 처음 와?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-social-smalltalk-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, quería aprender a preparar algunos platos de aquí.",
+      "translation": "응, 여기 요리를 몇 가지 배워 보고 싶었어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-social-smalltalk-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Te gusta cocinar en casa?",
+      "translation": "집에서 요리하는 걸 좋아해?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-social-smalltalk-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Mucho, sobre todo los fines de semana.",
+      "translation": "많이 좋아해, 특히 주말에.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-social-smalltalk-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yo también. Podemos trabajar juntos si quieres.",
+      "translation": "나도. 원한다면 같이 해도 돼.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-social-smalltalk-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¡Estupendo! Así nos ayudamos.",
+      "translation": "좋아! 서로 도와줄 수 있겠네.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

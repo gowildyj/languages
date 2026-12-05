@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-social-smalltalk",
+  "title": "동네 행사에서 새로운 사람과 이야기하기",
+  "level": "A2",
+  "description": "동네 행사에서 새로운 사람과 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "fr-dialogues-social-smalltalk-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "C'est la première fois que tu viens à cet atelier ?",
+      "translation": "이 워크숍에 처음 와?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-social-smalltalk-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, j'ai découvert l'atelier par une amie.",
+      "translation": "응, 친구를 통해 알게 됐어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-social-smalltalk-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ça te plaît ?",
+      "translation": "마음에 들어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-social-smalltalk-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, l'ambiance est très sympa.",
+      "translation": "응, 분위기가 정말 좋아.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-social-smalltalk-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Moi, je viens presque tous les mois.",
+      "translation": "나는 거의 매달 와.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-social-smalltalk-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Alors, on se reverra peut-être !",
+      "translation": "그럼 또 만날 수도 있겠네!",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-post-office",
+  "title": "우체국에서 소포 추적 문의하기",
+  "level": "A2",
+  "description": "우체국에서 소포 추적 문의하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-post-office-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, vous souhaitez envoyer un colis ?",
+      "translation": "안녕하세요, 소포를 보내시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-post-office-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, en Corée du Sud.",
+      "translation": "네, 한국으로요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-post-office-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous souhaitez un envoi avec suivi ?",
+      "translation": "배송 추적이 가능한 우편으로 보내시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-post-office-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui. Est-ce que je dois remplir une déclaration de douane ?",
+      "translation": "네. 세관 신고서를 작성해야 하나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-post-office-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vérifions le contenu et les formalités nécessaires.",
+      "translation": "내용물과 필요한 절차를 확인해 봅시다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-post-office-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "D'accord, je vous montre ce qu'il y a dedans.",
+      "translation": "네, 안에 있는 것을 보여 드릴게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

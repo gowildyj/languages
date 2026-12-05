@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-haircut",
+  "title": "미용실에서 샴푸와 드라이 요청하기",
+  "level": "A2",
+  "description": "미용실에서 샴푸와 드라이 요청하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-haircut-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị muốn làm gì với tóc ạ?",
+      "translation": "머리를 어떻게 해 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-haircut-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi chỉ muốn gội đầu và sấy tóc thôi.",
+      "translation": "샴푸하고 드라이만 받고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-haircut-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị muốn sấy thẳng hay uốn nhẹ phần đuôi?",
+      "translation": "곧게 펴 드릴까요, 끝부분을 살짝 말아 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-haircut-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Uốn nhẹ phần đuôi nhé, không cắt tóc.",
+      "translation": "끝부분을 살짝 말아 주세요. 커트는 하지 말고요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-haircut-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ, tôi sẽ báo giá trước khi làm.",
+      "translation": "네, 시작하기 전에 가격을 알려 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-haircut-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng, cảm ơn anh.",
+      "translation": "네, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

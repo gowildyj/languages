@@ -697,6 +697,281 @@
           "themes": [
             "delivery"
           ]
+        },
+        {
+          "id": "ar-dialogues-rail-ticket",
+          "title": "고속철도 승차권 구매하기",
+          "level": "A2",
+          "description": "고속철도 승차권 구매하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/rail-ticket.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "ar-dialogues-bus-stop",
+          "title": "버스 정류장 확인하기",
+          "level": "A1",
+          "description": "버스 정류장 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/bus-stop.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "ar-dialogues-transit-card",
+          "title": "지하철 교통카드 구매 문의하기",
+          "level": "A2",
+          "description": "지하철 교통카드 구매 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/transit-card.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "ar-dialogues-car-rental",
+          "title": "렌터카 보증금과 주행 거리 확인하기",
+          "level": "B1",
+          "description": "렌터카 보증금과 주행 거리 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/car-rental.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "ar-dialogues-airport-transfer",
+          "title": "공항으로 가는 대형 차량 예약 문의하기",
+          "level": "B1",
+          "description": "공항으로 가는 대형 차량 예약 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/airport-transfer.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "ar-dialogues-hotel-book",
+          "title": "가족 객실과 연결 객실 문의하기",
+          "level": "A2",
+          "description": "가족 객실과 연결 객실 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/hotel-book.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ar-dialogues-hotel-early",
+          "title": "일찍 도착한 후 체크인 가능 여부 문의하기",
+          "level": "A2",
+          "description": "일찍 도착한 후 체크인 가능 여부 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/hotel-early.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ar-dialogues-hotel-late",
+          "title": "저녁 출발 전 체크아웃 연장 요금 확인하기",
+          "level": "B1",
+          "description": "저녁 출발 전 체크아웃 연장 요금 확인하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/hotel-late.json",
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ar-dialogues-hotel-laundry",
+          "title": "세탁물 수거와 가격 확인하기",
+          "level": "A2",
+          "description": "세탁물 수거와 가격 확인하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/hotel-laundry.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ar-dialogues-hotel-housekeeping",
+          "title": "객실 청소 시간 미루기",
+          "level": "A1",
+          "description": "객실 청소 시간 미루기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/hotel-housekeeping.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ar-dialogues-convenience-store",
+          "title": "동네 식료품점에서 차가운 물 사기",
+          "level": "A1",
+          "description": "동네 식료품점에서 차가운 물 사기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/convenience-store.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ar-dialogues-laundry-shop",
+          "title": "세탁소에서 옷 세탁과 다림질 문의하기",
+          "level": "A2",
+          "description": "세탁소에서 옷 세탁과 다림질 문의하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/laundry-shop.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ar-dialogues-haircut",
+          "title": "여성 미용실에서 머리 끝부분 다듬기",
+          "level": "A2",
+          "description": "여성 미용실에서 머리 끝부분 다듬기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/haircut.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ar-dialogues-post-office",
+          "title": "우체국에서 국제 소포 배송 조회 문의하기",
+          "level": "A2",
+          "description": "우체국에서 국제 소포 배송 조회 문의하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/post-office.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "ar-dialogues-household-shopping",
+          "title": "슈퍼에서 무향 비누 찾기",
+          "level": "A2",
+          "description": "슈퍼에서 무향 비누 찾기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/household-shopping.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ar-dialogues-family",
+          "title": "형제자매와 가족 이야기하기",
+          "level": "A1",
+          "description": "형제자매와 가족 이야기하기 상황에서 자연스러운 일상 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/family.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "ar-dialogues-occupation",
+          "title": "직업과 근무 환경 이야기하기",
+          "level": "A2",
+          "description": "직업과 근무 환경 이야기하기 상황에서 자연스러운 일상 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/occupation.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ar-dialogues-hobby-talk",
+          "title": "사진 촬영 취미 이야기하기",
+          "level": "A1",
+          "description": "사진 촬영 취미 이야기하기 상황에서 자연스러운 일상 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/hobby-talk.json",
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "ar-dialogues-daily-routine",
+          "title": "아침 식사와 출근 이야기하기",
+          "level": "A2",
+          "description": "아침 식사와 출근 이야기하기 상황에서 자연스러운 일상 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/daily-routine.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "ar-dialogues-weekend-plan",
+          "title": "금요일 박물관 방문 계획하기",
+          "level": "B1",
+          "description": "금요일 박물관 방문 계획하기 상황에서 자연스러운 일상 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/weekend-plan.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "ar-dialogues-social-smalltalk",
+          "title": "전시회에서 새로운 사람 만나기",
+          "level": "A2",
+          "description": "전시회에서 새로운 사람 만나기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/social-smalltalk.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ar-dialogues-travel-experience",
+          "title": "사우디아라비아 여행 경험 이야기하기",
+          "level": "B1",
+          "description": "사우디아라비아 여행 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/travel-experience.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "ar-dialogues-culture-talk",
+          "title": "아랍식 환대와 커피 문화 이야기하기",
+          "level": "B2",
+          "description": "아랍식 환대와 커피 문화 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/culture-talk.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ar-dialogues-language-exchange",
+          "title": "아랍어 표준어와 지역 방언 이야기하기",
+          "level": "B1",
+          "description": "아랍어 표준어와 지역 방언 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/language-exchange.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ar-dialogues-keep-in-touch",
+          "title": "언어 교환 친구와 연락처 교환하기",
+          "level": "A2",
+          "description": "언어 교환 친구와 연락처 교환하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/keep-in-touch.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-keep-in-touch",
+  "title": "라인 연락처 교환하기",
+  "level": "A2",
+  "description": "라인 연락처 교환하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "th-dialogues-keep-in-touch-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "วันนี้คุยกันสนุกมากครับ",
+      "translation": "오늘 이야기 나눠서 정말 즐거웠어요.",
+      "pronunciation": "wan-níi khui kan sà-nùk mâak khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-keep-in-touch-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เหมือนกันค่ะ ใช้ไลน์ไหมคะ",
+      "translation": "저도요. 라인 사용하세요?",
+      "pronunciation": "mʉ̌an kan khâ, chái lai mǎi khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-keep-in-touch-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ใช้ครับ มาแอดไลน์กันไหม",
+      "translation": "네, 라인 친구 추가할까요?",
+      "pronunciation": "chái khráp, maa ɛ̀ɛt lai kan mǎi",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-keep-in-touch-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ค่ะ นี่คิวอาร์โค้ดของฉันค่ะ",
+      "translation": "좋아요. 이게 제 QR 코드예요.",
+      "pronunciation": "dâi khâ, nîi khiu-aa khóot khɔ̌ɔng chǎn khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-keep-in-touch-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ไว้มีเวลามาดื่มกาแฟด้วยกันนะครับ",
+      "translation": "다음에 시간 되면 같이 커피 마셔요.",
+      "pronunciation": "wái mii wee-laa maa dʉ̀ʉm gaa-fɛɛ dûai kan ná khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-keep-in-touch-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้เลยค่ะ แล้วเจอกันนะคะ",
+      "translation": "좋아요. 또 봐요.",
+      "pronunciation": "dâi loei khâ, lɛ́ɛo jəə kan ná khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

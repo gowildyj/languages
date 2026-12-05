@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-occupation",
+  "title": "직업과 업무 시간 이야기하기",
+  "level": "A2",
+  "description": "직업과 업무 시간 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "es-dialogues-occupation-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿A qué te dedicas?",
+      "translation": "무슨 일을 해?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-occupation-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Soy diseñadora gráfica.",
+      "translation": "그래픽 디자이너야.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-occupation-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Trabajas por tu cuenta?",
+      "translation": "프리랜서로 일해?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-occupation-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, trabajo desde casa.",
+      "translation": "응, 집에서 일해.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-occupation-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Tienes un horario fijo?",
+      "translation": "정해진 근무 시간이 있어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-occupation-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No, depende de los proyectos.",
+      "translation": "아니, 프로젝트에 따라 달라.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

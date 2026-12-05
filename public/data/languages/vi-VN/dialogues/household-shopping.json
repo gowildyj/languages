@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-household-shopping",
+  "title": "마트에서 모기 기피제 구매하기",
+  "level": "A2",
+  "description": "마트에서 모기 기피제 구매하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-household-shopping-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị tìm gì ạ?",
+      "translation": "무엇을 찾으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-household-shopping-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi muốn mua chai xịt chống muỗi.",
+      "translation": "모기 기피 스프레이를 사고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-household-shopping-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ở kệ bên kia có vài loại ạ.",
+      "translation": "저쪽 진열대에 몇 종류 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-household-shopping-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Có loại chai nhỏ để mang đi du lịch không anh?",
+      "translation": "여행에 가져갈 작은 용량이 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-household-shopping-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ có, chị xem chai này nhé.",
+      "translation": "네, 이 제품을 보세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-household-shopping-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng, tôi lấy một chai.",
+      "translation": "네, 한 병 살게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

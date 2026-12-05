@@ -1333,6 +1333,281 @@
           "themes": [
             "delivery"
           ]
+        },
+        {
+          "id": "zh-dialogues-rail-ticket",
+          "title": "고속철도 표와 좌석 선택하기",
+          "level": "A2",
+          "description": "고속철도 표와 좌석 선택하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/rail-ticket.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "zh-dialogues-bus-stop",
+          "title": "버스에서 시장에 가는지 묻기",
+          "level": "A1",
+          "description": "버스에서 시장에 가는지 묻기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/bus-stop.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "zh-dialogues-transit-card",
+          "title": "지하철 승차 QR 코드 사용 문의하기",
+          "level": "A2",
+          "description": "지하철 승차 QR 코드 사용 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/transit-card.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "zh-dialogues-car-rental",
+          "title": "렌터카 이용 자격과 운전면허 확인하기",
+          "level": "B1",
+          "description": "렌터카 이용 자격과 운전면허 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/car-rental.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "zh-dialogues-airport-transfer",
+          "title": "공항행 차량 예약과 짐 공간 확인하기",
+          "level": "B1",
+          "description": "공항행 차량 예약과 짐 공간 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/airport-transfer.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "zh-dialogues-hotel-book",
+          "title": "가족 네 명이 묵을 객실과 침대 문의하기",
+          "level": "A2",
+          "description": "가족 네 명이 묵을 객실과 침대 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/hotel-book.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "zh-dialogues-hotel-early",
+          "title": "호텔에 일찍 도착해서 체크인 문의하기",
+          "level": "A2",
+          "description": "호텔에 일찍 도착해서 체크인 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/hotel-early.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "zh-dialogues-hotel-late",
+          "title": "체크아웃 연장과 객실 요금 문의하기",
+          "level": "B1",
+          "description": "체크아웃 연장과 객실 요금 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/hotel-late.json",
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "zh-dialogues-hotel-laundry",
+          "title": "호텔 셀프 세탁기와 건조기 이용하기",
+          "level": "A2",
+          "description": "호텔 셀프 세탁기와 건조기 이용하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/hotel-laundry.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "zh-dialogues-hotel-housekeeping",
+          "title": "객실 청소 대신 물과 수건 받기",
+          "level": "A1",
+          "description": "객실 청소 대신 물과 수건 받기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/hotel-housekeeping.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "zh-dialogues-convenience-store",
+          "title": "편의점에서 주먹밥 데우기",
+          "level": "A1",
+          "description": "편의점에서 주먹밥 데우기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/convenience-store.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "zh-dialogues-laundry-shop",
+          "title": "세탁소에서 코트 세탁 맡기기",
+          "level": "A2",
+          "description": "세탁소에서 코트 세탁 맡기기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/laundry-shop.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "zh-dialogues-haircut",
+          "title": "미용실에서 길이 유지하고 끝만 다듬기",
+          "level": "A2",
+          "description": "미용실에서 길이 유지하고 끝만 다듬기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/haircut.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "zh-dialogues-post-office",
+          "title": "우체국에서 한국으로 소포 보내기",
+          "level": "A2",
+          "description": "우체국에서 한국으로 소포 보내기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/post-office.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "zh-dialogues-household-shopping",
+          "title": "마트에서 휴대용 물티슈 구매하기",
+          "level": "A2",
+          "description": "마트에서 휴대용 물티슈 구매하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/household-shopping.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "zh-dialogues-family",
+          "title": "형제자매와 부모님 이야기하기",
+          "level": "A1",
+          "description": "형제자매와 부모님 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/family.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "zh-dialogues-occupation",
+          "title": "프로그래머의 업무 이야기하기",
+          "level": "A2",
+          "description": "프로그래머의 업무 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/occupation.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "zh-dialogues-hobby-talk",
+          "title": "배드민턴 취미 이야기하기",
+          "level": "A1",
+          "description": "배드민턴 취미 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/hobby-talk.json",
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "zh-dialogues-daily-routine",
+          "title": "평일 아침과 출근 일과",
+          "level": "A2",
+          "description": "평일 아침과 출근 일과 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/daily-routine.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "zh-dialogues-weekend-plan",
+          "title": "주말 공원 산책과 식사 약속",
+          "level": "B1",
+          "description": "주말 공원 산책과 식사 약속 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/weekend-plan.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "zh-dialogues-social-smalltalk",
+          "title": "언어 교류 모임에서 처음 만난 사람과 대화하기",
+          "level": "A2",
+          "description": "언어 교류 모임에서 처음 만난 사람과 대화하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/zh-CN/dialogues/social-smalltalk.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "zh-dialogues-travel-experience",
+          "title": "중국 여행에서 기억에 남는 경험 이야기하기",
+          "level": "B1",
+          "description": "중국 여행에서 기억에 남는 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/zh-CN/dialogues/travel-experience.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "zh-dialogues-culture-talk",
+          "title": "중국과 한국의 식사 문화 차이 이야기하기",
+          "level": "B2",
+          "description": "중국과 한국의 식사 문화 차이 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/zh-CN/dialogues/culture-talk.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "zh-dialogues-language-exchange",
+          "title": "중국어 성조와 자연스러운 표현 연습하기",
+          "level": "B1",
+          "description": "중국어 성조와 자연스러운 표현 연습하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/zh-CN/dialogues/language-exchange.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "zh-dialogues-keep-in-touch",
+          "title": "위챗 친구 추가하고 다시 만나기",
+          "level": "A2",
+          "description": "위챗 친구 추가하고 다시 만나기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/zh-CN/dialogues/keep-in-touch.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

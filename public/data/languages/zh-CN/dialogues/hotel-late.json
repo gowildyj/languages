@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-hotel-late",
+  "title": "체크아웃 연장과 객실 요금 문의하기",
+  "level": "B1",
+  "description": "체크아웃 연장과 객실 요금 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-hotel-late-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您好，需要什么帮助？",
+      "translation": "안녕하세요, 어떤 도움이 필요하세요?",
+      "pronunciation": "nín hǎo, xūyào shénme bāngzhù?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, xūyào shénme bāngzhù?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-late-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我们是晚上的飞机，想申请延迟退房。",
+      "translation": "저희는 저녁 비행기라 체크아웃을 늦추고 싶어요.",
+      "pronunciation": "wǒmen shì wǎnshang de fēijī, xiǎng shēnqǐng yánchí tuìfáng.",
+      "speaker": "투숙객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒmen shì wǎnshang de fēijī, xiǎng shēnqǐng yánchí tuìfáng."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-late-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您想延迟到几点？",
+      "translation": "몇 시까지 연장하고 싶으세요?",
+      "pronunciation": "nín xiǎng yánchí dào jǐ diǎn?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín xiǎng yánchí dào jǐ diǎn?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-late-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "下午三点左右，可以吗？",
+      "translation": "오후 3시쯤까지 가능한가요?",
+      "pronunciation": "xiàwǔ sān diǎn zuǒyòu, kěyǐ ma?",
+      "speaker": "투숙객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiàwǔ sān diǎn zuǒyòu, kěyǐ ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-late-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我得先看看今天的房间预订情况。",
+      "translation": "오늘 객실 예약 상황부터 확인해야 해요.",
+      "pronunciation": "wǒ děi xiān kànkan jīntiān de fángjiān yùdìng qíngkuàng.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ děi xiān kànkan jīntiān de fángjiān yùdìng qíngkuàng."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-late-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "如果需要另外收费，能先告诉我多少钱吗？",
+      "translation": "추가 요금이 필요하다면 먼저 얼마인지 알려 주실 수 있나요?",
+      "pronunciation": "rúguǒ xūyào lìngwài shōufèi, néng xiān gàosu wǒ duōshao qián ma?",
+      "speaker": "투숙객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rúguǒ xūyào lìngwài shōufèi, néng xiān gàosu wǒ duōshao qián ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-late-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "当然，我确认好以后再跟您说。",
+      "translation": "물론이죠, 확인한 후 말씀드릴게요.",
+      "pronunciation": "dāngrán, wǒ quèrèn hǎo yǐhòu zài gēn nín shuō.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dāngrán, wǒ quèrèn hǎo yǐhòu zài gēn nín shuō."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-late-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好，我跟家人商量一下再决定。",
+      "translation": "네, 가족과 상의하고 결정할게요.",
+      "pronunciation": "hǎo, wǒ gēn jiārén shāngliang yíxià zài juédìng.",
+      "speaker": "투숙객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, wǒ gēn jiārén shāngliang yíxià zài juédìng."
+      }
+    }
+  ]
+}

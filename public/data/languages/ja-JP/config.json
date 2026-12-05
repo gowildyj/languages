@@ -724,6 +724,281 @@
           "themes": [
             "delivery"
           ]
+        },
+        {
+          "id": "ja-dialogues-rail-ticket",
+          "title": "신칸센 지정석 구매하기",
+          "level": "A2",
+          "description": "신칸센 지정석 구매하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/ja-JP/dialogues/rail-ticket.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "ja-dialogues-bus-stop",
+          "title": "버스 하차 버튼 누르기",
+          "level": "A1",
+          "description": "버스 하차 버튼 누르기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/ja-JP/dialogues/bus-stop.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "ja-dialogues-transit-card",
+          "title": "교통 IC 카드 충전하기",
+          "level": "A2",
+          "description": "교통 IC 카드 충전하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/ja-JP/dialogues/transit-card.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "ja-dialogues-car-rental",
+          "title": "렌터카 내비게이션과 고속도로 이용 문의하기",
+          "level": "B1",
+          "description": "렌터카 내비게이션과 고속도로 이용 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/ja-JP/dialogues/car-rental.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "ja-dialogues-airport-transfer",
+          "title": "공항 리무진버스 예약과 승차 장소 확인하기",
+          "level": "B1",
+          "description": "공항 리무진버스 예약과 승차 장소 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/ja-JP/dialogues/airport-transfer.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "ja-dialogues-hotel-book",
+          "title": "료칸에서 다다미방과 침대 객실 선택하기",
+          "level": "A2",
+          "description": "료칸에서 다다미방과 침대 객실 선택하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/hotel-book.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ja-dialogues-hotel-early",
+          "title": "료칸에 일찍 도착해 입실 시간 문의하기",
+          "level": "A2",
+          "description": "료칸에 일찍 도착해 입실 시간 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/hotel-early.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ja-dialogues-hotel-late",
+          "title": "레이트 체크아웃과 객실 연장 신청하기",
+          "level": "B1",
+          "description": "레이트 체크아웃과 객실 연장 신청하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/hotel-late.json",
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ja-dialogues-hotel-laundry",
+          "title": "코인 세탁실에서 세제와 건조기 문의하기",
+          "level": "A2",
+          "description": "코인 세탁실에서 세제와 건조기 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/hotel-laundry.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ja-dialogues-hotel-housekeeping",
+          "title": "객실에서 칫솔과 슬리퍼 요청하기",
+          "level": "A1",
+          "description": "객실에서 칫솔과 슬리퍼 요청하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/hotel-housekeeping.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ja-dialogues-convenience-store",
+          "title": "편의점에서 도시락 데우기",
+          "level": "A1",
+          "description": "편의점에서 도시락 데우기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/convenience-store.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ja-dialogues-laundry-shop",
+          "title": "클리닝 가게에서 셔츠 맡기기",
+          "level": "A2",
+          "description": "클리닝 가게에서 셔츠 맡기기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/laundry-shop.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ja-dialogues-haircut",
+          "title": "미용실에서 앞머리만 다듬기",
+          "level": "A2",
+          "description": "미용실에서 앞머리만 다듬기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/haircut.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ja-dialogues-post-office",
+          "title": "우체국에서 해외 엽서 발송하기",
+          "level": "A2",
+          "description": "우체국에서 해외 엽서 발송하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/post-office.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "ja-dialogues-household-shopping",
+          "title": "드럭스토어에서 휴대용 세면용품 찾기",
+          "level": "A2",
+          "description": "드럭스토어에서 휴대용 세면용품 찾기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ja-JP/dialogues/household-shopping.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "ja-dialogues-family",
+          "title": "가족과 사는 곳 이야기하기",
+          "level": "A1",
+          "description": "가족과 사는 곳 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/ja-JP/dialogues/family.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "ja-dialogues-occupation",
+          "title": "직업과 출근 방식 이야기하기",
+          "level": "A2",
+          "description": "직업과 출근 방식 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/ja-JP/dialogues/occupation.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ja-dialogues-hobby-talk",
+          "title": "영화 감상 취미 이야기하기",
+          "level": "A1",
+          "description": "영화 감상 취미 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/ja-JP/dialogues/hobby-talk.json",
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "ja-dialogues-daily-routine",
+          "title": "도시락과 평일 일과 이야기하기",
+          "level": "A2",
+          "description": "도시락과 평일 일과 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/ja-JP/dialogues/daily-routine.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "ja-dialogues-weekend-plan",
+          "title": "주말 정원 산책 약속 잡기",
+          "level": "B1",
+          "description": "주말 정원 산책 약속 잡기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/ja-JP/dialogues/weekend-plan.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "ja-dialogues-social-smalltalk",
+          "title": "지역 문화 행사에서 처음 만난 사람과 대화하기",
+          "level": "A2",
+          "description": "지역 문화 행사에서 처음 만난 사람과 대화하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ja-JP/dialogues/social-smalltalk.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ja-dialogues-travel-experience",
+          "title": "일본 소도시 여행 경험 이야기하기",
+          "level": "B1",
+          "description": "일본 소도시 여행 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ja-JP/dialogues/travel-experience.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "ja-dialogues-culture-talk",
+          "title": "일본의 대화 방식과 배려 표현 이야기하기",
+          "level": "B2",
+          "description": "일본의 대화 방식과 배려 표현 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ja-JP/dialogues/culture-talk.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ja-dialogues-language-exchange",
+          "title": "일본어 존댓말과 회화 연습하기",
+          "level": "B1",
+          "description": "일본어 존댓말과 회화 연습하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ja-JP/dialogues/language-exchange.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ja-dialogues-keep-in-touch",
+          "title": "라인 연락처를 교환하기",
+          "level": "A2",
+          "description": "라인 연락처를 교환하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ja-JP/dialogues/keep-in-touch.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

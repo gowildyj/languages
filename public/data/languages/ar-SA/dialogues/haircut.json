@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-haircut",
+  "title": "여성 미용실에서 머리 끝부분 다듬기",
+  "level": "A2",
+  "description": "여성 미용실에서 머리 끝부분 다듬기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-haircut-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "مرحبًا، كيف تريدين قص شعركِ؟",
+      "translation": "안녕하세요, 머리를 어떻게 자르고 싶으세요?",
+      "pronunciation": "marḥaban, kayfa turīdīna qaṣṣa shaʿriki?",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-haircut-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أريد قص الأطراف فقط، من فضلكِ.",
+      "translation": "끝부분만 잘라 주세요.",
+      "pronunciation": "urīdu qaṣṣ al-aṭrāf faqaṭ, min faḍliki.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-haircut-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل يناسبكِ سنتيمتران؟",
+      "translation": "2센티미터 정도 괜찮으세요?",
+      "pronunciation": "hal yunāsibuki santīmitrān?",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-haircut-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، أريد الحفاظ على طول شعري.",
+      "translation": "네, 머리 길이를 유지하고 싶어요.",
+      "pronunciation": "naʿam, urīdu al-ḥifāẓ ʿalā ṭūl shaʿrī.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-haircut-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، سأريكِ الطول قبل القص.",
+      "translation": "알겠습니다. 자르기 전에 길이를 보여 드릴게요.",
+      "pronunciation": "ḥasanan, sa-urīki aṭ-ṭūl qabla al-qaṣṣ.",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-haircut-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ممتاز، شكرًا لكِ.",
+      "translation": "좋아요, 감사합니다.",
+      "pronunciation": "mumtāz, shukran laki.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

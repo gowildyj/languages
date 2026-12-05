@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-convenience-store",
+  "title": "동네 식료품점에서 차가운 물 사기",
+  "level": "A1",
+  "description": "동네 식료품점에서 차가운 물 사기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-convenience-store-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "أهلًا، ماذا تريدين؟",
+      "translation": "어서 오세요, 무엇을 원하세요?",
+      "pronunciation": "ahlan, mādhā turīdīn?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-convenience-store-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "زجاجتي ماء، من فضلك.",
+      "translation": "물 두 병 주세요.",
+      "pronunciation": "zujājatay māʾ, min faḍlika.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-convenience-store-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "باردتين أم بدرجة حرارة الغرفة؟",
+      "translation": "차가운 것으로요, 실온으로요?",
+      "pronunciation": "bāridatayn am bidarajat ḥarārat al-ghurfa?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-convenience-store-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "باردتين، من فضلك.",
+      "translation": "차가운 것으로 주세요.",
+      "pronunciation": "bāridatayn, min faḍlika.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-convenience-store-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "تفضلي.",
+      "translation": "여기 있습니다.",
+      "pronunciation": "tafaḍḍalī.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-convenience-store-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "شكرًا لك.",
+      "translation": "감사합니다.",
+      "pronunciation": "shukran laka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

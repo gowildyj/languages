@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-hotel-late",
+  "title": "늦은 비행편 때문에 체크아웃 연장하기",
+  "level": "B1",
+  "description": "늦은 비행편 때문에 체크아웃 연장하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-hotel-late-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "How can I help you today?",
+      "translation": "오늘 무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-late-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Our flight isn't until tonight. Is late checkout available?",
+      "translation": "비행기가 오늘 밤에야 출발해요. 체크아웃을 늦출 수 있나요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-hotel-late-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "What time would you like to check out?",
+      "translation": "몇 시에 체크아웃하고 싶으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-late-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Around three, if possible.",
+      "translation": "가능하면 3시쯤이요.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-hotel-late-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Let me see. We can extend your checkout until two for an additional fee.",
+      "translation": "확인해 볼게요. 추가 요금으로 2시까지 연장할 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-late-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Could you tell me the total charge before I decide?",
+      "translation": "결정하기 전에 총요금을 알려 주시겠어요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-hotel-late-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Of course. Here's the amount, including tax.",
+      "translation": "물론이죠. 세금 포함 금액은 여기 있습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-late-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Thanks. I'll check with my family first.",
+      "translation": "감사합니다. 가족과 먼저 상의할게요.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

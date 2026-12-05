@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-occupation",
+  "title": "직업과 근무 환경 이야기하기",
+  "level": "A2",
+  "description": "직업과 근무 환경 이야기하기 상황에서 자연스러운 일상 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-occupation-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ما طبيعة عملكِ؟",
+      "translation": "어떤 일을 하세요?",
+      "pronunciation": "mā ṭabīʿat ʿamaliki?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-occupation-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أنا مهندسة برمجيات.",
+      "translation": "저는 소프트웨어 엔지니어예요.",
+      "pronunciation": "anā muhandisat barmajiyyāt.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-occupation-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تعملين في شركة؟",
+      "translation": "회사에서 일하세요?",
+      "pronunciation": "hal taʿmalīn fī sharika?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-occupation-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، أعمل في شركة صغيرة.",
+      "translation": "네, 작은 회사에서 일해요.",
+      "pronunciation": "naʿam, aʿmal fī sharika ṣaghīra.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-occupation-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تعملين من المنزل أحيانًا؟",
+      "translation": "가끔 재택근무도 하세요?",
+      "pronunciation": "hal taʿmalīn min al-manzil aḥyānan?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-occupation-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، يومين في الأسبوع.",
+      "translation": "네, 일주일에 이틀이요.",
+      "pronunciation": "naʿam, yawmayn fī al-usbūʿ.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

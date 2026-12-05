@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-keep-in-touch",
+  "title": "메신저 연락처 교환하기",
+  "level": "A2",
+  "description": "메신저 연락처 교환하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "es-dialogues-keep-in-touch-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Me ha encantado conocerte.",
+      "translation": "널 만나서 정말 좋았어.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-keep-in-touch-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "A mí también. ¿Tienes WhatsApp?",
+      "translation": "나도. 왓츠앱 있어?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-keep-in-touch-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, te doy mi número.",
+      "translation": "응, 내 번호를 알려 줄게.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-keep-in-touch-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Genial, te mando un mensaje ahora.",
+      "translation": "좋아, 지금 메시지를 보낼게.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-keep-in-touch-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "A ver si quedamos otro día.",
+      "translation": "다음에 또 만나자.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-keep-in-touch-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Claro, seguimos en contacto.",
+      "translation": "물론이지, 계속 연락하자.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

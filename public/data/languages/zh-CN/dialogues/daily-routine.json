@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-daily-routine",
+  "title": "평일 아침과 출근 일과",
+  "level": "A2",
+  "description": "평일 아침과 출근 일과 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-daily-routine-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "你平时几点起床？",
+      "translation": "평소 몇 시에 일어나요?",
+      "pronunciation": "nǐ píngshí jǐ diǎn qǐchuáng?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ píngshí jǐ diǎn qǐchuáng?"
+      }
+    },
+    {
+      "id": "zh-dialogues-daily-routine-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "工作日六点半左右。",
+      "translation": "평일에는 6시 반쯤이요.",
+      "pronunciation": "gōngzuòrì liù diǎn bàn zuǒyòu.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gōngzuòrì liù diǎn bàn zuǒyòu."
+      }
+    },
+    {
+      "id": "zh-dialogues-daily-routine-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "你在家吃早饭吗？",
+      "translation": "집에서 아침을 먹어요?",
+      "pronunciation": "nǐ zài jiā chī zǎofàn ma?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ zài jiā chī zǎofàn ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-daily-routine-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有时候在路上买豆浆和包子。",
+      "translation": "가끔 가는 길에 두유와 바오쯔를 사요.",
+      "pronunciation": "yǒu shíhou zài lùshang mǎi dòujiāng hé bāozi.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu shíhou zài lùshang mǎi dòujiāng hé bāozi."
+      }
+    },
+    {
+      "id": "zh-dialogues-daily-routine-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "你怎么去公司？",
+      "translation": "회사에 어떻게 가요?",
+      "pronunciation": "nǐ zěnme qù gōngsī?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ zěnme qù gōngsī?"
+      }
+    },
+    {
+      "id": "zh-dialogues-daily-routine-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "坐地铁，大概半个小时。",
+      "translation": "지하철을 타요. 약 30분 걸려요.",
+      "pronunciation": "zuò dìtiě, dàgài bàn ge xiǎoshí.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zuò dìtiě, dàgài bàn ge xiǎoshí."
+      }
+    }
+  ]
+}

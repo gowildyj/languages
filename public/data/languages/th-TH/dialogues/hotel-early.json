@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-hotel-early",
+  "title": "호텔에 일찍 도착해 객실 준비 확인하기",
+  "level": "A2",
+  "description": "호텔에 일찍 도착해 객실 준비 확인하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-hotel-early-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "จองห้องพักไว้แล้วใช่ไหมครับ",
+      "translation": "객실을 예약하셨죠?",
+      "pronunciation": "jɔɔng hɔ̂ng-phák wái lɛ́ɛo châi mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-early-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ใช่ค่ะ มาเร็วกว่าที่คิด เช็กอินตอนนี้ได้ไหมคะ",
+      "translation": "네, 생각보다 일찍 왔어요. 지금 체크인할 수 있나요?",
+      "pronunciation": "châi khâ, maa reo gwàa thîi khít, chék-in dtɔɔn-níi dâi mǎi khá",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-early-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ตอนนี้กำลังทำความสะอาดห้องอยู่ครับ",
+      "translation": "지금 객실을 청소 중입니다.",
+      "pronunciation": "dtɔɔn-níi gam-lang tham khwaam sà-àat hɔ̂ng yùu khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-early-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ห้องจะพร้อมประมาณกี่โมงคะ",
+      "translation": "객실은 몇 시쯤 준비되나요?",
+      "pronunciation": "hɔ̂ng jà phrɔ́ɔm bprà-maan gìi moong khá",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-early-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ถ้าห้องพร้อมแล้วจะแจ้งให้ทราบครับ",
+      "translation": "객실이 준비되면 알려 드리겠습니다.",
+      "pronunciation": "thâa hɔ̂ng phrɔ́ɔm lɛ́ɛo jà jɛ̂ɛng hâi sâap khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-early-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ค่ะ ขอรอที่ล็อบบี้นะคะ",
+      "translation": "네, 로비에서 기다릴게요.",
+      "pronunciation": "dâi khâ, khɔ̌ɔ rɔɔ thîi lɔ́p-bîi ná khá",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

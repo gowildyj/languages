@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-daily-routine",
+  "title": "출근 전 아침 일과 이야기하기",
+  "level": "A2",
+  "description": "출근 전 아침 일과 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-daily-routine-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "What time do you usually get up?",
+      "translation": "보통 몇 시에 일어나세요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-daily-routine-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Around six thirty on weekdays.",
+      "translation": "평일에는 6시 반쯤이요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-daily-routine-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Do you eat breakfast before work?",
+      "translation": "출근 전에 아침을 먹어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-daily-routine-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes, usually oatmeal and coffee.",
+      "translation": "네, 보통 오트밀과 커피요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-daily-routine-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "How do you get to work?",
+      "translation": "어떻게 출근하세요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-daily-routine-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I take the train. It takes about half an hour.",
+      "translation": "기차를 타요. 약 30분 걸려요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

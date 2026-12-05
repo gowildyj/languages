@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-post-office",
+  "title": "우체국에서 해외 소포 배송비 알아보기",
+  "level": "A2",
+  "description": "우체국에서 해외 소포 배송비 알아보기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-post-office-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Здравствуйте, куда отправляете посылку?",
+      "translation": "안녕하세요, 소포를 어디로 보내시나요?",
+      "pronunciation": "zdrávstvuyte, kudá otpravlyáyete posýlku?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-post-office-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "В Южную Корею.",
+      "translation": "한국으로요.",
+      "pronunciation": "v Yúzhnuyu Koréyu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-post-office-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Что внутри?",
+      "translation": "안에 무엇이 있나요?",
+      "pronunciation": "shto vnutrí?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-post-office-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Книги. Можно отправить с отслеживанием?",
+      "translation": "책이에요. 배송 추적이 가능한 방법으로 보낼 수 있나요?",
+      "pronunciation": "knígi. mózhno otprávit' s otslézhivaniyem?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-post-office-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Проверим доступные варианты отправки.",
+      "translation": "가능한 발송 방법을 확인해 봅시다.",
+      "pronunciation": "provérim dostúpnyye variánty otprávki.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-post-office-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Спасибо. Скажите, пожалуйста, сколько это стоит.",
+      "translation": "감사합니다. 비용이 얼마인지 알려 주세요.",
+      "pronunciation": "spasíbo. skazhíte, pozháluysta, skól'ko éto stóit.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

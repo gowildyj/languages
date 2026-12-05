@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-rail-ticket",
+  "title": "고속철도 승차권 구매하기",
+  "level": "A2",
+  "description": "고속철도 승차권 구매하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-rail-ticket-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "إلى أين تريدين الذهاب؟",
+      "translation": "어디로 가시겠어요?",
+      "pronunciation": "ilā ayna turīdīna adh-dhahāb?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-rail-ticket-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أريد تذكرة قطار إلى المدينة المنورة.",
+      "translation": "메디나행 기차표를 원해요.",
+      "pronunciation": "urīdu tadhkirat qiṭār ilā al-madīna al-munawwara.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-rail-ticket-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ذهاب فقط أم ذهاب وإياب؟",
+      "translation": "편도인가요, 왕복인가요?",
+      "pronunciation": "dhahāb faqaṭ am dhahāb wa-iyāb?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-rail-ticket-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ذهاب فقط، غدًا صباحًا.",
+      "translation": "편도요, 내일 아침으로요.",
+      "pronunciation": "dhahāb faqaṭ, ghadan ṣabāḥan.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-rail-ticket-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل يناسبكِ قطار الساعة العاشرة؟",
+      "translation": "10시 열차가 괜찮으세요?",
+      "pronunciation": "hal yunāsibuki qiṭār as-sāʿa al-ʿāshira?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-rail-ticket-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، أريد مقعدًا بجانب النافذة.",
+      "translation": "네, 창가 자리를 원해요.",
+      "pronunciation": "naʿam, urīdu maqʿadan bijānib an-nāfidha.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

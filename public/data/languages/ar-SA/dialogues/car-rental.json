@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-car-rental",
+  "title": "렌터카 보증금과 주행 거리 확인하기",
+  "level": "B1",
+  "description": "렌터카 보증금과 주행 거리 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-car-rental-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل لديكِ حجز مسبق للسيارة؟",
+      "translation": "차량을 미리 예약하셨어요?",
+      "pronunciation": "hal ladayki ḥajz musbaq lis-sayyāra?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-car-rental-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، حجزت سيارة لمدة ثلاثة أيام.",
+      "translation": "네, 사흘 동안 차를 예약했어요.",
+      "pronunciation": "naʿam, ḥajaztu sayyāra limuddat thalāthat ayyām.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-car-rental-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "جيد، دعينا نراجع تفاصيل الحجز.",
+      "translation": "좋습니다. 예약 내용을 확인해 봐요.",
+      "pronunciation": "jayyid, daʿīnā nurājiʿ tafāṣīl al-ḥajz.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-car-rental-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل هناك حد لعدد الكيلومترات التي يمكنني قطعها؟",
+      "translation": "주행할 수 있는 거리 제한이 있나요?",
+      "pronunciation": "hal hunāka ḥadd liʿadad al-kīlūmitrāt allatī yumkinunī qaṭʿuhā?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-car-rental-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هذا يعتمد على الباقة. سأوضح لكِ الحد الموجود في العقد.",
+      "translation": "요금제에 따라 달라요. 계약서에 있는 한도를 설명해 드릴게요.",
+      "pronunciation": "hādhā yaʿtamid ʿalā al-bāqa. sa-uwaḍḍiḥu laki al-ḥadd al-mawjūd fī al-ʿaqd.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-car-rental-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "وما قيمة مبلغ التأمين المسترد؟",
+      "translation": "환불되는 보증금은 얼마인가요?",
+      "pronunciation": "wa-mā qīmat mablagh at-taʾmīn al-mustaradd?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-car-rental-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "المبلغ وشروط إرجاعه مكتوبة هنا.",
+      "translation": "금액과 반환 조건은 여기 적혀 있어요.",
+      "pronunciation": "al-mablagh wa-shurūṭ irjāʿihi maktūba hunā.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-car-rental-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "شكرًا، سأقرأ الشروط قبل التوقيع.",
+      "translation": "감사합니다. 서명 전에 조건을 읽어 볼게요.",
+      "pronunciation": "shukran, sa-aqraʾ ash-shurūṭ qabla at-tawqīʿ.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

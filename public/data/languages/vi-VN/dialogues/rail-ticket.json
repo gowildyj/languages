@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-rail-ticket",
+  "title": "다낭행 기차 좌석 구매하기",
+  "level": "A2",
+  "description": "다낭행 기차 좌석 구매하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-rail-ticket-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị muốn đi đâu ạ?",
+      "translation": "어디로 가시나요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-rail-ticket-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Cho tôi một vé tàu đi Đà Nẵng.",
+      "translation": "다낭행 기차표 한 장 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-rail-ticket-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị muốn đi ngày nào?",
+      "translation": "어느 날 출발하시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-rail-ticket-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ngày mai. Có chuyến buổi sáng không anh?",
+      "translation": "내일이요. 오전 열차가 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-rail-ticket-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Có ạ. Chị muốn ghế ngồi hay giường nằm?",
+      "translation": "네, 좌석으로 드릴까요, 침대로 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-rail-ticket-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Cho tôi ghế ngồi mềm điều hòa nhé.",
+      "translation": "에어컨이 있는 푹신한 좌석으로 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

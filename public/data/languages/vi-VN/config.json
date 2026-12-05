@@ -715,6 +715,281 @@
           "themes": [
             "delivery"
           ]
+        },
+        {
+          "id": "vi-dialogues-rail-ticket",
+          "title": "다낭행 기차 좌석 구매하기",
+          "level": "A2",
+          "description": "다낭행 기차 좌석 구매하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/rail-ticket.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "vi-dialogues-bus-stop",
+          "title": "시내버스에서 시장 정류장 확인하기",
+          "level": "A1",
+          "description": "시내버스에서 시장 정류장 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/bus-stop.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "vi-dialogues-transit-card",
+          "title": "지하철 승차권과 일일권 문의하기",
+          "level": "A2",
+          "description": "지하철 승차권과 일일권 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/transit-card.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "vi-dialogues-car-rental",
+          "title": "기사 포함 차량과 대여 비용 문의하기",
+          "level": "B1",
+          "description": "기사 포함 차량과 대여 비용 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/car-rental.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "vi-dialogues-airport-transfer",
+          "title": "새벽 공항 픽업 차량 예약하기",
+          "level": "B1",
+          "description": "새벽 공항 픽업 차량 예약하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/airport-transfer.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "vi-dialogues-hotel-book",
+          "title": "리조트에서 트윈룸과 발코니 문의하기",
+          "level": "A2",
+          "description": "리조트에서 트윈룸과 발코니 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/hotel-book.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "vi-dialogues-hotel-early",
+          "title": "호텔에 오전 도착 후 입실 문의하기",
+          "level": "A2",
+          "description": "호텔에 오전 도착 후 입실 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/hotel-early.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "vi-dialogues-hotel-late",
+          "title": "늦은 체크아웃이 불가능할 때 대안 찾기",
+          "level": "B1",
+          "description": "늦은 체크아웃이 불가능할 때 대안 찾기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/hotel-late.json",
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "vi-dialogues-hotel-laundry",
+          "title": "호텔 세탁물 무게당 요금 문의하기",
+          "level": "A2",
+          "description": "호텔 세탁물 무게당 요금 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/hotel-laundry.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "vi-dialogues-hotel-housekeeping",
+          "title": "객실 청소와 쓰레기 수거 요청하기",
+          "level": "A1",
+          "description": "객실 청소와 쓰레기 수거 요청하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/hotel-housekeeping.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "vi-dialogues-convenience-store",
+          "title": "편의점에서 음식 데워 달라고 요청하기",
+          "level": "A1",
+          "description": "편의점에서 음식 데워 달라고 요청하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/convenience-store.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "vi-dialogues-laundry-shop",
+          "title": "동네 세탁소에서 무게당 가격 문의하기",
+          "level": "A2",
+          "description": "동네 세탁소에서 무게당 가격 문의하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/laundry-shop.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "vi-dialogues-haircut",
+          "title": "미용실에서 샴푸와 드라이 요청하기",
+          "level": "A2",
+          "description": "미용실에서 샴푸와 드라이 요청하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/haircut.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "vi-dialogues-post-office",
+          "title": "우체국에서 한국으로 책 보내기",
+          "level": "A2",
+          "description": "우체국에서 한국으로 책 보내기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/post-office.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "vi-dialogues-household-shopping",
+          "title": "마트에서 모기 기피제 구매하기",
+          "level": "A2",
+          "description": "마트에서 모기 기피제 구매하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/household-shopping.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "vi-dialogues-family",
+          "title": "가족과 사는 곳 이야기하기",
+          "level": "A1",
+          "description": "가족과 사는 곳 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/family.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "vi-dialogues-occupation",
+          "title": "직업과 근무 시간 이야기하기",
+          "level": "A2",
+          "description": "직업과 근무 시간 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/occupation.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "vi-dialogues-hobby-talk",
+          "title": "커피와 독서 취미 이야기하기",
+          "level": "A1",
+          "description": "커피와 독서 취미 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/hobby-talk.json",
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "vi-dialogues-daily-routine",
+          "title": "평일 아침 식사와 출근 이야기하기",
+          "level": "A2",
+          "description": "평일 아침 식사와 출근 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/daily-routine.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "vi-dialogues-weekend-plan",
+          "title": "주말 카페와 서점 방문 약속",
+          "level": "B1",
+          "description": "주말 카페와 서점 방문 약속 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/weekend-plan.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "vi-dialogues-social-smalltalk",
+          "title": "커피 모임에서 현지인과 친해지기",
+          "level": "A2",
+          "description": "커피 모임에서 현지인과 친해지기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/vi-VN/dialogues/social-smalltalk.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "vi-dialogues-travel-experience",
+          "title": "호이안 여행 경험 이야기하기",
+          "level": "B1",
+          "description": "호이안 여행 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/vi-VN/dialogues/travel-experience.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "vi-dialogues-culture-talk",
+          "title": "베트남 호칭과 인간관계 이야기하기",
+          "level": "B2",
+          "description": "베트남 호칭과 인간관계 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/vi-VN/dialogues/culture-talk.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "vi-dialogues-language-exchange",
+          "title": "베트남어 성조와 지역별 발음 연습하기",
+          "level": "B1",
+          "description": "베트남어 성조와 지역별 발음 연습하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/vi-VN/dialogues/language-exchange.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "vi-dialogues-keep-in-touch",
+          "title": "잘로 연락처 교환하고 다시 만나기",
+          "level": "A2",
+          "description": "잘로 연락처 교환하고 다시 만나기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/vi-VN/dialogues/keep-in-touch.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

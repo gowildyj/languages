@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-haircut",
+  "title": "미용실에서 사진으로 커트 스타일 설명하기",
+  "level": "A2",
+  "description": "미용실에서 사진으로 커트 스타일 설명하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-haircut-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "วันนี้อยากตัดผมแบบไหนครับ",
+      "translation": "오늘 어떤 스타일로 머리를 자르고 싶으세요?",
+      "pronunciation": "wan-níi yàak dtàt phǒm bɛ̀ɛp nǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-haircut-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอแบบในรูปนี้ค่ะ",
+      "translation": "이 사진처럼 해 주세요.",
+      "pronunciation": "khɔ̌ɔ bɛ̀ɛp nai rûup níi khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-haircut-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ตัดสั้นประมาณนี้เลยไหมครับ",
+      "translation": "이 정도로 짧게 자를까요?",
+      "pronunciation": "dtàt sân bprà-maan níi loei mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-haircut-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอยาวกว่านี้นิดนึงค่ะ",
+      "translation": "이것보다 조금 길게 해 주세요.",
+      "pronunciation": "khɔ̌ɔ yaao gwàa níi nít nʉng khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-haircut-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ เดี๋ยวให้ดูความยาวก่อนตัดนะครับ",
+      "translation": "네, 자르기 전에 길이를 보여 드릴게요.",
+      "pronunciation": "dâi khráp, dǐao hâi duu khwaam-yaao kɔ̀ɔn dtàt ná khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-haircut-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ดีเลยค่ะ ขอบคุณค่ะ",
+      "translation": "좋아요, 감사합니다.",
+      "pronunciation": "dii loei khâ, khɔ̀ɔp-khun khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

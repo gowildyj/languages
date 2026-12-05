@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-transit-card",
+  "title": "지하철 교통카드 구매와 충전하기",
+  "level": "A2",
+  "description": "지하철 교통카드 구매와 충전하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-transit-card-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вам нужна помощь с автоматом?",
+      "translation": "발권기 사용에 도움이 필요하세요?",
+      "pronunciation": "vam nuzhná pómoshch' s avtomátom?",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-transit-card-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, я хочу купить транспортную карту.",
+      "translation": "네, 교통카드를 구매하고 싶어요.",
+      "pronunciation": "da, ya khochú kupít' transpórtnuyu kártu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-transit-card-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Выберите тип карты на экране.",
+      "translation": "화면에서 카드 종류를 선택하세요.",
+      "pronunciation": "výberite tip kárty na ekráne.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-transit-card-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Можно сразу пополнить баланс?",
+      "translation": "바로 잔액을 충전할 수 있나요?",
+      "pronunciation": "mózhno srázu popolnít' baláns?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-transit-card-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, проверьте доступные способы оплаты.",
+      "translation": "네, 가능한 결제 수단을 확인하세요.",
+      "pronunciation": "da, provér'te dostúpnyye spósoby opláty.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-transit-card-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Понятно, большое спасибо.",
+      "translation": "알겠습니다, 정말 감사합니다.",
+      "pronunciation": "ponyátno, bol'shóye spasíbo.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

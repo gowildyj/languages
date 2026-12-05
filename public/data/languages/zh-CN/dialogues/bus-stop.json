@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-bus-stop",
+  "title": "버스에서 시장에 가는지 묻기",
+  "level": "A1",
+  "description": "버스에서 시장에 가는지 묻기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-bus-stop-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "您好，您去哪儿？",
+      "translation": "안녕하세요, 어디로 가세요?",
+      "pronunciation": "nín hǎo, nín qù nǎr?",
+      "speaker": "기사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, nín qù nǎr?"
+      }
+    },
+    {
+      "id": "zh-dialogues-bus-stop-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "这辆车到菜市场吗？",
+      "translation": "이 버스는 시장에 가나요?",
+      "pronunciation": "zhè liàng chē dào càishìchǎng ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhè liàng chē dào càishìchǎng ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-bus-stop-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "到，还有三站。",
+      "translation": "네, 세 정거장 남았어요.",
+      "pronunciation": "dào, hái yǒu sān zhàn.",
+      "speaker": "기사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dào, hái yǒu sān zhàn."
+      }
+    },
+    {
+      "id": "zh-dialogues-bus-stop-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "到了能提醒我一下吗？",
+      "translation": "도착하면 저에게 알려 주실 수 있나요?",
+      "pronunciation": "dào le néng tíxǐng wǒ yíxià ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dào le néng tíxǐng wǒ yíxià ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-bus-stop-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "行，您先坐吧。",
+      "translation": "네, 먼저 앉으세요.",
+      "pronunciation": "xíng, nín xiān zuò ba.",
+      "speaker": "기사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xíng, nín xiān zuò ba."
+      }
+    },
+    {
+      "id": "zh-dialogues-bus-stop-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "谢谢师傅。",
+      "translation": "감사합니다, 기사님.",
+      "pronunciation": "xièxie shīfu.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xièxie shīfu."
+      }
+    }
+  ]
+}

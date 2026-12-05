@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-travel-experience",
+  "title": "안달루시아 여행 경험 이야기하기",
+  "level": "B1",
+  "description": "안달루시아 여행 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "es-dialogues-travel-experience-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Qué tal te fue por Andalucía?",
+      "translation": "안달루시아 여행은 어땠어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-travel-experience-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Me encantó Granada, especialmente sus calles antiguas.",
+      "translation": "그라나다가 정말 좋았어. 특히 오래된 거리들이.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-travel-experience-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Pudiste visitar todo lo que querías?",
+      "translation": "가고 싶었던 곳을 모두 방문했어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-travel-experience-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "No, dejé algunas cosas para otro viaje.",
+      "translation": "아니, 몇 가지는 다음 여행을 위해 남겨 뒀어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-travel-experience-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Por falta de tiempo?",
+      "translation": "시간이 부족했어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-travel-experience-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "En parte, pero también quería disfrutar sin prisas.",
+      "translation": "어느 정도는 그래. 하지만 서두르지 않고 즐기고 싶기도 했어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-travel-experience-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Es una buena forma de viajar.",
+      "translation": "좋은 여행 방식이네.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-travel-experience-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sí, la próxima vez me gustaría conocer más pueblos pequeños.",
+      "translation": "응, 다음에는 작은 마을들을 더 알아보고 싶어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

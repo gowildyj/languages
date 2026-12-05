@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-travel-experience",
+  "title": "사우디아라비아 여행 경험 이야기하기",
+  "level": "B1",
+  "description": "사우디아라비아 여행 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-travel-experience-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ما أجمل ذكرى لديكِ من الرحلة؟",
+      "translation": "여행에서 가장 아름다운 추억은 무엇인가요?",
+      "pronunciation": "mā ajmal dhikrā ladayki min ar-riḥla?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-travel-experience-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "أعجبتني البيوت القديمة في جدة التاريخية.",
+      "translation": "제다 역사 지구의 오래된 집들이 마음에 들었어요.",
+      "pronunciation": "aʿjabatnī al-buyūt al-qadīma fī Jidda at-tārīkhiyya.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-travel-experience-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل تجولتِ هناك مع مرشد؟",
+      "translation": "가이드와 함께 둘러보셨어요?",
+      "pronunciation": "hal tajawwalti hunāka maʿa murshid?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-travel-experience-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، وشرح لنا تاريخ بعض المباني.",
+      "translation": "네, 일부 건물의 역사를 설명해 주셨어요.",
+      "pronunciation": "naʿam, wa-sharaḥa lanā tārīkh baʿḍ al-mabānī.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-travel-experience-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل كان لديكِ وقت لزيارة السوق؟",
+      "translation": "시장을 방문할 시간도 있었어요?",
+      "pronunciation": "hal kāna ladayki waqt liziyārat as-sūq?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-travel-experience-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، اشتريت بعض التوابل وتحدثت مع أصحاب المحلات.",
+      "translation": "네, 향신료를 조금 사고 상점 주인들과 이야기했어요.",
+      "pronunciation": "naʿam, ishtaraytu baʿḍ at-tawābil wa-taḥaddathtu maʿa aṣḥāb al-maḥallāt.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-travel-experience-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "يبدو أنكِ استمتعتِ بالتجربة.",
+      "translation": "즐거운 경험을 하신 것 같네요.",
+      "pronunciation": "yabdū annaki istamtaʿti bit-tajriba.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-travel-experience-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "بالتأكيد، أتمنى أن أعود وأقضي وقتًا أطول هناك.",
+      "translation": "물론이죠. 다시 가서 더 오래 머물고 싶어요.",
+      "pronunciation": "bit-taʾkīd, atamannā an aʿūda wa-aqḍiya waqtan aṭwal hunāka.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

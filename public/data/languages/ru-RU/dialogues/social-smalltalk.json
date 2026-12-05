@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-social-smalltalk",
+  "title": "책 모임에서 새로운 사람과 대화하기",
+  "level": "A2",
+  "description": "책 모임에서 새로운 사람과 대화하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "ru-dialogues-social-smalltalk-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ты впервые на этой встрече?",
+      "translation": "이 모임에 처음 와?",
+      "pronunciation": "ty vpervýye na étoy vstréche?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-social-smalltalk-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, я узнала о ней от подруги.",
+      "translation": "응, 친구를 통해 알게 됐어.",
+      "pronunciation": "da, ya uznála o ney ot podrúgi.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-social-smalltalk-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Тебе здесь нравится?",
+      "translation": "여기 마음에 들어?",
+      "pronunciation": "tebé zdes' nrávitsya?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-social-smalltalk-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, интересно слушать разные мнения о книгах.",
+      "translation": "응, 책에 대한 다양한 의견을 듣는 게 재미있어.",
+      "pronunciation": "da, interésno slúshat' ráznyye mnéniya o knígakh.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-social-smalltalk-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Мы встречаемся раз в месяц.",
+      "translation": "우리는 한 달에 한 번 만나.",
+      "pronunciation": "my vstrecháyemsya raz v mésyats.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-social-smalltalk-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Здорово, я постараюсь прийти в следующий раз.",
+      "translation": "좋아, 다음에도 와 보려고 할게.",
+      "pronunciation": "zdórovo, ya postaráyus' priytí v sléduyushchiy raz.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

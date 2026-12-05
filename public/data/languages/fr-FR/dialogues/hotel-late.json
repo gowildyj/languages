@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-hotel-late",
+  "title": "체크아웃 연장과 추가 요금 확인하기",
+  "level": "B1",
+  "description": "체크아웃 연장과 추가 요금 확인하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-hotel-late-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bonjour, que puis-je faire pour vous ?",
+      "translation": "안녕하세요, 무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hotel-late-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je voudrais savoir s'il est possible de rendre la chambre un peu plus tard.",
+      "translation": "객실을 조금 늦게 비울 수 있는지 알고 싶어요.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-hotel-late-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "À quelle heure souhaiteriez-vous partir ?",
+      "translation": "몇 시에 떠나고 싶으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hotel-late-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vers quatorze heures, car mon train part en fin d'après-midi.",
+      "translation": "기차가 늦은 오후에 출발해서 오후 2시쯤이요.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-hotel-late-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Nous devons vérifier les arrivées prévues aujourd'hui.",
+      "translation": "오늘 도착 예정인 투숙객을 확인해야 해요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hotel-late-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "D'accord. Y aurait-il un supplément si c'est possible ?",
+      "translation": "네. 가능하다면 추가 요금이 있나요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-hotel-late-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je vous indiquerai le tarif avant de confirmer le départ tardif.",
+      "translation": "늦은 체크아웃을 확정하기 전에 요금을 알려 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hotel-late-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Parfait, merci. Je préfère connaître le prix à l'avance.",
+      "translation": "좋습니다. 미리 가격을 알고 싶어요.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

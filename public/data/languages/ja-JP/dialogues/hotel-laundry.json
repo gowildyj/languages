@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-hotel-laundry",
+  "title": "코인 세탁실에서 세제와 건조기 문의하기",
+  "level": "A2",
+  "description": "코인 세탁실에서 세제와 건조기 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-hotel-laundry-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "コインランドリーをお探しですか。",
+      "translation": "코인 세탁실을 찾으세요?",
+      "pronunciation": "koin randorī o osagashi desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-laundry-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、洗剤は自分で用意するんですか。",
+      "translation": "네, 세제는 직접 준비해야 하나요?",
+      "pronunciation": "hai, senzai wa jibun de yōi suru n desu ka.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-hotel-laundry-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "この洗濯機は洗剤が自動で入ります。",
+      "translation": "이 세탁기는 세제가 자동으로 들어갑니다.",
+      "pronunciation": "kono sentakuki wa senzai ga jidō de hairimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-laundry-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "乾燥機もありますか。",
+      "translation": "건조기도 있나요?",
+      "pronunciation": "kansōki mo arimasu ka.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-hotel-laundry-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、隣にあります。",
+      "translation": "네, 옆에 있습니다.",
+      "pronunciation": "hai, tonari ni arimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-laundry-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "わかりました。ありがとうございます。",
+      "translation": "알겠습니다. 감사합니다.",
+      "pronunciation": "wakarimashita. arigatō gozaimasu.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

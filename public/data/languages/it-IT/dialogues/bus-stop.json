@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-bus-stop",
+  "title": "버스 승차 후 표 사용 방법 묻기",
+  "level": "A1",
+  "description": "버스 승차 후 표 사용 방법 묻기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-bus-stop-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Buongiorno, ha il biglietto?",
+      "translation": "안녕하세요, 승차권이 있으세요?",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-bus-stop-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sì, eccolo.",
+      "translation": "네, 여기요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-bus-stop-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "È un biglietto cartaceo?",
+      "translation": "종이 승차권인가요?",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-bus-stop-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sì. Dove lo devo convalidare?",
+      "translation": "네. 어디서 개찰해야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-bus-stop-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Nella macchinetta qui accanto.",
+      "translation": "바로 옆 기기에서요.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-bus-stop-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Grazie mille.",
+      "translation": "정말 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

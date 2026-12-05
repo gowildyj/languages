@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-hotel-laundry",
+  "title": "호텔 셀프 세탁기와 건조기 이용하기",
+  "level": "A2",
+  "description": "호텔 셀프 세탁기와 건조기 이용하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-hotel-laundry-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，请问有什么需要？",
+      "translation": "안녕하세요, 무엇이 필요하세요?",
+      "pronunciation": "nín hǎo, qǐngwèn yǒu shénme xūyào?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, qǐngwèn yǒu shénme xūyào?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-laundry-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "酒店有自助洗衣房吗？",
+      "translation": "호텔에 셀프 세탁실이 있나요?",
+      "pronunciation": "jiǔdiàn yǒu zìzhù xǐyīfáng ma?",
+      "speaker": "투숙객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiǔdiàn yǒu zìzhù xǐyīfáng ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-laundry-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有，在三楼，洗衣机和烘干机都有。",
+      "translation": "네, 3층에 세탁기와 건조기가 모두 있어요.",
+      "pronunciation": "yǒu, zài sān lóu, xǐyījī hé hōnggānjī dōu yǒu.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu, zài sān lóu, xǐyījī hé hōnggānjī dōu yǒu."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-laundry-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "需要自己带洗衣液吗？",
+      "translation": "세탁 세제를 직접 가져가야 하나요?",
+      "pronunciation": "xūyào zìjǐ dài xǐyīyè ma?",
+      "speaker": "투숙객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xūyào zìjǐ dài xǐyīyè ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-laundry-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "不用，洗衣房里有。",
+      "translation": "아니요, 세탁실에 있어요.",
+      "pronunciation": "bú yòng, xǐyīfáng lǐ yǒu.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bú yòng, xǐyīfáng lǐ yǒu."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-laundry-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好的，请问是免费使用的吗？",
+      "translation": "네, 무료로 이용할 수 있나요?",
+      "pronunciation": "hǎo de, qǐngwèn shì miǎnfèi shǐyòng de ma?",
+      "speaker": "투숙객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, qǐngwèn shì miǎnfèi shǐyòng de ma?"
+      }
+    }
+  ]
+}

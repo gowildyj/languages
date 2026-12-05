@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-bus-stop",
+  "title": "버스에서 하차할 정류장 묻기",
+  "level": "A1",
+  "description": "버스에서 하차할 정류장 묻기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-bus-stop-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "จะไปไหนครับ",
+      "translation": "어디로 가세요?",
+      "pronunciation": "jà pai nǎi khráp",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-bus-stop-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "รถคันนี้ผ่านตลาดไหมคะ",
+      "translation": "이 버스는 시장을 지나가나요?",
+      "pronunciation": "rót khan níi phàan dtà-làat mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-bus-stop-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ผ่านครับ อีกสามป้าย",
+      "translation": "지나가요. 세 정류장 남았어요.",
+      "pronunciation": "phàan khráp, ìik sǎam bpâai",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-bus-stop-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ถึงแล้วช่วยบอกด้วยนะคะ",
+      "translation": "도착하면 알려 주세요.",
+      "pronunciation": "thʉ̌ng lɛ́ɛo chûai bɔ̀ɔk dûai ná khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-bus-stop-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ได้ครับ",
+      "translation": "네.",
+      "pronunciation": "dâi khráp",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-bus-stop-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ขอบคุณค่ะ",
+      "translation": "감사합니다.",
+      "pronunciation": "khɔ̀ɔp-khun khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

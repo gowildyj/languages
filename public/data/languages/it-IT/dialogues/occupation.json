@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-occupation",
+  "title": "직업과 근무 환경 이야기하기",
+  "level": "A2",
+  "description": "직업과 근무 환경 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "it-dialogues-occupation-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Che lavoro fai?",
+      "translation": "무슨 일을 해?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-occupation-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sono insegnante di inglese.",
+      "translation": "영어 교사야.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-occupation-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Insegni a scuola?",
+      "translation": "학교에서 가르쳐?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-occupation-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No, in una scuola di lingue.",
+      "translation": "아니, 어학원에서.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-occupation-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Lavori anche la sera?",
+      "translation": "저녁에도 일해?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-occupation-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, due volte alla settimana.",
+      "translation": "응, 일주일에 두 번.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-laundry-shop",
+  "title": "프레싱에서 코트 세탁 맡기기",
+  "level": "A2",
+  "description": "프레싱에서 코트 세탁 맡기기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-laundry-shop-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, qu'est-ce que je peux faire pour vous ?",
+      "translation": "안녕하세요, 무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-laundry-shop-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Je voudrais faire nettoyer ce manteau.",
+      "translation": "이 코트를 세탁하고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-laundry-shop-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Je vais regarder l'étiquette d'entretien.",
+      "translation": "세탁 표시를 확인할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-laundry-shop-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous pouvez enlever cette tache aussi ?",
+      "translation": "이 얼룩도 제거할 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-laundry-shop-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Je vais voir ce qui est possible, sans abîmer le tissu.",
+      "translation": "옷감을 손상시키지 않고 가능한지 확인할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-laundry-shop-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Merci. Je peux le récupérer quand ?",
+      "translation": "감사합니다. 언제 찾을 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

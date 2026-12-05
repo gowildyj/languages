@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-laundry-shop",
+  "title": "세탁소에서 세탁물 맡기기",
+  "level": "A2",
+  "description": "세탁소에서 세탁물 맡기기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-laundry-shop-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "What can I do for you?",
+      "translation": "무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-laundry-shop-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I'd like to drop off a bag of laundry.",
+      "translation": "세탁물 한 봉지를 맡기고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-laundry-shop-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Do you want everything washed and dried?",
+      "translation": "전부 세탁하고 건조할까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-laundry-shop-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes, but please don't tumble-dry this sweater.",
+      "translation": "네, 하지만 이 스웨터는 건조기에 넣지 말아 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-laundry-shop-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Okay, we'll keep it separate. Here's the price.",
+      "translation": "네, 따로 처리하겠습니다. 가격은 여기 있습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-laundry-shop-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Great. When can I pick everything up?",
+      "translation": "좋아요. 언제 찾을 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

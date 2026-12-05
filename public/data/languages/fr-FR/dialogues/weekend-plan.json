@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-weekend-plan",
+  "title": "일요일 벼룩시장 방문 계획",
+  "level": "B1",
+  "description": "일요일 벼룩시장 방문 계획 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-weekend-plan-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tu as prévu quelque chose dimanche ?",
+      "translation": "일요일에 계획 있어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-weekend-plan-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "J'aimerais aller faire un tour au marché aux puces.",
+      "translation": "벼룩시장에 가 보고 싶어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-weekend-plan-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bonne idée, je cherche une vieille lampe.",
+      "translation": "좋은 생각이야. 난 오래된 램프를 찾고 있어.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-weekend-plan-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "On pourrait y aller le matin, avant qu'il y ait trop de monde.",
+      "translation": "너무 붐비기 전에 오전에 가면 좋겠어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-weekend-plan-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ça te va si on se retrouve à neuf heures ?",
+      "translation": "9시에 만나면 괜찮아?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-weekend-plan-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, mais je dois rentrer avant midi.",
+      "translation": "응, 하지만 정오 전에 돌아가야 해.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-weekend-plan-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Pas de problème, on prendra un café sur place.",
+      "translation": "문제없어, 거기서 커피 한잔하자.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-weekend-plan-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Parfait, je t'envoie le lieu de rendez-vous.",
+      "translation": "좋아, 만날 장소를 보내 줄게.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-family",
+  "title": "가족과 사는 곳 이야기하기",
+  "level": "A1",
+  "description": "가족과 사는 곳 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-family-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ご兄弟はいますか。",
+      "translation": "형제자매가 있으세요?",
+      "pronunciation": "gokyōdai wa imasu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-family-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい、弟が一人います。",
+      "translation": "네, 남동생이 한 명 있어요.",
+      "pronunciation": "hai, otōto ga hitori imasu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-family-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "弟さんも東京に住んでいますか。",
+      "translation": "남동생분도 도쿄에 사세요?",
+      "pronunciation": "otōtosan mo Tōkyō ni sunde imasu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-family-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "いいえ、大阪に住んでいます。",
+      "translation": "아니요, 오사카에 살아요.",
+      "pronunciation": "iie, Ōsaka ni sunde imasu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-family-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "よく会いますか。",
+      "translation": "자주 만나세요?",
+      "pronunciation": "yoku aimasu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-family-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "年に二、三回会います。",
+      "translation": "일 년에 두세 번 만나요.",
+      "pronunciation": "nen ni ni, sankai aimasu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

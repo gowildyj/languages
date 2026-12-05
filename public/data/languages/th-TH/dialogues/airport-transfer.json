@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-airport-transfer",
+  "title": "호텔에서 공항행 밴 예약하기",
+  "level": "B1",
+  "description": "호텔에서 공항행 밴 예약하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-airport-transfer-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ต้องการจองรถไปสนามบินไหมครับ",
+      "translation": "공항행 차량을 예약하시겠어요?",
+      "pronunciation": "dtɔ̂ng-gaan jɔɔng rót pai sà-nǎam-bin mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-airport-transfer-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ค่ะ พวกเรามีสี่คนแล้วก็มีกระเป๋าใบใหญ่สี่ใบ",
+      "translation": "네, 네 명이고 큰 여행 가방 네 개가 있어요.",
+      "pronunciation": "khâ, phûak-rao mii sìi khon lɛ́ɛo kɔ̂ɔ mii grà-pǎo bai yài sìi bai",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-airport-transfer-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "แนะนำให้จองรถตู้ครับ",
+      "translation": "밴을 예약하는 것을 추천합니다.",
+      "pronunciation": "nɛ́-nam hâi jɔɔng rót-dtûu khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-airport-transfer-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอทราบราคาทั้งหมดก่อนจองได้ไหมคะ",
+      "translation": "예약하기 전에 총가격을 알 수 있을까요?",
+      "pronunciation": "khɔ̌ɔ sâap raa-khaa tháng-mòt kɔ̀ɔn jɔɔng dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-airport-transfer-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ได้ครับ ไปสนามบินไหนครับ",
+      "translation": "네, 어느 공항으로 가세요?",
+      "pronunciation": "dâi khráp, pai sà-nǎam-bin nǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-airport-transfer-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ไปสุวรรณภูมิค่ะ ราคานี้รวมค่าทางด่วนไหมคะ",
+      "translation": "수완나품 공항이요. 이 가격은 고속도로 통행료를 포함하나요?",
+      "pronunciation": "pai sù-wan-ná-phuum khâ, raa-khaa níi ruam khâa thaang-dùan mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-airport-transfer-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เดี๋ยวผมจะเช็กให้ชัดเจนก่อนครับ",
+      "translation": "확실하게 확인해 드릴게요.",
+      "pronunciation": "dǐao phǒm jà chék hâi chát-jeen kɔ̀ɔn khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-airport-transfer-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ดีเลยค่ะ รบกวนแจ้งจุดรับด้วยนะคะ",
+      "translation": "좋아요. 픽업 장소도 알려 주세요.",
+      "pronunciation": "dii loei khâ, róp-guan jɛ̂ɛng jùt ráp dûai ná khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

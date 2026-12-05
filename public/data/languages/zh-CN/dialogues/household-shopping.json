@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-household-shopping",
+  "title": "마트에서 휴대용 물티슈 구매하기",
+  "level": "A2",
+  "description": "마트에서 휴대용 물티슈 구매하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-household-shopping-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，需要帮忙吗？",
+      "translation": "안녕하세요, 도움이 필요하세요?",
+      "pronunciation": "nín hǎo, xūyào bāngmáng ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, xūyào bāngmáng ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-household-shopping-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "请问湿巾在哪儿？",
+      "translation": "물티슈는 어디에 있나요?",
+      "pronunciation": "qǐngwèn shījīn zài nǎr?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qǐngwèn shījīn zài nǎr?"
+      }
+    },
+    {
+      "id": "zh-dialogues-household-shopping-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "在日用品区，那边的货架上。",
+      "translation": "생활용품 코너 저쪽 진열대에 있어요.",
+      "pronunciation": "zài rìyòngpǐn qū, nàbian de huòjià shàng.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zài rìyòngpǐn qū, nàbian de huòjià shàng."
+      }
+    },
+    {
+      "id": "zh-dialogues-household-shopping-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有没有小包装的？",
+      "translation": "작은 포장 제품이 있나요?",
+      "pronunciation": "yǒu méiyǒu xiǎo bāozhuāng de?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu méiyǒu xiǎo bāozhuāng de?"
+      }
+    },
+    {
+      "id": "zh-dialogues-household-shopping-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有，您看这个，十片装。",
+      "translation": "네, 이걸 보세요. 열 장 들어 있어요.",
+      "pronunciation": "yǒu, nín kàn zhège, shí piàn zhuāng.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu, nín kàn zhège, shí piàn zhuāng."
+      }
+    },
+    {
+      "id": "zh-dialogues-household-shopping-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，我拿两包。",
+      "translation": "네, 두 팩 살게요.",
+      "pronunciation": "hǎo, wǒ ná liǎng bāo.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, wǒ ná liǎng bāo."
+      }
+    }
+  ]
+}

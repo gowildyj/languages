@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-travel-experience",
+  "title": "프랑스 소도시 여행 경험 이야기하기",
+  "level": "B1",
+  "description": "프랑스 소도시 여행 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "fr-dialogues-travel-experience-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Qu'est-ce que tu as préféré pendant ton voyage ?",
+      "translation": "여행 중 뭐가 가장 좋았어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-travel-experience-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Les petits villages de Provence.",
+      "translation": "프로방스의 작은 마을들.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-travel-experience-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tu as visité beaucoup de villages ?",
+      "translation": "마을을 많이 방문했어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-travel-experience-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Pas vraiment. Je suis restée trois jours au même endroit.",
+      "translation": "그리 많이는 아니야. 같은 곳에 3일 머물렀어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-travel-experience-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Qu'est-ce que tu faisais dans la journée ?",
+      "translation": "낮에는 뭐 했어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-travel-experience-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je me promenais et je déjeunais souvent en terrasse.",
+      "translation": "산책하고 자주 테라스에서 점심을 먹었어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-travel-experience-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ça a dû être reposant.",
+      "translation": "여유로웠겠네.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-travel-experience-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, j'aimerais voyager plus souvent comme ça.",
+      "translation": "응, 앞으로도 이런 여행을 더 자주 하고 싶어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

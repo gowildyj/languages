@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-convenience-store",
+  "title": "동네 슈퍼에서 장바구니 요청하기",
+  "level": "A1",
+  "description": "동네 슈퍼에서 장바구니 요청하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-convenience-store-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Bonjour, vous avez un sac ?",
+      "translation": "안녕하세요, 봉투 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-convenience-store-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Non, un petit sac, s'il vous plaît.",
+      "translation": "아니요, 작은 봉투 하나 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-convenience-store-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "En papier ou réutilisable ?",
+      "translation": "종이봉투와 재사용 봉투 중 어느 쪽이요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-convenience-store-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "En papier, merci.",
+      "translation": "종이봉투로요, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-convenience-store-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Voilà votre sac.",
+      "translation": "여기 봉투입니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-convenience-store-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Merci, bonne journée !",
+      "translation": "감사합니다. 좋은 하루 되세요!",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

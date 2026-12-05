@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-laundry-shop",
+  "title": "셀프 세탁소에서 세제 이용 문의하기",
+  "level": "A2",
+  "description": "셀프 세탁소에서 세제 이용 문의하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-laundry-shop-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hola, ¿necesitas ayuda?",
+      "translation": "안녕하세요, 도움이 필요하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-laundry-shop-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, es la primera vez que uso esta lavandería.",
+      "translation": "네, 이 세탁소는 처음 이용해요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-laundry-shop-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Elige una lavadora según la cantidad de ropa.",
+      "translation": "빨래 양에 맞춰 세탁기를 선택하세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-laundry-shop-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Tengo que traer mi propio detergente?",
+      "translation": "세제를 직접 가져와야 하나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-laundry-shop-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No, estas máquinas lo añaden automáticamente.",
+      "translation": "아니요, 이 기기들은 자동으로 넣어 줘요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-laundry-shop-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vale, ¿cómo se paga?",
+      "translation": "네, 어떻게 결제하나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-daily-routine",
+  "title": "아침 식사와 출근 이야기하기",
+  "level": "A2",
+  "description": "아침 식사와 출근 이야기하기 상황에서 자연스러운 일상 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-daily-routine-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "متى تستيقظين عادة؟",
+      "translation": "보통 언제 일어나세요?",
+      "pronunciation": "matā tastayqiẓīn ʿādatan?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-daily-routine-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "في السادسة والنصف صباحًا.",
+      "translation": "아침 6시 반에요.",
+      "pronunciation": "fī as-sādisa wan-niṣf ṣabāḥan.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-daily-routine-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تتناولين الفطور في المنزل؟",
+      "translation": "집에서 아침을 드세요?",
+      "pronunciation": "hal tatanāwalīn al-fuṭūr fī al-manzil?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-daily-routine-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، عادة أتناول الخبز والجبن.",
+      "translation": "네, 보통 빵과 치즈를 먹어요.",
+      "pronunciation": "naʿam, ʿādatan atanāwal al-khubz wal-jubn.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-daily-routine-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "كيف تذهبين إلى العمل؟",
+      "translation": "어떻게 출근하세요?",
+      "pronunciation": "kayfa tadhhabīn ilā al-ʿamal?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-daily-routine-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أذهب بالسيارة، ويستغرق الطريق نصف ساعة.",
+      "translation": "차로 가고, 30분 걸려요.",
+      "pronunciation": "adhhab bis-sayyāra, wa-yastaghriq aṭ-ṭarīq niṣf sāʿa.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

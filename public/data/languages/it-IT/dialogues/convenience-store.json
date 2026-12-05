@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-convenience-store",
+  "title": "동네 식료품점에서 생수와 봉투 구매하기",
+  "level": "A1",
+  "description": "동네 식료품점에서 생수와 봉투 구매하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-convenience-store-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Buongiorno, desidera?",
+      "translation": "안녕하세요, 무엇을 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-convenience-store-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Due bottigliette d'acqua, per favore.",
+      "translation": "작은 생수 두 병 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-convenience-store-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Naturale o frizzante?",
+      "translation": "일반 물과 탄산수 중 어느 쪽이요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-convenience-store-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Naturale, grazie.",
+      "translation": "일반 물로요, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-convenience-store-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Le serve un sacchetto?",
+      "translation": "봉투 필요하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-convenience-store-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sì, per favore.",
+      "translation": "네, 부탁드립니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

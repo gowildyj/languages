@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-daily-routine",
+  "title": "도시락과 평일 일과 이야기하기",
+  "level": "A2",
+  "description": "도시락과 평일 일과 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-daily-routine-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "平日は何時に起きますか。",
+      "translation": "평일에는 몇 시에 일어나세요?",
+      "pronunciation": "heijitsu wa nanji ni okimasu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-daily-routine-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "六時半ごろ起きます。",
+      "translation": "6시 반쯤 일어나요.",
+      "pronunciation": "rokuji han goro okimasu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-daily-routine-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "お昼は外で食べますか。",
+      "translation": "점심은 밖에서 드세요?",
+      "pronunciation": "ohiru wa soto de tabemasu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-daily-routine-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "いいえ、家からお弁当を持っていきます。",
+      "translation": "아니요, 집에서 도시락을 가져가요.",
+      "pronunciation": "iie, ie kara obentō o motte ikimasu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-daily-routine-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "朝作るんですか。",
+      "translation": "아침에 만드세요?",
+      "pronunciation": "asa tsukuru n desu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-daily-routine-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "たいてい前の晩に準備します。",
+      "translation": "대개 전날 밤에 준비해요.",
+      "pronunciation": "taitei mae no ban ni junbi shimasu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

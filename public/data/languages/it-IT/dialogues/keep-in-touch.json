@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-keep-in-touch",
+  "title": "연락처를 교환하고 다음 만남 제안하기",
+  "level": "A2",
+  "description": "연락처를 교환하고 다음 만남 제안하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "it-dialogues-keep-in-touch-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Mi ha fatto piacere conoscerti.",
+      "translation": "널 알게 되어 반가웠어.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-keep-in-touch-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Anche a me! Ci scambiamo i numeri?",
+      "translation": "나도! 전화번호 교환할까?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-keep-in-touch-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Certo, usi WhatsApp?",
+      "translation": "물론이지, 왓츠앱 써?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-keep-in-touch-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, ti mando subito un messaggio.",
+      "translation": "응, 바로 메시지를 보낼게.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-keep-in-touch-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Prendiamo un caffè un'altra volta?",
+      "translation": "다음에 커피 한잔할까?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-keep-in-touch-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Volentieri, ci sentiamo!",
+      "translation": "좋아, 또 연락하자!",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

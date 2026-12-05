@@ -706,6 +706,281 @@
           "themes": [
             "delivery"
           ]
+        },
+        {
+          "id": "fr-dialogues-rail-ticket",
+          "title": "TGV 왕복표 구매하기",
+          "level": "A2",
+          "description": "TGV 왕복표 구매하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/fr-FR/dialogues/rail-ticket.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "fr-dialogues-bus-stop",
+          "title": "버스 하차 버튼 위치 묻기",
+          "level": "A1",
+          "description": "버스 하차 버튼 위치 묻기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/fr-FR/dialogues/bus-stop.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "fr-dialogues-transit-card",
+          "title": "대중교통 승차권 충전 문의하기",
+          "level": "A2",
+          "description": "대중교통 승차권 충전 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/fr-FR/dialogues/transit-card.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "fr-dialogues-car-rental",
+          "title": "렌터카 수동·자동변속기 확인하기",
+          "level": "B1",
+          "description": "렌터카 수동·자동변속기 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/fr-FR/dialogues/car-rental.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "fr-dialogues-airport-transfer",
+          "title": "공항행 셔틀 정류장과 소요 시간 문의하기",
+          "level": "B1",
+          "description": "공항행 셔틀 정류장과 소요 시간 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/fr-FR/dialogues/airport-transfer.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "fr-dialogues-hotel-book",
+          "title": "트윈룸과 객실 요금 문의하기",
+          "level": "A2",
+          "description": "트윈룸과 객실 요금 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/hotel-book.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "fr-dialogues-hotel-early",
+          "title": "오전 도착 후 객실 준비 시간 확인하기",
+          "level": "A2",
+          "description": "오전 도착 후 객실 준비 시간 확인하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/hotel-early.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "fr-dialogues-hotel-late",
+          "title": "체크아웃 연장과 추가 요금 확인하기",
+          "level": "B1",
+          "description": "체크아웃 연장과 추가 요금 확인하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/hotel-late.json",
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "fr-dialogues-hotel-laundry",
+          "title": "셔츠 세탁과 다림질 서비스 문의하기",
+          "level": "A2",
+          "description": "셔츠 세탁과 다림질 서비스 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/hotel-laundry.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "fr-dialogues-hotel-housekeeping",
+          "title": "객실 청소 시간 바꾸기",
+          "level": "A1",
+          "description": "객실 청소 시간 바꾸기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/hotel-housekeeping.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "fr-dialogues-convenience-store",
+          "title": "동네 슈퍼에서 장바구니 요청하기",
+          "level": "A1",
+          "description": "동네 슈퍼에서 장바구니 요청하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/convenience-store.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "fr-dialogues-laundry-shop",
+          "title": "프레싱에서 코트 세탁 맡기기",
+          "level": "A2",
+          "description": "프레싱에서 코트 세탁 맡기기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/laundry-shop.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "fr-dialogues-haircut",
+          "title": "미용실에서 샴푸와 커트 요청하기",
+          "level": "A2",
+          "description": "미용실에서 샴푸와 커트 요청하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/haircut.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "fr-dialogues-post-office",
+          "title": "우체국에서 소포 추적 문의하기",
+          "level": "A2",
+          "description": "우체국에서 소포 추적 문의하기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/post-office.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "fr-dialogues-household-shopping",
+          "title": "슈퍼에서 생리용품 찾기",
+          "level": "A2",
+          "description": "슈퍼에서 생리용품 찾기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/fr-FR/dialogues/household-shopping.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "fr-dialogues-family",
+          "title": "가족이 사는 곳 이야기하기",
+          "level": "A1",
+          "description": "가족이 사는 곳 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/family.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "fr-dialogues-occupation",
+          "title": "직업과 근무 장소 이야기하기",
+          "level": "A2",
+          "description": "직업과 근무 장소 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/occupation.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "fr-dialogues-hobby-talk",
+          "title": "독서 취향 이야기하기",
+          "level": "A1",
+          "description": "독서 취향 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/hobby-talk.json",
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "fr-dialogues-daily-routine",
+          "title": "아침 식사와 출근 일과",
+          "level": "A2",
+          "description": "아침 식사와 출근 일과 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/daily-routine.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "fr-dialogues-weekend-plan",
+          "title": "일요일 벼룩시장 방문 계획",
+          "level": "B1",
+          "description": "일요일 벼룩시장 방문 계획 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/weekend-plan.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "fr-dialogues-social-smalltalk",
+          "title": "동네 행사에서 새로운 사람과 이야기하기",
+          "level": "A2",
+          "description": "동네 행사에서 새로운 사람과 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/fr-FR/dialogues/social-smalltalk.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "fr-dialogues-travel-experience",
+          "title": "프랑스 소도시 여행 경험 이야기하기",
+          "level": "B1",
+          "description": "프랑스 소도시 여행 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/fr-FR/dialogues/travel-experience.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "fr-dialogues-culture-talk",
+          "title": "프랑스에서 인사하는 방식 이야기하기",
+          "level": "B2",
+          "description": "프랑스에서 인사하는 방식 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/fr-FR/dialogues/culture-talk.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "fr-dialogues-language-exchange",
+          "title": "프랑스어 발음과 듣기 연습 방법 이야기하기",
+          "level": "B1",
+          "description": "프랑스어 발음과 듣기 연습 방법 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/fr-FR/dialogues/language-exchange.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "fr-dialogues-keep-in-touch",
+          "title": "연락처 교환하고 커피 약속 잡기",
+          "level": "A2",
+          "description": "연락처 교환하고 커피 약속 잡기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/fr-FR/dialogues/keep-in-touch.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

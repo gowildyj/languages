@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-post-office",
+  "title": "우체국에서 해외 소포 보내기",
+  "level": "A2",
+  "description": "우체국에서 해외 소포 보내기 상황에서 필요한 표현을 익혀요. 가격·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-post-office-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "จะส่งของไปที่ไหนครับ",
+      "translation": "물건을 어디로 보내시겠어요?",
+      "pronunciation": "jà sòng khɔ̌ɔng pai thîi nǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-post-office-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ส่งไปเกาหลีใต้ค่ะ",
+      "translation": "한국으로 보내려고요.",
+      "pronunciation": "sòng pai gao-lǐi dtâi khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-post-office-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ข้างในมีอะไรครับ",
+      "translation": "안에 무엇이 들어 있나요?",
+      "pronunciation": "khâang nai mii a-rai khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-post-office-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีหนังสือค่ะ มีเลขติดตามไหมคะ",
+      "translation": "책이 있어요. 배송 추적 번호가 있나요?",
+      "pronunciation": "mii nǎng-sʉ̌ʉ khâ, mii lêek dtìt-dtaam mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-post-office-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เดี๋ยวผมให้ดูบริการที่มีเลขติดตามครับ",
+      "translation": "추적 번호가 있는 서비스를 보여 드릴게요.",
+      "pronunciation": "dǐao phǒm hâi duu bɔɔ-rí-gaan thîi mii lêek dtìt-dtaam khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-post-office-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอบคุณค่ะ ขอทราบราคาด้วยนะคะ",
+      "translation": "감사합니다. 가격도 알려 주세요.",
+      "pronunciation": "khɔ̀ɔp-khun khâ, khɔ̌ɔ sâap raa-khaa dûai ná khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

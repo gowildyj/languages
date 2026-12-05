@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-hotel-laundry",
+  "title": "호텔 세탁물 무게당 요금 문의하기",
+  "level": "A2",
+  "description": "호텔 세탁물 무게당 요금 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-hotel-laundry-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị muốn giặt đồ ạ?",
+      "translation": "세탁하시려고요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-hotel-laundry-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng. Bên mình tính tiền theo cân hay theo từng món?",
+      "translation": "무게당 계산하나요, 옷 한 벌당 계산하나요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-hotel-laundry-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dịch vụ giặt thường tính theo cân ạ.",
+      "translation": "일반 세탁은 무게당 계산합니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-hotel-laundry-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Có bao gồm sấy khô không anh?",
+      "translation": "건조도 포함되나요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-hotel-laundry-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ có. Tôi sẽ cân đồ rồi báo giá cho chị.",
+      "translation": "네. 무게를 재고 가격을 알려 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-hotel-laundry-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng, cho tôi biết khi nào lấy được đồ nhé.",
+      "translation": "네, 언제 찾을 수 있는지도 알려 주세요.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}
