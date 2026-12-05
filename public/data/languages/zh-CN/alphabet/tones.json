@@ -5,6 +5,9 @@
   "level": "A1",
   "topic": "발음",
   "description": "같은 음절도 성조에 따라 뜻이 달라져요. ma 하나로 다섯 가지 소리를 들어 보세요.",
+  "layout": {
+    "columns": 5
+  },
   "items": [
     {
       "id": "zh-alphabet-tones-1",

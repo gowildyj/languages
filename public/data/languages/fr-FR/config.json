@@ -9,6 +9,15 @@
       "description": "글자와 소리를 하나씩 듣기",
       "units": [
         {
+          "id": "fr-alphabet-letters",
+          "title": "알파벳 26자",
+          "level": "A1",
+          "topic": "문자",
+          "description": "글자 이름과 대표 단어예요. 철자를 불러 줄 때 이 이름을 써요. 악센트가 붙은 글자는 아래 ‘철자와 소리’에서 익혀요.",
+          "path": "data/languages/fr-FR/alphabet/letters.json",
+          "count": 26
+        },
+        {
           "id": "fr-alphabet-sounds",
           "title": "철자와 소리",
           "level": "A1",

@@ -1,10 +1,13 @@
 {
   "schemaVersion": 1,
   "id": "th-alphabet-consonants",
-  "title": "자음",
+  "title": "자음 44자",
   "level": "A1",
   "topic": "문자",
-  "description": "자음 이름에는 대표 단어가 붙어 있어요. 중·고·저 자음 등급은 성조를 정하는 기준이에요.",
+  "description": "태국 자음은 모두 44자이고, 이름에 대표 단어가 붙어요(ก ไก่ = 닭의 ก). 점 색은 성조를 정하는 자음 등급이에요. ฃ와 ฅ는 지금은 쓰지 않아요.",
+  "layout": {
+    "columns": 4
+  },
   "items": [
     {
       "id": "th-alphabet-consonants-ko-kai",
@@ -84,6 +87,21 @@
       }
     },
     {
+      "id": "th-alphabet-consonants-kho-rakhang",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ฆ",
+      "translation": "종",
+      "pronunciation": "ฆอ ระฆัง",
+      "speechText": "ฆอ ระฆัง",
+      "note": "저자음 · /kʰ/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
       "id": "th-alphabet-consonants-ngo-ngu",
       "locale": "th-TH",
       "type": "alphabet",
@@ -138,6 +156,141 @@
       "pronunciation": "ชอ ช้าง",
       "speechText": "ชอ ช้าง",
       "note": "저자음 · /tɕʰ/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-so-so",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ซ",
+      "translation": "쇠사슬",
+      "pronunciation": "ซอ โซ่",
+      "speechText": "ซอ โซ่",
+      "note": "저자음 · /s/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-cho-choe",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ฌ",
+      "translation": "나무",
+      "pronunciation": "ฌอ เฌอ",
+      "speechText": "ฌอ เฌอ",
+      "note": "저자음 · /tɕʰ/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-yo-ying",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ญ",
+      "translation": "여자",
+      "pronunciation": "ญอ หญิง",
+      "speechText": "ญอ หญิง",
+      "note": "저자음 · /j/ · 받침에서는 /n/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-do-chada",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ฎ",
+      "translation": "무용수의 관",
+      "pronunciation": "ฎอ ชฎา",
+      "speechText": "ฎอ ชฎา",
+      "note": "중자음 · /d/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "middle"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-to-patak",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ฏ",
+      "translation": "소몰이 막대",
+      "pronunciation": "ฏอ ปฏัก",
+      "speechText": "ฏอ ปฏัก",
+      "note": "중자음 · /t/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "middle"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-tho-than",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ฐ",
+      "translation": "받침대",
+      "pronunciation": "ฐอ ฐาน",
+      "speechText": "ฐอ ฐาน",
+      "note": "고자음 · /tʰ/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "high"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-tho-montho",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ฑ",
+      "translation": "몬토(서사시 속 왕비)",
+      "pronunciation": "ฑอ มณโฑ",
+      "speechText": "ฑอ มณโฑ",
+      "note": "저자음 · /tʰ/ · 가끔 /d/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-tho-phuthao",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ฒ",
+      "translation": "노인",
+      "pronunciation": "ฒอ ผู้เฒ่า",
+      "speechText": "ฒอ ผู้เฒ่า",
+      "note": "저자음 · /tʰ/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-no-nen",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ณ",
+      "translation": "어린 승려",
+      "pronunciation": "ณอ เณร",
+      "speechText": "ณอ เณร",
+      "note": "저자음 · /n/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "low"
@@ -204,6 +357,21 @@
       }
     },
     {
+      "id": "th-alphabet-consonants-tho-thong",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ธ",
+      "translation": "깃발",
+      "pronunciation": "ธอ ธง",
+      "speechText": "ธอ ธง",
+      "note": "저자음 · /tʰ/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
       "id": "th-alphabet-consonants-no-nu",
       "locale": "th-TH",
       "type": "alphabet",
@@ -249,6 +417,81 @@
       }
     },
     {
+      "id": "th-alphabet-consonants-pho-phueng",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ผ",
+      "translation": "벌",
+      "pronunciation": "ผอ ผึ้ง",
+      "speechText": "ผอ ผึ้ง",
+      "note": "고자음 · /pʰ/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "high"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-fo-fa",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ฝ",
+      "translation": "뚜껑",
+      "pronunciation": "ฝอ ฝา",
+      "speechText": "ฝอ ฝา",
+      "note": "고자음 · /f/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "high"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-pho-phan",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "พ",
+      "translation": "굽 달린 쟁반",
+      "pronunciation": "พอ พาน",
+      "speechText": "พอ พาน",
+      "note": "저자음 · /pʰ/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-fo-fan",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ฟ",
+      "translation": "이",
+      "pronunciation": "ฟอ ฟัน",
+      "speechText": "ฟอ ฟัน",
+      "note": "저자음 · /f/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-pho-samphao",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ภ",
+      "translation": "돛단배",
+      "pronunciation": "ภอ สำเภา",
+      "speechText": "ภอ สำเภา",
+      "note": "저자음 · /pʰ/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
       "id": "th-alphabet-consonants-mo-ma",
       "locale": "th-TH",
       "type": "alphabet",
@@ -258,6 +501,21 @@
       "pronunciation": "มอ ม้า",
       "speechText": "มอ ม้า",
       "note": "저자음 · /m/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-yo-yak",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ย",
+      "translation": "거인",
+      "pronunciation": "ยอ ยักษ์",
+      "speechText": "ยอ ยักษ์",
+      "note": "저자음 · /j/",
       "details": {
         "locale": "th-TH",
         "consonantClass": "low"
@@ -276,6 +534,66 @@
       "details": {
         "locale": "th-TH",
         "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-lo-ling",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ล",
+      "translation": "원숭이",
+      "pronunciation": "ลอ ลิง",
+      "speechText": "ลอ ลิง",
+      "note": "저자음 · /l/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-wo-waen",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ว",
+      "translation": "반지",
+      "pronunciation": "วอ แหวน",
+      "speechText": "วอ แหวน",
+      "note": "저자음 · /w/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-so-sala",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ศ",
+      "translation": "정자",
+      "pronunciation": "ศอ ศาลา",
+      "speechText": "ศอ ศาลา",
+      "note": "고자음 · /s/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "high"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-so-ruesi",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ษ",
+      "translation": "수행자",
+      "pronunciation": "ษอ ฤๅษี",
+      "speechText": "ษอ ฤๅษี",
+      "note": "고자음 · /s/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "high"
       }
     },
     {
@@ -309,6 +627,21 @@
       }
     },
     {
+      "id": "th-alphabet-consonants-lo-chula",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ฬ",
+      "translation": "연",
+      "pronunciation": "ฬอ จุฬา",
+      "speechText": "ฬอ จุฬา",
+      "note": "저자음 · /l/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
+      }
+    },
+    {
       "id": "th-alphabet-consonants-o-ang",
       "locale": "th-TH",
       "type": "alphabet",
@@ -321,6 +654,21 @@
       "details": {
         "locale": "th-TH",
         "consonantClass": "middle"
+      }
+    },
+    {
+      "id": "th-alphabet-consonants-ho-nokhuk",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ฮ",
+      "translation": "부엉이",
+      "pronunciation": "ฮอ นกฮูก",
+      "speechText": "ฮอ นกฮูก",
+      "note": "저자음 · /h/",
+      "details": {
+        "locale": "th-TH",
+        "consonantClass": "low"
       }
     }
   ]

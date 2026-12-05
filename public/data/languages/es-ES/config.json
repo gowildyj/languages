@@ -9,6 +9,15 @@
       "description": "글자와 소리를 하나씩 듣기",
       "units": [
         {
+          "id": "es-alphabet-letters",
+          "title": "알파벳 27자",
+          "level": "A1",
+          "topic": "문자",
+          "description": "스페인어 알파벳은 영어 26자에 ñ가 더해진 27자예요. 글자 이름과 대표 단어를 들어 보세요.",
+          "path": "data/languages/es-ES/alphabet/letters.json",
+          "count": 27
+        },
+        {
           "id": "es-alphabet-sounds",
           "title": "철자와 소리",
           "level": "A1",

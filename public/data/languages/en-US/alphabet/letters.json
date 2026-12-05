@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "id": "en-alphabet-letters",
+  "title": "알파벳 26자",
+  "level": "A1",
+  "topic": "문자",
+  "description": "글자 이름과 대표 단어예요. 이름과 실제 소리가 다를 때가 많으니 단어로 함께 들어 보세요.",
+  "layout": {
+    "columns": 4
+  },
+  "items": [
+    {
+      "id": "en-alphabet-letters-a",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "A a",
+      "translation": "에이",
+      "pronunciation": "/eɪ/",
+      "speechText": "A",
+      "note": "apple · 사과"
+    },
+    {
+      "id": "en-alphabet-letters-b",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "B b",
+      "translation": "비",
+      "pronunciation": "/biː/",
+      "speechText": "B",
+      "note": "book · 책"
+    },
+    {
+      "id": "en-alphabet-letters-c",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "C c",
+      "translation": "씨",
+      "pronunciation": "/siː/",
+      "speechText": "C",
+      "note": "cat · 고양이"
+    },
+    {
+      "id": "en-alphabet-letters-d",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "D d",
+      "translation": "디",
+      "pronunciation": "/diː/",
+      "speechText": "D",
+      "note": "dog · 개"
+    },
+    {
+      "id": "en-alphabet-letters-e",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "E e",
+      "translation": "이",
+      "pronunciation": "/iː/",
+      "speechText": "E",
+      "note": "egg · 달걀"
+    },
+    {
+      "id": "en-alphabet-letters-f",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "F f",
+      "translation": "에프",
+      "pronunciation": "/ɛf/",
+      "speechText": "F",
+      "note": "fish · 물고기"
+    },
+    {
+      "id": "en-alphabet-letters-g",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "G g",
+      "translation": "지",
+      "pronunciation": "/dʒiː/",
+      "speechText": "G",
+      "note": "green · 초록색"
+    },
+    {
+      "id": "en-alphabet-letters-h",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "H h",
+      "translation": "에이치",
+      "pronunciation": "/eɪtʃ/",
+      "speechText": "H",
+      "note": "house · 집"
+    },
+    {
+      "id": "en-alphabet-letters-i",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "I i",
+      "translation": "아이",
+      "pronunciation": "/aɪ/",
+      "speechText": "I",
+      "note": "ice · 얼음"
+    },
+    {
+      "id": "en-alphabet-letters-j",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "J j",
+      "translation": "제이",
+      "pronunciation": "/dʒeɪ/",
+      "speechText": "J",
+      "note": "juice · 주스"
+    },
+    {
+      "id": "en-alphabet-letters-k",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "K k",
+      "translation": "케이",
+      "pronunciation": "/keɪ/",
+      "speechText": "K",
+      "note": "key · 열쇠"
+    },
+    {
+      "id": "en-alphabet-letters-l",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "L l",
+      "translation": "엘",
+      "pronunciation": "/ɛl/",
+      "speechText": "L",
+      "note": "lemon · 레몬"
+    },
+    {
+      "id": "en-alphabet-letters-m",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "M m",
+      "translation": "엠",
+      "pronunciation": "/ɛm/",
+      "speechText": "M",
+      "note": "milk · 우유"
+    },
+    {
+      "id": "en-alphabet-letters-n",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "N n",
+      "translation": "엔",
+      "pronunciation": "/ɛn/",
+      "speechText": "N",
+      "note": "name · 이름"
+    },
+    {
+      "id": "en-alphabet-letters-o",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "O o",
+      "translation": "오우",
+      "pronunciation": "/oʊ/",
+      "speechText": "O",
+      "note": "orange · 오렌지"
+    },
+    {
+      "id": "en-alphabet-letters-p",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "P p",
+      "translation": "피",
+      "pronunciation": "/piː/",
+      "speechText": "P",
+      "note": "pen · 펜"
+    },
+    {
+      "id": "en-alphabet-letters-q",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Q q",
+      "translation": "큐",
+      "pronunciation": "/kjuː/",
+      "speechText": "Q",
+      "note": "queen · 여왕"
+    },
+    {
+      "id": "en-alphabet-letters-r",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "R r",
+      "translation": "아알",
+      "pronunciation": "/ɑɹ/",
+      "speechText": "R",
+      "note": "red · 빨간색"
+    },
+    {
+      "id": "en-alphabet-letters-s",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "S s",
+      "translation": "에스",
+      "pronunciation": "/ɛs/",
+      "speechText": "S",
+      "note": "sun · 해"
+    },
+    {
+      "id": "en-alphabet-letters-t",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "T t",
+      "translation": "티",
+      "pronunciation": "/tiː/",
+      "speechText": "T",
+      "note": "tea · 차"
+    },
+    {
+      "id": "en-alphabet-letters-u",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "U u",
+      "translation": "유",
+      "pronunciation": "/juː/",
+      "speechText": "U",
+      "note": "umbrella · 우산"
+    },
+    {
+      "id": "en-alphabet-letters-v",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "V v",
+      "translation": "브이",
+      "pronunciation": "/viː/",
+      "speechText": "V",
+      "note": "van · 승합차"
+    },
+    {
+      "id": "en-alphabet-letters-w",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "W w",
+      "translation": "더블유",
+      "pronunciation": "/ˈdʌbəl.juː/",
+      "speechText": "W",
+      "note": "water · 물"
+    },
+    {
+      "id": "en-alphabet-letters-x",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "X x",
+      "translation": "엑스",
+      "pronunciation": "/ɛks/",
+      "speechText": "X",
+      "note": "box · 상자"
+    },
+    {
+      "id": "en-alphabet-letters-y",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Y y",
+      "translation": "와이",
+      "pronunciation": "/waɪ/",
+      "speechText": "Y",
+      "note": "yes · 네"
+    },
+    {
+      "id": "en-alphabet-letters-z",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Z z",
+      "translation": "지",
+      "pronunciation": "/ziː/",
+      "speechText": "Z",
+      "note": "zoo · 동물원 · 영국에서는 ‘제드’"
+    }
+  ]
+}

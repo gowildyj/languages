@@ -1,0 +1,611 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-alphabet-finals",
+  "title": "운모 36개",
+  "level": "A1",
+  "topic": "문자",
+  "description": "음절에서 성모 뒤의 소리예요. 자음 없이 쓸 때는 i → y, u → w, ü → yu로 적어요. 같은 줄끼리 시작 모음이 같아요.",
+  "layout": {
+    "columns": 4,
+    "rows": [
+      [
+        "a",
+        "o",
+        "e",
+        "er"
+      ],
+      [
+        "i",
+        "u",
+        "v"
+      ],
+      [
+        "ai",
+        "ei",
+        "ao",
+        "ou"
+      ],
+      [
+        "an",
+        "en",
+        "ang",
+        "eng"
+      ],
+      [
+        "ong",
+        "iong"
+      ],
+      [
+        "ia",
+        "ie",
+        "iao",
+        "iu"
+      ],
+      [
+        "ian",
+        "in",
+        "iang",
+        "ing"
+      ],
+      [
+        "ua",
+        "uo",
+        "uai",
+        "ui"
+      ],
+      [
+        "uan",
+        "un",
+        "uang",
+        "ueng"
+      ],
+      [
+        "ve",
+        "van",
+        "vn"
+      ]
+    ]
+  },
+  "items": [
+    {
+      "id": "zh-alphabet-finals-a",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "a",
+      "translation": "아",
+      "pronunciation": "啊 ā",
+      "speechText": "啊",
+      "note": "啊 ā",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ā"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-o",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "o",
+      "translation": "오 · 우어에 가깝게",
+      "pronunciation": "喔 ō",
+      "speechText": "喔",
+      "note": "喔 ō",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ō"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-e",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "e",
+      "translation": "으어",
+      "pronunciation": "鹅 é",
+      "speechText": "鹅",
+      "note": "鹅 é",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "é"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-er",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "er",
+      "translation": "혀를 말아 올린 얼",
+      "pronunciation": "儿 ér",
+      "speechText": "儿",
+      "note": "儿 ér",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ér"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-i",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "i",
+      "translation": "이",
+      "pronunciation": "衣 yī",
+      "speechText": "衣",
+      "note": "衣 yī · 자음 없이 쓰면 yi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yī"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-u",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "u",
+      "translation": "우",
+      "pronunciation": "乌 wū",
+      "speechText": "乌",
+      "note": "乌 wū · 자음 없이 쓰면 wu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wū"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-v",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ü",
+      "translation": "입술은 우, 혀는 이 · 위",
+      "pronunciation": "鱼 yú",
+      "speechText": "鱼",
+      "note": "鱼 yú · 자음 없이 쓰면 yu · j q x 뒤에서는 점을 빼고 u로 써요",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yú"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-ai",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ai",
+      "translation": "아이",
+      "pronunciation": "爱 ài",
+      "speechText": "爱",
+      "note": "爱 ài",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ài"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-ei",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ei",
+      "translation": "에이",
+      "pronunciation": "飞 fēi",
+      "speechText": "飞",
+      "note": "飞 fēi · ei 혼자 쓰는 글자가 드물어 fēi로 들어요",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fēi"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-ao",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ao",
+      "translation": "아오",
+      "pronunciation": "奥 ào",
+      "speechText": "奥",
+      "note": "奥 ào",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ào"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-ou",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ou",
+      "translation": "오우",
+      "pronunciation": "欧 ōu",
+      "speechText": "欧",
+      "note": "欧 ōu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ōu"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-an",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "an",
+      "translation": "안",
+      "pronunciation": "安 ān",
+      "speechText": "安",
+      "note": "安 ān",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ān"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-en",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "en",
+      "translation": "언",
+      "pronunciation": "恩 ēn",
+      "speechText": "恩",
+      "note": "恩 ēn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ēn"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-ang",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ang",
+      "translation": "앙",
+      "pronunciation": "昂 áng",
+      "speechText": "昂",
+      "note": "昂 áng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "áng"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-eng",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "eng",
+      "translation": "엉",
+      "pronunciation": "灯 dēng",
+      "speechText": "灯",
+      "note": "灯 dēng · eng 혼자 쓰는 글자가 드물어 dēng으로 들어요",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dēng"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-ong",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ong",
+      "translation": "웅",
+      "pronunciation": "东 dōng",
+      "speechText": "东",
+      "note": "东 dōng · 항상 자음 뒤에 와서 dōng으로 들어요",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dōng"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-iong",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "iong",
+      "translation": "융",
+      "pronunciation": "用 yòng",
+      "speechText": "用",
+      "note": "用 yòng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yòng"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-ia",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ia",
+      "translation": "야",
+      "pronunciation": "鸭 yā",
+      "speechText": "鸭",
+      "note": "鸭 yā",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yā"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-ie",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ie",
+      "translation": "예",
+      "pronunciation": "叶 yè",
+      "speechText": "叶",
+      "note": "叶 yè",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yè"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-iao",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "iao",
+      "translation": "야오",
+      "pronunciation": "要 yào",
+      "speechText": "要",
+      "note": "要 yào",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yào"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-iu",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "iu",
+      "translation": "요우",
+      "pronunciation": "有 yǒu",
+      "speechText": "有",
+      "note": "有 yǒu · iou의 줄임 표기",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-ian",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ian",
+      "translation": "옌 · a가 에처럼",
+      "pronunciation": "烟 yān",
+      "speechText": "烟",
+      "note": "烟 yān",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yān"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-in",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "in",
+      "translation": "인",
+      "pronunciation": "因 yīn",
+      "speechText": "因",
+      "note": "因 yīn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yīn"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-iang",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "iang",
+      "translation": "양",
+      "pronunciation": "羊 yáng",
+      "speechText": "羊",
+      "note": "羊 yáng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yáng"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-ing",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ing",
+      "translation": "잉",
+      "pronunciation": "英 yīng",
+      "speechText": "英",
+      "note": "英 yīng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yīng"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-ua",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ua",
+      "translation": "와",
+      "pronunciation": "蛙 wā",
+      "speechText": "蛙",
+      "note": "蛙 wā",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wā"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-uo",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "uo",
+      "translation": "워",
+      "pronunciation": "我 wǒ",
+      "speechText": "我",
+      "note": "我 wǒ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-uai",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "uai",
+      "translation": "와이",
+      "pronunciation": "外 wài",
+      "speechText": "外",
+      "note": "外 wài",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wài"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-ui",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ui",
+      "translation": "웨이",
+      "pronunciation": "为 wèi",
+      "speechText": "为",
+      "note": "为 wèi · uei의 줄임 표기",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wèi"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-uan",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "uan",
+      "translation": "완",
+      "pronunciation": "万 wàn",
+      "speechText": "万",
+      "note": "万 wàn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wàn"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-un",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "un",
+      "translation": "원",
+      "pronunciation": "问 wèn",
+      "speechText": "问",
+      "note": "问 wèn · uen의 줄임 표기",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wèn"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-uang",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "uang",
+      "translation": "왕",
+      "pronunciation": "王 wáng",
+      "speechText": "王",
+      "note": "王 wáng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wáng"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-ueng",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ueng",
+      "translation": "웡",
+      "pronunciation": "翁 wēng",
+      "speechText": "翁",
+      "note": "翁 wēng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wēng"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-ve",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "üe",
+      "translation": "위에",
+      "pronunciation": "月 yuè",
+      "speechText": "月",
+      "note": "月 yuè",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yuè"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-van",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "üan",
+      "translation": "위엔",
+      "pronunciation": "远 yuǎn",
+      "speechText": "远",
+      "note": "远 yuǎn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yuǎn"
+      }
+    },
+    {
+      "id": "zh-alphabet-finals-vn",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ün",
+      "translation": "윈",
+      "pronunciation": "云 yún",
+      "speechText": "云",
+      "note": "云 yún",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yún"
+      }
+    }
+  ]
+}

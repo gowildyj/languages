@@ -74,3 +74,14 @@ test('errors name the CSV line and nothing is written', () => {
   assert.ok(plan.errors.some((error) => error.row === 3 && /등록되지 않은 언어/.test(error.message)))
   assert.ok(plan.errors.some((error) => error.row === 4 && /알 수 없는 모듈/.test(error.message)))
 })
+
+test('alphabet layout rows must name existing items once', () => {
+  const unit = (rows: (string | null)[][]) => collectionSchema.safeParse({
+    schemaVersion: 1, id: 'ja-alphabet-x', title: 't', level: 'A1', layout: { columns: 5, rows },
+    items: ['a', 'i'].map((slug) => ({ id: `ja-alphabet-x-${slug}`, locale: 'ja-JP', type: 'alphabet', level: 'A1', text: slug, translation: slug })),
+  }).success
+  assert.ok(unit([['a', null, 'i']]))
+  assert.ok(!unit([['a', 'u']]), 'unknown slug')
+  assert.ok(!unit([['a'], ['a']]), 'repeated slug')
+  assert.ok(!unit([['a', null, null, null, null, 'i']]), 'more cells than columns')
+})

@@ -25,7 +25,7 @@ export function ModuleIndexPage() {
   const top = <TopBar back={`/learn/${param}`} title={language?.name} />
   if (config.error) return <>{top}<LoadError retry={config.retry} /></>
   if (!config.value || !module || !language || !locale) return <>{top}<Loading /></>
-  if (module.type === 'alphabet') return <AlphabetModule language={language} module={module} />
+  if (module.type === 'alphabet') return <AlphabetModule language={language} module={module} rtl={config.value.direction === 'rtl'} />
 
   const Icon = MODULE_ICONS[module.type]
   const groupOf = unitGroup

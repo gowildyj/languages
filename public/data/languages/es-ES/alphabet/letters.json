@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "id": "es-alphabet-letters",
+  "title": "알파벳 27자",
+  "level": "A1",
+  "topic": "문자",
+  "description": "스페인어 알파벳은 영어 26자에 ñ가 더해진 27자예요. 글자 이름과 대표 단어를 들어 보세요.",
+  "layout": {
+    "columns": 4
+  },
+  "items": [
+    {
+      "id": "es-alphabet-letters-a",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "A a",
+      "translation": "아",
+      "pronunciation": "/a/",
+      "speechText": "a",
+      "note": "amigo · 친구"
+    },
+    {
+      "id": "es-alphabet-letters-b",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "B b",
+      "translation": "베",
+      "pronunciation": "/be/",
+      "speechText": "be",
+      "note": "bueno · 좋은"
+    },
+    {
+      "id": "es-alphabet-letters-c",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "C c",
+      "translation": "세",
+      "pronunciation": "/θe/",
+      "speechText": "ce",
+      "note": "casa · 집 · e, i 앞에서는 θ(중남미 s)"
+    },
+    {
+      "id": "es-alphabet-letters-d",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "D d",
+      "translation": "데",
+      "pronunciation": "/de/",
+      "speechText": "de",
+      "note": "dos · 둘"
+    },
+    {
+      "id": "es-alphabet-letters-e",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "E e",
+      "translation": "에",
+      "pronunciation": "/e/",
+      "speechText": "e",
+      "note": "España · 스페인"
+    },
+    {
+      "id": "es-alphabet-letters-f",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "F f",
+      "translation": "에페",
+      "pronunciation": "/ˈefe/",
+      "speechText": "efe",
+      "note": "flor · 꽃"
+    },
+    {
+      "id": "es-alphabet-letters-g",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "G g",
+      "translation": "헤",
+      "pronunciation": "/xe/",
+      "speechText": "ge",
+      "note": "gato · 고양이"
+    },
+    {
+      "id": "es-alphabet-letters-h",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "H h",
+      "translation": "아체",
+      "pronunciation": "/ˈatʃe/",
+      "speechText": "hache",
+      "note": "hola · 안녕 · h는 읽지 않아요"
+    },
+    {
+      "id": "es-alphabet-letters-i",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "I i",
+      "translation": "이",
+      "pronunciation": "/i/",
+      "speechText": "i",
+      "note": "isla · 섬"
+    },
+    {
+      "id": "es-alphabet-letters-j",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "J j",
+      "translation": "호타",
+      "pronunciation": "/ˈxota/",
+      "speechText": "jota",
+      "note": "jamón · 햄"
+    },
+    {
+      "id": "es-alphabet-letters-k",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "K k",
+      "translation": "까",
+      "pronunciation": "/ka/",
+      "speechText": "ka",
+      "note": "kilo · 킬로"
+    },
+    {
+      "id": "es-alphabet-letters-l",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "L l",
+      "translation": "엘레",
+      "pronunciation": "/ˈele/",
+      "speechText": "ele",
+      "note": "luna · 달"
+    },
+    {
+      "id": "es-alphabet-letters-m",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "M m",
+      "translation": "에메",
+      "pronunciation": "/ˈeme/",
+      "speechText": "eme",
+      "note": "madre · 어머니"
+    },
+    {
+      "id": "es-alphabet-letters-n",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "N n",
+      "translation": "에네",
+      "pronunciation": "/ˈene/",
+      "speechText": "ene",
+      "note": "noche · 밤"
+    },
+    {
+      "id": "es-alphabet-letters-n-tilde",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Ñ ñ",
+      "translation": "에녜",
+      "pronunciation": "/ˈeɲe/",
+      "speechText": "eñe",
+      "note": "niño · 남자아이"
+    },
+    {
+      "id": "es-alphabet-letters-o",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "O o",
+      "translation": "오",
+      "pronunciation": "/o/",
+      "speechText": "o",
+      "note": "ojo · 눈"
+    },
+    {
+      "id": "es-alphabet-letters-p",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "P p",
+      "translation": "뻬",
+      "pronunciation": "/pe/",
+      "speechText": "pe",
+      "note": "pan · 빵"
+    },
+    {
+      "id": "es-alphabet-letters-q",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Q q",
+      "translation": "꾸",
+      "pronunciation": "/ku/",
+      "speechText": "cu",
+      "note": "queso · 치즈"
+    },
+    {
+      "id": "es-alphabet-letters-r",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "R r",
+      "translation": "에레",
+      "pronunciation": "/ˈere/",
+      "speechText": "erre",
+      "note": "rojo · 빨간색"
+    },
+    {
+      "id": "es-alphabet-letters-s",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "S s",
+      "translation": "에세",
+      "pronunciation": "/ˈese/",
+      "speechText": "ese",
+      "note": "sol · 해"
+    },
+    {
+      "id": "es-alphabet-letters-t",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "T t",
+      "translation": "떼",
+      "pronunciation": "/te/",
+      "speechText": "te",
+      "note": "taza · 컵"
+    },
+    {
+      "id": "es-alphabet-letters-u",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "U u",
+      "translation": "우",
+      "pronunciation": "/u/",
+      "speechText": "u",
+      "note": "uno · 하나"
+    },
+    {
+      "id": "es-alphabet-letters-v",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "V v",
+      "translation": "우베",
+      "pronunciation": "/ˈuβe/",
+      "speechText": "uve",
+      "note": "vino · 와인"
+    },
+    {
+      "id": "es-alphabet-letters-w",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "W w",
+      "translation": "우베 도블레",
+      "pronunciation": "/ˈuβe ˈðoβle/",
+      "speechText": "uve doble",
+      "note": "wifi · 와이파이"
+    },
+    {
+      "id": "es-alphabet-letters-x",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "X x",
+      "translation": "에키스",
+      "pronunciation": "/ˈekis/",
+      "speechText": "equis",
+      "note": "taxi · 택시"
+    },
+    {
+      "id": "es-alphabet-letters-y",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Y y",
+      "translation": "예",
+      "pronunciation": "/ʝe/",
+      "speechText": "ye",
+      "note": "yo · 나"
+    },
+    {
+      "id": "es-alphabet-letters-z",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Z z",
+      "translation": "세타",
+      "pronunciation": "/ˈθeta/",
+      "speechText": "zeta",
+      "note": "zapato · 신발"
+    }
+  ]
+}

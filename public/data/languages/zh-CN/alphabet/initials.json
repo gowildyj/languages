@@ -1,11 +1,259 @@
 {
   "schemaVersion": 1,
   "id": "zh-alphabet-initials",
-  "title": "헷갈리는 성모",
+  "title": "성모 21개",
   "level": "A1",
   "topic": "발음",
-  "description": "병음 철자가 영어와 다르게 읽히는 성모예요. 대표 한자로 소리를 들어 보세요.",
+  "description": "음절 첫소리예요. 혼자서는 소리가 나지 않아 뒤에 모음을 붙여 읽어요(b → bo). 같은 줄은 소리 내는 자리가 같아요.",
+  "layout": {
+    "columns": 4,
+    "rows": [
+      [
+        "b",
+        "p",
+        "m",
+        "f"
+      ],
+      [
+        "d",
+        "t",
+        "n",
+        "l"
+      ],
+      [
+        "g",
+        "k",
+        "h"
+      ],
+      [
+        "j",
+        "q",
+        "x"
+      ],
+      [
+        "zh",
+        "ch",
+        "sh",
+        "r"
+      ],
+      [
+        "z",
+        "c",
+        "s"
+      ]
+    ]
+  },
   "items": [
+    {
+      "id": "zh-alphabet-initials-b",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "b",
+      "translation": "숨 없이 ㅃ",
+      "pronunciation": "波 bō",
+      "speechText": "波",
+      "note": "波 bō",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bō"
+      }
+    },
+    {
+      "id": "zh-alphabet-initials-p",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "p",
+      "translation": "ㅍ · 숨을 세게",
+      "pronunciation": "坡 pō",
+      "speechText": "坡",
+      "note": "坡 pō",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "pō"
+      }
+    },
+    {
+      "id": "zh-alphabet-initials-m",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "m",
+      "translation": "ㅁ",
+      "pronunciation": "摸 mō",
+      "speechText": "摸",
+      "note": "摸 mō",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mō"
+      }
+    },
+    {
+      "id": "zh-alphabet-initials-f",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "f",
+      "translation": "영어 f",
+      "pronunciation": "佛 fó",
+      "speechText": "佛",
+      "note": "佛 fó",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fó"
+      }
+    },
+    {
+      "id": "zh-alphabet-initials-d",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "d",
+      "translation": "숨 없이 ㄸ",
+      "pronunciation": "得 dé",
+      "speechText": "得",
+      "note": "得 dé",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dé"
+      }
+    },
+    {
+      "id": "zh-alphabet-initials-t",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "t",
+      "translation": "ㅌ · 숨을 세게",
+      "pronunciation": "特 tè",
+      "speechText": "特",
+      "note": "特 tè",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tè"
+      }
+    },
+    {
+      "id": "zh-alphabet-initials-n",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "n",
+      "translation": "ㄴ",
+      "pronunciation": "讷 nè",
+      "speechText": "讷",
+      "note": "讷 nè",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nè"
+      }
+    },
+    {
+      "id": "zh-alphabet-initials-l",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "l",
+      "translation": "ㄹ",
+      "pronunciation": "勒 lè",
+      "speechText": "勒",
+      "note": "勒 lè",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lè"
+      }
+    },
+    {
+      "id": "zh-alphabet-initials-g",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "g",
+      "translation": "숨 없이 ㄲ",
+      "pronunciation": "哥 gē",
+      "speechText": "哥",
+      "note": "哥 gē",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gē"
+      }
+    },
+    {
+      "id": "zh-alphabet-initials-k",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "k",
+      "translation": "ㅋ · 숨을 세게",
+      "pronunciation": "科 kē",
+      "speechText": "科",
+      "note": "科 kē",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kē"
+      }
+    },
+    {
+      "id": "zh-alphabet-initials-h",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "h",
+      "translation": "목 안쪽에서 긁는 ㅎ",
+      "pronunciation": "喝 hē",
+      "speechText": "喝",
+      "note": "喝 hē",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hē"
+      }
+    },
+    {
+      "id": "zh-alphabet-initials-j",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "j",
+      "translation": "혀를 평평하게 한 지",
+      "pronunciation": "鸡 jī",
+      "speechText": "鸡",
+      "note": "鸡 jī",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jī"
+      }
+    },
+    {
+      "id": "zh-alphabet-initials-q",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "q",
+      "translation": "혀를 평평하게 한 치 · 숨을 세게",
+      "pronunciation": "七 qī",
+      "speechText": "七",
+      "note": "七 qī",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qī"
+      }
+    },
+    {
+      "id": "zh-alphabet-initials-x",
+      "locale": "zh-CN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "x",
+      "translation": "혀를 평평하게 한 시",
+      "pronunciation": "西 xī",
+      "speechText": "西",
+      "note": "西 xī",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xī"
+      }
+    },
     {
       "id": "zh-alphabet-initials-zh",
       "locale": "zh-CN",
@@ -109,66 +357,6 @@
       "details": {
         "locale": "zh-CN",
         "pinyin": "sì"
-      }
-    },
-    {
-      "id": "zh-alphabet-initials-j",
-      "locale": "zh-CN",
-      "type": "alphabet",
-      "level": "A1",
-      "text": "j",
-      "translation": "혀를 평평하게 한 지",
-      "pronunciation": "鸡 jī",
-      "speechText": "鸡",
-      "note": "鸡 jī",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "jī"
-      }
-    },
-    {
-      "id": "zh-alphabet-initials-q",
-      "locale": "zh-CN",
-      "type": "alphabet",
-      "level": "A1",
-      "text": "q",
-      "translation": "혀를 평평하게 한 치 · 숨을 세게",
-      "pronunciation": "七 qī",
-      "speechText": "七",
-      "note": "七 qī",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "qī"
-      }
-    },
-    {
-      "id": "zh-alphabet-initials-x",
-      "locale": "zh-CN",
-      "type": "alphabet",
-      "level": "A1",
-      "text": "x",
-      "translation": "혀를 평평하게 한 시",
-      "pronunciation": "西 xī",
-      "speechText": "西",
-      "note": "西 xī",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "xī"
-      }
-    },
-    {
-      "id": "zh-alphabet-initials-yu",
-      "locale": "zh-CN",
-      "type": "alphabet",
-      "level": "A1",
-      "text": "ü",
-      "translation": "입술은 우, 혀는 이",
-      "pronunciation": "绿 lǜ",
-      "speechText": "绿",
-      "note": "绿 lǜ",
-      "details": {
-        "locale": "zh-CN",
-        "pinyin": "lǜ"
       }
     }
   ]

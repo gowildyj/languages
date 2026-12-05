@@ -70,7 +70,28 @@ export const collectionSchema = z.object({
   schemaVersion: z.literal(1), id, title: label, level: levelSchema, group: label.optional(), topic: label.optional(), description: label.optional(),
   /** Grammar: explanation paragraphs and a short summary list. */
   explanation: z.array(label).optional(), points: z.array(label).optional(),
+  /**
+   * Alphabet: how the letter grid is drawn. `rows` lists item slugs (the ID after the unit ID) row by
+   * row, with null for an empty cell, so a script keeps its traditional table (e.g. the kana あいうえお
+   * grid). Items not in any row follow below the table.
+   */
+  layout: z.strictObject({
+    columns: z.number().int().min(2).max(6),
+    rows: z.array(z.array(z.string().min(1).nullable()).min(1)).optional(),
+  }).optional(),
   items: z.array(itemSchema).min(1),
+}).superRefine((unit, ctx) => {
+  const slugs = new Set(unit.items.map((item) => item.id.slice(unit.id.length + 1)))
+  const seen = new Set<string>()
+  unit.layout?.rows?.forEach((row, index) => {
+    if (row.length > unit.layout!.columns) ctx.addIssue({ code: 'custom', path: ['layout', 'rows', index], message: '한 줄의 칸 수가 columns보다 많습니다.' })
+    for (const slug of row) {
+      if (slug === null) continue
+      if (!slugs.has(slug)) ctx.addIssue({ code: 'custom', path: ['layout', 'rows', index], message: `없는 항목입니다: ${slug}` })
+      if (seen.has(slug)) ctx.addIssue({ code: 'custom', path: ['layout', 'rows', index], message: `두 번 들어간 항목입니다: ${slug}` })
+      seen.add(slug)
+    }
+  })
 })
 
 export type Locale = z.infer<typeof localeSchema>

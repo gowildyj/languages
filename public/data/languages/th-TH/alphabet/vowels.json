@@ -1,13 +1,60 @@
 {
   "schemaVersion": 1,
   "id": "th-alphabet-vowels",
-  "title": "모음",
+  "title": "모음 28개",
   "level": "A1",
   "topic": "문자",
-  "description": "모음은 자음의 앞·뒤·위·아래에 붙어요. ◌ 자리에 자음이 들어갑니다.",
+  "description": "모음은 자음(◌ 자리)의 앞·뒤·위·아래에 붙어요. 한 줄에 짧은 모음과 긴 모음이 짝지어 있어요.",
+  "layout": {
+    "columns": 4,
+    "rows": [
+      [
+        "a",
+        "aa",
+        "i",
+        "ii"
+      ],
+      [
+        "ue",
+        "uee",
+        "u",
+        "uu"
+      ],
+      [
+        "e-short",
+        "e",
+        "ae-short",
+        "ae"
+      ],
+      [
+        "o-short",
+        "o",
+        "or-short",
+        "or"
+      ],
+      [
+        "oe-short",
+        "oe",
+        "ia-short",
+        "ia"
+      ],
+      [
+        "uea-short",
+        "uea",
+        "ua-short",
+        "ua"
+      ],
+      [
+        "am",
+        "ai-muan",
+        "ai-malai",
+        "ao"
+      ]
+    ]
+  },
   "items": [
     {
-      "id": "th-alphabet-vowels-sara-a",
+      "id": "th-alphabet-vowels-a",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -18,7 +65,7 @@
       "note": "/a/ 짧게"
     },
     {
-      "id": "th-alphabet-vowels-sara-aa",
+      "id": "th-alphabet-vowels-aa",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -26,10 +73,10 @@
       "translation": "긴 아",
       "pronunciation": "สระอา",
       "speechText": "สระอา",
-      "note": "/aː/ 길게"
+      "note": "/aː/ 짧게"
     },
     {
-      "id": "th-alphabet-vowels-sara-i",
+      "id": "th-alphabet-vowels-i",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -40,7 +87,7 @@
       "note": "/i/ 짧게"
     },
     {
-      "id": "th-alphabet-vowels-sara-ii",
+      "id": "th-alphabet-vowels-ii",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -48,10 +95,32 @@
       "translation": "긴 이",
       "pronunciation": "สระอี",
       "speechText": "สระอี",
-      "note": "/iː/ 길게"
+      "note": "/iː/ 짧게"
     },
     {
-      "id": "th-alphabet-vowels-sara-u",
+      "id": "th-alphabet-vowels-ue",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "◌ึ",
+      "translation": "짧은 으",
+      "pronunciation": "สระอึ",
+      "speechText": "สระอึ",
+      "note": "/ɯ/ 짧게"
+    },
+    {
+      "id": "th-alphabet-vowels-uee",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "◌ื",
+      "translation": "긴 으",
+      "pronunciation": "สระอือ",
+      "speechText": "สระอือ",
+      "note": "/ɯː/ 길게"
+    },
+    {
+      "id": "th-alphabet-vowels-u",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -62,7 +131,7 @@
       "note": "/u/ 짧게"
     },
     {
-      "id": "th-alphabet-vowels-sara-uu",
+      "id": "th-alphabet-vowels-uu",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
@@ -70,40 +139,227 @@
       "translation": "긴 우",
       "pronunciation": "สระอู",
       "speechText": "สระอู",
-      "note": "/uː/ 길게"
+      "note": "/uː/ 짧게"
     },
     {
-      "id": "th-alphabet-vowels-sara-e",
+      "id": "th-alphabet-vowels-e-short",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "เ◌ะ",
+      "translation": "짧은 에",
+      "pronunciation": "สระเอะ",
+      "speechText": "สระเอะ",
+      "note": "/e/ 짧게"
+    },
+    {
+      "id": "th-alphabet-vowels-e",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
       "text": "เ◌",
-      "translation": "에 · 자음 앞에 씀",
+      "translation": "긴 에",
       "pronunciation": "สระเอ",
       "speechText": "สระเอ",
-      "note": "/eː/"
+      "note": "/eː/ 짧게"
     },
     {
-      "id": "th-alphabet-vowels-sara-ae",
+      "id": "th-alphabet-vowels-ae-short",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "แ◌ะ",
+      "translation": "짧은 애",
+      "pronunciation": "สระแอะ",
+      "speechText": "สระแอะ",
+      "note": "/ɛ/ 짧게"
+    },
+    {
+      "id": "th-alphabet-vowels-ae",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
       "text": "แ◌",
-      "translation": "애 · 자음 앞에 씀",
+      "translation": "긴 애",
       "pronunciation": "สระแอ",
       "speechText": "สระแอ",
-      "note": "/ɛː/"
+      "note": "/ɛː/ 짧게"
     },
     {
-      "id": "th-alphabet-vowels-sara-o",
+      "id": "th-alphabet-vowels-o-short",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "โ◌ะ",
+      "translation": "짧은 오",
+      "pronunciation": "สระโอะ",
+      "speechText": "สระโอะ",
+      "note": "/o/ 짧게"
+    },
+    {
+      "id": "th-alphabet-vowels-o",
       "locale": "th-TH",
       "type": "alphabet",
       "level": "A1",
       "text": "โ◌",
-      "translation": "오 · 자음 앞에 씀",
+      "translation": "긴 오",
       "pronunciation": "สระโอ",
       "speechText": "สระโอ",
-      "note": "/oː/"
+      "note": "/oː/ 짧게"
+    },
+    {
+      "id": "th-alphabet-vowels-or-short",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "เ◌าะ",
+      "translation": "짧고 입을 벌린 오",
+      "pronunciation": "สระเอาะ",
+      "speechText": "สระเอาะ",
+      "note": "/ɔ/ 짧게"
+    },
+    {
+      "id": "th-alphabet-vowels-or",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "◌อ",
+      "translation": "길고 입을 벌린 오",
+      "pronunciation": "สระออ",
+      "speechText": "สระออ",
+      "note": "/ɔː/ 길게"
+    },
+    {
+      "id": "th-alphabet-vowels-oe-short",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "เ◌อะ",
+      "translation": "짧은 어",
+      "pronunciation": "สระเออะ",
+      "speechText": "สระเออะ",
+      "note": "/ɤ/ 짧게"
+    },
+    {
+      "id": "th-alphabet-vowels-oe",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "เ◌อ",
+      "translation": "긴 어",
+      "pronunciation": "สระเออ",
+      "speechText": "สระเออ",
+      "note": "/ɤː/ 길게"
+    },
+    {
+      "id": "th-alphabet-vowels-ia-short",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "เ◌ียะ",
+      "translation": "짧은 이아",
+      "pronunciation": "สระเอียะ",
+      "speechText": "สระเอียะ",
+      "note": "/ia/ 짧게"
+    },
+    {
+      "id": "th-alphabet-vowels-ia",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "เ◌ีย",
+      "translation": "긴 이아",
+      "pronunciation": "สระเอีย",
+      "speechText": "สระเอีย",
+      "note": "/iːa/ 길게"
+    },
+    {
+      "id": "th-alphabet-vowels-uea-short",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "เ◌ือะ",
+      "translation": "짧은 으아",
+      "pronunciation": "สระเอือะ",
+      "speechText": "สระเอือะ",
+      "note": "/ɯa/ 짧게"
+    },
+    {
+      "id": "th-alphabet-vowels-uea",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "เ◌ือ",
+      "translation": "긴 으아",
+      "pronunciation": "สระเอือ",
+      "speechText": "สระเอือ",
+      "note": "/ɯːa/ 길게"
+    },
+    {
+      "id": "th-alphabet-vowels-ua-short",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "◌ัวะ",
+      "translation": "짧은 우아",
+      "pronunciation": "สระอัวะ",
+      "speechText": "สระอัวะ",
+      "note": "/ua/ 짧게"
+    },
+    {
+      "id": "th-alphabet-vowels-ua",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "◌ัว",
+      "translation": "긴 우아",
+      "pronunciation": "สระอัว",
+      "speechText": "สระอัว",
+      "note": "/uːa/ 길게"
+    },
+    {
+      "id": "th-alphabet-vowels-am",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "◌ำ",
+      "translation": "암",
+      "pronunciation": "สระอำ",
+      "speechText": "สระอำ",
+      "note": "/am/"
+    },
+    {
+      "id": "th-alphabet-vowels-ai-muan",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ใ◌",
+      "translation": "아이 · 20개 단어에만",
+      "pronunciation": "สระใอไม้ม้วน",
+      "speechText": "สระใอไม้ม้วน",
+      "note": "/aj/"
+    },
+    {
+      "id": "th-alphabet-vowels-ai-malai",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ไ◌",
+      "translation": "아이",
+      "pronunciation": "สระไอไม้มลาย",
+      "speechText": "สระไอไม้มลาย",
+      "note": "/aj/"
+    },
+    {
+      "id": "th-alphabet-vowels-ao",
+      "locale": "th-TH",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "เ◌า",
+      "translation": "아오",
+      "pronunciation": "สระเอา",
+      "speechText": "สระเอา",
+      "note": "/aw/"
     }
   ]
 }

@@ -9,6 +9,15 @@
       "description": "글자와 소리를 하나씩 듣기",
       "units": [
         {
+          "id": "en-alphabet-letters",
+          "title": "알파벳 26자",
+          "level": "A1",
+          "topic": "문자",
+          "description": "글자 이름과 대표 단어예요. 이름과 실제 소리가 다를 때가 많으니 단어로 함께 들어 보세요.",
+          "path": "data/languages/en-US/alphabet/letters.json",
+          "count": 26
+        },
+        {
           "id": "en-alphabet-sounds",
           "title": "철자와 소리",
           "level": "A1",

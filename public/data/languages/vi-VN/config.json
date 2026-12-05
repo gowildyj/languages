@@ -9,6 +9,15 @@
       "description": "글자와 소리를 하나씩 듣기",
       "units": [
         {
+          "id": "vi-alphabet-letters",
+          "title": "알파벳 29자",
+          "level": "A1",
+          "topic": "문자",
+          "description": "베트남어 알파벳은 29자예요. f, j, w, z는 없고 ă, â, đ, ê, ô, ơ, ư가 있어요. 자음은 bờ, cờ처럼 소리로 읽어요.",
+          "path": "data/languages/vi-VN/alphabet/letters.json",
+          "count": 29
+        },
+        {
           "id": "vi-alphabet-tones",
           "title": "성조 6개",
           "level": "A1",
@@ -18,13 +27,13 @@
           "count": 6
         },
         {
-          "id": "vi-alphabet-letters",
-          "title": "특별한 글자와 소리",
+          "id": "vi-alphabet-digraphs",
+          "title": "두 글자 자음",
           "level": "A1",
           "topic": "문자",
-          "description": "영어 알파벳에 없는 글자와 읽는 법이 다른 글자예요. 북부(하노이) 발음 기준이에요.",
-          "path": "data/languages/vi-VN/alphabet/letters.json",
-          "count": 14
+          "description": "두세 글자가 모여 소리 하나를 내요. 북부(하노이) 발음 기준이에요.",
+          "path": "data/languages/vi-VN/alphabet/digraphs.json",
+          "count": 10
         }
       ]
     },

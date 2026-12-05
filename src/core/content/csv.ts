@@ -126,7 +126,7 @@ export type ImportPlan = {
 const json = (value: unknown) => `${JSON.stringify(value, null, 2)}\n`
 
 const ITEM_ORDER = ['id', 'locale', 'type', 'level', 'text', 'translation', 'pronunciation', 'speechText', 'speaker', 'speakerGender', 'note', 'tags', 'details', 'image', 'examples']
-const UNIT_ORDER = ['schemaVersion', 'id', 'title', 'level', 'group', 'topic', 'description', 'explanation', 'points', 'items']
+const UNIT_ORDER = ['schemaVersion', 'id', 'title', 'level', 'group', 'topic', 'description', 'explanation', 'points', 'layout', 'items']
 const ordered = (value: Record<string, unknown>, order: string[]) => Object.fromEntries([
   ...order.filter((key) => value[key] !== undefined).map((key) => [key, value[key]]),
   ...Object.keys(value).filter((key) => !order.includes(key) && value[key] !== undefined).map((key) => [key, value[key]]),
@@ -144,6 +144,12 @@ export const canonicalUnit = (unit: Collection | Record<string, unknown>) => {
 export const unitJson = (unit: Collection | Record<string, unknown>) => json(canonicalUnit(unit))
 const slugify = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 const ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
+
+/** The CSV has no layout columns, so a re-imported unit keeps its table; removed items leave an empty cell. */
+function keepLayout(layout: NonNullable<Collection['layout']>, unitId: string, items: { id: string }[]): Collection['layout'] {
+  const slugs = new Set(items.map((item) => item.id.slice(unitId.length + 1)))
+  return layout.rows ? { ...layout, rows: layout.rows.map((row) => row.map((slug) => (slug && slugs.has(slug) ? slug : null))) } : layout
+}
 
 function buildDetails(locale: string, row: CsvRow): LessonItem['details'] | undefined {
   const entries = (pairs: [string, unknown][]) => Object.fromEntries(pairs.filter(([, value]) => value !== undefined && value !== ''))
@@ -230,7 +236,8 @@ export function planImport(rows: CsvRow[], configs: Map<string, LanguageConfig>,
     const points = first('unit_points')?.split('\n').map((part) => part.trim()).filter(Boolean)
     const unit = {
       schemaVersion: 1, id: draft.id, title, level, ...optional2('group', first('unit_group')), ...optional2('topic', first('unit_topic')),
-      ...optional2('description', first('unit_description')), ...(explanation?.length ? { explanation } : {}), ...(points?.length ? { points } : {}), items,
+      ...optional2('description', first('unit_description')), ...(explanation?.length ? { explanation } : {}), ...(points?.length ? { points } : {}),
+      ...(previous?.layout ? { layout: keepLayout(previous.layout, draft.id, items as { id: string }[]) } : {}), items,
     }
     const parsed = collectionSchema.safeParse(unit)
     if (!parsed.success) {

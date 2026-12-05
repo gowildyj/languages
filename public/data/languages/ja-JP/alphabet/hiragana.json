@@ -4,7 +4,85 @@
   "title": "히라가나 46자",
   "level": "A1",
   "topic": "문자",
-  "description": "일본어의 기본 문자예요. 조사와 어미, 고유어를 적어요.",
+  "description": "일본어의 기본 문자예요. 가로줄은 같은 자음(あ행·か행…), 세로줄은 같은 모음(あ·い·う·え·お)이에요.",
+  "layout": {
+    "columns": 5,
+    "rows": [
+      [
+        "a",
+        "i",
+        "u",
+        "e",
+        "o"
+      ],
+      [
+        "ka",
+        "ki",
+        "ku",
+        "ke",
+        "ko"
+      ],
+      [
+        "sa",
+        "shi",
+        "su",
+        "se",
+        "so"
+      ],
+      [
+        "ta",
+        "chi",
+        "tsu",
+        "te",
+        "to"
+      ],
+      [
+        "na",
+        "ni",
+        "nu",
+        "ne",
+        "no"
+      ],
+      [
+        "ha",
+        "hi",
+        "fu",
+        "he",
+        "ho"
+      ],
+      [
+        "ma",
+        "mi",
+        "mu",
+        "me",
+        "mo"
+      ],
+      [
+        "ya",
+        null,
+        "yu",
+        null,
+        "yo"
+      ],
+      [
+        "ra",
+        "ri",
+        "ru",
+        "re",
+        "ro"
+      ],
+      [
+        "wa",
+        null,
+        null,
+        null,
+        "wo"
+      ],
+      [
+        "n"
+      ]
+    ]
+  },
   "items": [
     {
       "id": "ja-alphabet-hiragana-a",

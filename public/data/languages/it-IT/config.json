@@ -9,6 +9,15 @@
       "description": "글자와 소리를 하나씩 듣기",
       "units": [
         {
+          "id": "it-alphabet-letters",
+          "title": "알파벳 21자 + 외래 5자",
+          "level": "A1",
+          "topic": "문자",
+          "description": "이탈리아어 고유 알파벳은 21자예요. j, k, w, x, y는 외래어에만 써요.",
+          "path": "data/languages/it-IT/alphabet/letters.json",
+          "count": 26
+        },
+        {
           "id": "it-alphabet-sounds",
           "title": "철자와 소리",
           "level": "A1",
