@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-car-rental",
+  "title": "렌터카 내비게이션과 고속도로 이용 문의하기",
+  "level": "B1",
+  "description": "렌터카 내비게이션과 고속도로 이용 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-car-rental-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ご予約のお名前をお願いします。",
+      "translation": "예약자 성함을 부탁드립니다.",
+      "pronunciation": "goyoyaku no onamae o onegai shimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-car-rental-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "キムです。予約した車にはカーナビが付いていますか。",
+      "translation": "김입니다. 예약한 차에는 내비게이션이 있나요?",
+      "pronunciation": "kimu desu. yoyaku shita kuruma ni wa kānabi ga tsuite imasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-car-rental-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい、英語表示にも切り替えられます。",
+      "translation": "네, 영어 표시로도 전환할 수 있습니다.",
+      "pronunciation": "hai, eigo hyōji ni mo kirikaeraremasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-car-rental-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "高速道路を利用する予定ですが、ETCカードは借りられますか。",
+      "translation": "고속도로를 이용할 예정인데 ETC 카드도 빌릴 수 있나요?",
+      "pronunciation": "kōsoku dōro o riyō suru yotei desu ga, ī tī shī kādo wa kariraremasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-car-rental-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "在庫を確認します。利用料金についてもご説明します。",
+      "translation": "재고를 확인하겠습니다. 이용 요금도 설명드리겠습니다.",
+      "pronunciation": "zaiko o kakunin shimasu. riyō ryōkin ni tsuite mo gosetsumei shimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-car-rental-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "通行料金は返却時に精算するんですか。",
+      "translation": "통행료는 반납할 때 정산하나요?",
+      "pronunciation": "tsūkō ryōkin wa henkyakuji ni seisan suru n desu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-car-rental-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "このプランではそうなっています。詳細はこちらです。",
+      "translation": "이 요금제에서는 그렇습니다. 상세 내용은 여기 있습니다.",
+      "pronunciation": "kono puran de wa sō natte imasu. shōsai wa kochira desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-car-rental-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ありがとうございます。契約内容を確認します。",
+      "translation": "감사합니다. 계약 내용을 확인할게요.",
+      "pronunciation": "arigatō gozaimasu. keiyaku naiyō o kakunin shimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

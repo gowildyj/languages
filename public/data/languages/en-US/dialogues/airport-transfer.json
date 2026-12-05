@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-airport-transfer",
+  "title": "호텔 공항 셔틀 예약하기",
+  "level": "B1",
+  "description": "호텔 공항 셔틀 예약하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "en-dialogues-airport-transfer-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "When is your flight?",
+      "translation": "비행기가 언제 출발하나요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-airport-transfer-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tomorrow at eleven in the morning. Do you have an airport shuttle?",
+      "translation": "내일 오전 11시요. 공항 셔틀이 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-airport-transfer-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Yes, we have departures throughout the morning.",
+      "translation": "네, 오전에 여러 차례 출발합니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-airport-transfer-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Where does the shuttle pick guests up?",
+      "translation": "셔틀은 어디에서 투숙객을 태우나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-airport-transfer-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Right outside the main entrance.",
+      "translation": "정문 바로 밖에서요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-airport-transfer-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Is the trip affected by rush-hour traffic?",
+      "translation": "출퇴근 시간에 교통 체증의 영향을 받나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-airport-transfer-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "It can be. Please allow extra time and check your airline's arrival guidance.",
+      "translation": "그럴 수 있어요. 시간을 넉넉히 잡고 항공사의 공항 도착 안내를 확인하세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-airport-transfer-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Thanks. I'll check that before choosing a departure.",
+      "translation": "감사합니다. 출발 시간을 고르기 전에 확인할게요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

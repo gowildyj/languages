@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-rail-ticket",
+  "title": "도시간 열차 승차권과 침대 선택하기",
+  "level": "A2",
+  "description": "도시간 열차 승차권과 침대 선택하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-rail-ticket-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Куда вы едете?",
+      "translation": "어디로 가세요?",
+      "pronunciation": "kudá vy yédete?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-rail-ticket-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Мне нужен билет до Санкт-Петербурга.",
+      "translation": "상트페테르부르크행 표가 필요해요.",
+      "pronunciation": "mne núzhen bilét do Sankt-Peterbúrga.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-rail-ticket-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "На какую дату?",
+      "translation": "어느 날짜로요?",
+      "pronunciation": "na kakúyu dátu?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-rail-ticket-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "На завтра. Есть ночной поезд?",
+      "translation": "내일이요. 야간열차가 있나요?",
+      "pronunciation": "na závtra. yest' nochnóy póyezd?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-rail-ticket-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, есть места в купе.",
+      "translation": "네, 객실형 침대칸에 자리가 있어요.",
+      "pronunciation": "da, yest' mestá v kupé.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-rail-ticket-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Нижнюю полку, пожалуйста.",
+      "translation": "아래층 침대로 주세요.",
+      "pronunciation": "nízhnyuyu pólku, pozháluysta.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

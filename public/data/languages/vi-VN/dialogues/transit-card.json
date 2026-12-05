@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-transit-card",
+  "title": "지하철 승차권과 일일권 문의하기",
+  "level": "A2",
+  "description": "지하철 승차권과 일일권 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-transit-card-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị cần mua vé phải không ạ?",
+      "translation": "승차권을 구매하시려고요?",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-transit-card-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng. Có vé dùng cả ngày không anh?",
+      "translation": "네. 하루 종일 사용할 수 있는 표가 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-transit-card-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Để tôi cho chị xem các loại vé đang bán.",
+      "translation": "현재 판매 중인 승차권 종류를 보여 드릴게요.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-transit-card-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vé này có dùng được cho nhiều chuyến không?",
+      "translation": "이 표로 여러 번 탈 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-transit-card-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị xem thời hạn và phạm vi sử dụng ở đây nhé.",
+      "translation": "여기서 유효 기간과 이용 범위를 확인하세요.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-transit-card-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng, để tôi xem rồi chọn.",
+      "translation": "네, 확인하고 고를게요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

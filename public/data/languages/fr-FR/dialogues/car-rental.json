@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-car-rental",
+  "title": "렌터카 수동·자동변속기 확인하기",
+  "level": "B1",
+  "description": "렌터카 수동·자동변속기 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "fr-dialogues-car-rental-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bonjour, vous avez réservé un véhicule ?",
+      "translation": "안녕하세요, 차량을 예약하셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-car-rental-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, mais je voudrais vérifier qu'il est bien automatique.",
+      "translation": "네, 자동변속기 차량이 맞는지 확인하고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-car-rental-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Votre réservation indique une boîte manuelle.",
+      "translation": "예약에는 수동변속기로 표시되어 있네요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-car-rental-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je ne conduis que des voitures automatiques. En avez-vous une ?",
+      "translation": "저는 자동변속기 차량만 운전해요. 그런 차량이 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-car-rental-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, mais le tarif est différent.",
+      "translation": "네, 하지만 요금이 달라요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-car-rental-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Puis-je voir le prix total, assurance comprise ?",
+      "translation": "보험을 포함한 총금액을 볼 수 있을까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-car-rental-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bien sûr, voici le détail de l'offre.",
+      "translation": "물론이죠, 여기 상세 견적입니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-car-rental-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Merci, je vais le lire avant de décider.",
+      "translation": "감사합니다. 결정하기 전에 읽어 볼게요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

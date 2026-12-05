@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-transit-card",
+  "title": "지하철 교통카드 구매 문의하기",
+  "level": "A2",
+  "description": "지하철 교통카드 구매 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-transit-card-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تحتاجين إلى مساعدة؟",
+      "translation": "도움이 필요하세요?",
+      "pronunciation": "hal taḥtājīn ilā musāʿada?",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-transit-card-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، أريد شراء بطاقة للنقل العام.",
+      "translation": "네, 대중교통 카드를 사고 싶어요.",
+      "pronunciation": "naʿam, urīdu shirāʾ biṭāqa lin-naql al-ʿāmm.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-transit-card-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "يمكنكِ شراؤها من هذا الجهاز.",
+      "translation": "이 기기에서 구매하실 수 있어요.",
+      "pronunciation": "yumkinuki shirāʾuhā min hādhā al-jihāz.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-transit-card-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل يمكن استخدامها في الحافلات أيضًا؟",
+      "translation": "버스에서도 사용할 수 있나요?",
+      "pronunciation": "hal yumkin istikhdāmuhā fī al-ḥāfilāt ayḍan?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-transit-card-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "لنتحقق من نوع البطاقة والتذاكر المتاحة.",
+      "translation": "카드 종류와 이용 가능한 승차권을 확인해 봐요.",
+      "pronunciation": "linataḥaqqaq min nawʿ al-biṭāqa wat-tadhākir al-mutāḥa.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-transit-card-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، شكرًا على مساعدتك.",
+      "translation": "알겠습니다. 도와주셔서 감사합니다.",
+      "pronunciation": "ḥasanan, shukran ʿalā musāʿadatika.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

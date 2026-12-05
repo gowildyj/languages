@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-transit-card",
+  "title": "교통 IC 카드 충전하기",
+  "level": "A2",
+  "description": "교통 IC 카드 충전하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-transit-card-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "何かお困りですか。",
+      "translation": "무엇이 불편하세요?",
+      "pronunciation": "nanika okomari desu ka.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-transit-card-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "このICカードにチャージしたいんですが。",
+      "translation": "이 교통 IC 카드에 충전하고 싶어요.",
+      "pronunciation": "kono ai shī kādo ni chāji shitai n desu ga.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-transit-card-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "こちらの券売機でできますよ。",
+      "translation": "이쪽 발권기에서 할 수 있어요.",
+      "pronunciation": "kochira no kenbaiki de dekimasu yo.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-transit-card-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "千円だけでも大丈夫ですか。",
+      "translation": "천 엔만 충전해도 되나요?",
+      "pronunciation": "sen en dake demo daijōbu desu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-transit-card-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、画面で金額を選んでください。",
+      "translation": "네, 화면에서 금액을 선택하세요.",
+      "pronunciation": "hai, gamen de kingaku o erande kudasai.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-transit-card-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "わかりました。助かります。",
+      "translation": "알겠습니다. 도움이 됐어요.",
+      "pronunciation": "wakarimashita. tasukarimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

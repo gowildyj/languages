@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-airport-transfer",
+  "title": "공항행 급행열차와 터미널 확인하기",
+  "level": "B1",
+  "description": "공항행 급행열차와 터미널 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-airport-transfer-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Вы едете в аэропорт?",
+      "translation": "공항으로 가시나요?",
+      "pronunciation": "vy yédete v aeroport?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-airport-transfer-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, хочу узнать, откуда отправляется экспресс.",
+      "translation": "네, 급행열차가 어디서 출발하는지 알고 싶어요.",
+      "pronunciation": "da, khochú uznát', otkúda otpravlyáyetsya ekspréss.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-airport-transfer-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Сначала уточните, какой у вас аэропорт.",
+      "translation": "먼저 어느 공항인지 확인해 주세요.",
+      "pronunciation": "snachála utochníte, kakóy u vas aeroport.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-airport-transfer-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Шереметьево. Где посмотреть расписание?",
+      "translation": "셰레메티예보요. 시간표는 어디서 볼 수 있나요?",
+      "pronunciation": "Sheremét'yevo. gde posmotrét' raspisániye?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-airport-transfer-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Вот расписание и информация о маршруте.",
+      "translation": "여기 시간표와 노선 정보가 있어요.",
+      "pronunciation": "vot raspisániye i informátsiya o marshrúte.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-airport-transfer-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "От станции прибытия далеко до моего терминала?",
+      "translation": "도착역에서 제 터미널까지 멀어요?",
+      "pronunciation": "ot stántsii pribýtiya dalekó do moyevó terminála?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-airport-transfer-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Давайте проверим номер терминала и схему аэропорта.",
+      "translation": "터미널 번호와 공항 안내도를 확인해 봅시다.",
+      "pronunciation": "daváyte provérim nómer terminála i skhému aeroportá.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-airport-transfer-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Спасибо. Я выберу поезд с запасом времени.",
+      "translation": "감사합니다. 시간을 넉넉히 잡아 열차를 고를게요.",
+      "pronunciation": "spasíbo. ya výberu póyezd s zapásom vrémeni.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-bus-stop",
+  "title": "시내버스에서 시장 정류장 확인하기",
+  "level": "A1",
+  "description": "시내버스에서 시장 정류장 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-bus-stop-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Chị đi đâu ạ?",
+      "translation": "어디로 가세요?",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-bus-stop-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Xe này có đi qua chợ không anh?",
+      "translation": "이 버스는 시장을 지나가나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-bus-stop-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Có ạ, còn ba trạm nữa.",
+      "translation": "네, 세 정거장 남았어요.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-bus-stop-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Đến chợ anh báo tôi nhé.",
+      "translation": "시장에 도착하면 알려 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-bus-stop-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Vâng, chị cứ ngồi đi.",
+      "translation": "네, 앉아 계세요.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-bus-stop-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Cảm ơn anh.",
+      "translation": "감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-rail-ticket",
+  "title": "도시간 기차 편도 승차권 구매하기",
+  "level": "A2",
+  "description": "도시간 기차 편도 승차권 구매하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "en-dialogues-rail-ticket-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Where are you headed?",
+      "translation": "어디로 가세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-rail-ticket-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I'd like a one-way ticket to Philadelphia.",
+      "translation": "필라델피아행 편도표 한 장 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-rail-ticket-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "What time would you like to leave?",
+      "translation": "몇 시에 출발하고 싶으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-rail-ticket-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Around ten. Is there a direct train?",
+      "translation": "10시쯤이요. 직행 열차가 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-rail-ticket-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes, there's one at ten twenty.",
+      "translation": "네, 10시 20분에 한 대 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-rail-ticket-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Great, I'll take that one.",
+      "translation": "좋아요, 그걸로 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

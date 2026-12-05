@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-airport-transfer",
+  "title": "공항행 기차와 택시 비교 문의하기",
+  "level": "B1",
+  "description": "공항행 기차와 택시 비교 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-airport-transfer-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Buongiorno, deve andare all'aeroporto?",
+      "translation": "안녕하세요, 공항에 가셔야 하나요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-airport-transfer-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, sto valutando se prendere il treno o un taxi.",
+      "translation": "네, 기차와 택시 중 어느 것을 탈지 고민 중이에요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-airport-transfer-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Il treno parte dalla stazione, mentre il taxi può venirla a prendere qui.",
+      "translation": "기차는 역에서 출발하고 택시는 여기로 픽업을 올 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-airport-transfer-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Abbiamo molti bagagli. Possiamo chiedere un taxi più grande?",
+      "translation": "짐이 많아요. 큰 택시를 요청할 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-airport-transfer-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, possiamo chiedere un preventivo per un'auto più capiente.",
+      "translation": "네, 더 큰 차량의 견적을 요청할 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-airport-transfer-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ci può dire se il prezzo comprende i bagagli?",
+      "translation": "가격에 짐이 포함되는지도 알려 주실 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-airport-transfer-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Lo chiediamo al servizio taxi prima di prenotare.",
+      "translation": "예약 전에 택시 업체에 확인하겠습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-airport-transfer-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Grazie, così possiamo scegliere.",
+      "translation": "감사합니다. 그러면 선택할 수 있겠네요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -715,6 +715,61 @@
           "themes": [
             "delivery"
           ]
+        },
+        {
+          "id": "vi-dialogues-rail-ticket",
+          "title": "다낭행 기차 좌석 구매하기",
+          "level": "A2",
+          "description": "다낭행 기차 좌석 구매하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/rail-ticket.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "vi-dialogues-bus-stop",
+          "title": "시내버스에서 시장 정류장 확인하기",
+          "level": "A1",
+          "description": "시내버스에서 시장 정류장 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/bus-stop.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "vi-dialogues-transit-card",
+          "title": "지하철 승차권과 일일권 문의하기",
+          "level": "A2",
+          "description": "지하철 승차권과 일일권 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/transit-card.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "vi-dialogues-car-rental",
+          "title": "기사 포함 차량과 대여 비용 문의하기",
+          "level": "B1",
+          "description": "기사 포함 차량과 대여 비용 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/car-rental.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "vi-dialogues-airport-transfer",
+          "title": "새벽 공항 픽업 차량 예약하기",
+          "level": "B1",
+          "description": "새벽 공항 픽업 차량 예약하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/airport-transfer.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
         }
       ]
     }

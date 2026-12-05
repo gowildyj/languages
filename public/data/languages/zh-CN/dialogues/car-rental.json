@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-car-rental",
+  "title": "렌터카 이용 자격과 운전면허 확인하기",
+  "level": "B1",
+  "description": "렌터카 이용 자격과 운전면허 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-car-rental-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您好，请问您预约租车了吗？",
+      "translation": "안녕하세요, 렌터카 예약하셨어요?",
+      "pronunciation": "nín hǎo, qǐngwèn nín yùyuē zūchē le ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, qǐngwèn nín yùyuē zūchē le ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-car-rental-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "还没有，我想租一辆自动挡的车。",
+      "translation": "아직이요. 자동변속기 차량 한 대를 빌리고 싶어요.",
+      "pronunciation": "hái méiyǒu, wǒ xiǎng zū yí liàng zìdòngdǎng de chē.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hái méiyǒu, wǒ xiǎng zū yí liàng zìdòngdǎng de chē."
+      }
+    },
+    {
+      "id": "zh-dialogues-car-rental-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好的，请问您持有什么驾驶证？",
+      "translation": "네, 어떤 운전면허증을 가지고 계세요?",
+      "pronunciation": "hǎo de, qǐngwèn nín chíyǒu shénme jiàshǐzhèng?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, qǐngwèn nín chíyǒu shénme jiàshǐzhèng?"
+      }
+    },
+    {
+      "id": "zh-dialogues-car-rental-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我有韩国驾驶证。在中国租车还需要什么手续？",
+      "translation": "한국 운전면허증이 있어요. 중국에서 차를 빌리려면 어떤 절차가 더 필요한가요?",
+      "pronunciation": "wǒ yǒu Hánguó jiàshǐzhèng. zài Zhōngguó zūchē hái xūyào shénme shǒuxù?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ yǒu Hánguó jiàshǐzhèng. zài Zhōngguó zūchē hái xūyào shénme shǒuxù?"
+      }
+    },
+    {
+      "id": "zh-dialogues-car-rental-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我们得先确认您有没有在中国合法驾驶的资格。",
+      "translation": "먼저 중국에서 합법적으로 운전할 자격이 있는지 확인해야 해요.",
+      "pronunciation": "wǒmen děi xiān quèrèn nín yǒu méiyǒu zài Zhōngguó héfǎ jiàshǐ de zīgé.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒmen děi xiān quèrèn nín yǒu méiyǒu zài Zhōngguó héfǎ jiàshǐ de zīgé."
+      }
+    },
+    {
+      "id": "zh-dialogues-car-rental-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "可以告诉我去哪里查询具体要求吗？",
+      "translation": "구체적인 요건을 어디서 확인할 수 있는지 알려 주시겠어요?",
+      "pronunciation": "kěyǐ gàosu wǒ qù nǎli cháxún jùtǐ yāoqiú ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ gàosu wǒ qù nǎli cháxún jùtǐ yāoqiú ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-car-rental-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您可以向当地交管部门咨询，我们也会核实租车条件。",
+      "translation": "현지 교통관리 기관에 문의하시면 됩니다. 저희도 대여 조건을 확인하겠습니다.",
+      "pronunciation": "nín kěyǐ xiàng dāngdì jiāoguǎn bùmén zīxún, wǒmen yě huì héshí zūchē tiáojiàn.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín kěyǐ xiàng dāngdì jiāoguǎn bùmén zīxún, wǒmen yě huì héshí zūchē tiáojiàn."
+      }
+    },
+    {
+      "id": "zh-dialogues-car-rental-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好的，我先确认清楚再决定。",
+      "translation": "네, 먼저 확실히 확인하고 결정할게요.",
+      "pronunciation": "hǎo de, wǒ xiān quèrèn qīngchu zài juédìng.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, wǒ xiān quèrèn qīngchu zài juédìng."
+      }
+    }
+  ]
+}

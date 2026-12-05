@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-transit-card",
+  "title": "대중교통 승차권 충전 문의하기",
+  "level": "A2",
+  "description": "대중교통 승차권 충전 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "fr-dialogues-transit-card-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, vous avez besoin d'aide ?",
+      "translation": "안녕하세요, 도움이 필요하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-transit-card-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Je voudrais recharger mon passe de transport.",
+      "translation": "교통카드를 충전하고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-transit-card-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous pouvez le faire à cette borne.",
+      "translation": "이 기기에서 하실 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-transit-card-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Comment je sais quels titres sont compatibles avec mon passe ?",
+      "translation": "제 카드와 호환되는 승차권을 어떻게 알 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-transit-card-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "La borne affiche les titres disponibles pour votre passe.",
+      "translation": "기기에 해당 카드로 구매 가능한 승차권이 표시돼요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-transit-card-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Très bien, je vais regarder.",
+      "translation": "좋습니다, 확인해 볼게요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

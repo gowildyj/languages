@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-airport-transfer",
+  "title": "공항행 차량 예약과 짐 공간 확인하기",
+  "level": "B1",
+  "description": "공항행 차량 예약과 짐 공간 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-airport-transfer-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您好，需要预约去机场的车吗？",
+      "translation": "안녕하세요, 공항행 차량을 예약하시겠어요?",
+      "pronunciation": "nín hǎo, xūyào yùyuē qù jīchǎng de chē ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, xūyào yùyuē qù jīchǎng de chē ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-transfer-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "对，我们有四个人，还有四个行李箱。",
+      "translation": "네, 네 명이고 여행 가방도 네 개 있어요.",
+      "pronunciation": "duì, wǒmen yǒu sì ge rén, hái yǒu sì ge xínglixiāng.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, wǒmen yǒu sì ge rén, hái yǒu sì ge xínglixiāng."
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-transfer-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "那可能需要安排一辆大一点儿的车。",
+      "translation": "그럼 조금 큰 차량을 배정해야 할 것 같아요.",
+      "pronunciation": "nà kěnéng xūyào ānpái yí liàng dà yìdiǎnr de chē.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà kěnéng xūyào ānpái yí liàng dà yìdiǎnr de chē."
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-transfer-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "可以先帮我问一下价格吗？",
+      "translation": "먼저 가격을 알아봐 주실 수 있나요?",
+      "pronunciation": "kěyǐ xiān bāng wǒ wèn yíxià jiàgé ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ xiān bāng wǒ wèn yíxià jiàgé ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-transfer-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "可以，您是去哪个机场？",
+      "translation": "네, 어느 공항으로 가세요?",
+      "pronunciation": "kěyǐ, nín shì qù nǎge jīchǎng?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, nín shì qù nǎge jīchǎng?"
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-transfer-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "去烟台蓬莱国际机场，明天上午出发。",
+      "translation": "옌타이 펑라이 국제공항이요. 내일 오전에 출발해요.",
+      "pronunciation": "qù Yāntái Pénglái Guójì Jīchǎng, míngtiān shàngwǔ chūfā.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qù Yāntái Pénglái Guójì Jīchǎng, míngtiān shàngwǔ chūfā."
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-transfer-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好的，我会确认车型、费用和上车地点。",
+      "translation": "네, 차량 종류와 비용, 승차 장소를 확인하겠습니다.",
+      "pronunciation": "hǎo de, wǒ huì quèrèn chēxíng, fèiyòng hé shàngchē dìdiǎn.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, wǒ huì quèrèn chēxíng, fèiyòng hé shàngchē dìdiǎn."
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-transfer-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "谢谢，确认以后我再预约。",
+      "translation": "감사합니다. 확인한 뒤 예약할게요.",
+      "pronunciation": "xièxie, quèrèn yǐhòu wǒ zài yùyuē.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xièxie, quèrèn yǐhòu wǒ zài yùyuē."
+      }
+    }
+  ]
+}

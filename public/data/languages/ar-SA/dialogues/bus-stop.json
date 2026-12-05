@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-bus-stop",
+  "title": "버스 정류장 확인하기",
+  "level": "A1",
+  "description": "버스 정류장 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-bus-stop-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "إلى أين تذهبين؟",
+      "translation": "어디로 가세요?",
+      "pronunciation": "ilā ayna tadhhabīn?",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-bus-stop-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "هل تصل هذه الحافلة إلى السوق؟",
+      "translation": "이 버스는 시장에 가나요?",
+      "pronunciation": "hal taṣilu hādhihi al-ḥāfila ilā as-sūq?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-bus-stop-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "نعم، بعد ثلاث محطات.",
+      "translation": "네, 세 정거장 뒤에요.",
+      "pronunciation": "naʿam, baʿda thalāth maḥaṭṭāt.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-bus-stop-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "هل يمكنك إخباري عند الوصول؟",
+      "translation": "도착하면 알려 주실 수 있나요?",
+      "pronunciation": "hal yumkinuka ikhbārī ʿinda al-wuṣūl?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-bus-stop-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "بالتأكيد، سأخبركِ.",
+      "translation": "물론이죠, 알려 드릴게요.",
+      "pronunciation": "bit-taʾkīd, sa-ukhbiruki.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-bus-stop-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "شكرًا لك.",
+      "translation": "감사합니다.",
+      "pronunciation": "shukran laka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}
