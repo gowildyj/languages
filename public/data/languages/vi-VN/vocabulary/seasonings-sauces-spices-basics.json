@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-seasonings-sauces-spices-basics",
+  "title": "기본 조미료·소스·향신료",
+  "level": "A1",
+  "description": "기본 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-basics-1",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "muối",
+      "translation": "소금",
+      "examples": [
+        {
+          "text": "Cho ít muối thôi nhé.",
+          "translation": "소금은 조금만 넣어 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-basics-2",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "đường",
+      "translation": "설탕",
+      "examples": [
+        {
+          "text": "Cho tôi cà phê không đường.",
+          "translation": "설탕 없는 커피 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-basics-3",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "tiêu",
+      "translation": "후추",
+      "examples": [
+        {
+          "text": "Cho tôi một ít tiêu nhé.",
+          "translation": "후추 조금 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-basics-4",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "giấm",
+      "translation": "식초",
+      "examples": [
+        {
+          "text": "Giấm ở đâu vậy?",
+          "translation": "식초는 어디에 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-basics-5",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "tương cà",
+      "translation": "케첩",
+      "examples": [
+        {
+          "text": "Cho tôi thêm tương cà nhé.",
+          "translation": "케첩을 좀 더 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-basics-6",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "tương ớt",
+      "translation": "칠리소스",
+      "examples": [
+        {
+          "text": "Cho tương ớt riêng nhé.",
+          "translation": "칠리소스는 따로 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-basics-7",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "mật ong",
+      "translation": "꿀",
+      "examples": [
+        {
+          "text": "Tôi muốn uống trà với mật ong.",
+          "translation": "꿀을 넣은 차를 마시고 싶어요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-basics-8",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "dầu mè",
+      "translation": "참기름",
+      "examples": [
+        {
+          "text": "Món này có dầu mè không?",
+          "translation": "이 음식에 참기름이 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-basics-9",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "quế",
+      "translation": "계피",
+      "examples": [
+        {
+          "text": "Trà này có mùi quế.",
+          "translation": "이 차에서 계피 향이 나요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-basics-10",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "bột ngọt",
+      "translation": "MSG·글루탐산나트륨",
+      "examples": [
+        {
+          "text": "Không cho bột ngọt nhé.",
+          "translation": "MSG는 넣지 말아 주세요."
+        }
+      ]
+    }
+  ]
+}

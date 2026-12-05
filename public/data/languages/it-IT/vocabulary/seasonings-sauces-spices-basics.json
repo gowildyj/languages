@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "it-vocabulary-seasonings-sauces-spices-basics",
+  "title": "기본 조미료·소스·향신료",
+  "level": "A1",
+  "description": "기본 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-basics-1",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il sale",
+      "translation": "소금",
+      "pronunciation": "/il ˈsale/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Poco sale, per favore.",
+          "translation": "소금은 조금만 넣어 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-basics-2",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "lo zucchero",
+      "translation": "설탕",
+      "pronunciation": "/lo ˈdzukkero/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "lo"
+      },
+      "examples": [
+        {
+          "text": "Prendo il caffè senza zucchero.",
+          "translation": "커피는 설탕 없이 마실게요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-basics-3",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il pepe",
+      "translation": "후추",
+      "pronunciation": "/il ˈpepe/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Mi porta il pepe?",
+          "translation": "후추를 가져다주시겠어요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-basics-4",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’aceto",
+      "translation": "식초",
+      "pronunciation": "/laˈtʃeto/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "l’"
+      },
+      "examples": [
+        {
+          "text": "Dov’è l’aceto?",
+          "translation": "식초는 어디에 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-basics-5",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la senape",
+      "translation": "머스터드",
+      "pronunciation": "/la ˈsenape/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Questo panino contiene senape?",
+          "translation": "이 샌드위치에 머스터드가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-basics-6",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la maionese",
+      "translation": "마요네즈",
+      "pronunciation": "/la majoˈneze/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Senza maionese, per favore.",
+          "translation": "마요네즈는 빼 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-basics-7",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il miele",
+      "translation": "꿀",
+      "pronunciation": "/il ˈmjɛle/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Posso avere del miele?",
+          "translation": "꿀을 좀 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-basics-8",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la cannella",
+      "translation": "계피",
+      "pronunciation": "/la kanˈnɛlla/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Mi piace il tè con la cannella.",
+          "translation": "저는 계피를 넣은 차를 좋아해요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-basics-9",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’origano",
+      "translation": "오레가노",
+      "pronunciation": "/loˈriɡano/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "l’"
+      },
+      "examples": [
+        {
+          "text": "Questa pizza ha dell’origano.",
+          "translation": "이 피자에는 오레가노가 들어 있어요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-basics-10",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il rosmarino",
+      "translation": "로즈마리",
+      "pronunciation": "/il rozmaˈrino/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Mi piacciono le patate al rosmarino.",
+          "translation": "저는 로즈마리 감자 요리를 좋아해요."
+        }
+      ]
+    }
+  ]
+}

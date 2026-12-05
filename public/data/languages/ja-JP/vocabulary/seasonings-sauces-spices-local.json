@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-seasonings-sauces-spices-local",
+  "title": "현지 조미료·소스·향신료",
+  "level": "A2",
+  "description": "현지 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-local-1",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "みりん",
+      "translation": "미림·맛술",
+      "pronunciation": "mirin",
+      "examples": [
+        {
+          "text": "この煮物にみりんを使いますか。",
+          "translation": "이 조림에 미림을 사용하나요?",
+          "pronunciation": "kono nimono ni mirin o tsukaimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-local-2",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "料理酒",
+      "translation": "요리용 술",
+      "pronunciation": "りょうりしゅ · ryōrishu",
+      "examples": [
+        {
+          "text": "料理酒なしで作れますか。",
+          "translation": "요리용 술 없이 만들 수 있나요?",
+          "pronunciation": "ryōrishu nashi de tsukuremasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-local-3",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ポン酢",
+      "translation": "폰즈·감귤류 식초 소스",
+      "pronunciation": "ポンず · ponzu",
+      "examples": [
+        {
+          "text": "ポン酢を別皿でいただけますか。",
+          "translation": "폰즈를 별도 접시에 받을 수 있나요?",
+          "pronunciation": "ponzu o betsu zara de itadakemasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-local-4",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "七味唐辛子",
+      "translation": "시치미·일곱 가지 향신료 혼합물",
+      "pronunciation": "しちみとうがらし · shichimi tōgarashi",
+      "examples": [
+        {
+          "text": "七味唐辛子はかけないでください。",
+          "translation": "시치미는 뿌리지 말아 주세요.",
+          "pronunciation": "shichimi tōgarashi wa kakenaide kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-local-5",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "柚子胡椒",
+      "translation": "유즈코쇼·유자 고추 양념",
+      "pronunciation": "ゆずこしょう · yuzu koshō",
+      "examples": [
+        {
+          "text": "柚子胡椒はかなり辛いですか。",
+          "translation": "유즈코쇼는 꽤 맵나요?",
+          "pronunciation": "yuzu koshō wa kanari karai desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-local-6",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "練りごま",
+      "translation": "참깨 페이스트",
+      "pronunciation": "ねりごま · neri goma",
+      "examples": [
+        {
+          "text": "このたれは練りごま入りですか。",
+          "translation": "이 소스에 참깨 페이스트가 들어 있나요?",
+          "pronunciation": "kono tare wa neri goma iri desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-local-7",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "めんつゆ",
+      "translation": "멘쓰유·국수용 간장 소스",
+      "pronunciation": "mentsuyu",
+      "examples": [
+        {
+          "text": "めんつゆにかつおだしが入っていますか。",
+          "translation": "멘쓰유에 가쓰오 육수가 들어 있나요?",
+          "pronunciation": "mentsuyu ni katsuo dashi ga haitte imasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-local-8",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "片栗粉",
+      "translation": "감자 전분",
+      "pronunciation": "かたくりこ · katakuriko",
+      "examples": [
+        {
+          "text": "片栗粉でとろみをつけます。",
+          "translation": "감자 전분으로 걸쭉하게 만들어요.",
+          "pronunciation": "katakuriko de toromi o tsukemasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-local-9",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "塩麹",
+      "translation": "시오코지·소금 누룩",
+      "pronunciation": "しおこうじ · shio kōji",
+      "examples": [
+        {
+          "text": "塩麹は冷蔵庫で保存しますか。",
+          "translation": "시오코지는 냉장고에 보관하나요?",
+          "pronunciation": "shio kōji wa reizōko de hozon shimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-local-10",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "山椒",
+      "translation": "일본 산초",
+      "pronunciation": "さんしょう · sanshō",
+      "examples": [
+        {
+          "text": "山椒を少しかけてもらえますか。",
+          "translation": "산초를 조금 뿌려 주실 수 있나요?",
+          "pronunciation": "sanshō o sukoshi kakete moraemasu ka."
+        }
+      ]
+    }
+  ]
+}

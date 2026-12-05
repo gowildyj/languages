@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-seasonings-sauces-spices-basics",
+  "title": "기본 조미료·소스·향신료",
+  "level": "A1",
+  "description": "기본 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-basics-1",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "เกลือ",
+      "translation": "소금",
+      "pronunciation": "glʉa",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ใส่เกลือนิดเดียวพอค่ะ",
+          "translation": "소금은 아주 조금만 넣어 주세요.",
+          "pronunciation": "sài glʉa nít diao phɔɔ khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-basics-2",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "น้ำตาล",
+      "translation": "설탕",
+      "pronunciation": "nám-dtaan",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ไม่ใส่น้ำตาลนะคะ",
+          "translation": "설탕은 넣지 말아 주세요.",
+          "pronunciation": "mâi sài nám-dtaan ná khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-basics-3",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "พริกไทย",
+      "translation": "후추",
+      "pronunciation": "phrík-thai",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอพริกไทยนิดหน่อยค่ะ",
+          "translation": "후추 조금 주세요.",
+          "pronunciation": "khɔ̌ɔ phrík-thai nít-nɔ̀i khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-basics-4",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "น้ำส้มสายชู",
+      "translation": "식초",
+      "pronunciation": "nám-sôm-sǎai-chuu",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "มีน้ำส้มสายชูไหมคะ",
+          "translation": "식초가 있나요?",
+          "pronunciation": "mii nám-sôm-sǎai-chuu mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-basics-5",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ซอสมะเขือเทศ",
+      "translation": "케첩",
+      "pronunciation": "sɔ́ɔt má-khʉ̌a-thêet",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอซอสมะเขือเทศเพิ่มค่ะ",
+          "translation": "케첩 더 주세요.",
+          "pronunciation": "khɔ̌ɔ sɔ́ɔt má-khʉ̌a-thêet phə̂əm khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-basics-6",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ซอสพริก",
+      "translation": "칠리소스",
+      "pronunciation": "sɔ́ɔt phrík",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอซอสพริกแยกค่ะ",
+          "translation": "칠리소스는 따로 주세요.",
+          "pronunciation": "khɔ̌ɔ sɔ́ɔt phrík yɛ̂ɛk khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-basics-7",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "น้ำผึ้ง",
+      "translation": "꿀",
+      "pronunciation": "nám-phʉ̂ng",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอชาผสมน้ำผึ้งค่ะ",
+          "translation": "꿀을 넣은 차 주세요.",
+          "pronunciation": "khɔ̌ɔ chaa phà-sǒm nám-phʉ̂ng khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-basics-8",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "น้ำมันงา",
+      "translation": "참기름",
+      "pronunciation": "nám-man ngaa",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "จานนี้ใส่น้ำมันงาไหมคะ",
+          "translation": "이 요리에 참기름이 들어 있나요?",
+          "pronunciation": "jaan níi sài nám-man ngaa mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-basics-9",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "อบเชย",
+      "translation": "계피",
+      "pronunciation": "òp-chəəi",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ชานี้มีกลิ่นอบเชยค่ะ",
+          "translation": "이 차에서 계피 향이 나요.",
+          "pronunciation": "chaa níi mii glìn òp-chəəi khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-basics-10",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ผงชูรส",
+      "translation": "MSG·글루탐산나트륨",
+      "pronunciation": "phǒng chuu rót",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ไม่ใส่ผงชูรสนะคะ",
+          "translation": "MSG는 넣지 말아 주세요.",
+          "pronunciation": "mâi sài phǒng chuu rót ná khá"
+        }
+      ]
+    }
+  ]
+}

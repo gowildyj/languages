@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-vocabulary-seasonings-sauces-spices-basics",
+  "title": "기본 조미료·소스·향신료",
+  "level": "A1",
+  "description": "기본 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-basics-1",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le sel",
+      "translation": "소금",
+      "pronunciation": "/lə sɛl/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Moins de sel, s’il vous plaît.",
+          "translation": "소금은 조금만 넣어 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-basics-2",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le sucre",
+      "translation": "설탕",
+      "pronunciation": "/lə sykʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je prends mon café sans sucre.",
+          "translation": "저는 커피를 설탕 없이 마셔요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-basics-3",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le poivre",
+      "translation": "후추",
+      "pronunciation": "/lə pwavʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Vous avez du poivre ?",
+          "translation": "후추가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-basics-4",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le vinaigre",
+      "translation": "식초",
+      "pronunciation": "/lə vinɛɡʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Où est le vinaigre ?",
+          "translation": "식초는 어디에 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-basics-5",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la moutarde",
+      "translation": "머스터드",
+      "pronunciation": "/la mutaʁd/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Je voudrais un peu de moutarde.",
+          "translation": "머스터드 조금 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-basics-6",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la mayonnaise",
+      "translation": "마요네즈",
+      "pronunciation": "/la majɔnɛz/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Sans mayonnaise, s’il vous plaît.",
+          "translation": "마요네즈는 빼 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-basics-7",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le miel",
+      "translation": "꿀",
+      "pronunciation": "/lə mjɛl/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je préfère le miel au sucre.",
+          "translation": "저는 설탕보다 꿀을 선호해요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-basics-8",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la cannelle",
+      "translation": "계피",
+      "pronunciation": "/la kanɛl/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Ce gâteau sent la cannelle.",
+          "translation": "이 케이크에서 계피 향이 나요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-basics-9",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le thym",
+      "translation": "타임",
+      "pronunciation": "/lə tɛ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "J’ajoute du thym à la soupe.",
+          "translation": "수프에 타임을 넣어요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-basics-10",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le ketchup",
+      "translation": "케첩",
+      "pronunciation": "/lə kɛtʃœp/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je peux avoir du ketchup ?",
+          "translation": "케첩 좀 주실래요?"
+        }
+      ]
+    }
+  ]
+}

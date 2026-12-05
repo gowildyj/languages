@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-seasonings-sauces-spices-basics",
+  "title": "기본 조미료·소스·향신료",
+  "level": "A1",
+  "description": "기본 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-basics-1",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "соль",
+      "translation": "소금",
+      "pronunciation": "sol'",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "соль",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Пожалуйста, поменьше соли.",
+          "translation": "소금은 조금만 넣어 주세요.",
+          "pronunciation": "pozháluysta, pomén'she sóli."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-basics-2",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "сахар",
+      "translation": "설탕",
+      "pronunciation": "sákhar",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "са́хар",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Мне кофе без сахара.",
+          "translation": "설탕 없는 커피 주세요.",
+          "pronunciation": "mne kófe bez sákhara."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-basics-3",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "чёрный перец",
+      "translation": "후추",
+      "pronunciation": "chyórnyy pérets",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "чёрный пе́рец",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Можно немного чёрного перца?",
+          "translation": "후추 조금 주실 수 있나요?",
+          "pronunciation": "mózhno nemnógo chyórnogo pértsa?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-basics-4",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "уксус",
+      "translation": "식초",
+      "pronunciation": "úksus",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "у́ксус",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Где у вас уксус?",
+          "translation": "식초는 어디에 있나요?",
+          "pronunciation": "gde u vas úksus?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-basics-5",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "горчица",
+      "translation": "겨자·머스터드",
+      "pronunciation": "gorchítsa",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "горчи́ца",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "В этом соусе есть горчица?",
+          "translation": "이 소스에 겨자가 들어 있나요?",
+          "pronunciation": "v étom sóuse yest' gorchítsa?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-basics-6",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "майонез",
+      "translation": "마요네즈",
+      "pronunciation": "mayonéz",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "майоне́з",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Мне салат без майонеза.",
+          "translation": "마요네즈 없는 샐러드로 주세요.",
+          "pronunciation": "mne salát bez mayonéza."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-basics-7",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "кетчуп",
+      "translation": "케첩",
+      "pronunciation": "kétchup",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "ке́тчуп",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Принесите, пожалуйста, кетчуп.",
+          "translation": "케첩을 가져다주세요.",
+          "pronunciation": "prinesíte, pozháluysta, kétchup."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-basics-8",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "мёд",
+      "translation": "꿀",
+      "pronunciation": "myod",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "мёд",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Можно чай с мёдом?",
+          "translation": "꿀을 넣은 차를 주실 수 있나요?",
+          "pronunciation": "mózhno chay s myódom?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-basics-9",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "корица",
+      "translation": "계피",
+      "pronunciation": "korítsa",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "кори́ца",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Я люблю кофе с корицей.",
+          "translation": "저는 계피를 넣은 커피를 좋아해요.",
+          "pronunciation": "ya lyublyú kófe s korítsey."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-basics-10",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "соевый соус",
+      "translation": "간장",
+      "pronunciation": "sóyevyy sóus",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "со́евый со́ус",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Можно соевый соус отдельно?",
+          "translation": "간장을 따로 주실 수 있나요?",
+          "pronunciation": "mózhno sóyevyy sóus otdél'no?"
+        }
+      ]
+    }
+  ]
+}

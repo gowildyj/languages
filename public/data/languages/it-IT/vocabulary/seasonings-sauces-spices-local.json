@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "it-vocabulary-seasonings-sauces-spices-local",
+  "title": "현지 조미료·소스·향신료",
+  "level": "A2",
+  "description": "현지 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-local-1",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "l’aceto balsamico",
+      "translation": "발사믹 식초",
+      "pronunciation": "/laˈtʃeto balˈzamiko/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "l’"
+      },
+      "examples": [
+        {
+          "text": "Posso avere l’aceto balsamico a parte?",
+          "translation": "발사믹 식초를 따로 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-local-2",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il pesto",
+      "translation": "페스토",
+      "pronunciation": "/il ˈpesto/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Il pesto contiene formaggio con caglio animale?",
+          "translation": "페스토에 동물성 렌넷으로 만든 치즈가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-local-3",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il peperoncino",
+      "translation": "매운 고추",
+      "pronunciation": "/il peperonˈtʃino/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Non aggiunga peperoncino, per favore.",
+          "translation": "매운 고추는 넣지 말아 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-local-4",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "l’olio al tartufo",
+      "translation": "트러플 향 오일",
+      "pronunciation": "/ˈlɔljo al tarˈtufo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "l’"
+      },
+      "examples": [
+        {
+          "text": "Queste patate sono condite con olio al tartufo?",
+          "translation": "이 감자는 트러플 오일로 간했나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-local-5",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la salvia",
+      "translation": "세이지",
+      "pronunciation": "/la ˈsalvja/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Questi ravioli sono con burro e salvia?",
+          "translation": "이 라비올리는 버터와 세이지를 곁들인 것인가요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-local-6",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "i capperi",
+      "translation": "케이퍼",
+      "pronunciation": "/i ˈkapperi/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "i"
+      },
+      "examples": [
+        {
+          "text": "I capperi sono sotto sale o sott’aceto?",
+          "translation": "케이퍼는 소금에 절인 것인가요, 식초에 절인 것인가요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-local-7",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la noce moscata",
+      "translation": "육두구",
+      "pronunciation": "/la ˈnotʃe moˈskata/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Basta un pizzico di noce moscata.",
+          "translation": "육두구는 한 꼬집이면 충분해요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-local-8",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "lo zafferano",
+      "translation": "사프란",
+      "pronunciation": "/lo dzaffeˈrano/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "lo"
+      },
+      "examples": [
+        {
+          "text": "Questo risotto è allo zafferano?",
+          "translation": "이 리소토는 사프란 리소토인가요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-local-9",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la besciamella",
+      "translation": "베샤멜 소스",
+      "pronunciation": "/la beʃʃaˈmɛlla/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Le lasagne contengono besciamella?",
+          "translation": "라자냐에 베샤멜 소스가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-seasonings-sauces-spices-local-10",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "l’amido di mais",
+      "translation": "옥수수 전분",
+      "pronunciation": "/ˈlamido di ˈmais/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "l’"
+      },
+      "examples": [
+        {
+          "text": "Uso l’amido di mais per addensare la crema.",
+          "translation": "크림을 걸쭉하게 만들 때 옥수수 전분을 써요."
+        }
+      ]
+    }
+  ]
+}

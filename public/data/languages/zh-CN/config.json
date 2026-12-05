@@ -786,6 +786,19 @@
             "shopping",
             "restaurant"
           ]
+        },
+        {
+          "id": "zh-vocabulary-seasonings-sauces-spices-local",
+          "title": "조미료·소스·향신료",
+          "level": "A2",
+          "description": "조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+          "path": "data/languages/zh-CN/vocabulary/seasonings-sauces-spices-local.json",
+          "count": 20,
+          "examples": 20,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
         }
       ]
     },

@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-seasonings-sauces-spices-basics",
+  "title": "기본 조미료·소스·향신료",
+  "level": "A1",
+  "description": "기본 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-basics-1",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ملح",
+      "translation": "소금",
+      "pronunciation": "milḥ",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "قليل من الملح، من فضلك.",
+          "translation": "소금은 조금만 넣어 주세요.",
+          "pronunciation": "qalīl min al-milḥ, min faḍlik."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-basics-2",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "سكر",
+      "translation": "설탕",
+      "pronunciation": "sukkar",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد القهوة بدون سكر.",
+          "translation": "설탕 없는 커피로 주세요.",
+          "pronunciation": "urīdu al-qahwa bidūn sukkar."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-basics-3",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "فلفل أسود",
+      "translation": "후추",
+      "pronunciation": "filfil aswad",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل عندكم فلفل أسود؟",
+          "translation": "후추가 있나요?",
+          "pronunciation": "hal ʿindakum filfil aswad?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-basics-4",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "خل",
+      "translation": "식초",
+      "pronunciation": "khall",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أين أجد الخل؟",
+          "translation": "식초는 어디에서 찾을 수 있나요?",
+          "pronunciation": "ayna ajidu al-khall?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-basics-5",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "عسل",
+      "translation": "꿀",
+      "pronunciation": "ʿasal",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد الشاي مع العسل.",
+          "translation": "꿀을 곁들인 차로 주세요.",
+          "pronunciation": "urīdu ash-shāy maʿa al-ʿasal."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-basics-6",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "قرفة",
+      "translation": "계피",
+      "pronunciation": "qirfa",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "أحب القهوة بالقرفة.",
+          "translation": "저는 계피를 넣은 커피를 좋아해요.",
+          "pronunciation": "uḥibbu al-qahwa bil-qirfa."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-basics-7",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "خردل",
+      "translation": "겨자·머스터드",
+      "pronunciation": "khardal",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل تحتوي هذه الشطيرة على الخردل؟",
+          "translation": "이 샌드위치에 머스터드가 들어 있나요?",
+          "pronunciation": "hal taḥtawī hādhihi ash-shaṭīra ʿalā al-khardal?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-basics-8",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "مايونيز",
+      "translation": "마요네즈",
+      "pronunciation": "māyūnīz",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد الشطيرة بدون مايونيز.",
+          "translation": "마요네즈 없는 샌드위치로 주세요.",
+          "pronunciation": "urīdu ash-shaṭīra bidūn māyūnīz."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-basics-9",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "كاتشب",
+      "translation": "케첩",
+      "pronunciation": "kātshab",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل يمكن أن أحصل على الكاتشب؟",
+          "translation": "케첩을 받을 수 있나요?",
+          "pronunciation": "hal yumkin an aḥṣula ʿalā al-kātshab?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-basics-10",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "كركم",
+      "translation": "강황",
+      "pronunciation": "kurkum",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل هذا الأرز بالكركم؟",
+          "translation": "이 밥은 강황으로 맛을 냈나요?",
+          "pronunciation": "hal hādhā al-aruzz bil-kurkum?"
+        }
+      ]
+    }
+  ]
+}

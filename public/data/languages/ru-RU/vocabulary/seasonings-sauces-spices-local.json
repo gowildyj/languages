@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-seasonings-sauces-spices-local",
+  "title": "현지 조미료·소스·향신료",
+  "level": "A2",
+  "description": "현지 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-local-1",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "лавровый лист",
+      "translation": "월계수 잎",
+      "pronunciation": "lavróvyy list",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "лавро́вый лист",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Добавьте в суп лавровый лист.",
+          "translation": "수프에 월계수 잎을 넣으세요.",
+          "pronunciation": "dobáv'te v sup lavróvyy list."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-local-2",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "хрен",
+      "translation": "서양고추냉이",
+      "pronunciation": "khren",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "хрен",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Этот соус с хреном очень острый?",
+          "translation": "서양고추냉이 소스는 아주 맵나요?",
+          "pronunciation": "étot sóus s khrénom óchen' óstryy?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-local-3",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "аджика",
+      "translation": "아지카·매운 고추 양념",
+      "pronunciation": "adzhíka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "аджи́ка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Можно аджику подать отдельно?",
+          "translation": "아지카를 따로 주실 수 있나요?",
+          "pronunciation": "mózhno adzhíku podát' otdél'no?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-local-4",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "томатная паста",
+      "translation": "토마토 페이스트",
+      "pronunciation": "tomátnaya pásta",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "тома́тная па́ста",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Мне нужна маленькая банка томатной пасты.",
+          "translation": "토마토 페이스트 작은 통 하나가 필요해요.",
+          "pronunciation": "mne nuzhná málen'kaya bánka tomátnoy pásty."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-local-5",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "картофельный крахмал",
+      "translation": "감자 전분",
+      "pronunciation": "kartófel'nyy krakhmál",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "карто́фельный крахма́л",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Где продаётся картофельный крахмал?",
+          "translation": "감자 전분은 어디에서 판매하나요?",
+          "pronunciation": "gde prodayótsya kartófel'nyy krakhmál?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-local-6",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "паприка",
+      "translation": "파프리카 가루",
+      "pronunciation": "páprika",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "па́прика",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Эта паприка сладкая или острая?",
+          "translation": "이 파프리카 가루는 순한 맛인가요, 매운 맛인가요?",
+          "pronunciation": "éta páprika sládkaya íli óstraya?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-local-7",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "тмин",
+      "translation": "캐러웨이",
+      "pronunciation": "tmin",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "тмин",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "В этом хлебе есть тмин?",
+          "translation": "이 빵에 캐러웨이가 들어 있나요?",
+          "pronunciation": "v étom khlébe yest' tmin?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-local-8",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "мускатный орех",
+      "translation": "육두구",
+      "pronunciation": "muskátnyy orékh",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "муска́тный оре́х",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Добавьте немного мускатного ореха.",
+          "translation": "육두구를 조금 넣으세요.",
+          "pronunciation": "dobáv'te nemnógo muskátnogo orékha."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-local-9",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "кунжутное масло",
+      "translation": "참기름",
+      "pronunciation": "kunzhútnoye máslo",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "кунжу́тное ма́сло",
+        "gender": "neuter"
+      },
+      "examples": [
+        {
+          "text": "Этот салат заправлен кунжутным маслом?",
+          "translation": "이 샐러드는 참기름으로 간했나요?",
+          "pronunciation": "étot salát zaprávlen kunzhútnym máslom?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-seasonings-sauces-spices-local-10",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "хмели-сунели",
+      "translation": "흐멜리수넬리·조지아식 혼합 향신료",
+      "pronunciation": "khméli-sunéli",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "хме́ли-суне́ли"
+      },
+      "examples": [
+        {
+          "text": "Какие специи входят в хмели-сунели?",
+          "translation": "흐멜리수넬리에는 어떤 향신료가 들어 있나요?",
+          "pronunciation": "kakíye spétsii vkhódyat v khméli-sunéli?"
+        }
+      ]
+    }
+  ]
+}

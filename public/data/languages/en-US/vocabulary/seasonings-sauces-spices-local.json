@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "en-vocabulary-seasonings-sauces-spices-local",
+  "title": "현지 조미료·소스·향신료",
+  "level": "A2",
+  "description": "현지 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-local-1",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "cornstarch",
+      "translation": "옥수수 전분",
+      "pronunciation": "/ˈkɔːrnstɑːrtʃ/",
+      "examples": [
+        {
+          "text": "I use cornstarch to thicken the sauce.",
+          "translation": "소스를 걸쭉하게 만들 때 옥수수 전분을 써요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-local-2",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "maple syrup",
+      "translation": "메이플 시럽",
+      "pronunciation": "/ˈmeɪpəl ˈsɪrəp/",
+      "examples": [
+        {
+          "text": "Is this real maple syrup?",
+          "translation": "이것은 진짜 메이플 시럽인가요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-local-3",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "barbecue sauce",
+      "translation": "바비큐 소스",
+      "pronunciation": "/ˈbɑːrbɪkjuː sɔːs/",
+      "examples": [
+        {
+          "text": "Could I get the barbecue sauce on the side?",
+          "translation": "바비큐 소스를 따로 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-local-4",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "hot sauce",
+      "translation": "핫소스",
+      "pronunciation": "/hɑːt sɔːs/",
+      "examples": [
+        {
+          "text": "Which hot sauce is the mildest?",
+          "translation": "어떤 핫소스가 가장 덜 맵나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-local-5",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "salad dressing",
+      "translation": "샐러드 드레싱",
+      "pronunciation": "/ˈsæləd ˈdresɪŋ/",
+      "examples": [
+        {
+          "text": "Does the salad dressing contain eggs?",
+          "translation": "샐러드 드레싱에 달걀이 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-local-6",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "garlic powder",
+      "translation": "마늘 가루",
+      "pronunciation": "/ˈɡɑːrlɪk ˈpaʊdər/",
+      "examples": [
+        {
+          "text": "Do you sell garlic powder in small jars?",
+          "translation": "마늘 가루를 작은 병에 담아 판매하나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-local-7",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "paprika",
+      "translation": "파프리카 가루",
+      "pronunciation": "/pəˈpriːkə/",
+      "examples": [
+        {
+          "text": "Is this paprika smoked?",
+          "translation": "이 파프리카 가루는 훈연한 건가요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-local-8",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "cumin",
+      "translation": "쿠민",
+      "pronunciation": "/ˈkuːmɪn/",
+      "examples": [
+        {
+          "text": "I add cumin to lentil soup.",
+          "translation": "렌틸콩 수프에 쿠민을 넣어요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-local-9",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "oregano",
+      "translation": "오레가노",
+      "pronunciation": "/əˈreɡənoʊ/",
+      "examples": [
+        {
+          "text": "Can you smell the oregano in this sauce?",
+          "translation": "이 소스에서 오레가노 향이 느껴지나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-local-10",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "vanilla extract",
+      "translation": "바닐라 추출액",
+      "pronunciation": "/vəˈnɪlə ˈekstrækt/",
+      "examples": [
+        {
+          "text": "I need a teaspoon of vanilla extract.",
+          "translation": "바닐라 추출액 한 작은술이 필요해요."
+        }
+      ]
+    }
+  ]
+}

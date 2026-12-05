@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "en-vocabulary-seasonings-sauces-spices-basics",
+  "title": "기본 조미료·소스·향신료",
+  "level": "A1",
+  "description": "기본 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-basics-1",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "salt",
+      "translation": "소금",
+      "pronunciation": "/sɔːlt/",
+      "examples": [
+        {
+          "text": "Could you add less salt?",
+          "translation": "소금을 조금만 넣어 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-basics-2",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "sugar",
+      "translation": "설탕",
+      "pronunciation": "/ˈʃʊɡər/",
+      "examples": [
+        {
+          "text": "No sugar, please.",
+          "translation": "설탕은 넣지 말아 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-basics-3",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "black pepper",
+      "translation": "후추",
+      "pronunciation": "/blæk ˈpepər/",
+      "examples": [
+        {
+          "text": "Can I have some black pepper?",
+          "translation": "후추 좀 주실래요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-basics-4",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "vinegar",
+      "translation": "식초",
+      "pronunciation": "/ˈvɪnɪɡər/",
+      "examples": [
+        {
+          "text": "Where is the vinegar?",
+          "translation": "식초는 어디에 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-basics-5",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ketchup",
+      "translation": "케첩",
+      "pronunciation": "/ˈketʃəp/",
+      "examples": [
+        {
+          "text": "I'd like some ketchup, please.",
+          "translation": "케첩 좀 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-basics-6",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "mustard",
+      "translation": "머스터드",
+      "pronunciation": "/ˈmʌstərd/",
+      "examples": [
+        {
+          "text": "Does this sandwich have mustard on it?",
+          "translation": "이 샌드위치에 머스터드가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-basics-7",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "mayonnaise",
+      "translation": "마요네즈",
+      "pronunciation": "/ˈmeɪəneɪz/",
+      "examples": [
+        {
+          "text": "Please leave out the mayonnaise.",
+          "translation": "마요네즈는 빼 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-basics-8",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "honey",
+      "translation": "꿀",
+      "pronunciation": "/ˈhʌni/",
+      "examples": [
+        {
+          "text": "Can I have honey instead of sugar?",
+          "translation": "설탕 대신 꿀을 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-basics-9",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "sesame oil",
+      "translation": "참기름",
+      "pronunciation": "/ˈsesəmi ɔɪl/",
+      "examples": [
+        {
+          "text": "This smells like sesame oil.",
+          "translation": "참기름 냄새가 나네요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-seasonings-sauces-spices-basics-10",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "cinnamon",
+      "translation": "계피",
+      "pronunciation": "/ˈsɪnəmən/",
+      "examples": [
+        {
+          "text": "Could you sprinkle some cinnamon on top?",
+          "translation": "위에 계피 가루를 뿌려 주실 수 있나요?"
+        }
+      ]
+    }
+  ]
+}

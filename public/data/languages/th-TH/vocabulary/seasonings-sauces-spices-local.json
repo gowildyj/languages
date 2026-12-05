@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-seasonings-sauces-spices-local",
+  "title": "현지 조미료·소스·향신료",
+  "level": "A2",
+  "description": "현지 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-local-1",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "น้ำมันหอย",
+      "translation": "굴소스",
+      "pronunciation": "nám-man hɔ̌i",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ผัดผักจานนี้ใส่น้ำมันหอยไหมคะ",
+          "translation": "이 채소볶음에 굴소스가 들어 있나요?",
+          "pronunciation": "phàt phàk jaan níi sài nám-man hɔ̌i mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-local-2",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "กะปิ",
+      "translation": "새우 발효 페이스트",
+      "pronunciation": "gà-bpì",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "น้ำพริกนี้มีกะปิไหมคะ",
+          "translation": "이 남프릭에 새우 페이스트가 들어 있나요?",
+          "pronunciation": "nám-phrík níi mii gà-bpì mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-local-3",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "น้ำมะขามเปียก",
+      "translation": "타마린드 즙",
+      "pronunciation": "nám má-khǎam bpìak",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ผัดไทยใช้น้ำมะขามเปียกไหมคะ",
+          "translation": "팟타이에 타마린드 즙을 사용하나요?",
+          "pronunciation": "phàt thai chái nám má-khǎam bpìak mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-local-4",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ข่า",
+      "translation": "갈랑갈",
+      "pronunciation": "khàa",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ข่าอ่อนมีขายไหมคะ",
+          "translation": "어린 갈랑갈을 판매하나요?",
+          "pronunciation": "khàa ɔ̀ɔn mii khǎai mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-local-5",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ใบมะกรูด",
+      "translation": "마크루트 라임 잎",
+      "pronunciation": "bai má-grùut",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอใบมะกรูดหนึ่งกำค่ะ",
+          "translation": "마크루트 라임 잎 한 줌 주세요.",
+          "pronunciation": "khɔ̌ɔ bai má-grùut nʉ̀ng gam khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-local-6",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ขมิ้น",
+      "translation": "강황",
+      "pronunciation": "kha-mîn",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "แกงนี้ใส่ขมิ้นไหมคะ",
+          "translation": "이 카레에 강황이 들어 있나요?",
+          "pronunciation": "gɛɛng níi sài kha-mîn mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-local-7",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "พริกแกง",
+      "translation": "태국식 커리 페이스트",
+      "pronunciation": "phrík-gɛɛng",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "พริกแกงนี้มีกะปิหรือเปล่าคะ",
+          "translation": "이 커리 페이스트에 새우 페이스트가 들어 있나요?",
+          "pronunciation": "phrík-gɛɛng níi mii gà-bpì rʉ̌ʉ bplào khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-local-8",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "น้ำจิ้ม",
+      "translation": "찍어 먹는 소스",
+      "pronunciation": "nám-jîm",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอน้ำจิ้มแยกได้ไหมคะ",
+          "translation": "찍어 먹는 소스를 따로 주실 수 있나요?",
+          "pronunciation": "khɔ̌ɔ nám-jîm yɛ̂ɛk dâi mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-local-9",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "แป้งมันสำปะหลัง",
+      "translation": "타피오카 전분",
+      "pronunciation": "bpɛ̂ɛng man sǎm-bpà-lǎng",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขนมนี้ทำจากแป้งมันสำปะหลังใช่ไหมคะ",
+          "translation": "이 간식은 타피오카 전분으로 만든 거죠?",
+          "pronunciation": "khà-nǒm níi tham jàak bpɛ̂ɛng man sǎm-bpà-lǎng châi mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-seasonings-sauces-spices-local-10",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "น้ำตาลปี๊บ",
+      "translation": "통에 담아 파는 팜슈거",
+      "pronunciation": "nám-dtaan bpíip",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "น้ำตาลปี๊บนี้ทำจากมะพร้าวไหมคะ",
+          "translation": "이 팜슈거는 코코넛으로 만든 건가요?",
+          "pronunciation": "nám-dtaan bpíip níi tham jàak má-phráao mǎi khá"
+        }
+      ]
+    }
+  ]
+}
