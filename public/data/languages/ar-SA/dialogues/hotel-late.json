@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-hotel-late",
+  "title": "저녁 출발 전 체크아웃 연장 요금 확인하기",
+  "level": "B1",
+  "description": "저녁 출발 전 체크아웃 연장 요금 확인하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-hotel-late-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "كيف يمكنني مساعدتكِ اليوم؟",
+      "translation": "오늘 무엇을 도와드릴까요?",
+      "pronunciation": "kayfa yumkinunī musāʿadatuki al-yawm?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-late-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "رحلتي في المساء، وأريد تأخير موعد تسجيل المغادرة.",
+      "translation": "비행기가 저녁에 출발해서 체크아웃을 늦추고 싶어요.",
+      "pronunciation": "riḥlatī fī al-masāʾ, wa-urīdu taʾkhīr mawʿid tasjīl al-mughādara.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-hotel-late-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "حتى أي ساعة تريدين البقاء؟",
+      "translation": "몇 시까지 머무르고 싶으세요?",
+      "pronunciation": "ḥattā ayyi sāʿa turīdīna al-baqāʾ?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-late-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "حتى الساعة الثالثة بعد الظهر إن أمكن.",
+      "translation": "가능하면 오후 3시까지요.",
+      "pronunciation": "ḥattā as-sāʿa ath-thālitha baʿda aẓ-ẓuhr in amkan.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-hotel-late-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "سأراجع حجوزات اليوم. قد تكون هناك رسوم إضافية.",
+      "translation": "오늘 예약을 확인하겠습니다. 추가 요금이 있을 수 있어요.",
+      "pronunciation": "sa-urājiʿ ḥujūzāt al-yawm. qad takūnu hunāka rusūm iḍāfiyya.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-late-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل يمكنك إخباري بالتكلفة قبل تأكيد الطلب؟",
+      "translation": "요청을 확정하기 전에 비용을 알려 주실 수 있나요?",
+      "pronunciation": "hal yumkinuka ikhbārī bit-taklifa qabla taʾkīd aṭ-ṭalab?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-hotel-late-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "بالتأكيد، لن أؤكد الطلب قبل موافقتكِ.",
+      "translation": "물론이죠. 동의하시기 전에는 요청을 확정하지 않겠습니다.",
+      "pronunciation": "bit-taʾkīd, lan uʾakkid aṭ-ṭalab qabla muwāfaqatiki.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-late-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "شكرًا جزيلًا، هذا ما أريده.",
+      "translation": "정말 감사합니다. 그렇게 해 주세요.",
+      "pronunciation": "shukran jazīlan, hādhā mā urīdu.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -752,6 +752,61 @@
           "themes": [
             "transport"
           ]
+        },
+        {
+          "id": "ru-dialogues-hotel-book",
+          "title": "트윈룸과 난방 시설 확인하기",
+          "level": "A2",
+          "description": "트윈룸과 난방 시설 확인하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/hotel-book.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ru-dialogues-hotel-early",
+          "title": "일찍 도착해 입실 가능한 객실 문의하기",
+          "level": "A2",
+          "description": "일찍 도착해 입실 가능한 객실 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/hotel-early.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ru-dialogues-hotel-late",
+          "title": "야간열차 출발 전 체크아웃 연장 문의하기",
+          "level": "B1",
+          "description": "야간열차 출발 전 체크아웃 연장 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/hotel-late.json",
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ru-dialogues-hotel-laundry",
+          "title": "호텔 세탁 서비스에서 옷 다림질 요청하기",
+          "level": "A2",
+          "description": "호텔 세탁 서비스에서 옷 다림질 요청하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/hotel-laundry.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "ru-dialogues-hotel-housekeeping",
+          "title": "침대에 추가 담요 요청하기",
+          "level": "A1",
+          "description": "침대에 추가 담요 요청하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/hotel-housekeeping.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
         }
       ]
     }

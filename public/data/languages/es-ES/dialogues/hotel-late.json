@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-hotel-late",
+  "title": "체크아웃 연장이 안 될 때 대안 문의하기",
+  "level": "B1",
+  "description": "체크아웃 연장이 안 될 때 대안 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-hotel-late-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Buenos días, ¿necesita algo?",
+      "translation": "안녕하세요, 필요한 게 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hotel-late-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Nos gustaría quedarnos en la habitación hasta las cuatro.",
+      "translation": "오후 4시까지 객실에 머물고 싶어요.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-hotel-late-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Lo siento, hoy tenemos todas las habitaciones reservadas.",
+      "translation": "죄송합니다. 오늘 모든 객실이 예약되어 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hotel-late-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Entiendo. ¿Podemos quedarnos en las zonas comunes después de dejar la habitación?",
+      "translation": "알겠습니다. 객실을 비운 뒤 공용 공간에 머물러도 되나요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-hotel-late-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sí, pueden usar el salón de la planta baja.",
+      "translation": "네, 1층 라운지를 이용하실 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hotel-late-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Hay algún sitio donde podamos esperar y cargar los móviles?",
+      "translation": "기다리면서 휴대폰을 충전할 곳도 있나요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-hotel-late-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "En el salón hay enchufes junto a los sofás.",
+      "translation": "라운지 소파 옆에 콘센트가 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hotel-late-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Estupendo, eso nos viene muy bien. Muchas gracias.",
+      "translation": "좋네요. 저희에게 아주 편리하겠어요. 감사합니다.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

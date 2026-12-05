@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-hotel-laundry",
+  "title": "당일 세탁 서비스와 건조 문의하기",
+  "level": "A2",
+  "description": "당일 세탁 서비스와 건조 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-hotel-laundry-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ต้องการใช้บริการซักรีดไหมครับ",
+      "translation": "세탁 서비스를 이용하시겠어요?",
+      "pronunciation": "dtɔ̂ng-kaan chái bɔɔ-rí-gaan sák-rîit mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-laundry-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ค่ะ ถ้าส่งซักตอนนี้ จะได้คืนวันนี้ไหมคะ",
+      "translation": "네, 지금 세탁을 맡기면 오늘 돌려받을 수 있나요?",
+      "pronunciation": "khâ, thâa sòng sák dtɔɔn-níi, jà dâi khʉʉn wan-níi mǎi khá",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-laundry-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีบริการซักด่วนครับ",
+      "translation": "급행 세탁 서비스가 있어요.",
+      "pronunciation": "mii bɔɔ-rí-gaan sák dùan khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-laundry-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "รวมอบแห้งด้วยไหมคะ",
+      "translation": "건조도 포함되나요?",
+      "pronunciation": "ruam òp hɛ̂ɛng dûai mǎi khá",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-laundry-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "รวมครับ เดี๋ยวผมแจ้งราคาให้",
+      "translation": "포함됩니다. 가격을 알려 드릴게요.",
+      "pronunciation": "ruam khráp, dǐao phǒm jɛ̂ɛng raa-khaa hâi",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-laundry-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ค่ะ ขอบคุณค่ะ",
+      "translation": "네, 감사합니다.",
+      "pronunciation": "dâi khâ, khɔ̀ɔp-khun khâ",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

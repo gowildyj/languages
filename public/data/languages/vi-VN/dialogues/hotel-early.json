@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-hotel-early",
+  "title": "호텔에 오전 도착 후 입실 문의하기",
+  "level": "A2",
+  "description": "호텔에 오전 도착 후 입실 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-hotel-early-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chào chị, chị đã đặt phòng chưa ạ?",
+      "translation": "안녕하세요, 예약하셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-hotel-early-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Rồi ạ. Tôi đến sớm, bây giờ nhận phòng được không anh?",
+      "translation": "네. 일찍 도착했는데 지금 체크인할 수 있나요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-hotel-early-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Phòng của chị đang được dọn ạ.",
+      "translation": "객실은 아직 청소 중이에요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-hotel-early-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Khoảng mấy giờ thì phòng sẵn sàng?",
+      "translation": "몇 시쯤 객실이 준비되나요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-hotel-early-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi sẽ báo cho chị ngay khi phòng sẵn sàng.",
+      "translation": "객실이 준비되는 대로 알려 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-hotel-early-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng, tôi đợi ở sảnh nhé.",
+      "translation": "네, 로비에서 기다릴게요.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

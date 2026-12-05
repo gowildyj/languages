@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-hotel-book",
+  "title": "료칸에서 다다미방과 침대 객실 선택하기",
+  "level": "A2",
+  "description": "료칸에서 다다미방과 침대 객실 선택하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-hotel-book-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ご宿泊のご予約ですか。",
+      "translation": "숙박 예약이신가요?",
+      "pronunciation": "goshukuhaku no goyoyaku desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-book-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、二人で一泊したいんですが。",
+      "translation": "네, 두 명이 1박 하고 싶어요.",
+      "pronunciation": "hai, futari de ippaku shitai n desu ga.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-hotel-book-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "和室と洋室、どちらがよろしいですか。",
+      "translation": "일본식 객실과 서양식 객실 중 어느 쪽이 좋으세요?",
+      "pronunciation": "washitsu to yōshitsu, dochira ga yoroshii desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-book-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ベッドのある部屋がいいです。",
+      "translation": "침대가 있는 객실이 좋아요.",
+      "pronunciation": "beddo no aru heya ga ii desu.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-hotel-book-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "では、ツインルームの空きを確認しますね。",
+      "translation": "그럼 트윈룸에 빈방이 있는지 확인할게요.",
+      "pronunciation": "dewa, tsuin rūmu no aki o kakunin shimasu ne.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-book-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "お願いします。朝食付きの料金も教えてください。",
+      "translation": "부탁드립니다. 조식 포함 요금도 알려 주세요.",
+      "pronunciation": "onegai shimasu. chōshokutsuki no ryōkin mo oshiete kudasai.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

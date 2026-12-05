@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-hotel-housekeeping",
+  "title": "객실 청소 시간 바꾸기",
+  "level": "A1",
+  "description": "객실 청소 시간 바꾸기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-hotel-housekeeping-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Bonjour, c'est pour le ménage.",
+      "translation": "안녕하세요, 객실 청소하러 왔습니다.",
+      "speaker": "객실 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hotel-housekeeping-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Vous pouvez revenir cet après-midi ?",
+      "translation": "오늘 오후에 다시 와 주실 수 있나요?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-hotel-housekeeping-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Bien sûr, vers quinze heures ?",
+      "translation": "물론이죠, 오후 3시쯤이요?",
+      "speaker": "객실 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hotel-housekeeping-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Oui, c'est parfait.",
+      "translation": "네, 아주 좋아요.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-hotel-housekeeping-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Vous avez besoin de serviettes maintenant ?",
+      "translation": "지금 수건이 필요하세요?",
+      "speaker": "객실 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hotel-housekeeping-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Non, merci. À tout à l'heure.",
+      "translation": "아니요, 감사합니다. 이따 뵐게요.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

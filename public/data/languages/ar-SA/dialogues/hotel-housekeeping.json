@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-hotel-housekeeping",
+  "title": "객실 청소 시간 미루기",
+  "level": "A1",
+  "description": "객실 청소 시간 미루기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-hotel-housekeeping-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "خدمة تنظيف الغرف.",
+      "translation": "객실 청소 서비스입니다.",
+      "pronunciation": "khidmat tanẓīf al-ghuraf.",
+      "speaker": "객실 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-housekeeping-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "هل يمكنك العودة بعد ساعة؟",
+      "translation": "한 시간 후에 다시 와 주실 수 있나요?",
+      "pronunciation": "hal yumkinuka al-ʿawda baʿda sāʿa?",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-hotel-housekeeping-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "نعم، بالطبع.",
+      "translation": "네, 물론입니다.",
+      "pronunciation": "naʿam, biṭ-ṭabʿ.",
+      "speaker": "객실 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-housekeeping-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "أحتاج أيضًا إلى منشفة نظيفة.",
+      "translation": "깨끗한 수건도 필요해요.",
+      "pronunciation": "aḥtāju ayḍan ilā minshafa naẓīfa.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-hotel-housekeeping-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "تفضلي، هذه منشفة جديدة.",
+      "translation": "여기 새 수건입니다.",
+      "pronunciation": "tafaḍḍalī, hādhihi minshafa jadīda.",
+      "speaker": "객실 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-housekeeping-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "شكرًا لك.",
+      "translation": "감사합니다.",
+      "pronunciation": "shukran laka.",
+      "speaker": "투숙객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -761,6 +761,61 @@
           "themes": [
             "transport"
           ]
+        },
+        {
+          "id": "es-dialogues-hotel-book",
+          "title": "트리플룸과 추가 침대 문의하기",
+          "level": "A2",
+          "description": "트리플룸과 추가 침대 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/hotel-book.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "es-dialogues-hotel-early",
+          "title": "이른 체크인 추가 요금 확인하기",
+          "level": "A2",
+          "description": "이른 체크인 추가 요금 확인하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/hotel-early.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "es-dialogues-hotel-late",
+          "title": "체크아웃 연장이 안 될 때 대안 문의하기",
+          "level": "B1",
+          "description": "체크아웃 연장이 안 될 때 대안 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/hotel-late.json",
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "es-dialogues-hotel-laundry",
+          "title": "당일 세탁 서비스 문의하기",
+          "level": "A2",
+          "description": "당일 세탁 서비스 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/hotel-laundry.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "es-dialogues-hotel-housekeeping",
+          "title": "객실에 비누와 화장지 추가 요청하기",
+          "level": "A1",
+          "description": "객실에 비누와 화장지 추가 요청하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/hotel-housekeeping.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
         }
       ]
     }

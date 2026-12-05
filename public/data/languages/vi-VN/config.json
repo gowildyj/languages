@@ -770,6 +770,61 @@
           "themes": [
             "transport"
           ]
+        },
+        {
+          "id": "vi-dialogues-hotel-book",
+          "title": "리조트에서 트윈룸과 발코니 문의하기",
+          "level": "A2",
+          "description": "리조트에서 트윈룸과 발코니 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/hotel-book.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "vi-dialogues-hotel-early",
+          "title": "호텔에 오전 도착 후 입실 문의하기",
+          "level": "A2",
+          "description": "호텔에 오전 도착 후 입실 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/hotel-early.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "vi-dialogues-hotel-late",
+          "title": "늦은 체크아웃이 불가능할 때 대안 찾기",
+          "level": "B1",
+          "description": "늦은 체크아웃이 불가능할 때 대안 찾기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/hotel-late.json",
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "vi-dialogues-hotel-laundry",
+          "title": "호텔 세탁물 무게당 요금 문의하기",
+          "level": "A2",
+          "description": "호텔 세탁물 무게당 요금 문의하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/hotel-laundry.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
+        },
+        {
+          "id": "vi-dialogues-hotel-housekeeping",
+          "title": "객실 청소와 쓰레기 수거 요청하기",
+          "level": "A1",
+          "description": "객실 청소와 쓰레기 수거 요청하기 상황에서 필요한 표현을 익혀요. 객실 요금·시설·서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/hotel-housekeeping.json",
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
         }
       ]
     }
