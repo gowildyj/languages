@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-local-cooking",
+  "title": "숙소에서 요리할 작은 병 간장과 기름 찾기",
+  "level": "A2",
+  "description": "숙소에서 요리할 작은 병 간장과 기름 찾기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-local-cooking-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีซีอิ๊วขวดเล็กไหมคะ",
+      "translation": "작은 병 간장이 있나요?",
+      "pronunciation": "mii sii-íu khùat lék mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-local-cooking-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีครับ อยู่ชั้นเครื่องปรุง",
+      "translation": "네, 조미료 진열대에 있어요.",
+      "pronunciation": "mii khráp, yùu chán khrʉ̂ang-bprung",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-local-cooking-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "พักแค่สามวันค่ะ อยากได้น้ำมันขวดเล็กด้วย",
+      "translation": "3일만 머물러요. 식용유도 작은 병으로 사고 싶어요.",
+      "pronunciation": "phák khɛ̂ɛ sǎam wan khâ, yàak dâi náam-man khùat lék dûai",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-local-cooking-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ลองดูตรงชั้นนี้ครับ",
+      "translation": "이 진열대를 보세요.",
+      "pronunciation": "lɔɔng duu dtrong chán níi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-local-cooking-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ดีเลยค่ะ ขอเอาสองขวดนี้",
+      "translation": "좋네요. 이 두 병으로 할게요.",
+      "pronunciation": "dii loei khâ, khɔ̌ɔ ao sɔ̌ɔng khùat níi",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-local-cooking-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ชำระเงินที่แคชเชียร์ได้เลยครับ",
+      "translation": "계산대에서 결제하시면 됩니다.",
+      "pronunciation": "cham-rá ngən thîi khɛ́t-chia dâi loei khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

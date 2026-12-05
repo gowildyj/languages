@@ -1311,6 +1311,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "en-dialogues-morning-market",
+          "title": "파머스 마켓에서 옥수수와 채소 구매하기",
+          "level": "A2",
+          "description": "파머스 마켓에서 옥수수와 채소 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/morning-market.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "en-dialogues-local-snacks",
+          "title": "견과류 가게에서 소량씩 구매하기",
+          "level": "A2",
+          "description": "견과류 가게에서 소량씩 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/local-snacks.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "en-dialogues-salon-walk-in",
+          "title": "예약 없이 가족과 미용실 방문하기",
+          "level": "A2",
+          "description": "예약 없이 가족과 미용실 방문하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/salon-walk-in.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "en-dialogues-street-food-mix",
+          "title": "푸드트럭에서 두 종류의 타코 섞어 주문하기",
+          "level": "A2",
+          "description": "푸드트럭에서 두 종류의 타코 섞어 주문하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/street-food-mix.json",
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
+        },
+        {
+          "id": "en-dialogues-local-cooking",
+          "title": "마트에서 숙소 요리용 작은 포장 구매하기",
+          "level": "A2",
+          "description": "마트에서 숙소 요리용 작은 포장 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/local-cooking.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

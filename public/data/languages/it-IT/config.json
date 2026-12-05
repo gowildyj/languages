@@ -1311,6 +1311,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "it-dialogues-morning-market",
+          "title": "시장 생선 가게에서 요리용 해산물 구매하기",
+          "level": "A2",
+          "description": "시장 생선 가게에서 요리용 해산물 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/it-IT/dialogues/morning-market.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "it-dialogues-local-snacks",
+          "title": "시장 견과류 가게에서 피스타치오 구매하기",
+          "level": "A2",
+          "description": "시장 견과류 가게에서 피스타치오 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/it-IT/dialogues/local-snacks.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "it-dialogues-salon-walk-in",
+          "title": "엄마와 함께 미용실에서 커트와 드라이 받기",
+          "level": "A2",
+          "description": "엄마와 함께 미용실에서 커트와 드라이 받기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/it-IT/dialogues/salon-walk-in.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "it-dialogues-street-food-mix",
+          "title": "피자 가게에서 조각 피자 두 종류 구매하기",
+          "level": "A2",
+          "description": "피자 가게에서 조각 피자 두 종류 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/it-IT/dialogues/street-food-mix.json",
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
+        },
+        {
+          "id": "it-dialogues-local-cooking",
+          "title": "식료품점에서 한 끼 분량 파스타 재료 구매하기",
+          "level": "A2",
+          "description": "식료품점에서 한 끼 분량 파스타 재료 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/it-IT/dialogues/local-cooking.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

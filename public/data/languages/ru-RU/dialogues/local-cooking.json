@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-local-cooking",
+  "title": "숙소에서 쓸 소량의 해바라기유와 소금 찾기",
+  "level": "A2",
+  "description": "숙소에서 쓸 소량의 해바라기유와 소금 찾기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-local-cooking-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "У вас есть маленькие бутылки подсолнечного масла?",
+      "translation": "작은 병 해바라기유가 있나요?",
+      "pronunciation": "u vas yest' málen'kiye butýlki podsólnechnogo másla?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-local-cooking-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, на этой полке.",
+      "translation": "네, 이 진열대에 있어요.",
+      "pronunciation": "da, na étoy pólke.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-local-cooking-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Мы здесь всего на три дня. Нужна ещё маленькая пачка соли.",
+      "translation": "여기에 3일만 있어요. 소금도 작은 팩이 필요해요.",
+      "pronunciation": "my zdes' vsegó na tri dnya. nuzhná yeshchó málen'kaya páchka sóli.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-local-cooking-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Посмотрите на соседней полке.",
+      "translation": "옆 진열대를 보세요.",
+      "pronunciation": "posmotríte na sosédney pólke.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-local-cooking-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Спасибо, этого хватит для одного ужина.",
+      "translation": "감사합니다. 저녁 한 끼에는 충분하겠어요.",
+      "pronunciation": "spasíbo, étogo khvátit dlya odnogó úzhina.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-local-cooking-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Пожалуйста.",
+      "translation": "천만에요.",
+      "pronunciation": "pozháluysta.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

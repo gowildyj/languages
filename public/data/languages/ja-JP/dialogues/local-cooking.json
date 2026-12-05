@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-local-cooking",
+  "title": "슈퍼에서 작은 병 간장과 조미료 사기",
+  "level": "A2",
+  "description": "슈퍼에서 작은 병 간장과 조미료 사기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-local-cooking-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "小さいボトルのしょうゆはありますか。",
+      "translation": "작은 병 간장이 있나요?",
+      "pronunciation": "chiisai botoru no shōyu wa arimasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-local-cooking-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、調味料の棚にあります。",
+      "translation": "네, 조미료 진열대에 있습니다.",
+      "pronunciation": "hai, chōmiryō no tana ni arimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-local-cooking-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "宿で一回だけ料理するので、少しでいいんです。",
+      "translation": "숙소에서 한 번만 요리할 거라 조금이면 돼요.",
+      "pronunciation": "yado de ikkai dake ryōri suru node, sukoshi de ii n desu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-local-cooking-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "でしたら、こちらの小さいサイズはいかがですか。",
+      "translation": "그렇다면 이 작은 크기는 어떠세요?",
+      "pronunciation": "deshitara, kochira no chiisai saizu wa ikaga desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-local-cooking-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ちょうどいいです。小袋の塩もありますか。",
+      "translation": "딱 좋네요. 작은 봉지 소금도 있나요?",
+      "pronunciation": "chōdo ii desu. kobukuro no shio mo arimasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-local-cooking-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、こちらの棚です。",
+      "translation": "네, 이쪽 진열대입니다.",
+      "pronunciation": "hai, kochira no tana desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

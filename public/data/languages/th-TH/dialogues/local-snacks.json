@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-local-snacks",
+  "title": "시장에서 말린 망고와 바나나칩 맛보기",
+  "level": "A2",
+  "description": "시장에서 말린 망고와 바나나칩 맛보기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-local-snacks-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มะม่วงอบแห้งนี้หวานมากไหมคะ",
+      "translation": "이 말린 망고는 많이 단가요?",
+      "pronunciation": "má-mûang òp-hɛ̂ɛng níi wǎan mâak mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-local-snacks-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "แบบนี้ไม่เติมน้ำตาลครับ ลองชิมได้",
+      "translation": "이 제품은 설탕을 추가하지 않았어요. 맛보셔도 돼요.",
+      "pronunciation": "bɛ̀ɛp níi mâi dtəəm náam-dtaan khráp, lɔɔng chim dâi",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-local-snacks-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "อร่อยค่ะ กล้วยฉาบอันนี้ขอชิมด้วยได้ไหมคะ",
+      "translation": "맛있어요. 이 바나나칩도 맛봐도 될까요?",
+      "pronunciation": "à-rɔ̀i khâ, glûai chàap an níi khɔ̌ɔ chim dûai dâi mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-local-snacks-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ",
+      "translation": "네.",
+      "pronunciation": "dâi khráp",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-local-snacks-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขออย่างละหนึ่งร้อยกรัมค่ะ แยกถุงนะคะ",
+      "translation": "각각 100g씩 주세요. 봉투는 따로 부탁해요.",
+      "pronunciation": "khɔ̌ɔ yàang lá nʉ̀ng rɔ́ɔi gram khâ, yɛ̂ɛk thǔng ná khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-local-snacks-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้เลยครับ เดี๋ยวชั่งให้",
+      "translation": "좋아요. 무게를 재 드릴게요.",
+      "pronunciation": "dâi loei khráp, dǐao châng hâi",
+      "speaker": "상인",
+      "speakerGender": "male"
+    }
+  ]
+}

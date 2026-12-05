@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-street-food-mix",
+  "title": "백화점 지하 식품관에서 반찬 두 종류 구매하기",
+  "level": "A2",
+  "description": "백화점 지하 식품관에서 반찬 두 종류 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-street-food-mix-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "このきんぴらとひじきの煮物をお願いします。",
+      "translation": "이 킨피라와 톳 조림 부탁드려요.",
+      "pronunciation": "kono kinpira to hijiki no nimono o onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-street-food-mix-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "それぞれ何グラムになさいますか。",
+      "translation": "각각 몇 그램으로 하시겠어요?",
+      "pronunciation": "sorezore nan guramu ni nasaimasu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-street-food-mix-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "百グラムずつお願いします。",
+      "translation": "100그램씩 부탁드려요.",
+      "pronunciation": "hyaku guramu zutsu onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-street-food-mix-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "同じ容器にお入れしますか。",
+      "translation": "같은 용기에 담아 드릴까요?",
+      "pronunciation": "onaji yōki ni oire shimasu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-street-food-mix-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "別々にしてください。",
+      "translation": "따로 담아 주세요.",
+      "pronunciation": "betsubetsu ni shite kudasai.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-street-food-mix-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、かしこまりました。",
+      "translation": "네, 알겠습니다.",
+      "pronunciation": "hai, kashikomarimashita.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

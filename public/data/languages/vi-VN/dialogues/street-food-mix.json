@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-street-food-mix",
+  "title": "야시장에서 새우구이와 오징어구이 반반 주문하기",
+  "level": "A2",
+  "description": "야시장에서 새우구이와 오징어구이 반반 주문하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-street-food-mix-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Anh ơi, cho tôi một phần tôm nướng và mực nướng trộn chung được không?",
+      "translation": "저기요, 새우구이와 오징어구이를 섞어서 한 접시로 주문할 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-street-food-mix-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ được, mỗi loại một nửa nhé?",
+      "translation": "네, 각각 반씩 드릴까요?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-street-food-mix-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng. Đừng cho ớt, nước chấm để riêng nhé.",
+      "translation": "네. 고추는 넣지 말고 찍어 먹는 소스는 따로 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-street-food-mix-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ, chị đợi tôi nướng một chút.",
+      "translation": "네, 구울 동안 잠깐 기다려 주세요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-street-food-mix-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tổng cộng bao nhiêu tiền vậy anh?",
+      "translation": "총 얼마인가요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-street-food-mix-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ, một trăm nghìn ạ.",
+      "translation": "네, 10만 동이에요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    }
+  ]
+}

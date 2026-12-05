@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-morning-market",
+  "title": "시장 생선 가게에서 구이용 생선 구매하기",
+  "level": "A2",
+  "description": "시장 생선 가게에서 구이용 생선 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-morning-market-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Сколько стоит эта форель за килограмм?",
+      "translation": "이 송어는 1kg에 얼마예요?",
+      "pronunciation": "skól'ko stóit éta forél' za kilográmm?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-morning-market-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Восемьсот рублей за килограмм.",
+      "translation": "1kg에 800루블이에요.",
+      "pronunciation": "vosemsót rubléy za kilográmm.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-morning-market-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Мне одну небольшую рыбу. Мы хотим запечь её дома.",
+      "translation": "작은 생선 한 마리 주세요. 집에서 구워 먹고 싶어요.",
+      "pronunciation": "mne odnú nebol'shúyu rýbu. my khotím zapéch' yeyó dóma.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-morning-market-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Почистить её?",
+      "translation": "손질해 드릴까요?",
+      "pronunciation": "pochístit' yeyó?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-morning-market-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, пожалуйста. И положите в отдельный пакет.",
+      "translation": "네, 부탁드려요. 별도 봉투에도 담아 주세요.",
+      "pronunciation": "da, pozháluysta. i polozhíte v otdél'nyy pakét.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-morning-market-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо, сейчас взвешу.",
+      "translation": "네, 지금 무게를 재겠습니다.",
+      "pronunciation": "khoroshó, seychás vzvéshu.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    }
+  ]
+}

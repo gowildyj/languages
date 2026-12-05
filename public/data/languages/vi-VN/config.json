@@ -1320,6 +1320,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "vi-dialogues-morning-market",
+          "title": "아침 시장에서 새우와 라임 구매하기",
+          "level": "A2",
+          "description": "아침 시장에서 새우와 라임 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/morning-market.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "vi-dialogues-local-snacks",
+          "title": "시장 견과류 가게에서 볶은 캐슈너트 구매하기",
+          "level": "A2",
+          "description": "시장 견과류 가게에서 볶은 캐슈너트 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/local-snacks.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "vi-dialogues-salon-walk-in",
+          "title": "엄마와 미용실에서 샴푸와 두피 마사지 받기",
+          "level": "A2",
+          "description": "엄마와 미용실에서 샴푸와 두피 마사지 받기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/salon-walk-in.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "vi-dialogues-street-food-mix",
+          "title": "야시장에서 새우구이와 오징어구이 반반 주문하기",
+          "level": "A2",
+          "description": "야시장에서 새우구이와 오징어구이 반반 주문하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/street-food-mix.json",
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
+        },
+        {
+          "id": "vi-dialogues-local-cooking",
+          "title": "숙소에서 요리할 소량 채소와 향신채 구매하기",
+          "level": "A2",
+          "description": "숙소에서 요리할 소량 채소와 향신채 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/local-cooking.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

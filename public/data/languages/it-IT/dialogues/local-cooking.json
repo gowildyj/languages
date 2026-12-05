@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-local-cooking",
+  "title": "식료품점에서 한 끼 분량 파스타 재료 구매하기",
+  "level": "A2",
+  "description": "식료품점에서 한 끼 분량 파스타 재료 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-local-cooking-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Avete confezioni piccole di pasta?",
+      "translation": "파스타 작은 포장이 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-local-cooking-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, quelle da duecentocinquanta grammi.",
+      "translation": "네, 250그램짜리가 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-local-cooking-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Mi serve anche un po' di passata di pomodoro.",
+      "translation": "토마토 퓌레도 조금 필요해요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-local-cooking-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Qui abbiamo dei vasetti piccoli.",
+      "translation": "여기에 작은 병 제품이 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-local-cooking-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Perfetto, devo cucinare solo una volta.",
+      "translation": "좋아요, 한 번만 요리하면 돼요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-local-cooking-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Allora queste confezioni sono adatte.",
+      "translation": "그럼 이 포장들이 적당하겠네요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

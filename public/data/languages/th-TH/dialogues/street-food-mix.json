@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-street-food-mix",
+  "title": "야시장에서 새우튀김과 오징어튀김 반반 구매하기",
+  "level": "A2",
+  "description": "야시장에서 새우튀김과 오징어튀김 반반 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-street-food-mix-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "กุ้งทอดกับปลาหมึกทอดใส่กล่องเดียวกันได้ไหมคะ",
+      "translation": "새우튀김과 오징어튀김을 같은 상자에 담아 주실 수 있나요?",
+      "pronunciation": "gûng thɔ̂ɔt gàp bplaa-mʉ̀k thɔ̂ɔt sài glɔ̀ɔng diao kan dâi mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-street-food-mix-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ เอาอย่างละครึ่งใช่ไหมครับ",
+      "translation": "네, 각각 반씩이죠?",
+      "pronunciation": "dâi khráp, ao yàang lá khrʉ̂ng châi mǎi khráp",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-street-food-mix-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ใช่ค่ะ ทอดใหม่ได้ไหมคะ",
+      "translation": "네. 새로 튀겨 주실 수 있나요?",
+      "pronunciation": "châi khâ, thɔ̂ɔt mài dâi mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-street-food-mix-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ รอสักครู่นะครับ",
+      "translation": "네, 잠시 기다려 주세요.",
+      "pronunciation": "dâi khráp, rɔɔ sàk khrûu ná khráp",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-street-food-mix-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอน้ำจิ้มแยกนะคะ",
+      "translation": "찍어 먹는 소스는 따로 주세요.",
+      "pronunciation": "khɔ̌ɔ náam-jîm yɛ̂ɛk ná khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-street-food-mix-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ เดี๋ยวใส่ถ้วยเล็กให้",
+      "translation": "네, 작은 용기에 담아 드릴게요.",
+      "pronunciation": "dâi khráp, dǐao sài thûai lék hâi",
+      "speaker": "상인",
+      "speakerGender": "male"
+    }
+  ]
+}

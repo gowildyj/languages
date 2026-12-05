@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-salon-walk-in",
+  "title": "미용실에서 두 사람 예약 없이 커트 문의하기",
+  "level": "A2",
+  "description": "미용실에서 두 사람 예약 없이 커트 문의하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-salon-walk-in-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hola, mi madre y yo queremos cortarnos el pelo.",
+      "translation": "안녕하세요, 엄마와 저 둘 다 머리를 자르고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-salon-walk-in-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Tenéis cita?",
+      "translation": "예약하셨어요?",
+      "speaker": "미용사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-salon-walk-in-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No. ¿Hay algún hueco hoy?",
+      "translation": "아니요. 오늘 빈 시간이 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-salon-walk-in-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, a las cuatro podemos atenderos a las dos.",
+      "translation": "네, 4시에 두 분 다 가능해요.",
+      "speaker": "미용사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-salon-walk-in-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿El precio incluye el lavado y el secado?",
+      "translation": "가격에 샴푸와 드라이도 포함되나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-salon-walk-in-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, en este servicio están incluidos.",
+      "translation": "네, 이 서비스에는 포함돼요.",
+      "speaker": "미용사",
+      "speakerGender": "male"
+    }
+  ]
+}

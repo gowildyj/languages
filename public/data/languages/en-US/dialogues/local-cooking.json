@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-local-cooking",
+  "title": "마트에서 숙소 요리용 작은 포장 구매하기",
+  "level": "A2",
+  "description": "마트에서 숙소 요리용 작은 포장 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-local-cooking-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Do you sell olive oil in small bottles?",
+      "translation": "올리브유 작은 병도 파나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-local-cooking-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes, look on the bottom shelf.",
+      "translation": "네, 아래 진열대를 보세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-local-cooking-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "We're only here for three days. Do you have small packs of salt, too?",
+      "translation": "여기 3일만 있어요. 소금도 작은 포장이 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-local-cooking-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "There's a small salt and pepper set over here.",
+      "translation": "여기 작은 소금·후추 세트가 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-local-cooking-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Perfect. I don't need a full-size container.",
+      "translation": "좋네요. 큰 용기는 필요 없어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-local-cooking-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "These should be convenient for your stay.",
+      "translation": "이것들이 머무시는 동안 편리하겠네요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-local-cooking",
+  "title": "마트에서 숙소 요리에 필요한 소량 조미료 사기",
+  "level": "A2",
+  "description": "마트에서 숙소 요리에 필요한 소량 조미료 사기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-local-cooking-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "请问有小瓶的食用油吗？",
+      "translation": "작은 병에 든 식용유가 있나요?",
+      "pronunciation": "qǐngwèn yǒu xiǎo píng de shíyòngyóu ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qǐngwèn yǒu xiǎo píng de shíyòngyóu ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-local-cooking-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有，在调料区。",
+      "translation": "네, 조미료 코너에 있어요.",
+      "pronunciation": "yǒu, zài tiáoliào qū.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu, zài tiáoliào qū."
+      }
+    },
+    {
+      "id": "zh-dialogues-local-cooking-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我们只住几天，想买一点儿盐和胡椒粉。",
+      "translation": "며칠만 머물러서 소금과 후춧가루를 조금 사고 싶어요.",
+      "pronunciation": "wǒmen zhǐ zhù jǐ tiān, xiǎng mǎi yìdiǎnr yán hé hújiāofěn.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒmen zhǐ zhù jǐ tiān, xiǎng mǎi yìdiǎnr yán hé hújiāofěn."
+      }
+    },
+    {
+      "id": "zh-dialogues-local-cooking-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "这儿有小袋装的盐，还有小瓶的胡椒粉。",
+      "translation": "여기에 작은 봉지 소금과 작은 병 후춧가루가 있어요.",
+      "pronunciation": "zhèr yǒu xiǎo dàizhuāng de yán, hái yǒu xiǎo píng de hújiāofěn.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhèr yǒu xiǎo dàizhuāng de yán, hái yǒu xiǎo píng de hújiāofěn."
+      }
+    },
+    {
+      "id": "zh-dialogues-local-cooking-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "太好了，再拿一小瓶油。",
+      "translation": "좋네요, 식용유 작은 병도 하나 살게요.",
+      "pronunciation": "tài hǎo le, zài ná yì xiǎo píng yóu.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tài hǎo le, zài ná yì xiǎo píng yóu."
+      }
+    },
+    {
+      "id": "zh-dialogues-local-cooking-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，您可以到那边结账。",
+      "translation": "네, 저쪽에서 계산하시면 돼요.",
+      "pronunciation": "hǎo, nín kěyǐ dào nàbian jiézhàng.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, nín kěyǐ dào nàbian jiézhàng."
+      }
+    }
+  ]
+}

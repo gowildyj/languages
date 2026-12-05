@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-local-cooking",
+  "title": "숙소에서 요리할 소량 채소와 향신채 구매하기",
+  "level": "A2",
+  "description": "숙소에서 요리할 소량 채소와 향신채 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-local-cooking-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Anh có bán rau thơm theo bó nhỏ không?",
+      "translation": "향신채를 작은 묶음으로도 파세요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-local-cooking-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ có, đây là húng quế và rau mùi.",
+      "translation": "네, 이건 바질과 고수예요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-local-cooking-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Cho tôi một bó nhỏ húng quế và hai quả cà chua.",
+      "translation": "바질 작은 묶음 하나와 토마토 두 개 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-local-cooking-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị có cần thêm hành lá không?",
+      "translation": "쪽파도 더 필요하세요?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-local-cooking-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Có, cho tôi một ít thôi. Tôi chỉ nấu một bữa.",
+      "translation": "네, 조금만 주세요. 한 끼만 요리해요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-local-cooking-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ, tôi để chung vào túi cho chị nhé.",
+      "translation": "네, 봉투에 같이 담아 드릴게요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    }
+  ]
+}

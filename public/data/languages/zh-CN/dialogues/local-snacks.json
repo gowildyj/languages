@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-local-snacks",
+  "title": "시장에서 해바라기씨 맛보고 무게 단위로 구매하기",
+  "level": "A2",
+  "description": "시장에서 해바라기씨 맛보고 무게 단위로 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-local-snacks-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "老板，这些瓜子是什么味儿的？",
+      "translation": "사장님, 이 해바라기씨는 무슨 맛이에요?",
+      "pronunciation": "lǎobǎn, zhèxiē guāzǐ shì shénme wèir de?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lǎobǎn, zhèxiē guāzǐ shì shénme wèir de?"
+      }
+    },
+    {
+      "id": "zh-dialogues-local-snacks-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "这边是原味的，那边是五香的。",
+      "translation": "이쪽은 기본 맛이고 저쪽은 오향 맛이에요.",
+      "pronunciation": "zhèbian shì yuánwèi de, nàbian shì wǔxiāng de.",
+      "speaker": "상인",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhèbian shì yuánwèi de, nàbian shì wǔxiāng de."
+      }
+    },
+    {
+      "id": "zh-dialogues-local-snacks-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "可以先尝一下吗？",
+      "translation": "먼저 맛봐도 될까요?",
+      "pronunciation": "kěyǐ xiān cháng yíxià ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ xiān cháng yíxià ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-local-snacks-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "可以，您尝尝。",
+      "translation": "네, 맛보세요.",
+      "pronunciation": "kěyǐ, nín chángchang.",
+      "speaker": "상인",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, nín chángchang."
+      }
+    },
+    {
+      "id": "zh-dialogues-local-snacks-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "原味的好吃。给我称半斤，再来半斤五香的。",
+      "translation": "기본 맛이 맛있네요. 250g 주세요. 오향 맛도 250g 주세요.",
+      "pronunciation": "yuánwèi de hǎochī. gěi wǒ chēng bàn jīn, zài lái bàn jīn wǔxiāng de.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yuánwèi de hǎochī. gěi wǒ chēng bàn jīn, zài lái bàn jīn wǔxiāng de."
+      }
+    },
+    {
+      "id": "zh-dialogues-local-snacks-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，给您分开装。",
+      "translation": "네, 따로 담아 드릴게요.",
+      "pronunciation": "hǎo, gěi nín fēnkāi zhuāng.",
+      "speaker": "상인",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, gěi nín fēnkāi zhuāng."
+      }
+    }
+  ]
+}

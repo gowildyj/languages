@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-local-cooking",
+  "title": "작은 식용유와 향신료 구매하기",
+  "level": "A2",
+  "description": "작은 식용유와 향신료 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-local-cooking-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل لديكم عبوات صغيرة من زيت الزيتون؟",
+      "translation": "작은 병에 든 올리브유가 있나요?",
+      "pronunciation": "hal ladaykum ʿubwāt ṣaghīra min zayt az-zaytūn?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-local-cooking-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، في هذا الرف.",
+      "translation": "네, 이 진열대에 있습니다.",
+      "pronunciation": "naʿam, fī hādhā ar-raff.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-local-cooking-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أحتاج أيضًا إلى قليل من الملح والكمون.",
+      "translation": "소금과 쿠민도 조금 필요해요.",
+      "pronunciation": "aḥtāju ayḍan ilā qalīl min al-milḥ wal-kammūn.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-local-cooking-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "لدينا أكياس صغيرة من التوابل.",
+      "translation": "향신료 작은 봉지가 있습니다.",
+      "pronunciation": "ladaynā akyās ṣaghīra min at-tawābil.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-local-cooking-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ممتاز، سأطبخ وجبة واحدة فقط.",
+      "translation": "좋아요, 한 끼만 요리할 거예요.",
+      "pronunciation": "mumtāz, sa-aṭbukh wajba wāḥida faqaṭ.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-local-cooking-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "إذن هذه العبوات مناسبة لكِ.",
+      "translation": "그럼 이 포장들이 적당하겠네요.",
+      "pronunciation": "idhan hādhihi al-ʿubwāt munāsiba laki.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

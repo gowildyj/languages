@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-morning-market",
+  "title": "시장 생선 가게에서 구이용 생선 손질 요청하기",
+  "level": "A2",
+  "description": "시장 생선 가게에서 구이용 생선 손질 요청하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-morning-market-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "بكم كيلو هذا السمك؟",
+      "translation": "이 생선은 1kg에 얼마인가요?",
+      "pronunciation": "bikam kīlū hādhā as-samak?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-morning-market-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "بثلاثين ريالًا للكيلو.",
+      "translation": "1kg에 30리얄이에요.",
+      "pronunciation": "bithalāthīn riyālan lil-kīlū.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-morning-market-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أريد كيلو واحدًا للشوي.",
+      "translation": "구이용으로 1kg 주세요.",
+      "pronunciation": "urīdu kīlū wāḥidan lish-shayy.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-morning-market-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تريدين أن أنظف السمك؟",
+      "translation": "생선을 손질해 드릴까요?",
+      "pronunciation": "hal turīdīna an unaẓẓifa as-samak?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-morning-market-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، من فضلك. سنشويه في مكان إقامتنا.",
+      "translation": "네, 부탁드려요. 숙소에서 구워 먹을 거예요.",
+      "pronunciation": "naʿam, min faḍlika. sanashwīhi fī makān iqāmatinā.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-morning-market-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، سأضعه في كيس منفصل.",
+      "translation": "네, 별도 봉투에 담아 드릴게요.",
+      "pronunciation": "ḥasanan, sa-aḍaʿuhu fī kīs munfaṣil.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    }
+  ]
+}

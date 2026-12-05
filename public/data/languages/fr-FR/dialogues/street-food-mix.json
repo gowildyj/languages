@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-street-food-mix",
+  "title": "반찬 가게에서 샐러드 두 종류 조금씩 구매하기",
+  "level": "A2",
+  "description": "반찬 가게에서 샐러드 두 종류 조금씩 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-street-food-mix-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, je peux prendre un peu de ces deux salades ?",
+      "translation": "안녕하세요, 이 샐러드 두 종류를 조금씩 살 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-street-food-mix-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, nous les vendons au poids.",
+      "translation": "네, 무게 단위로 판매해요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-street-food-mix-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Cent cinquante grammes de taboulé et autant de carottes râpées.",
+      "translation": "타불레 150그램과 채 썬 당근 샐러드도 같은 양 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-street-food-mix-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous les voulez dans la même barquette ?",
+      "translation": "같은 용기에 담아 드릴까요?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-street-food-mix-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Non, séparément, s'il vous plaît.",
+      "translation": "아니요, 따로 담아 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-street-food-mix-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "D'accord, je vous prépare ça.",
+      "translation": "알겠습니다, 준비해 드릴게요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-morning-market",
+  "title": "아침 시장에서 새우와 라임 구매하기",
+  "level": "A2",
+  "description": "아침 시장에서 새우와 라임 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-morning-market-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Anh ơi, tôm này bao nhiêu một ký?",
+      "translation": "사장님, 이 새우는 1kg에 얼마예요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-morning-market-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hai trăm nghìn một ký chị ạ.",
+      "translation": "1kg에 20만 동이에요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-morning-market-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Cho tôi nửa ký nhé. Tối nay tôi muốn nướng tôm.",
+      "translation": "500g 주세요. 오늘 저녁에 새우를 구워 먹고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-morning-market-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị có muốn tôi làm sạch tôm không?",
+      "translation": "새우를 손질해 드릴까요?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-morning-market-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Không cần đâu ạ. Cho tôi thêm hai quả chanh.",
+      "translation": "괜찮아요. 라임 두 개도 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-morning-market-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ, để tôi cân tôm rồi tính tiền nhé.",
+      "translation": "네, 새우 무게를 재고 계산해 드릴게요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    }
+  ]
+}

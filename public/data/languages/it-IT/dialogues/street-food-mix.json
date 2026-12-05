@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-street-food-mix",
+  "title": "피자 가게에서 조각 피자 두 종류 구매하기",
+  "level": "A2",
+  "description": "피자 가게에서 조각 피자 두 종류 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-street-food-mix-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vorrei un pezzo di pizza con le patate e uno con i funghi.",
+      "translation": "감자 피자 한 조각과 버섯 피자 한 조각 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-street-food-mix-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Di questa grandezza va bene?",
+      "translation": "이 정도 크기면 괜찮으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-street-food-mix-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Un po' più piccoli, per favore.",
+      "translation": "조금 더 작게 부탁드려요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-street-food-mix-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Certo, li vendiamo a peso.",
+      "translation": "물론이죠, 무게 단위로 판매해요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-street-food-mix-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Può scaldarli e metterli nella stessa scatola?",
+      "translation": "데워서 같은 상자에 담아 주실 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-street-food-mix-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Volentieri, saranno pronti tra poco.",
+      "translation": "네, 잠시 후 준비될 거예요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

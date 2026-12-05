@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-salon-walk-in",
+  "title": "엄마와 미용실에서 커트 가능 여부 묻기",
+  "level": "A2",
+  "description": "엄마와 미용실에서 커트 가능 여부 묻기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-salon-walk-in-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "母と二人でカットをお願いしたいのですが。",
+      "translation": "엄마와 두 명이 커트를 받고 싶은데요.",
+      "pronunciation": "haha to futari de katto o onegai shitai no desu ga.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-salon-walk-in-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ご予約はされていますか。",
+      "translation": "예약하셨나요?",
+      "pronunciation": "goyoyaku wa sarete imasu ka.",
+      "speaker": "미용사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-salon-walk-in-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "いいえ、今日空いている時間はありますか。",
+      "translation": "아니요, 오늘 빈 시간이 있나요?",
+      "pronunciation": "iie, kyō aite iru jikan wa arimasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-salon-walk-in-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "午後二時ならお二人ともご案内できます。",
+      "translation": "오후 2시라면 두 분 모두 가능합니다.",
+      "pronunciation": "gogo niji nara ofutari tomo goannai dekimasu.",
+      "speaker": "미용사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-salon-walk-in-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "シャンプーとブローも料金に含まれていますか。",
+      "translation": "샴푸와 드라이도 요금에 포함되어 있나요?",
+      "pronunciation": "shanpū to burō mo ryōkin ni fukumarete imasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-salon-walk-in-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、こちらのコースに含まれています。",
+      "translation": "네, 이 코스에 포함되어 있어요.",
+      "pronunciation": "hai, kochira no kōsu ni fukumarete imasu.",
+      "speaker": "미용사",
+      "speakerGender": "male"
+    }
+  ]
+}

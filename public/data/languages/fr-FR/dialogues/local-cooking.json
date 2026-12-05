@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-local-cooking",
+  "title": "작은 식료품점에서 소량 버터와 허브 구매하기",
+  "level": "A2",
+  "description": "작은 식료품점에서 소량 버터와 허브 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-local-cooking-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Avez-vous du beurre en petit format ?",
+      "translation": "작은 포장의 버터가 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-local-cooking-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, il y a des portions individuelles au rayon frais.",
+      "translation": "네, 냉장 코너에 1인분 포장이 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-local-cooking-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Et des herbes de Provence en petit sachet ?",
+      "translation": "프로방스 허브도 작은 봉지가 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-local-cooking-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Regardez au rayon des épices.",
+      "translation": "향신료 코너를 보세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-local-cooking-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Merci, je prépare juste un repas ce soir.",
+      "translation": "감사합니다. 오늘 저녁 한 끼만 준비할 거예요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-local-cooking-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous trouverez aussi de petites bouteilles d'huile.",
+      "translation": "작은 병 식용유도 찾으실 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

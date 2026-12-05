@@ -1938,6 +1938,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "zh-dialogues-morning-market",
+          "title": "새벽시장에서 새우를 사서 숙소에서 구워 먹기",
+          "level": "A2",
+          "description": "새벽시장에서 새우를 사서 숙소에서 구워 먹기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/morning-market.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "zh-dialogues-local-snacks",
+          "title": "시장에서 해바라기씨 맛보고 무게 단위로 구매하기",
+          "level": "A2",
+          "description": "시장에서 해바라기씨 맛보고 무게 단위로 구매하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/local-snacks.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "zh-dialogues-salon-walk-in",
+          "title": "엄마와 미용실에서 샴푸·커트·드라이 받기",
+          "level": "A2",
+          "description": "엄마와 미용실에서 샴푸·커트·드라이 받기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/salon-walk-in.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "zh-dialogues-street-food-mix",
+          "title": "야시장에서 새우튀김과 오징어튀김 반반 주문하기",
+          "level": "A2",
+          "description": "야시장에서 새우튀김과 오징어튀김 반반 주문하기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/street-food-mix.json",
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
+        },
+        {
+          "id": "zh-dialogues-local-cooking",
+          "title": "마트에서 숙소 요리에 필요한 소량 조미료 사기",
+          "level": "A2",
+          "description": "마트에서 숙소 요리에 필요한 소량 조미료 사기 상황에서 현지 생활에 필요한 표현을 익혀요. 가격과 서비스는 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/local-cooking.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }
