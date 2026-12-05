@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-directions",
+  "title": "시장까지 가는 길 물어보기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "관광·길 찾기",
+  "description": "시장까지 가는 길 물어보기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "vi-dialogues-directions-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Chị đang tìm đường à?",
+      "translation": "길을 찾고 계세요?",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-directions-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Vâng, chợ ở đâu anh?",
+      "translation": "네, 시장이 어디예요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-directions-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Chị đi thẳng rồi rẽ trái nhé.",
+      "translation": "직진하다가 왼쪽으로 도세요.",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-directions-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Đi bộ có xa không?",
+      "translation": "걸어서 멀어요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-directions-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Không, khoảng năm phút thôi.",
+      "translation": "아니요, 5분 정도예요.",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-directions-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Cảm ơn anh nhiều.",
+      "translation": "정말 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

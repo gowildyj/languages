@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-inflight",
+  "title": "기내에서 따뜻한 물 요청하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "기내에서 따뜻한 물 요청하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-inflight-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "您好，喝点什么？",
+      "translation": "안녕하세요. 뭐 드시겠어요?",
+      "pronunciation": "nín hǎo, hē diǎn shénme?",
+      "speaker": "승무원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, hē diǎn shénme?"
+      }
+    },
+    {
+      "id": "zh-dialogues-inflight-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "请给我一杯温水。",
+      "translation": "미지근한 물 한 잔 주세요.",
+      "pronunciation": "qǐng gěi wǒ yì bēi wēnshuǐ.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qǐng gěi wǒ yì bēi wēnshuǐ."
+      }
+    },
+    {
+      "id": "zh-dialogues-inflight-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "好的，还需要别的吗？",
+      "translation": "네, 더 필요한 게 있으세요?",
+      "pronunciation": "hǎo de, hái xūyào bié de ma?",
+      "speaker": "승무원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, hái xūyào bié de ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-inflight-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "能给我一条毯子吗？",
+      "translation": "담요 하나 주실 수 있나요?",
+      "pronunciation": "néng gěi wǒ yì tiáo tǎnzi ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "néng gěi wǒ yì tiáo tǎnzi ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-inflight-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "可以，我马上给您拿。",
+      "translation": "네, 바로 가져다드릴게요.",
+      "pronunciation": "kěyǐ, wǒ mǎshàng gěi nín ná.",
+      "speaker": "승무원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, wǒ mǎshàng gěi nín ná."
+      }
+    },
+    {
+      "id": "zh-dialogues-inflight-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "谢谢您。",
+      "translation": "감사합니다.",
+      "pronunciation": "xièxie nín.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xièxie nín."
+      }
+    }
+  ]
+}

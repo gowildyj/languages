@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-sim-data",
+  "title": "베트남에서 관광용 유심 구매하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "베트남에서 관광용 유심 구매하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-sim-data-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị muốn mua SIM du lịch ạ?",
+      "translation": "여행용 유심을 구매하시려고요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-sim-data-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng, tôi cần SIM có dữ liệu để dùng trong một tuần.",
+      "translation": "네, 일주일간 사용할 데이터 유심이 필요해요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-sim-data-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị dùng nhiều hay ít dữ liệu mỗi ngày?",
+      "translation": "매일 데이터를 많이 사용하세요, 적게 사용하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-sim-data-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi chủ yếu dùng bản đồ và gọi xe. Gói này có giới hạn mỗi ngày không?",
+      "translation": "주로 지도와 차량 호출을 사용해요. 이 요금제는 하루 사용량 제한이 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-sim-data-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Có, để tôi cho chị xem chi tiết gói cước.",
+      "translation": "네, 요금제 상세 정보를 보여 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-sim-data-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Cảm ơn anh. Anh giúp tôi kích hoạt SIM luôn nhé.",
+      "translation": "감사합니다. 유심 개통도 도와주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

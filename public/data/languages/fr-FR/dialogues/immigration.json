@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-immigration",
+  "title": "체류 기간과 귀국 일정 설명하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "체류 기간과 귀국 일정 설명하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-immigration-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, vous venez pour le travail ou pour les vacances ?",
+      "translation": "안녕하세요. 일 때문에 오셨나요, 휴가로 오셨나요?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-immigration-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Pour les vacances.",
+      "translation": "휴가로 왔어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-immigration-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Combien de temps restez-vous en France ?",
+      "translation": "프랑스에 얼마나 머무르시나요?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-immigration-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dix jours.",
+      "translation": "열흘이요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-immigration-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous avez un billet de retour ?",
+      "translation": "귀국 항공권이 있으세요?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-immigration-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, le voici sur mon téléphone.",
+      "translation": "네, 휴대폰에 있습니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

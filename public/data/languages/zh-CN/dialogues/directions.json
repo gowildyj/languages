@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-directions",
+  "title": "공중화장실 찾기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "관광·길 찾기",
+  "description": "공중화장실 찾기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-directions-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "您好，您找什么？",
+      "translation": "안녕하세요. 무엇을 찾으세요?",
+      "pronunciation": "nín hǎo, nín zhǎo shénme?",
+      "speaker": "현지인",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, nín zhǎo shénme?"
+      }
+    },
+    {
+      "id": "zh-dialogues-directions-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "请问，附近有洗手间吗？",
+      "translation": "실례합니다. 근처에 화장실이 있나요?",
+      "pronunciation": "qǐngwèn, fùjìn yǒu xǐshǒujiān ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qǐngwèn, fùjìn yǒu xǐshǒujiān ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-directions-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "有，一直往前走，然后右转。",
+      "translation": "네, 계속 앞으로 가다가 오른쪽으로 도세요.",
+      "pronunciation": "yǒu, yìzhí wǎng qián zǒu, ránhòu yòu zhuǎn.",
+      "speaker": "현지인",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu, yìzhí wǎng qián zǒu, ránhòu yòu zhuǎn."
+      }
+    },
+    {
+      "id": "zh-dialogues-directions-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "远吗？",
+      "translation": "멀어요?",
+      "pronunciation": "yuǎn ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yuǎn ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-directions-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "不远，走两分钟就到了。",
+      "translation": "멀지 않아요. 걸어서 2분이면 도착해요.",
+      "pronunciation": "bù yuǎn, zǒu liǎng fēnzhōng jiù dào le.",
+      "speaker": "현지인",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bù yuǎn, zǒu liǎng fēnzhōng jiù dào le."
+      }
+    },
+    {
+      "id": "zh-dialogues-directions-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "好的，谢谢！",
+      "translation": "네, 감사합니다!",
+      "pronunciation": "hǎo de, xièxie!",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, xièxie!"
+      }
+    }
+  ]
+}

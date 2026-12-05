@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-immigration",
+  "title": "스페인 여행 일정 설명하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "스페인 여행 일정 설명하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-immigration-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buenos días. ¿Cuál es el motivo de su viaje?",
+      "translation": "안녕하세요. 여행 목적이 무엇인가요?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-immigration-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vengo de vacaciones.",
+      "translation": "휴가로 왔어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-immigration-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Cuántos días va a estar en España?",
+      "translation": "스페인에 며칠 머무르실 건가요?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-immigration-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ocho días. Voy a visitar Madrid y Sevilla.",
+      "translation": "8일이요. 마드리드와 세비야를 방문할 예정이에요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-immigration-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Tiene las reservas de alojamiento?",
+      "translation": "숙소 예약 내역이 있으세요?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-immigration-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, las tengo aquí.",
+      "translation": "네, 여기 있어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

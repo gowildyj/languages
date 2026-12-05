@@ -314,6 +314,56 @@
           "description": "약국에서 배가 불편하다고 설명하기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
           "path": "data/languages/vi-VN/dialogues/pharmacy.json",
           "count": 6
+        },
+        {
+          "id": "vi-dialogues-immigration",
+          "title": "베트남 입국 목적과 체류 기간 설명하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "베트남 입국 목적과 체류 기간 설명하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/immigration.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-inflight",
+          "title": "기내에서 차와 물 주문하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "기내에서 차와 물 주문하기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/inflight.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-sim-data",
+          "title": "베트남에서 관광용 유심 구매하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "통신·결제",
+          "description": "베트남에서 관광용 유심 구매하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/sim-data.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-exchange",
+          "title": "베트남 동으로 환전하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "통신·결제",
+          "description": "베트남 동으로 환전하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/exchange.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-directions",
+          "title": "시장까지 가는 길 물어보기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "관광·길 찾기",
+          "description": "시장까지 가는 길 물어보기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/directions.json",
+          "count": 6
         }
       ]
     }

@@ -296,6 +296,56 @@
           "description": "약국에서 목 통증 설명하기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
           "path": "data/languages/ru-RU/dialogues/pharmacy.json",
           "count": 6
+        },
+        {
+          "id": "ru-dialogues-immigration",
+          "title": "입국심사에서 관광 목적 설명하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "입국심사에서 관광 목적 설명하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/immigration.json",
+          "count": 6
+        },
+        {
+          "id": "ru-dialogues-inflight",
+          "title": "기내에서 레몬차 주문하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "기내에서 레몬차 주문하기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/inflight.json",
+          "count": 6
+        },
+        {
+          "id": "ru-dialogues-sim-data",
+          "title": "여행용 SIM 개통 조건 확인하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "통신·결제",
+          "description": "여행용 SIM 개통 조건 확인하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/sim-data.json",
+          "count": 6
+        },
+        {
+          "id": "ru-dialogues-exchange",
+          "title": "루블 환전과 소액권 문의하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "통신·결제",
+          "description": "루블 환전과 소액권 문의하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/exchange.json",
+          "count": 6
+        },
+        {
+          "id": "ru-dialogues-directions",
+          "title": "가까운 지하철역 찾기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "관광·길 찾기",
+          "description": "가까운 지하철역 찾기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/directions.json",
+          "count": 6
         }
       ]
     }

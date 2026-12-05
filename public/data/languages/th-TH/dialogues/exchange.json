@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-exchange",
+  "title": "태국 바트 환전하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "태국 바트 환전하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-exchange-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ต้องการแลกเงินอะไรครับ",
+      "translation": "어떤 돈으로 환전하시겠어요?",
+      "pronunciation": "dtɔ̂ng-kaan lɛ̂ɛk ngoen a-rai khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-exchange-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอแลกดอลลาร์เป็นเงินบาทค่ะ",
+      "translation": "달러를 태국 바트로 바꾸고 싶어요.",
+      "pronunciation": "khɔ̌ɔ lɛ̂ɛk dɔn-laa bpen ngoen bàat khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-exchange-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เดี๋ยวคำนวณให้ดูนะครับ",
+      "translation": "계산해서 보여 드릴게요.",
+      "pronunciation": "dǐao kham-nuan hâi duu ná khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-exchange-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ยอดนี้หักค่าธรรมเนียมแล้วใช่ไหมคะ",
+      "translation": "이 금액은 수수료가 차감된 거죠?",
+      "pronunciation": "yɔ̂ɔt níi hàk khâa-tham-niiam lɛ́ɛo châi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-exchange-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ใช่ครับ เป็นยอดที่ได้รับจริงครับ",
+      "translation": "네, 실제 받으실 금액입니다.",
+      "pronunciation": "châi khráp, bpen yɔ̂ɔt thîi dâi ráp jing khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-exchange-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอแบงก์ย่อยด้วยนะคะ",
+      "translation": "소액권도 부탁드려요.",
+      "pronunciation": "khɔ̌ɔ bɛ́ng yɔ̂i dûai ná khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

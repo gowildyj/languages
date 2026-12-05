@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-immigration",
+  "title": "입국심사에서 숙소 예약 보여 주기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "입국심사에서 숙소 예약 보여 주기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-immigration-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ما سبب زيارتكِ؟",
+      "translation": "방문 목적이 무엇인가요?",
+      "pronunciation": "mā sabab ziyāratiki?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-immigration-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أتيت للسياحة.",
+      "translation": "관광하러 왔어요.",
+      "pronunciation": "ataytu lis-siyāḥa.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-immigration-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "كم يومًا ستبقين هنا؟",
+      "translation": "며칠 동안 여기에 머무르실 건가요?",
+      "pronunciation": "kam yawman satabqayna hunā?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-immigration-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "سبعة أيام.",
+      "translation": "7일이요.",
+      "pronunciation": "sabʿat ayyām.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-immigration-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أين ستقيمين؟",
+      "translation": "어디에 묵으실 예정인가요?",
+      "pronunciation": "ayna satuqīmīn?",
+      "speaker": "심사관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-immigration-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "في فندق في الرياض. هذا تأكيد الحجز.",
+      "translation": "리야드에 있는 호텔입니다. 여기 예약 확인서가 있어요.",
+      "pronunciation": "fī funduq fī ar-riyāḍ. hādhā taʾkīd al-ḥajz.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

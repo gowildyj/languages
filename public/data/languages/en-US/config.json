@@ -305,6 +305,56 @@
           "description": "약국에서 감기 증상 설명하기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
           "path": "data/languages/en-US/dialogues/pharmacy.json",
           "count": 6
+        },
+        {
+          "id": "en-dialogues-immigration",
+          "title": "입국심사에서 여행 목적 설명하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "입국심사에서 여행 목적 설명하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/immigration.json",
+          "count": 6
+        },
+        {
+          "id": "en-dialogues-inflight",
+          "title": "기내에서 음료와 물 요청하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "기내에서 음료와 물 요청하기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/inflight.json",
+          "count": 6
+        },
+        {
+          "id": "en-dialogues-sim-data",
+          "title": "여행용 eSIM 구매 문의하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "통신·결제",
+          "description": "여행용 eSIM 구매 문의하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/sim-data.json",
+          "count": 6
+        },
+        {
+          "id": "en-dialogues-exchange",
+          "title": "환전 수수료와 소액권 요청하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "통신·결제",
+          "description": "환전 수수료와 소액권 요청하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/exchange.json",
+          "count": 6
+        },
+        {
+          "id": "en-dialogues-directions",
+          "title": "화장실 위치 물어보기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "관광·길 찾기",
+          "description": "화장실 위치 물어보기 상황에서 필요한 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/directions.json",
+          "count": 6
         }
       ]
     }

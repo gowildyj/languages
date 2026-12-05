@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-directions",
+  "title": "광장 위치 물어보기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "관광·길 찾기",
+  "description": "광장 위치 물어보기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "es-dialogues-directions-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Hola, ¿busca algún sitio?",
+      "translation": "안녕하세요. 어디를 찾으세요?",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-directions-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sí, ¿dónde está la plaza mayor?",
+      "translation": "네, 중앙광장이 어디예요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-directions-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Siga todo recto hasta el final de la calle.",
+      "translation": "길 끝까지 쭉 직진하세요.",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-directions-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¿Y luego a la derecha?",
+      "translation": "그리고 오른쪽으로요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-directions-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Eso es. La verá enseguida.",
+      "translation": "맞아요. 바로 보일 거예요.",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-directions-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Muchas gracias.",
+      "translation": "정말 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

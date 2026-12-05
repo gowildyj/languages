@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-immigration",
+  "title": "입국심사에서 관광 목적 설명하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "입국심사에서 관광 목적 설명하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-immigration-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，来中国做什么？",
+      "translation": "안녕하세요. 중국에 어떤 일로 오셨어요?",
+      "pronunciation": "nín hǎo, lái Zhōngguó zuò shénme?",
+      "speaker": "심사관",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, lái Zhōngguó zuò shénme?"
+      }
+    },
+    {
+      "id": "zh-dialogues-immigration-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "来旅游。",
+      "translation": "여행하러 왔어요.",
+      "pronunciation": "lái lǚyóu.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lái lǚyóu."
+      }
+    },
+    {
+      "id": "zh-dialogues-immigration-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "打算待几天？",
+      "translation": "며칠 머무를 예정인가요?",
+      "pronunciation": "dǎsuàn dāi jǐ tiān?",
+      "speaker": "심사관",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dǎsuàn dāi jǐ tiān?"
+      }
+    },
+    {
+      "id": "zh-dialogues-immigration-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "四天。",
+      "translation": "나흘이요.",
+      "pronunciation": "sì tiān.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "sì tiān."
+      }
+    },
+    {
+      "id": "zh-dialogues-immigration-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "住在哪儿？",
+      "translation": "어디에 묵으세요?",
+      "pronunciation": "zhù zài nǎr?",
+      "speaker": "심사관",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhù zài nǎr?"
+      }
+    },
+    {
+      "id": "zh-dialogues-immigration-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "住在烟台的一家酒店，预订信息在这儿。",
+      "translation": "옌타이의 호텔에 묵어요. 예약 정보는 여기 있습니다.",
+      "pronunciation": "zhù zài Yāntái de yì jiā jiǔdiàn, yùdìng xìnxī zài zhèr.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhù zài Yāntái de yì jiā jiǔdiàn, yùdìng xìnxī zài zhèr."
+      }
+    }
+  ]
+}

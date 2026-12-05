@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-sim-data",
+  "title": "여행용 SIM 개통 조건 확인하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "여행용 SIM 개통 조건 확인하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-sim-data-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Здравствуйте, чем могу помочь?",
+      "translation": "안녕하세요. 무엇을 도와드릴까요?",
+      "pronunciation": "zdrástvuyte, chem magú pamóch'?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-sim-data-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Мне нужна сим-карта с интернетом на неделю.",
+      "translation": "일주일 사용할 인터넷 유심이 필요해요.",
+      "pronunciation": "mnye nuzhná sim-kárta s internétam na nedélyu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-sim-data-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вам нужен только интернет или ещё звонки?",
+      "translation": "인터넷만 필요하세요, 통화도 필요하세요?",
+      "pronunciation": "vam núzhen tól'ka internét íli yeshchó zvankí?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-sim-data-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Только интернет. Какие документы нужны для оформления?",
+      "translation": "인터넷만요. 개통하려면 어떤 서류가 필요한가요?",
+      "pronunciation": "tól'ka internét. kakíye dakuménty nuzhný dlya afarmléniya?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-sim-data-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Давайте сначала уточним условия подключения для иностранных граждан.",
+      "translation": "외국인 개통 조건부터 확인해 볼게요.",
+      "pronunciation": "daváyte snachála utochním uslóviya padklyuchéniya dlya inastránnykh grázhdan.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-sim-data-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо, спасибо.",
+      "translation": "알겠습니다. 감사합니다.",
+      "pronunciation": "kharashó, spasíba.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}
