@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-respect-values",
+  "title": "여행 속도와 서로 다른 선호 존중하기",
+  "level": "B2",
+  "description": "여행 속도와 서로 다른 선호 존중하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-respect-values-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "เวลาไปเที่ยว ชอบมีเวลาอยู่ที่เดิมนาน ๆ ค่ะ",
+      "translation": "여행할 때 한 곳에 오래 머무를 시간이 있는 게 좋아요.",
+      "pronunciation": "wee-laa pai thîiao, chɔ̂ɔp mii wee-laa yùu thîi dəəm naan naan khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-respect-values-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ส่วนผมชอบไปหลายที่ในทริปเดียวครับ",
+      "translation": "저는 한 번의 여행에서 여러 곳에 가는 게 좋아요.",
+      "pronunciation": "sùan phǒm chɔ̂ɔp pai lǎai thîi nai thríp diao khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-respect-values-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "เข้าใจค่ะ บางคนมีวันหยุดจำกัดก็อยากเห็นหลาย ๆ อย่าง",
+      "translation": "이해해요. 휴가가 제한적인 사람은 여러 가지를 보고 싶죠.",
+      "pronunciation": "khâo-jai khâ, baang khon mii wan-yùt jam-gàt kɔ̂ɔ yàak hěn lǎai lǎai yàang",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-respect-values-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "แล้วการอยู่ที่เดียวนาน ๆ มีข้อดียังไงบ้างครับ",
+      "translation": "한 곳에 오래 머무르는 것에는 어떤 장점이 있나요?",
+      "pronunciation": "lɛ́ɛo gaan yùu thîi diao naan naan mii khɔ̂ɔ-dii yang-ngai bâang khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-respect-values-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "รู้สึกว่าได้สัมผัสชีวิตประจำวันของคนในพื้นที่มากขึ้นค่ะ",
+      "translation": "현지인의 일상을 더 많이 경험할 수 있다고 느껴요.",
+      "pronunciation": "rúu-sʉ̀k wâa dâi sǎm-phàt chii-wít bprà-jam-wan khɔ̌ɔng khon nai phʉ́ʉn-thîi mâak khʉ̂n khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-respect-values-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "น่าสนใจครับ ผมไม่ค่อยได้คิดถึงเรื่องนี้",
+      "translation": "흥미롭네요. 저는 그런 생각을 별로 해 본 적이 없어요.",
+      "pronunciation": "nâa sǒn-jai khráp, phǒm mâi khɔ̂i dâi khít thʉ̌ng rʉ̂ang níi",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-respect-values-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "แต่ก็ไม่ได้หมายความว่าการเที่ยวหลายที่จะไม่ดีนะคะ",
+      "translation": "하지만 여러 곳을 여행하는 게 나쁘다는 뜻은 아니에요.",
+      "pronunciation": "dtɛ̀ɛ kɔ̂ɔ mâi dâi mǎai-khwaam wâa gaan thîiao lǎai thîi jà mâi dii ná khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-respect-values-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "จริงครับ แต่ละคนมีความชอบและข้อจำกัดต่างกัน",
+      "translation": "맞아요. 사람마다 취향과 제약이 다르니까요.",
+      "pronunciation": "jing khráp, dtɛ̀ɛ lá khon mii khwaam chɔ̂ɔp lɛ́ khɔ̂ɔ jam-gàt dtàang kan",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-respect-values-9",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ถ้าไปด้วยกัน คุยกันก่อนว่าทุกคนอยากได้อะไรจากทริปนี้ก็ดีนะคะ",
+      "translation": "함께 간다면 각자 이번 여행에서 무엇을 원하는지 미리 이야기하면 좋겠어요.",
+      "pronunciation": "thâa pai dûai kan, khui kan kɔ̀ɔn wâa thúk khon yàak dâi a-rai jàak thríp níi kɔ̂ɔ dii ná khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-respect-values-10",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "เห็นด้วยครับ แบบนี้น่าจะเที่ยวด้วยกันได้อย่างสบายใจ",
+      "translation": "동의해요. 그러면 마음 편하게 함께 여행할 수 있겠어요.",
+      "pronunciation": "hěn dûai khráp, bɛ̀ɛp níi nâa jà thîiao dûai kan dâi yàang sà-baai-jai",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

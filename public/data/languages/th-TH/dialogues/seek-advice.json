@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-seek-advice",
+  "title": "취미 모임 참여에 관해 조언 구하기",
+  "level": "B1",
+  "description": "취미 모임 참여에 관해 조언 구하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-seek-advice-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "อยากเข้าชมรมถ่ายรูปค่ะ แต่ไม่รู้จักใครเลย",
+      "translation": "사진 동호회에 들어가고 싶은데 아는 사람이 아무도 없어요.",
+      "pronunciation": "yàak khâo chom-rom thàai-rûup khâ, dtɛ̀ɛ mâi rúu-jàk khrai loei",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-seek-advice-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "กังวลว่าจะเข้ากับคนอื่นไม่ได้เหรอครับ",
+      "translation": "다른 사람과 어울리지 못할까 봐 걱정되세요?",
+      "pronunciation": "gang-won wâa jà khâo gàp khon ʉ̀ʉn mâi dâi rɔ̌ɔ khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-seek-advice-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ใช่ค่ะ แล้วก็ยังถ่ายรูปไม่ค่อยเก่ง",
+      "translation": "네, 사진도 아직 잘 못 찍어요.",
+      "pronunciation": "châi khâ, lɛ́ɛo kɔ̂ɔ yang thàai-rûup mâi khɔ̂i gèng",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-seek-advice-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ลองถามดูไหมครับว่ามีกิจกรรมสำหรับมือใหม่หรือเปล่า",
+      "translation": "초보자를 위한 활동이 있는지 물어보시겠어요?",
+      "pronunciation": "lɔɔng thǎam duu mǎi khráp wâa mii gìt-jà-gam sǎm-ràp mʉʉ-mài rʉ̌ʉ bplào",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-seek-advice-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ถ้ามีก็คงรู้สึกสบายใจขึ้นค่ะ",
+      "translation": "있다면 마음이 좀 편해질 것 같아요.",
+      "pronunciation": "thâa mii kɔ̂ɔ khong rúu-sʉ̀k sà-baai-jai khʉ̂n khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-seek-advice-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "อาจเริ่มจากไปร่วมกิจกรรมสั้น ๆ ก่อนก็ได้ครับ",
+      "translation": "먼저 짧은 활동에 참여하는 것부터 해도 돼요.",
+      "pronunciation": "àat rə̂əm jàak pai rûam gìt-jà-gam sân sân kɔ̀ɔn kɔ̂ɔ dâi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-seek-advice-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ดีค่ะ จะได้ดูว่าชอบบรรยากาศไหม",
+      "translation": "좋아요, 분위기가 마음에 드는지 볼 수 있겠어요.",
+      "pronunciation": "dii khâ, jà dâi duu wâa chɔ̂ɔp ban-yaa-gàat mǎi",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-seek-advice-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ใช่ครับ ไม่ต้องรีบตัดสินใจ",
+      "translation": "맞아요, 서둘러 결정할 필요 없어요.",
+      "pronunciation": "châi khráp, mâi dtɔ̂ng rîip dtàt-sǐn-jai",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

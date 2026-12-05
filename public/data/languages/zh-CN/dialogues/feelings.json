@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-feelings",
+  "title": "오늘 기분과 컨디션 이야기하기",
+  "level": "A1",
+  "description": "오늘 기분과 컨디션 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-feelings-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "你今天怎么样？",
+      "translation": "오늘 어때요?",
+      "pronunciation": "nǐ jīntiān zěnmeyàng?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ jīntiān zěnmeyàng?"
+      }
+    },
+    {
+      "id": "zh-dialogues-feelings-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "我有点儿累。",
+      "translation": "조금 피곤해요.",
+      "pronunciation": "wǒ yǒudiǎnr lèi.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ yǒudiǎnr lèi."
+      }
+    },
+    {
+      "id": "zh-dialogues-feelings-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "昨晚没睡好吗？",
+      "translation": "어젯밤에 잘 못 잤어요?",
+      "pronunciation": "zuówǎn méi shuì hǎo ma?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zuówǎn méi shuì hǎo ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-feelings-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "对，没睡好。",
+      "translation": "네, 잘 못 잤어요.",
+      "pronunciation": "duì, méi shuì hǎo.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, méi shuì hǎo."
+      }
+    },
+    {
+      "id": "zh-dialogues-feelings-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "要不要休息一下？",
+      "translation": "잠깐 쉴래요?",
+      "pronunciation": "yào bu yào xiūxi yíxià?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yào bu yào xiūxi yíxià?"
+      }
+    },
+    {
+      "id": "zh-dialogues-feelings-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "好，谢谢。",
+      "translation": "좋아요, 고마워요.",
+      "pronunciation": "hǎo, xièxie.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, xièxie."
+      }
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-respect-values",
+  "title": "여행에서 계획과 즉흥적인 선택의 가치 비교하기",
+  "level": "B2",
+  "description": "여행에서 계획과 즉흥적인 선택의 가치 비교하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-respect-values-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "J'ai besoin d'organiser mes vacances à l'avance pour me sentir tranquille.",
+      "translation": "마음이 편하려면 휴가 계획을 미리 세워야 해.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-respect-values-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Moi, j'aime laisser une place à l'imprévu.",
+      "translation": "나는 예상치 못한 일도 즐길 여지를 남기는 게 좋아.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-respect-values-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Ça ne te stresse pas de ne pas savoir ce que tu feras le lendemain ?",
+      "translation": "다음 날 무엇을 할지 모르는 게 스트레스가 되지 않아?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-respect-values-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Pas vraiment, tant que j'ai un hébergement et les informations essentielles.",
+      "translation": "숙소와 필수 정보만 있으면 별로 그렇지 않아.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-respect-values-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Je comprends. Pour moi, préparer un voyage fait déjà partie du plaisir.",
+      "translation": "이해해. 나에게 여행 준비 자체가 즐거움의 일부야.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-respect-values-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Je crois que chacun trouve son plaisir différemment.",
+      "translation": "각자 다른 방식으로 즐거움을 찾는 것 같아.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-respect-values-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "On pourrait prévoir les étapes principales et garder quelques journées libres.",
+      "translation": "주요 일정은 정하고 며칠은 비워 둘 수 있겠어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-respect-values-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Ça me paraît être un bon compromis.",
+      "translation": "좋은 절충안 같아.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-respect-values-9",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Ce qui compte, c'est de ne pas imposer sa façon de voyager aux autres.",
+      "translation": "중요한 건 자기 여행 방식을 남에게 강요하지 않는 거야.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-respect-values-10",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Tout à fait. On peut apprendre de nos différences.",
+      "translation": "맞아. 서로의 차이에서 배울 수 있어.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

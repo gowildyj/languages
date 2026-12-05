@@ -1247,6 +1247,61 @@
           "themes": [
             "sightseeing"
           ]
+        },
+        {
+          "id": "ar-dialogues-feelings",
+          "title": "오늘 기분 이야기하기",
+          "level": "A1",
+          "description": "오늘 기분 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/feelings.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ar-dialogues-personal-preferences",
+          "title": "저녁에 선호하는 활동 이야기하기",
+          "level": "A2",
+          "description": "저녁에 선호하는 활동 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/personal-preferences.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ar-dialogues-supportive-words",
+          "title": "새로운 직장을 얻은 친구 축하하기",
+          "level": "A2",
+          "description": "새로운 직장을 얻은 친구 축하하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/supportive-words.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ar-dialogues-seek-advice",
+          "title": "공부할 시간을 확보하는 방법 상의하기",
+          "level": "B1",
+          "description": "공부할 시간을 확보하는 방법 상의하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/seek-advice.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ar-dialogues-respect-values",
+          "title": "안정적인 생활과 새로운 도전의 가치 이야기하기",
+          "level": "B2",
+          "description": "안정적인 생활과 새로운 도전의 가치 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/respect-values.json",
+          "count": 10,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-respect-values",
+  "title": "일과 개인 시간에 대한 서로 다른 가치관",
+  "level": "B2",
+  "description": "일과 개인 시간에 대한 서로 다른 가치관 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-respect-values-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "I've noticed we have quite different ideas about work-life balance.",
+      "translation": "우리는 일과 삶의 균형에 대한 생각이 꽤 다른 것 같아요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-respect-values-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "That's true. I enjoy spending extra time on projects I care about.",
+      "translation": "맞아요. 관심 있는 프로젝트에 시간을 더 쓰는 게 좋아요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-respect-values-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "I understand, but I need time away from work to recharge.",
+      "translation": "이해해요. 하지만 저는 재충전하려면 일에서 벗어나는 시간이 필요해요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-respect-values-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Do you ever worry that you're missing opportunities?",
+      "translation": "기회를 놓친다고 걱정할 때는 없어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-respect-values-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Sometimes, but having clear boundaries helps me stay motivated in the long run.",
+      "translation": "가끔은요. 하지만 분명한 경계를 두는 것이 장기적으로 동기를 유지하는 데 도움이 돼요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-respect-values-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "I hadn't thought about it that way.",
+      "translation": "그런 식으로 생각해 본 적은 없어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-respect-values-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Of course, what works for me might not work for everyone.",
+      "translation": "물론 저에게 맞는 방식이 모두에게 맞지는 않겠죠.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-respect-values-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Exactly. My priorities may change as my circumstances change, too.",
+      "translation": "맞아요. 제 상황이 변하면 우선순위도 바뀔 수 있겠죠.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-respect-values-9",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "I think we can respect each other's choices without having to agree on everything.",
+      "translation": "모든 것에 동의하지 않아도 서로의 선택을 존중할 수 있다고 생각해요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-respect-values-10",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Absolutely. It's good to hear a different perspective.",
+      "translation": "물론이죠. 다른 관점을 듣는 것도 좋네요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

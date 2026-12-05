@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-seek-advice",
+  "title": "새로운 모임에 참여할지 고민하기",
+  "level": "B1",
+  "description": "새로운 모임에 참여할지 고민하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-seek-advice-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "日本語の交流会に参加したいんですが、少し不安です。",
+      "translation": "일본어 교류 모임에 참여하고 싶은데 조금 불안해요.",
+      "pronunciation": "nihongo no kōryūkai ni sanka shitai n desu ga, sukoshi fuan desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-seek-advice-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "どんなことが心配なんですか。",
+      "translation": "어떤 점이 걱정되세요?",
+      "pronunciation": "donna koto ga shinpai nan desu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-seek-advice-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "話についていけるかどうか心配です。",
+      "translation": "대화를 따라갈 수 있을지 걱정돼요.",
+      "pronunciation": "hanashi ni tsuite ikeru ka dō ka shinpai desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-seek-advice-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "初心者向けのグループもあるかもしれませんよ。",
+      "translation": "초보자 대상 그룹도 있을지 몰라요.",
+      "pronunciation": "shoshinsha muke no gurūpu mo aru kamo shiremasen yo.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-seek-advice-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "そういうグループなら参加しやすそうですね。",
+      "translation": "그런 그룹이라면 참여하기 쉬울 것 같네요.",
+      "pronunciation": "sō iu gurūpu nara sanka shiyasusō desu ne.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-seek-advice-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "主催者に参加者のレベルを聞いてみたらどうですか。",
+      "translation": "주최자에게 참가자의 수준을 물어보면 어떨까요?",
+      "pronunciation": "shusaisha ni sankasha no reberu o kiite mitara dō desu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-seek-advice-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "そうします。最初からうまく話せなくてもいいですよね。",
+      "translation": "그렇게 할게요. 처음부터 말을 잘하지 않아도 괜찮겠죠.",
+      "pronunciation": "sō shimasu. saisho kara umaku hanasenakute mo ii desu yo ne.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-seek-advice-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "もちろんです。少しずつ慣れていけばいいと思います。",
+      "translation": "물론이죠. 조금씩 익숙해지면 된다고 생각해요.",
+      "pronunciation": "mochiron desu. sukoshi zutsu narete ikeba ii to omoimasu.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

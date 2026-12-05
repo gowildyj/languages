@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-feelings",
+  "title": "기분과 피로 이야기하기",
+  "level": "A1",
+  "description": "기분과 피로 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-feelings-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "今日は元気ですか。",
+      "translation": "오늘 기운이 있으세요?",
+      "pronunciation": "kyō wa genki desu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-feelings-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "少し疲れています。",
+      "translation": "조금 피곤해요.",
+      "pronunciation": "sukoshi tsukarete imasu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-feelings-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "昨日は忙しかったですか。",
+      "translation": "어제 바빴어요?",
+      "pronunciation": "kinō wa isogashikatta desu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-feelings-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい、仕事が多かったです。",
+      "translation": "네, 일이 많았어요.",
+      "pronunciation": "hai, shigoto ga ōkatta desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-feelings-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "少し休みませんか。",
+      "translation": "잠깐 쉴까요?",
+      "pronunciation": "sukoshi yasumimasen ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-feelings-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "そうですね。",
+      "translation": "그러죠.",
+      "pronunciation": "sō desu ne.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

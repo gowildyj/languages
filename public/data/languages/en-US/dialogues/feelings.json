@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-feelings",
+  "title": "오늘 기분과 컨디션 이야기하기",
+  "level": "A1",
+  "description": "오늘 기분과 컨디션 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-feelings-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "How are you feeling today?",
+      "translation": "오늘 기분이 어때요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-feelings-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "A little tired, but I'm okay.",
+      "translation": "조금 피곤하지만 괜찮아요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-feelings-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Did you sleep well?",
+      "translation": "잘 잤어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-feelings-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Not really.",
+      "translation": "별로요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-feelings-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Do you want to take a break?",
+      "translation": "잠깐 쉴래요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-feelings-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Yes, that would be nice.",
+      "translation": "네, 그러면 좋겠어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

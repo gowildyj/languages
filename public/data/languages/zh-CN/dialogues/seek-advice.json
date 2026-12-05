@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-seek-advice",
+  "title": "외국어 공부가 정체되었을 때 조언 구하기",
+  "level": "B1",
+  "description": "외국어 공부가 정체되었을 때 조언 구하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-seek-advice-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "最近我学中文好像没什么进步，有点儿着急。",
+      "translation": "요즘 중국어 실력이 별로 늘지 않는 것 같아서 조금 조급해요.",
+      "pronunciation": "zuìjìn wǒ xué Zhōngwén hǎoxiàng méi shénme jìnbù, yǒudiǎnr zháojí.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zuìjìn wǒ xué Zhōngwén hǎoxiàng méi shénme jìnbù, yǒudiǎnr zháojí."
+      }
+    },
+    {
+      "id": "zh-dialogues-seek-advice-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "你觉得哪方面最难？",
+      "translation": "어떤 부분이 가장 어렵다고 생각해요?",
+      "pronunciation": "nǐ juéde nǎ fāngmiàn zuì nán?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ juéde nǎ fāngmiàn zuì nán?"
+      }
+    },
+    {
+      "id": "zh-dialogues-seek-advice-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我认识很多词，但是说话的时候想不起来。",
+      "translation": "아는 단어는 많은데 말할 때 떠오르지 않아요.",
+      "pronunciation": "wǒ rènshi hěn duō cí, dànshì shuōhuà de shíhou xiǎng bu qǐlai.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ rènshi hěn duō cí, dànshì shuōhuà de shíhou xiǎng bu qǐlai."
+      }
+    },
+    {
+      "id": "zh-dialogues-seek-advice-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "你有没有试过用这些词造句？",
+      "translation": "그 단어들로 문장을 만들어 본 적 있어요?",
+      "pronunciation": "nǐ yǒu méiyǒu shìguo yòng zhèxiē cí zàojù?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ yǒu méiyǒu shìguo yòng zhèxiē cí zàojù?"
+      }
+    },
+    {
+      "id": "zh-dialogues-seek-advice-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "试过，不过平时练习得不多。",
+      "translation": "해 봤지만 평소에 연습을 많이 하지 않아요.",
+      "pronunciation": "shìguo, búguò píngshí liànxí de bù duō.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shìguo, búguò píngshí liànxí de bù duō."
+      }
+    },
+    {
+      "id": "zh-dialogues-seek-advice-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "可以每天选几个词，试着用它们讲讲自己的生活。",
+      "translation": "매일 단어 몇 개를 골라 자기 일상을 이야기해 봐도 좋아요.",
+      "pronunciation": "kěyǐ měitiān xuǎn jǐ ge cí, shìzhe yòng tāmen jiǎngjiang zìjǐ de shēnghuó.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ měitiān xuǎn jǐ ge cí, shìzhe yòng tāmen jiǎngjiang zìjǐ de shēnghuó."
+      }
+    },
+    {
+      "id": "zh-dialogues-seek-advice-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "这个办法挺实用的，我想试试看。",
+      "translation": "꽤 실용적인 방법이네요. 해 보고 싶어요.",
+      "pronunciation": "zhège bànfǎ tǐng shíyòng de, wǒ xiǎng shìshikan.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhège bànfǎ tǐng shíyòng de, wǒ xiǎng shìshikan."
+      }
+    },
+    {
+      "id": "zh-dialogues-seek-advice-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "慢慢来，别给自己太大压力。",
+      "translation": "천천히 해요. 자신에게 너무 큰 부담을 주지 마요.",
+      "pronunciation": "mànmàn lái, bié gěi zìjǐ tài dà yālì.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mànmàn lái, bié gěi zìjǐ tài dà yālì."
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-supportive-words",
+  "title": "새로운 직장을 얻은 친구 축하하기",
+  "level": "A2",
+  "description": "새로운 직장을 얻은 친구 축하하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-supportive-words-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حصلت على وظيفة جديدة!",
+      "translation": "새 직장을 얻었어요!",
+      "pronunciation": "ḥaṣaltu ʿalā waẓīfa jadīda!",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-supportive-words-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "مبروك! أنا سعيد من أجلكِ.",
+      "translation": "축하해요! 정말 기뻐요.",
+      "pronunciation": "mabrūk! anā saʿīd min ajliki.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-supportive-words-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "شكرًا، سأبدأ العمل الشهر القادم.",
+      "translation": "감사합니다, 다음 달에 일을 시작해요.",
+      "pronunciation": "shukran, sa-abdaʾ al-ʿamal ash-shahr al-qādim.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-supportive-words-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل أنتِ متحمسة؟",
+      "translation": "기대되세요?",
+      "pronunciation": "hal anti mutaḥammisa?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-supportive-words-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، ولكنني متوترة قليلًا أيضًا.",
+      "translation": "네, 하지만 조금 긴장되기도 해요.",
+      "pronunciation": "naʿam, walākinnanī mutawattira qalīlan ayḍan.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-supportive-words-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أتمنى لكِ التوفيق.",
+      "translation": "잘되기를 바랄게요.",
+      "pronunciation": "atamannā laki at-tawfīq.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

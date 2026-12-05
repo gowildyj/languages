@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-supportive-words",
+  "title": "자격시험에 합격한 친구 축하하기",
+  "level": "A2",
+  "description": "자격시험에 합격한 친구 축하하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-supportive-words-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "資格試験に合格しました！",
+      "translation": "자격시험에 합격했어요!",
+      "pronunciation": "shikaku shiken ni gōkaku shimashita!",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-supportive-words-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "おめでとうございます！",
+      "translation": "축하해요!",
+      "pronunciation": "omedetō gozaimasu!",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-supportive-words-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "毎日勉強していたので、ほっとしました。",
+      "translation": "매일 공부해서 이제 마음이 놓여요.",
+      "pronunciation": "mainichi benkyō shite ita node, hotto shimashita.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-supportive-words-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "本当によく頑張りましたね。",
+      "translation": "정말 열심히 노력했네요.",
+      "pronunciation": "hontō ni yoku ganbarimashita ne.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-supportive-words-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ありがとうございます。今日はゆっくりします。",
+      "translation": "감사합니다. 오늘은 느긋하게 쉴게요.",
+      "pronunciation": "arigatō gozaimasu. kyō wa yukkuri shimasu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-supportive-words-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "そうしてください。",
+      "translation": "그렇게 하세요.",
+      "pronunciation": "sō shite kudasai.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

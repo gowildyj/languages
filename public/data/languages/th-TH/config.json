@@ -1265,6 +1265,61 @@
           "themes": [
             "sightseeing"
           ]
+        },
+        {
+          "id": "th-dialogues-feelings",
+          "title": "기분이 좋은 이유 이야기하기",
+          "level": "A1",
+          "description": "기분이 좋은 이유 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/th-TH/dialogues/feelings.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "th-dialogues-personal-preferences",
+          "title": "여가 시간에 선호하는 장소 이야기하기",
+          "level": "A2",
+          "description": "여가 시간에 선호하는 장소 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/th-TH/dialogues/personal-preferences.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "th-dialogues-supportive-words",
+          "title": "대회에 참가한 친구 격려하기",
+          "level": "A2",
+          "description": "대회에 참가한 친구 격려하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/th-TH/dialogues/supportive-words.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "th-dialogues-seek-advice",
+          "title": "취미 모임 참여에 관해 조언 구하기",
+          "level": "B1",
+          "description": "취미 모임 참여에 관해 조언 구하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/th-TH/dialogues/seek-advice.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "th-dialogues-respect-values",
+          "title": "여행 속도와 서로 다른 선호 존중하기",
+          "level": "B2",
+          "description": "여행 속도와 서로 다른 선호 존중하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/th-TH/dialogues/respect-values.json",
+          "count": 10,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

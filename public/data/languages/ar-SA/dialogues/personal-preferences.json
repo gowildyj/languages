@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-personal-preferences",
+  "title": "저녁에 선호하는 활동 이야기하기",
+  "level": "A2",
+  "description": "저녁에 선호하는 활동 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-personal-preferences-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تحبين الخروج في المساء؟",
+      "translation": "저녁에 외출하는 것을 좋아하세요?",
+      "pronunciation": "hal tuḥibbīn al-khurūj fī al-masāʾ?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-personal-preferences-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، لكنني أفضل الأماكن الهادئة.",
+      "translation": "네, 하지만 조용한 장소를 더 좋아해요.",
+      "pronunciation": "naʿam, lākinnanī ufaḍḍil al-amākin al-hādiʾa.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-personal-preferences-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تحبين المشي؟",
+      "translation": "산책을 좋아하세요?",
+      "pronunciation": "hal tuḥibbīn al-mashy?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-personal-preferences-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، خاصة عندما يكون الجو لطيفًا.",
+      "translation": "네, 특히 날씨가 좋을 때요.",
+      "pronunciation": "naʿam, khāṣṣatan ʿindamā yakūn al-jaww laṭīfan.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-personal-preferences-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أنا أيضًا أفضل المشي على الجلوس في مكان مزدحم.",
+      "translation": "저도 붐비는 장소에 앉아 있는 것보다 산책을 좋아해요.",
+      "pronunciation": "anā ayḍan ufaḍḍil al-mashy ʿalā al-julūs fī makān muzdaḥim.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-personal-preferences-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "إذن يمكننا الذهاب إلى الحديقة.",
+      "translation": "그럼 공원에 갈 수 있겠네요.",
+      "pronunciation": "idhan yumkinunā adh-dhahāb ilā al-ḥadīqa.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

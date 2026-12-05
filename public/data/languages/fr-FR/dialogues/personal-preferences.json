@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-personal-preferences",
+  "title": "여가 시간에 선호하는 장소 이야기하기",
+  "level": "A2",
+  "description": "여가 시간에 선호하는 장소 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-personal-preferences-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tu préfères la ville ou la campagne ?",
+      "translation": "도시와 시골 중 어디가 더 좋아?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-personal-preferences-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "La campagne, surtout le week-end.",
+      "translation": "시골, 특히 주말에는.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-personal-preferences-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Qu'est-ce que tu aimes là-bas ?",
+      "translation": "거기서 뭐가 좋아?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-personal-preferences-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Le calme et les promenades en pleine nature.",
+      "translation": "조용한 분위기와 자연 속 산책.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-personal-preferences-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Moi, j'aime bien les musées en ville.",
+      "translation": "나는 도시의 박물관이 좋아.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-personal-preferences-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "On pourrait faire les deux pendant les vacances.",
+      "translation": "휴가에는 둘 다 해 볼 수 있겠어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

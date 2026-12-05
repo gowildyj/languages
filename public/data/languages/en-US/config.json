@@ -1256,6 +1256,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "en-dialogues-feelings",
+          "title": "오늘 기분과 컨디션 이야기하기",
+          "level": "A1",
+          "description": "오늘 기분과 컨디션 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/feelings.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "en-dialogues-personal-preferences",
+          "title": "혼자 보내는 시간과 친구 모임에 대한 취향",
+          "level": "A2",
+          "description": "혼자 보내는 시간과 친구 모임에 대한 취향 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/personal-preferences.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "en-dialogues-supportive-words",
+          "title": "시험 결과를 축하하고 격려하기",
+          "level": "A2",
+          "description": "시험 결과를 축하하고 격려하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/supportive-words.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "en-dialogues-seek-advice",
+          "title": "새로운 일을 시작할 때 고민과 조언 나누기",
+          "level": "B1",
+          "description": "새로운 일을 시작할 때 고민과 조언 나누기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/seek-advice.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "en-dialogues-respect-values",
+          "title": "일과 개인 시간에 대한 서로 다른 가치관",
+          "level": "B2",
+          "description": "일과 개인 시간에 대한 서로 다른 가치관 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/respect-values.json",
+          "count": 10,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

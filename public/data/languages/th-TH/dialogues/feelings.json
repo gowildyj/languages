@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-feelings",
+  "title": "기분이 좋은 이유 이야기하기",
+  "level": "A1",
+  "description": "기분이 좋은 이유 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-feelings-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "วันนี้เป็นยังไงบ้างครับ",
+      "translation": "오늘 어때요?",
+      "pronunciation": "wan-níi bpen yang-ngai bâang khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-feelings-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "วันนี้อารมณ์ดีค่ะ",
+      "translation": "오늘 기분이 좋아요.",
+      "pronunciation": "wan-níi aa-rom dii khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-feelings-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "มีเรื่องดี ๆ เหรอครับ",
+      "translation": "좋은 일이 있나요?",
+      "pronunciation": "mii rʉ̂ang dii dii rɔ̌ɔ khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-feelings-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ค่ะ วันนี้จะเจอเพื่อน",
+      "translation": "네, 오늘 친구를 만나요.",
+      "pronunciation": "khâ, wan-níi jà jəə phʉ̂an",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-feelings-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ดีจังครับ ขอให้สนุกนะครับ",
+      "translation": "좋네요, 즐거운 시간 보내세요.",
+      "pronunciation": "dii jang khráp, khɔ̌ɔ hâi sà-nùk ná khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-feelings-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ขอบคุณค่ะ",
+      "translation": "감사합니다.",
+      "pronunciation": "khɔ̀ɔp-khun khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

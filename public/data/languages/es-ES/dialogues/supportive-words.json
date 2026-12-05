@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-supportive-words",
+  "title": "새 직장을 얻은 친구 축하하기",
+  "level": "A2",
+  "description": "새 직장을 얻은 친구 축하하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "es-dialogues-supportive-words-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¡Me han ofrecido el trabajo!",
+      "translation": "일자리 제안을 받았어!",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-supportive-words-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¡Enhorabuena! Me alegro mucho por ti.",
+      "translation": "축하해! 정말 기뻐.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-supportive-words-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Empiezo el mes que viene.",
+      "translation": "다음 달에 시작해.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-supportive-words-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¡Qué buena noticia!",
+      "translation": "정말 좋은 소식이네!",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-supportive-words-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Estoy un poco nerviosa, pero tengo ilusión.",
+      "translation": "조금 긴장되지만 기대돼.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-supportive-words-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Seguro que aprenderás mucho.",
+      "translation": "분명 많이 배울 거야.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

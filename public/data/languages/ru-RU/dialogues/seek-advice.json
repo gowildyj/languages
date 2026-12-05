@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-seek-advice",
+  "title": "외국어 말하기 자신감 고민 나누기",
+  "level": "B1",
+  "description": "외국어 말하기 자신감 고민 나누기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-seek-advice-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Я давно учу русский язык, но всё ещё боюсь говорить.",
+      "translation": "러시아어를 오래 공부했는데 아직도 말하는 게 무서워.",
+      "pronunciation": "ya davnó uchú rússkiy yazýk, no vsyo yeshchó boyús' govorít'.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-seek-advice-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ты боишься делать ошибки?",
+      "translation": "실수하는 게 두려워?",
+      "pronunciation": "ty boísh'sya délat' oshíbki?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-seek-advice-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, особенно когда говорю с незнакомыми людьми.",
+      "translation": "응, 특히 모르는 사람과 이야기할 때.",
+      "pronunciation": "da, osóbenno kogdá govoryú s neznakómymi lyud'mí.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-seek-advice-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Может, начнёшь с коротких разговоров на знакомые темы?",
+      "translation": "익숙한 주제의 짧은 대화부터 시작해 볼래?",
+      "pronunciation": "mózhet, nachnyósh' s korótkikh razgovórov na znakómyye témy?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-seek-advice-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Мне было бы легче, если бы собеседник говорил медленнее.",
+      "translation": "상대가 더 천천히 말하면 좀 더 쉬울 텐데.",
+      "pronunciation": "mne býlo by légche, yésli by sobesédnik govoríl médlenneye.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-seek-advice-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Тогда можно сразу попросить его об этом.",
+      "translation": "그럼 처음부터 그렇게 부탁하면 돼.",
+      "pronunciation": "togdá mózhno srázu poprosít' yevó ob étom.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-seek-advice-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Хорошая мысль. Я попробую на следующей встрече.",
+      "translation": "좋은 생각이야. 다음 모임에서 해 볼게.",
+      "pronunciation": "khoróshaya mysl'. ya popróbuyu na sléduyushchey vstréche.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-seek-advice-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Отлично, не требуй от себя совершенства.",
+      "translation": "좋아, 자신에게 완벽함을 요구하지 마.",
+      "pronunciation": "otlíchno, ne trébuy ot sebyá sovershénstva.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

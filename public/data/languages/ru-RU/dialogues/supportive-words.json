@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-supportive-words",
+  "title": "시험에 합격한 친구 축하하기",
+  "level": "A2",
+  "description": "시험에 합격한 친구 축하하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-supportive-words-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Я сдала экзамен!",
+      "translation": "시험에 합격했어!",
+      "pronunciation": "ya sdalá ekzámen!",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-supportive-words-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Поздравляю! Я очень рад за тебя.",
+      "translation": "축하해! 정말 기뻐.",
+      "pronunciation": "pozdravlyáyu! ya óchen' rad za tebyá.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-supportive-words-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Я так волновалась утром.",
+      "translation": "오늘 아침에 정말 긴장했어.",
+      "pronunciation": "ya tak volnoválas' útrom.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-supportive-words-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ты столько готовилась!",
+      "translation": "그렇게 열심히 준비했잖아!",
+      "pronunciation": "ty stól'ko gotóvilas'!",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-supportive-words-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Теперь можно немного отдохнуть.",
+      "translation": "이제 조금 쉴 수 있겠어.",
+      "pronunciation": "tepér' mózhno nemnógo otdokhnút'.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-supportive-words-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Конечно, ты это заслужила.",
+      "translation": "당연하지, 그럴 자격이 충분해.",
+      "pronunciation": "konéchno, ty éto zasluzhíla.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

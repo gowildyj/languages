@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-seek-advice",
+  "title": "새로운 취미를 시작할지 고민하기",
+  "level": "B1",
+  "description": "새로운 취미를 시작할지 고민하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "it-dialogues-seek-advice-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vorrei iscrivermi a un corso di fotografia, ma non conosco nessuno.",
+      "translation": "사진 수업에 등록하고 싶은데 아는 사람이 없어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-seek-advice-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "È proprio questo che ti preoccupa?",
+      "translation": "그게 걱정되는 거야?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-seek-advice-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, temo di sentirmi fuori posto.",
+      "translation": "응, 어울리지 못할까 봐 걱정돼.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-seek-advice-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Forse anche gli altri partecipanti saranno principianti.",
+      "translation": "다른 참가자들도 초보자일 수 있어.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-seek-advice-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Non ci avevo pensato.",
+      "translation": "그렇게 생각해 본 적은 없네.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-seek-advice-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Potresti chiedere se è prevista una lezione di prova.",
+      "translation": "체험 수업이 있는지 물어볼 수도 있어.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-seek-advice-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mi sembra una buona idea. Così vedo com'è l'ambiente.",
+      "translation": "좋은 생각 같아. 그러면 분위기가 어떤지 볼 수 있겠네.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-seek-advice-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Esatto, non devi decidere tutto subito.",
+      "translation": "맞아, 모든 것을 당장 결정할 필요는 없어.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-personal-preferences",
+  "title": "겨울철 실내외 활동 취향 이야기하기",
+  "level": "A2",
+  "description": "겨울철 실내외 활동 취향 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-personal-preferences-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ты любишь гулять зимой?",
+      "translation": "겨울에 산책하는 걸 좋아해?",
+      "pronunciation": "ty lyúbish' gulyát' zimóy?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-personal-preferences-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, но не в сильный мороз.",
+      "translation": "응, 하지만 몹시 추울 때는 아니야.",
+      "pronunciation": "da, no ne v síl'nyy moróz.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-personal-preferences-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "А что ты делаешь, когда холодно?",
+      "translation": "추울 때는 뭐 해?",
+      "pronunciation": "a shto ty délayesh', kogdá khólodno?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-personal-preferences-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Мне нравится читать дома.",
+      "translation": "집에서 책 읽는 게 좋아.",
+      "pronunciation": "mne nrávitsya chitát' dóma.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-personal-preferences-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "А я люблю ходить в музеи.",
+      "translation": "나는 박물관에 가는 걸 좋아해.",
+      "pronunciation": "a ya lyublyú khodít' v muzéi.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-personal-preferences-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Тоже хороший вариант для холодного дня.",
+      "translation": "추운 날에 좋은 선택이기도 하네.",
+      "pronunciation": "tózhe khoróshiy variánt dlya kholódnogo dnya.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

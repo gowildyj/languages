@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-personal-preferences",
+  "title": "여가 시간에 선호하는 장소 이야기하기",
+  "level": "A2",
+  "description": "여가 시간에 선호하는 장소 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-personal-preferences-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ชอบไปห้างวันหยุดไหมครับ",
+      "translation": "쉬는 날 쇼핑몰 가는 걸 좋아하세요?",
+      "pronunciation": "chɔ̂ɔp pai hâang wan-yùt mǎi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-personal-preferences-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ไม่ค่อยชอบค่ะ ชอบไปสวนสาธารณะมากกว่า",
+      "translation": "별로요, 공원에 가는 것을 더 좋아해요.",
+      "pronunciation": "mâi khɔ̂i chɔ̂ɔp khâ, chɔ̂ɔp pai sǔan sǎa-thaa-rá-ná mâak gwàa",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-personal-preferences-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เพราะอะไรครับ",
+      "translation": "왜요?",
+      "pronunciation": "phrɔ́ a-rai khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-personal-preferences-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ชอบเดินเล่นในที่เงียบ ๆ ค่ะ",
+      "translation": "조용한 곳에서 산책하는 걸 좋아해요.",
+      "pronunciation": "chɔ̂ɔp doen-lên nai thîi ngîiap ngîiap khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-personal-preferences-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ผมก็ชอบเดินตอนเย็นครับ",
+      "translation": "저도 저녁에 걷는 걸 좋아해요.",
+      "pronunciation": "phǒm kɔ̂ɔ chɔ̂ɔp doen dtɔɔn yen khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-personal-preferences-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "วันไหนว่างไปเดินด้วยกันนะคะ",
+      "translation": "언제 시간 되면 함께 산책해요.",
+      "pronunciation": "wan nǎi wâang pai doen dûai kan ná khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-feelings",
+  "title": "기분이 좋은 이유 이야기하기",
+  "level": "A1",
+  "description": "기분이 좋은 이유 이야기하기 상황에서 감정과 생각을 자연스럽게 표현하고 상대의 의견을 존중하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-feelings-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Как ты сегодня?",
+      "translation": "오늘 어때?",
+      "pronunciation": "kak ty segódnya?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-feelings-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "У меня хорошее настроение.",
+      "translation": "기분이 좋아.",
+      "pronunciation": "u menyá khorósheye nastroyéniye.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-feelings-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Почему?",
+      "translation": "왜?",
+      "pronunciation": "pochemú?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-feelings-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Сегодня приезжает моя сестра.",
+      "translation": "오늘 내 자매가 와.",
+      "pronunciation": "segódnya priyezzháyet moyá sestrá.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-feelings-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Как здорово!",
+      "translation": "잘됐다!",
+      "pronunciation": "kak zdórovo!",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-feelings-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Да, я очень рада.",
+      "translation": "응, 정말 기뻐.",
+      "pronunciation": "da, ya óchen' ráda.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}
