@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-vocabulary-food-basics",
+  "title": "기본 식재료",
+  "level": "A1",
+  "description": "기본 식재료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "fr-vocabulary-food-basics-1",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le lait",
+      "translation": "우유",
+      "pronunciation": "/lə lɛ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je bois du lait le matin.",
+          "translation": "저는 아침에 우유를 마셔요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-food-basics-2",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’œuf",
+      "translation": "달걀",
+      "pronunciation": "/lœf/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le",
+        "plural": "les œufs"
+      },
+      "examples": [
+        {
+          "text": "Je voudrais deux œufs.",
+          "translation": "달걀 두 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-food-basics-3",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le fromage",
+      "translation": "치즈",
+      "pronunciation": "/lə fʁɔ.maʒ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "J’aime le fromage.",
+          "translation": "저는 치즈를 좋아해요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-food-basics-4",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la pomme de terre",
+      "translation": "감자",
+      "pronunciation": "/la pɔm də tɛʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Il me faut deux pommes de terre.",
+          "translation": "감자 두 개가 필요해요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-food-basics-5",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la tomate",
+      "translation": "토마토",
+      "pronunciation": "/la tɔ.mat/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Ces tomates sont bonnes.",
+          "translation": "이 토마토들은 맛있어요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-food-basics-6",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’oignon",
+      "translation": "양파",
+      "pronunciation": "/lɔ.ɲɔ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Un oignon, s’il vous plaît.",
+          "translation": "양파 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-food-basics-7",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la pomme",
+      "translation": "사과",
+      "pronunciation": "/la pɔm/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Je mange une pomme.",
+          "translation": "사과 하나를 먹어요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-food-basics-8",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la banane",
+      "translation": "바나나",
+      "pronunciation": "/la ba.nan/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Je prends deux bananes.",
+          "translation": "바나나 두 개로 할게요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-food-basics-9",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le poulet",
+      "translation": "닭고기",
+      "pronunciation": "/lə pu.lɛ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Il y a du poulet dans cette soupe ?",
+          "translation": "이 수프에 닭고기가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-food-basics-10",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le poisson",
+      "translation": "생선",
+      "pronunciation": "/lə pwa.sɔ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je ne mange pas de poisson.",
+          "translation": "저는 생선을 먹지 않아요."
+        }
+      ]
+    }
+  ]
+}

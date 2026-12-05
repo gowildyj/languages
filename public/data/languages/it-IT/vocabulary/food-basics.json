@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "id": "it-vocabulary-food-basics",
+  "title": "기본 식재료",
+  "level": "A1",
+  "description": "기본 식재료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "it-vocabulary-food-basics-1",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il latte",
+      "translation": "우유",
+      "pronunciation": "/il ˈlatte/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Bevo latte ogni mattina.",
+          "translation": "매일 아침 우유를 마셔요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-food-basics-2",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’uovo",
+      "translation": "달걀",
+      "pronunciation": "/ˈlwɔvo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "lo",
+        "plural": "le uova"
+      },
+      "examples": [
+        {
+          "text": "Mi servono due uova.",
+          "translation": "달걀 두 개가 필요해요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-food-basics-3",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il formaggio",
+      "translation": "치즈",
+      "pronunciation": "/il forˈmaddʒo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Mi piace il formaggio.",
+          "translation": "저는 치즈를 좋아해요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-food-basics-4",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la patata",
+      "translation": "감자",
+      "pronunciation": "/la paˈtata/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Vorrei due patate.",
+          "translation": "감자 두 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-food-basics-5",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il pomodoro",
+      "translation": "토마토",
+      "pronunciation": "/il pomoˈdɔro/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Questi pomodori sono freschi.",
+          "translation": "이 토마토들은 신선해요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-food-basics-6",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la cipolla",
+      "translation": "양파",
+      "pronunciation": "/la tʃiˈpolla/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Una cipolla, per favore.",
+          "translation": "양파 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-food-basics-7",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la mela",
+      "translation": "사과",
+      "pronunciation": "/la ˈmela/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Mangio una mela ogni giorno.",
+          "translation": "매일 사과 하나를 먹어요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-food-basics-8",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la banana",
+      "translation": "바나나",
+      "pronunciation": "/la baˈnana/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Prendo due banane.",
+          "translation": "바나나 두 개로 할게요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-food-basics-9",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il pollo",
+      "translation": "닭고기",
+      "pronunciation": "/il ˈpɔllo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "C’è del pollo nella zuppa?",
+          "translation": "수프에 닭고기가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-food-basics-10",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il pesce",
+      "translation": "생선",
+      "pronunciation": "/il ˈpeʃʃe/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Non mangio pesce.",
+          "translation": "저는 생선을 먹지 않아요."
+        }
+      ]
+    }
+  ]
+}

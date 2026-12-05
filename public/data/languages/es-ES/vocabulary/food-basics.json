@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-food-basics",
+  "title": "기본 식재료",
+  "level": "A1",
+  "description": "기본 식재료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "es-vocabulary-food-basics-1",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la leche",
+      "translation": "우유",
+      "pronunciation": "/la ˈletʃe/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Bebo leche por la mañana.",
+          "translation": "저는 아침에 우유를 마셔요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-food-basics-2",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el huevo",
+      "translation": "달걀",
+      "pronunciation": "/el ˈweβo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Necesito dos huevos.",
+          "translation": "달걀 두 개가 필요해요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-food-basics-3",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el queso",
+      "translation": "치즈",
+      "pronunciation": "/el ˈkeso/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Me gusta el queso.",
+          "translation": "저는 치즈를 좋아해요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-food-basics-4",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la patata",
+      "translation": "감자",
+      "pronunciation": "/la paˈtata/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Quiero dos patatas.",
+          "translation": "감자 두 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-food-basics-5",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el tomate",
+      "translation": "토마토",
+      "pronunciation": "/el toˈmate/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Estos tomates están frescos.",
+          "translation": "이 토마토들은 신선해요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-food-basics-6",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la cebolla",
+      "translation": "양파",
+      "pronunciation": "/la θeˈβoʎa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Una cebolla, por favor.",
+          "translation": "양파 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-food-basics-7",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la manzana",
+      "translation": "사과",
+      "pronunciation": "/la manˈθana/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Como una manzana cada día.",
+          "translation": "매일 사과 하나를 먹어요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-food-basics-8",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el plátano",
+      "translation": "바나나",
+      "pronunciation": "/el ˈplatano/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Quiero dos plátanos.",
+          "translation": "바나나 두 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-food-basics-9",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el pollo",
+      "translation": "닭고기",
+      "pronunciation": "/el ˈpoʎo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Lleva pollo esta sopa?",
+          "translation": "이 수프에 닭고기가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-food-basics-10",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el pescado",
+      "translation": "생선(식재료)",
+      "pronunciation": "/el pesˈkaðo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "No como pescado.",
+          "translation": "저는 생선을 먹지 않아요."
+        }
+      ]
+    }
+  ]
+}

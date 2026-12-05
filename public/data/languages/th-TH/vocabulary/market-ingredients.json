@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-market-ingredients",
+  "title": "시장·현지 식재료",
+  "level": "A2",
+  "description": "시장·현지 식재료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "th-vocabulary-market-ingredients-1",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "กุ้ง",
+      "translation": "새우",
+      "pronunciation": "gûng",
+      "examples": [
+        {
+          "text": "ขอกุ้งครึ่งกิโลค่ะ",
+          "translation": "새우 500g 주세요.",
+          "pronunciation": "khɔ̌ɔ gûng khrʉ̂ng gì-loo khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-market-ingredients-2",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ปลาหมึก",
+      "translation": "오징어",
+      "pronunciation": "bplaa-mʉ̀k",
+      "examples": [
+        {
+          "text": "ปลาหมึกนี้ย่างหรือทอดคะ",
+          "translation": "이 오징어는 구운 건가요, 튀긴 건가요?",
+          "pronunciation": "bplaa-mʉ̀k níi yâang rʉ̌ʉ thɔ̂ɔt khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-market-ingredients-3",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "เม็ดมะม่วงหิมพานต์",
+      "translation": "캐슈너트",
+      "pronunciation": "mét má-mûang hǐm-má-phaan",
+      "examples": [
+        {
+          "text": "มีเม็ดมะม่วงหิมพานต์แบบไม่ใส่เกลือไหมคะ",
+          "translation": "무염 캐슈너트가 있나요?",
+          "pronunciation": "mii mét má-mûang hǐm-má-phaan bɛ̀ɛp mâi sài glʉa mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-market-ingredients-4",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "เมล็ดทานตะวัน",
+      "translation": "해바라기씨",
+      "pronunciation": "má-lét thaan-dtà-wan",
+      "examples": [
+        {
+          "text": "ขอเมล็ดทานตะวันหนึ่งถุงค่ะ",
+          "translation": "해바라기씨 한 봉지 주세요.",
+          "pronunciation": "khɔ̌ɔ má-lét thaan-dtà-wan nʉ̀ng thǔng khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-market-ingredients-5",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "น้ำปลา",
+      "translation": "피시소스",
+      "pronunciation": "náam-bplaa",
+      "examples": [
+        {
+          "text": "ไม่ใส่น้ำปลาได้ไหมคะ",
+          "translation": "피시소스를 빼 주실 수 있나요?",
+          "pronunciation": "mâi sài náam-bplaa dâi mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-market-ingredients-6",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ซีอิ๊ว",
+      "translation": "간장",
+      "pronunciation": "sii-íu",
+      "examples": [
+        {
+          "text": "มีซีอิ๊วขวดเล็กไหมคะ",
+          "translation": "작은 병 간장이 있나요?",
+          "pronunciation": "mii sii-íu khùat lék mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-market-ingredients-7",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ผักชี",
+      "translation": "고수",
+      "pronunciation": "phàk-chii",
+      "examples": [
+        {
+          "text": "ขอผักชีแยกนะคะ",
+          "translation": "고수는 따로 주세요.",
+          "pronunciation": "khɔ̌ɔ phàk-chii yɛ̂ɛk ná khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-market-ingredients-8",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ตะไคร้",
+      "translation": "레몬그라스",
+      "pronunciation": "dtà-khrái",
+      "examples": [
+        {
+          "text": "ขอตะไคร้สองต้นค่ะ",
+          "translation": "레몬그라스 두 줄기 주세요.",
+          "pronunciation": "khɔ̌ɔ dtà-khrái sɔ̌ɔng dtôn khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-market-ingredients-9",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "มะนาว",
+      "translation": "라임",
+      "pronunciation": "má-naao",
+      "examples": [
+        {
+          "text": "ขอมะนาวเพิ่มสองลูกค่ะ",
+          "translation": "라임 두 개 더 주세요.",
+          "pronunciation": "khɔ̌ɔ má-naao phə̂əm sɔ̌ɔng lûuk khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-market-ingredients-10",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "กะทิ",
+      "translation": "코코넛밀크",
+      "pronunciation": "gà-thí",
+      "examples": [
+        {
+          "text": "แกงนี้ใส่กะทิไหมคะ",
+          "translation": "이 카레에 코코넛밀크가 들어 있나요?",
+          "pronunciation": "gɛɛng níi sài gà-thí mǎi khá"
+        }
+      ]
+    }
+  ]
+}

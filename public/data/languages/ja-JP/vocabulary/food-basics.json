@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-food-basics",
+  "title": "기본 식재료",
+  "level": "A1",
+  "description": "기본 식재료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-food-basics-1",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "牛乳",
+      "translation": "우유",
+      "pronunciation": "ぎゅうにゅう · gyūnyū",
+      "examples": [
+        {
+          "text": "牛乳を飲みます。",
+          "translation": "우유를 마셔요.",
+          "pronunciation": "gyūnyū o nomimasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-food-basics-2",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "卵",
+      "translation": "달걀",
+      "pronunciation": "たまご · tamago",
+      "examples": [
+        {
+          "text": "卵を二つください。",
+          "translation": "달걀 두 개 주세요.",
+          "pronunciation": "tamago o futatsu kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-food-basics-3",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "チーズ",
+      "translation": "치즈",
+      "pronunciation": "chīzu",
+      "examples": [
+        {
+          "text": "チーズが好きです。",
+          "translation": "치즈를 좋아해요.",
+          "pronunciation": "chīzu ga suki desu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-food-basics-4",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "じゃがいも",
+      "translation": "감자",
+      "pronunciation": "jagaimo",
+      "examples": [
+        {
+          "text": "じゃがいもを買います。",
+          "translation": "감자를 사요.",
+          "pronunciation": "jagaimo o kaimasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-food-basics-5",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "トマト",
+      "translation": "토마토",
+      "pronunciation": "tomato",
+      "examples": [
+        {
+          "text": "このトマトは新鮮です。",
+          "translation": "이 토마토는 신선해요.",
+          "pronunciation": "kono tomato wa shinsen desu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-food-basics-6",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "玉ねぎ",
+      "translation": "양파",
+      "pronunciation": "たまねぎ · tamanegi",
+      "examples": [
+        {
+          "text": "玉ねぎを一つください。",
+          "translation": "양파 하나 주세요.",
+          "pronunciation": "tamanegi o hitotsu kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-food-basics-7",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "りんご",
+      "translation": "사과",
+      "pronunciation": "ringo",
+      "examples": [
+        {
+          "text": "毎日りんごを食べます。",
+          "translation": "매일 사과를 먹어요.",
+          "pronunciation": "mainichi ringo o tabemasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-food-basics-8",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "バナナ",
+      "translation": "바나나",
+      "pronunciation": "banana",
+      "examples": [
+        {
+          "text": "バナナを二本ください。",
+          "translation": "바나나 두 개 주세요.",
+          "pronunciation": "banana o nihon kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-food-basics-9",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "鶏肉",
+      "translation": "닭고기",
+      "pronunciation": "とりにく · toriniku",
+      "examples": [
+        {
+          "text": "鶏肉は入っていますか。",
+          "translation": "닭고기가 들어 있나요?",
+          "pronunciation": "toriniku wa haitte imasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-food-basics-10",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "魚",
+      "translation": "생선",
+      "pronunciation": "さかな · sakana",
+      "examples": [
+        {
+          "text": "魚は食べません。",
+          "translation": "생선은 먹지 않아요.",
+          "pronunciation": "sakana wa tabemasen."
+        }
+      ]
+    }
+  ]
+}

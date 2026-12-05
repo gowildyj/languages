@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-market-ingredients",
+  "title": "시장·현지 식재료",
+  "level": "A2",
+  "description": "시장·현지 식재료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-market-ingredients-1",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "えび",
+      "translation": "새우",
+      "pronunciation": "ebi",
+      "examples": [
+        {
+          "text": "えびを三百グラムお願いします。",
+          "translation": "새우 300g 부탁드려요.",
+          "pronunciation": "ebi o sanbyaku guramu onegai shimasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-market-ingredients-2",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "いか",
+      "translation": "오징어",
+      "pronunciation": "ika",
+      "examples": [
+        {
+          "text": "いかは焼いてありますか。",
+          "translation": "오징어는 구워져 있나요?",
+          "pronunciation": "ika wa yaite arimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-market-ingredients-3",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "さば",
+      "translation": "고등어",
+      "pronunciation": "saba",
+      "examples": [
+        {
+          "text": "さばを二枚におろしてもらえますか。",
+          "translation": "고등어를 두 장으로 손질해 주실 수 있나요?",
+          "pronunciation": "saba o nimai ni oroshite moraemasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-market-ingredients-4",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "枝豆",
+      "translation": "풋콩",
+      "pronunciation": "えだまめ · edamame",
+      "examples": [
+        {
+          "text": "枝豆を一袋買いたいです。",
+          "translation": "풋콩 한 봉지를 사고 싶어요.",
+          "pronunciation": "edamame o hitofukuro kaitai desu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-market-ingredients-5",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "醤油",
+      "translation": "간장",
+      "pronunciation": "しょうゆ · shōyu",
+      "examples": [
+        {
+          "text": "小さいボトルの醤油はありますか。",
+          "translation": "작은 병 간장이 있나요?",
+          "pronunciation": "chiisai botoru no shōyu wa arimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-market-ingredients-6",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "味噌",
+      "translation": "미소(일본 된장)",
+      "pronunciation": "みそ · miso",
+      "examples": [
+        {
+          "text": "この味噌は何から作られていますか。",
+          "translation": "이 미소는 무엇으로 만들었나요?",
+          "pronunciation": "kono miso wa nani kara tsukurarete imasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-market-ingredients-7",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "だし",
+      "translation": "육수·맛국물",
+      "pronunciation": "dashi",
+      "examples": [
+        {
+          "text": "だしに魚を使っていますか。",
+          "translation": "육수에 생선을 사용하나요?",
+          "pronunciation": "dashi ni sakana o tsukatte imasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-market-ingredients-8",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "豆腐",
+      "translation": "두부",
+      "pronunciation": "とうふ · tōfu",
+      "examples": [
+        {
+          "text": "豆腐を使った料理はありますか。",
+          "translation": "두부를 사용한 요리가 있나요?",
+          "pronunciation": "tōfu o tsukatta ryōri wa arimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-market-ingredients-9",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "せんべい",
+      "translation": "센베이(쌀과자)",
+      "pronunciation": "senbei",
+      "examples": [
+        {
+          "text": "このせんべいは一枚ずつ買えますか。",
+          "translation": "이 센베이는 한 장씩 살 수 있나요?",
+          "pronunciation": "kono senbei wa ichimai zutsu kaemasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-market-ingredients-10",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ごま",
+      "translation": "참깨",
+      "pronunciation": "goma",
+      "examples": [
+        {
+          "text": "ごまは別にしてください。",
+          "translation": "참깨는 따로 주세요.",
+          "pronunciation": "goma wa betsu ni shite kudasai."
+        }
+      ]
+    }
+  ]
+}

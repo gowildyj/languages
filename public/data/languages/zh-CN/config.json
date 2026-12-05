@@ -734,6 +734,19 @@
           "path": "data/languages/zh-CN/vocabulary/hsk30-4-expressions.json",
           "count": 6,
           "examples": 6
+        },
+        {
+          "id": "zh-vocabulary-market-ingredients",
+          "title": "시장·간식·조미료",
+          "level": "A2",
+          "description": "시장·간식·조미료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요.",
+          "path": "data/languages/zh-CN/vocabulary/market-ingredients.json",
+          "count": 20,
+          "examples": 20,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
         }
       ]
     },

@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-market-ingredients",
+  "title": "시장·간식·조미료",
+  "level": "A2",
+  "description": "시장·간식·조미료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "zh-vocabulary-market-ingredients-1",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "瓜子",
+      "translation": "씨앗 간식(흔히 해바라기씨)",
+      "pronunciation": "guāzǐ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "guāzǐ",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "这些瓜子可以尝一下吗？",
+          "translation": "이 해바라기씨를 맛봐도 될까요?",
+          "pronunciation": "zhèxiē guāzǐ kěyǐ cháng yíxià ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-2",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "葵花籽",
+      "translation": "해바라기씨",
+      "pronunciation": "kuíhuāzǐ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kuíhuāzǐ",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "我想买半斤葵花籽。",
+          "translation": "해바라기씨 250g을 사고 싶어요.",
+          "pronunciation": "wǒ xiǎng mǎi bàn jīn kuíhuāzǐ."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-3",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "南瓜子",
+      "translation": "호박씨",
+      "pronunciation": "nánguāzǐ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nánguāzǐ",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "给我称一点儿南瓜子吧。",
+          "translation": "호박씨를 조금 달아서 주세요.",
+          "pronunciation": "gěi wǒ chēng yìdiǎnr nánguāzǐ ba."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-4",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "原味",
+      "translation": "기본 맛",
+      "pronunciation": "yuánwèi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yuánwèi"
+      },
+      "examples": [
+        {
+          "text": "我想要原味的。",
+          "translation": "기본 맛으로 주세요.",
+          "pronunciation": "wǒ xiǎng yào yuánwèi de."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-5",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "五香",
+      "translation": "오향 맛",
+      "pronunciation": "wǔxiāng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǔxiāng"
+      },
+      "examples": [
+        {
+          "text": "五香的瓜子多少钱一斤？",
+          "translation": "오향 맛 해바라기씨는 500g에 얼마예요?",
+          "pronunciation": "wǔxiāng de guāzǐ duōshao qián yì jīn?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-6",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "奶油味",
+      "translation": "크림·버터 풍미",
+      "pronunciation": "nǎiyóuwèi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǎiyóuwèi"
+      },
+      "examples": [
+        {
+          "text": "有奶油味的瓜子吗？",
+          "translation": "크림 맛 해바라기씨가 있나요?",
+          "pronunciation": "yǒu nǎiyóuwèi de guāzǐ ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-7",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "焦糖味",
+      "translation": "캐러멜 맛",
+      "pronunciation": "jiāotángwèi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiāotángwèi"
+      },
+      "examples": [
+        {
+          "text": "我想尝尝焦糖味的。",
+          "translation": "캐러멜 맛을 맛보고 싶어요.",
+          "pronunciation": "wǒ xiǎng chángchang jiāotángwèi de."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-8",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "无盐",
+      "translation": "무염",
+      "pronunciation": "wúyán",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wúyán"
+      },
+      "examples": [
+        {
+          "text": "有无盐的瓜子吗？",
+          "translation": "무염 해바라기씨가 있나요?",
+          "pronunciation": "yǒu wúyán de guāzǐ ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-9",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "散装",
+      "translation": "벌크·낱개 포장 없이 판매",
+      "pronunciation": "sǎnzhuāng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "sǎnzhuāng"
+      },
+      "examples": [
+        {
+          "text": "这些瓜子是散装的吗？",
+          "translation": "이 해바라기씨는 벌크 판매인가요?",
+          "pronunciation": "zhèxiē guāzǐ shì sǎnzhuāng de ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-10",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "虾线",
+      "translation": "새우의 내장 줄",
+      "pronunciation": "xiāxiàn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiāxiàn",
+        "measureWord": "条"
+      },
+      "examples": [
+        {
+          "text": "能帮我去掉虾线吗？",
+          "translation": "새우 내장을 제거해 주실 수 있나요?",
+          "pronunciation": "néng bāng wǒ qùdiào xiāxiàn ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-11",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "鱿鱼",
+      "translation": "오징어",
+      "pronunciation": "yóuyú",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yóuyú",
+        "measureWord": "条"
+      },
+      "examples": [
+        {
+          "text": "鱿鱼可以烤着吃吗？",
+          "translation": "오징어는 구워 먹을 수 있나요?",
+          "pronunciation": "yóuyú kěyǐ kǎozhe chī ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-12",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "炸虾",
+      "translation": "새우튀김",
+      "pronunciation": "zháxiā",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zháxiā",
+        "measureWord": "份"
+      },
+      "examples": [
+        {
+          "text": "来一份炸虾。",
+          "translation": "새우튀김 한 접시 주세요.",
+          "pronunciation": "lái yí fèn zháxiā."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-13",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "炸鱿鱼",
+      "translation": "오징어튀김",
+      "pronunciation": "zhá yóuyú",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhá yóuyú",
+        "measureWord": "份"
+      },
+      "examples": [
+        {
+          "text": "这是现炸的鱿鱼吗？",
+          "translation": "이건 방금 튀긴 오징어인가요?",
+          "pronunciation": "zhè shì xiàn zhá de yóuyú ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-14",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "拼盘",
+      "translation": "모둠 접시",
+      "pronunciation": "pīnpán",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "pīnpán",
+        "measureWord": "份"
+      },
+      "examples": [
+        {
+          "text": "可以做成一个拼盘吗？",
+          "translation": "모둠 한 접시로 만들어 주실 수 있나요?",
+          "pronunciation": "kěyǐ zuò chéng yí ge pīnpán ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-15",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "食用油",
+      "translation": "식용유",
+      "pronunciation": "shíyòngyóu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shíyòngyóu",
+        "measureWord": "瓶"
+      },
+      "examples": [
+        {
+          "text": "有小瓶的食用油吗？",
+          "translation": "작은 병 식용유가 있나요?",
+          "pronunciation": "yǒu xiǎo píng de shíyòngyóu ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-16",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "胡椒粉",
+      "translation": "후춧가루",
+      "pronunciation": "hújiāofěn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hújiāofěn",
+        "measureWord": "瓶"
+      },
+      "examples": [
+        {
+          "text": "少放一点儿胡椒粉。",
+          "translation": "후춧가루를 조금만 넣어 주세요.",
+          "pronunciation": "shǎo fàng yìdiǎnr hújiāofěn."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-17",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "生抽",
+      "translation": "중국식 연한 간장",
+      "pronunciation": "shēngchōu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shēngchōu",
+        "measureWord": "瓶"
+      },
+      "examples": [
+        {
+          "text": "我想买一小瓶生抽。",
+          "translation": "작은 병 생추 간장을 사고 싶어요.",
+          "pronunciation": "wǒ xiǎng mǎi yì xiǎo píng shēngchōu."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-18",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "老抽",
+      "translation": "중국식 진한 색 간장",
+      "pronunciation": "lǎochōu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lǎochōu",
+        "measureWord": "瓶"
+      },
+      "examples": [
+        {
+          "text": "这个是生抽还是老抽？",
+          "translation": "이건 생추인가요, 노추인가요?",
+          "pronunciation": "zhège shì shēngchōu háishi lǎochōu?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-19",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "蚝油",
+      "translation": "굴소스",
+      "pronunciation": "háoyóu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "háoyóu",
+        "measureWord": "瓶"
+      },
+      "examples": [
+        {
+          "text": "这道菜放蚝油了吗？",
+          "translation": "이 요리에 굴소스를 넣었나요?",
+          "pronunciation": "zhè dào cài fàng háoyóu le ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-market-ingredients-20",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "香菜",
+      "translation": "고수",
+      "pronunciation": "xiāngcài",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiāngcài",
+        "measureWord": "把"
+      },
+      "examples": [
+        {
+          "text": "香菜另外放，谢谢。",
+          "translation": "고수는 따로 주세요. 감사합니다.",
+          "pronunciation": "xiāngcài lìngwài fàng, xièxie."
+        }
+      ]
+    }
+  ]
+}

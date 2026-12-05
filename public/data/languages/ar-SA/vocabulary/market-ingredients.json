@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-market-ingredients",
+  "title": "시장·현지 식재료",
+  "level": "A2",
+  "description": "시장·현지 식재료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-market-ingredients-1",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "روبيان",
+      "translation": "새우",
+      "pronunciation": "rūbiyān",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد نصف كيلو من الروبيان.",
+          "translation": "새우 500g 주세요.",
+          "pronunciation": "urīdu niṣf kīlū min ar-rūbiyān."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-market-ingredients-2",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "حبار",
+      "translation": "오징어",
+      "pronunciation": "ḥabbār",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل الحبار مشوي أم مقلي؟",
+          "translation": "오징어는 구운 건가요, 튀긴 건가요?",
+          "pronunciation": "hal al-ḥabbār mashwī am maqlī?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-market-ingredients-3",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "تمر",
+      "translation": "대추야자",
+      "pronunciation": "tamr",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل يمكنني تذوق هذا التمر؟",
+          "translation": "이 대추야자를 맛봐도 될까요?",
+          "pronunciation": "hal yumkinunī tadhawwuq hādhā at-tamr?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-market-ingredients-4",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "فستق",
+      "translation": "피스타치오",
+      "pronunciation": "fustuq",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل لديكم فستق غير مملح؟",
+          "translation": "무염 피스타치오가 있나요?",
+          "pronunciation": "hal ladaykum fustuq ghayr mumallaḥ?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-market-ingredients-5",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "زيت الزيتون",
+      "translation": "올리브유",
+      "pronunciation": "zayt az-zaytūn",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أبحث عن زجاجة صغيرة من زيت الزيتون.",
+          "translation": "작은 병 올리브유를 찾고 있어요.",
+          "pronunciation": "abḥathu ʿan zujāja ṣaghīra min zayt az-zaytūn."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-market-ingredients-6",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "كمون",
+      "translation": "쿠민",
+      "pronunciation": "kammūn",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد كيسًا صغيرًا من الكمون.",
+          "translation": "쿠민 작은 봉지 하나 주세요.",
+          "pronunciation": "urīdu kīsan ṣaghīran min al-kammūn."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-market-ingredients-7",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "طحينة",
+      "translation": "타히니(참깨 페이스트)",
+      "pronunciation": "ṭaḥīna",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "هل يمكن وضع الطحينة جانبًا؟",
+          "translation": "타히니는 따로 주실 수 있나요?",
+          "pronunciation": "hal yumkin waḍʿ aṭ-ṭaḥīna jāniban?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-market-ingredients-8",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "حمص",
+      "translation": "병아리콩",
+      "pronunciation": "ḥummuṣ",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد شراء الحمص لتحضير السلطة.",
+          "translation": "샐러드를 만들 병아리콩을 사고 싶어요.",
+          "pronunciation": "urīdu shirāʾ al-ḥummuṣ litaḥḍīr as-salaṭa."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-market-ingredients-9",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "هيل",
+      "translation": "카다멈",
+      "pronunciation": "hayl",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل أضفتم الهيل إلى القهوة؟",
+          "translation": "커피에 카다멈을 넣었나요?",
+          "pronunciation": "hal aḍaftum al-hayl ilā al-qahwa?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-market-ingredients-10",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "زعتر",
+      "translation": "타임·자타르 향신료",
+      "pronunciation": "zaʿtar",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد قليلًا من الزعتر.",
+          "translation": "자타르를 조금 주세요.",
+          "pronunciation": "urīdu qalīlan min az-zaʿtar."
+        }
+      ]
+    }
+  ]
+}

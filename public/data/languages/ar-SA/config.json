@@ -98,6 +98,32 @@
             "transport",
             "airport"
           ]
+        },
+        {
+          "id": "ar-vocabulary-food-basics",
+          "title": "기본 식재료",
+          "level": "A1",
+          "description": "기본 식재료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/vocabulary/food-basics.json",
+          "count": 10,
+          "examples": 10,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
+        },
+        {
+          "id": "ar-vocabulary-market-ingredients",
+          "title": "시장·현지 식재료",
+          "level": "A2",
+          "description": "시장·현지 식재료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/vocabulary/market-ingredients.json",
+          "count": 10,
+          "examples": 10,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
         }
       ]
     },
