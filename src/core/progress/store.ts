@@ -16,7 +16,10 @@ export type Progress = {
   heard: string[]
   /** Last submitted quiz answer per item, independent of listening and correctness. */
   quizAnswered?: Record<string, number>
-  /** Activity per local day (YYYY-MM-DD): any value > 0 marks a study day (streak, week dots). */
+  /**
+   * Activity per local day: any value > 0 marks a study day. `YYYY-MM-DD` counts every language;
+   * `<lang>:YYYY-MM-DD` (lang = item ID prefix, e.g. `zh`) counts one language, for its streak and week dots.
+   */
   days: Record<string, number>
   /** Distinct items (letters excluded) studied per day, for the daily goal. Only recent days are kept. */
   studied?: Record<string, string[]>
@@ -56,7 +59,7 @@ const isRecord = (value: unknown): value is Record<string, unknown> => !!value &
 export function sanitize(input: Partial<Record<keyof LearningRecords, unknown>>): LearningRecords {
   const strings = (value: unknown) => Array.isArray(value) ? value.filter((entry): entry is string => typeof entry === 'string') : []
   const marks = isRecord(input.marks) ? Object.fromEntries(Object.entries(input.marks).filter(([, value]) => value === 'new' || value === 'review' || value === 'known')) as Record<string, Mark> : {}
-  const days = isRecord(input.days) ? Object.fromEntries(Object.entries(input.days).filter(([key, value]) => /^\d{4}-\d{2}-\d{2}$/.test(key) && typeof value === 'number' && value >= 0)) as Record<string, number> : {}
+  const days = isRecord(input.days) ? Object.fromEntries(Object.entries(input.days).filter(([key, value]) => /^([a-z]{2,3}:)?\d{4}-\d{2}-\d{2}$/.test(key) && typeof value === 'number' && value >= 0)) as Record<string, number> : {}
   const stamps = isRecord(input.stamps) ? Object.fromEntries(Object.entries(input.stamps).filter(([key, value]) => /^(fav|mark):/.test(key) && typeof value === 'number' && value > 0)) as Record<string, number> : {}
   const quizAnswered = isRecord(input.quizAnswered) ? Object.fromEntries(Object.entries(input.quizAnswered).filter(([, value]) => typeof value === 'number' && Number.isFinite(value) && value > 0)) as Record<string, number> : undefined
   const migrated = migrateHskRecords({ quizAnswered, favorites: strings(input.favorites), heard: strings(input.heard), marks, days, stamps, recent: validRecent(input.recent), listening: validRecent(input.listening) })
@@ -112,11 +115,17 @@ function study(id: string) {
   const today = dayKey()
   const todays = state.studied?.[today] ?? []
   const counted = isLetterId(id) || todays.includes(id) ? todays : [...todays, id]
-  if (state.heard.includes(id) && counted === todays && state.days[today]) return
+  const lang = languageOf(id)
+  const langDay = `${lang}:${today}`
+  if (state.heard.includes(id) && counted === todays && state.days[today] && state.days[langDay]) return
   set({
     heard: state.heard.includes(id) ? state.heard : [...state.heard, id],
     studied: counted === todays ? state.studied : { ...state.studied, [today]: counted },
-    days: { ...state.days, [today]: Math.max(state.days[today] ?? 0, counted.length, 1) },
+    days: {
+      ...state.days,
+      [today]: Math.max(state.days[today] ?? 0, counted.length, 1),
+      [langDay]: Math.max(state.days[langDay] ?? 0, counted.filter((entry) => languageOf(entry) === lang).length, 1),
+    },
   })
   persistActivity()
   changed()
@@ -204,6 +213,28 @@ export const progress = {
     const { favorites, marks, heard, quizAnswered, days, studied, stamps, srs, recent, listening } = state
     return { favorites, marks, heard, quizAnswered, days, studied, stamps, srs, recent, listening }
   },
+}
+
+/** The language part of an item ID (`zh-vocabulary-food-1` → `zh`), shared with the locale (`zh-CN`). */
+export const languageOf = (idOrLocale: string) => idOrLocale.split('-')[0]
+
+/** Items (letters excluded) of one language studied on a day. */
+export const studiedIn = (studied: Progress['studied'], lang: string, day = dayKey()) =>
+  (studied?.[day] ?? []).filter((id) => languageOf(id) === lang)
+
+/**
+ * Study days of one language (day → activity), for its streak and week dots. Uses the per-language
+ * day records, and fills older days (before those were kept) from the items studied that day.
+ */
+export function languageDays(days: Progress['days'], studied: Progress['studied'], lang: string) {
+  const result: Record<string, number> = {}
+  for (const [day, ids] of Object.entries(studied ?? {})) {
+    const count = ids.filter((id) => languageOf(id) === lang).length
+    if (count) result[day] = count
+  }
+  const prefix = `${lang}:`
+  for (const [key, value] of Object.entries(days)) if (key.startsWith(prefix)) result[key.slice(prefix.length)] = Math.max(result[key.slice(prefix.length)] ?? 0, value)
+  return result
 }
 
 /** Consecutive days with at least one play, ending today (or yesterday if today has none yet). */
