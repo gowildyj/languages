@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-activity-book",
+  "title": "이탈리아 요리 교실 예약하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "이탈리아 요리 교실 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-activity-book-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Buongiorno, vuole partecipare al corso di cucina?",
+      "translation": "안녕하세요, 요리 교실에 참여하시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-activity-book-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì. È adatto anche a chi non ha mai fatto la pasta fresca?",
+      "translation": "네. 생파스타를 만들어 본 적이 없는 사람에게도 적합한가요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-activity-book-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Certo, lo chef spiega tutti i passaggi.",
+      "translation": "물론이죠, 셰프가 모든 과정을 설명해요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-activity-book-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "E se qualcuno non mangia carne?",
+      "translation": "고기를 먹지 않는 사람이 있으면요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-activity-book-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Possiamo preparare un menu senza carne, se ce lo dice prima.",
+      "translation": "미리 알려 주시면 고기 없는 메뉴를 준비할 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-activity-book-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ottimo. Il corso si tiene anche in inglese?",
+      "translation": "좋네요. 수업은 영어로도 진행하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-activity-book-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, quello di domani pomeriggio è in inglese.",
+      "translation": "네, 내일 오후 수업은 영어로 진행돼요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-activity-book-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Allora vorrei prenotare due posti.",
+      "translation": "그럼 두 자리 예약하고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-wellness",
+  "title": "타이 오일 마사지 종류와 시간 선택하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "타이 오일 마사지 종류와 시간 선택하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-wellness-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "สนใจนวดแบบไหนดีครับ",
+      "translation": "어떤 마사지를 받고 싶으세요?",
+      "pronunciation": "sǒn-jai nûat bɛ̀ɛp nǎi dii khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-wellness-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "นวดไทยกับนวดน้ำมันต่างกันยังไงคะ",
+      "translation": "타이 마사지와 오일 마사지는 어떻게 다른가요?",
+      "pronunciation": "nûat thai kàp nûat náam-man dtàang kan yang-ngai khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-wellness-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "นวดไทยจะมีการยืดตัว ส่วนนวดน้ำมันจะเน้นผ่อนคลายครับ",
+      "translation": "타이 마사지는 스트레칭이 있고, 오일 마사지는 이완 위주예요.",
+      "pronunciation": "nûat thai jà mii gaan yʉ̂ʉt dtua, sùan nûat náam-man jà nén phɔ̀ɔn-khlaai khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-wellness-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "งั้นขอนวดน้ำมันหนึ่งชั่วโมงค่ะ",
+      "translation": "그럼 오일 마사지 한 시간으로 할게요.",
+      "pronunciation": "ngán khɔ̌ɔ nûat náam-man nʉ̀ng chûa-moong khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-wellness-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ต้องการหมอนวดผู้หญิงไหมครับ",
+      "translation": "여성 마사지사를 원하세요?",
+      "pronunciation": "dtɔ̂ng-kaan mɔ̌ɔ-nûat phûu-yǐng mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-wellness-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ใช่ค่ะ ขอบคุณนะคะ",
+      "translation": "네, 감사합니다.",
+      "pronunciation": "châi khâ, khɔ̀ɔp-khun ná khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

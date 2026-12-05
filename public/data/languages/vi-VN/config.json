@@ -414,6 +414,56 @@
           "description": "생채소와 라임 추가 주문하기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/vi-VN/dialogues/food-add-order.json",
           "count": 6
+        },
+        {
+          "id": "vi-dialogues-hotel-breakfast",
+          "title": "호텔 조식에 쌀국수 있는지 묻기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "호텔 조식에 쌀국수 있는지 묻기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/hotel-breakfast.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-hotel-pool",
+          "title": "호텔 수영장 수건 빌리기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "호텔 수영장 수건 빌리기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/hotel-pool.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-wellness",
+          "title": "베트남 스파에서 발 마사지 예약하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "베트남 스파에서 발 마사지 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/wellness.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-activity-book",
+          "title": "등불 만들기 체험 예약하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "등불 만들기 체험 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/activity-book.json",
+          "count": 8
+        },
+        {
+          "id": "vi-dialogues-equipment-rental",
+          "title": "자전거 대여와 반납 시간 확인하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "자전거 대여와 반납 시간 확인하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/equipment-rental.json",
+          "count": 6
         }
       ]
     }

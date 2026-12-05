@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-activity-book",
+  "title": "등불 만들기 체험 예약하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "등불 만들기 체험 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-activity-book-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị muốn tham gia lớp làm đèn lồng phải không ạ?",
+      "translation": "등불 만들기 수업에 참여하고 싶으신 거죠?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-activity-book-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vâng. Tôi chưa làm bao giờ, có khó không anh?",
+      "translation": "네. 한 번도 만들어 본 적 없는데 어렵나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-activity-book-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Không khó đâu. Có người hướng dẫn từng bước.",
+      "translation": "어렵지 않아요. 한 단계씩 설명해 주는 사람이 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-activity-book-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi có được tự chọn màu vải không?",
+      "translation": "천 색깔을 직접 고를 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-activity-book-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dạ được. Bên tôi có nhiều màu để chị chọn.",
+      "translation": "네. 여러 색깔 중에서 고르실 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-activity-book-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Làm xong có được mang đèn về không?",
+      "translation": "다 만들면 등불을 가져갈 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-activity-book-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Có ạ, đèn chị làm đã bao gồm trong giá.",
+      "translation": "네, 직접 만든 등불은 가격에 포함되어 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-activity-book-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hay quá. Cho tôi đặt hai chỗ vào sáng mai nhé.",
+      "translation": "좋네요. 내일 아침 두 자리 예약해 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

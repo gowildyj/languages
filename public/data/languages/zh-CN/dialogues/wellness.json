@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-wellness",
+  "title": "목욕탕에서 때밀이 서비스 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "목욕탕에서 때밀이 서비스 문의하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-wellness-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，您是洗浴还是做按摩？",
+      "translation": "안녕하세요, 목욕하시겠어요, 마사지 받으시겠어요?",
+      "pronunciation": "nín hǎo, nín shì xǐyù háishi zuò ànmó?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, nín shì xǐyù háishi zuò ànmó?"
+      }
+    },
+    {
+      "id": "zh-dialogues-wellness-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我想先泡个澡，再搓个澡。",
+      "translation": "먼저 목욕하고 때를 밀고 싶어요.",
+      "pronunciation": "wǒ xiǎng xiān pào ge zǎo, zài cuō ge zǎo.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiǎng xiān pào ge zǎo, zài cuō ge zǎo."
+      }
+    },
+    {
+      "id": "zh-dialogues-wellness-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好的，搓澡需要另外付费。",
+      "translation": "네, 때밀이는 별도 요금이 있어요.",
+      "pronunciation": "hǎo de, cuōzǎo xūyào lìngwài fùfèi.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, cuōzǎo xūyào lìngwài fùfèi."
+      }
+    },
+    {
+      "id": "zh-dialogues-wellness-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "多少钱？可以安排女师傅吗？",
+      "translation": "얼마인가요? 여성 때밀이 선생님으로 배정해 주실 수 있나요?",
+      "pronunciation": "duōshao qián? kěyǐ ānpái nǚ shīfu ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duōshao qián? kěyǐ ānpái nǚ shīfu ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-wellness-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "四十八块，可以安排。",
+      "translation": "48위안이에요. 배정해 드릴 수 있어요.",
+      "pronunciation": "sìshíbā kuài, kěyǐ ānpái.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "sìshíbā kuài, kěyǐ ānpái."
+      }
+    },
+    {
+      "id": "zh-dialogues-wellness-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，麻烦搓轻一点儿。",
+      "translation": "좋아요, 조금 살살 밀어 주세요.",
+      "pronunciation": "hǎo, máfan cuō qīng yìdiǎnr.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, máfan cuō qīng yìdiǎnr."
+      }
+    }
+  ]
+}

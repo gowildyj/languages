@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-hotel-pool",
+  "title": "수영장 선베드 이용 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "수영장 선베드 이용 문의하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-hotel-pool-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hola, ¿necesita una toalla?",
+      "translation": "안녕하세요, 수건이 필요하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hotel-pool-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, gracias. ¿Podemos usar esas tumbonas?",
+      "translation": "네, 감사합니다. 저 선베드들을 이용해도 되나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-hotel-pool-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Claro, están reservadas para los huéspedes.",
+      "translation": "물론이죠. 투숙객 전용이에요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hotel-pool-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Hay que pagar algo más?",
+      "translation": "추가 비용을 내야 하나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-hotel-pool-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No, están incluidas en la estancia.",
+      "translation": "아니요, 숙박에 포함되어 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hotel-pool-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Estupendo, gracias.",
+      "translation": "좋네요, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

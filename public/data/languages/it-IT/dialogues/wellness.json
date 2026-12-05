@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-wellness",
+  "title": "테르메 온천 시설 이용하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "테르메 온천 시설 이용하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-wellness-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buongiorno, ha prenotato l'ingresso alle terme?",
+      "translation": "안녕하세요, 온천 시설 입장을 예약하셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-wellness-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No. Posso entrare solo per il pomeriggio?",
+      "translation": "아니요. 오후에만 이용할 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-wellness-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, c'è un biglietto pomeridiano.",
+      "translation": "네, 오후 이용권이 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-wellness-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Comprende anche le piscine termali all'aperto?",
+      "translation": "야외 온천 수영장도 포함되나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-wellness-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, quando sono aperte.",
+      "translation": "네, 운영 중일 때는 포함돼요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-wellness-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Perfetto, un biglietto, per favore.",
+      "translation": "좋아요. 한 장 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

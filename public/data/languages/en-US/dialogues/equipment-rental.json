@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-equipment-rental",
+  "title": "자전거와 헬멧 대여하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "자전거와 헬멧 대여하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-equipment-rental-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "How long would you like to rent the bike for?",
+      "translation": "자전거를 얼마나 오래 대여하시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-equipment-rental-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "For two hours. Is a helmet included?",
+      "translation": "두 시간이요. 헬멧도 포함되나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-equipment-rental-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes. Try this one on for size.",
+      "translation": "네. 이 헬멧을 써 보고 크기를 확인해 보세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-equipment-rental-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "It feels a little loose. Do you have a smaller one?",
+      "translation": "조금 헐거워요. 더 작은 것이 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-equipment-rental-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sure, try this one instead.",
+      "translation": "네, 대신 이걸 써 보세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-equipment-rental-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "This fits much better, thanks.",
+      "translation": "이게 훨씬 잘 맞네요, 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

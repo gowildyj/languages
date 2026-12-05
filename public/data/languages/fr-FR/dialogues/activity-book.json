@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-activity-book",
+  "title": "와이너리 가이드 투어 예약하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "와이너리 가이드 투어 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-activity-book-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bonjour, vous souhaitez visiter le domaine ?",
+      "translation": "안녕하세요, 와이너리를 방문하시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-activity-book-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, je voudrais réserver une visite pour demain.",
+      "translation": "네, 내일 투어를 예약하고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-activity-book-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Il reste des places pour la visite de onze heures.",
+      "translation": "11시 투어에 자리가 남아 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-activity-book-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Est-ce que la visite comprend une dégustation ?",
+      "translation": "투어에 시음이 포함되나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-activity-book-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, mais on peut aussi proposer du jus de raisin.",
+      "translation": "네, 하지만 포도주스도 제공할 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-activity-book-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je préfère ne pas boire d'alcool. Est-ce possible de prendre le jus ?",
+      "translation": "저는 술을 마시지 않는 편이라 포도주스로 받을 수 있을까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-activity-book-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bien sûr, je le noterai sur votre réservation.",
+      "translation": "물론이죠, 예약에 기록해 둘게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-activity-book-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Très bien, réservez-moi une place, s'il vous plaît.",
+      "translation": "좋아요, 한 자리 예약해 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

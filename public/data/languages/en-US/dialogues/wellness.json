@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-wellness",
+  "title": "스파에서 마사지 예약하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "스파에서 마사지 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-wellness-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hi! Do you have an appointment?",
+      "translation": "안녕하세요! 예약하셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-wellness-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Not yet. Do you have anything available this afternoon?",
+      "translation": "아직이요. 오늘 오후에 가능한 시간이 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-wellness-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "We have a sixty-minute massage at four.",
+      "translation": "4시에 60분 마사지가 가능해요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-wellness-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "That works. I'd prefer light pressure.",
+      "translation": "좋아요. 저는 약한 압을 선호해요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-wellness-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I'll make a note for your therapist.",
+      "translation": "마사지사에게 전달하도록 메모할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-wellness-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Thank you. I'll take the four o'clock appointment.",
+      "translation": "감사합니다. 4시로 예약할게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

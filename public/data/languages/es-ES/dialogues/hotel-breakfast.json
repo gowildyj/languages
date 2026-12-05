@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-hotel-breakfast",
+  "title": "조식에서 커피와 토스트 주문하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "조식에서 커피와 토스트 주문하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-hotel-breakfast-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Buenos días. ¿Qué va a desayunar?",
+      "translation": "안녕하세요. 아침으로 무엇을 드시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hotel-breakfast-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Una tostada con tomate y un café con leche.",
+      "translation": "토마토 토스트 하나와 카페 콘 레체 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-hotel-breakfast-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¿Quiere también zumo de naranja?",
+      "translation": "오렌지 주스도 드실래요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hotel-breakfast-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sí, por favor.",
+      "translation": "네, 부탁드려요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-hotel-breakfast-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Muy bien, se lo traigo ahora.",
+      "translation": "네, 바로 가져다드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hotel-breakfast-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Muchas gracias.",
+      "translation": "정말 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

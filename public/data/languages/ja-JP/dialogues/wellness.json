@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-wellness",
+  "title": "료칸 대욕장 이용 규칙 묻기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "료칸 대욕장 이용 규칙 묻기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-wellness-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "大浴場をご利用になりますか。",
+      "translation": "대욕장을 이용하시겠어요?",
+      "pronunciation": "daiyokujō o goriyō ni narimasu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-wellness-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい。タオルは部屋から持っていくんですか。",
+      "translation": "네. 수건은 방에서 가져가야 하나요?",
+      "pronunciation": "hai. taoru wa heya kara motte iku n desu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-wellness-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい。バスタオルと小さいタオルをお持ちください。",
+      "translation": "네. 목욕 수건과 작은 수건을 가져가세요.",
+      "pronunciation": "hai. basutaoru to chiisai taoru o omochi kudasai.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-wellness-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "小さいタオルは湯船に入れてもいいですか。",
+      "translation": "작은 수건은 욕조에 넣어도 되나요?",
+      "pronunciation": "chiisai taoru wa yubune ni irete mo ii desu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-wellness-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "いいえ、湯船には入れないでください。",
+      "translation": "아니요, 욕조에는 넣지 말아 주세요.",
+      "pronunciation": "iie, yubune ni wa irenaide kudasai.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-wellness-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "わかりました。教えてくださってありがとうございます。",
+      "translation": "알겠습니다. 알려 주셔서 감사합니다.",
+      "pronunciation": "wakarimashita. oshiete kudasatte arigatō gozaimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

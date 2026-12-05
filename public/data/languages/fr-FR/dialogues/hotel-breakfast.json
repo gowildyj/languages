@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-hotel-breakfast",
+  "title": "호텔 조식 뷔페 확인하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "호텔 조식 뷔페 확인하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-hotel-breakfast-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Bonjour, vous désirez ?",
+      "translation": "안녕하세요, 무엇이 필요하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hotel-breakfast-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Le petit déjeuner est servi où ?",
+      "translation": "조식은 어디에서 제공되나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-hotel-breakfast-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Au rez-de-chaussée, dans la salle à côté de la réception.",
+      "translation": "1층 프런트 옆 식당에서요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hotel-breakfast-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "C'est un buffet ?",
+      "translation": "뷔페인가요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-hotel-breakfast-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Oui, jusqu'à dix heures.",
+      "translation": "네, 10시까지예요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hotel-breakfast-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Très bien, merci.",
+      "translation": "좋아요, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

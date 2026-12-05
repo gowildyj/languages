@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-equipment-rental",
+  "title": "크로스컨트리 스키 장비 대여하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "크로스컨트리 스키 장비 대여하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-equipment-rental-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вам нужны беговые лыжи?",
+      "translation": "크로스컨트리 스키가 필요하세요?",
+      "pronunciation": "vam nuzhný begovýye lýzhi?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-equipment-rental-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, на два часа, пожалуйста.",
+      "translation": "네, 두 시간 동안 빌리고 싶어요.",
+      "pronunciation": "da, na dva chasá, pozháluysta.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-equipment-rental-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Какой у вас размер обуви?",
+      "translation": "신발 사이즈가 어떻게 되세요?",
+      "pronunciation": "kakóy u vas razmér óbuvi?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-equipment-rental-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Тридцать восьмой. Можно примерить ботинки?",
+      "translation": "38이요. 스키 부츠를 신어 봐도 되나요?",
+      "pronunciation": "trídtsat' vos'móy. mózhno primérit' botínki?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-equipment-rental-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Конечно, вот ваш размер.",
+      "translation": "물론이죠, 여기 해당 사이즈입니다.",
+      "pronunciation": "konéchno, vot vash razmér.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-equipment-rental-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо сидят. Возьму этот комплект.",
+      "translation": "잘 맞네요. 이 세트로 빌릴게요.",
+      "pronunciation": "khoroshó sidyát. voz'mú étot komplékt.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

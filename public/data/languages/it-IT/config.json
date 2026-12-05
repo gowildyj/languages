@@ -405,6 +405,56 @@
           "description": "브루스케타와 탄산수 추가하기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/it-IT/dialogues/food-add-order.json",
           "count": 6
+        },
+        {
+          "id": "it-dialogues-hotel-breakfast",
+          "title": "호텔에서 조식 시간 확인하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "호텔에서 조식 시간 확인하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/it-IT/dialogues/hotel-breakfast.json",
+          "count": 6
+        },
+        {
+          "id": "it-dialogues-hotel-pool",
+          "title": "호텔 수영장 수영모와 수건 문의하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "호텔 수영장 수영모와 수건 문의하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/it-IT/dialogues/hotel-pool.json",
+          "count": 6
+        },
+        {
+          "id": "it-dialogues-wellness",
+          "title": "테르메 온천 시설 이용하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "테르메 온천 시설 이용하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/it-IT/dialogues/wellness.json",
+          "count": 6
+        },
+        {
+          "id": "it-dialogues-activity-book",
+          "title": "이탈리아 요리 교실 예약하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "이탈리아 요리 교실 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/it-IT/dialogues/activity-book.json",
+          "count": 8
+        },
+        {
+          "id": "it-dialogues-equipment-rental",
+          "title": "해변 파라솔과 선베드 대여하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "해변 파라솔과 선베드 대여하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/it-IT/dialogues/equipment-rental.json",
+          "count": 6
         }
       ]
     }

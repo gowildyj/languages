@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-hotel-breakfast",
+  "title": "호텔에서 조식 시간 확인하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "호텔에서 조식 시간 확인하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-hotel-breakfast-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Buongiorno, desidera?",
+      "translation": "안녕하세요, 무엇이 필요하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-hotel-breakfast-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "A che ora finisce la colazione?",
+      "translation": "조식은 몇 시에 끝나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-hotel-breakfast-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Alle dieci e mezza.",
+      "translation": "10시 반이요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-hotel-breakfast-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "È al piano terra?",
+      "translation": "1층에 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-hotel-breakfast-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sì, nella sala accanto alla reception.",
+      "translation": "네, 프런트 옆 식당에 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-hotel-breakfast-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Grazie mille.",
+      "translation": "정말 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

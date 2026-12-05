@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-equipment-rental",
+  "title": "스노클링 장비 크기 확인하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "스노클링 장비 크기 확인하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-equipment-rental-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Qué talla de pie tiene?",
+      "translation": "발 사이즈가 어떻게 되세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-equipment-rental-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "La treinta y ocho. ¿Tiene aletas de esa talla?",
+      "translation": "38 사이즈요. 그 크기의 오리발이 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-equipment-rental-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, pruebe estas.",
+      "translation": "네, 이것을 신어 보세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-equipment-rental-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Me aprietan un poco. ¿Puedo probar otras?",
+      "translation": "조금 꽉 끼어요. 다른 것을 신어 봐도 되나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-equipment-rental-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Claro, tengo un modelo ajustable.",
+      "translation": "물론이죠, 크기를 조절할 수 있는 모델도 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-equipment-rental-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Estas me van mejor. Gracias.",
+      "translation": "이게 더 잘 맞네요. 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

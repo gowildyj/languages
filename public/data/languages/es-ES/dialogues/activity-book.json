@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-activity-book",
+  "title": "해안 보트 투어 예약하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "해안 보트 투어 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-activity-book-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hola, ¿les interesa el paseo en barco?",
+      "translation": "안녕하세요, 보트 투어에 관심 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-activity-book-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sí. ¿Cuánto dura el recorrido por la costa?",
+      "translation": "네. 해안 투어는 얼마나 걸려요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-activity-book-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Unas dos horas, con una parada para bañarse si el mar está tranquilo.",
+      "translation": "두 시간 정도요. 바다가 잔잔하면 수영 시간도 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-activity-book-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Podemos quedarnos a bordo durante esa parada?",
+      "translation": "그 시간에 배 안에 있어도 될까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-activity-book-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Por supuesto, bañarse es opcional.",
+      "translation": "물론이죠, 수영은 선택 사항이에요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-activity-book-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Y si hay demasiado viento mañana?",
+      "translation": "내일 바람이 너무 강하면요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-activity-book-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Les avisaremos si hay que cambiar o cancelar la salida.",
+      "translation": "출항을 변경하거나 취소해야 하면 연락드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-activity-book-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vale, queremos reservar dos plazas.",
+      "translation": "알겠습니다. 두 자리 예약하고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

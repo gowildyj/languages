@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-hotel-pool",
+  "title": "호텔 수영장 수건과 운영 시간 묻기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "호텔 수영장 수건과 운영 시간 묻기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-hotel-pool-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "จะใช้สระว่ายน้ำใช่ไหมครับ",
+      "translation": "수영장을 이용하시려고요?",
+      "pronunciation": "jà chái sà wâai náam châi mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-pool-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ใช่ค่ะ สระปิดกี่โมงคะ",
+      "translation": "네, 수영장은 몇 시에 닫나요?",
+      "pronunciation": "châi khâ, sà bpìt gìi moong khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-pool-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ปิดสองทุ่มครับ",
+      "translation": "저녁 8시에 닫아요.",
+      "pronunciation": "bpìt sɔ̌ɔng thûm khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-pool-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอยืมผ้าเช็ดตัวสองผืนได้ไหมคะ",
+      "translation": "수건 두 장 빌릴 수 있나요?",
+      "pronunciation": "khɔ̌ɔ yʉʉm phâa chét dtua sɔ̌ɔng phʉ̌ʉn dâi mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-pool-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ คืนตรงนี้หลังใช้เสร็จนะครับ",
+      "translation": "네, 사용하신 후 여기에 반납해 주세요.",
+      "pronunciation": "dâi khráp, khʉʉn dtrong níi lǎng chái sèt ná khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-pool-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ค่ะ ขอบคุณค่ะ",
+      "translation": "네, 감사합니다.",
+      "pronunciation": "dâi khâ, khɔ̀ɔp-khun khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -414,6 +414,56 @@
           "description": "찹쌀밥과 매운 소스 추가하기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/th-TH/dialogues/food-add-order.json",
           "count": 6
+        },
+        {
+          "id": "th-dialogues-hotel-breakfast",
+          "title": "호텔 조식 시간과 메뉴 묻기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "호텔 조식 시간과 메뉴 묻기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/hotel-breakfast.json",
+          "count": 6
+        },
+        {
+          "id": "th-dialogues-hotel-pool",
+          "title": "호텔 수영장 수건과 운영 시간 묻기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "호텔 수영장 수건과 운영 시간 묻기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/hotel-pool.json",
+          "count": 6
+        },
+        {
+          "id": "th-dialogues-wellness",
+          "title": "타이 오일 마사지 종류와 시간 선택하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "타이 오일 마사지 종류와 시간 선택하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/wellness.json",
+          "count": 6
+        },
+        {
+          "id": "th-dialogues-activity-book",
+          "title": "스쿠버다이빙 체험 문의하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "스쿠버다이빙 체험 문의하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/activity-book.json",
+          "count": 8
+        },
+        {
+          "id": "th-dialogues-equipment-rental",
+          "title": "스노클링 마스크 교체 요청하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "스노클링 마스크 교체 요청하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/equipment-rental.json",
+          "count": 6
         }
       ]
     }

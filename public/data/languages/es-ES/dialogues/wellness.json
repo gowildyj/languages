@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-wellness",
+  "title": "스파 온수 시설과 이용권 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "스파 온수 시설과 이용권 문의하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-wellness-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buenas tardes. ¿Tiene reserva?",
+      "translation": "안녕하세요. 예약하셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-wellness-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No. ¿Se puede usar solo el circuito termal?",
+      "translation": "아니요. 온수 스파 시설만 이용할 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-wellness-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, tenemos una entrada de noventa minutos.",
+      "translation": "네, 90분 이용권이 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-wellness-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Incluye el acceso al jacuzzi?",
+      "translation": "자쿠지 이용도 포함되나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-wellness-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, y también a la sauna.",
+      "translation": "네, 사우나도 포함돼요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-wellness-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Perfecto. Quiero una entrada, por favor.",
+      "translation": "좋아요. 이용권 한 장 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

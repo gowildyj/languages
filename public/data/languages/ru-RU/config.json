@@ -396,6 +396,56 @@
           "description": "사워크림과 빵 추가 요청하기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/ru-RU/dialogues/food-add-order.json",
           "count": 6
+        },
+        {
+          "id": "ru-dialogues-hotel-breakfast",
+          "title": "호텔 조식에 죽과 차 있는지 묻기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "호텔 조식에 죽과 차 있는지 묻기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/hotel-breakfast.json",
+          "count": 6
+        },
+        {
+          "id": "ru-dialogues-hotel-pool",
+          "title": "호텔 수영장 이용 시간 예약하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "호텔 수영장 이용 시간 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/hotel-pool.json",
+          "count": 6
+        },
+        {
+          "id": "ru-dialogues-wellness",
+          "title": "러시아 바냐 이용과 자작나무 빗자루 문의하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "러시아 바냐 이용과 자작나무 빗자루 문의하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/wellness.json",
+          "count": 6
+        },
+        {
+          "id": "ru-dialogues-activity-book",
+          "title": "겨울 스케이트 강습 예약하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "겨울 스케이트 강습 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/activity-book.json",
+          "count": 8
+        },
+        {
+          "id": "ru-dialogues-equipment-rental",
+          "title": "크로스컨트리 스키 장비 대여하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "크로스컨트리 스키 장비 대여하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+          "path": "data/languages/ru-RU/dialogues/equipment-rental.json",
+          "count": 6
         }
       ]
     }

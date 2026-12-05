@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-equipment-rental",
+  "title": "해변 파라솔과 선베드 대여하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "해변 파라솔과 선베드 대여하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-equipment-rental-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buongiorno, cerca un ombrellone?",
+      "translation": "안녕하세요, 파라솔을 찾으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-equipment-rental-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, con due lettini, per favore.",
+      "translation": "네, 선베드 두 개도 함께요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-equipment-rental-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Preferisce la prima fila o una più indietro?",
+      "translation": "맨 앞줄이 좋으세요, 좀 더 뒤쪽이 좋으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-equipment-rental-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Più indietro va benissimo. Quanto costa per mezza giornata?",
+      "translation": "뒤쪽도 괜찮아요. 반나절에 얼마인가요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-equipment-rental-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Trenta euro in tutto.",
+      "translation": "전부 30유로입니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-equipment-rental-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Va bene, li prendo.",
+      "translation": "좋아요, 대여할게요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

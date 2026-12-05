@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-hotel-breakfast",
+  "title": "호텔 조식 시간과 메뉴 묻기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "호텔 조식 시간과 메뉴 묻기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-hotel-breakfast-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "มาทานอาหารเช้าใช่ไหมครับ",
+      "translation": "조식 드시러 오셨어요?",
+      "pronunciation": "maa thaan aa-hǎan cháao châi mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-breakfast-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ใช่ค่ะ อาหารเช้าถึงกี่โมงคะ",
+      "translation": "네, 조식은 몇 시까지인가요?",
+      "pronunciation": "châi khâ, aa-hǎan cháao thʉ̌ng gìi moong khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-breakfast-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ถึงสิบโมงครับ",
+      "translation": "10시까지예요.",
+      "pronunciation": "thʉ̌ng sìp moong khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-breakfast-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "มีข้าวต้มไหมคะ",
+      "translation": "쌀죽도 있나요?",
+      "pronunciation": "mii khâao-dtôm mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-breakfast-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "มีครับ อยู่ตรงมุมโน้นครับ",
+      "translation": "네, 저쪽 코너에 있어요.",
+      "pronunciation": "mii khráp, yùu dtrong mum nóon khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-breakfast-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ขอบคุณค่ะ",
+      "translation": "감사합니다.",
+      "pronunciation": "khɔ̀ɔp-khun khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}
