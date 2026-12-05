@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-cosmetics-test",
+  "title": "화장품 매장에서 선크림 질감 비교하기",
+  "level": "B1",
+  "description": "화장품 매장에서 선크림 질감 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-cosmetics-test-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "กำลังหาครีมกันแดดแบบไหนครับ",
+      "translation": "어떤 자외선 차단제를 찾으세요?",
+      "pronunciation": "gam-lang hǎa khriim gan-dɛ̀ɛt bɛ̀ɛp nǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-cosmetics-test-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "อยากได้แบบเนื้อบางเบา ไม่เหนียวเหนอะหนะค่ะ",
+      "translation": "가볍고 끈적이지 않는 것을 원해요.",
+      "pronunciation": "yàak dâi bɛ̀ɛp nʉ́a baang-bao, mâi nǐao nə̀-nà khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-cosmetics-test-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ลองดูสองหลอดนี้นะครับ",
+      "translation": "이 두 제품을 보세요.",
+      "pronunciation": "lɔɔng duu sɔ̌ɔng lɔ̀ɔt níi ná khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-cosmetics-test-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอลองทาที่หลังมือได้ไหมคะ",
+      "translation": "손등에 발라 봐도 될까요?",
+      "pronunciation": "khɔ̌ɔ lɔɔng thaa thîi lǎng-mʉʉ dâi mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-cosmetics-test-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ได้ครับ มีตัวอย่างให้ลองตรงนี้",
+      "translation": "네, 여기에 테스트용 샘플이 있어요.",
+      "pronunciation": "dâi khráp, mii dtua-yàang hâi lɔɔng dtrong níi",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-cosmetics-test-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอดูส่วนผสมด้วยนะคะ อยากรู้ว่ามีน้ำหอมไหม",
+      "translation": "성분도 볼게요. 향료가 들어 있는지 알고 싶어요.",
+      "pronunciation": "khɔ̌ɔ duu sùan-phà-sǒm dûai ná khá, yàak rúu wâa mii náam-hɔ̌ɔm mǎi",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-cosmetics-test-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ดูได้จากฉลากด้านหลังกล่องครับ",
+      "translation": "상자 뒷면의 라벨에서 확인하실 수 있어요.",
+      "pronunciation": "duu dâi jàak chà-làak dâan lǎng glɔ̀ɔng khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-cosmetics-test-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอบคุณค่ะ ขอเปรียบเทียบก่อนตัดสินใจนะคะ",
+      "translation": "감사합니다. 비교하고 결정할게요.",
+      "pronunciation": "khɔ̀ɔp-khun khâ, khɔ̌ɔ bprìiap-thîiap kɔ̀ɔn dtàt-sǐn-jai ná khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

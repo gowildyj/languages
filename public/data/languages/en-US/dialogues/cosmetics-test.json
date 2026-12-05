@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-cosmetics-test",
+  "title": "화장품 매장에서 색상 테스트하기",
+  "level": "B1",
+  "description": "화장품 매장에서 색상 테스트하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "en-dialogues-cosmetics-test-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "What kind of foundation are you looking for?",
+      "translation": "어떤 파운데이션을 찾으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-cosmetics-test-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Something lightweight with a natural finish.",
+      "translation": "가볍고 자연스러운 마무리감이 있는 제품이요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-cosmetics-test-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Would you like to compare these two shades?",
+      "translation": "이 두 가지 색상을 비교해 보시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-cosmetics-test-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Yes. Do you have clean disposable applicators?",
+      "translation": "네. 깨끗한 일회용 도구가 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-cosmetics-test-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Of course, we have some right here.",
+      "translation": "물론이죠, 바로 여기 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-cosmetics-test-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Could I see how the shades look in natural light?",
+      "translation": "자연광에서 색상이 어떻게 보이는지 확인해도 될까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-cosmetics-test-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sure, there's a mirror near the window.",
+      "translation": "네, 창가에 거울이 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-cosmetics-test-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Thank you. I'd like to decide after comparing them.",
+      "translation": "감사합니다. 비교한 뒤 결정하고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

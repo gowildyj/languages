@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-market-ripeness",
+  "title": "시장에서 망고스틴 고르기",
+  "level": "A2",
+  "description": "시장에서 망고스틴 고르기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-market-ripeness-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị muốn mua trái cây gì ạ?",
+      "translation": "어떤 과일을 사고 싶으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-market-ripeness-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi muốn mua măng cụt để ăn ngay hôm nay.",
+      "translation": "오늘 바로 먹을 망고스틴을 사고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-market-ripeness-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Mấy quả này chín rồi chị.",
+      "translation": "이것들은 이미 익었어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-market-ripeness-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Anh chọn giúp tôi nửa ký được không?",
+      "translation": "500그램 골라 주실 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-market-ripeness-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ được, để tôi cân cho chị.",
+      "translation": "네, 무게를 재 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-market-ripeness-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Cảm ơn anh. Hết bao nhiêu tiền ạ?",
+      "translation": "감사합니다. 모두 얼마인가요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

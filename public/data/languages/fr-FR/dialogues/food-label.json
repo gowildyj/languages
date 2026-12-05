@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-food-label",
+  "title": "식품 표시에서 소비기한 확인하기",
+  "level": "B1",
+  "description": "식품 표시에서 소비기한 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "fr-dialogues-food-label-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bonjour, vous avez besoin d'un renseignement ?",
+      "translation": "안녕하세요, 궁금한 것이 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-food-label-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, je ne trouve pas la date limite sur ce fromage frais.",
+      "translation": "네, 이 신선 치즈의 기한 표시를 못 찾겠어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-food-label-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Regardez sur le côté de l'emballage.",
+      "translation": "포장 옆면을 보세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-food-label-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ah, il est écrit « à consommer jusqu'au ».",
+      "translation": "아, 이 날짜까지 소비하라고 적혀 있네요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-food-label-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, c'est la date limite de consommation indiquée par le fabricant.",
+      "translation": "네, 제조사가 표시한 소비기한입니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-food-label-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Et les consignes de conservation sont juste en dessous ?",
+      "translation": "보관 안내는 바로 아래에 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-food-label-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Exactement, elles sont imprimées ici.",
+      "translation": "맞아요, 여기에 인쇄되어 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-food-label-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Merci, je vais vérifier avant de le mettre dans mon panier.",
+      "translation": "감사합니다. 장바구니에 담기 전에 확인할게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

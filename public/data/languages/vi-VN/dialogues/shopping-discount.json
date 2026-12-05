@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-shopping-discount",
+  "title": "마트에서 하나 사면 하나 증정 행사 확인하기",
+  "level": "A2",
+  "description": "마트에서 하나 사면 하나 증정 행사 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-shopping-discount-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị cần hỏi về chương trình khuyến mãi ạ?",
+      "translation": "할인 행사에 관해 궁금하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-shopping-discount-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng, loại bánh này có mua một tặng một không anh?",
+      "translation": "네, 이 과자는 하나 사면 하나를 주나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-shopping-discount-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ có, những gói có nhãn này đều áp dụng.",
+      "translation": "네, 이 표시가 붙은 팩은 모두 적용돼요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-shopping-discount-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi chọn hai vị khác nhau được không?",
+      "translation": "다른 맛 두 가지를 골라도 되나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-shopping-discount-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ được, miễn là cùng chương trình.",
+      "translation": "네, 같은 행사 대상이면 돼요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-shopping-discount-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng, tôi lấy hai gói này nhé.",
+      "translation": "네, 이 두 팩으로 할게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

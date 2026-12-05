@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-cosmetics-test",
+  "title": "화장품 매장에서 립 색상과 질감 확인하기",
+  "level": "B1",
+  "description": "화장품 매장에서 립 색상과 질감 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-cosmetics-test-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị đang tìm son màu gì ạ?",
+      "translation": "어떤 색의 립스틱을 찾으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-cosmetics-test-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi muốn màu nhẹ nhàng để dùng hằng ngày.",
+      "translation": "매일 사용할 은은한 색을 원해요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-cosmetics-test-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị thử xem hai màu này nhé.",
+      "translation": "이 두 색상을 보세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-cosmetics-test-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Có dụng cụ dùng một lần để thử trên tay không anh?",
+      "translation": "손에 테스트할 일회용 도구가 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-cosmetics-test-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dạ có, tôi lấy cho chị hai que thử sạch.",
+      "translation": "네, 깨끗한 테스트 도구 두 개 가져다드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-cosmetics-test-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hai loại này khác nhau về chất son như thế nào?",
+      "translation": "두 제품의 질감은 어떻게 다른가요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-cosmetics-test-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Một loại lì, một loại có độ bóng nhẹ.",
+      "translation": "하나는 매트하고 다른 하나는 약간 윤기가 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-cosmetics-test-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vâng, để tôi so sánh rồi quyết định.",
+      "translation": "네, 비교하고 결정할게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

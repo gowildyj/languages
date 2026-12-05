@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-cosmetics-test",
+  "title": "립스틱 색상 비교하고 테스트하기",
+  "level": "B1",
+  "description": "립스틱 색상 비교하고 테스트하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "es-dialogues-cosmetics-test-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hola, ¿qué tipo de labial buscas?",
+      "translation": "안녕하세요, 어떤 립 제품을 찾으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-cosmetics-test-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Uno de color suave para usar a diario.",
+      "translation": "매일 사용할 은은한 색 제품이요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-cosmetics-test-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Estos dos tonos tienen un acabado diferente.",
+      "translation": "이 두 색상은 마무리감이 달라요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-cosmetics-test-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Puedo probarlos en la mano con un aplicador desechable?",
+      "translation": "일회용 도구로 손에 테스트해 봐도 될까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-cosmetics-test-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Claro, te preparo una muestra de cada uno.",
+      "translation": "물론이죠, 각각 샘플을 준비해 줄게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-cosmetics-test-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Este tono es mate o tiene un poco de brillo?",
+      "translation": "이 색상은 매트한가요, 조금 윤기가 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-cosmetics-test-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tiene un acabado satinado. Puedes compararlo con el otro.",
+      "translation": "새틴 마무리예요. 다른 제품과 비교해 보세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-cosmetics-test-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Gracias, me gusta más el segundo.",
+      "translation": "감사합니다. 두 번째 것이 더 마음에 들어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

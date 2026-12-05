@@ -990,6 +990,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "th-dialogues-shopping-discount",
+          "title": "마트에서 하나 사면 하나 증정 행사 확인하기",
+          "level": "A2",
+          "description": "마트에서 하나 사면 하나 증정 행사 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/th-TH/dialogues/shopping-discount.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "th-dialogues-shopping-compare",
+          "title": "태국 카레 페이스트의 맛과 포장 크기 비교하기",
+          "level": "A2",
+          "description": "태국 카레 페이스트의 맛과 포장 크기 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/th-TH/dialogues/shopping-compare.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "th-dialogues-market-ripeness",
+          "title": "망고 찹쌀밥용 잘 익은 망고 고르기",
+          "level": "A2",
+          "description": "망고 찹쌀밥용 잘 익은 망고 고르기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/th-TH/dialogues/market-ripeness.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "th-dialogues-food-label",
+          "title": "냉장 식품의 날짜와 개봉 후 보관 방법 확인하기",
+          "level": "B1",
+          "description": "냉장 식품의 날짜와 개봉 후 보관 방법 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/th-TH/dialogues/food-label.json",
+          "count": 8,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "th-dialogues-cosmetics-test",
+          "title": "화장품 매장에서 선크림 질감 비교하기",
+          "level": "B1",
+          "description": "화장품 매장에서 선크림 질감 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/th-TH/dialogues/cosmetics-test.json",
+          "count": 8,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

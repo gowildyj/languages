@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-market-ripeness",
+  "title": "망고 찹쌀밥용 잘 익은 망고 고르기",
+  "level": "A2",
+  "description": "망고 찹쌀밥용 잘 익은 망고 고르기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-market-ripeness-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เอาผลไม้อะไรดีครับ",
+      "translation": "어떤 과일을 드릴까요?",
+      "pronunciation": "ao phǒn-lá-máai a-rai dii khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-market-ripeness-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "อยากได้มะม่วงสุกไว้กินกับข้าวเหนียวค่ะ",
+      "translation": "찹쌀밥과 먹을 잘 익은 망고를 원해요.",
+      "pronunciation": "yàak dâi má-mûang sùk wái gin gàp khâao-nǐao khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-market-ripeness-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ลูกพวกนี้สุกแล้วครับ",
+      "translation": "이 망고들은 이미 익었어요.",
+      "pronunciation": "lûuk phûak níi sùk lɛ́ɛo khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-market-ripeness-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ช่วยเลือกให้สองลูกได้ไหมคะ",
+      "translation": "두 개 골라 주실 수 있나요?",
+      "pronunciation": "chûai lʉ̂ak hâi sɔ̌ɔng lûuk dâi mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-market-ripeness-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ เดี๋ยวชั่งให้นะครับ",
+      "translation": "네, 무게를 재 드릴게요.",
+      "pronunciation": "dâi khráp, dǐao châng hâi ná khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-market-ripeness-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอบคุณค่ะ ทั้งหมดเท่าไหร่คะ",
+      "translation": "감사합니다. 모두 얼마인가요?",
+      "pronunciation": "khɔ̀ɔp-khun khâ, tháng-mòt thâo-rài khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

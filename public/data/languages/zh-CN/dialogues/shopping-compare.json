@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-shopping-compare",
+  "title": "차의 원산지와 소포장 제품 문의하기",
+  "level": "A2",
+  "description": "차의 원산지와 소포장 제품 문의하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-shopping-compare-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，想买什么茶？",
+      "translation": "안녕하세요, 어떤 차를 사고 싶으세요?",
+      "pronunciation": "nín hǎo, xiǎng mǎi shénme chá?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, xiǎng mǎi shénme chá?"
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-compare-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我想看看这两种绿茶有什么区别。",
+      "translation": "이 두 녹차가 어떤 차이가 있는지 보고 싶어요.",
+      "pronunciation": "wǒ xiǎng kànkan zhè liǎng zhǒng lǜchá yǒu shénme qūbié.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiǎng kànkan zhè liǎng zhǒng lǜchá yǒu shénme qūbié."
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-compare-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "这两种茶的产地不一样。",
+      "translation": "두 차의 원산지가 달라요.",
+      "pronunciation": "zhè liǎng zhǒng chá de chǎndì bù yíyàng.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhè liǎng zhǒng chá de chǎndì bù yíyàng."
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-compare-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有小包装的吗？我想先尝尝。",
+      "translation": "작은 포장이 있나요? 먼저 맛보고 싶어요.",
+      "pronunciation": "yǒu xiǎo bāozhuāng de ma? wǒ xiǎng xiān chángchang.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu xiǎo bāozhuāng de ma? wǒ xiǎng xiān chángchang."
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-compare-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有，这是一小盒，五十克。",
+      "translation": "네, 이건 작은 상자로 50그램이에요.",
+      "pronunciation": "yǒu, zhè shì yì xiǎo hé, wǔshí kè.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu, zhè shì yì xiǎo hé, wǔshí kè."
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-compare-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，我先买一盒。",
+      "translation": "네, 먼저 한 상자 살게요.",
+      "pronunciation": "hǎo, wǒ xiān mǎi yì hé.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, wǒ xiān mǎi yì hé."
+      }
+    }
+  ]
+}

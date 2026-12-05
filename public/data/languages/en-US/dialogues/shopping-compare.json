@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-shopping-compare",
+  "title": "같은 상품의 용량과 단위 가격 비교하기",
+  "level": "A2",
+  "description": "같은 상품의 용량과 단위 가격 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "en-dialogues-shopping-compare-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Can I help you find something?",
+      "translation": "무엇을 찾으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-shopping-compare-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "What's the difference between these two bags of rice?",
+      "translation": "이 쌀 두 봉지의 차이가 뭐예요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-shopping-compare-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "They're the same kind, but this bag is larger.",
+      "translation": "같은 종류인데 이 봉지가 더 커요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-shopping-compare-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Is the larger bag cheaper per pound?",
+      "translation": "큰 봉지가 파운드당 더 저렴한가요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-shopping-compare-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes, you can compare the unit prices on the shelf labels.",
+      "translation": "네, 진열대 가격표의 단위 가격을 비교하시면 돼요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-shopping-compare-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I see. I'll get the smaller one anyway.",
+      "translation": "그렇군요. 그래도 작은 걸로 살게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

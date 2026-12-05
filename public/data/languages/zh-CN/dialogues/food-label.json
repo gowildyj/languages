@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-food-label",
+  "title": "식품 포장의 생산일자와 보관 조건 확인하기",
+  "level": "B1",
+  "description": "식품 포장의 생산일자와 보관 조건 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-food-label-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您好，您在找什么信息？",
+      "translation": "안녕하세요, 어떤 정보를 찾으세요?",
+      "pronunciation": "nín hǎo, nín zài zhǎo shénme xìnxī?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, nín zài zhǎo shénme xìnxī?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-label-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我想看看这盒酸奶的生产日期。",
+      "translation": "이 요구르트의 생산일자를 확인하고 싶어요.",
+      "pronunciation": "wǒ xiǎng kànkan zhè hé suānnǎi de shēngchǎn rìqī.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiǎng kànkan zhè hé suānnǎi de shēngchǎn rìqī."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-label-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "在盒盖上，您看这里。",
+      "translation": "뚜껑에 있어요, 여기를 보세요.",
+      "pronunciation": "zài hégài shàng, nín kàn zhèlǐ.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zài hégài shàng, nín kàn zhèlǐ."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-label-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "那保质期和储存条件写在哪儿？",
+      "translation": "그럼 품질유지기한과 보관 조건은 어디에 적혀 있나요?",
+      "pronunciation": "nà bǎozhìqī hé chǔcún tiáojiàn xiě zài nǎr?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà bǎozhìqī hé chǔcún tiáojiàn xiě zài nǎr?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-label-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "在包装侧面，配料表旁边。",
+      "translation": "포장 옆면의 원재료 목록 옆에 있어요.",
+      "pronunciation": "zài bāozhuāng cèmiàn, pèiliàobiǎo pángbiān.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zài bāozhuāng cèmiàn, pèiliàobiǎo pángbiān."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-label-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我还想确认一下开封后的保存要求。",
+      "translation": "개봉 후 보관 조건도 확인하고 싶어요.",
+      "pronunciation": "wǒ hái xiǎng quèrèn yíxià kāifēng hòu de bǎocún yāoqiú.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ hái xiǎng quèrèn yíxià kāifēng hòu de bǎocún yāoqiú."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-label-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您可以看看下面这行说明。",
+      "translation": "아래쪽 이 안내 문구를 보시면 돼요.",
+      "pronunciation": "nín kěyǐ kànkan xiàmian zhè háng shuōmíng.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín kěyǐ kànkan xiàmian zhè háng shuōmíng."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-label-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "谢谢，我看清楚了再买。",
+      "translation": "감사합니다. 확실히 확인하고 구매할게요.",
+      "pronunciation": "xièxie, wǒ kàn qīngchu le zài mǎi.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xièxie, wǒ kàn qīngchu le zài mǎi."
+      }
+    }
+  ]
+}

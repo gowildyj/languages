@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-food-label",
+  "title": "냉장 식품의 날짜와 개봉 후 보관 방법 확인하기",
+  "level": "B1",
+  "description": "냉장 식품의 날짜와 개봉 후 보관 방법 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-food-label-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "หาข้อมูลอะไรอยู่ครับ",
+      "translation": "어떤 정보를 찾고 계세요?",
+      "pronunciation": "hǎa khɔ̂ɔ-muun a-rai yùu khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-label-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "อยากดูวันผลิตกับวันหมดอายุของโยเกิร์ตค่ะ",
+      "translation": "요구르트의 제조일자와 유효기한을 보고 싶어요.",
+      "pronunciation": "yàak duu wan phà-lìt gàp wan mòt-aa-yú khɔ̌ɔng yoo-gə̀ət khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-food-label-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "พิมพ์อยู่บนฝาครับ ตรงนี้",
+      "translation": "뚜껑에 인쇄되어 있어요. 여기요.",
+      "pronunciation": "phim yùu bon fǎa khráp, dtrong níi",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-label-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "แล้ววิธีเก็บรักษาอยู่ตรงไหนคะ",
+      "translation": "보관 방법은 어디에 있나요?",
+      "pronunciation": "lɛ́ɛo wí-thii gèp-rák-sǎa yùu dtrong nǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-food-label-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "อยู่ด้านข้าง ใกล้กับรายการส่วนผสมครับ",
+      "translation": "옆면의 원재료 목록 가까이에 있습니다.",
+      "pronunciation": "yùu dâan khâang, glâi gàp raai-gaan sùan-phà-sǒm khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-label-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "อยากดูคำแนะนำหลังเปิดฝาด้วยค่ะ",
+      "translation": "개봉 후 안내도 보고 싶어요.",
+      "pronunciation": "yàak duu kham-nɛ́-nam lǎng bpə̀ət fǎa dûai khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-food-label-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ลองอ่านตรงนี้นะครับ",
+      "translation": "여기를 읽어 보세요.",
+      "pronunciation": "lɔɔng àan dtrong níi ná khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-label-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอบคุณค่ะ จะอ่านให้ครบก่อนซื้อ",
+      "translation": "감사합니다. 구매 전에 모두 읽어 볼게요.",
+      "pronunciation": "khɔ̀ɔp-khun khâ, jà àan hâi khróp kɔ̀ɔn sʉ́ʉ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

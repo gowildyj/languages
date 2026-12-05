@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-market-ripeness",
+  "title": "감의 익힘 정도와 식감 확인하기",
+  "level": "A2",
+  "description": "감의 익힘 정도와 식감 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-market-ripeness-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "柿はいかがですか。",
+      "translation": "감은 어떠세요?",
+      "pronunciation": "kaki wa ikaga desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-market-ripeness-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "今日食べるなら、どれがいいですか。",
+      "translation": "오늘 먹으려면 어떤 것이 좋을까요?",
+      "pronunciation": "kyō taberu nara, dore ga ii desu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-market-ripeness-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "こちらは熟していますが、まだ少し硬いです。",
+      "translation": "이쪽은 잘 익었지만 아직 조금 단단해요.",
+      "pronunciation": "kochira wa jukushite imasu ga, mada sukoshi katai desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-market-ripeness-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "硬めの方が好きです。二つ選んでもらえますか。",
+      "translation": "단단한 걸 더 좋아해요. 두 개 골라 주실 수 있나요?",
+      "pronunciation": "katame no hō ga suki desu. futatsu erande moraemasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-market-ripeness-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、こちらはいかがですか。",
+      "translation": "네, 이건 어떠세요?",
+      "pronunciation": "hai, kochira wa ikaga desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-market-ripeness-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "それでお願いします。",
+      "translation": "그걸로 부탁드립니다.",
+      "pronunciation": "sore de onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

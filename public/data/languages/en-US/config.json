@@ -981,6 +981,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "en-dialogues-shopping-discount",
+          "title": "마트에서 묶음 할인 조건 확인하기",
+          "level": "A2",
+          "description": "마트에서 묶음 할인 조건 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/en-US/dialogues/shopping-discount.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "en-dialogues-shopping-compare",
+          "title": "같은 상품의 용량과 단위 가격 비교하기",
+          "level": "A2",
+          "description": "같은 상품의 용량과 단위 가격 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/en-US/dialogues/shopping-compare.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "en-dialogues-market-ripeness",
+          "title": "아보카도 숙성 정도 확인하기",
+          "level": "A2",
+          "description": "아보카도 숙성 정도 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/en-US/dialogues/market-ripeness.json",
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "en-dialogues-food-label",
+          "title": "냉장 식품의 날짜와 보관 방법 확인하기",
+          "level": "B1",
+          "description": "냉장 식품의 날짜와 보관 방법 확인하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/en-US/dialogues/food-label.json",
+          "count": 8,
+          "themes": [
+            "shopping"
+          ]
+        },
+        {
+          "id": "en-dialogues-cosmetics-test",
+          "title": "화장품 매장에서 색상 테스트하기",
+          "level": "B1",
+          "description": "화장품 매장에서 색상 테스트하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+          "path": "data/languages/en-US/dialogues/cosmetics-test.json",
+          "count": 8,
+          "themes": [
+            "shopping"
+          ]
         }
       ]
     }

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-market-ripeness",
+  "title": "시장에서 잘 익은 배 고르기",
+  "level": "A2",
+  "description": "시장에서 잘 익은 배 고르기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-market-ripeness-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Какие фрукты хотите?",
+      "translation": "어떤 과일을 원하세요?",
+      "pronunciation": "kakíye frúkty khotíte?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-market-ripeness-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Мне нужны спелые груши на сегодня.",
+      "translation": "오늘 먹을 잘 익은 배가 필요해요.",
+      "pronunciation": "mne nuzhný spélyye grúshi na segódnya.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-market-ripeness-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вот эти уже мягкие и спелые.",
+      "translation": "이것들은 이미 부드럽고 잘 익었어요.",
+      "pronunciation": "vot éti uzhé myágkiye i spélyye.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-market-ripeness-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Выберите мне три, пожалуйста.",
+      "translation": "세 개 골라 주세요.",
+      "pronunciation": "výberite mne tri, pozháluysta.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-market-ripeness-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо, сейчас взвешу.",
+      "translation": "네, 지금 무게를 잴게요.",
+      "pronunciation": "khoroshó, seychás vzvéshu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-market-ripeness-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Спасибо. Сколько с меня?",
+      "translation": "감사합니다. 얼마인가요?",
+      "pronunciation": "spasíbo. skól'ko s menyá?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

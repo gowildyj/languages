@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-shopping-compare",
+  "title": "미소의 종류와 소포장 비교하기",
+  "level": "A2",
+  "description": "미소의 종류와 소포장 비교하기 상황에서 필요한 표현을 익혀요. 할인·상품·보관 조건은 학습용 예시이며 실제 제품 표시를 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-shopping-compare-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "お味噌をお探しですか。",
+      "translation": "미소를 찾으세요?",
+      "pronunciation": "omiso o osagashi desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-shopping-compare-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、この二つはどう違いますか。",
+      "translation": "네, 이 두 가지는 어떻게 다른가요?",
+      "pronunciation": "hai, kono futatsu wa dō chigaimasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-shopping-compare-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "こちらは米味噌で、あちらは麦味噌です。",
+      "translation": "이쪽은 쌀미소이고 저쪽은 보리미소입니다.",
+      "pronunciation": "kochira wa kome miso de, achira wa mugi miso desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-shopping-compare-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "小さいパックもありますか。",
+      "translation": "작은 포장도 있나요?",
+      "pronunciation": "chiisai pakku mo arimasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-shopping-compare-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、こちらの棚にあります。",
+      "translation": "네, 이쪽 진열대에 있습니다.",
+      "pronunciation": "hai, kochira no tana ni arimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-shopping-compare-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "じゃあ、この小さい方にします。",
+      "translation": "그럼 이 작은 걸로 할게요.",
+      "pronunciation": "jā, kono chiisai hō ni shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}
