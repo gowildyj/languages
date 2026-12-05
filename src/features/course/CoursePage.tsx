@@ -61,7 +61,7 @@ export function CoursePage() {
         </div>
       </Link>
 
-      <DailyGoal />
+      <DailyGoal locale={locale} />
     </div>
 
     <div className="mt-9 mb-3 flex items-baseline gap-3">

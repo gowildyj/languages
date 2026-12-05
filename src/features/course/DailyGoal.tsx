@@ -1,7 +1,8 @@
 import { CalendarCheck, ChevronRight, Flame } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { dueIds } from '../../hooks/useReview.ts'
-import { dayKey, streak } from '../../core/progress/store.ts'
+import { dayKey, languageDays, languageOf, streak, studiedIn } from '../../core/progress/store.ts'
+import type { Locale } from '../../types/content.ts'
 import { usePrefs, useProgress } from '../../hooks/stores.ts'
 import { cx } from '../../components/ui/cx.ts'
 
@@ -17,13 +18,18 @@ function Ring({ value }: { value: number }) {
   </svg>
 }
 
-/** Items studied today against the goal (letters excluded), the current streak and the last seven days. */
-export function DailyGoal() {
+/**
+ * One language's day: items of that language studied today against the goal (letters excluded),
+ * its streak and its last seven days. Studying Chinese does not fill Spanish's ring.
+ */
+export function DailyGoal({ locale }: { locale: Locale }) {
   const progressState = useProgress()
-  const { days, studied } = progressState
-  const { language, dailyGoal } = usePrefs()
-  const due = language ? dueIds(progressState).filter((id) => id.startsWith(`${language.split('-')[0]}-`)).length : 0
-  const today = studied?.[dayKey()]?.length ?? 0
+  const { studied } = progressState
+  const { dailyGoal } = usePrefs()
+  const lang = languageOf(locale)
+  const due = dueIds(progressState).filter((id) => languageOf(id) === lang).length
+  const today = studiedIn(studied, lang).length
+  const days = languageDays(progressState.days, studied, lang)
   const run = streak(days)
   const week = Array.from({ length: 7 }, (_, index) => {
     const date = new Date()
