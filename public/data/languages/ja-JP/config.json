@@ -152,9 +152,9 @@
           "path": "data/languages/ja-JP/sentences/essentials.json",
           "count": 6,
           "themes": [
+            "greetings",
             "restaurant",
-            "shopping",
-            "sightseeing"
+            "shopping"
           ]
         },
         {
@@ -414,7 +414,6 @@
           "path": "data/languages/ja-JP/dialogues/directions.json",
           "count": 6,
           "themes": [
-            "sightseeing",
             "transport"
           ]
         },
@@ -602,8 +601,7 @@
           "path": "data/languages/ja-JP/dialogues/lost-property.json",
           "count": 6,
           "themes": [
-            "transport",
-            "health"
+            "transport"
           ]
         },
         {

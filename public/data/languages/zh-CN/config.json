@@ -761,9 +761,9 @@
           "path": "data/languages/zh-CN/sentences/essentials.json",
           "count": 6,
           "themes": [
+            "greetings",
             "restaurant",
-            "shopping",
-            "sightseeing"
+            "shopping"
           ]
         },
         {
@@ -1023,7 +1023,6 @@
           "path": "data/languages/zh-CN/dialogues/directions.json",
           "count": 6,
           "themes": [
-            "sightseeing",
             "transport"
           ]
         },
@@ -1211,8 +1210,7 @@
           "path": "data/languages/zh-CN/dialogues/lost-property.json",
           "count": 6,
           "themes": [
-            "transport",
-            "health"
+            "transport"
           ]
         },
         {

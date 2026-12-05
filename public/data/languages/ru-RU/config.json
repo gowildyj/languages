@@ -125,9 +125,9 @@
           "path": "data/languages/ru-RU/sentences/essentials.json",
           "count": 6,
           "themes": [
+            "greetings",
             "restaurant",
-            "shopping",
-            "sightseeing"
+            "shopping"
           ]
         },
         {
@@ -387,7 +387,6 @@
           "path": "data/languages/ru-RU/dialogues/directions.json",
           "count": 6,
           "themes": [
-            "sightseeing",
             "transport"
           ]
         },
@@ -575,8 +574,7 @@
           "path": "data/languages/ru-RU/dialogues/lost-property.json",
           "count": 6,
           "themes": [
-            "transport",
-            "health"
+            "transport"
           ]
         },
         {
