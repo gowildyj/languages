@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-shopping-size",
+  "title": "가죽 가방 다른 색상 찾기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "쇼핑",
+  "description": "가죽 가방 다른 색상 찾기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "it-dialogues-shopping-size-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Buongiorno, le piace questa borsa?",
+      "translation": "안녕하세요. 이 가방이 마음에 드세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-shopping-size-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sì, ce l’ha anche in marrone?",
+      "translation": "네, 갈색도 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-shopping-size-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Certo, eccola.",
+      "translation": "물론이죠. 여기 있습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-shopping-size-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Quanto costa?",
+      "translation": "가격이 얼마예요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-shopping-size-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sessanta euro.",
+      "translation": "60유로입니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-shopping-size-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ci penso un attimo, grazie.",
+      "translation": "잠깐 생각해 볼게요. 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-tour",
+  "title": "호이안 바구니배 투어 문의하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "관광",
+  "description": "호이안 바구니배 투어 문의하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "vi-dialogues-tour-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị muốn đi thuyền thúng phải không ạ?",
+      "translation": "바구니배를 타고 싶으신 거죠?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-tour-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Đúng rồi. Một chuyến đi khoảng bao lâu anh?",
+      "translation": "네. 한 번 타는 데 얼마나 걸리나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-tour-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Khoảng bốn mươi phút chị nhé.",
+      "translation": "약 40분이에요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-tour-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi dễ bị chóng mặt. Có thể đi chậm và không xoay thuyền được không?",
+      "translation": "제가 어지럼증이 잘 생겨요. 천천히 가고 배를 돌리지 않을 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-tour-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dạ được, tôi sẽ dặn người chèo thuyền.",
+      "translation": "네, 뱃사공에게 전달할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-tour-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vậy tốt quá. Cho tôi đặt hai chỗ nhé.",
+      "translation": "정말 좋네요. 두 자리 예약할게요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

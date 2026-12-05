@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-hotel-bags",
+  "title": "객실에 생수 더 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "객실에 생수 더 요청하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-hotel-bags-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Добрый день, стойка регистрации.",
+      "translation": "안녕하세요. 프런트입니다.",
+      "pronunciation": "dóbryy den', stóyka registrátsii.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-bags-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Здравствуйте. Можно ещё две бутылки воды в номер?",
+      "translation": "안녕하세요. 방에 생수 두 병 더 받을 수 있을까요?",
+      "pronunciation": "zdrástvuyte. mózhna yeshchó dve butýlki vadý v nómer?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-hotel-bags-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Конечно. Какой у вас номер?",
+      "translation": "물론이죠. 몇 호실이세요?",
+      "pronunciation": "kanéshna. kakóy u vas nómer?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-bags-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Триста пять.",
+      "translation": "305호입니다.",
+      "pronunciation": "trísta pyat'.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-hotel-bags-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо, скоро принесём.",
+      "translation": "네, 곧 가져다드릴게요.",
+      "pronunciation": "kharashó, skóro prinesyóm.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-hotel-bags-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Спасибо большое.",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "spasíba bal'shóye.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

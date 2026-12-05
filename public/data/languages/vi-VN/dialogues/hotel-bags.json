@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-hotel-bags",
+  "title": "체크아웃 후 짐 맡기기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "체크아웃 후 짐 맡기기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "vi-dialogues-hotel-bags-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị cần hỗ trợ gì ạ?",
+      "translation": "무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-hotel-bags-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi trả phòng rồi. Tôi gửi vali ở đây đến chiều được không?",
+      "translation": "체크아웃했는데 오후까지 여행 가방을 맡겨도 될까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-hotel-bags-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ được. Chị định quay lại lúc mấy giờ?",
+      "translation": "네, 가능합니다. 몇 시쯤 돌아오실 건가요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-hotel-bags-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Khoảng năm giờ chiều. Có mất phí không anh?",
+      "translation": "오후 다섯 시쯤이요. 비용이 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-hotel-bags-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ không, khách của khách sạn được gửi miễn phí.",
+      "translation": "아니요, 투숙객은 무료로 맡기실 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-hotel-bags-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tốt quá, cảm ơn anh.",
+      "translation": "정말 좋네요. 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-transport",
+  "title": "파리 지하철 환승하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "파리 지하철 환승하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-transport-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, vous cherchez quelle station ?",
+      "translation": "안녕하세요. 어느 역을 찾으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-transport-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Je voudrais aller à Montparnasse. Je dois changer de ligne ?",
+      "translation": "몽파르나스에 가고 싶은데 환승해야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-transport-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, vous pouvez changer à Châtelet.",
+      "translation": "네, 샤틀레에서 갈아타시면 돼요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-transport-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Et je prends quelle ligne ensuite ?",
+      "translation": "그다음에는 몇 호선을 타나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-transport-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "La ligne quatre, direction Bagneux.",
+      "translation": "4호선 바뇨 방면이요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-transport-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "D’accord, merci beaucoup.",
+      "translation": "알겠습니다. 정말 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

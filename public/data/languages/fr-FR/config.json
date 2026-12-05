@@ -205,6 +205,56 @@
           "description": "함께 먹을 샐러드의 소스와 호두를 따로 요청해요.",
           "path": "data/languages/fr-FR/dialogues/food-side.json",
           "count": 6
+        },
+        {
+          "id": "fr-dialogues-airport-seat",
+          "title": "창가 좌석 요청하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "창가 좌석 요청하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/airport-seat.json",
+          "count": 6
+        },
+        {
+          "id": "fr-dialogues-transport",
+          "title": "파리 지하철 환승하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "교통",
+          "description": "파리 지하철 환승하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/transport.json",
+          "count": 6
+        },
+        {
+          "id": "fr-dialogues-hotel-bags",
+          "title": "체크아웃 후 짐 맡기기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "체크아웃 후 짐 맡기기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/hotel-bags.json",
+          "count": 6
+        },
+        {
+          "id": "fr-dialogues-shopping-size",
+          "title": "옷 색상과 사이즈 문의하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "쇼핑",
+          "description": "옷 색상과 사이즈 문의하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/shopping-size.json",
+          "count": 6
+        },
+        {
+          "id": "fr-dialogues-tour",
+          "title": "박물관 마지막 입장 시간 확인하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "관광",
+          "description": "박물관 마지막 입장 시간 확인하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/tour.json",
+          "count": 6
         }
       ]
     }

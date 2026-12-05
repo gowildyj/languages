@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-shopping-size",
+  "title": "시장에서 대추야자 사기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "쇼핑",
+  "description": "시장에서 대추야자 사기 상황에서 실제로 주고받는 표현을 익혀요. 현대 표준 아랍어(MSA) 학습용 대화예요.",
+  "items": [
+    {
+      "id": "ar-dialogues-shopping-size-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "أهلًا، ماذا تريدين؟",
+      "translation": "어서 오세요. 무엇을 원하세요?",
+      "pronunciation": "ahlan, mādhā turīdīn?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-shopping-size-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "بكم هذا التمر؟",
+      "translation": "이 대추야자는 얼마예요?",
+      "pronunciation": "bikam hādhā at-tamr?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-shopping-size-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ثلاثون ريالًا للكيلو.",
+      "translation": "1kg에 30리얄이에요.",
+      "pronunciation": "thalāthūn riyālan lil-kīlū.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-shopping-size-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "هل يمكنني تذوق حبة؟",
+      "translation": "하나 맛봐도 될까요?",
+      "pronunciation": "hal yumkinunī tadhawwuq ḥabba?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-shopping-size-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "طبعًا، تفضلي.",
+      "translation": "물론이죠. 드셔 보세요.",
+      "pronunciation": "ṭabʿan, tafaḍḍalī.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-shopping-size-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "لذيذ! أريد نصف كيلو، من فضلك.",
+      "translation": "맛있네요! 500g 주세요.",
+      "pronunciation": "ladhīdh! urīd niṣf kīlū, min faḍlika.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

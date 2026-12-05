@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-hotel-bags",
+  "title": "체크아웃 후 짐 보관하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "체크아웃 후 짐 보관하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-hotel-bags-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，请问有什么需要？",
+      "translation": "안녕하세요. 무엇이 필요하세요?",
+      "pronunciation": "nín hǎo, qǐngwèn yǒu shénme xūyào?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, qǐngwèn yǒu shénme xūyào?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-bags-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我退房以后可以把行李寄存在这儿吗？",
+      "translation": "체크아웃 후에 짐을 여기에 맡겨도 될까요?",
+      "pronunciation": "wǒ tuìfáng yǐhòu kěyǐ bǎ xíngli jìcún zài zhèr ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ tuìfáng yǐhòu kěyǐ bǎ xíngli jìcún zài zhèr ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-bags-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "可以，您几点回来取？",
+      "translation": "가능해요. 몇 시에 찾으러 오세요?",
+      "pronunciation": "kěyǐ, nín jǐ diǎn huílai qǔ?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, nín jǐ diǎn huílai qǔ?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-bags-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "下午五点左右。需要付钱吗？",
+      "translation": "오후 다섯 시쯤이요. 비용을 내야 하나요?",
+      "pronunciation": "xiàwǔ wǔ diǎn zuǒyòu. xūyào fù qián ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiàwǔ wǔ diǎn zuǒyòu. xūyào fù qián ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-bags-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "不用，住店客人可以免费寄存。",
+      "translation": "아니요, 투숙객은 무료로 보관할 수 있어요.",
+      "pronunciation": "bú yòng, zhùdiàn kèrén kěyǐ miǎnfèi jìcún.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bú yòng, zhùdiàn kèrén kěyǐ miǎnfèi jìcún."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-bags-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "太好了，谢谢。",
+      "translation": "정말 좋네요, 감사합니다.",
+      "pronunciation": "tài hǎo le, xièxie.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tài hǎo le, xièxie."
+      }
+    }
+  ]
+}

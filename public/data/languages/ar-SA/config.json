@@ -196,6 +196,56 @@
           "description": "현대 표준 아랍어(MSA)로 일행의 취향에 맞춰 마늘 소스를 따로 요청해요.",
           "path": "data/languages/ar-SA/dialogues/food-side.json",
           "count": 6
+        },
+        {
+          "id": "ar-dialogues-airport-seat",
+          "title": "창가 좌석 요청하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "창가 좌석 요청하기 상황에서 실제로 주고받는 표현을 익혀요. 현대 표준 아랍어(MSA) 학습용 대화예요.",
+          "path": "data/languages/ar-SA/dialogues/airport-seat.json",
+          "count": 6
+        },
+        {
+          "id": "ar-dialogues-transport",
+          "title": "택시에서 목적지 확인하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "교통",
+          "description": "택시에서 목적지 확인하기 상황에서 실제로 주고받는 표현을 익혀요. 현대 표준 아랍어(MSA) 학습용 대화예요.",
+          "path": "data/languages/ar-SA/dialogues/transport.json",
+          "count": 6
+        },
+        {
+          "id": "ar-dialogues-hotel-bags",
+          "title": "객실 에어컨 온도 문의하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "객실 에어컨 온도 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 현대 표준 아랍어(MSA) 학습용 대화예요.",
+          "path": "data/languages/ar-SA/dialogues/hotel-bags.json",
+          "count": 6
+        },
+        {
+          "id": "ar-dialogues-shopping-size",
+          "title": "시장에서 대추야자 사기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "쇼핑",
+          "description": "시장에서 대추야자 사기 상황에서 실제로 주고받는 표현을 익혀요. 현대 표준 아랍어(MSA) 학습용 대화예요.",
+          "path": "data/languages/ar-SA/dialogues/shopping-size.json",
+          "count": 6
+        },
+        {
+          "id": "ar-dialogues-tour",
+          "title": "가이드 투어 언어와 시간 확인하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "관광",
+          "description": "가이드 투어 언어와 시간 확인하기 상황에서 실제로 주고받는 표현을 익혀요. 현대 표준 아랍어(MSA) 학습용 대화예요.",
+          "path": "data/languages/ar-SA/dialogues/tour.json",
+          "count": 6
         }
       ]
     }

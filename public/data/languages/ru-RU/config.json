@@ -196,6 +196,56 @@
           "description": "함께 나눠 먹을 블리니에 잼과 사워크림을 별도로 요청해요.",
           "path": "data/languages/ru-RU/dialogues/food-side.json",
           "count": 6
+        },
+        {
+          "id": "ru-dialogues-airport-seat",
+          "title": "창가 좌석 요청하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "창가 좌석 요청하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/airport-seat.json",
+          "count": 6
+        },
+        {
+          "id": "ru-dialogues-transport",
+          "title": "지하철 환승 방법 확인하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "교통",
+          "description": "지하철 환승 방법 확인하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/transport.json",
+          "count": 6
+        },
+        {
+          "id": "ru-dialogues-hotel-bags",
+          "title": "객실에 생수 더 요청하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "객실에 생수 더 요청하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/hotel-bags.json",
+          "count": 6
+        },
+        {
+          "id": "ru-dialogues-shopping-size",
+          "title": "시장 딸기 맛보고 사기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "쇼핑",
+          "description": "시장 딸기 맛보고 사기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/shopping-size.json",
+          "count": 6
+        },
+        {
+          "id": "ru-dialogues-tour",
+          "title": "미술관 오디오 가이드 빌리기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "관광",
+          "description": "미술관 오디오 가이드 빌리기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/tour.json",
+          "count": 6
         }
       ]
     }

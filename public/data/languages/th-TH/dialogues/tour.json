@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-tour",
+  "title": "마사지 강도 조절 부탁하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "관광",
+  "description": "마사지 강도 조절 부탁하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-tour-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "นวดไทยหนึ่งชั่วโมงนะครับ",
+      "translation": "타이 마사지 한 시간 맞으시죠?",
+      "pronunciation": "nûat thai nʉ̀ng chûa-moong ná khráp",
+      "speaker": "마사지사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-tour-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ใช่ค่ะ แต่นวดเบา ๆ หน่อยนะคะ",
+      "translation": "네, 그런데 조금 부드럽게 해 주세요.",
+      "pronunciation": "châi khâ, dtɛ̀ɛ nûat bao bao nɔ̀i ná khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-tour-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ตรงไหนเป็นพิเศษไหมครับ",
+      "translation": "특별히 신경 써야 할 곳이 있나요?",
+      "pronunciation": "dtrong nǎi pen phí-sèet mǎi khráp",
+      "speaker": "마사지사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-tour-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ตรงไหล่ค่ะ ตรงนี้เจ็บง่าย อย่ากดแรงนะคะ",
+      "translation": "어깨요. 여기는 쉽게 아파서 세게 누르지 말아 주세요.",
+      "pronunciation": "dtrong lài khâ, dtrong níi jèp ngâai, yàa gòt rɛɛng ná khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-tour-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เข้าใจแล้วครับ ถ้าเจ็บบอกได้เลยนะครับ",
+      "translation": "알겠습니다. 아프면 바로 말씀하세요.",
+      "pronunciation": "khâo-jai lɛ́ɛo khráp, thâa jèp bɔ̀ɔk dâi loei ná khráp",
+      "speaker": "마사지사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-tour-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ได้ค่ะ ขอบคุณนะคะ",
+      "translation": "네, 감사합니다.",
+      "pronunciation": "dâi khâ, khɔ̀ɔp-khun ná khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

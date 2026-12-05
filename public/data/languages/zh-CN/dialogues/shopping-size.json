@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-shopping-size",
+  "title": "시장에서 과일 고르기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "쇼핑",
+  "description": "시장에서 과일 고르기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-shopping-size-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "您好，买点什么？",
+      "translation": "안녕하세요. 무엇을 사실래요?",
+      "pronunciation": "nín hǎo, mǎi diǎn shénme?",
+      "speaker": "상인",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, mǎi diǎn shénme?"
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-size-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "这个橘子甜吗？",
+      "translation": "이 귤은 달아요?",
+      "pronunciation": "zhège júzi tián ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhège júzi tián ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-size-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "挺甜的，您尝一个。",
+      "translation": "꽤 달아요. 하나 맛보세요.",
+      "pronunciation": "tǐng tián de, nín cháng yí ge.",
+      "speaker": "상인",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tǐng tián de, nín cháng yí ge."
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-size-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "好甜！多少钱一斤？",
+      "translation": "정말 달아요! 500g에 얼마예요?",
+      "pronunciation": "hǎo tián! duōshao qián yì jīn?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo tián! duōshao qián yì jīn?"
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-size-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "八块钱一斤。",
+      "translation": "500g에 8위안이에요.",
+      "pronunciation": "bā kuài qián yì jīn.",
+      "speaker": "상인",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bā kuài qián yì jīn."
+      }
+    },
+    {
+      "id": "zh-dialogues-shopping-size-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "那给我来两斤吧。",
+      "translation": "그럼 1kg 주세요.",
+      "pronunciation": "nà gěi wǒ lái liǎng jīn ba.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà gěi wǒ lái liǎng jīn ba."
+      }
+    }
+  ]
+}

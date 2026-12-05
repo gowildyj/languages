@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-shopping-size",
+  "title": "시장 망고 맛보고 사기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "쇼핑",
+  "description": "시장 망고 맛보고 사기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "vi-dialogues-shopping-size-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Chị mua xoài không?",
+      "translation": "망고 사실래요?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-shopping-size-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Xoài này ngọt không anh?",
+      "translation": "이 망고 달아요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-shopping-size-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ngọt lắm. Chị ăn thử đi.",
+      "translation": "정말 달아요. 맛보세요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-shopping-size-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ngon quá! Bao nhiêu một ký?",
+      "translation": "정말 맛있네요! 1kg에 얼마예요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-shopping-size-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Bốn mươi nghìn một ký.",
+      "translation": "1kg에 4만 동이에요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-shopping-size-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Cho tôi nửa ký nhé.",
+      "translation": "500g 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

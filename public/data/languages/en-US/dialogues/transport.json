@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-transport",
+  "title": "공항에서 차량 호출하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "공항에서 차량 호출하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-transport-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hi, are you waiting for a ride?",
+      "translation": "안녕하세요. 차량을 기다리고 계세요?",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-transport-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes. Are you picking up Mina?",
+      "translation": "네. 미나를 태우러 오셨나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-transport-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "That's right. Where are you headed?",
+      "translation": "맞아요. 어디로 가세요?",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-transport-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "The hotel on Main Street. Could you open the trunk?",
+      "translation": "메인 스트리트에 있는 호텔이요. 트렁크 좀 열어 주시겠어요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-transport-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sure. You can put your bag in here.",
+      "translation": "네. 가방은 여기에 넣으시면 돼요.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-transport-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Great, thank you.",
+      "translation": "좋아요, 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

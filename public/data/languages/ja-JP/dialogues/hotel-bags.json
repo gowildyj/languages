@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-hotel-bags",
+  "title": "객실에 베개 추가 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "객실에 베개 추가 요청하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-hotel-bags-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "フロントでございます。",
+      "translation": "프런트입니다.",
+      "pronunciation": "furonto de gozaimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-bags-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "すみません、枕をもう一つお願いできますか。",
+      "translation": "죄송한데 베개 하나 더 부탁드려도 될까요?",
+      "pronunciation": "sumimasen, makura o mō hitotsu onegai dekimasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-hotel-bags-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "かしこまりました。お部屋番号をお願いします。",
+      "translation": "알겠습니다. 객실 번호를 알려 주세요.",
+      "pronunciation": "kashikomarimashita. oheya bangō o onegai shimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-bags-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "五〇二号室です。",
+      "translation": "502호입니다.",
+      "pronunciation": "go zero ni gōshitsu desu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-hotel-bags-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "すぐにお持ちします。",
+      "translation": "곧 가져다드리겠습니다.",
+      "pronunciation": "sugu ni omochi shimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-hotel-bags-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ありがとうございます。",
+      "translation": "감사합니다.",
+      "pronunciation": "arigatō gozaimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

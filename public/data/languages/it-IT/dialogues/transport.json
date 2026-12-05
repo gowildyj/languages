@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-transport",
+  "title": "기차역에서 승강장 확인하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "기차역에서 승강장 확인하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "it-dialogues-transport-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buongiorno, cerca un treno?",
+      "translation": "안녕하세요. 기차를 찾으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-transport-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, quello per Firenze delle dieci. Da quale binario parte?",
+      "translation": "네, 열 시에 출발하는 피렌체행이요. 몇 번 승강장에서 출발하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-transport-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Per ora è indicato il binario sei.",
+      "translation": "현재는 6번 승강장으로 표시되어 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-transport-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Potrebbe cambiare?",
+      "translation": "바뀔 수도 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-transport-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, controlli il tabellone prima di salire.",
+      "translation": "네, 타기 전에 전광판을 확인하세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-transport-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Va bene, grazie mille.",
+      "translation": "알겠습니다. 정말 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

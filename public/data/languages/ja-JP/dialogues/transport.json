@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-transport",
+  "title": "전철 환승 방법 묻기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "전철 환승 방법 묻기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-transport-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "どちらまで行かれますか。",
+      "translation": "어디까지 가시나요?",
+      "pronunciation": "dochira made ikaremasu ka.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-transport-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "浅草まで行きたいんですが、乗り換えが必要ですか。",
+      "translation": "아사쿠사까지 가고 싶은데 환승해야 하나요?",
+      "pronunciation": "asakusa made ikitai n desu ga, norikae ga hitsuyō desu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-transport-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、上野で銀座線に乗り換えてください。",
+      "translation": "네, 우에노에서 긴자선으로 갈아타세요.",
+      "pronunciation": "hai, ueno de ginzasen ni norikaete kudasai.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-transport-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "乗り換えの案内はありますか。",
+      "translation": "환승 안내가 있나요?",
+      "pronunciation": "norikae no annai wa arimasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-transport-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、案内表示に沿って進んでください。",
+      "translation": "네, 안내 표지를 따라가세요.",
+      "pronunciation": "hai, annai hyōji ni sotte susunde kudasai.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-transport-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "わかりました。ありがとうございます。",
+      "translation": "알겠습니다. 감사합니다.",
+      "pronunciation": "wakarimashita. arigatō gozaimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

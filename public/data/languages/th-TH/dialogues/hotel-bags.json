@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-hotel-bags",
+  "title": "수건 추가 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "수건 추가 요청하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-hotel-bags-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "สวัสดีครับ มีอะไรให้ช่วยไหมครับ",
+      "translation": "안녕하세요. 무엇을 도와드릴까요?",
+      "pronunciation": "sa-wàt-dii khráp, mii a-rai hâi chûai mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-bags-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอผ้าเช็ดตัวเพิ่มสองผืนได้ไหมคะ",
+      "translation": "수건 두 장 더 받을 수 있나요?",
+      "pronunciation": "khɔ̌ɔ phâa chét dtua phə̂əm sɔ̌ɔng phʉ̌ʉn dâi mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-bags-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ ห้องเบอร์อะไรครับ",
+      "translation": "네, 몇 호실이세요?",
+      "pronunciation": "dâi khráp, hɔ̂ng bəə a-rai khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-bags-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ห้องสามศูนย์ห้าค่ะ",
+      "translation": "305호예요.",
+      "pronunciation": "hɔ̂ng sǎam sǔun hâa khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-hotel-bags-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เดี๋ยวเอาขึ้นไปให้ครับ",
+      "translation": "곧 가져다드릴게요.",
+      "pronunciation": "dǐao ao khʉ̂n pai hâi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-hotel-bags-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอบคุณมากค่ะ",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "khɔ̀ɔp-khun mâak khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -828,6 +828,56 @@
           "description": "고수를 좋아하지 않는 일행과 식사할 때 고수와 다진 마늘을 따로 요청해요.",
           "path": "data/languages/zh-CN/dialogues/food-side.json",
           "count": 6
+        },
+        {
+          "id": "zh-dialogues-airport-seat",
+          "title": "통로 좌석 요청하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "통로 좌석 요청하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/airport-seat.json",
+          "count": 6
+        },
+        {
+          "id": "zh-dialogues-transport",
+          "title": "차량 호출 기사 만나기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "교통",
+          "description": "차량 호출 기사 만나기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/transport.json",
+          "count": 6
+        },
+        {
+          "id": "zh-dialogues-hotel-bags",
+          "title": "체크아웃 후 짐 보관하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "체크아웃 후 짐 보관하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/hotel-bags.json",
+          "count": 6
+        },
+        {
+          "id": "zh-dialogues-shopping-size",
+          "title": "시장에서 과일 고르기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "쇼핑",
+          "description": "시장에서 과일 고르기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/shopping-size.json",
+          "count": 6
+        },
+        {
+          "id": "zh-dialogues-tour",
+          "title": "관광지 여권으로 입장하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "관광",
+          "description": "관광지 여권으로 입장하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/tour.json",
+          "count": 6
         }
       ]
     }
