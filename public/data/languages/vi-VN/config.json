@@ -564,6 +564,56 @@
           "description": "쓰러진 친구를 위해 구급차 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/vi-VN/dialogues/emergency-help.json",
           "count": 6
+        },
+        {
+          "id": "vi-dialogues-restaurant-book",
+          "title": "해산물 식당에서 가족 자리 예약하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "해산물 식당에서 가족 자리 예약하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/restaurant-book.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-restaurant-wait",
+          "title": "쌀국수집에서 자리 기다리기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "쌀국수집에서 자리 기다리기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/restaurant-wait.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-food-preparation",
+          "title": "보네의 달걀 익힘 정도 선택하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "보네의 달걀 익힘 정도 선택하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/food-preparation.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-food-dietary",
+          "title": "채식 쌀국수의 육수와 피시소스 확인하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "채식 쌀국수의 육수와 피시소스 확인하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 식단 제한과 알레르기는 구별하며, 실제 재료와 교차 접촉 여부는 식당에 직접 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/food-dietary.json",
+          "count": 8
+        },
+        {
+          "id": "vi-dialogues-food-wrong-order",
+          "title": "반미에 빼 달라고 한 고수가 들어갔을 때",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "식당",
+          "description": "반미에 빼 달라고 한 고수가 들어갔을 때 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/food-wrong-order.json",
+          "count": 8
         }
       ]
     }

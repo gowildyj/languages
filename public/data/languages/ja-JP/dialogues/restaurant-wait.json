@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-restaurant-wait",
+  "title": "라멘집에서 대기 명단에 이름 쓰기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "라멘집에서 대기 명단에 이름 쓰기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-restaurant-wait-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "何名様ですか。",
+      "translation": "몇 분이세요?",
+      "pronunciation": "nanmei sama desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-restaurant-wait-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "二人です。",
+      "translation": "두 명이에요.",
+      "pronunciation": "futari desu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-restaurant-wait-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ただ今、満席です。",
+      "translation": "현재 만석입니다.",
+      "pronunciation": "tadaima, manseki desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-restaurant-wait-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "どのくらい待ちますか。",
+      "translation": "얼마나 기다려야 하나요?",
+      "pronunciation": "dono kurai machimasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-restaurant-wait-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "十五分ほどです。こちらにお名前をお書きください。",
+      "translation": "15분 정도요. 여기에 성함을 적어 주세요.",
+      "pronunciation": "jūgofun hodo desu. kochira ni onamae o okaki kudasai.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-restaurant-wait-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい、わかりました。",
+      "translation": "네, 알겠습니다.",
+      "pronunciation": "hai, wakarimashita.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

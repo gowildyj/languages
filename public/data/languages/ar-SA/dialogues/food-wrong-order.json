@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-food-wrong-order",
+  "title": "닭고기 대신 양고기가 나왔을 때",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "닭고기 대신 양고기가 나왔을 때 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
+  "items": [
+    {
+      "id": "ar-dialogues-food-wrong-order-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "تفضلي، هذه كبسة اللحم.",
+      "translation": "여기 양고기 캅사입니다.",
+      "pronunciation": "tafaḍḍalī, hādhihi kabsat al-laḥm.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-wrong-order-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "عذرًا، طلبت كبسة الدجاج، وليس اللحم.",
+      "translation": "실례합니다, 양고기가 아니라 닭고기 캅사를 주문했어요.",
+      "pronunciation": "ʿudhran, ṭalabtu kabsat ad-dajāj, wa-laysa al-laḥm.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-food-wrong-order-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "آسف على الخطأ. سأراجع الطلب.",
+      "translation": "실수해서 죄송합니다. 주문을 확인할게요.",
+      "pronunciation": "āsif ʿalā al-khaṭaʾ. sa-urājiʿ aṭ-ṭalab.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-wrong-order-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل يمكنك إحضار الطبق الذي طلبته؟",
+      "translation": "제가 주문한 요리를 가져다주실 수 있나요?",
+      "pronunciation": "hal yumkinuka iḥḍār aṭ-ṭabaq alladhī ṭalabtuhu?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-food-wrong-order-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، سيستغرق ذلك عشر دقائق تقريبًا.",
+      "translation": "네, 약 10분 걸릴 거예요.",
+      "pronunciation": "naʿam, sayastaghriq dhālika ʿashr daqāʾiq taqrīban.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-wrong-order-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "لا بأس. هل ستحذف هذا الطبق من الفاتورة؟",
+      "translation": "괜찮아요. 이 요리를 계산서에서 빼 주시나요?",
+      "pronunciation": "lā baʾs. hal sataḥdhif hādhā aṭ-ṭabaq min al-fātūra?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-food-wrong-order-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، سأصحح الفاتورة الآن.",
+      "translation": "네, 지금 계산서를 수정할게요.",
+      "pronunciation": "naʿam, sa-uṣaḥḥiḥ al-fātūra al-ān.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-wrong-order-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "شكرًا على مساعدتك.",
+      "translation": "도와주셔서 감사합니다.",
+      "pronunciation": "shukran ʿalā musāʿadatika.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

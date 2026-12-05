@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-restaurant-book",
+  "title": "트라토리아 야외 자리 예약하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "트라토리아 야외 자리 예약하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-restaurant-book-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buongiorno, come posso aiutarla?",
+      "translation": "안녕하세요, 무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-restaurant-book-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vorrei prenotare un tavolo per quattro stasera.",
+      "translation": "오늘 저녁 네 명 자리를 예약하고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-restaurant-book-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "A che ora?",
+      "translation": "몇 시로요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-restaurant-book-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Alle otto. Avete un tavolo all'aperto?",
+      "translation": "8시요. 야외 자리가 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-restaurant-book-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, posso riservarglielo. A che nome?",
+      "translation": "네, 예약해 드릴 수 있어요. 어떤 성함으로요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-restaurant-book-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "A nome Kim, grazie.",
+      "translation": "김이라는 이름으로요, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

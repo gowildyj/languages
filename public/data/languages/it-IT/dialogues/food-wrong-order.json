@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-food-wrong-order",
+  "title": "잘못 나온 피자 재주문하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "잘못 나온 피자 재주문하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-food-wrong-order-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ecco la pizza al prosciutto.",
+      "translation": "프로슈토 피자 나왔습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-wrong-order-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mi scusi, avevo ordinato una margherita.",
+      "translation": "죄송한데 마르게리타를 주문했어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-food-wrong-order-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mi dispiace, c'è stato un errore.",
+      "translation": "죄송합니다, 실수가 있었어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-wrong-order-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Potrebbe portarmi quella che avevo ordinato?",
+      "translation": "제가 주문한 것으로 가져다주실 수 있을까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-food-wrong-order-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Certo. Ci vorrà qualche minuto per prepararla.",
+      "translation": "물론이죠. 준비하는 데 몇 분 걸릴 거예요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-wrong-order-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Va bene, purché non mi venga addebitata questa pizza.",
+      "translation": "괜찮아요, 이 피자 요금만 청구되지 않으면 돼요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-food-wrong-order-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Non si preoccupi, correggo subito l'ordine.",
+      "translation": "걱정하지 마세요, 바로 주문을 수정할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-wrong-order-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Grazie per la disponibilità.",
+      "translation": "도와주셔서 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

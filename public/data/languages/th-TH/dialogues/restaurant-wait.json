@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-restaurant-wait",
+  "title": "식당에서 대기 번호 받기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "식당에서 대기 번호 받기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-restaurant-wait-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "มากี่คนครับ",
+      "translation": "몇 분이세요?",
+      "pronunciation": "maa gìi khon khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-restaurant-wait-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "สองคนค่ะ",
+      "translation": "두 명이에요.",
+      "pronunciation": "sɔ̌ɔng khon khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-restaurant-wait-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ตอนนี้โต๊ะเต็มครับ",
+      "translation": "지금 테이블이 모두 찼어요.",
+      "pronunciation": "dtɔɔn-níi dtó dtem khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-restaurant-wait-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ต้องรอนานไหมคะ",
+      "translation": "오래 기다려야 하나요?",
+      "pronunciation": "dtɔ̂ng rɔɔ naan mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-restaurant-wait-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ประมาณสิบนาทีครับ รับบัตรคิวก่อนนะครับ",
+      "translation": "약 10분이요. 먼저 대기 번호표를 받으세요.",
+      "pronunciation": "bprà-maan sìp naa-thii khráp, ráp bàt khiu kɔ̀ɔn ná khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-restaurant-wait-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ได้ค่ะ ขอบคุณค่ะ",
+      "translation": "네, 감사합니다.",
+      "pronunciation": "dâi khâ, khɔ̀ɔp-khun khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-food-wrong-order",
+  "title": "반미에 빼 달라고 한 고수가 들어갔을 때",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "반미에 빼 달라고 한 고수가 들어갔을 때 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-food-wrong-order-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bánh mì của chị đây ạ.",
+      "translation": "주문하신 반미입니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-wrong-order-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Anh ơi, tôi đã dặn không cho ngò rí mà.",
+      "translation": "저기요, 고수를 넣지 말아 달라고 했는데요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-food-wrong-order-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dạ, xin lỗi chị. Chắc là bếp làm nhầm.",
+      "translation": "죄송합니다. 주방에서 실수한 것 같아요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-wrong-order-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Anh làm lại giúp tôi một ổ không có ngò rí được không?",
+      "translation": "고수 없이 새로 하나 만들어 주실 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-food-wrong-order-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dạ được, chị đợi một chút nhé.",
+      "translation": "네, 잠시만 기다려 주세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-wrong-order-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Cảm ơn anh. Những thứ khác vẫn để như cũ nhé.",
+      "translation": "감사합니다. 다른 재료는 그대로 넣어 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-food-wrong-order-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dạ, tôi sẽ dặn bếp cẩn thận.",
+      "translation": "네, 주방에 잘 전달하겠습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-wrong-order-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vâng, cảm ơn anh.",
+      "translation": "네, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

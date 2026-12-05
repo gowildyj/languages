@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-restaurant-wait",
+  "title": "카페에서 빈자리 대기하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "카페에서 빈자리 대기하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-restaurant-wait-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Вас сколько человек?",
+      "translation": "몇 분이세요?",
+      "pronunciation": "vas skól'ko chelovék?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-restaurant-wait-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Нас двое.",
+      "translation": "두 명이에요.",
+      "pronunciation": "nas dvóye.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-restaurant-wait-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Сейчас все столики заняты.",
+      "translation": "지금 모든 테이블이 차 있어요.",
+      "pronunciation": "seychás vse stóliki zányaty.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-restaurant-wait-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Долго ждать?",
+      "translation": "오래 기다려야 하나요?",
+      "pronunciation": "dólgo zhdat'?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-restaurant-wait-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Минут десять.",
+      "translation": "10분 정도요.",
+      "pronunciation": "minút désyat'.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-restaurant-wait-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Хорошо, мы подождём.",
+      "translation": "좋아요, 기다릴게요.",
+      "pronunciation": "khoroshó, my podozhdyóm.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

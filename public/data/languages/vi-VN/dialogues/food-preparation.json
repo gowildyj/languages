@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-food-preparation",
+  "title": "보네의 달걀 익힘 정도 선택하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "보네의 달걀 익힘 정도 선택하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-food-preparation-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị dùng bò né phải không ạ?",
+      "translation": "보네(철판 소고기)를 드시는 거죠?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-preparation-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng. Cho tôi một phần nhé.",
+      "translation": "네, 1인분 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-food-preparation-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Trứng chị muốn lòng đào hay chín kỹ?",
+      "translation": "달걀은 반숙으로 드릴까요, 완숙으로 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-preparation-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chín kỹ giúp tôi nhé.",
+      "translation": "완숙으로 부탁드려요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-food-preparation-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị có dùng thêm bánh mì không?",
+      "translation": "빵도 추가로 드실래요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-preparation-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Có, cho tôi thêm một ổ.",
+      "translation": "네, 한 개 더 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-restaurant-book",
+  "title": "타파스 식당 저녁 예약하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "타파스 식당 저녁 예약하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-restaurant-book-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buenas tardes, ¿en qué puedo ayudarla?",
+      "translation": "안녕하세요, 무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-restaurant-book-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Quería reservar una mesa para cuatro esta noche.",
+      "translation": "오늘 밤 네 명 자리를 예약하고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-restaurant-book-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿A qué hora les vendría bien?",
+      "translation": "몇 시가 편하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-restaurant-book-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sobre las nueve, a ser posible.",
+      "translation": "가능하면 9시쯤이요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-restaurant-book-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tenemos sitio a las nueve y cuarto. ¿A nombre de quién?",
+      "translation": "9시 15분에 자리가 있어요. 누구 이름으로 예약할까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-restaurant-book-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "A nombre de Kim, gracias.",
+      "translation": "김이라는 이름으로요, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-food-dietary",
+  "title": "땅콩 알레르기와 교차 접촉 확인하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "땅콩 알레르기와 교차 접촉 확인하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 식단 제한과 알레르기는 구별하며, 실제 재료와 교차 접촉 여부는 식당에 직접 확인해야 해요.",
+  "items": [
+    {
+      "id": "en-dialogues-food-dietary-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Are you ready to order?",
+      "translation": "주문하시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-dietary-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Before I order, I need to let you know I have a severe peanut allergy.",
+      "translation": "주문 전에 심한 땅콩 알레르기가 있다는 점을 알려 드려야겠어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-dietary-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Thanks for telling me. What were you thinking of ordering?",
+      "translation": "알려 주셔서 감사합니다. 어떤 메뉴를 생각하고 계세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-dietary-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "The noodle salad. Does the dressing contain peanuts or peanut oil?",
+      "translation": "국수 샐러드요. 드레싱에 땅콩이나 땅콩기름이 들어 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-dietary-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "I'll check the ingredients with the kitchen.",
+      "translation": "주방에 재료를 확인해 볼게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-dietary-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Could you also check if it's prepared using shared equipment?",
+      "translation": "공용 조리기구를 사용하는지도 확인해 주실 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-dietary-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Absolutely. If we can't rule out cross-contact, I'll let you know.",
+      "translation": "물론이죠. 교차 접촉 가능성을 배제할 수 없다면 알려 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-dietary-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Thank you. I'll wait before ordering.",
+      "translation": "감사합니다. 확인될 때까지 주문하지 않을게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

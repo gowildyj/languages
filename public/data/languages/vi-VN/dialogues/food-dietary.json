@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-food-dietary",
+  "title": "채식 쌀국수의 육수와 피시소스 확인하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "채식 쌀국수의 육수와 피시소스 확인하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 식단 제한과 알레르기는 구별하며, 실제 재료와 교차 접촉 여부는 식당에 직접 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-food-dietary-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị đã chọn món chưa ạ?",
+      "translation": "메뉴를 고르셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-dietary-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi ăn chay, có dùng sữa nhưng không ăn trứng, thịt hay cá.",
+      "translation": "저는 채식을 해요. 유제품은 먹지만 달걀, 고기, 생선은 먹지 않아요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-food-dietary-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Quán có phở chay đấy chị.",
+      "translation": "저희 가게에는 채식 쌀국수가 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-dietary-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Nước dùng có nấu từ xương hay chỉ từ rau củ thôi anh?",
+      "translation": "육수는 뼈로 끓이나요, 채소로만 끓이나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-food-dietary-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Để tôi hỏi lại bếp cho chắc nhé.",
+      "translation": "확실히 하도록 주방에 다시 물어볼게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-dietary-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Anh hỏi giúp tôi xem có dùng nước mắm hoặc dầu hào không nữa nhé.",
+      "translation": "피시소스나 굴소스를 사용하는지도 물어봐 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-food-dietary-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Dạ được, tôi sẽ kiểm tra cả hai.",
+      "translation": "네, 두 가지 모두 확인할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-food-dietary-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Cảm ơn anh, tôi sẽ gọi món sau khi biết rõ.",
+      "translation": "감사합니다. 확실히 확인한 뒤 주문할게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

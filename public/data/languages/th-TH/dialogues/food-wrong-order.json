@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-food-wrong-order",
+  "title": "맵지 않게 주문한 볶음밥이 너무 매울 때",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "맵지 않게 주문한 볶음밥이 너무 매울 때 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-food-wrong-order-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ข้าวผัดมาแล้วครับ",
+      "translation": "볶음밥 나왔습니다.",
+      "pronunciation": "khâao-phàt maa lɛ́ɛo khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-wrong-order-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอโทษนะคะ สั่งไม่เผ็ดไว้ แต่จานนี้เผ็ดมากเลยค่ะ",
+      "translation": "죄송한데 안 맵게 주문했는데 이건 아주 매워요.",
+      "pronunciation": "khɔ̌ɔ-thôot ná khá, sàng mâi phèt wái, dtɛ̀ɛ jaan níi phèt mâak loei khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-food-wrong-order-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอโทษด้วยครับ เดี๋ยวผมเช็กให้นะครับ",
+      "translation": "죄송합니다. 제가 확인해 볼게요.",
+      "pronunciation": "khɔ̌ɔ-thôot dûai khráp, dǐao phǒm chék hâi ná khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-wrong-order-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ช่วยทำจานใหม่ไม่ใส่พริกได้ไหมคะ",
+      "translation": "고추를 넣지 않고 새로 만들어 주실 수 있나요?",
+      "pronunciation": "chûai tham jaan mài mâi sài phrík dâi mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-food-wrong-order-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ได้ครับ ใช้เวลาประมาณสิบนาที",
+      "translation": "네, 약 10분 걸립니다.",
+      "pronunciation": "dâi khráp, chái wee-laa bprà-maan sìp naa-thii",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-wrong-order-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ไม่เป็นไรค่ะ จานนี้ไม่คิดเงินใช่ไหมคะ",
+      "translation": "괜찮아요. 이 접시는 요금이 청구되지 않는 거죠?",
+      "pronunciation": "mâi bpen rai khâ, jaan níi mâi khít ngoen châi mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-food-wrong-order-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ใช่ครับ ผมจะแก้รายการให้",
+      "translation": "네, 주문 내역을 수정할게요.",
+      "pronunciation": "châi khráp, phǒm jà gɛ̂ɛ raai-gaan hâi",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-wrong-order-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอบคุณมากค่ะ",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "khɔ̀ɔp-khun mâak khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

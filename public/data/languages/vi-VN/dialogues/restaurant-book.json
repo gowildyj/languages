@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-restaurant-book",
+  "title": "해산물 식당에서 가족 자리 예약하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "해산물 식당에서 가족 자리 예약하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-restaurant-book-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Nhà hàng xin nghe ạ.",
+      "translation": "식당입니다. 말씀하세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-restaurant-book-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi muốn đặt bàn cho bốn người tối nay.",
+      "translation": "오늘 저녁 네 명 자리를 예약하고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-restaurant-book-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị muốn đến lúc mấy giờ ạ?",
+      "translation": "몇 시에 오고 싶으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-restaurant-book-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Khoảng sáu giờ rưỡi. Có bàn trong phòng máy lạnh không anh?",
+      "translation": "6시 반쯤이요. 에어컨이 있는 실내 자리가 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-restaurant-book-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ có. Chị cho tôi xin tên đặt bàn nhé.",
+      "translation": "네, 있어요. 예약자 성함을 알려 주세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-restaurant-book-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi tên Kim. Cảm ơn anh.",
+      "translation": "김입니다. 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

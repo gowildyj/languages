@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-food-preparation",
+  "title": "솜땀을 매운맛으로 주문하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "솜땀을 매운맛으로 주문하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-food-preparation-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "รับส้มตำแบบไหนดีครับ",
+      "translation": "어떤 솜땀을 드릴까요?",
+      "pronunciation": "ráp sôm-dtam bɛ̀ɛp nǎi dii khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-preparation-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอส้มตำไทยค่ะ",
+      "translation": "솜땀 타이 주세요.",
+      "pronunciation": "khɔ̌ɔ sôm-dtam thai khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-food-preparation-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เอาเผ็ดระดับไหนครับ",
+      "translation": "맵기는 어느 정도로 드릴까요?",
+      "pronunciation": "ao phèt rá-dàp nǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-preparation-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอเผ็ดกลางค่ะ แล้วก็เปรี้ยวหน่อย",
+      "translation": "중간 맵기로요. 그리고 조금 새콤하게요.",
+      "pronunciation": "khɔ̌ɔ phèt glaang khâ, lɛ́ɛo kɔ̂ɔ bprîiao nɔ̀i",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-food-preparation-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ใส่น้ำตาลน้อยได้ไหมครับ",
+      "translation": "설탕은 적게 넣어 드릴까요?",
+      "pronunciation": "sài náam-dtaan nɔ́ɔi dâi mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-preparation-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ค่ะ ขอบคุณค่ะ",
+      "translation": "네, 감사합니다.",
+      "pronunciation": "dâi khâ, khɔ̀ɔp-khun khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

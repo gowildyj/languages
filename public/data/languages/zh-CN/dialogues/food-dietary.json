@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-food-dietary",
+  "title": "채식 요리의 육수와 굴소스 확인하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "채식 요리의 육수와 굴소스 확인하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 식단 제한과 알레르기는 구별하며, 실제 재료와 교차 접촉 여부는 식당에 직접 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-food-dietary-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您好，您想点什么菜？",
+      "translation": "안녕하세요, 어떤 요리를 주문하시겠어요?",
+      "pronunciation": "nín hǎo, nín xiǎng diǎn shénme cài?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, nín xiǎng diǎn shénme cài?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-dietary-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我吃素，不吃肉、鱼和鸡蛋，但可以吃奶制品。",
+      "translation": "저는 채식을 해요. 고기, 생선, 달걀은 먹지 않지만 유제품은 먹을 수 있어요.",
+      "pronunciation": "wǒ chī sù, bù chī ròu, yú hé jīdàn, dàn kěyǐ chī nǎizhìpǐn.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ chī sù, bù chī ròu, yú hé jīdàn, dàn kěyǐ chī nǎizhìpǐn."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-dietary-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "那您可以看看这几道豆腐菜。",
+      "translation": "그럼 이 두부 요리 몇 가지를 보세요.",
+      "pronunciation": "nà nín kěyǐ kànkan zhè jǐ dào dòufu cài.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà nín kěyǐ kànkan zhè jǐ dào dòufu cài."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-dietary-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "这道菜用的是素高汤还是肉汤？",
+      "translation": "이 요리는 채소 육수를 쓰나요, 고기 육수를 쓰나요?",
+      "pronunciation": "zhè dào cài yòng de shì sù gāotāng háishi ròutāng?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhè dào cài yòng de shì sù gāotāng háishi ròutāng?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-dietary-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我得去厨房确认一下。",
+      "translation": "주방에 확인해 봐야겠어요.",
+      "pronunciation": "wǒ děi qù chúfáng quèrèn yíxià.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ děi qù chúfáng quèrèn yíxià."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-dietary-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "麻烦也问一下有没有蚝油或者猪油。",
+      "translation": "굴소스나 돼지기름이 들어가는지도 물어봐 주세요.",
+      "pronunciation": "máfan yě wèn yíxià yǒu méiyǒu háoyóu huòzhě zhūyóu.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "máfan yě wèn yíxià yǒu méiyǒu háoyóu huòzhě zhūyóu."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-dietary-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好的，我确认清楚了再告诉您。",
+      "translation": "네, 확실히 확인한 뒤 알려 드릴게요.",
+      "pronunciation": "hǎo de, wǒ quèrèn qīngchu le zài gàosu nín.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, wǒ quèrèn qīngchu le zài gàosu nín."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-dietary-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "谢谢，那我等您确认以后再点。",
+      "translation": "감사합니다. 확인해 주신 뒤에 주문할게요.",
+      "pronunciation": "xièxie, nà wǒ děng nín quèrèn yǐhòu zài diǎn.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xièxie, nà wǒ děng nín quèrèn yǐhòu zài diǎn."
+      }
+    }
+  ]
+}

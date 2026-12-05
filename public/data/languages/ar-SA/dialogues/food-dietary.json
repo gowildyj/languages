@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-food-dietary",
+  "title": "참깨 알레르기와 타히니 재료 확인하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "참깨 알레르기와 타히니 재료 확인하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 식단 제한과 알레르기는 구별하며, 실제 재료와 교차 접촉 여부는 식당에 직접 확인해야 해요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
+  "items": [
+    {
+      "id": "ar-dialogues-food-dietary-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل أنتِ جاهزة للطلب؟",
+      "translation": "주문할 준비 되셨어요?",
+      "pronunciation": "hal anti jāhiza liṭ-ṭalab?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-dietary-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "لدي حساسية شديدة من السمسم. هل يحتوي الحمص على الطحينة؟",
+      "translation": "심한 참깨 알레르기가 있어요. 후무스에 타히니가 들어 있나요?",
+      "pronunciation": "ladayya ḥasāsiyya shadīda min as-simsim. hal yaḥtawī al-ḥummuṣ ʿalā aṭ-ṭaḥīna?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-food-dietary-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، نضيف الطحينة إلى الحمص.",
+      "translation": "네, 후무스에 타히니를 넣습니다.",
+      "pronunciation": "naʿam, nuḍīf aṭ-ṭaḥīna ilā al-ḥummuṣ.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-dietary-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "إذن لن أطلبه. هل يمكن التحقق من مكونات السلطات؟",
+      "translation": "그럼 주문하지 않을게요. 샐러드의 재료를 확인해 주실 수 있나요?",
+      "pronunciation": "idhan lan aṭlubahu. hal yumkin at-taḥaqquq min mukawwināt as-salaṭāt?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-food-dietary-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "سأسأل الطاهي عن المكونات.",
+      "translation": "요리사에게 재료를 물어볼게요.",
+      "pronunciation": "sa-asʾal aṭ-ṭāhī ʿan al-mukawwināt.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-dietary-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "وأحتاج إلى معرفة ما إذا كانت أدوات التحضير مشتركة أيضًا.",
+      "translation": "조리기구를 함께 사용하는지도 알고 싶어요.",
+      "pronunciation": "wa-aḥtāj ilā maʿrifat mā idhā kānat adawāt at-taḥḍīr mushtaraka ayḍan.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-food-dietary-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "بالطبع، سأخبركِ إذا لم نستطع استبعاد التلامس العرضي.",
+      "translation": "물론이죠, 의도치 않은 접촉 가능성을 배제할 수 없다면 알려 드릴게요.",
+      "pronunciation": "biṭ-ṭabʿ, sa-ukhbiruki idhā lam nastaṭiʿ istibʿād at-talāmus al-ʿaraḍī.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-food-dietary-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "شكرًا، سأنتظر قبل الطلب.",
+      "translation": "감사합니다. 주문하기 전에 기다릴게요.",
+      "pronunciation": "shukran, sa-antaẓir qabla aṭ-ṭalab.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

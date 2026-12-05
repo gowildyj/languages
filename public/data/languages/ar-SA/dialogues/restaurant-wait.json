@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-restaurant-wait",
+  "title": "식당에서 대기 시간 묻기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "식당에서 대기 시간 묻기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
+  "items": [
+    {
+      "id": "ar-dialogues-restaurant-wait-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "كم شخصًا أنتم؟",
+      "translation": "몇 분이세요?",
+      "pronunciation": "kam shakhṣan antum?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-restaurant-wait-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "نحن شخصان.",
+      "translation": "두 명이에요.",
+      "pronunciation": "naḥnu shakhṣān.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-restaurant-wait-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "المطعم ممتلئ الآن.",
+      "translation": "지금 식당이 만석이에요.",
+      "pronunciation": "al-maṭʿam mumtaliʾ al-ān.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-restaurant-wait-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "كم يستغرق الانتظار؟",
+      "translation": "얼마나 기다려야 하나요?",
+      "pronunciation": "kam yastaghriq al-intiẓār?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-restaurant-wait-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "حوالي عشر دقائق.",
+      "translation": "약 10분이요.",
+      "pronunciation": "ḥawālay ʿashr daqāʾiq.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-restaurant-wait-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "حسنًا، سننتظر هنا.",
+      "translation": "네, 여기서 기다릴게요.",
+      "pronunciation": "ḥasanan, sanantaẓir hunā.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-food-preparation",
+  "title": "스테이크 익힘 정도 선택하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "스테이크 익힘 정도 선택하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-food-preparation-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "How would you like your steak cooked?",
+      "translation": "스테이크를 어떻게 익혀 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-preparation-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Medium, please.",
+      "translation": "미디엄으로 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-preparation-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Would you like fries or a baked potato with that?",
+      "translation": "감자튀김과 구운 감자 중 무엇을 곁들여 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-preparation-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "A baked potato, please. Sour cream on the side.",
+      "translation": "구운 감자요. 사워크림은 따로 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-preparation-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sure. Anything else?",
+      "translation": "네. 더 필요한 게 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-preparation-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "That's all for now, thanks.",
+      "translation": "지금은 그게 다예요, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

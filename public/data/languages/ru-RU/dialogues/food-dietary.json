@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-food-dietary",
+  "title": "유당불내증이 있을 때 수프의 유제품 확인하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "유당불내증이 있을 때 수프의 유제품 확인하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 식단 제한과 알레르기는 구별하며, 실제 재료와 교차 접촉 여부는 식당에 직접 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-food-dietary-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Вы готовы сделать заказ?",
+      "translation": "주문할 준비 되셨어요?",
+      "pronunciation": "vy gotóvy sdélat' zakáz?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-dietary-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "У меня непереносимость лактозы. В этом супе есть сливки?",
+      "translation": "유당불내증이 있어요. 이 수프에 크림이 들어 있나요?",
+      "pronunciation": "u menyá neperenosímost' laktózy. v étom súpe yest' slívki?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-dietary-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, в грибной суп добавляют сливки.",
+      "translation": "네, 버섯 수프에는 크림을 넣어요.",
+      "pronunciation": "da, v gribnóy sup dobavlyáyut slívki.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-dietary-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "А борщ можно подать без сметаны?",
+      "translation": "보르시는 사워크림 없이 받을 수 있나요?",
+      "pronunciation": "a borshch mózhno podát' bez smetány?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-dietary-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, сметану можно не добавлять.",
+      "translation": "네, 사워크림을 넣지 않을 수 있어요.",
+      "pronunciation": "da, smetánu mózhno ne dobavlyát'.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-dietary-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Можете ещё уточнить, есть ли молочные продукты в самом супе?",
+      "translation": "수프 자체에 유제품이 있는지도 확인해 주실 수 있나요?",
+      "pronunciation": "mózhete yeshchó utochnít', yest' li molóchnyye prodúkty v samóm súpe?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-dietary-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Конечно, я уточню на кухне.",
+      "translation": "물론이죠, 주방에 확인할게요.",
+      "pronunciation": "konéchno, ya utochnyú na kúkhne.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-dietary-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Спасибо, тогда я пока подожду.",
+      "translation": "감사합니다, 그럼 잠시 기다릴게요.",
+      "pronunciation": "spasíbo, togdá ya poká podozhdú.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

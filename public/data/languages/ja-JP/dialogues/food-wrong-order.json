@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-food-wrong-order",
+  "title": "차가운 소바 대신 따뜻한 소바가 나온 경우",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "차가운 소바 대신 따뜻한 소바가 나온 경우 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-food-wrong-order-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "お待たせしました。温かいおそばです。",
+      "translation": "기다리셨습니다. 따뜻한 소바입니다.",
+      "pronunciation": "omatase shimashita. atatakai osoba desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-wrong-order-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "すみません、冷たいおそばを注文したんですが。",
+      "translation": "죄송한데 차가운 소바를 주문했어요.",
+      "pronunciation": "sumimasen, tsumetai osoba o chūmon shita n desu ga.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-wrong-order-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "大変申し訳ございません。確認いたします。",
+      "translation": "대단히 죄송합니다. 확인하겠습니다.",
+      "pronunciation": "taihen mōshiwake gozaimasen. kakunin itashimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-wrong-order-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "冷たいものに替えていただけますか。",
+      "translation": "차가운 것으로 바꿔 주실 수 있나요?",
+      "pronunciation": "tsumetai mono ni kaete itadakemasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-wrong-order-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい、すぐにご用意します。",
+      "translation": "네, 바로 준비하겠습니다.",
+      "pronunciation": "hai, sugu ni goyōi shimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-wrong-order-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "どのくらいかかりますか。",
+      "translation": "얼마나 걸리나요?",
+      "pronunciation": "dono kurai kakarimasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-wrong-order-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "五分ほどお待ちください。",
+      "translation": "5분 정도 기다려 주세요.",
+      "pronunciation": "gofun hodo omachi kudasai.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-wrong-order-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "わかりました。よろしくお願いします。",
+      "translation": "알겠습니다. 부탁드립니다.",
+      "pronunciation": "wakarimashita. yoroshiku onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

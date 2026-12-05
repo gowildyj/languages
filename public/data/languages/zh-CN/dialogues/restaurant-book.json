@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-restaurant-book",
+  "title": "식당에서 네 명 자리와 조용한 좌석 예약하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "식당에서 네 명 자리와 조용한 좌석 예약하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-restaurant-book-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，请问有什么需要？",
+      "translation": "안녕하세요, 무엇이 필요하세요?",
+      "pronunciation": "nín hǎo, qǐngwèn yǒu shénme xūyào?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, qǐngwèn yǒu shénme xūyào?"
+      }
+    },
+    {
+      "id": "zh-dialogues-restaurant-book-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我想订今晚四个人的位子。",
+      "translation": "오늘 저녁 네 명 자리를 예약하고 싶어요.",
+      "pronunciation": "wǒ xiǎng dìng jīnwǎn sì ge rén de wèizi.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiǎng dìng jīnwǎn sì ge rén de wèizi."
+      }
+    },
+    {
+      "id": "zh-dialogues-restaurant-book-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您打算几点过来？",
+      "translation": "몇 시쯤 오실 예정인가요?",
+      "pronunciation": "nín dǎsuàn jǐ diǎn guòlai?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín dǎsuàn jǐ diǎn guòlai?"
+      }
+    },
+    {
+      "id": "zh-dialogues-restaurant-book-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "七点左右，能安排一个安静一点儿的位子吗？",
+      "translation": "7시쯤이요. 조금 조용한 자리를 배정해 주실 수 있나요?",
+      "pronunciation": "qī diǎn zuǒyòu, néng ānpái yí ge ānjìng yìdiǎnr de wèizi ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qī diǎn zuǒyòu, néng ānpái yí ge ānjìng yìdiǎnr de wèizi ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-restaurant-book-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "可以，我给您留靠里面的桌子。",
+      "translation": "가능해요. 안쪽 테이블을 남겨 둘게요.",
+      "pronunciation": "kěyǐ, wǒ gěi nín liú kào lǐmian de zhuōzi.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, wǒ gěi nín liú kào lǐmian de zhuōzi."
+      }
+    },
+    {
+      "id": "zh-dialogues-restaurant-book-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好的，谢谢您。",
+      "translation": "네, 감사합니다.",
+      "pronunciation": "hǎo de, xièxie nín.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, xièxie nín."
+      }
+    }
+  ]
+}
