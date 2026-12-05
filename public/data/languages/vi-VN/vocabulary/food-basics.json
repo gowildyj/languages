@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-food-basics",
+  "title": "기본 식재료",
+  "level": "A1",
+  "description": "기본 식재료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-food-basics-1",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "sữa",
+      "translation": "우유",
+      "examples": [
+        {
+          "text": "Tôi uống sữa mỗi sáng.",
+          "translation": "매일 아침 우유를 마셔요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-food-basics-2",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "trứng",
+      "translation": "달걀",
+      "examples": [
+        {
+          "text": "Cho tôi hai quả trứng.",
+          "translation": "달걀 두 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-food-basics-3",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "phô mai",
+      "translation": "치즈",
+      "examples": [
+        {
+          "text": "Tôi thích phô mai.",
+          "translation": "치즈를 좋아해요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-food-basics-4",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "khoai tây",
+      "translation": "감자",
+      "examples": [
+        {
+          "text": "Tôi cần hai củ khoai tây.",
+          "translation": "감자 두 개가 필요해요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-food-basics-5",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "cà chua",
+      "translation": "토마토",
+      "examples": [
+        {
+          "text": "Cà chua này tươi lắm.",
+          "translation": "이 토마토는 아주 신선해요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-food-basics-6",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "hành tây",
+      "translation": "양파",
+      "examples": [
+        {
+          "text": "Cho tôi một củ hành tây.",
+          "translation": "양파 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-food-basics-7",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "táo",
+      "translation": "사과",
+      "examples": [
+        {
+          "text": "Tôi ăn táo mỗi ngày.",
+          "translation": "매일 사과를 먹어요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-food-basics-8",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "chuối",
+      "translation": "바나나",
+      "examples": [
+        {
+          "text": "Cho tôi hai quả chuối.",
+          "translation": "바나나 두 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-food-basics-9",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "thịt gà",
+      "translation": "닭고기",
+      "examples": [
+        {
+          "text": "Món này có thịt gà không?",
+          "translation": "이 음식에 닭고기가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-food-basics-10",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "cá",
+      "translation": "생선",
+      "examples": [
+        {
+          "text": "Tôi không ăn cá.",
+          "translation": "생선을 먹지 않아요."
+        }
+      ]
+    }
+  ]
+}

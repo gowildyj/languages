@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-food-basics",
+  "title": "기본 식재료",
+  "level": "A1",
+  "description": "기본 식재료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-food-basics-1",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "حليب",
+      "translation": "우유",
+      "pronunciation": "ḥalīb",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أشرب الحليب كل صباح.",
+          "translation": "매일 아침 우유를 마셔요.",
+          "pronunciation": "ashrabu al-ḥalīb kulla ṣabāḥ."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-food-basics-2",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "بيضة",
+      "translation": "달걀 한 개",
+      "pronunciation": "bayḍa",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "أريد بيضتين.",
+          "translation": "달걀 두 개 주세요.",
+          "pronunciation": "urīdu bayḍatayn."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-food-basics-3",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "جبن",
+      "translation": "치즈",
+      "pronunciation": "jubn",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أحب الجبن.",
+          "translation": "치즈를 좋아해요.",
+          "pronunciation": "uḥibbu al-jubn."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-food-basics-4",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "بطاطس",
+      "translation": "감자",
+      "pronunciation": "baṭāṭis",
+      "examples": [
+        {
+          "text": "أريد بعض البطاطس.",
+          "translation": "감자를 좀 주세요.",
+          "pronunciation": "urīdu baʿḍ al-baṭāṭis."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-food-basics-5",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "طماطم",
+      "translation": "토마토",
+      "pronunciation": "ṭamāṭim",
+      "examples": [
+        {
+          "text": "هذه الطماطم طازجة.",
+          "translation": "이 토마토는 신선해요.",
+          "pronunciation": "hādhihi aṭ-ṭamāṭim ṭāzija."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-food-basics-6",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "بصل",
+      "translation": "양파",
+      "pronunciation": "baṣal",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أحتاج إلى بصلة واحدة.",
+          "translation": "양파 한 개가 필요해요.",
+          "pronunciation": "aḥtāju ilā baṣla wāḥida."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-food-basics-7",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "تفاحة",
+      "translation": "사과 한 개",
+      "pronunciation": "tuffāḥa",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "آكل تفاحة كل يوم.",
+          "translation": "매일 사과 하나를 먹어요.",
+          "pronunciation": "ākulu tuffāḥa kulla yawm."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-food-basics-8",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "موزة",
+      "translation": "바나나 한 개",
+      "pronunciation": "mawza",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "أريد موزتين.",
+          "translation": "바나나 두 개 주세요.",
+          "pronunciation": "urīdu mawzatayn."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-food-basics-9",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "دجاج",
+      "translation": "닭고기",
+      "pronunciation": "dajāj",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل في هذا الحساء دجاج؟",
+          "translation": "이 수프에 닭고기가 들어 있나요?",
+          "pronunciation": "hal fī hādhā al-ḥasāʾ dajāj?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-food-basics-10",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "سمك",
+      "translation": "생선",
+      "pronunciation": "samak",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "لا آكل السمك.",
+          "translation": "생선을 먹지 않아요.",
+          "pronunciation": "lā ākulu as-samak."
+        }
+      ]
+    }
+  ]
+}

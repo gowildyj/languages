@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-food-basics",
+  "title": "기본 식재료",
+  "level": "A1",
+  "description": "기본 식재료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-food-basics-1",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "молоко",
+      "translation": "우유",
+      "pronunciation": "molokó",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "молоко́",
+        "gender": "neuter"
+      },
+      "examples": [
+        {
+          "text": "Я пью молоко каждый день.",
+          "translation": "매일 우유를 마셔요.",
+          "pronunciation": "ya p'yu molokó kázhdyy den'."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-food-basics-2",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "яйцо",
+      "translation": "달걀",
+      "pronunciation": "yaytsó",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "яйцо́",
+        "gender": "neuter"
+      },
+      "examples": [
+        {
+          "text": "Мне нужны два яйца.",
+          "translation": "달걀 두 개가 필요해요.",
+          "pronunciation": "mne nuzhný dva yaytsá."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-food-basics-3",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "сыр",
+      "translation": "치즈",
+      "pronunciation": "syr",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "сыр",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Я люблю сыр.",
+          "translation": "치즈를 좋아해요.",
+          "pronunciation": "ya lyublyú syr."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-food-basics-4",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "картофель",
+      "translation": "감자",
+      "pronunciation": "kartófel'",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "карто́фель",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Я хочу купить картофель.",
+          "translation": "감자를 사고 싶어요.",
+          "pronunciation": "ya khochú kupít' kartófel'."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-food-basics-5",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "помидор",
+      "translation": "토마토",
+      "pronunciation": "pomidór",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "помидо́р",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Эти помидоры свежие.",
+          "translation": "이 토마토들은 신선해요.",
+          "pronunciation": "éti pomidóry svézhiye."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-food-basics-6",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "лук",
+      "translation": "양파(일반적으로 식재료)",
+      "pronunciation": "luk",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "лук",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Мне нужна одна луковица.",
+          "translation": "양파 한 알이 필요해요.",
+          "pronunciation": "mne nuzhná odná lúkovitsa."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-food-basics-7",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "яблоко",
+      "translation": "사과",
+      "pronunciation": "yábloko",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "я́блоко",
+        "gender": "neuter"
+      },
+      "examples": [
+        {
+          "text": "Я ем яблоко каждый день.",
+          "translation": "매일 사과 하나를 먹어요.",
+          "pronunciation": "ya yem yábloko kázhdyy den'."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-food-basics-8",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "банан",
+      "translation": "바나나",
+      "pronunciation": "banán",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "бана́н",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Два банана, пожалуйста.",
+          "translation": "바나나 두 개 주세요.",
+          "pronunciation": "dva banána, pozháluysta."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-food-basics-9",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "курица",
+      "translation": "닭고기",
+      "pronunciation": "kúritsa",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "ку́рица",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "В этом супе есть курица?",
+          "translation": "이 수프에 닭고기가 들어 있나요?",
+          "pronunciation": "v étom supe yest' kúritsa?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-food-basics-10",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "рыба",
+      "translation": "생선",
+      "pronunciation": "rýba",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "ры́ба",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Я не ем рыбу.",
+          "translation": "생선을 먹지 않아요.",
+          "pronunciation": "ya ne yem rýbu."
+        }
+      ]
+    }
+  ]
+}

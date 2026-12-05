@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "en-vocabulary-food-basics",
+  "title": "기본 식재료",
+  "level": "A1",
+  "description": "기본 식재료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "en-vocabulary-food-basics-1",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "milk",
+      "translation": "우유",
+      "pronunciation": "/mɪlk/",
+      "examples": [
+        {
+          "text": "I drink milk every day.",
+          "translation": "저는 매일 우유를 마셔요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-food-basics-2",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "egg",
+      "translation": "달걀",
+      "pronunciation": "/ɛɡ/",
+      "examples": [
+        {
+          "text": "I need two eggs.",
+          "translation": "달걀 두 개가 필요해요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-food-basics-3",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "cheese",
+      "translation": "치즈",
+      "pronunciation": "/tʃiz/",
+      "examples": [
+        {
+          "text": "Do you have cheese?",
+          "translation": "치즈가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-food-basics-4",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "potato",
+      "translation": "감자",
+      "pronunciation": "/pəˈteɪtoʊ/",
+      "examples": [
+        {
+          "text": "I like potatoes.",
+          "translation": "저는 감자를 좋아해요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-food-basics-5",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "tomato",
+      "translation": "토마토",
+      "pronunciation": "/təˈmeɪtoʊ/",
+      "examples": [
+        {
+          "text": "These tomatoes are fresh.",
+          "translation": "이 토마토들은 신선해요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-food-basics-6",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "onion",
+      "translation": "양파",
+      "pronunciation": "/ˈʌnjən/",
+      "examples": [
+        {
+          "text": "One onion, please.",
+          "translation": "양파 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-food-basics-7",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "apple",
+      "translation": "사과",
+      "pronunciation": "/ˈæpəl/",
+      "examples": [
+        {
+          "text": "I eat an apple every morning.",
+          "translation": "저는 매일 아침 사과를 하나 먹어요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-food-basics-8",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "banana",
+      "translation": "바나나",
+      "pronunciation": "/bəˈnænə/",
+      "examples": [
+        {
+          "text": "I'd like two bananas.",
+          "translation": "바나나 두 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-food-basics-9",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "chicken",
+      "translation": "닭고기",
+      "pronunciation": "/ˈtʃɪkən/",
+      "examples": [
+        {
+          "text": "Does this soup have chicken in it?",
+          "translation": "이 수프에 닭고기가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-food-basics-10",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "fish",
+      "translation": "생선",
+      "pronunciation": "/fɪʃ/",
+      "examples": [
+        {
+          "text": "I don't eat fish.",
+          "translation": "저는 생선을 먹지 않아요."
+        }
+      ]
+    }
+  ]
+}

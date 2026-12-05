@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-food-basics",
+  "title": "기본 식재료",
+  "level": "A1",
+  "description": "기본 식재료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "th-vocabulary-food-basics-1",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "นม",
+      "translation": "우유",
+      "pronunciation": "nom",
+      "examples": [
+        {
+          "text": "ฉันดื่มนมทุกวัน",
+          "translation": "매일 우유를 마셔요.",
+          "pronunciation": "chǎn dʉ̀ʉm nom thúk wan"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-food-basics-2",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ไข่",
+      "translation": "달걀",
+      "pronunciation": "khài",
+      "examples": [
+        {
+          "text": "ขอไข่สองฟองค่ะ",
+          "translation": "달걀 두 개 주세요.",
+          "pronunciation": "khɔ̌ɔ khài sɔ̌ɔng fɔɔng khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-food-basics-3",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ชีส",
+      "translation": "치즈",
+      "pronunciation": "chîit",
+      "examples": [
+        {
+          "text": "ฉันชอบชีส",
+          "translation": "치즈를 좋아해요.",
+          "pronunciation": "chǎn chɔ̂ɔp chîit"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-food-basics-4",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "มันฝรั่ง",
+      "translation": "감자",
+      "pronunciation": "man-fà-ràng",
+      "examples": [
+        {
+          "text": "ขอมันฝรั่งสองหัวค่ะ",
+          "translation": "감자 두 개 주세요.",
+          "pronunciation": "khɔ̌ɔ man-fà-ràng sɔ̌ɔng hǔa khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-food-basics-5",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "มะเขือเทศ",
+      "translation": "토마토",
+      "pronunciation": "má-khʉ̌a-thêet",
+      "examples": [
+        {
+          "text": "มะเขือเทศสดมากค่ะ",
+          "translation": "토마토가 아주 신선해요.",
+          "pronunciation": "má-khʉ̌a-thêet sòt mâak khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-food-basics-6",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "หอมหัวใหญ่",
+      "translation": "양파",
+      "pronunciation": "hɔ̌ɔm-hǔa-yài",
+      "examples": [
+        {
+          "text": "ขอหอมหัวใหญ่หนึ่งหัวค่ะ",
+          "translation": "양파 하나 주세요.",
+          "pronunciation": "khɔ̌ɔ hɔ̌ɔm-hǔa-yài nʉ̀ng hǔa khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-food-basics-7",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "แอปเปิล",
+      "translation": "사과",
+      "pronunciation": "ɛ̀ɛp-bpə̂ən",
+      "examples": [
+        {
+          "text": "ฉันกินแอปเปิลทุกวัน",
+          "translation": "매일 사과를 먹어요.",
+          "pronunciation": "chǎn gin ɛ̀ɛp-bpə̂ən thúk wan"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-food-basics-8",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "กล้วย",
+      "translation": "바나나",
+      "pronunciation": "glûai",
+      "examples": [
+        {
+          "text": "ขอกล้วยสองลูกค่ะ",
+          "translation": "바나나 두 개 주세요.",
+          "pronunciation": "khɔ̌ɔ glûai sɔ̌ɔng lûuk khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-food-basics-9",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "เนื้อไก่",
+      "translation": "닭고기",
+      "pronunciation": "nʉ́a-gài",
+      "examples": [
+        {
+          "text": "จานนี้มีเนื้อไก่ไหมคะ",
+          "translation": "이 요리에 닭고기가 들어 있나요?",
+          "pronunciation": "jaan níi mii nʉ́a-gài mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-food-basics-10",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ปลา",
+      "translation": "생선",
+      "pronunciation": "bplaa",
+      "examples": [
+        {
+          "text": "ไม่กินปลาค่ะ",
+          "translation": "생선을 먹지 않아요.",
+          "pronunciation": "mâi gin bplaa khâ"
+        }
+      ]
+    }
+  ]
+}

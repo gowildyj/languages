@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-market-ingredients",
+  "title": "시장·현지 식재료",
+  "level": "A2",
+  "description": "시장·현지 식재료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-market-ingredients-1",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "креветка",
+      "translation": "새우",
+      "pronunciation": "krevétka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "креве́тка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Дайте полкило креветок, пожалуйста.",
+          "translation": "새우 500g 주세요.",
+          "pronunciation": "dáyte polkiló krevétok, pozháluysta."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-market-ingredients-2",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "кальмар",
+      "translation": "오징어",
+      "pronunciation": "kal'már",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "кальма́р",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Кальмар жареный или на гриле?",
+          "translation": "오징어는 튀기거나 볶은 건가요, 구운 건가요?",
+          "pronunciation": "kal'már zhárenyy íli na gríle?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-market-ingredients-3",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "семечки",
+      "translation": "해바라기씨(간식, 복수)",
+      "pronunciation": "sémechki",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "се́мечки"
+      },
+      "examples": [
+        {
+          "text": "У вас есть несолёные семечки?",
+          "translation": "무염 해바라기씨가 있나요?",
+          "pronunciation": "u vas yest' nesolyónyye sémechki?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-market-ingredients-4",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "тыквенные семечки",
+      "translation": "호박씨",
+      "pronunciation": "týkvennyye sémechki",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "ты́квенные се́мечки"
+      },
+      "examples": [
+        {
+          "text": "Дайте сто граммов тыквенных семечек.",
+          "translation": "호박씨 100g 주세요.",
+          "pronunciation": "dáyte sto grámmov týkvennykh sémechek."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-market-ingredients-5",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "подсолнечное масло",
+      "translation": "해바라기유",
+      "pronunciation": "podsólnechnoye máslo",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "подсо́лнечное ма́сло",
+        "gender": "neuter"
+      },
+      "examples": [
+        {
+          "text": "Есть маленькая бутылка подсолнечного масла?",
+          "translation": "작은 병 해바라기유가 있나요?",
+          "pronunciation": "yest' málen'kaya butýlka podsólnechnogo másla?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-market-ingredients-6",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "гречка",
+      "translation": "메밀(식재료)",
+      "pronunciation": "gréchka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "гре́чка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Я хочу купить маленькую пачку гречки.",
+          "translation": "메밀 작은 팩을 사고 싶어요.",
+          "pronunciation": "ya khochú kupít' málen'kuyu páchku gréchki."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-market-ingredients-7",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "укроп",
+      "translation": "딜",
+      "pronunciation": "ukróp",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "укро́п",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Добавьте немного укропа, пожалуйста.",
+          "translation": "딜을 조금 넣어 주세요.",
+          "pronunciation": "dobáv'te nemnógo ukrópa, pozháluysta."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-market-ingredients-8",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "сметана",
+      "translation": "사워크림",
+      "pronunciation": "smetána",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "смета́на",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Можно сметану отдельно?",
+          "translation": "사워크림을 따로 주실 수 있나요?",
+          "pronunciation": "mózhno smetánu otdél'no?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-market-ingredients-9",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "творог",
+      "translation": "트보로그(응유 치즈)",
+      "pronunciation": "tvoróg",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "творо́г",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Я ищу творог без добавок.",
+          "translation": "첨가물이 없는 트보로그를 찾고 있어요.",
+          "pronunciation": "ya ishchú tvoróg bez dobávok."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-market-ingredients-10",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "кефир",
+      "translation": "케피르(발효유)",
+      "pronunciation": "kefír",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "кефи́р",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Где можно купить свежий кефир?",
+          "translation": "신선한 케피르는 어디서 살 수 있나요?",
+          "pronunciation": "gde mózhno kupít' svézhiy kefír?"
+        }
+      ]
+    }
+  ]
+}

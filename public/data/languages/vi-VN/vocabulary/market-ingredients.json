@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-market-ingredients",
+  "title": "시장·현지 식재료",
+  "level": "A2",
+  "description": "시장·현지 식재료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-market-ingredients-1",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "tôm",
+      "translation": "새우",
+      "examples": [
+        {
+          "text": "Cho tôi nửa ký tôm.",
+          "translation": "새우 500g 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-market-ingredients-2",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "mực",
+      "translation": "오징어",
+      "examples": [
+        {
+          "text": "Mực này nướng hay chiên?",
+          "translation": "이 오징어는 구운 건가요, 튀긴 건가요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-market-ingredients-3",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "hạt điều",
+      "translation": "캐슈너트",
+      "examples": [
+        {
+          "text": "Có hạt điều rang không muối không?",
+          "translation": "무염으로 볶은 캐슈너트가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-market-ingredients-4",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "hạt hướng dương",
+      "translation": "해바라기씨",
+      "examples": [
+        {
+          "text": "Tôi muốn mua một túi hạt hướng dương.",
+          "translation": "해바라기씨 한 봉지를 사고 싶어요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-market-ingredients-5",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "nước mắm",
+      "translation": "피시소스",
+      "examples": [
+        {
+          "text": "Đừng cho nước mắm vào món này nhé.",
+          "translation": "이 요리에 피시소스를 넣지 말아 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-market-ingredients-6",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "nước tương",
+      "translation": "간장",
+      "examples": [
+        {
+          "text": "Cho tôi một chai nước tương nhỏ.",
+          "translation": "작은 병 간장 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-market-ingredients-7",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "rau mùi",
+      "translation": "고수(북부 표현)",
+      "note": "남부에서는 ngò rí라고도 해요.",
+      "examples": [
+        {
+          "text": "Cho rau mùi riêng giúp tôi nhé.",
+          "translation": "고수는 따로 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-market-ingredients-8",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "húng quế",
+      "translation": "타이바질",
+      "examples": [
+        {
+          "text": "Tôi muốn mua một bó nhỏ húng quế.",
+          "translation": "타이바질 작은 묶음 하나를 사고 싶어요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-market-ingredients-9",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "chanh",
+      "translation": "라임(일반적인 베트남 용례)",
+      "note": "레몬은 보통 chanh vàng이라고 구분해요.",
+      "examples": [
+        {
+          "text": "Cho tôi thêm hai quả chanh.",
+          "translation": "라임 두 개도 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-market-ingredients-10",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "đậu phụ",
+      "translation": "두부(북부 표현)",
+      "note": "남부에서는 đậu hũ라고 많이 해요.",
+      "examples": [
+        {
+          "text": "Món này có đậu phụ và rau không?",
+          "translation": "이 요리에 두부와 채소가 들어 있나요?"
+        }
+      ]
+    }
+  ]
+}

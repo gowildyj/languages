@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-market-ingredients",
+  "title": "시장·현지 식재료",
+  "level": "A2",
+  "description": "시장·현지 식재료 단어를 실제 장보기와 음식 주문에 쓰는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "es-vocabulary-market-ingredients-1",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la gamba",
+      "translation": "새우",
+      "pronunciation": "/la ˈɡamba/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Póngame medio kilo de gambas, por favor.",
+          "translation": "새우 500g 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-market-ingredients-2",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el calamar",
+      "translation": "오징어",
+      "pronunciation": "/el kalaˈmaɾ/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Los calamares son fritos?",
+          "translation": "오징어는 튀긴 건가요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-market-ingredients-3",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "las pipas de girasol",
+      "translation": "해바라기씨",
+      "pronunciation": "/las ˈpipas ðe xiɾaˈsol/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "las"
+      },
+      "examples": [
+        {
+          "text": "¿Tenéis pipas de girasol sin sal?",
+          "translation": "무염 해바라기씨가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-market-ingredients-4",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la almendra",
+      "translation": "아몬드",
+      "pronunciation": "/la alˈmendɾa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Quiero cien gramos de almendras tostadas.",
+          "translation": "볶은 아몬드 100g 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-market-ingredients-5",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el aceite de oliva",
+      "translation": "올리브유",
+      "pronunciation": "/el aˈθejte ðe oˈliβa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Busco una botella pequeña de aceite de oliva.",
+          "translation": "작은 병 올리브유를 찾고 있어요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-market-ingredients-6",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el calabacín",
+      "translation": "주키니호박",
+      "pronunciation": "/el kalaβaˈθin/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Voy a hacer el calabacín a la plancha.",
+          "translation": "주키니호박을 철판에 구울 거예요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-market-ingredients-7",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la berenjena",
+      "translation": "가지",
+      "pronunciation": "/la βeɾeŋˈxena/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Cuánto cuesta el kilo de berenjenas?",
+          "translation": "가지는 1kg에 얼마예요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-market-ingredients-8",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el pimiento",
+      "translation": "피망·파프리카",
+      "pronunciation": "/el piˈmjento/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Necesito un pimiento rojo para la cena.",
+          "translation": "저녁 식사용 빨간 파프리카 하나가 필요해요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-market-ingredients-9",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el perejil",
+      "translation": "파슬리",
+      "pronunciation": "/el peɾeˈxil/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Pon un poco de perejil, por favor.",
+          "translation": "파슬리를 조금 넣어 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-market-ingredients-10",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el azafrán",
+      "translation": "사프란",
+      "pronunciation": "/el aθaˈfɾan/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Vendéis azafrán en sobres pequeños?",
+          "translation": "사프란 작은 봉지도 파나요?"
+        }
+      ]
+    }
+  ]
+}
