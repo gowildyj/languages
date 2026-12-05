@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-emergency-help",
+  "title": "호흡이 어려운 일행을 위해 구급차 요청하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "호흡이 어려운 일행을 위해 구급차 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-emergency-help-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "هل تحتاجين إلى مساعدة؟",
+      "translation": "도움이 필요하세요?",
+      "pronunciation": "hal taḥtājīn ilā musāʿada?",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-emergency-help-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "نعم، أرجوك! صديقتي لا تستطيع التنفس جيدًا.",
+      "translation": "네, 제발요! 친구가 숨을 제대로 쉬지 못해요.",
+      "pronunciation": "naʿam, arjūka! ṣadīqatī lā tastaṭīʿ at-tanaffus jayyidan.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-emergency-help-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "أين هي؟",
+      "translation": "친구분은 어디에 있나요?",
+      "pronunciation": "ayna hiya?",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-emergency-help-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "هناك، بجانب الباب.",
+      "translation": "저기 문 옆에 있어요.",
+      "pronunciation": "hunāka, bijānib al-bāb.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-emergency-help-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "سأتصل بالإسعاف الآن.",
+      "translation": "지금 구급차를 부를게요.",
+      "pronunciation": "sa-attaṣil bil-isʿāf al-ān.",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-emergency-help-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "شكرًا، بسرعة من فضلك.",
+      "translation": "감사합니다. 빨리 부탁드려요.",
+      "pronunciation": "shukran, bisurʿa min faḍlika.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

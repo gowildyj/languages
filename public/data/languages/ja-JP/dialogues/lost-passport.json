@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-lost-passport",
+  "title": "교번에서 여권 분실 신고하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "교번에서 여권 분실 신고하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-lost-passport-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "どうされましたか。",
+      "translation": "무슨 일이세요?",
+      "pronunciation": "dō saremashita ka.",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-lost-passport-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "パスポートをなくしてしまいました。",
+      "translation": "여권을 잃어버렸어요.",
+      "pronunciation": "pasupōto o nakushite shimaimashita.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-lost-passport-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "最後に確認したのはいつですか。",
+      "translation": "마지막으로 확인한 게 언제인가요?",
+      "pronunciation": "saigo ni kakunin shita no wa itsu desu ka.",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-lost-passport-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "今朝、ホテルを出る前です。",
+      "translation": "오늘 아침 호텔을 나오기 전이에요.",
+      "pronunciation": "kesa, hoteru o deru mae desu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-lost-passport-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "パスポートのコピーはお持ちですか。",
+      "translation": "여권 사본을 가지고 계세요?",
+      "pronunciation": "pasupōto no kopī wa omochi desu ka.",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-lost-passport-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい、スマホに写真があります。遺失届を出せますか。",
+      "translation": "네, 휴대폰에 사진이 있어요. 분실 신고를 할 수 있나요?",
+      "pronunciation": "hai, sumaho ni shashin ga arimasu. ishitsutodoke o dasemasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-lost-passport-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい、状況を伺います。領事館にもご相談ください。",
+      "translation": "네, 상황을 여쭤보겠습니다. 영사관에도 문의하세요.",
+      "pronunciation": "hai, jōkyō o ukagaimasu. ryōjikan ni mo gosōdan kudasai.",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-lost-passport-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ありがとうございます。届出の受理番号も教えていただけますか。",
+      "translation": "감사합니다. 신고 접수 번호도 알려 주실 수 있나요?",
+      "pronunciation": "arigatō gozaimasu. todokede no juri bangō mo oshiete itadakemasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

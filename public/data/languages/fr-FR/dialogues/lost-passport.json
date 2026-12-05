@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-lost-passport",
+  "title": "여권 분실 신고와 영사관 문의하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "여권 분실 신고와 영사관 문의하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "fr-dialogues-lost-passport-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bonjour, que puis-je faire pour vous ?",
+      "translation": "안녕하세요, 무엇을 도와드릴까요?",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-lost-passport-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "J'ai perdu mon passeport pendant mon séjour.",
+      "translation": "여행 중에 여권을 잃어버렸어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-lost-passport-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Quand l'avez-vous vu pour la dernière fois ?",
+      "translation": "마지막으로 본 것이 언제인가요?",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-lost-passport-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hier soir, à l'hôtel. J'ai déjà vérifié dans ma chambre.",
+      "translation": "어젯밤 호텔에서요. 객실은 이미 확인했어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-lost-passport-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Avez-vous une copie de votre passeport ?",
+      "translation": "여권 사본이 있나요?",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-lost-passport-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, une photo sur mon téléphone. Puis-je faire une déclaration de perte ?",
+      "translation": "네, 휴대폰에 사진이 있어요. 분실 신고를 할 수 있을까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-lost-passport-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Nous allons noter les circonstances. Contactez également votre consulat.",
+      "translation": "상황을 기록하겠습니다. 영사관에도 연락하세요.",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-lost-passport-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "D'accord. Puis-je obtenir un justificatif de cette déclaration ?",
+      "translation": "알겠습니다. 신고 증빙을 받을 수 있을까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

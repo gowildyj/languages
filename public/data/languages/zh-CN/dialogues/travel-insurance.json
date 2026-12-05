@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-travel-insurance",
+  "title": "여행자보험 의료비 청구 서류 확인하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "여행자보험 의료비 청구 서류 확인하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-travel-insurance-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "您好，这里是旅行保险援助中心。",
+      "translation": "안녕하세요, 여행자보험 지원센터입니다.",
+      "pronunciation": "nín hǎo, zhèlǐ shì lǚxíng bǎoxiǎn yuánzhù zhōngxīn.",
+      "speaker": "상담원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, zhèlǐ shì lǚxíng bǎoxiǎn yuánzhù zhōngxīn."
+      }
+    },
+    {
+      "id": "zh-dialogues-travel-insurance-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "我在国外看了医生，想咨询一下医疗费用怎么理赔。",
+      "translation": "해외에서 진료를 받았는데 의료비 보험금 청구 방법을 문의하고 싶어요.",
+      "pronunciation": "wǒ zài guówài kàn le yīshēng, xiǎng zīxún yíxià yīliáo fèiyòng zěnme lǐpéi.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ zài guówài kàn le yīshēng, xiǎng zīxún yíxià yīliáo fèiyòng zěnme lǐpéi."
+      }
+    },
+    {
+      "id": "zh-dialogues-travel-insurance-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "麻烦您提供一下保单号码。",
+      "translation": "보험 증권 번호를 알려 주세요.",
+      "pronunciation": "máfan nín tígōng yíxià bǎodān hàomǎ.",
+      "speaker": "상담원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "máfan nín tígōng yíxià bǎodān hàomǎ."
+      }
+    },
+    {
+      "id": "zh-dialogues-travel-insurance-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "好的，我需要先自己垫付医疗费吗？",
+      "translation": "네, 의료비를 제가 먼저 지불해야 하나요?",
+      "pronunciation": "hǎo de, wǒ xūyào xiān zìjǐ diànfù yīliáofèi ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, wǒ xūyào xiān zìjǐ diànfù yīliáofèi ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-travel-insurance-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "这个要根据您的保险条款和医疗机构来确定。",
+      "translation": "보험 약관과 의료기관에 따라 결정돼요.",
+      "pronunciation": "zhège yào gēnjù nín de bǎoxiǎn tiáokuǎn hé yīliáo jīgòu lái quèdìng.",
+      "speaker": "상담원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhège yào gēnjù nín de bǎoxiǎn tiáokuǎn hé yīliáo jīgòu lái quèdìng."
+      }
+    },
+    {
+      "id": "zh-dialogues-travel-insurance-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "那我需要向医院索取哪些材料？",
+      "translation": "그럼 병원에 어떤 서류를 요청해야 하나요?",
+      "pronunciation": "nà wǒ xūyào xiàng yīyuàn suǒqǔ nǎxiē cáiliào?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà wǒ xūyào xiàng yīyuàn suǒqǔ nǎxiē cáiliào?"
+      }
+    },
+    {
+      "id": "zh-dialogues-travel-insurance-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "请保留医疗费用明细和诊疗记录，具体要求我们会再确认。",
+      "translation": "의료비 명세서와 진료 기록을 보관하세요. 구체적인 요건은 다시 확인해 드릴게요.",
+      "pronunciation": "qǐng bǎoliú yīliáo fèiyòng míngxì hé zhěnliáo jìlù, jùtǐ yāoqiú wǒmen huì zài quèrèn.",
+      "speaker": "상담원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qǐng bǎoliú yīliáo fèiyòng míngxì hé zhěnliáo jìlù, jùtǐ yāoqiú wǒmen huì zài quèrèn."
+      }
+    },
+    {
+      "id": "zh-dialogues-travel-insurance-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "好的，能把理赔流程发到我的邮箱吗？",
+      "translation": "네, 보험금 청구 절차를 제 이메일로 보내 주실 수 있나요?",
+      "pronunciation": "hǎo de, néng bǎ lǐpéi liúchéng fā dào wǒ de yóuxiāng ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, néng bǎ lǐpéi liúchéng fā dào wǒ de yóuxiāng ma?"
+      }
+    }
+  ]
+}

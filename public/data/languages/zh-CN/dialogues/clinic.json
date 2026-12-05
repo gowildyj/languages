@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-clinic",
+  "title": "병원에서 배가 아픈 증상 설명하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "병원에서 배가 아픈 증상 설명하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-clinic-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您好，哪儿不舒服？",
+      "translation": "안녕하세요, 어디가 불편하세요?",
+      "pronunciation": "nín hǎo, nǎr bù shūfu?",
+      "speaker": "의사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, nǎr bù shūfu?"
+      }
+    },
+    {
+      "id": "zh-dialogues-clinic-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我从昨天晚上开始肚子疼。",
+      "translation": "어젯밤부터 배가 아파요.",
+      "pronunciation": "wǒ cóng zuótiān wǎnshang kāishǐ dùzi téng.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ cóng zuótiān wǎnshang kāishǐ dùzi téng."
+      }
+    },
+    {
+      "id": "zh-dialogues-clinic-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "具体是哪个位置疼？",
+      "translation": "구체적으로 어느 부위가 아픈가요?",
+      "pronunciation": "jùtǐ shì nǎge wèizhi téng?",
+      "speaker": "의사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jùtǐ shì nǎge wèizhi téng?"
+      }
+    },
+    {
+      "id": "zh-dialogues-clinic-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "主要是这儿，一阵一阵地疼。",
+      "translation": "주로 여기요. 간헐적으로 아파요.",
+      "pronunciation": "zhǔyào shì zhèr, yí zhèn yí zhèn de téng.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhǔyào shì zhèr, yí zhèn yí zhèn de téng."
+      }
+    },
+    {
+      "id": "zh-dialogues-clinic-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "有没有发烧或者呕吐？",
+      "translation": "열이 나거나 구토를 했나요?",
+      "pronunciation": "yǒu méiyǒu fāshāo huòzhě ǒutù?",
+      "speaker": "의사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu méiyǒu fāshāo huòzhě ǒutù?"
+      }
+    },
+    {
+      "id": "zh-dialogues-clinic-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "没有吐，但是有点恶心。",
+      "translation": "토하지는 않았는데 조금 메스꺼워요.",
+      "pronunciation": "méiyǒu tù, dànshì yǒudiǎn ěxin.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "méiyǒu tù, dànshì yǒudiǎn ěxin."
+      }
+    },
+    {
+      "id": "zh-dialogues-clinic-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您平时有吃什么药吗？",
+      "translation": "평소에 복용하는 약이 있으세요?",
+      "pronunciation": "nín píngshí yǒu chī shénme yào ma?",
+      "speaker": "의사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín píngshí yǒu chī shénme yào ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-clinic-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "有，我带了用药清单。",
+      "translation": "네, 복용 약 목록을 가져왔어요.",
+      "pronunciation": "yǒu, wǒ dài le yòngyào qīngdān.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu, wǒ dài le yòngyào qīngdān."
+      }
+    }
+  ]
+}

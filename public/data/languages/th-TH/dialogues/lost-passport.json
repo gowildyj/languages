@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-lost-passport",
+  "title": "경찰서에서 여권 분실 신고하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "경찰서에서 여권 분실 신고하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-lost-passport-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "มีเรื่องอะไรให้ช่วยครับ",
+      "translation": "어떤 일을 도와드릴까요?",
+      "pronunciation": "mii rʉ̂ang a-rai hâi chûai khráp",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-lost-passport-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "พาสปอร์ตหายค่ะ",
+      "translation": "여권을 잃어버렸어요.",
+      "pronunciation": "phaat-sà-bpɔ̀ɔt hǎai khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-lost-passport-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เห็นพาสปอร์ตครั้งสุดท้ายเมื่อไหร่ครับ",
+      "translation": "마지막으로 여권을 본 게 언제인가요?",
+      "pronunciation": "hěn phaat-sà-bpɔ̀ɔt khráng sùt-tháai mʉ̂a-rài khráp",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-lost-passport-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เมื่อวานตอนเช็กอินที่โรงแรมค่ะ",
+      "translation": "어제 호텔 체크인할 때요.",
+      "pronunciation": "mʉ̂a-waan dtɔɔn chék-in thîi roong-rɛɛm khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-lost-passport-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "มีสำเนาพาสปอร์ตไหมครับ",
+      "translation": "여권 사본이 있나요?",
+      "pronunciation": "mii sǎm-nao phaat-sà-bpɔ̀ɔt mǎi khráp",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-lost-passport-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "มีรูปในมือถือค่ะ ขอแจ้งความได้ไหมคะ",
+      "translation": "휴대폰에 사진이 있어요. 신고할 수 있나요?",
+      "pronunciation": "mii rûup nai mʉʉ-thʉ̌ʉ khâ, khɔ̌ɔ jɛ̂ɛng-khwaam dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-lost-passport-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ได้ครับ จะบันทึกข้อมูลไว้ให้ แล้วติดต่อสถานทูตด้วยนะครับ",
+      "translation": "네, 정보를 기록해 드릴게요. 대사관에도 연락하세요.",
+      "pronunciation": "dâi khráp, jà ban-thʉ́k khɔ̂ɔ-muun wái hâi, lɛ́ɛo dtìt-dtɔ̀ɔ sà-thǎan-thûut dûai ná khráp",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-lost-passport-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอบคุณค่ะ ขอสำเนาใบแจ้งความด้วยได้ไหมคะ",
+      "translation": "감사합니다. 신고서 사본도 받을 수 있을까요?",
+      "pronunciation": "khɔ̀ɔp-khun khâ, khɔ̌ɔ sǎm-nao bai jɛ̂ɛng-khwaam dûai dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

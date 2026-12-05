@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-emergency-help",
+  "title": "쓰러진 친구를 위해 구급차 요청하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "쓰러진 친구를 위해 구급차 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-emergency-help-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Chị cần giúp gì không?",
+      "translation": "도움이 필요하세요?",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-emergency-help-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Anh giúp tôi với! Bạn tôi bị ngất.",
+      "translation": "도와주세요! 친구가 의식을 잃었어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-emergency-help-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Bạn chị ở đâu?",
+      "translation": "친구분은 어디에 있나요?",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-emergency-help-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ở kia, cạnh cửa ra vào.",
+      "translation": "저기 출입구 옆에 있어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-emergency-help-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Tôi gọi xe cấp cứu ngay.",
+      "translation": "바로 구급차를 부를게요.",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-emergency-help-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Cảm ơn anh. Nhanh giúp tôi với.",
+      "translation": "감사합니다. 서둘러 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

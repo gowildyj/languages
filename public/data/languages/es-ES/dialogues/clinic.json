@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-clinic",
+  "title": "병원에서 귀 통증과 증상 말하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "병원에서 귀 통증과 증상 말하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "es-dialogues-clinic-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Buenos días, ¿qué le pasa?",
+      "translation": "안녕하세요, 어디가 불편하세요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-clinic-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Me duele el oído izquierdo desde ayer.",
+      "translation": "어제부터 왼쪽 귀가 아파요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-clinic-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Ha estado nadando recientemente?",
+      "translation": "최근에 수영을 하셨어요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-clinic-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sí, ayer estuve en la piscina.",
+      "translation": "네, 어제 수영장에 있었어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-clinic-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Tiene fiebre o nota que oye peor?",
+      "translation": "열이 나거나 잘 들리지 않나요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-clinic-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "No tengo fiebre, pero oigo un poco menos por ese lado.",
+      "translation": "열은 없는데 그쪽 귀가 조금 덜 들려요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-clinic-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Tiene alguna alergia a medicamentos?",
+      "translation": "약물 알레르기가 있으세요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-clinic-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Que yo sepa, no.",
+      "translation": "제가 아는 한 없어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

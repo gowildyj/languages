@@ -514,6 +514,56 @@
           "description": "세금 환급 참여 매장인지 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
           "path": "data/languages/vi-VN/dialogues/tax-free.json",
           "count": 6
+        },
+        {
+          "id": "vi-dialogues-lost-passport",
+          "title": "여권 분실 신고와 영사관 문의하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "병원·응급상황",
+          "description": "여권 분실 신고와 영사관 문의하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/lost-passport.json",
+          "count": 8
+        },
+        {
+          "id": "vi-dialogues-lost-property",
+          "title": "호출 차량에 두고 내린 가방 찾기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "교통",
+          "description": "호출 차량에 두고 내린 가방 찾기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/lost-property.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-clinic",
+          "title": "병원에서 복통과 설사 증상 설명하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "병원·응급상황",
+          "description": "병원에서 복통과 설사 증상 설명하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/clinic.json",
+          "count": 8
+        },
+        {
+          "id": "vi-dialogues-travel-insurance",
+          "title": "해외 진료비 보험 청구 문의하기",
+          "level": "B2",
+          "group": "여행회화",
+          "topic": "병원·응급상황",
+          "description": "해외 진료비 보험 청구 문의하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/travel-insurance.json",
+          "count": 8
+        },
+        {
+          "id": "vi-dialogues-emergency-help",
+          "title": "쓰러진 친구를 위해 구급차 요청하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "병원·응급상황",
+          "description": "쓰러진 친구를 위해 구급차 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+          "path": "data/languages/vi-VN/dialogues/emergency-help.json",
+          "count": 6
         }
       ]
     }

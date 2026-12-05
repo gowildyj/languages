@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-travel-insurance",
+  "title": "해외 의료비 보험 청구 문의하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "해외 의료비 보험 청구 문의하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "es-dialogues-travel-insurance-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Servicio de asistencia del seguro de viaje, dígame.",
+      "translation": "여행자보험 지원센터입니다. 말씀하세요.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-travel-insurance-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "He tenido que ir a una clínica y quiero saber cómo solicitar el reembolso.",
+      "translation": "병원에 가야 했는데 환급을 신청하는 방법을 알고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-travel-insurance-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Necesito su número de póliza para consultar la cobertura.",
+      "translation": "보장 내용을 확인하려면 보험 증권 번호가 필요합니다.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-travel-insurance-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Lo tengo aquí. ¿Tengo que adelantar el importe de la consulta?",
+      "translation": "여기 있습니다. 진료비를 먼저 결제해야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-travel-insurance-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Depende de las condiciones de su póliza y del centro médico.",
+      "translation": "보험 약관과 의료기관에 따라 달라요.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-travel-insurance-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "¿Qué documentación debo pedir en la clínica?",
+      "translation": "병원에서 어떤 서류를 요청해야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-travel-insurance-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Guarde la factura desglosada y el informe médico. Le confirmaremos los demás requisitos.",
+      "translation": "상세 진료비 영수증과 진료 보고서를 보관하세요. 나머지 요건을 확인해 드릴게요.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-travel-insurance-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Perfecto. ¿Me lo puede enviar por correo electrónico?",
+      "translation": "좋아요. 이메일로 보내 주실 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-lost-property",
+  "title": "전철에 두고 내린 우산 찾기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "전철에 두고 내린 우산 찾기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-lost-property-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "どうされましたか。",
+      "translation": "무슨 일이세요?",
+      "pronunciation": "dō saremashita ka.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-lost-property-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "電車の中に傘を忘れてしまいました。",
+      "translation": "전철 안에 우산을 두고 내렸어요.",
+      "pronunciation": "densha no naka ni kasa o wasurete shimaimashita.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-lost-property-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "何時頃の電車ですか。",
+      "translation": "몇 시쯤 전철이었나요?",
+      "pronunciation": "nanji goro no densha desu ka.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-lost-property-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "十時頃です。黒い折り畳み傘です。",
+      "translation": "10시쯤이요. 검은 접이식 우산이에요.",
+      "pronunciation": "jūji goro desu. kuroi oritatami gasa desu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-lost-property-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "忘れ物センターに確認してみます。",
+      "translation": "분실물 센터에 확인해 볼게요.",
+      "pronunciation": "wasuremono sentā ni kakunin shite mimasu.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-lost-property-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ありがとうございます。お願いします。",
+      "translation": "감사합니다. 부탁드립니다.",
+      "pronunciation": "arigatō gozaimasu. onegai shimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-travel-insurance",
+  "title": "여행자보험 의료비 보장 확인하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "여행자보험 의료비 보장 확인하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-travel-insurance-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Buongiorno, servizio assistenza viaggi. Come posso aiutarla?",
+      "translation": "안녕하세요, 여행 지원센터입니다. 무엇을 도와드릴까요?",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-travel-insurance-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Sono in Italia e ho dovuto fare una visita medica. Vorrei sapere se le spese sono coperte.",
+      "translation": "이탈리아에 있는데 진료를 받아야 했어요. 의료비가 보장되는지 알고 싶습니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-travel-insurance-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Mi può fornire il numero della polizza?",
+      "translation": "보험 증권 번호를 알려 주시겠어요?",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-travel-insurance-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Certamente. Devo pagare la visita in anticipo?",
+      "translation": "물론이죠. 진료비를 먼저 지불해야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-travel-insurance-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Verifichiamo le condizioni della polizza prima di darle una risposta.",
+      "translation": "답변드리기 전에 보험 약관을 확인하겠습니다.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-travel-insurance-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Quali documenti devo conservare per la richiesta di rimborso?",
+      "translation": "보험금 청구를 위해 어떤 서류를 보관해야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-travel-insurance-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Conservi la fattura dettagliata e il referto medico. Le invieremo le istruzioni complete.",
+      "translation": "상세 영수증과 진료 결과서를 보관하세요. 전체 안내 사항을 보내 드릴게요.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-travel-insurance-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "La ringrazio. Può mandarmele via e-mail?",
+      "translation": "감사합니다. 이메일로 보내 주시겠어요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

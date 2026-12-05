@@ -496,6 +496,56 @@
           "description": "공항 면세점에서 영수증과 환승 조건 확인하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/tax-free.json",
           "count": 6
+        },
+        {
+          "id": "ar-dialogues-lost-passport",
+          "title": "여권 분실을 경찰에 신고하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "병원·응급상황",
+          "description": "여권 분실을 경찰에 신고하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/lost-passport.json",
+          "count": 8
+        },
+        {
+          "id": "ar-dialogues-lost-property",
+          "title": "택시에 두고 내린 지갑 찾기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "교통",
+          "description": "택시에 두고 내린 지갑 찾기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/lost-property.json",
+          "count": 6
+        },
+        {
+          "id": "ar-dialogues-clinic",
+          "title": "병원에서 어지럼증과 두통 설명하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "병원·응급상황",
+          "description": "병원에서 어지럼증과 두통 설명하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/clinic.json",
+          "count": 8
+        },
+        {
+          "id": "ar-dialogues-travel-insurance",
+          "title": "보험사에 의료비 보장과 청구 방법 문의하기",
+          "level": "B2",
+          "group": "여행회화",
+          "topic": "병원·응급상황",
+          "description": "보험사에 의료비 보장과 청구 방법 문의하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/travel-insurance.json",
+          "count": 8
+        },
+        {
+          "id": "ar-dialogues-emergency-help",
+          "title": "호흡이 어려운 일행을 위해 구급차 요청하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "병원·응급상황",
+          "description": "호흡이 어려운 일행을 위해 구급차 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/emergency-help.json",
+          "count": 6
         }
       ]
     }

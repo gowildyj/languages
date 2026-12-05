@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-clinic",
+  "title": "병원에서 어지럼증과 두통 설명하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "병원에서 어지럼증과 두통 설명하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-clinic-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ما الأعراض التي تشعرين بها؟",
+      "translation": "어떤 증상을 느끼세요?",
+      "pronunciation": "mā al-aʿrāḍ allatī tashʿurīna bihā?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-clinic-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "أشعر بدوار وصداع منذ هذا الصباح.",
+      "translation": "오늘 아침부터 어지럽고 머리가 아파요.",
+      "pronunciation": "ashʿur biduwār wa-ṣudāʿ mundhu hādhā aṣ-ṣabāḥ.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-clinic-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل يزداد الدوار عند الوقوف؟",
+      "translation": "일어설 때 어지럼증이 심해지나요?",
+      "pronunciation": "hal yazdād ad-duwār ʿinda al-wuqūf?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-clinic-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، وأشعر بالغثيان أحيانًا.",
+      "translation": "네, 때때로 메스꺼워요.",
+      "pronunciation": "naʿam, wa-ashʿur bil-ghathayān aḥyānan.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-clinic-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل حدث لكِ هذا من قبل؟",
+      "translation": "이전에 이런 일이 있었나요?",
+      "pronunciation": "hal ḥadatha laki hādhā min qabl?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-clinic-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "لا، هذه أول مرة.",
+      "translation": "아니요, 처음이에요.",
+      "pronunciation": "lā, hādhihi awwal marra.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-clinic-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل تتناولين أي أدوية بانتظام؟",
+      "translation": "정기적으로 복용하는 약이 있나요?",
+      "pronunciation": "hal tatanāwalīn ayy adwiya bintiẓām?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-clinic-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، أحضرت قائمة الأدوية معي.",
+      "translation": "네, 약 목록을 가져왔어요.",
+      "pronunciation": "naʿam, aḥḍartu qāʾimat al-adwiya maʿī.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

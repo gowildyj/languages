@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-lost-passport",
+  "title": "여권을 잃어버려 분실 신고하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "여권을 잃어버려 분실 신고하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-lost-passport-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您好，请问发生什么事了？",
+      "translation": "안녕하세요, 무슨 일이 있었나요?",
+      "pronunciation": "nín hǎo, qǐngwèn fāshēng shénme shì le?",
+      "speaker": "경찰관",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, qǐngwèn fāshēng shénme shì le?"
+      }
+    },
+    {
+      "id": "zh-dialogues-lost-passport-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我的护照找不到了，可能是丢了。",
+      "translation": "여권을 찾을 수 없어요. 잃어버린 것 같아요.",
+      "pronunciation": "wǒ de hùzhào zhǎo bu dào le, kěnéng shì diū le.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ de hùzhào zhǎo bu dào le, kěnéng shì diū le."
+      }
+    },
+    {
+      "id": "zh-dialogues-lost-passport-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您最后一次看到护照是什么时候？",
+      "translation": "마지막으로 여권을 본 게 언제인가요?",
+      "pronunciation": "nín zuìhòu yí cì kàn dào hùzhào shì shénme shíhou?",
+      "speaker": "경찰관",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín zuìhòu yí cì kàn dào hùzhào shì shénme shíhou?"
+      }
+    },
+    {
+      "id": "zh-dialogues-lost-passport-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "昨天在酒店办理入住的时候。",
+      "translation": "어제 호텔에서 체크인할 때요.",
+      "pronunciation": "zuótiān zài jiǔdiàn bànlǐ rùzhù de shíhou.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zuótiān zài jiǔdiàn bànlǐ rùzhù de shíhou."
+      }
+    },
+    {
+      "id": "zh-dialogues-lost-passport-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您有护照的照片或者复印件吗？",
+      "translation": "여권 사진이나 사본이 있으세요?",
+      "pronunciation": "nín yǒu hùzhào de zhàopiàn huòzhě fùyìnjiàn ma?",
+      "speaker": "경찰관",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín yǒu hùzhào de zhàopiàn huòzhě fùyìnjiàn ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-lost-passport-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "有，手机里有照片。我可以报失吗？",
+      "translation": "네, 휴대폰에 사진이 있어요. 분실 신고를 할 수 있나요?",
+      "pronunciation": "yǒu, shǒujī lǐ yǒu zhàopiàn. wǒ kěyǐ bàoshī ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu, shǒujī lǐ yǒu zhàopiàn. wǒ kěyǐ bàoshī ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-lost-passport-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我们先登记情况，您也需要联系韩国驻华使领馆。",
+      "translation": "먼저 상황을 기록하겠습니다. 중국 주재 한국 대사관이나 영사관에도 연락하셔야 해요.",
+      "pronunciation": "wǒmen xiān dēngjì qíngkuàng, nín yě xūyào liánxì Hánguó zhù Huá shǐlǐngguǎn.",
+      "speaker": "경찰관",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒmen xiān dēngjì qíngkuàng, nín yě xūyào liánxì Hánguó zhù Huá shǐlǐngguǎn."
+      }
+    },
+    {
+      "id": "zh-dialogues-lost-passport-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好的，请问能给我一份报失证明吗？",
+      "translation": "네, 분실 신고 증명서를 받을 수 있을까요?",
+      "pronunciation": "hǎo de, qǐngwèn néng gěi wǒ yí fèn bàoshī zhèngmíng ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, qǐngwèn néng gěi wǒ yí fèn bàoshī zhèngmíng ma?"
+      }
+    }
+  ]
+}

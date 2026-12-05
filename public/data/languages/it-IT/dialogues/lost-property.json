@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-lost-property",
+  "title": "택시에 두고 내린 안경 찾기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "택시에 두고 내린 안경 찾기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-lost-property-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buongiorno, mi dica pure.",
+      "translation": "안녕하세요, 말씀하세요.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-lost-property-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ho lasciato gli occhiali in un taxi.",
+      "translation": "택시에 안경을 두고 내렸어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-lost-property-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ha il numero della corsa o la ricevuta?",
+      "translation": "운행 번호나 영수증이 있나요?",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-lost-property-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, ho pagato con la carta e ho la ricevuta.",
+      "translation": "네, 카드로 결제했고 영수증이 있어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-lost-property-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Proviamo a contattare il tassista.",
+      "translation": "택시 기사에게 연락해 볼게요.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-lost-property-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Grazie. Gli occhiali sono in una custodia marrone.",
+      "translation": "감사합니다. 안경은 갈색 케이스에 있어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

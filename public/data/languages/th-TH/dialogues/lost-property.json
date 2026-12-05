@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-lost-property",
+  "title": "택시에 두고 내린 쇼핑백 찾기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "택시에 두고 내린 쇼핑백 찾기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-lost-property-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีอะไรให้ช่วยครับ",
+      "translation": "무엇을 도와드릴까요?",
+      "pronunciation": "mii a-rai hâi chûai khráp",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-lost-property-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ลืมถุงของไว้ในรถแท็กซี่ค่ะ",
+      "translation": "택시에 쇼핑백을 두고 내렸어요.",
+      "pronunciation": "lʉʉm thǔng khɔ̌ɔng wái nai rót thɛ́k-sîi khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-lost-property-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีข้อมูลการเดินทางไหมครับ",
+      "translation": "탑승 기록이 있나요?",
+      "pronunciation": "mii khɔ̂ɔ-muun gaan-doen-thaang mǎi khráp",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-lost-property-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีค่ะ จองผ่านแอปค่ะ",
+      "translation": "네, 앱으로 예약했어요.",
+      "pronunciation": "mii khâ, jɔɔng phàan ɛ́ɛp khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-lost-property-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เดี๋ยวลองติดต่อคนขับให้ครับ",
+      "translation": "기사에게 연락해 볼게요.",
+      "pronunciation": "dǐao lɔɔng dtìt-dtɔ̀ɔ khon-khàp hâi khráp",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-lost-property-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอบคุณค่ะ เป็นถุงกระดาษสีขาวค่ะ",
+      "translation": "감사합니다. 흰색 종이 쇼핑백이에요.",
+      "pronunciation": "khɔ̀ɔp-khun khâ, bpen thǔng grà-dàat sǐi khǎao khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

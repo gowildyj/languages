@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-emergency-help",
+  "title": "쓰러진 일행을 위해 구급차 요청하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "쓰러진 일행을 위해 구급차 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "fr-dialogues-emergency-help-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Vous avez besoin d'aide ?",
+      "translation": "도움이 필요하세요?",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-emergency-help-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Oui, mon amie s'est évanouie.",
+      "translation": "네, 친구가 쓰러졌어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-emergency-help-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Elle est où ?",
+      "translation": "친구분은 어디에 있나요?",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-emergency-help-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Là, près de la porte.",
+      "translation": "저기 문 옆에 있어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-emergency-help-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Je vais appeler les secours.",
+      "translation": "응급 구조를 요청할게요.",
+      "speaker": "현지인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-emergency-help-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Merci, vite, s'il vous plaît.",
+      "translation": "감사합니다. 빨리 부탁드려요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

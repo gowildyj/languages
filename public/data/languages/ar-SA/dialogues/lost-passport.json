@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-lost-passport",
+  "title": "여권 분실을 경찰에 신고하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "여권 분실을 경찰에 신고하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-lost-passport-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "كيف يمكنني مساعدتكِ؟",
+      "translation": "어떻게 도와드릴까요?",
+      "pronunciation": "kayfa yumkinunī musāʿadatuki?",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-lost-passport-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "لقد فقدت جواز سفري.",
+      "translation": "여권을 잃어버렸어요.",
+      "pronunciation": "laqad faqadtu jawāz safarī.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-lost-passport-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "متى رأيتِه لآخر مرة؟",
+      "translation": "마지막으로 본 것이 언제인가요?",
+      "pronunciation": "matā raʾaytīhi li-ākhir marra?",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-lost-passport-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "أمس، عندما وصلت إلى الفندق.",
+      "translation": "어제 호텔에 도착했을 때요.",
+      "pronunciation": "ams, ʿindamā waṣaltu ilā al-funduq.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-lost-passport-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل لديكِ نسخة من جواز السفر؟",
+      "translation": "여권 사본이 있나요?",
+      "pronunciation": "hal ladayki nuskha min jawāz as-safar?",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-lost-passport-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، لدي صورة على هاتفي. هل يمكنني تقديم بلاغ؟",
+      "translation": "네, 휴대폰에 사진이 있어요. 신고할 수 있나요?",
+      "pronunciation": "naʿam, ladayya ṣūra ʿalā hātifī. hal yumkinunī taqdīm balāgh?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-lost-passport-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "سنسجل التفاصيل. تواصلي أيضًا مع سفارتكِ أو قنصليتكِ.",
+      "translation": "상세 내용을 기록하겠습니다. 대사관이나 영사관에도 연락하세요.",
+      "pronunciation": "sanusajjil at-tafāṣīl. tawāṣalī ayḍan maʿa sifāratiki aw qunṣuliyyatiki.",
+      "speaker": "경찰관",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-lost-passport-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "شكرًا، هل يمكنني الحصول على نسخة من البلاغ؟",
+      "translation": "감사합니다. 신고서 사본을 받을 수 있나요?",
+      "pronunciation": "shukran, hal yumkinunī al-ḥuṣūl ʿalā nuskha min al-balāgh?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

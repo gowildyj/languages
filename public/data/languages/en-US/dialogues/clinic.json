@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-clinic",
+  "title": "병원에서 복통과 증상 설명하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "병원에서 복통과 증상 설명하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
+  "items": [
+    {
+      "id": "en-dialogues-clinic-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "What brings you in today?",
+      "translation": "오늘 어떤 일로 오셨어요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-clinic-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "I've had stomach pain since last night.",
+      "translation": "어젯밤부터 배가 아파요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-clinic-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Where exactly does it hurt?",
+      "translation": "정확히 어디가 아픈가요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-clinic-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mostly around here. The pain comes and goes.",
+      "translation": "주로 이 근처요. 통증이 왔다 갔다 해요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-clinic-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Have you had any vomiting or fever?",
+      "translation": "구토를 하거나 열이 났나요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-clinic-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "I felt nauseous this morning, but I haven't thrown up.",
+      "translation": "오늘 아침 메스꺼웠지만 토하지는 않았어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-clinic-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Do you have any allergies or take any medication regularly?",
+      "translation": "알레르기나 정기적으로 복용하는 약이 있나요?",
+      "speaker": "의사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-clinic-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "I brought a list of my medications. Here it is.",
+      "translation": "복용하는 약 목록을 가져왔어요. 여기 있습니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

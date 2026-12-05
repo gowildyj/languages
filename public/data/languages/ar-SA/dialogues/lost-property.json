@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-lost-property",
+  "title": "택시에 두고 내린 지갑 찾기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "택시에 두고 내린 지갑 찾기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-lost-property-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أهلًا، ما المشكلة؟",
+      "translation": "안녕하세요, 어떤 문제가 있으세요?",
+      "pronunciation": "ahlan, mā al-mushkila?",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-lost-property-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "تركت محفظتي في سيارة الأجرة.",
+      "translation": "택시에 지갑을 두고 내렸어요.",
+      "pronunciation": "taraktu miḥfaẓatī fī sayyārat al-ujra.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-lost-property-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل لديكِ رقم الرحلة؟",
+      "translation": "운행 번호가 있나요?",
+      "pronunciation": "hal ladayki raqm ar-riḥla?",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-lost-property-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، لدي تفاصيل الحجز في التطبيق.",
+      "translation": "네, 앱에 예약 정보가 있어요.",
+      "pronunciation": "naʿam, ladayya tafāṣīl al-ḥajz fī at-taṭbīq.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-lost-property-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "سنحاول الاتصال بالسائق.",
+      "translation": "기사에게 연락해 보겠습니다.",
+      "pronunciation": "sanuḥāwil al-ittiṣāl bis-sāʾiq.",
+      "speaker": "상담원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-lost-property-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "شكرًا، المحفظة بنية وصغيرة.",
+      "translation": "감사합니다. 작고 갈색인 지갑이에요.",
+      "pronunciation": "shukran, al-miḥfaẓa bunniyya wa-ṣaghīra.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}
