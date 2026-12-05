@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "it-vocabulary-cafe-drinks-bakery-basics",
+  "title": "기본 카페·음료·베이커리",
+  "level": "A1",
+  "description": "기본 카페·음료·베이커리 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-basics-1",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il caffè espresso",
+      "translation": "에스프레소",
+      "pronunciation": "/il kafˈfɛ eˈsprɛsso/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Un caffè espresso, per favore.",
+          "translation": "에스프레소 한 잔 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-basics-2",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il cappuccino",
+      "translation": "카푸치노",
+      "pronunciation": "/il kapputˈtʃino/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Vorrei un cappuccino con latte di soia.",
+          "translation": "두유를 넣은 카푸치노 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-basics-3",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il caffellatte",
+      "translation": "우유 커피",
+      "pronunciation": "/il kaffelˈlatte/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Un caffellatte senza zucchero, per favore.",
+          "translation": "설탕 없는 우유 커피 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-basics-4",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il caffè macchiato",
+      "translation": "마키아토·우유를 조금 넣은 에스프레소",
+      "pronunciation": "/il kafˈfɛ makkjaˈto/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Prendo un caffè macchiato.",
+          "translation": "마키아토로 할게요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-basics-5",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il tè",
+      "translation": "차",
+      "pronunciation": "/il tɛ/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Avete del tè verde?",
+          "translation": "녹차가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-basics-6",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la cioccolata calda",
+      "translation": "핫초콜릿",
+      "pronunciation": "/la tʃokkoˈlata ˈkalda/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "La cioccolata calda è fatta con latte?",
+          "translation": "핫초콜릿은 우유로 만드나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-basics-7",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la spremuta d’arancia",
+      "translation": "갓 짠 오렌지주스",
+      "pronunciation": "/la spreˈmuta daˈrantʃa/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Una spremuta d’arancia, per favore.",
+          "translation": "생오렌지주스 한 잔 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-basics-8",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il cornetto",
+      "translation": "코르네토·이탈리아식 크루아상",
+      "pronunciation": "/il korˈnetto/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Vorrei un cornetto alla marmellata.",
+          "translation": "잼이 든 코르네토 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-basics-9",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il biscotto",
+      "translation": "비스킷·쿠키",
+      "pronunciation": "/il bisˈkotto/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Due biscotti al cioccolato, per favore.",
+          "translation": "초콜릿 쿠키 두 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-basics-10",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la torta",
+      "translation": "케이크",
+      "pronunciation": "/la ˈtorta/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Vorrei una fetta di torta.",
+          "translation": "케이크 한 조각 주세요."
+        }
+      ]
+    }
+  ]
+}

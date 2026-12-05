@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-cafe-drinks-bakery-basics",
+  "title": "기본 카페·음료·베이커리",
+  "level": "A1",
+  "description": "기본 카페·음료·베이커리 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-basics-1",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "чай",
+      "translation": "차",
+      "pronunciation": "chay",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "чай",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Мне чёрный чай без сахара.",
+          "translation": "설탕 없는 홍차 주세요.",
+          "pronunciation": "mne chyórnyy chay bez sákhara."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-basics-2",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "эспрессо",
+      "translation": "에스프레소",
+      "pronunciation": "esprésso",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "эспре́ссо",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Двойной эспрессо, пожалуйста.",
+          "translation": "더블 에스프레소 주세요.",
+          "pronunciation": "dvoynóy esprésso, pozháluysta."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-basics-3",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "капучино",
+      "translation": "카푸치노",
+      "pronunciation": "kapuchíno",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "капучи́но",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Можно капучино на овсяном молоке?",
+          "translation": "귀리 음료를 넣은 카푸치노를 주실 수 있나요?",
+          "pronunciation": "mózhno kapuchíno na ovsyánom moloké?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-basics-4",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "латте",
+      "translation": "라테",
+      "pronunciation": "látte",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "ла́тте",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Мне латте с собой.",
+          "translation": "라테 한 잔 포장해 주세요.",
+          "pronunciation": "mne látte s sobóy."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-basics-5",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "какао",
+      "translation": "코코아 음료",
+      "pronunciation": "kakáo",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "кака́о",
+        "gender": "neuter"
+      },
+      "examples": [
+        {
+          "text": "Какао у вас сладкое?",
+          "translation": "코코아는 단가요?",
+          "pronunciation": "kakáo u vas sládkoye?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-basics-6",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "апельсиновый сок",
+      "translation": "오렌지주스",
+      "pronunciation": "apel'sínovyy sok",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "апельси́новый сок",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Есть свежевыжатый апельсиновый сок?",
+          "translation": "갓 짠 오렌지주스가 있나요?",
+          "pronunciation": "yest' svezhevýzhatyy apel'sínovyy sok?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-basics-7",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "круассан",
+      "translation": "크루아상",
+      "pronunciation": "kruassán",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "круасса́н",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Можно разогреть круассан?",
+          "translation": "크루아상을 데워 주실 수 있나요?",
+          "pronunciation": "mózhno razogrét' kruassán?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-basics-8",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "печенье",
+      "translation": "쿠키·비스킷",
+      "pronunciation": "pechén'ye",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "пече́нье",
+        "gender": "neuter"
+      },
+      "examples": [
+        {
+          "text": "В этом печенье есть орехи?",
+          "translation": "이 쿠키에 견과류가 들어 있나요?",
+          "pronunciation": "v étom pechén'ye yest' orékhi?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-basics-9",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "кекс",
+      "translation": "컵케이크·작은 케이크",
+      "pronunciation": "keks",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "кекс",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Мне лимонный кекс, пожалуйста.",
+          "translation": "레몬 케이크 하나 주세요.",
+          "pronunciation": "mne limónnyy keks, pozháluysta."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-basics-10",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "булочка",
+      "translation": "작은 빵",
+      "pronunciation": "búlochka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "бу́лочка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Эта булочка свежая?",
+          "translation": "이 빵은 신선한가요?",
+          "pronunciation": "éta búlochka svézhaya?"
+        }
+      ]
+    }
+  ]
+}

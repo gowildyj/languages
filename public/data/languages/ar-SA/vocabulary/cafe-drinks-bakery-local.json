@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-cafe-drinks-bakery-local",
+  "title": "현지 카페·음료·베이커리",
+  "level": "A2",
+  "description": "현지 카페·음료·베이커리 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-cafe-drinks-bakery-local-1",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "قهوة عربية",
+      "translation": "아랍식 커피",
+      "pronunciation": "qahwa ʿarabiyya",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "هل القهوة العربية مع الهيل؟",
+          "translation": "아랍식 커피에 카다멈이 들어 있나요?",
+          "pronunciation": "hal al-qahwa al-ʿarabiyya maʿa al-hayl?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cafe-drinks-bakery-local-2",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "شاي كرك",
+      "translation": "카락차·향신료 밀크티",
+      "pronunciation": "shāy karak",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد شاي كرك بقليل من السكر.",
+          "translation": "설탕을 조금 넣은 카락차 주세요.",
+          "pronunciation": "urīdu shāy karak bi-qalīl min as-sukkar."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cafe-drinks-bakery-local-3",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "شاي بالنعناع",
+      "translation": "민트차",
+      "pronunciation": "shāy bin-naʿnāʿ",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل يمكن تقديم الشاي بالنعناع بدون سكر؟",
+          "translation": "민트차를 설탕 없이 제공할 수 있나요?",
+          "pronunciation": "hal yumkin taqdīm ash-shāy bin-naʿnāʿ bidūn sukkar?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cafe-drinks-bakery-local-4",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "قهوة مثلجة",
+      "translation": "아이스커피",
+      "pronunciation": "qahwa muthallaja",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "أريد قهوة مثلجة بدون حليب.",
+          "translation": "우유 없는 아이스커피 주세요.",
+          "pronunciation": "urīdu qahwa muthallaja bidūn ḥalīb."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cafe-drinks-bakery-local-5",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "قهوة منزوعة الكافيين",
+      "translation": "디카페인 커피",
+      "pronunciation": "qahwa manzūʿat al-kāfiyīn",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "هل عندكم قهوة منزوعة الكافيين؟",
+          "translation": "디카페인 커피가 있나요?",
+          "pronunciation": "hal ʿindakum qahwa manzūʿat al-kāfiyīn?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cafe-drinks-bakery-local-6",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "معمول",
+      "translation": "마아물·대추야자 등을 넣은 과자",
+      "pronunciation": "maʿmūl",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل المعمول محشو بالتمر؟",
+          "translation": "마아물 속에 대추야자가 들어 있나요?",
+          "pronunciation": "hal al-maʿmūl maḥshū bit-tamr?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cafe-drinks-bakery-local-7",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "بقلاوة",
+      "translation": "바클라바·견과류 시럽 페이스트리",
+      "pronunciation": "baqlāwa",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "أريد علبة صغيرة من البقلاوة.",
+          "translation": "바클라바 작은 상자 하나 주세요.",
+          "pronunciation": "urīdu ʿulba ṣaghīra min al-baqlāwa."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cafe-drinks-bakery-local-8",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "كعك بالسمسم",
+      "translation": "참깨 카악·참깨를 입힌 빵 또는 과자",
+      "pronunciation": "kaʿk bis-simsim",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل الكعك بالسمسم طازج؟",
+          "translation": "참깨 카악은 신선한가요?",
+          "pronunciation": "hal al-kaʿk bis-simsim ṭāzij?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cafe-drinks-bakery-local-9",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "فطيرة الجبن",
+      "translation": "치즈 파이",
+      "pronunciation": "faṭīrat al-jubn",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "هل يمكن تسخين فطيرة الجبن؟",
+          "translation": "치즈 파이를 데워 주실 수 있나요?",
+          "pronunciation": "hal yumkin taskhīn faṭīrat al-jubn?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-cafe-drinks-bakery-local-10",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "سحلب",
+      "translation": "사흘랍·걸쭉한 우유 음료",
+      "pronunciation": "saḥlab",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل السحلب يقدم ساخنا؟",
+          "translation": "사흘랍은 따뜻하게 제공되나요?",
+          "pronunciation": "hal as-saḥlab yuqaddam sākhinan?"
+        }
+      ]
+    }
+  ]
+}

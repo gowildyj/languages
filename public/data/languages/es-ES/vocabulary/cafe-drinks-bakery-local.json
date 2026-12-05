@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-cafe-drinks-bakery-local",
+  "title": "현지 카페·음료·베이커리",
+  "level": "A2",
+  "description": "현지 카페·음료·베이커리 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-local-1",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el café descafeinado",
+      "translation": "디카페인 커피",
+      "pronunciation": "/el kaˈfe deskafeiˈnaðo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Tenéis café descafeinado de máquina?",
+          "translation": "머신으로 내리는 디카페인 커피가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-local-2",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el café con hielo",
+      "translation": "얼음을 곁들인 커피",
+      "pronunciation": "/el kaˈfe kon ˈjelo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Un café con hielo y sin azúcar, por favor.",
+          "translation": "설탕 없는 얼음 커피 한 잔 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-local-3",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la horchata",
+      "translation": "오르차타·스페인식 타이거너트 음료",
+      "pronunciation": "/la oɾˈtʃata/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿La horchata lleva azúcar añadido?",
+          "translation": "오르차타에 설탕을 첨가했나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-local-4",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el granizado",
+      "translation": "그라니사도·얼음 음료",
+      "pronunciation": "/el ɡɾaniˈθaðo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Quiero un granizado de limón.",
+          "translation": "레몬 그라니사도 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-local-5",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la ensaimada",
+      "translation": "엔사이마다·마요르카식 페이스트리",
+      "pronunciation": "/la ensajˈmaða/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿La ensaimada está hecha con manteca de cerdo?",
+          "translation": "엔사이마다는 돼지기름으로 만드나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-local-6",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la napolitana de chocolate",
+      "translation": "초콜릿 페이스트리",
+      "pronunciation": "/la napoliˈtana de tʃokoˈlate/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Una napolitana de chocolate, por favor.",
+          "translation": "초콜릿 페이스트리 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-local-7",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el fartón",
+      "translation": "파르톤·오르차타에 찍어 먹는 빵",
+      "pronunciation": "/el faɾˈton/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Me pone dos fartones con la horchata?",
+          "translation": "오르차타에 파르톤 두 개를 주시겠어요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-local-8",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la palmera",
+      "translation": "팔메라·하트 모양 페이스트리",
+      "pronunciation": "/la palˈmeɾa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Tenéis palmeras sin chocolate?",
+          "translation": "초콜릿 없는 팔메라가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-local-9",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el bizcocho",
+      "translation": "스펀지케이크",
+      "pronunciation": "/el biθˈkotʃo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Una porción de bizcocho de limón.",
+          "translation": "레몬 스펀지케이크 한 조각 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-cafe-drinks-bakery-local-10",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el mollete",
+      "translation": "몰레테·부드러운 스페인식 빵",
+      "pronunciation": "/el moˈʝete/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Quiero un mollete tostado con aceite de oliva.",
+          "translation": "올리브유를 곁들인 구운 몰레테 주세요."
+        }
+      ]
+    }
+  ]
+}

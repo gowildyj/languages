@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-cafe-drinks-bakery-basics",
+  "title": "기본 카페·음료·베이커리",
+  "level": "A1",
+  "description": "기본 카페·음료·베이커리 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-basics-1",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "紅茶",
+      "translation": "홍차",
+      "pronunciation": "こうちゃ · kōcha",
+      "examples": [
+        {
+          "text": "温かい紅茶をください。",
+          "translation": "따뜻한 홍차 주세요.",
+          "pronunciation": "atatakai kōcha o kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-basics-2",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "緑茶",
+      "translation": "녹차",
+      "pronunciation": "りょくちゃ · ryokucha",
+      "examples": [
+        {
+          "text": "冷たい緑茶はありますか。",
+          "translation": "차가운 녹차가 있나요?",
+          "pronunciation": "tsumetai ryokucha wa arimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-basics-3",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "カフェラテ",
+      "translation": "카페라테",
+      "pronunciation": "kafe rate",
+      "examples": [
+        {
+          "text": "カフェラテを豆乳で作れますか。",
+          "translation": "카페라테를 두유로 만들 수 있나요?",
+          "pronunciation": "kafe rate o tōnyū de tsukuremasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-basics-4",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "アイスコーヒー",
+      "translation": "아이스커피",
+      "pronunciation": "aisu kōhī",
+      "examples": [
+        {
+          "text": "アイスコーヒーを氷少なめでお願いします。",
+          "translation": "아이스커피에 얼음을 적게 넣어 주세요.",
+          "pronunciation": "aisu kōhī o kōri sukuname de onegai shimasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-basics-5",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "オレンジジュース",
+      "translation": "오렌지주스",
+      "pronunciation": "orenji jūsu",
+      "examples": [
+        {
+          "text": "オレンジジュースを一杯ください。",
+          "translation": "오렌지주스 한 잔 주세요.",
+          "pronunciation": "orenji jūsu o ippai kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-basics-6",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ココア",
+      "translation": "코코아 음료",
+      "pronunciation": "kokoa",
+      "examples": [
+        {
+          "text": "ココアは甘いですか。",
+          "translation": "코코아는 단가요?",
+          "pronunciation": "kokoa wa amai desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-basics-7",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "クロワッサン",
+      "translation": "크루아상",
+      "pronunciation": "kurowassan",
+      "examples": [
+        {
+          "text": "クロワッサンを二つください。",
+          "translation": "크루아상 두 개 주세요.",
+          "pronunciation": "kurowassan o futatsu kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-basics-8",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "食パン",
+      "translation": "식빵",
+      "pronunciation": "しょくパン · shokupan",
+      "examples": [
+        {
+          "text": "食パンは何枚切りですか。",
+          "translation": "식빵은 몇 장으로 썰어져 있나요?",
+          "pronunciation": "shokupan wa nanmai giri desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-basics-9",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "クッキー",
+      "translation": "쿠키",
+      "pronunciation": "kukkī",
+      "examples": [
+        {
+          "text": "このクッキーにはナッツが入っていますか。",
+          "translation": "이 쿠키에 견과류가 들어 있나요?",
+          "pronunciation": "kono kukkī ni wa nattsu ga haitte imasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-cafe-drinks-bakery-basics-10",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ショートケーキ",
+      "translation": "쇼트케이크",
+      "pronunciation": "shōto kēki",
+      "examples": [
+        {
+          "text": "いちごのショートケーキを一つください。",
+          "translation": "딸기 쇼트케이크 하나 주세요.",
+          "pronunciation": "ichigo no shōto kēki o hitotsu kudasai."
+        }
+      ]
+    }
+  ]
+}

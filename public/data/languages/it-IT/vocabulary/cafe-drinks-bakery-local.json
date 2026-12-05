@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "it-vocabulary-cafe-drinks-bakery-local",
+  "title": "현지 카페·음료·베이커리",
+  "level": "A2",
+  "description": "현지 카페·음료·베이커리 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-local-1",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il caffè ristretto",
+      "translation": "리스트레토·짧게 추출한 에스프레소",
+      "pronunciation": "/il kafˈfɛ risˈtretto/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Un caffè ristretto al banco, per favore.",
+          "translation": "카운터에서 마실 리스트레토 한 잔 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-local-2",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il caffè lungo",
+      "translation": "룽고·길게 추출한 에스프레소",
+      "pronunciation": "/il kafˈfɛ ˈluŋɡo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Preferisco un caffè lungo.",
+          "translation": "저는 룽고를 선호해요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-local-3",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il decaffeinato",
+      "translation": "디카페인 커피",
+      "pronunciation": "/il dekafeiˈnato/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Si può avere un decaffeinato?",
+          "translation": "디카페인 커피를 받을 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-local-4",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il caffè shakerato",
+      "translation": "셰이커로 만든 차가운 커피",
+      "pronunciation": "/il kafˈfɛ ʃakeˈrato/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Un caffè shakerato senza zucchero, per favore.",
+          "translation": "설탕 없는 셰이커라토 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-local-5",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il marocchino",
+      "translation": "마로키노·코코아와 우유 거품을 넣은 커피",
+      "pronunciation": "/il marokˈkino/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Il marocchino contiene cacao?",
+          "translation": "마로키노에 코코아가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-local-6",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il maritozzo",
+      "translation": "마리토초·크림을 채운 달콤한 빵",
+      "pronunciation": "/il mariˈtottso/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Avete un maritozzo con la panna?",
+          "translation": "생크림을 채운 마리토초가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-local-7",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la crostata",
+      "translation": "크로스타타·잼 타르트",
+      "pronunciation": "/la kroˈstata/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Una fetta di crostata all’albicocca, per favore.",
+          "translation": "살구 타르트 한 조각 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-local-8",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il bombolone",
+      "translation": "봄볼로네·속을 채운 도넛",
+      "pronunciation": "/il bomboˈlone/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Il bombolone è ripieno di crema?",
+          "translation": "봄볼로네에 크림이 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-local-9",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il cantuccio",
+      "translation": "칸투초·토스카나식 아몬드 비스킷",
+      "pronunciation": "/il kanˈtuttʃo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Vorrei un sacchetto di cantucci.",
+          "translation": "칸투초 한 봉지 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-cafe-drinks-bakery-local-10",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la granita",
+      "translation": "그라니타·얼음 디저트",
+      "pronunciation": "/la ɡraˈnita/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "La granita al limone è molto dolce?",
+          "translation": "레몬 그라니타는 아주 단가요?"
+        }
+      ]
+    }
+  ]
+}

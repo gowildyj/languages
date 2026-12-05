@@ -1,0 +1,429 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-cafe-drinks-bakery-local",
+  "title": "카페·음료·베이커리",
+  "level": "A2",
+  "description": "카페·음료·베이커리 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-1",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "拿铁",
+      "translation": "라테",
+      "pronunciation": "nátiě",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nátiě",
+        "measureWord": "杯"
+      },
+      "examples": [
+        {
+          "text": "拿铁可以换成燕麦奶吗？",
+          "translation": "라테의 우유를 귀리 음료로 바꿀 수 있나요?",
+          "pronunciation": "Nátiě kěyǐ huàn chéng yànmàinǎi ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-2",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "美式咖啡",
+      "translation": "아메리카노",
+      "pronunciation": "měishì kāfēi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "měishì kāfēi",
+        "measureWord": "杯"
+      },
+      "examples": [
+        {
+          "text": "来一杯冰美式咖啡，少冰。",
+          "translation": "아이스 아메리카노 한 잔 주세요. 얼음은 적게요.",
+          "pronunciation": "Lái yì bēi bīng měishì kāfēi, shǎo bīng."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-3",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "卡布奇诺",
+      "translation": "카푸치노",
+      "pronunciation": "kǎbùqínuò",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kǎbùqínuò",
+        "measureWord": "杯"
+      },
+      "examples": [
+        {
+          "text": "卡布奇诺可以加一份浓缩吗？",
+          "translation": "카푸치노에 에스프레소 샷을 추가할 수 있나요?",
+          "pronunciation": "Kǎbùqínuò kěyǐ jiā yí fèn nóngsuō ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-4",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "浓缩咖啡",
+      "translation": "에스프레소",
+      "pronunciation": "nóngsuō kāfēi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nóngsuō kāfēi",
+        "measureWord": "杯"
+      },
+      "examples": [
+        {
+          "text": "我要一杯双份浓缩咖啡。",
+          "translation": "더블 에스프레소 한 잔 주세요.",
+          "pronunciation": "Wǒ yào yì bēi shuāngfèn nóngsuō kāfēi."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-5",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "冷萃咖啡",
+      "translation": "콜드브루",
+      "pronunciation": "lěngcuì kāfēi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lěngcuì kāfēi",
+        "measureWord": "杯"
+      },
+      "examples": [
+        {
+          "text": "冷萃咖啡可以不加冰吗？",
+          "translation": "콜드브루에 얼음을 넣지 않을 수 있나요?",
+          "pronunciation": "Lěngcuì kāfēi kěyǐ bù jiā bīng ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-6",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "低因咖啡",
+      "translation": "디카페인·저카페인 커피",
+      "pronunciation": "dīyīn kāfēi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dīyīn kāfēi",
+        "measureWord": "杯"
+      },
+      "examples": [
+        {
+          "text": "你们有低因咖啡吗？",
+          "translation": "디카페인 커피가 있나요?",
+          "pronunciation": "Nǐmen yǒu dīyīn kāfēi ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-7",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "柠檬茶",
+      "translation": "레몬차",
+      "pronunciation": "níngméngchá",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "níngméngchá",
+        "measureWord": "杯"
+      },
+      "examples": [
+        {
+          "text": "柠檬茶可以做成无糖的吗？",
+          "translation": "레몬차를 무가당으로 만들 수 있나요?",
+          "pronunciation": "Níngméngchá kěyǐ zuò chéng wútáng de ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-8",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "水果茶",
+      "translation": "과일차",
+      "pronunciation": "shuǐguǒchá",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shuǐguǒchá",
+        "measureWord": "杯"
+      },
+      "examples": [
+        {
+          "text": "这杯水果茶里有什么水果？",
+          "translation": "이 과일차에는 어떤 과일이 들어 있나요?",
+          "pronunciation": "Zhè bēi shuǐguǒchá li yǒu shénme shuǐguǒ?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-9",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "珍珠奶茶",
+      "translation": "타피오카 펄 밀크티",
+      "pronunciation": "zhēnzhū nǎichá",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhēnzhū nǎichá",
+        "measureWord": "杯"
+      },
+      "examples": [
+        {
+          "text": "珍珠奶茶要三分糖，去冰。",
+          "translation": "펄 밀크티는 당도 30%, 얼음 없이 주세요.",
+          "pronunciation": "Zhēnzhū nǎichá yào sānfēn táng, qù bīng."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-10",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "茉莉花茶",
+      "translation": "재스민차",
+      "pronunciation": "mòlìhuāchá",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mòlìhuāchá",
+        "measureWord": "杯"
+      },
+      "examples": [
+        {
+          "text": "来一杯热的茉莉花茶。",
+          "translation": "따뜻한 재스민차 한 잔 주세요.",
+          "pronunciation": "Lái yì bēi rè de mòlìhuāchá."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-11",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "乌龙茶",
+      "translation": "우롱차",
+      "pronunciation": "wūlóngchá",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wūlóngchá",
+        "measureWord": "杯"
+      },
+      "examples": [
+        {
+          "text": "乌龙茶可以续水吗？",
+          "translation": "우롱차에 물을 더 부어 주실 수 있나요?",
+          "pronunciation": "Wūlóngchá kěyǐ xù shuǐ ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-12",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "酸梅汤",
+      "translation": "새콤한 매실·오매 음료",
+      "pronunciation": "suānméitāng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "suānméitāng",
+        "measureWord": "杯"
+      },
+      "examples": [
+        {
+          "text": "酸梅汤会不会太甜？",
+          "translation": "오매 음료가 너무 달지는 않나요?",
+          "pronunciation": "Suānméitāng huì bu huì tài tián?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-13",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "可颂",
+      "translation": "크루아상",
+      "pronunciation": "kěsòng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěsòng",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "这个可颂能帮我加热一下吗？",
+          "translation": "이 크루아상을 데워 주실 수 있나요?",
+          "pronunciation": "Zhège kěsòng néng bāng wǒ jiārè yíxià ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-14",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "吐司",
+      "translation": "토스트·식빵",
+      "pronunciation": "tǔsī",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tǔsī",
+        "measureWord": "片"
+      },
+      "examples": [
+        {
+          "text": "吐司可以帮我切片吗？",
+          "translation": "식빵을 썰어 주실 수 있나요?",
+          "pronunciation": "Tǔsī kěyǐ bāng wǒ qiēpiàn ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-15",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "蛋挞",
+      "translation": "에그타르트",
+      "pronunciation": "dàntà",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàntà",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "蛋挞是刚出炉的吗？",
+          "translation": "에그타르트는 갓 구웠나요?",
+          "pronunciation": "Dàntà shì gāng chūlú de ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-16",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "菠萝包",
+      "translation": "보뤄바오·파인애플 모양 빵",
+      "pronunciation": "bōluóbāo",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bōluóbāo",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "这个菠萝包里面有馅儿吗？",
+          "translation": "이 보뤄바오에 속이 들어 있나요?",
+          "pronunciation": "Zhège bōluóbāo lǐmian yǒu xiànr ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-17",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "老婆饼",
+      "translation": "라오포빙·동과 소를 넣은 과자",
+      "pronunciation": "lǎopobǐng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lǎopobǐng",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "老婆饼是用猪油做的吗？",
+          "translation": "라오포빙은 돼지기름으로 만들었나요?",
+          "pronunciation": "Lǎopobǐng shì yòng zhūyóu zuò de ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-18",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "桃酥",
+      "translation": "타오쑤·바삭한 중국식 과자",
+      "pronunciation": "táosū",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "táosū",
+        "measureWord": "块"
+      },
+      "examples": [
+        {
+          "text": "我想买半斤桃酥。",
+          "translation": "타오쑤 250그램을 사고 싶어요.",
+          "pronunciation": "Wǒ xiǎng mǎi bàn jīn táosū."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-19",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "绿豆糕",
+      "translation": "녹두과자",
+      "pronunciation": "lǜdòugāo",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lǜdòugāo",
+        "measureWord": "块"
+      },
+      "examples": [
+        {
+          "text": "这个绿豆糕是低糖的吗？",
+          "translation": "이 녹두과자는 저당 제품인가요?",
+          "pronunciation": "Zhège lǜdòugāo shì dītáng de ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-cafe-drinks-bakery-local-20",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "麻薯",
+      "translation": "모찌류·쫄깃한 찹쌀 과자",
+      "pronunciation": "máshǔ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "máshǔ",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "这个麻薯是什么口味的？",
+          "translation": "이 모찌는 무슨 맛인가요?",
+          "pronunciation": "Zhège máshǔ shì shénme kǒuwèi de?"
+        }
+      ]
+    }
+  ]
+}

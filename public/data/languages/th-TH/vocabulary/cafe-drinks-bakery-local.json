@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-cafe-drinks-bakery-local",
+  "title": "현지 카페·음료·베이커리",
+  "level": "A2",
+  "description": "현지 카페·음료·베이커리 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "th-vocabulary-cafe-drinks-bakery-local-1",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ชาไทย",
+      "translation": "태국식 밀크티",
+      "pronunciation": "chaa thai",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอชาไทยหวานน้อยน้ำแข็งน้อยค่ะ",
+          "translation": "당도와 얼음을 줄인 태국 밀크티 주세요.",
+          "pronunciation": "khɔ̌ɔ chaa thai wǎan nɔ́ɔi nám-khɛ̌ng nɔ́ɔi khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cafe-drinks-bakery-local-2",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ชาเขียวนม",
+      "translation": "녹차 밀크티",
+      "pronunciation": "chaa khǐao nom",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ชาเขียวนมเปลี่ยนเป็นนมถั่วเหลืองได้ไหมคะ",
+          "translation": "녹차 밀크티의 우유를 두유로 바꿀 수 있나요?",
+          "pronunciation": "chaa khǐao nom bplìan bpen nom thùa-lʉ̌ang dâi mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cafe-drinks-bakery-local-3",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "โอเลี้ยง",
+      "translation": "올리앙·태국식 아이스 블랙커피",
+      "pronunciation": "oo-líang",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอโอเลี้ยงหวานน้อยค่ะ",
+          "translation": "덜 단 올리앙 주세요.",
+          "pronunciation": "khɔ̌ɔ oo-líang wǎan nɔ́ɔi khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cafe-drinks-bakery-local-4",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ชามะนาว",
+      "translation": "라임 홍차",
+      "pronunciation": "chaa má-naao",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอชามะนาวไม่ใส่น้ำแข็งค่ะ",
+          "translation": "얼음 없는 라임 홍차 주세요.",
+          "pronunciation": "khɔ̌ɔ chaa má-naao mâi sài nám-khɛ̌ng khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cafe-drinks-bakery-local-5",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "นมชมพู",
+      "translation": "놈촘푸·분홍색 시럽 우유",
+      "pronunciation": "nom chom-phuu",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "นมชมพูนี้หวานมากไหมคะ",
+          "translation": "이 분홍 우유는 많이 단가요?",
+          "pronunciation": "nom chom-phuu níi wǎan mâak mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cafe-drinks-bakery-local-6",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "น้ำอ้อย",
+      "translation": "사탕수수 주스",
+      "pronunciation": "nám-ɔ̂ɔi",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอน้ำอ้อยหนึ่งขวดค่ะ",
+          "translation": "사탕수수 주스 한 병 주세요.",
+          "pronunciation": "khɔ̌ɔ nám-ɔ̂ɔi nʉ̀ng khùat khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cafe-drinks-bakery-local-7",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ขนมปังสังขยา",
+      "translation": "판다누스 커스터드 등을 곁들인 빵",
+      "pronunciation": "khà-nǒm-bpang sǎng-khà-yǎa",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขนมปังสังขยานี้ใช้ไข่ไหมคะ",
+          "translation": "이 커스터드 빵에 달걀을 사용하나요?",
+          "pronunciation": "khà-nǒm-bpang sǎng-khà-yǎa níi chái khài mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cafe-drinks-bakery-local-8",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ขนมปังปิ้ง",
+      "translation": "토스트",
+      "pronunciation": "khà-nǒm-bpang bpîng",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอขนมปังปิ้งทาเนยค่ะ",
+          "translation": "버터를 바른 토스트 주세요.",
+          "pronunciation": "khɔ̌ɔ khà-nǒm-bpang bpîng thaa nəəi khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cafe-drinks-bakery-local-9",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "เค้กใบเตย",
+      "translation": "판다누스 케이크",
+      "pronunciation": "khéek bai dtəəi",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "เค้กใบเตยมีครีมไหมคะ",
+          "translation": "판다누스 케이크에 크림이 들어 있나요?",
+          "pronunciation": "khéek bai dtəəi mii khriim mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-cafe-drinks-bakery-local-10",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ขนมปังไส้ถั่วแดง",
+      "translation": "단팥빵",
+      "pronunciation": "khà-nǒm-bpang sâi thùa-dɛɛng",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ช่วยอุ่นขนมปังไส้ถั่วแดงให้หน่อยค่ะ",
+          "translation": "단팥빵을 데워 주세요.",
+          "pronunciation": "chûai ùn khà-nǒm-bpang sâi thùa-dɛɛng hâi nɔ̀i khâ"
+        }
+      ]
+    }
+  ]
+}

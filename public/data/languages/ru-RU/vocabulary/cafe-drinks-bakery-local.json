@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-cafe-drinks-bakery-local",
+  "title": "현지 카페·음료·베이커리",
+  "level": "A2",
+  "description": "현지 카페·음료·베이커리 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-local-1",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "раф",
+      "translation": "라프커피·크림과 바닐라 설탕을 넣은 커피",
+      "pronunciation": "raf",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "раф",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Можно раф с меньшим количеством сахара?",
+          "translation": "라프커피의 설탕을 줄일 수 있나요?",
+          "pronunciation": "mózhno raf s mén'shim kolíchestvom sákhara?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-local-2",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "квас",
+      "translation": "크바스·곡물 발효 음료",
+      "pronunciation": "kvas",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "квас",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Квас у вас домашний?",
+          "translation": "크바스는 직접 만드나요?",
+          "pronunciation": "kvas u vas domáshniy?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-local-3",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "морс",
+      "translation": "모르스·베리 음료",
+      "pronunciation": "mors",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "морс",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Мне клюквенный морс без льда.",
+          "translation": "얼음 없는 크랜베리 모르스 주세요.",
+          "pronunciation": "mne klyúkvennyy mors bez l'da."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-local-4",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "компот",
+      "translation": "콤포트·과일을 끓인 음료",
+      "pronunciation": "kompót",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "компо́т",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Из каких фруктов этот компот?",
+          "translation": "이 콤포트는 어떤 과일로 만들었나요?",
+          "pronunciation": "iz kakíkh frúktov étot kompót?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-local-5",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "облепиховый чай",
+      "translation": "산자나무 열매차",
+      "pronunciation": "oblepíkhovyy chay",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "облепи́ховый чай",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Можно облепиховый чай без мёда?",
+          "translation": "꿀 없는 산자나무 열매차를 주실 수 있나요?",
+          "pronunciation": "mózhno oblepíkhovyy chay bez myóda?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-local-6",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ватрушка",
+      "translation": "바트루시카·치즈 등을 채운 빵",
+      "pronunciation": "vatrúshka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "ватру́шка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Ватрушка с творогом ещё тёплая?",
+          "translation": "트보로크를 채운 바트루시카는 아직 따뜻한가요?",
+          "pronunciation": "vatrúshka s tvorogóm yeshchó tyóplaya?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-local-7",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "пряник",
+      "translation": "프랴니크·향신료를 넣은 과자",
+      "pronunciation": "pryánik",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "пря́ник",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Можно два пряника с собой?",
+          "translation": "프랴니크 두 개 포장해 주실 수 있나요?",
+          "pronunciation": "mózhno dva pryánika s sobóy?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-local-8",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "пастила",
+      "translation": "파스틸라·과일 과자",
+      "pronunciation": "pastilá",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "пастила́",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "В этой пастиле есть яичный белок?",
+          "translation": "이 파스틸라에 달걀흰자가 들어 있나요?",
+          "pronunciation": "v étoy pastilé yest' yaíchnyy belók?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-local-9",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "зефир",
+      "translation": "제피르·과일 퓌레로 만든 폭신한 과자",
+      "pronunciation": "zefír",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "зефи́р",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Этот зефир сделан на пектине или на желатине?",
+          "translation": "이 제피르는 펙틴으로 만들었나요, 젤라틴으로 만들었나요?",
+          "pronunciation": "étot zefír sdélan na pektíne íli na zhelatíne?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-cafe-drinks-bakery-local-10",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "слойка",
+      "translation": "슬로이카·겹겹이 쌓인 페이스트리",
+      "pronunciation": "slóyka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "сло́йка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Есть слойка с яблоком?",
+          "translation": "사과 페이스트리가 있나요?",
+          "pronunciation": "yest' slóyka s yáblokom?"
+        }
+      ]
+    }
+  ]
+}
