@@ -1,13 +1,12 @@
 {
   "schemaVersion": 1,
-  "id": "es-sentences-travel",
-  "title": "여행과 식당",
+  "id": "es-sentences-essentials",
+  "title": "여행 필수 표현",
   "level": "A1",
-  "topic": "여행",
-  "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+  "description": "화장실·가격 묻기, 주문, 못 알아들었을 때처럼 여행에서 가장 먼저 쓰는 문장이에요.",
   "items": [
     {
-      "id": "es-sentences-travel-bano",
+      "id": "es-sentences-essentials-bano",
       "locale": "es-ES",
       "type": "sentences",
       "level": "A1",
@@ -17,7 +16,7 @@
       "note": "의문문은 앞뒤에 ¿ ?를 붙여요."
     },
     {
-      "id": "es-sentences-travel-cuanto",
+      "id": "es-sentences-essentials-cuanto",
       "locale": "es-ES",
       "type": "sentences",
       "level": "A1",
@@ -27,7 +26,7 @@
       "note": "여러 개면 ¿Cuánto cuestan?"
     },
     {
-      "id": "es-sentences-travel-cafe-please",
+      "id": "es-sentences-essentials-cafe-please",
       "locale": "es-ES",
       "type": "sentences",
       "level": "A1",
@@ -37,7 +36,7 @@
       "note": "por favor = 부탁해요."
     },
     {
-      "id": "es-sentences-travel-cuenta",
+      "id": "es-sentences-essentials-cuenta",
       "locale": "es-ES",
       "type": "sentences",
       "level": "A1",
@@ -46,7 +45,7 @@
       "pronunciation": "/la ˈkwenta poɾ faˈβoɾ/"
     },
     {
-      "id": "es-sentences-travel-no-entiendo",
+      "id": "es-sentences-essentials-no-entiendo",
       "locale": "es-ES",
       "type": "sentences",
       "level": "A1",
@@ -56,7 +55,7 @@
       "note": "동사 앞에 no를 붙여 부정해요."
     },
     {
-      "id": "es-sentences-travel-despacio",
+      "id": "es-sentences-essentials-despacio",
       "locale": "es-ES",
       "type": "sentences",
       "level": "A1",

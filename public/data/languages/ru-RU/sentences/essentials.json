@@ -1,13 +1,12 @@
 {
   "schemaVersion": 1,
-  "id": "ru-sentences-travel",
-  "title": "여행과 식당",
+  "id": "ru-sentences-essentials",
+  "title": "여행 필수 표현",
   "level": "A1",
-  "topic": "여행",
-  "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+  "description": "화장실·가격 묻기, 주문, 못 알아들었을 때처럼 여행에서 가장 먼저 쓰는 문장이에요.",
   "items": [
     {
-      "id": "ru-sentences-travel-toilet",
+      "id": "ru-sentences-essentials-toilet",
       "locale": "ru-RU",
       "type": "sentences",
       "level": "A1",
@@ -17,7 +16,7 @@
       "note": "Где = 어디. 명사만 바꿔 길을 물을 수 있어요."
     },
     {
-      "id": "ru-sentences-travel-price",
+      "id": "ru-sentences-essentials-price",
       "locale": "ru-RU",
       "type": "sentences",
       "level": "A1",
@@ -27,7 +26,7 @@
       "note": "가격을 묻는 기본 표현이에요. Сколько = 얼마나."
     },
     {
-      "id": "ru-sentences-travel-menu",
+      "id": "ru-sentences-essentials-menu",
       "locale": "ru-RU",
       "type": "sentences",
       "level": "A1",
@@ -37,7 +36,7 @@
       "note": "Можно + 명사 = ~ 주실 수 있나요?"
     },
     {
-      "id": "ru-sentences-travel-not-understand",
+      "id": "ru-sentences-essentials-not-understand",
       "locale": "ru-RU",
       "type": "sentences",
       "level": "A1",
@@ -47,7 +46,7 @@
       "note": "не는 동사 앞에 두어 부정해요."
     },
     {
-      "id": "ru-sentences-travel-slowly",
+      "id": "ru-sentences-essentials-slowly",
       "locale": "ru-RU",
       "type": "sentences",
       "level": "A1",
@@ -57,7 +56,7 @@
       "note": "медленнее는 ‘더 천천히’라는 비교급이에요."
     },
     {
-      "id": "ru-sentences-travel-delicious",
+      "id": "ru-sentences-essentials-delicious",
       "locale": "ru-RU",
       "type": "sentences",
       "level": "A1",

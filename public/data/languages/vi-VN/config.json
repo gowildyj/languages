@@ -71,41 +71,51 @@
           "id": "vi-vocabulary-food",
           "title": "음식과 음료",
           "level": "A1",
-          "topic": "음식",
           "description": "식당과 카페에서 바로 쓰는 기본 단어예요.",
           "path": "data/languages/vi-VN/vocabulary/food.json",
           "count": 4,
-          "examples": 4
+          "examples": 4,
+          "themes": [
+            "cafe",
+            "restaurant"
+          ]
         },
         {
           "id": "vi-vocabulary-people",
           "title": "사람과 동물",
           "level": "A1",
-          "topic": "사람",
           "description": "주변 사람과 동물을 가리키는 단어예요.",
           "path": "data/languages/vi-VN/vocabulary/people.json",
           "count": 4,
-          "examples": 4
+          "examples": 4,
+          "themes": [
+            "home-school"
+          ]
         },
         {
           "id": "vi-vocabulary-daily",
-          "title": "일상",
+          "title": "집과 학교, 시간",
           "level": "A1",
-          "topic": "일상",
           "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
           "path": "data/languages/vi-VN/vocabulary/daily.json",
           "count": 5,
-          "examples": 5
+          "examples": 5,
+          "themes": [
+            "home-school"
+          ]
         },
         {
           "id": "vi-vocabulary-transport",
           "title": "교통수단과 이동",
           "level": "A1",
-          "topic": "교통",
           "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
           "path": "data/languages/vi-VN/vocabulary/transport.json",
           "count": 8,
-          "examples": 8
+          "examples": 8,
+          "themes": [
+            "transport",
+            "airport"
+          ]
         }
       ]
     },
@@ -118,28 +128,36 @@
           "id": "vi-sentences-greetings",
           "title": "인사",
           "level": "A1",
-          "topic": "인사",
           "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
           "path": "data/languages/vi-VN/sentences/greetings.json",
-          "count": 7
+          "count": 7,
+          "themes": [
+            "greetings"
+          ]
         },
         {
-          "id": "vi-sentences-travel",
-          "title": "여행과 식당",
+          "id": "vi-sentences-essentials",
+          "title": "여행 필수 표현",
           "level": "A1",
-          "topic": "여행",
-          "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
-          "path": "data/languages/vi-VN/sentences/travel.json",
-          "count": 6
+          "description": "화장실·가격 묻기, 주문, 못 알아들었을 때처럼 여행에서 가장 먼저 쓰는 문장이에요.",
+          "path": "data/languages/vi-VN/sentences/essentials.json",
+          "count": 6,
+          "themes": [
+            "restaurant",
+            "shopping",
+            "sightseeing"
+          ]
         },
         {
           "id": "vi-sentences-hotel-requests",
           "title": "호텔에서 요청하기",
           "level": "A2",
-          "topic": "숙소",
           "description": "호텔 예약, 시설 이용, 짐 보관 등 숙소에서 필요한 요청을 익혀요.",
           "path": "data/languages/vi-VN/sentences/hotel-requests.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
         }
       ]
     },
@@ -152,468 +170,520 @@
           "id": "vi-dialogues-cafe",
           "title": "카페에서 주문하기",
           "level": "A1",
-          "topic": "일상",
           "description": "연유 아이스커피를 주문하고, 매장에서 마실지 고른 뒤 계산해 봐요.",
           "path": "data/languages/vi-VN/dialogues/cafe.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "cafe"
+          ]
         },
         {
           "id": "vi-dialogues-intro",
           "title": "처음 만났을 때",
           "level": "A1",
-          "topic": "만남",
           "description": "처음 만난 또래와 이름과 출신을 소개해요. mình은 친근하게 ‘나’를 가리켜요.",
           "path": "data/languages/vi-VN/dialogues/intro.json",
-          "count": 4
+          "count": 4,
+          "themes": [
+            "greetings"
+          ]
         },
         {
           "id": "vi-dialogues-hotel-checkin",
           "title": "호텔 체크인",
-          "level": "A1",
-          "topic": "숙소",
+          "level": "A2",
           "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
           "path": "data/languages/vi-VN/dialogues/hotel-checkin.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "vi-dialogues-repeat",
           "title": "다시 천천히 말해 달라고 하기",
           "level": "A1",
-          "group": "기본회화",
-          "topic": "의사소통",
           "description": "나이가 비슷하거나 조금 많은 남성에게 정중하게 다시 물어요.",
           "path": "data/languages/vi-VN/dialogues/repeat.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
         },
         {
           "id": "vi-dialogues-food-without",
           "title": "반미에서 고수 빼기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "길거리 음식",
           "description": "남부에서 쓰는 ngò rí로 반미의 고수를 빼 달라고 해요.",
           "path": "data/languages/vi-VN/dialogues/food-without.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "vi-dialogues-food-extra",
           "title": "쌀국수에 고수 많이 넣기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "남부식 표현으로 쌀국수에 고수는 많이, 양파는 적게 넣어 달라고 해요.",
           "path": "data/languages/vi-VN/dialogues/food-extra.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "vi-dialogues-food-side",
           "title": "분짜의 허브와 고수 따로 받기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "북부식 rau mùi 표현으로 고수와 허브를 따로 요청해요.",
           "path": "data/languages/vi-VN/dialogues/food-side.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "vi-dialogues-airport-seat",
           "title": "창가 좌석 요청하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "공항·비행기",
           "description": "창가 좌석 요청하기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/vi-VN/dialogues/airport-seat.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "airport"
+          ]
         },
         {
           "id": "vi-dialogues-transport",
           "title": "차량 호출 기사 만나기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "교통",
           "description": "차량 호출 기사 만나기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/vi-VN/dialogues/transport.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
         },
         {
           "id": "vi-dialogues-hotel-bags",
           "title": "체크아웃 후 짐 맡기기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "숙소",
           "description": "체크아웃 후 짐 맡기기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/vi-VN/dialogues/hotel-bags.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "vi-dialogues-shopping-size",
           "title": "시장 망고 맛보고 사기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "쇼핑",
           "description": "시장 망고 맛보고 사기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/vi-VN/dialogues/shopping-size.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         },
         {
           "id": "vi-dialogues-tour",
           "title": "호이안 바구니배 투어 문의하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "관광",
           "description": "호이안 바구니배 투어 문의하기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/vi-VN/dialogues/tour.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "sightseeing"
+          ]
         },
         {
           "id": "vi-dialogues-airport-baggage",
           "title": "수하물 미도착 신고하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "공항·비행기",
           "description": "수하물 미도착 신고하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
           "path": "data/languages/vi-VN/dialogues/airport-baggage.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "airport"
+          ]
         },
         {
           "id": "vi-dialogues-transport-change",
           "title": "차량 기사에게 하차 장소 변경하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "교통",
           "description": "차량 기사에게 하차 장소 변경하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
           "path": "data/languages/vi-VN/dialogues/transport-change.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
         },
         {
           "id": "vi-dialogues-hotel-problem",
           "title": "온수 문제와 객실 변경 문의하기",
           "level": "B2",
-          "group": "여행회화",
-          "topic": "숙소",
           "description": "온수 문제와 객실 변경 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
           "path": "data/languages/vi-VN/dialogues/hotel-problem.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "vi-dialogues-payment",
           "title": "QR 결제가 안 될 때 현금으로 내기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "통신·결제",
           "description": "QR 결제가 안 될 때 현금으로 내기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
           "path": "data/languages/vi-VN/dialogues/payment.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "money"
+          ]
         },
         {
           "id": "vi-dialogues-pharmacy",
           "title": "약국에서 배가 불편하다고 설명하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "약국에서 배가 불편하다고 설명하기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
           "path": "data/languages/vi-VN/dialogues/pharmacy.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "vi-dialogues-immigration",
           "title": "베트남 입국 목적과 체류 기간 설명하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "공항·비행기",
           "description": "베트남 입국 목적과 체류 기간 설명하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
           "path": "data/languages/vi-VN/dialogues/immigration.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "airport"
+          ]
         },
         {
           "id": "vi-dialogues-inflight",
           "title": "기내에서 차와 물 주문하기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "공항·비행기",
           "description": "기내에서 차와 물 주문하기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/vi-VN/dialogues/inflight.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "airport"
+          ]
         },
         {
           "id": "vi-dialogues-sim-data",
           "title": "베트남에서 관광용 유심 구매하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "통신·결제",
           "description": "베트남에서 관광용 유심 구매하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
           "path": "data/languages/vi-VN/dialogues/sim-data.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "money"
+          ]
         },
         {
           "id": "vi-dialogues-exchange",
           "title": "베트남 동으로 환전하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "통신·결제",
           "description": "베트남 동으로 환전하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
           "path": "data/languages/vi-VN/dialogues/exchange.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "money"
+          ]
         },
         {
           "id": "vi-dialogues-directions",
           "title": "시장까지 가는 길 물어보기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "관광·길 찾기",
           "description": "시장까지 가는 길 물어보기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/vi-VN/dialogues/directions.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "sightseeing",
+            "transport"
+          ]
         },
         {
           "id": "vi-dialogues-food-recommend",
           "title": "후에식 국수 추천받기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "후에식 국수 추천받기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/vi-VN/dialogues/food-recommend.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "vi-dialogues-market-prepare",
           "title": "잭프루트 손질 요청하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "쇼핑·시장",
           "description": "잭프루트 손질 요청하기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/vi-VN/dialogues/market-prepare.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         },
         {
           "id": "vi-dialogues-cafe-custom",
           "title": "연유 커피를 진하고 덜 달게 주문하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "카페",
           "description": "연유 커피를 진하고 덜 달게 주문하기 상황에서 필요한 표현을 익혀요. 제공 옵션과 추가 요금은 학습용 예시예요.",
           "path": "data/languages/vi-VN/dialogues/cafe-custom.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "cafe"
+          ]
         },
         {
           "id": "vi-dialogues-food-takeout",
           "title": "반미 포장 주문하기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "반미 포장 주문하기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/vi-VN/dialogues/food-takeout.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "vi-dialogues-food-add-order",
           "title": "생채소와 라임 추가 주문하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "생채소와 라임 추가 주문하기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/vi-VN/dialogues/food-add-order.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "vi-dialogues-hotel-breakfast",
           "title": "호텔 조식에 쌀국수 있는지 묻기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "숙소",
           "description": "호텔 조식에 쌀국수 있는지 묻기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/vi-VN/dialogues/hotel-breakfast.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "vi-dialogues-hotel-pool",
           "title": "호텔 수영장 수건 빌리기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "숙소",
           "description": "호텔 수영장 수건 빌리기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/vi-VN/dialogues/hotel-pool.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "vi-dialogues-wellness",
           "title": "베트남 스파에서 발 마사지 예약하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "여가·액티비티",
           "description": "베트남 스파에서 발 마사지 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/vi-VN/dialogues/wellness.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
         },
         {
           "id": "vi-dialogues-activity-book",
           "title": "등불 만들기 체험 예약하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "여가·액티비티",
           "description": "등불 만들기 체험 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/vi-VN/dialogues/activity-book.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
         },
         {
           "id": "vi-dialogues-equipment-rental",
           "title": "자전거 대여와 반납 시간 확인하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "여가·액티비티",
           "description": "자전거 대여와 반납 시간 확인하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/vi-VN/dialogues/equipment-rental.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
         },
         {
           "id": "vi-dialogues-sight-ticket",
           "title": "유적지에서 성인 입장권 구매하기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "관광·길 찾기",
           "description": "유적지에서 성인 입장권 구매하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
           "path": "data/languages/vi-VN/dialogues/sight-ticket.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "sightseeing"
+          ]
         },
         {
           "id": "vi-dialogues-reservation-change",
           "title": "메콩강 투어 픽업 시간 변경하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "관광·길 찾기",
           "description": "메콩강 투어 픽업 시간 변경하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
           "path": "data/languages/vi-VN/dialogues/reservation-change.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "sightseeing"
+          ]
         },
         {
           "id": "vi-dialogues-weather-cancel",
           "title": "우천으로 취소된 섬 투어 환불 요청하기",
           "level": "B2",
-          "group": "여행회화",
-          "topic": "여가·액티비티",
           "description": "우천으로 취소된 섬 투어 환불 요청하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
           "path": "data/languages/vi-VN/dialogues/weather-cancel.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
         },
         {
           "id": "vi-dialogues-shopping-return",
           "title": "시장 상점에서 불량 지퍼 교환 문의하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "쇼핑·시장",
           "description": "시장 상점에서 불량 지퍼 교환 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
           "path": "data/languages/vi-VN/dialogues/shopping-return.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         },
         {
           "id": "vi-dialogues-tax-free",
           "title": "세금 환급 참여 매장인지 문의하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "쇼핑·시장",
           "description": "세금 환급 참여 매장인지 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
           "path": "data/languages/vi-VN/dialogues/tax-free.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         },
         {
           "id": "vi-dialogues-lost-passport",
           "title": "여권 분실 신고와 영사관 문의하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "여권 분실 신고와 영사관 문의하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/vi-VN/dialogues/lost-passport.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "vi-dialogues-lost-property",
           "title": "호출 차량에 두고 내린 가방 찾기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "교통",
           "description": "호출 차량에 두고 내린 가방 찾기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/vi-VN/dialogues/lost-property.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "transport",
+            "health"
+          ]
         },
         {
           "id": "vi-dialogues-clinic",
           "title": "병원에서 복통과 설사 증상 설명하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "병원에서 복통과 설사 증상 설명하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/vi-VN/dialogues/clinic.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "vi-dialogues-travel-insurance",
           "title": "해외 진료비 보험 청구 문의하기",
           "level": "B2",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "해외 진료비 보험 청구 문의하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/vi-VN/dialogues/travel-insurance.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "vi-dialogues-emergency-help",
           "title": "쓰러진 친구를 위해 구급차 요청하기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "쓰러진 친구를 위해 구급차 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/vi-VN/dialogues/emergency-help.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "vi-dialogues-restaurant-book",
           "title": "해산물 식당에서 가족 자리 예약하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "해산물 식당에서 가족 자리 예약하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
           "path": "data/languages/vi-VN/dialogues/restaurant-book.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "vi-dialogues-restaurant-wait",
           "title": "쌀국수집에서 자리 기다리기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "쌀국수집에서 자리 기다리기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
           "path": "data/languages/vi-VN/dialogues/restaurant-wait.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "vi-dialogues-food-preparation",
           "title": "보네의 달걀 익힘 정도 선택하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "보네의 달걀 익힘 정도 선택하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
           "path": "data/languages/vi-VN/dialogues/food-preparation.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "vi-dialogues-food-dietary",
           "title": "채식 쌀국수의 육수와 피시소스 확인하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "채식 쌀국수의 육수와 피시소스 확인하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 식단 제한과 알레르기는 구별하며, 실제 재료와 교차 접촉 여부는 식당에 직접 확인해야 해요.",
           "path": "data/languages/vi-VN/dialogues/food-dietary.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "vi-dialogues-food-wrong-order",
           "title": "반미에 빼 달라고 한 고수가 들어갔을 때",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "반미에 빼 달라고 한 고수가 들어갔을 때 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
           "path": "data/languages/vi-VN/dialogues/food-wrong-order.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "restaurant"
+          ]
         }
       ]
     }

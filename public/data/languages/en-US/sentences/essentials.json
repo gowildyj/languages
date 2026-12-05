@@ -1,13 +1,12 @@
 {
   "schemaVersion": 1,
-  "id": "en-sentences-travel",
-  "title": "여행과 식당",
+  "id": "en-sentences-essentials",
+  "title": "여행 필수 표현",
   "level": "A1",
-  "topic": "여행",
-  "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+  "description": "화장실·가격 묻기, 주문, 못 알아들었을 때처럼 여행에서 가장 먼저 쓰는 문장이에요.",
   "items": [
     {
-      "id": "en-sentences-travel-restroom",
+      "id": "en-sentences-essentials-restroom",
       "locale": "en-US",
       "type": "sentences",
       "level": "A1",
@@ -17,7 +16,7 @@
       "note": "미국에서는 공공장소 화장실을 restroom이라고 해요."
     },
     {
-      "id": "en-sentences-travel-price",
+      "id": "en-sentences-essentials-price",
       "locale": "en-US",
       "type": "sentences",
       "level": "A1",
@@ -27,7 +26,7 @@
       "note": "여러 개면 How much are these?"
     },
     {
-      "id": "en-sentences-travel-coffee-please",
+      "id": "en-sentences-essentials-coffee-please",
       "locale": "en-US",
       "type": "sentences",
       "level": "A1",
@@ -37,7 +36,7 @@
       "note": "주문할 때 Can I get …?을 많이 써요."
     },
     {
-      "id": "en-sentences-travel-check",
+      "id": "en-sentences-essentials-check",
       "locale": "en-US",
       "type": "sentences",
       "level": "A1",
@@ -47,7 +46,7 @@
       "note": "영국에서는 the bill이라고 해요."
     },
     {
-      "id": "en-sentences-travel-not-understand",
+      "id": "en-sentences-essentials-not-understand",
       "locale": "en-US",
       "type": "sentences",
       "level": "A1",
@@ -57,7 +56,7 @@
       "note": "don’t = do not. 동사 앞에 붙여 부정해요."
     },
     {
-      "id": "en-sentences-travel-slowly",
+      "id": "en-sentences-essentials-slowly",
       "locale": "en-US",
       "type": "sentences",
       "level": "A1",

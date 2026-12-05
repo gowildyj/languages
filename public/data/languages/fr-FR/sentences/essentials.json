@@ -1,13 +1,12 @@
 {
   "schemaVersion": 1,
-  "id": "fr-sentences-travel",
-  "title": "여행과 식당",
+  "id": "fr-sentences-essentials",
+  "title": "여행 필수 표현",
   "level": "A1",
-  "topic": "여행",
-  "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+  "description": "화장실·가격 묻기, 주문, 못 알아들었을 때처럼 여행에서 가장 먼저 쓰는 문장이에요.",
   "items": [
     {
-      "id": "fr-sentences-travel-toilet",
+      "id": "fr-sentences-essentials-toilet",
       "locale": "fr-FR",
       "type": "sentences",
       "level": "A1",
@@ -17,7 +16,7 @@
       "note": "toilettes는 항상 복수형으로 써요."
     },
     {
-      "id": "fr-sentences-travel-price",
+      "id": "fr-sentences-essentials-price",
       "locale": "fr-FR",
       "type": "sentences",
       "level": "A1",
@@ -27,7 +26,7 @@
       "note": "구어체 가격 질문이에요."
     },
     {
-      "id": "fr-sentences-travel-coffee-please",
+      "id": "fr-sentences-essentials-coffee-please",
       "locale": "fr-FR",
       "type": "sentences",
       "level": "A1",
@@ -37,7 +36,7 @@
       "note": "명사 + s’il vous plaît로 간단히 주문해요. un café는 보통 에스프레소예요."
     },
     {
-      "id": "fr-sentences-travel-bill",
+      "id": "fr-sentences-essentials-bill",
       "locale": "fr-FR",
       "type": "sentences",
       "level": "A1",
@@ -47,7 +46,7 @@
       "note": "식당에서 계산서를 요청할 때 써요."
     },
     {
-      "id": "fr-sentences-travel-not-understand",
+      "id": "fr-sentences-essentials-not-understand",
       "locale": "fr-FR",
       "type": "sentences",
       "level": "A1",
@@ -57,7 +56,7 @@
       "note": "부정은 ne … pas로 동사를 감싸요."
     },
     {
-      "id": "fr-sentences-travel-slowly",
+      "id": "fr-sentences-essentials-slowly",
       "locale": "fr-FR",
       "type": "sentences",
       "level": "A1",

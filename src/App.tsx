@@ -13,6 +13,7 @@ import { QuizPlayPage } from './features/practice/QuizPlayPage.tsx'
 import { QuizScopePage } from './features/practice/QuizScopePage.tsx'
 import { QuizSetupPage } from './features/practice/QuizSetupPage.tsx'
 import { ReviewPage } from './features/review/ReviewPage.tsx'
+import { ThemePage } from './features/themes/ThemePage.tsx'
 import { usePrefs } from './hooks/stores.ts'
 
 /** Settings (voices, sync, CSV tools) is rarely opened, so it loads on demand. */
@@ -31,6 +32,7 @@ export default function App() {
       <Route path="/" element={<Start />} />
       <Route path="/languages" element={<LanguagePicker />} />
       <Route path="/learn/:locale" element={<CoursePage />} />
+      <Route path="/learn/:locale/theme/:theme" element={<ThemePage />} />
       <Route path="/learn/:locale/:module" element={<ModuleIndexPage />} />
       <Route path="/learn/:locale/:module/:unit" element={<UnitPage />} />
       <Route path="/cards/:locale/:module/:unit" element={<CardsPage />} />

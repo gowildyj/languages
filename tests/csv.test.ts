@@ -85,3 +85,17 @@ test('alphabet layout rows must name existing items once', () => {
   assert.ok(!unit([['a'], ['a']]), 'repeated slug')
   assert.ok(!unit([['a', null, null, null, null, 'i']]), 'more cells than columns')
 })
+
+test('unit themes go through the CSV: set, kept when empty, unknown ones rejected', () => {
+  const { configs, units, config } = load('fr-FR')
+  const rows = contentToRows(config, [...units.values()]).filter((row) => row.unit_id === 'fr-vocabulary-food')
+  assert.equal(rows[0].unit_themes, 'cafe, restaurant')
+  const themesOf = (plan: ReturnType<typeof planImport>) => (JSON.parse(plan.files.get('public/data/languages/fr-FR/config.json')!) as LanguageConfig)
+    .modules.find((module) => module.type === 'vocabulary')!.units.find((unit) => unit.id === 'fr-vocabulary-food')!.themes
+  assert.deepEqual(themesOf(planImport([{ ...rows[0], unit_themes: 'restaurant, shopping' }, ...rows.slice(1)], configs, units)), ['restaurant', 'shopping'])
+  const kept = planImport([{ ...rows[0], unit_themes: '', note: '바뀐 설명' }, ...rows.slice(1)], configs, units)
+  assert.deepEqual(kept.errors, [])
+  assert.ok(!kept.files.has('public/data/languages/fr-FR/config.json'), 'an empty column leaves the manifest and its themes alone')
+  const bad = planImport([{ ...rows[0], unit_themes: 'cafe, beach' }, ...rows.slice(1)], configs, units)
+  assert.ok(bad.errors.some((error) => /알 수 없는 테마 beach/.test(error.message)))
+})

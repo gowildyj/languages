@@ -23,12 +23,21 @@ export const catalogSchema = z.object({
   })).min(1),
 })
 
+/**
+ * Situational themes (카페, 숙소 …) shared by every language. A unit lists the themes it is useful
+ * for — one unit can serve several. Titles, icons and situations (일상 · 여행) live in themes.ts.
+ */
+export const THEME_IDS = ['greetings', 'cafe', 'restaurant', 'shopping', 'money', 'transport', 'home-school', 'hobby', 'delivery', 'airport', 'lodging', 'sightseeing', 'health'] as const
+export const themeSchema = z.enum(THEME_IDS)
+export type ThemeId = z.infer<typeof themeSchema>
+
 export const unitSchema = z.object({
   id, title: label, level: levelSchema,
   /** Optional grouping label used instead of the CEFR level on the module page (e.g. "HSK 1급"). */
   group: label.optional(), topic: label.optional(), description: label.optional(), path, count: z.number().int().positive(),
   /** Vocabulary units: how many example sentences the items carry (they also appear as sentences). */
   examples: z.number().int().positive().optional(),
+  themes: z.array(themeSchema).min(1).refine((themes) => new Set(themes).size === themes.length, '같은 테마가 두 번 들어갔습니다.').optional(),
 })
 export const configSchema = z.object({
   schemaVersion: z.literal(1), locale: localeSchema, direction: z.enum(['ltr', 'rtl']),

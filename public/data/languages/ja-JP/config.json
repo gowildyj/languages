@@ -80,41 +80,51 @@
           "id": "ja-vocabulary-food",
           "title": "음식과 음료",
           "level": "A1",
-          "topic": "음식",
           "description": "식당과 카페에서 바로 쓰는 기본 단어예요.",
           "path": "data/languages/ja-JP/vocabulary/food.json",
           "count": 4,
-          "examples": 4
+          "examples": 4,
+          "themes": [
+            "cafe",
+            "restaurant"
+          ]
         },
         {
           "id": "ja-vocabulary-people",
           "title": "사람과 동물",
           "level": "A1",
-          "topic": "사람",
           "description": "주변 사람과 동물을 가리키는 단어예요.",
           "path": "data/languages/ja-JP/vocabulary/people.json",
           "count": 4,
-          "examples": 4
+          "examples": 4,
+          "themes": [
+            "home-school"
+          ]
         },
         {
           "id": "ja-vocabulary-daily",
-          "title": "일상",
+          "title": "집과 학교, 시간",
           "level": "A1",
-          "topic": "일상",
           "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
           "path": "data/languages/ja-JP/vocabulary/daily.json",
           "count": 5,
-          "examples": 5
+          "examples": 5,
+          "themes": [
+            "home-school"
+          ]
         },
         {
           "id": "ja-vocabulary-transport",
           "title": "교통수단과 이동",
           "level": "A1",
-          "topic": "교통",
           "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
           "path": "data/languages/ja-JP/vocabulary/transport.json",
           "count": 8,
-          "examples": 8
+          "examples": 8,
+          "themes": [
+            "transport",
+            "airport"
+          ]
         }
       ]
     },
@@ -127,28 +137,36 @@
           "id": "ja-sentences-greetings",
           "title": "인사",
           "level": "A1",
-          "topic": "인사",
           "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
           "path": "data/languages/ja-JP/sentences/greetings.json",
-          "count": 7
+          "count": 7,
+          "themes": [
+            "greetings"
+          ]
         },
         {
-          "id": "ja-sentences-travel",
-          "title": "여행과 식당",
+          "id": "ja-sentences-essentials",
+          "title": "여행 필수 표현",
           "level": "A1",
-          "topic": "여행",
-          "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
-          "path": "data/languages/ja-JP/sentences/travel.json",
-          "count": 6
+          "description": "화장실·가격 묻기, 주문, 못 알아들었을 때처럼 여행에서 가장 먼저 쓰는 문장이에요.",
+          "path": "data/languages/ja-JP/sentences/essentials.json",
+          "count": 6,
+          "themes": [
+            "restaurant",
+            "shopping",
+            "sightseeing"
+          ]
         },
         {
           "id": "ja-sentences-hotel-requests",
           "title": "호텔에서 요청하기",
           "level": "A2",
-          "topic": "숙소",
           "description": "호텔 예약, 시설 이용, 짐 보관 등 숙소에서 필요한 요청을 익혀요.",
           "path": "data/languages/ja-JP/sentences/hotel-requests.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
         }
       ]
     },
@@ -161,468 +179,520 @@
           "id": "ja-dialogues-cafe",
           "title": "카페에서 주문하기",
           "level": "A1",
-          "topic": "일상",
           "description": "카페라테를 주문하고, 매장에서 마실지 고른 뒤 계산해 봐요.",
           "path": "data/languages/ja-JP/dialogues/cafe.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "cafe"
+          ]
         },
         {
           "id": "ja-dialogues-intro",
           "title": "처음 만났을 때",
           "level": "A1",
-          "topic": "만남",
           "description": "처음 만난 사람과 이름과 출신을 소개해요. 〜です는 ‘~이에요’예요.",
           "path": "data/languages/ja-JP/dialogues/intro.json",
-          "count": 4
+          "count": 4,
+          "themes": [
+            "greetings"
+          ]
         },
         {
           "id": "ja-dialogues-hotel-checkin",
           "title": "호텔 체크인",
-          "level": "A1",
-          "topic": "숙소",
+          "level": "A2",
           "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
           "path": "data/languages/ja-JP/dialogues/hotel-checkin.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "ja-dialogues-repeat",
           "title": "천천히 다시 말해 달라고 하기",
           "level": "A1",
-          "group": "기본회화",
-          "topic": "의사소통",
           "description": "정중한 일본어로 상대방의 질문을 다시 들어요.",
           "path": "data/languages/ja-JP/dialogues/repeat.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
         },
         {
           "id": "ja-dialogues-food-without",
           "title": "우동에서 파 빼기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "우동을 주문할 때 파를 빼 달라고 해요.",
           "path": "data/languages/ja-JP/dialogues/food-without.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ja-dialogues-food-extra",
           "title": "라멘에 파 많이 넣기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "라멘의 파를 많이, 면은 단단하게 요청해요.",
           "path": "data/languages/ja-JP/dialogues/food-extra.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ja-dialogues-food-side",
           "title": "돈카쓰 소스 따로 받기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "튀김이 눅눅해지지 않도록 소스와 겨자를 별도로 요청해요.",
           "path": "data/languages/ja-JP/dialogues/food-side.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ja-dialogues-airport-seat",
           "title": "일행과 나란히 앉기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "공항·비행기",
           "description": "일행과 나란히 앉기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/ja-JP/dialogues/airport-seat.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "airport"
+          ]
         },
         {
           "id": "ja-dialogues-transport",
           "title": "전철 환승 방법 묻기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "교통",
           "description": "전철 환승 방법 묻기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/ja-JP/dialogues/transport.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
         },
         {
           "id": "ja-dialogues-hotel-bags",
           "title": "객실에 베개 추가 요청하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "숙소",
           "description": "객실에 베개 추가 요청하기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/ja-JP/dialogues/hotel-bags.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "ja-dialogues-shopping-size",
           "title": "다른 색상의 옷 찾기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "쇼핑",
           "description": "다른 색상의 옷 찾기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/ja-JP/dialogues/shopping-size.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         },
         {
           "id": "ja-dialogues-tour",
           "title": "당일치기 온천 이용하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "관광",
           "description": "당일치기 온천 이용하기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/ja-JP/dialogues/tour.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "sightseeing"
+          ]
         },
         {
           "id": "ja-dialogues-airport-baggage",
           "title": "수하물 파손 신고하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "공항·비행기",
           "description": "수하물 파손 신고하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
           "path": "data/languages/ja-JP/dialogues/airport-baggage.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "airport"
+          ]
         },
         {
           "id": "ja-dialogues-transport-change",
           "title": "잘못 탄 전철에서 환승하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "교통",
           "description": "잘못 탄 전철에서 환승하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
           "path": "data/languages/ja-JP/dialogues/transport-change.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
         },
         {
           "id": "ja-dialogues-hotel-problem",
           "title": "금연 객실에서 담배 냄새가 날 때",
           "level": "B2",
-          "group": "여행회화",
-          "topic": "숙소",
           "description": "금연 객실에서 담배 냄새가 날 때 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
           "path": "data/languages/ja-JP/dialogues/hotel-problem.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "ja-dialogues-payment",
           "title": "편의점에서 교통카드로 결제하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "통신·결제",
           "description": "편의점에서 교통카드로 결제하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
           "path": "data/languages/ja-JP/dialogues/payment.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "money"
+          ]
         },
         {
           "id": "ja-dialogues-pharmacy",
           "title": "약국에서 목 통증 문의하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "약국에서 목 통증 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
           "path": "data/languages/ja-JP/dialogues/pharmacy.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "ja-dialogues-immigration",
           "title": "입국심사에서 체류 기간 설명하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "공항·비행기",
           "description": "입국심사에서 체류 기간 설명하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
           "path": "data/languages/ja-JP/dialogues/immigration.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "airport"
+          ]
         },
         {
           "id": "ja-dialogues-inflight",
           "title": "기내에서 녹차와 담요 요청하기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "공항·비행기",
           "description": "기내에서 녹차와 담요 요청하기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/ja-JP/dialogues/inflight.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "airport"
+          ]
         },
         {
           "id": "ja-dialogues-sim-data",
           "title": "여행용 eSIM 호환 여부 확인하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "통신·결제",
           "description": "여행용 eSIM 호환 여부 확인하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
           "path": "data/languages/ja-JP/dialogues/sim-data.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "money"
+          ]
         },
         {
           "id": "ja-dialogues-exchange",
           "title": "엔화 환전과 소액권 요청하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "통신·결제",
           "description": "엔화 환전과 소액권 요청하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
           "path": "data/languages/ja-JP/dialogues/exchange.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "money"
+          ]
         },
         {
           "id": "ja-dialogues-directions",
           "title": "역에서 엘리베이터 위치 찾기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "관광·길 찾기",
           "description": "역에서 엘리베이터 위치 찾기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/ja-JP/dialogues/directions.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "sightseeing",
+            "transport"
+          ]
         },
         {
           "id": "ja-dialogues-food-recommend",
           "title": "정식 식당에서 추천받기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "정식 식당에서 추천받기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/ja-JP/dialogues/food-recommend.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ja-dialogues-market-prepare",
           "title": "과일 가게에서 복숭아 고르기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "쇼핑·시장",
           "description": "과일 가게에서 복숭아 고르기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/ja-JP/dialogues/market-prepare.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         },
         {
           "id": "ja-dialogues-cafe-custom",
           "title": "아이스 말차 라테 옵션 선택하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "카페",
           "description": "아이스 말차 라테 옵션 선택하기 상황에서 필요한 표현을 익혀요. 제공 옵션과 추가 요금은 학습용 예시예요.",
           "path": "data/languages/ja-JP/dialogues/cafe-custom.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "cafe"
+          ]
         },
         {
           "id": "ja-dialogues-food-takeout",
           "title": "오니기리 포장 주문하기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "오니기리 포장 주문하기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/ja-JP/dialogues/food-takeout.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ja-dialogues-food-add-order",
           "title": "밥과 물 추가 요청하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "밥과 물 추가 요청하기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/ja-JP/dialogues/food-add-order.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ja-dialogues-hotel-breakfast",
           "title": "일본 호텔 조식 이용하기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "숙소",
           "description": "일본 호텔 조식 이용하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/ja-JP/dialogues/hotel-breakfast.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "ja-dialogues-hotel-pool",
           "title": "실내 수영장과 탈의실 이용하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "숙소",
           "description": "실내 수영장과 탈의실 이용하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/ja-JP/dialogues/hotel-pool.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "ja-dialogues-wellness",
           "title": "료칸 대욕장 이용 규칙 묻기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "여가·액티비티",
           "description": "료칸 대욕장 이용 규칙 묻기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/ja-JP/dialogues/wellness.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
         },
         {
           "id": "ja-dialogues-activity-book",
           "title": "다도 체험 예약하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "여가·액티비티",
           "description": "다도 체험 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/ja-JP/dialogues/activity-book.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
         },
         {
           "id": "ja-dialogues-equipment-rental",
           "title": "유카타 크기 교환하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "여가·액티비티",
           "description": "유카타 크기 교환하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/ja-JP/dialogues/equipment-rental.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
         },
         {
           "id": "ja-dialogues-sight-ticket",
           "title": "수족관 입장권 구매하기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "관광·길 찾기",
           "description": "수족관 입장권 구매하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
           "path": "data/languages/ja-JP/dialogues/sight-ticket.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "sightseeing"
+          ]
         },
         {
           "id": "ja-dialogues-reservation-change",
           "title": "기모노 체험 예약 시간 변경하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "관광·길 찾기",
           "description": "기모노 체험 예약 시간 변경하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
           "path": "data/languages/ja-JP/dialogues/reservation-change.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "sightseeing"
+          ]
         },
         {
           "id": "ja-dialogues-weather-cancel",
           "title": "강풍으로 운휴한 로프웨이 환불 문의하기",
           "level": "B2",
-          "group": "여행회화",
-          "topic": "여가·액티비티",
           "description": "강풍으로 운휴한 로프웨이 환불 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
           "path": "data/languages/ja-JP/dialogues/weather-cancel.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
         },
         {
           "id": "ja-dialogues-shopping-return",
           "title": "신발 사이즈 교환 문의하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "쇼핑·시장",
           "description": "신발 사이즈 교환 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
           "path": "data/languages/ja-JP/dialogues/shopping-return.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         },
         {
           "id": "ja-dialogues-tax-free",
           "title": "백화점 면세 절차 문의하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "쇼핑·시장",
           "description": "백화점 면세 절차 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
           "path": "data/languages/ja-JP/dialogues/tax-free.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         },
         {
           "id": "ja-dialogues-lost-passport",
           "title": "교번에서 여권 분실 신고하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "교번에서 여권 분실 신고하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/ja-JP/dialogues/lost-passport.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "ja-dialogues-lost-property",
           "title": "전철에 두고 내린 우산 찾기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "교통",
           "description": "전철에 두고 내린 우산 찾기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/ja-JP/dialogues/lost-property.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "transport",
+            "health"
+          ]
         },
         {
           "id": "ja-dialogues-clinic",
           "title": "병원에서 무릎 통증 설명하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "병원에서 무릎 통증 설명하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/ja-JP/dialogues/clinic.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "ja-dialogues-travel-insurance",
           "title": "여행자보험에서 필요한 진료 서류 확인하기",
           "level": "B2",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "여행자보험에서 필요한 진료 서류 확인하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/ja-JP/dialogues/travel-insurance.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "ja-dialogues-emergency-help",
           "title": "의식을 잃은 일행을 위해 도움 요청하기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "의식을 잃은 일행을 위해 도움 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/ja-JP/dialogues/emergency-help.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "ja-dialogues-restaurant-book",
           "title": "이자카야에서 금연석 예약하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "이자카야에서 금연석 예약하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
           "path": "data/languages/ja-JP/dialogues/restaurant-book.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ja-dialogues-restaurant-wait",
           "title": "라멘집에서 대기 명단에 이름 쓰기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "라멘집에서 대기 명단에 이름 쓰기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
           "path": "data/languages/ja-JP/dialogues/restaurant-wait.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ja-dialogues-food-preparation",
           "title": "라멘 면의 익힘과 국물 농도 조절하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "라멘 면의 익힘과 국물 농도 조절하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
           "path": "data/languages/ja-JP/dialogues/food-preparation.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ja-dialogues-food-dietary",
           "title": "소바 쯔유에 가쓰오부시 육수가 들어가는지 확인하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "소바 쯔유에 가쓰오부시 육수가 들어가는지 확인하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 식단 제한과 알레르기는 구별하며, 실제 재료와 교차 접촉 여부는 식당에 직접 확인해야 해요.",
           "path": "data/languages/ja-JP/dialogues/food-dietary.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ja-dialogues-food-wrong-order",
           "title": "차가운 소바 대신 따뜻한 소바가 나온 경우",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "차가운 소바 대신 따뜻한 소바가 나온 경우 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
           "path": "data/languages/ja-JP/dialogues/food-wrong-order.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "restaurant"
+          ]
         }
       ]
     }

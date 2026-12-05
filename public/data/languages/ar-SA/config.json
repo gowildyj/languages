@@ -53,41 +53,51 @@
           "id": "ar-vocabulary-food",
           "title": "음식과 음료",
           "level": "A1",
-          "topic": "음식",
           "description": "식당과 카페에서 바로 쓰는 기본 단어예요.",
           "path": "data/languages/ar-SA/vocabulary/food.json",
           "count": 4,
-          "examples": 4
+          "examples": 4,
+          "themes": [
+            "cafe",
+            "restaurant"
+          ]
         },
         {
           "id": "ar-vocabulary-people",
           "title": "사람과 동물",
           "level": "A1",
-          "topic": "사람",
           "description": "주변 사람과 동물을 가리키는 단어예요.",
           "path": "data/languages/ar-SA/vocabulary/people.json",
           "count": 4,
-          "examples": 4
+          "examples": 4,
+          "themes": [
+            "home-school"
+          ]
         },
         {
           "id": "ar-vocabulary-daily",
-          "title": "일상",
+          "title": "집과 학교, 시간",
           "level": "A1",
-          "topic": "일상",
           "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
           "path": "data/languages/ar-SA/vocabulary/daily.json",
           "count": 5,
-          "examples": 5
+          "examples": 5,
+          "themes": [
+            "home-school"
+          ]
         },
         {
           "id": "ar-vocabulary-transport",
           "title": "교통수단과 이동",
           "level": "A1",
-          "topic": "교통",
           "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
           "path": "data/languages/ar-SA/vocabulary/transport.json",
           "count": 8,
-          "examples": 8
+          "examples": 8,
+          "themes": [
+            "transport",
+            "airport"
+          ]
         }
       ]
     },
@@ -100,28 +110,36 @@
           "id": "ar-sentences-greetings",
           "title": "인사",
           "level": "A1",
-          "topic": "인사",
           "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
           "path": "data/languages/ar-SA/sentences/greetings.json",
-          "count": 7
+          "count": 7,
+          "themes": [
+            "greetings"
+          ]
         },
         {
-          "id": "ar-sentences-travel",
-          "title": "여행과 식당",
+          "id": "ar-sentences-essentials",
+          "title": "여행 필수 표현",
           "level": "A1",
-          "topic": "여행",
-          "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
-          "path": "data/languages/ar-SA/sentences/travel.json",
-          "count": 6
+          "description": "화장실·가격 묻기, 주문, 못 알아들었을 때처럼 여행에서 가장 먼저 쓰는 문장이에요.",
+          "path": "data/languages/ar-SA/sentences/essentials.json",
+          "count": 6,
+          "themes": [
+            "restaurant",
+            "shopping",
+            "sightseeing"
+          ]
         },
         {
           "id": "ar-sentences-hotel-requests",
           "title": "호텔에서 요청하기",
           "level": "A2",
-          "topic": "숙소",
           "description": "호텔 예약, 시설 이용, 짐 보관 등 숙소에서 필요한 요청을 익혀요.",
           "path": "data/languages/ar-SA/sentences/hotel-requests.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
         }
       ]
     },
@@ -134,468 +152,520 @@
           "id": "ar-dialogues-cafe",
           "title": "카페에서 주문하기",
           "level": "A1",
-          "topic": "일상",
           "description": "우유 커피를 주문하고, 매장에서 마실지 고른 뒤 계산해 봐요.",
           "path": "data/languages/ar-SA/dialogues/cafe.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "cafe"
+          ]
         },
         {
           "id": "ar-dialogues-intro",
           "title": "처음 만났을 때",
           "level": "A1",
-          "topic": "만남",
           "description": "처음 만난 사람과 이름과 출신을 소개해요. اسمي …는 ‘제 이름은 …이에요’예요.",
           "path": "data/languages/ar-SA/dialogues/intro.json",
-          "count": 4
+          "count": 4,
+          "themes": [
+            "greetings"
+          ]
         },
         {
           "id": "ar-dialogues-hotel-checkin",
           "title": "호텔 체크인",
-          "level": "A1",
-          "topic": "숙소",
+          "level": "A2",
           "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
           "path": "data/languages/ar-SA/dialogues/hotel-checkin.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "ar-dialogues-repeat",
           "title": "다시 천천히 말해 달라고 하기",
           "level": "A1",
-          "group": "기본회화",
-          "topic": "의사소통",
           "description": "현대 표준 아랍어(MSA)로 여성 학습자가 질문을 다시 확인해요.",
           "path": "data/languages/ar-SA/dialogues/repeat.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
         },
         {
           "id": "ar-dialogues-food-without",
           "title": "팔라펠에서 양파 빼기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "현대 표준 아랍어(MSA)로 양파 없는 팔라펠을 요청해요.",
           "path": "data/languages/ar-SA/dialogues/food-without.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ar-dialogues-food-extra",
           "title": "후무스에 올리브유 더 달라고 하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "현대 표준 아랍어(MSA)로 후무스에 올리브유를 더 요청해요.",
           "path": "data/languages/ar-SA/dialogues/food-extra.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ar-dialogues-food-side",
           "title": "샤와르마 소스 따로 받기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "현대 표준 아랍어(MSA)로 일행의 취향에 맞춰 마늘 소스를 따로 요청해요.",
           "path": "data/languages/ar-SA/dialogues/food-side.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ar-dialogues-airport-seat",
           "title": "창가 좌석 요청하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "공항·비행기",
           "description": "창가 좌석 요청하기 상황에서 실제로 주고받는 표현을 익혀요. 현대 표준 아랍어(MSA) 학습용 대화예요.",
           "path": "data/languages/ar-SA/dialogues/airport-seat.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "airport"
+          ]
         },
         {
           "id": "ar-dialogues-transport",
           "title": "택시에서 목적지 확인하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "교통",
           "description": "택시에서 목적지 확인하기 상황에서 실제로 주고받는 표현을 익혀요. 현대 표준 아랍어(MSA) 학습용 대화예요.",
           "path": "data/languages/ar-SA/dialogues/transport.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
         },
         {
           "id": "ar-dialogues-hotel-bags",
           "title": "객실 에어컨 온도 문의하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "숙소",
           "description": "객실 에어컨 온도 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 현대 표준 아랍어(MSA) 학습용 대화예요.",
           "path": "data/languages/ar-SA/dialogues/hotel-bags.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "ar-dialogues-shopping-size",
           "title": "시장에서 대추야자 사기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "쇼핑",
           "description": "시장에서 대추야자 사기 상황에서 실제로 주고받는 표현을 익혀요. 현대 표준 아랍어(MSA) 학습용 대화예요.",
           "path": "data/languages/ar-SA/dialogues/shopping-size.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         },
         {
           "id": "ar-dialogues-tour",
           "title": "가이드 투어 언어와 시간 확인하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "관광",
           "description": "가이드 투어 언어와 시간 확인하기 상황에서 실제로 주고받는 표현을 익혀요. 현대 표준 아랍어(MSA) 학습용 대화예요.",
           "path": "data/languages/ar-SA/dialogues/tour.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "sightseeing"
+          ]
         },
         {
           "id": "ar-dialogues-airport-baggage",
           "title": "도착하지 않은 수하물 신고하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "공항·비행기",
           "description": "도착하지 않은 수하물 신고하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/airport-baggage.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "airport"
+          ]
         },
         {
           "id": "ar-dialogues-transport-change",
           "title": "택시에서 중간에 잠깐 들르기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "교통",
           "description": "택시에서 중간에 잠깐 들르기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/transport-change.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
         },
         {
           "id": "ar-dialogues-hotel-problem",
           "title": "객실 에어컨 고장 해결하기",
           "level": "B2",
-          "group": "여행회화",
-          "topic": "숙소",
           "description": "객실 에어컨 고장 해결하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/hotel-problem.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "ar-dialogues-payment",
           "title": "카드와 현금 결제 문의하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "통신·결제",
           "description": "카드와 현금 결제 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/payment.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "money"
+          ]
         },
         {
           "id": "ar-dialogues-pharmacy",
           "title": "약국에서 피부 증상 상담하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "약국에서 피부 증상 상담하기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/pharmacy.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "ar-dialogues-immigration",
           "title": "입국심사에서 숙소 예약 보여 주기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "공항·비행기",
           "description": "입국심사에서 숙소 예약 보여 주기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/immigration.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "airport"
+          ]
         },
         {
           "id": "ar-dialogues-inflight",
           "title": "기내에서 차 요청하기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "공항·비행기",
           "description": "기내에서 차 요청하기 상황에서 필요한 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/inflight.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "airport"
+          ]
         },
         {
           "id": "ar-dialogues-sim-data",
           "title": "여행용 데이터 요금제 문의하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "통신·결제",
           "description": "여행용 데이터 요금제 문의하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/sim-data.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "money"
+          ]
         },
         {
           "id": "ar-dialogues-exchange",
           "title": "리얄로 환전하고 수수료 확인하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "통신·결제",
           "description": "리얄로 환전하고 수수료 확인하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/exchange.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "money"
+          ]
         },
         {
           "id": "ar-dialogues-directions",
           "title": "시장에서 출입구 찾기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "관광·길 찾기",
           "description": "시장에서 출입구 찾기 상황에서 필요한 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/directions.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "sightseeing",
+            "transport"
+          ]
         },
         {
           "id": "ar-dialogues-food-recommend",
           "title": "아랍 식당에서 현지 요리 추천받기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "아랍 식당에서 현지 요리 추천받기 상황에서 필요한 표현을 익혀요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
           "path": "data/languages/ar-SA/dialogues/food-recommend.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ar-dialogues-market-prepare",
           "title": "석류를 잘라 달라고 요청하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "쇼핑·시장",
           "description": "석류를 잘라 달라고 요청하기 상황에서 필요한 표현을 익혀요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
           "path": "data/languages/ar-SA/dialogues/market-prepare.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         },
         {
           "id": "ar-dialogues-cafe-custom",
           "title": "민트차에 설탕 따로 요청하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "카페",
           "description": "민트차에 설탕 따로 요청하기 상황에서 필요한 표현을 익혀요. 제공 옵션과 추가 요금은 학습용 예시예요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
           "path": "data/languages/ar-SA/dialogues/cafe-custom.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "cafe"
+          ]
         },
         {
           "id": "ar-dialogues-food-takeout",
           "title": "팔라펠 샌드위치 포장 주문하기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "팔라펠 샌드위치 포장 주문하기 상황에서 필요한 표현을 익혀요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
           "path": "data/languages/ar-SA/dialogues/food-takeout.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ar-dialogues-food-add-order",
           "title": "후무스와 빵 추가 주문하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "후무스와 빵 추가 주문하기 상황에서 필요한 표현을 익혀요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
           "path": "data/languages/ar-SA/dialogues/food-add-order.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ar-dialogues-hotel-breakfast",
           "title": "호텔 조식 시간 확인하기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "숙소",
           "description": "호텔 조식 시간 확인하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/hotel-breakfast.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "ar-dialogues-hotel-pool",
           "title": "여성 전용 수영장 이용 시간 묻기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "숙소",
           "description": "여성 전용 수영장 이용 시간 묻기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/hotel-pool.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "ar-dialogues-wellness",
           "title": "스파 마사지 시간과 여성 마사지사 요청하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "여가·액티비티",
           "description": "스파 마사지 시간과 여성 마사지사 요청하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/wellness.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
         },
         {
           "id": "ar-dialogues-activity-book",
           "title": "사막 일몰 투어 예약하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "여가·액티비티",
           "description": "사막 일몰 투어 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/activity-book.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
         },
         {
           "id": "ar-dialogues-equipment-rental",
           "title": "해변에서 스노클링 장비 대여하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "여가·액티비티",
           "description": "해변에서 스노클링 장비 대여하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/equipment-rental.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
         },
         {
           "id": "ar-dialogues-sight-ticket",
           "title": "박물관 입장권 구매하기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "관광·길 찾기",
           "description": "박물관 입장권 구매하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/sight-ticket.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "sightseeing"
+          ]
         },
         {
           "id": "ar-dialogues-reservation-change",
           "title": "유적지 가이드 투어 시간 변경하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "관광·길 찾기",
           "description": "유적지 가이드 투어 시간 변경하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/reservation-change.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "sightseeing"
+          ]
         },
         {
           "id": "ar-dialogues-weather-cancel",
           "title": "모래바람으로 취소된 사막 투어 대안 문의하기",
           "level": "B2",
-          "group": "여행회화",
-          "topic": "여가·액티비티",
           "description": "모래바람으로 취소된 사막 투어 대안 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/weather-cancel.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
         },
         {
           "id": "ar-dialogues-shopping-return",
           "title": "불량 가방 교환하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "쇼핑·시장",
           "description": "불량 가방 교환하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/shopping-return.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         },
         {
           "id": "ar-dialogues-tax-free",
           "title": "공항 면세점에서 영수증과 환승 조건 확인하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "쇼핑·시장",
           "description": "공항 면세점에서 영수증과 환승 조건 확인하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/tax-free.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         },
         {
           "id": "ar-dialogues-lost-passport",
           "title": "여권 분실을 경찰에 신고하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "여권 분실을 경찰에 신고하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/lost-passport.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "ar-dialogues-lost-property",
           "title": "택시에 두고 내린 지갑 찾기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "교통",
           "description": "택시에 두고 내린 지갑 찾기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/lost-property.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "transport",
+            "health"
+          ]
         },
         {
           "id": "ar-dialogues-clinic",
           "title": "병원에서 어지럼증과 두통 설명하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "병원에서 어지럼증과 두통 설명하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/clinic.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "ar-dialogues-travel-insurance",
           "title": "보험사에 의료비 보장과 청구 방법 문의하기",
           "level": "B2",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "보험사에 의료비 보장과 청구 방법 문의하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/travel-insurance.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "ar-dialogues-emergency-help",
           "title": "호흡이 어려운 일행을 위해 구급차 요청하기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "호흡이 어려운 일행을 위해 구급차 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
           "path": "data/languages/ar-SA/dialogues/emergency-help.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "ar-dialogues-restaurant-book",
           "title": "가족 식사 자리 예약하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "가족 식사 자리 예약하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
           "path": "data/languages/ar-SA/dialogues/restaurant-book.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ar-dialogues-restaurant-wait",
           "title": "식당에서 대기 시간 묻기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "식당에서 대기 시간 묻기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
           "path": "data/languages/ar-SA/dialogues/restaurant-wait.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ar-dialogues-food-preparation",
           "title": "샤와르마 소스와 매운맛 선택하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "샤와르마 소스와 매운맛 선택하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
           "path": "data/languages/ar-SA/dialogues/food-preparation.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ar-dialogues-food-dietary",
           "title": "참깨 알레르기와 타히니 재료 확인하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "참깨 알레르기와 타히니 재료 확인하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 식단 제한과 알레르기는 구별하며, 실제 재료와 교차 접촉 여부는 식당에 직접 확인해야 해요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
           "path": "data/languages/ar-SA/dialogues/food-dietary.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "ar-dialogues-food-wrong-order",
           "title": "닭고기 대신 양고기가 나왔을 때",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "닭고기 대신 양고기가 나왔을 때 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
           "path": "data/languages/ar-SA/dialogues/food-wrong-order.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "restaurant"
+          ]
         }
       ]
     }

@@ -62,41 +62,51 @@
           "id": "it-vocabulary-food",
           "title": "음식과 음료",
           "level": "A1",
-          "topic": "음식",
           "description": "식당과 카페에서 바로 쓰는 기본 단어예요.",
           "path": "data/languages/it-IT/vocabulary/food.json",
           "count": 4,
-          "examples": 4
+          "examples": 4,
+          "themes": [
+            "cafe",
+            "restaurant"
+          ]
         },
         {
           "id": "it-vocabulary-people",
           "title": "사람과 동물",
           "level": "A1",
-          "topic": "사람",
           "description": "주변 사람과 동물을 가리키는 단어예요.",
           "path": "data/languages/it-IT/vocabulary/people.json",
           "count": 4,
-          "examples": 4
+          "examples": 4,
+          "themes": [
+            "home-school"
+          ]
         },
         {
           "id": "it-vocabulary-daily",
-          "title": "일상",
+          "title": "집과 학교, 시간",
           "level": "A1",
-          "topic": "일상",
           "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
           "path": "data/languages/it-IT/vocabulary/daily.json",
           "count": 5,
-          "examples": 5
+          "examples": 5,
+          "themes": [
+            "home-school"
+          ]
         },
         {
           "id": "it-vocabulary-transport",
           "title": "교통수단과 이동",
           "level": "A1",
-          "topic": "교통",
           "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
           "path": "data/languages/it-IT/vocabulary/transport.json",
           "count": 8,
-          "examples": 8
+          "examples": 8,
+          "themes": [
+            "transport",
+            "airport"
+          ]
         }
       ]
     },
@@ -109,28 +119,36 @@
           "id": "it-sentences-greetings",
           "title": "인사",
           "level": "A1",
-          "topic": "인사",
           "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
           "path": "data/languages/it-IT/sentences/greetings.json",
-          "count": 7
+          "count": 7,
+          "themes": [
+            "greetings"
+          ]
         },
         {
-          "id": "it-sentences-travel",
-          "title": "여행과 식당",
+          "id": "it-sentences-essentials",
+          "title": "여행 필수 표현",
           "level": "A1",
-          "topic": "여행",
-          "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
-          "path": "data/languages/it-IT/sentences/travel.json",
-          "count": 6
+          "description": "화장실·가격 묻기, 주문, 못 알아들었을 때처럼 여행에서 가장 먼저 쓰는 문장이에요.",
+          "path": "data/languages/it-IT/sentences/essentials.json",
+          "count": 6,
+          "themes": [
+            "restaurant",
+            "shopping",
+            "sightseeing"
+          ]
         },
         {
           "id": "it-sentences-hotel-requests",
           "title": "호텔에서 요청하기",
           "level": "A2",
-          "topic": "숙소",
           "description": "호텔 예약, 시설 이용, 짐 보관 등 숙소에서 필요한 요청을 익혀요.",
           "path": "data/languages/it-IT/sentences/hotel-requests.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
         }
       ]
     },
@@ -143,468 +161,520 @@
           "id": "it-dialogues-cafe",
           "title": "바에서 주문하기",
           "level": "A1",
-          "topic": "일상",
           "description": "이탈리아의 바에서 카푸치노와 크루아상을 주문하고 계산해 봐요.",
           "path": "data/languages/it-IT/dialogues/cafe.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "cafe"
+          ]
         },
         {
           "id": "it-dialogues-intro",
           "title": "처음 만났을 때",
           "level": "A1",
-          "topic": "만남",
           "description": "처음 만난 사람과 이름과 출신을 소개해요. Mi chiamo …는 ‘제 이름은 …이에요’예요.",
           "path": "data/languages/it-IT/dialogues/intro.json",
-          "count": 4
+          "count": 4,
+          "themes": [
+            "greetings"
+          ]
         },
         {
           "id": "it-dialogues-hotel-checkin",
           "title": "호텔 체크인",
-          "level": "A1",
-          "topic": "숙소",
+          "level": "A2",
           "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
           "path": "data/languages/it-IT/dialogues/hotel-checkin.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "it-dialogues-repeat",
           "title": "다시 천천히 말해 달라고 하기",
           "level": "A1",
-          "group": "기본회화",
-          "topic": "의사소통",
           "description": "정중한 Lei 표현으로 질문을 다시 들어요.",
           "path": "data/languages/it-IT/dialogues/repeat.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
         },
         {
           "id": "it-dialogues-food-without",
           "title": "피자에서 올리브 빼기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "채소 피자에서 올리브를 빼 달라고 요청해요.",
           "path": "data/languages/it-IT/dialogues/food-without.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "it-dialogues-food-extra",
           "title": "파스타에 치즈 더 달라고 하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "토마토 파스타에 파르미자노 치즈를 더 요청해요.",
           "path": "data/languages/it-IT/dialogues/food-extra.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "it-dialogues-food-side",
           "title": "샐러드 양념 따로 받기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "샐러드의 기름과 식초를 직접 넣고 싶다고 설명해요.",
           "path": "data/languages/it-IT/dialogues/food-side.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "it-dialogues-airport-seat",
           "title": "좌석을 통로 쪽으로 변경하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "공항·비행기",
           "description": "좌석을 통로 쪽으로 변경하기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/it-IT/dialogues/airport-seat.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "airport"
+          ]
         },
         {
           "id": "it-dialogues-transport",
           "title": "기차역에서 승강장 확인하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "교통",
           "description": "기차역에서 승강장 확인하기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/it-IT/dialogues/transport.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
         },
         {
           "id": "it-dialogues-hotel-bags",
           "title": "체크인 전 짐 보관하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "숙소",
           "description": "체크인 전 짐 보관하기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/it-IT/dialogues/hotel-bags.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "it-dialogues-shopping-size",
           "title": "가죽 가방 다른 색상 찾기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "쇼핑",
           "description": "가죽 가방 다른 색상 찾기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/it-IT/dialogues/shopping-size.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         },
         {
           "id": "it-dialogues-tour",
           "title": "계단 없는 박물관 동선 문의하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "관광",
           "description": "계단 없는 박물관 동선 문의하기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/it-IT/dialogues/tour.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "sightseeing"
+          ]
         },
         {
           "id": "it-dialogues-airport-baggage",
           "title": "여행 가방이 도착하지 않았을 때",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "공항·비행기",
           "description": "여행 가방이 도착하지 않았을 때 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
           "path": "data/languages/it-IT/dialogues/airport-baggage.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "airport"
+          ]
         },
         {
           "id": "it-dialogues-transport-change",
           "title": "기차표 변경 문의하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "교통",
           "description": "기차표 변경 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
           "path": "data/languages/it-IT/dialogues/transport-change.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
         },
         {
           "id": "it-dialogues-hotel-problem",
           "title": "샤워실 온수 문제 해결하기",
           "level": "B2",
-          "group": "여행회화",
-          "topic": "숙소",
           "description": "샤워실 온수 문제 해결하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
           "path": "data/languages/it-IT/dialogues/hotel-problem.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "it-dialogues-payment",
           "title": "카페에서 카드로 결제하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "통신·결제",
           "description": "카페에서 카드로 결제하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
           "path": "data/languages/it-IT/dialogues/payment.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "money"
+          ]
         },
         {
           "id": "it-dialogues-pharmacy",
           "title": "많이 걸어 발에 물집이 생겼을 때",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "많이 걸어 발에 물집이 생겼을 때 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
           "path": "data/languages/it-IT/dialogues/pharmacy.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "it-dialogues-immigration",
           "title": "이탈리아 여행 목적과 숙소 설명하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "공항·비행기",
           "description": "이탈리아 여행 목적과 숙소 설명하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
           "path": "data/languages/it-IT/dialogues/immigration.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "airport"
+          ]
         },
         {
           "id": "it-dialogues-inflight",
           "title": "기내에서 커피 주문하기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "공항·비행기",
           "description": "기내에서 커피 주문하기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/it-IT/dialogues/inflight.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "airport"
+          ]
         },
         {
           "id": "it-dialogues-sim-data",
           "title": "이탈리아 여행용 데이터 SIM 문의하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "통신·결제",
           "description": "이탈리아 여행용 데이터 SIM 문의하기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
           "path": "data/languages/it-IT/dialogues/sim-data.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "money"
+          ]
         },
         {
           "id": "it-dialogues-exchange",
           "title": "환전 영수증 받기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "통신·결제",
           "description": "환전 영수증 받기 상황에서 필요한 표현을 익혀요. 방문 목적과 서비스 조건 등은 상황 학습용 예시예요.",
           "path": "data/languages/it-IT/dialogues/exchange.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "money"
+          ]
         },
         {
           "id": "it-dialogues-directions",
           "title": "기차역까지 걸어가는 길 묻기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "관광·길 찾기",
           "description": "기차역까지 걸어가는 길 묻기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/it-IT/dialogues/directions.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "sightseeing",
+            "transport"
+          ]
         },
         {
           "id": "it-dialogues-food-recommend",
           "title": "트라토리아에서 현지 파스타 추천받기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "트라토리아에서 현지 파스타 추천받기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/it-IT/dialogues/food-recommend.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "it-dialogues-market-prepare",
           "title": "시장에서 올리브 여러 종류 구매하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "쇼핑·시장",
           "description": "시장에서 올리브 여러 종류 구매하기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/it-IT/dialogues/market-prepare.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         },
         {
           "id": "it-dialogues-cafe-custom",
           "title": "카푸치노를 미지근하게 주문하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "카페",
           "description": "카푸치노를 미지근하게 주문하기 상황에서 필요한 표현을 익혀요. 제공 옵션과 추가 요금은 학습용 예시예요.",
           "path": "data/languages/it-IT/dialogues/cafe-custom.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "cafe"
+          ]
         },
         {
           "id": "it-dialogues-food-takeout",
           "title": "조각 피자 포장하기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "조각 피자 포장하기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/it-IT/dialogues/food-takeout.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "it-dialogues-food-add-order",
           "title": "브루스케타와 탄산수 추가하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "브루스케타와 탄산수 추가하기 상황에서 필요한 표현을 익혀요.",
           "path": "data/languages/it-IT/dialogues/food-add-order.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "it-dialogues-hotel-breakfast",
           "title": "호텔에서 조식 시간 확인하기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "숙소",
           "description": "호텔에서 조식 시간 확인하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/it-IT/dialogues/hotel-breakfast.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "it-dialogues-hotel-pool",
           "title": "호텔 수영장 수영모와 수건 문의하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "숙소",
           "description": "호텔 수영장 수영모와 수건 문의하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/it-IT/dialogues/hotel-pool.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "lodging"
+          ]
         },
         {
           "id": "it-dialogues-wellness",
           "title": "테르메 온천 시설 이용하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "여가·액티비티",
           "description": "테르메 온천 시설 이용하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/it-IT/dialogues/wellness.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
         },
         {
           "id": "it-dialogues-activity-book",
           "title": "이탈리아 요리 교실 예약하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "여가·액티비티",
           "description": "이탈리아 요리 교실 예약하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/it-IT/dialogues/activity-book.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
         },
         {
           "id": "it-dialogues-equipment-rental",
           "title": "해변 파라솔과 선베드 대여하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "여가·액티비티",
           "description": "해변 파라솔과 선베드 대여하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/it-IT/dialogues/equipment-rental.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
         },
         {
           "id": "it-dialogues-sight-ticket",
           "title": "미술관 입장권과 할인 여부 묻기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "관광·길 찾기",
           "description": "미술관 입장권과 할인 여부 묻기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
           "path": "data/languages/it-IT/dialogues/sight-ticket.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "sightseeing"
+          ]
         },
         {
           "id": "it-dialogues-reservation-change",
           "title": "가이드 투어 시간 변경하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "관광·길 찾기",
           "description": "가이드 투어 시간 변경하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
           "path": "data/languages/it-IT/dialogues/reservation-change.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "sightseeing"
+          ]
         },
         {
           "id": "it-dialogues-weather-cancel",
           "title": "악천후로 취소된 섬 투어 대안 문의",
           "level": "B2",
-          "group": "여행회화",
-          "topic": "여가·액티비티",
           "description": "악천후로 취소된 섬 투어 대안 문의 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
           "path": "data/languages/it-IT/dialogues/weather-cancel.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
         },
         {
           "id": "it-dialogues-shopping-return",
           "title": "가죽 지갑의 불량 부분 설명하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "쇼핑·시장",
           "description": "가죽 지갑의 불량 부분 설명하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
           "path": "data/languages/it-IT/dialogues/shopping-return.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         },
         {
           "id": "it-dialogues-tax-free",
           "title": "쇼핑 후 세금 환급 서류 문의하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "쇼핑·시장",
           "description": "쇼핑 후 세금 환급 서류 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
           "path": "data/languages/it-IT/dialogues/tax-free.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "shopping"
+          ]
         },
         {
           "id": "it-dialogues-lost-passport",
           "title": "여권 분실 신고서 요청하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "여권 분실 신고서 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/it-IT/dialogues/lost-passport.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "it-dialogues-lost-property",
           "title": "택시에 두고 내린 안경 찾기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "교통",
           "description": "택시에 두고 내린 안경 찾기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/it-IT/dialogues/lost-property.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "transport",
+            "health"
+          ]
         },
         {
           "id": "it-dialogues-clinic",
           "title": "병원에서 발열과 기침 설명하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "병원에서 발열과 기침 설명하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/it-IT/dialogues/clinic.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "it-dialogues-travel-insurance",
           "title": "여행자보험 의료비 보장 확인하기",
           "level": "B2",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "여행자보험 의료비 보장 확인하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/it-IT/dialogues/travel-insurance.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "it-dialogues-emergency-help",
           "title": "넘어져 다친 일행을 위해 구급차 요청하기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "병원·응급상황",
           "description": "넘어져 다친 일행을 위해 구급차 요청하기 상황에서 필요한 표현을 익혀요. 신고·진료·보험 절차는 학습용 예시이며 실제 요건은 해당 기관이나 전문가에게 확인해야 해요.",
           "path": "data/languages/it-IT/dialogues/emergency-help.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "health"
+          ]
         },
         {
           "id": "it-dialogues-restaurant-book",
           "title": "트라토리아 야외 자리 예약하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "트라토리아 야외 자리 예약하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
           "path": "data/languages/it-IT/dialogues/restaurant-book.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "it-dialogues-restaurant-wait",
           "title": "피자 가게에서 빈자리 기다리기",
           "level": "A1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "피자 가게에서 빈자리 기다리기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
           "path": "data/languages/it-IT/dialogues/restaurant-wait.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "it-dialogues-food-preparation",
           "title": "파스타 익힘 정도와 소스 요청하기",
           "level": "A2",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "파스타 익힘 정도와 소스 요청하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
           "path": "data/languages/it-IT/dialogues/food-preparation.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "it-dialogues-food-dietary",
           "title": "유제품은 먹지만 달걀과 고기는 먹지 않는다고 설명하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "유제품은 먹지만 달걀과 고기는 먹지 않는다고 설명하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요. 식단 제한과 알레르기는 구별하며, 실제 재료와 교차 접촉 여부는 식당에 직접 확인해야 해요.",
           "path": "data/languages/it-IT/dialogues/food-dietary.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "restaurant"
+          ]
         },
         {
           "id": "it-dialogues-food-wrong-order",
           "title": "잘못 나온 피자 재주문하기",
           "level": "B1",
-          "group": "여행회화",
-          "topic": "식당",
           "description": "잘못 나온 피자 재주문하기 상황에서 필요한 표현을 익혀요. 예약·요금·조리 조건은 학습용 예시예요.",
           "path": "data/languages/it-IT/dialogues/food-wrong-order.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "restaurant"
+          ]
         }
       ]
     }
