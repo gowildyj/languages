@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-local-street-food-basics",
+  "title": "기본 현지 음식",
+  "level": "A1",
+  "description": "기본 현지 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-local-street-food-basics-1",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "блины",
+      "translation": "블리니·러시아식 얇은 팬케이크",
+      "pronunciation": "bliný",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "блины́"
+      },
+      "examples": [
+        {
+          "text": "Можно блины со сметаной?",
+          "translation": "블리니에 사워크림을 곁들여 주실 수 있나요?",
+          "pronunciation": "mózhno bliný so smetánoy?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-local-street-food-basics-2",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "пельмени",
+      "translation": "펠메니·고기 만두",
+      "pronunciation": "pel'méni",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "пельме́ни"
+      },
+      "examples": [
+        {
+          "text": "С каким мясом пельмени?",
+          "translation": "펠메니에는 어떤 고기가 들어 있나요?",
+          "pronunciation": "s kakím myásom pel'méni?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-local-street-food-basics-3",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "борщ",
+      "translation": "보르시·비트 수프",
+      "pronunciation": "borshch",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "борщ",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Можно борщ без сметаны?",
+          "translation": "사워크림 없는 보르시를 주실 수 있나요?",
+          "pronunciation": "mózhno borshch bez smetány?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-local-street-food-basics-4",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "сырники",
+      "translation": "시르니키·코티지치즈 팬케이크",
+      "pronunciation": "sýrniki",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "сы́рники"
+      },
+      "examples": [
+        {
+          "text": "Мне сырники на завтрак.",
+          "translation": "아침으로 시르니키 주세요.",
+          "pronunciation": "mne sýrniki na závtrak."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-local-street-food-basics-5",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "пирожок",
+      "translation": "피로조크·속을 채운 작은 빵",
+      "pronunciation": "pirozhók",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "пирожо́к",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Один пирожок с капустой, пожалуйста.",
+          "translation": "양배추 속이 든 피로조크 하나 주세요.",
+          "pronunciation": "odín pirozhók s kapústoy, pozháluysta."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-local-street-food-basics-6",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "каша",
+      "translation": "카샤·곡물죽",
+      "pronunciation": "kásha",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "ка́ша",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Какая каша сегодня есть?",
+          "translation": "오늘은 어떤 곡물죽이 있나요?",
+          "pronunciation": "kakáya kásha segódnya yest'?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-local-street-food-basics-7",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "винегрет",
+      "translation": "비네그레트·비트 채소 샐러드",
+      "pronunciation": "vinegrét",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "винегре́т",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Мне порцию винегрета, пожалуйста.",
+          "translation": "비네그레트 1인분 주세요.",
+          "pronunciation": "mne pórtsiyu vinegréta, pozháluysta."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-local-street-food-basics-8",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "салат оливье",
+      "translation": "올리비예 샐러드",
+      "pronunciation": "salát oliv'yé",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "сала́т оливье́",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "В салате оливье есть колбаса?",
+          "translation": "올리비예 샐러드에 소시지가 들어 있나요?",
+          "pronunciation": "v saláte oliv'yé yest' kolbasá?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-local-street-food-basics-9",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "шашлык",
+      "translation": "샤슬릭·꼬치구이",
+      "pronunciation": "shashlýk",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "шашлы́к",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Можно шашлык из курицы?",
+          "translation": "닭고기 샤슬릭을 주실 수 있나요?",
+          "pronunciation": "mózhno shashlýk iz kúritsy?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-local-street-food-basics-10",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "оладьи",
+      "translation": "올라디·작고 두꺼운 팬케이크",
+      "pronunciation": "olád'i",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "ола́дьи"
+      },
+      "examples": [
+        {
+          "text": "Оладьи подают с вареньем?",
+          "translation": "올라디는 잼과 함께 나오나요?",
+          "pronunciation": "olád'i podayút s varén'yem?"
+        }
+      ]
+    }
+  ]
+}

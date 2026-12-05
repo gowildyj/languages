@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "en-vocabulary-local-street-food-specialties",
+  "title": "지역 음식·길거리 음식",
+  "level": "A2",
+  "description": "지역 음식·길거리 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "en-vocabulary-local-street-food-specialties-1",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "pretzel",
+      "translation": "프레첼",
+      "pronunciation": "/ˈpretsəl/",
+      "examples": [
+        {
+          "text": "Is this pretzel freshly baked?",
+          "translation": "이 프레첼은 갓 구웠나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-local-street-food-specialties-2",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "corn dog",
+      "translation": "콘도그·미국식 튀김 핫도그",
+      "pronunciation": "/kɔːrn dɔːɡ/",
+      "examples": [
+        {
+          "text": "How much is a corn dog?",
+          "translation": "콘도그 하나에 얼마인가요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-local-street-food-specialties-3",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "clam chowder",
+      "translation": "조개 차우더",
+      "pronunciation": "/klæm ˈtʃaʊdər/",
+      "examples": [
+        {
+          "text": "Does the clam chowder come in a bread bowl?",
+          "translation": "조개 차우더는 빵 그릇에 나오나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-local-street-food-specialties-4",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "coleslaw",
+      "translation": "코울슬로",
+      "pronunciation": "/ˈkoʊlslɔː/",
+      "examples": [
+        {
+          "text": "Could I get coleslaw instead of fries?",
+          "translation": "감자튀김 대신 코울슬로를 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-local-street-food-specialties-5",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "buffalo wings",
+      "translation": "버펄로 치킨윙",
+      "pronunciation": "/ˈbʌfəloʊ wɪŋz/",
+      "examples": [
+        {
+          "text": "How spicy are the buffalo wings?",
+          "translation": "버펄로 치킨윙은 얼마나 맵나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-local-street-food-specialties-6",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "quesadilla",
+      "translation": "케사디야",
+      "pronunciation": "/ˌkeɪsəˈdiːjə/",
+      "examples": [
+        {
+          "text": "Can you make a cheese quesadilla without meat?",
+          "translation": "고기 없이 치즈 케사디야를 만들어 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-local-street-food-specialties-7",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "onion rings",
+      "translation": "양파튀김",
+      "pronunciation": "/ˈʌnjən rɪŋz/",
+      "examples": [
+        {
+          "text": "Can we share an order of onion rings?",
+          "translation": "양파튀김 한 접시를 나눠 먹어도 될까요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-local-street-food-specialties-8",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "pulled pork sandwich",
+      "translation": "잘게 찢은 돼지고기 샌드위치",
+      "pronunciation": "/pʊld pɔːrk ˈsænwɪtʃ/",
+      "examples": [
+        {
+          "text": "Can I get a pulled pork sandwich with the sauce on the side?",
+          "translation": "소스를 따로 담은 풀드포크 샌드위치를 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-local-street-food-specialties-9",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "baked potato",
+      "translation": "구운 감자",
+      "pronunciation": "/beɪkt pəˈteɪtoʊ/",
+      "examples": [
+        {
+          "text": "Can I have a baked potato with sour cream?",
+          "translation": "사워크림을 곁들인 구운 감자를 주실래요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-local-street-food-specialties-10",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "apple pie",
+      "translation": "애플파이",
+      "pronunciation": "/ˈæpəl paɪ/",
+      "examples": [
+        {
+          "text": "Can you warm up the apple pie?",
+          "translation": "애플파이를 데워 주실 수 있나요?"
+        }
+      ]
+    }
+  ]
+}

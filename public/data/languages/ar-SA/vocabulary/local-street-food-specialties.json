@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-local-street-food-specialties",
+  "title": "지역 음식·길거리 음식",
+  "level": "A2",
+  "description": "지역 음식·길거리 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-local-street-food-specialties-1",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "مطبق",
+      "translation": "무타바크·속을 채운 접은 반죽 요리",
+      "pronunciation": "muṭabbaq",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل المطبق محشو باللحم؟",
+          "translation": "무타바크 속에 고기가 들어 있나요?",
+          "pronunciation": "hal al-muṭabbaq maḥshū bil-laḥm?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-local-street-food-specialties-2",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "مناقيش",
+      "translation": "마나키시·토핑을 얹은 납작빵",
+      "pronunciation": "manāqīsh",
+      "examples": [
+        {
+          "text": "هل عندكم مناقيش بالزعتر؟",
+          "translation": "자타르 마나키시가 있나요?",
+          "pronunciation": "hal ʿindakum manāqīsh biz-zaʿtar?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-local-street-food-specialties-3",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "فول مدمس",
+      "translation": "풀 무담마스·삶은 잠두 요리",
+      "pronunciation": "fūl mudammas",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل يمكن تقديم الفول المدمس بدون زبدة؟",
+          "translation": "풀 무담마스를 버터 없이 제공할 수 있나요?",
+          "pronunciation": "hal yumkin taqdīm al-fūl al-mudammas bidūn zubda?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-local-street-food-specialties-4",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "كشري",
+      "translation": "쿠샤리·쌀과 렌틸콩 면 요리",
+      "pronunciation": "kusharī",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل يمكن تقديم الكشري دون صلصة حارة؟",
+          "translation": "쿠샤리를 매운 소스 없이 주실 수 있나요?",
+          "pronunciation": "hal yumkin taqdīm al-kusharī dūna ṣalṣa ḥārra?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-local-street-food-specialties-5",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "مجدرة",
+      "translation": "무잣다라·렌틸콩 곡물 요리",
+      "pronunciation": "mujaddara",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "هل المجدرة مطهوة بمرق اللحم؟",
+          "translation": "무잣다라는 고기 육수로 조리했나요?",
+          "pronunciation": "hal al-mujaddara maṭhiyya bi-maraq al-laḥm?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-local-street-food-specialties-6",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ورق عنب",
+      "translation": "포도잎 속채움 요리",
+      "pronunciation": "waraq ʿinab",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل ورق العنب محشو بالأرز فقط؟",
+          "translation": "포도잎 요리의 속은 쌀만 들어 있나요?",
+          "pronunciation": "hal waraqu al-ʿinab maḥshū bil-aruzz faqaṭ?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-local-street-food-specialties-7",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "جريش",
+      "translation": "자리시·으깬 밀로 만든 사우디식 요리",
+      "pronunciation": "jarīsh",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل الجريش مصنوع من القمح؟",
+          "translation": "자리시는 밀로 만들었나요?",
+          "pronunciation": "hal al-jarīsh maṣnūʿ min al-qamḥ?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-local-street-food-specialties-8",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "مرقوق",
+      "translation": "마르쿠크·얇은 반죽과 고기 채소 스튜",
+      "pronunciation": "marqūq",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل المرقوق حار؟",
+          "translation": "마르쿠크는 맵나요?",
+          "pronunciation": "hal al-marqūq ḥārr?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-local-street-food-specialties-9",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "لقيمات",
+      "translation": "루카이마트·시럽을 곁들인 튀김 과자",
+      "pronunciation": "luqaymāt",
+      "examples": [
+        {
+          "text": "أريد علبة لقيمات لأخذها معي.",
+          "translation": "루카이마트 한 상자 포장해 주세요.",
+          "pronunciation": "urīdu ʿulbat luqaymāt li-akhdhihā maʿī."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-local-street-food-specialties-10",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "بسبوسة",
+      "translation": "바스부사·세몰리나 케이크",
+      "pronunciation": "basbūsa",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "هل البسبوسة حلوة جدا؟",
+          "translation": "바스부사는 아주 단가요?",
+          "pronunciation": "hal al-basbūsa ḥulwa jiddan?"
+        }
+      ]
+    }
+  ]
+}

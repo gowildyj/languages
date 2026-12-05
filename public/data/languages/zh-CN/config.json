@@ -799,6 +799,19 @@
             "shopping",
             "restaurant"
           ]
+        },
+        {
+          "id": "zh-vocabulary-local-street-food-specialties",
+          "title": "현지 음식·길거리 음식",
+          "level": "A2",
+          "description": "현지 음식·길거리 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+          "path": "data/languages/zh-CN/vocabulary/local-street-food-specialties.json",
+          "count": 20,
+          "examples": 20,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
         }
       ]
     },

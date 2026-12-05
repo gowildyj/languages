@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-local-street-food-basics",
+  "title": "기본 현지 음식",
+  "level": "A1",
+  "description": "기본 현지 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "th-vocabulary-local-street-food-basics-1",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ผัดไทย",
+      "translation": "팟타이·태국식 볶음면",
+      "pronunciation": "phàt thai",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอผัดไทยไม่ใส่กุ้งค่ะ",
+          "translation": "새우 없는 팟타이 주세요.",
+          "pronunciation": "khɔ̌ɔ phàt thai mâi sài gûng khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-local-street-food-basics-2",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ส้มตำ",
+      "translation": "쏨땀·파파야 샐러드",
+      "pronunciation": "sôm dtam",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ส้มตำจานนี้เผ็ดไหมคะ",
+          "translation": "이 쏨땀은 맵나요?",
+          "pronunciation": "sôm dtam jaan níi phèt mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-local-street-food-basics-3",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ข้าวผัด",
+      "translation": "카오팟·볶음밥",
+      "pronunciation": "khâao phàt",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอข้าวผัดผักค่ะ",
+          "translation": "채소 볶음밥 주세요.",
+          "pronunciation": "khɔ̌ɔ khâao phàt phàk khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-local-street-food-basics-4",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ผัดกะเพรา",
+      "translation": "팟카프라오·홀리바질 볶음",
+      "pronunciation": "phàt gà-phrao",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอผัดกะเพราเต้าหู้ค่ะ",
+          "translation": "두부 홀리바질 볶음 주세요.",
+          "pronunciation": "khɔ̌ɔ phàt gà-phrao dtâo-hûu khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-local-street-food-basics-5",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ต้มยำ",
+      "translation": "똠얌·태국식 새콤매콤한 국",
+      "pronunciation": "dtôm yam",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ต้มยำนี้ใส่อะไรบ้างคะ",
+          "translation": "이 똠얌에 무엇이 들어 있나요?",
+          "pronunciation": "dtôm yam níi sài à-rai bâang khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-local-street-food-basics-6",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "แกงเขียวหวาน",
+      "translation": "깽키아오완·그린 커리",
+      "pronunciation": "gɛɛng khǐao wǎan",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอแกงเขียวหวานถ้วยหนึ่งค่ะ",
+          "translation": "그린 커리 한 그릇 주세요.",
+          "pronunciation": "khɔ̌ɔ gɛɛng khǐao wǎan thûai nʉ̀ng khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-local-street-food-basics-7",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ข้าวมันไก่",
+      "translation": "카오만까이·태국식 닭고기 밥",
+      "pronunciation": "khâao man gài",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ข้าวมันไก่มีน้ำซุปให้ด้วยไหมคะ",
+          "translation": "카오만까이에 국물도 함께 나오나요?",
+          "pronunciation": "khâao man gài mii nám súp hâi dûai mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-local-street-food-basics-8",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "หมูปิ้ง",
+      "translation": "무삥·돼지고기 꼬치구이",
+      "pronunciation": "mǔu bpîng",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอหมูปิ้งสามไม้ค่ะ",
+          "translation": "돼지고기 꼬치 세 개 주세요.",
+          "pronunciation": "khɔ̌ɔ mǔu bpîng sǎam mái khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-local-street-food-basics-9",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ปอเปี๊ยะทอด",
+      "translation": "뽀삐아 텃·튀긴 춘권",
+      "pronunciation": "bpɔɔ-bpía thɔ̂ɔt",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ปอเปี๊ยะทอดนี้มีไส้อะไรคะ",
+          "translation": "이 춘권튀김에는 어떤 속이 들어 있나요?",
+          "pronunciation": "bpɔɔ-bpía thɔ̂ɔt níi mii sâi à-rai khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-local-street-food-basics-10",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ข้าวเหนียวมะม่วง",
+      "translation": "카오니아오 마무앙·망고 찹쌀밥",
+      "pronunciation": "khâao-nǐao má-mûang",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอข้าวเหนียวมะม่วงหนึ่งชุดค่ะ",
+          "translation": "망고 찹쌀밥 한 세트 주세요.",
+          "pronunciation": "khɔ̌ɔ khâao-nǐao má-mûang nʉ̀ng chút khâ"
+        }
+      ]
+    }
+  ]
+}

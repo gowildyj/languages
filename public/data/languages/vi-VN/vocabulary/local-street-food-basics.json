@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-local-street-food-basics",
+  "title": "기본 현지 음식",
+  "level": "A1",
+  "description": "기본 현지 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-local-street-food-basics-1",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "phở",
+      "translation": "퍼·베트남 쌀국수",
+      "examples": [
+        {
+          "text": "Cho tôi một bát phở bò.",
+          "translation": "소고기 쌀국수 한 그릇 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-local-street-food-basics-2",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "bánh mì kẹp thịt",
+      "translation": "고기를 넣은 반미",
+      "examples": [
+        {
+          "text": "Cho tôi một ổ bánh mì kẹp thịt mang đi.",
+          "translation": "고기 반미 하나 포장해 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-local-street-food-basics-3",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "bún chả",
+      "translation": "분짜·구운 돼지고기와 쌀국수",
+      "examples": [
+        {
+          "text": "Cho tôi một suất bún chả.",
+          "translation": "분짜 1인분 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-local-street-food-basics-4",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "bún bò Huế",
+      "translation": "분보후에·후에식 소고기 쌀국수",
+      "examples": [
+        {
+          "text": "Bún bò Huế này có cay lắm không?",
+          "translation": "이 분보후에는 많이 맵나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-local-street-food-basics-5",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "cơm tấm",
+      "translation": "껌떰·부서진 쌀로 지은 밥 요리",
+      "examples": [
+        {
+          "text": "Cơm tấm có kèm canh không?",
+          "translation": "껌떰에 국이 함께 나오나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-local-street-food-basics-6",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "gỏi cuốn",
+      "translation": "고이꾸온·생춘권",
+      "examples": [
+        {
+          "text": "Cho tôi hai cuốn gỏi cuốn nhé.",
+          "translation": "생춘권 두 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-local-street-food-basics-7",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "chả giò",
+      "translation": "짜조·남부식 튀긴 춘권",
+      "examples": [
+        {
+          "text": "Chả giò này có nhân gì?",
+          "translation": "이 튀긴 춘권의 속재료는 무엇인가요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-local-street-food-basics-8",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "bánh xèo",
+      "translation": "반쎄오·바삭한 쌀가루 전병",
+      "examples": [
+        {
+          "text": "Bánh xèo này có tôm không?",
+          "translation": "이 반쎄오에 새우가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-local-street-food-basics-9",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "bánh cuốn",
+      "translation": "반꾸온·찐 쌀피 두루마리",
+      "examples": [
+        {
+          "text": "Cho tôi một đĩa bánh cuốn không nhân thịt.",
+          "translation": "고기 속이 없는 반꾸온 한 접시 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-local-street-food-basics-10",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "xôi",
+      "translation": "쏘이·찹쌀밥",
+      "examples": [
+        {
+          "text": "Cho tôi một gói xôi đậu xanh.",
+          "translation": "녹두 찹쌀밥 한 봉지 주세요."
+        }
+      ]
+    }
+  ]
+}

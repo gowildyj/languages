@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-local-street-food-basics",
+  "title": "기본 현지 음식",
+  "level": "A1",
+  "description": "기본 현지 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-local-street-food-basics-1",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "おにぎり",
+      "translation": "주먹밥",
+      "pronunciation": "onigiri",
+      "examples": [
+        {
+          "text": "おにぎりを二つください。",
+          "translation": "주먹밥 두 개 주세요.",
+          "pronunciation": "onigiri o futatsu kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-local-street-food-basics-2",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "うどん",
+      "translation": "우동",
+      "pronunciation": "udon",
+      "examples": [
+        {
+          "text": "温かいうどんをください。",
+          "translation": "따뜻한 우동 주세요.",
+          "pronunciation": "atatakai udon o kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-local-street-food-basics-3",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "そば",
+      "translation": "메밀국수",
+      "pronunciation": "soba",
+      "examples": [
+        {
+          "text": "冷たいそばはありますか。",
+          "translation": "차가운 메밀국수가 있나요?",
+          "pronunciation": "tsumetai soba wa arimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-local-street-food-basics-4",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ラーメン",
+      "translation": "라멘",
+      "pronunciation": "rāmen",
+      "examples": [
+        {
+          "text": "野菜のラーメンはありますか。",
+          "translation": "채소 라멘이 있나요?",
+          "pronunciation": "yasai no rāmen wa arimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-local-street-food-basics-5",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "寿司",
+      "translation": "초밥",
+      "pronunciation": "すし · sushi",
+      "examples": [
+        {
+          "text": "寿司を持ち帰りたいです。",
+          "translation": "초밥을 포장하고 싶어요.",
+          "pronunciation": "sushi o mochikaeritai desu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-local-street-food-basics-6",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "天ぷら",
+      "translation": "덴푸라·튀김",
+      "pronunciation": "てんぷら · tenpura",
+      "examples": [
+        {
+          "text": "野菜の天ぷらをお願いします。",
+          "translation": "채소 튀김 부탁드려요.",
+          "pronunciation": "yasai no tenpura o onegai shimasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-local-street-food-basics-7",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "カレーライス",
+      "translation": "카레라이스",
+      "pronunciation": "karē raisu",
+      "examples": [
+        {
+          "text": "このカレーライスは辛いですか。",
+          "translation": "이 카레라이스는 맵나요?",
+          "pronunciation": "kono karē raisu wa karai desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-local-street-food-basics-8",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "焼きそば",
+      "translation": "야키소바·볶음면",
+      "pronunciation": "やきそば · yakisoba",
+      "examples": [
+        {
+          "text": "焼きそばを一つください。",
+          "translation": "야키소바 하나 주세요.",
+          "pronunciation": "yakisoba o hitotsu kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-local-street-food-basics-9",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "たこ焼き",
+      "translation": "다코야키",
+      "pronunciation": "たこやき · takoyaki",
+      "examples": [
+        {
+          "text": "たこ焼きは何個入りですか。",
+          "translation": "다코야키는 몇 개 들어 있나요?",
+          "pronunciation": "takoyaki wa nanko iri desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-local-street-food-basics-10",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "お好み焼き",
+      "translation": "오코노미야키",
+      "pronunciation": "おこのみやき · okonomiyaki",
+      "examples": [
+        {
+          "text": "お好み焼きに豚肉は入っていますか。",
+          "translation": "오코노미야키에 돼지고기가 들어 있나요?",
+          "pronunciation": "okonomiyaki ni butaniku wa haitte imasu ka."
+        }
+      ]
+    }
+  ]
+}

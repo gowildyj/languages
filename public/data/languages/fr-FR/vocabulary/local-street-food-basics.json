@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-vocabulary-local-street-food-basics",
+  "title": "기본 현지 음식",
+  "level": "A1",
+  "description": "기본 현지 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "fr-vocabulary-local-street-food-basics-1",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la crêpe",
+      "translation": "크레프",
+      "pronunciation": "/la kʁɛp/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Je voudrais une crêpe au sucre.",
+          "translation": "설탕 크레프 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-local-street-food-basics-2",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la galette",
+      "translation": "갈레트·메밀 크레프",
+      "pronunciation": "/la ɡalɛt/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Une galette au fromage, s’il vous plaît.",
+          "translation": "치즈 갈레트 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-local-street-food-basics-3",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la quiche",
+      "translation": "키슈·짭짤한 타르트",
+      "pronunciation": "/la kiʃ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Cette quiche contient du jambon ?",
+          "translation": "이 키슈에 햄이 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-local-street-food-basics-4",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la ratatouille",
+      "translation": "라타투이·채소 스튜",
+      "pronunciation": "/la ʁatatuj/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Je prends la ratatouille.",
+          "translation": "라타투이로 할게요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-local-street-food-basics-5",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le croque-monsieur",
+      "translation": "크로크무슈·햄 치즈 토스트",
+      "pronunciation": "/lə kʁɔk məsjø/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Un croque-monsieur à emporter, s’il vous plaît.",
+          "translation": "크로크무슈 하나 포장해 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-local-street-food-basics-6",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la soupe à l’oignon",
+      "translation": "양파 수프",
+      "pronunciation": "/la sup a lɔɲɔ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "La soupe à l’oignon est bien chaude ?",
+          "translation": "양파 수프는 따뜻한가요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-local-street-food-basics-7",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le gratin dauphinois",
+      "translation": "그라탱 도피누아·감자 크림 그라탱",
+      "pronunciation": "/lə ɡʁatɛ̃ dofinwa/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je voudrais du gratin dauphinois.",
+          "translation": "감자 그라탱을 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-local-street-food-basics-8",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’omelette",
+      "translation": "오믈렛",
+      "pronunciation": "/lɔmlɛt/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "l’"
+      },
+      "examples": [
+        {
+          "text": "Une omelette aux champignons, s’il vous plaît.",
+          "translation": "버섯 오믈렛 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-local-street-food-basics-9",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le steak-frites",
+      "translation": "스테이크와 감자튀김",
+      "pronunciation": "/lə stɛk fʁit/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je prends un steak-frites.",
+          "translation": "스테이크와 감자튀김으로 할게요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-local-street-food-basics-10",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la tarte aux pommes",
+      "translation": "사과 타르트",
+      "pronunciation": "/la taʁt o pɔm/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Une part de tarte aux pommes, s’il vous plaît.",
+          "translation": "사과 타르트 한 조각 주세요."
+        }
+      ]
+    }
+  ]
+}

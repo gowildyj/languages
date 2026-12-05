@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "it-vocabulary-local-street-food-specialties",
+  "title": "지역 음식·길거리 음식",
+  "level": "A2",
+  "description": "지역 음식·길거리 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "it-vocabulary-local-street-food-specialties-1",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "l’arancino",
+      "translation": "아란치노·속을 채운 쌀튀김",
+      "pronunciation": "/laranˈtʃino/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "l’"
+      },
+      "examples": [
+        {
+          "text": "Questo arancino è al ragù o al formaggio?",
+          "translation": "이 아란치노는 라구 맛인가요, 치즈 맛인가요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-local-street-food-specialties-2",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il supplì",
+      "translation": "수플리·로마식 쌀튀김",
+      "pronunciation": "/il supˈpli/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Il supplì è appena fritto?",
+          "translation": "수플리는 방금 튀겼나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-local-street-food-specialties-3",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la piadina",
+      "translation": "피아디나·얇은 빵 샌드위치",
+      "pronunciation": "/la pjaˈdina/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Si può farcire la piadina solo con verdure e formaggio?",
+          "translation": "피아디나에 채소와 치즈만 넣을 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-local-street-food-specialties-4",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la farinata",
+      "translation": "파리나타·병아리콩 가루 전병",
+      "pronunciation": "/la fariˈnata/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Un pezzo di farinata da mangiare qui.",
+          "translation": "여기서 먹을 파리나타 한 조각 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-local-street-food-specialties-5",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il panzerotto",
+      "translation": "판체로토·속을 채운 튀김 빵",
+      "pronunciation": "/il pantseˈrɔtto/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Avete un panzerotto con pomodoro e mozzarella?",
+          "translation": "토마토와 모차렐라 판체로토가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-local-street-food-specialties-6",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la porchetta",
+      "translation": "포르케타·향신료를 넣은 돼지고기 구이",
+      "pronunciation": "/la porˈketta/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Quanto costa un panino con la porchetta?",
+          "translation": "포르케타 샌드위치 하나에 얼마인가요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-local-street-food-specialties-7",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la caponata",
+      "translation": "카포나타·시칠리아식 가지 요리",
+      "pronunciation": "/la kapoˈnata/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "La caponata si serve fredda?",
+          "translation": "카포나타는 차갑게 나오나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-local-street-food-specialties-8",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la ribollita",
+      "translation": "리볼리타·토스카나식 콩 채소 빵 수프",
+      "pronunciation": "/la ribolˈlita/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "La ribollita è fatta con brodo vegetale?",
+          "translation": "리볼리타는 채소 육수로 만들었나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-local-street-food-specialties-9",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "i cannoli",
+      "translation": "카놀리·크림을 채운 튀김 과자",
+      "pronunciation": "/i kanˈnɔli/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "i"
+      },
+      "examples": [
+        {
+          "text": "I cannoli sono ripieni di ricotta?",
+          "translation": "카놀리에 리코타가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-local-street-food-specialties-10",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la sfogliatella",
+      "translation": "스폴리아텔라·나폴리식 겹겹이 쌓인 페이스트리",
+      "pronunciation": "/la sfoʎʎaˈtɛlla/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Questa sfogliatella è ancora calda?",
+          "translation": "이 스폴리아텔라는 아직 따뜻한가요?"
+        }
+      ]
+    }
+  ]
+}

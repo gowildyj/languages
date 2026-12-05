@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-local-street-food-specialties",
+  "title": "지역 음식·길거리 음식",
+  "level": "A2",
+  "description": "지역 음식·길거리 음식 메뉴 이름과 실제 주문에 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "es-vocabulary-local-street-food-specialties-1",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el salmorejo",
+      "translation": "살모레호·걸쭉한 차가운 토마토 수프",
+      "pronunciation": "/el salmoˈɾexo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Me podéis servir el salmorejo sin jamón?",
+          "translation": "햄 없이 살모레호를 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-local-street-food-specialties-2",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el pan con tomate",
+      "translation": "토마토를 바른 빵",
+      "pronunciation": "/el pan kon toˈmate/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Quiero pan con tomate para desayunar.",
+          "translation": "아침으로 토마토 빵을 먹고 싶어요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-local-street-food-specialties-3",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "los pimientos de Padrón",
+      "translation": "파드론 고추 요리",
+      "pronunciation": "/los piˈmjentos de paˈðɾon/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "los"
+      },
+      "examples": [
+        {
+          "text": "¿Pican mucho los pimientos de Padrón?",
+          "translation": "파드론 고추는 많이 맵나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-local-street-food-specialties-4",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el pintxo",
+      "translation": "핀초·바스크식 작은 안주",
+      "pronunciation": "/el ˈpintʃo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Cuánto cuesta cada pintxo?",
+          "translation": "핀초는 하나에 얼마인가요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-local-street-food-specialties-5",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el cocido madrileño",
+      "translation": "마드리드식 병아리콩 고기 스튜",
+      "pronunciation": "/el koˈθiðo maðɾiˈleɲo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Qué lleva el cocido madrileño?",
+          "translation": "마드리드식 스튜에 무엇이 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-local-street-food-specialties-6",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la fabada",
+      "translation": "파바다·아스투리아스식 콩 스튜",
+      "pronunciation": "/la faˈβaða/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿La fabada lleva chorizo?",
+          "translation": "파바다에 초리소가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-local-street-food-specialties-7",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "los calamares a la romana",
+      "translation": "오징어 링 튀김",
+      "pronunciation": "/los kalaˈmaɾes a la roˈmana/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "los"
+      },
+      "examples": [
+        {
+          "text": "Una tapa de calamares a la romana, por favor.",
+          "translation": "오징어튀김 타파 한 접시 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-local-street-food-specialties-8",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la fideuá",
+      "translation": "피데우아·짧은 면으로 만든 파에야식 요리",
+      "pronunciation": "/la fiðeˈwa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿La fideuá está hecha con caldo de pescado?",
+          "translation": "피데우아는 생선 육수로 만들었나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-local-street-food-specialties-9",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "las migas",
+      "translation": "미가스·빵 부스러기 볶음 요리",
+      "pronunciation": "/las ˈmiɣas/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "las"
+      },
+      "examples": [
+        {
+          "text": "¿Las migas llevan panceta?",
+          "translation": "미가스에 삼겹살이 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-local-street-food-specialties-10",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la crema catalana",
+      "translation": "크레마 카탈라나·캐러멜 커스터드",
+      "pronunciation": "/la ˈkɾema kataˈlana/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Una crema catalana de postre, por favor.",
+          "translation": "디저트로 크레마 카탈라나 하나 주세요."
+        }
+      ]
+    }
+  ]
+}
