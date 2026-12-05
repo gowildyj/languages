@@ -36,15 +36,15 @@
       "details": {
         "locale": "fr-FR",
         "gender": "masculine",
-        "article": "le",
-        "plural": "les œufs"
+        "article": "le"
       },
       "examples": [
         {
           "text": "Je voudrais deux œufs.",
           "translation": "달걀 두 개 주세요."
         }
-      ]
+      ],
+      "note": "복수형: les œufs"
     },
     {
       "id": "fr-vocabulary-food-basics-3",

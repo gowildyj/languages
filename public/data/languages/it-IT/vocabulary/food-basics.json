@@ -36,15 +36,15 @@
       "details": {
         "locale": "it-IT",
         "gender": "masculine",
-        "article": "lo",
-        "plural": "le uova"
+        "article": "lo"
       },
       "examples": [
         {
           "text": "Mi servono due uova.",
           "translation": "달걀 두 개가 필요해요."
         }
-      ]
+      ],
+      "note": "복수형: le uova"
     },
     {
       "id": "it-vocabulary-food-basics-3",
