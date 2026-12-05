@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-seasonings-sauces-spices-local",
+  "title": "현지 조미료·소스·향신료",
+  "level": "A2",
+  "description": "현지 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-local-1",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "bột năng",
+      "translation": "타피오카 전분",
+      "examples": [
+        {
+          "text": "Bánh này làm từ bột năng à?",
+          "translation": "이 음식은 타피오카 전분으로 만든 건가요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-local-2",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "dầu hào",
+      "translation": "굴소스",
+      "examples": [
+        {
+          "text": "Món rau này có dùng dầu hào không?",
+          "translation": "이 채소 요리에 굴소스를 사용하나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-local-3",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "mắm tôm",
+      "translation": "새우 발효 양념",
+      "examples": [
+        {
+          "text": "Tôi không ăn mắm tôm.",
+          "translation": "저는 새우 발효 양념을 먹지 않아요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-local-4",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "sa tế",
+      "translation": "베트남식 매운 고추기름 양념",
+      "examples": [
+        {
+          "text": "Sa tế này có cay lắm không?",
+          "translation": "이 사테 양념은 많이 맵나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-local-5",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "mẻ",
+      "translation": "발효 쌀 양념",
+      "examples": [
+        {
+          "text": "Món canh này có nấu với mẻ không?",
+          "translation": "이 국은 발효 쌀 양념을 넣어 끓였나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-local-6",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ngũ vị hương",
+      "translation": "오향분",
+      "examples": [
+        {
+          "text": "Cho tôi một gói ngũ vị hương.",
+          "translation": "오향분 한 봉지 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-local-7",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "hoa hồi",
+      "translation": "팔각",
+      "examples": [
+        {
+          "text": "Nước dùng này có hoa hồi không?",
+          "translation": "이 육수에 팔각이 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-local-8",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "bột nghệ",
+      "translation": "강황 가루",
+      "examples": [
+        {
+          "text": "Món này có màu vàng do bột nghệ à?",
+          "translation": "이 음식은 강황 가루 때문에 노란색인가요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-local-9",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "nước cốt me",
+      "translation": "타마린드 즙",
+      "examples": [
+        {
+          "text": "Nước sốt này có nước cốt me không?",
+          "translation": "이 소스에 타마린드 즙이 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-seasonings-sauces-spices-local-10",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "hạt nêm",
+      "translation": "조미료 알갱이",
+      "examples": [
+        {
+          "text": "Hạt nêm này có thành phần từ thịt không?",
+          "translation": "이 조미료에 고기 성분이 들어 있나요?"
+        }
+      ]
+    }
+  ]
+}

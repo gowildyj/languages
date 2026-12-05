@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-seasonings-sauces-spices-basics",
+  "title": "기본 조미료·소스·향신료",
+  "level": "A1",
+  "description": "기본 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-basics-1",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la sal",
+      "translation": "소금",
+      "pronunciation": "/la sal/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Ponle poca sal, por favor.",
+          "translation": "소금은 조금만 넣어 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-basics-2",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el azúcar",
+      "translation": "설탕",
+      "pronunciation": "/el aˈθukaɾ/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Un café sin azúcar, por favor.",
+          "translation": "설탕 없는 커피 한 잔 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-basics-3",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la pimienta",
+      "translation": "후추",
+      "pronunciation": "/la piˈmjenta/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Me trae la pimienta?",
+          "translation": "후추를 가져다주시겠어요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-basics-4",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el vinagre",
+      "translation": "식초",
+      "pronunciation": "/el biˈnaɣɾe/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Dónde está el vinagre?",
+          "translation": "식초는 어디에 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-basics-5",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la mostaza",
+      "translation": "머스터드",
+      "pronunciation": "/la mosˈtaθa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Este bocadillo lleva mostaza?",
+          "translation": "이 샌드위치에 머스터드가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-basics-6",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la mayonesa",
+      "translation": "마요네즈",
+      "pronunciation": "/la maʝoˈnesa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Sin mayonesa, por favor.",
+          "translation": "마요네즈는 빼 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-basics-7",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la miel",
+      "translation": "꿀",
+      "pronunciation": "/la mjel/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Puedo tomarlo con miel?",
+          "translation": "꿀을 넣어 먹을 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-basics-8",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la canela",
+      "translation": "계피",
+      "pronunciation": "/la kaˈnela/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Me gusta el café con canela.",
+          "translation": "저는 계피를 넣은 커피를 좋아해요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-basics-9",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el kétchup",
+      "translation": "케첩",
+      "pronunciation": "/el ˈketʃup/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Me pone un poco de kétchup?",
+          "translation": "케첩 조금 주시겠어요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-basics-10",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el orégano",
+      "translation": "오레가노",
+      "pronunciation": "/el oˈɾeɣano/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Esta pizza lleva orégano.",
+          "translation": "이 피자에는 오레가노가 들어 있어요."
+        }
+      ]
+    }
+  ]
+}

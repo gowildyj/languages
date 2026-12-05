@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-seasonings-sauces-spices-local",
+  "title": "현지 조미료·소스·향신료",
+  "level": "A2",
+  "description": "현지 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-local-1",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el pimentón",
+      "translation": "스페인식 파프리카 가루",
+      "pronunciation": "/el pimenˈton/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Este pimentón es dulce o picante?",
+          "translation": "이 파프리카 가루는 순한 맛인가요, 매운 맛인가요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-local-2",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el comino",
+      "translation": "쿠민",
+      "pronunciation": "/el koˈmino/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Puedo añadir un poco de comino?",
+          "translation": "쿠민을 조금 넣어도 될까요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-local-3",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el vinagre de Jerez",
+      "translation": "셰리 식초",
+      "pronunciation": "/el biˈnaɣɾe de xeˈɾeθ/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿La ensalada lleva vinagre de Jerez?",
+          "translation": "샐러드에 셰리 식초가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-local-4",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el alioli",
+      "translation": "아이올리·마늘 소스",
+      "pronunciation": "/el aljˈoli/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Podéis servir el alioli aparte?",
+          "translation": "아이올리를 따로 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-local-5",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la salsa brava",
+      "translation": "살사 브라바·매콤한 소스",
+      "pronunciation": "/la ˈsalsa ˈβɾaβa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿La salsa brava pica mucho?",
+          "translation": "살사 브라바는 많이 맵나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-local-6",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la guindilla",
+      "translation": "매운 고추",
+      "pronunciation": "/la ɡinˈdiʝa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Sin guindilla, por favor.",
+          "translation": "매운 고추는 빼 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-local-7",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el laurel",
+      "translation": "월계수 잎",
+      "pronunciation": "/el lawˈɾel/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Añade una hoja de laurel al guiso.",
+          "translation": "스튜에 월계수 잎 한 장을 넣으세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-local-8",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la nuez moscada",
+      "translation": "육두구",
+      "pronunciation": "/la nweθ mosˈkaða/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Esta crema lleva un poco de nuez moscada.",
+          "translation": "이 크림 수프에는 육두구가 조금 들어 있어요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-local-9",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la maicena",
+      "translation": "옥수수 전분",
+      "pronunciation": "/la majˈθena/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Necesito maicena para espesar la salsa.",
+          "translation": "소스를 걸쭉하게 만들 옥수수 전분이 필요해요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-seasonings-sauces-spices-local-10",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el mojo picón",
+      "translation": "모호 피콘·카나리아식 매콤한 소스",
+      "pronunciation": "/el ˈmoxo piˈkon/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Las patatas se sirven con mojo picón?",
+          "translation": "감자는 모호 피콘과 함께 나오나요?"
+        }
+      ]
+    }
+  ]
+}

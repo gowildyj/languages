@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-seasonings-sauces-spices-local",
+  "title": "현지 조미료·소스·향신료",
+  "level": "A2",
+  "description": "현지 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-local-1",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "زعفران",
+      "translation": "사프란",
+      "pronunciation": "zaʿfarān",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل هذا الزعفران إيراني؟",
+          "translation": "이 사프란은 이란산인가요?",
+          "pronunciation": "hal hādhā az-zaʿfarān īrānī?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-local-2",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "سماق",
+      "translation": "수마크",
+      "pronunciation": "summāq",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل يمكن إضافة قليل من السماق؟",
+          "translation": "수마크를 조금 넣어 주실 수 있나요?",
+          "pronunciation": "hal yumkin iḍāfat qalīl min as-summāq?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-local-3",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "دبس الرمان",
+      "translation": "석류 농축 시럽",
+      "pronunciation": "dibs ar-rummān",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل تحتوي السلطة على دبس الرمان؟",
+          "translation": "샐러드에 석류 시럽이 들어 있나요?",
+          "pronunciation": "hal taḥtawī as-salaṭa ʿalā dibs ar-rummān?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-local-4",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "هريسة",
+      "translation": "하리사·매운 고추 양념",
+      "pronunciation": "harīsa",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "هل الهريسة حارة جدا؟",
+          "translation": "하리사는 아주 맵나요?",
+          "pronunciation": "hal al-harīsa ḥārra jiddan?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-local-5",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "بهارات مشكلة",
+      "translation": "혼합 향신료",
+      "pronunciation": "bahārāt mushakkala",
+      "examples": [
+        {
+          "text": "ما مكونات هذه البهارات المشكلة؟",
+          "translation": "이 혼합 향신료의 재료는 무엇인가요?",
+          "pronunciation": "mā mukawwināt hādhihi al-bahārāt al-mushakkala?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-local-6",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ليمون أسود",
+      "translation": "말린 라임·루미",
+      "pronunciation": "laymūn aswad",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل تستخدمون الليمون الأسود في الأرز؟",
+          "translation": "밥에 말린 라임을 사용하나요?",
+          "pronunciation": "hal tastakhdimūna al-laymūn al-aswad fī al-aruzz?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-local-7",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ماء الورد",
+      "translation": "장미수",
+      "pronunciation": "māʾ al-ward",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل في هذه الحلوى ماء الورد؟",
+          "translation": "이 디저트에 장미수가 들어 있나요?",
+          "pronunciation": "hal fī hādhihi al-ḥalwā māʾ al-ward?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-local-8",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "قرنفل",
+      "translation": "정향",
+      "pronunciation": "qaranful",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد قليلا من القرنفل للشاي.",
+          "translation": "차에 넣을 정향이 조금 필요해요.",
+          "pronunciation": "urīdu qalīlan min al-qaranful lish-shāy."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-local-9",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "جوزة الطيب",
+      "translation": "육두구",
+      "pronunciation": "jawzat aṭ-ṭīb",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "هل تضيفون جوزة الطيب إلى الصلصة؟",
+          "translation": "소스에 육두구를 넣나요?",
+          "pronunciation": "hal tuḍīfūna jawzat aṭ-ṭīb ilā aṣ-ṣalṣa?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-seasonings-sauces-spices-local-10",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "نشا الذرة",
+      "translation": "옥수수 전분",
+      "pronunciation": "nashā adh-dhurra",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أحتاج إلى نشا الذرة لتكثيف الصلصة.",
+          "translation": "소스를 걸쭉하게 만들 옥수수 전분이 필요해요.",
+          "pronunciation": "aḥtāju ilā nashā adh-dhurra li-takthīf aṣ-ṣalṣa."
+        }
+      ]
+    }
+  ]
+}

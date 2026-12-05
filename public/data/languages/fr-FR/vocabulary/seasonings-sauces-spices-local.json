@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-vocabulary-seasonings-sauces-spices-local",
+  "title": "현지 조미료·소스·향신료",
+  "level": "A2",
+  "description": "현지 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-local-1",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la moutarde de Dijon",
+      "translation": "디종 머스터드",
+      "pronunciation": "/la mutaʁd də diʒɔ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Cette moutarde de Dijon est-elle forte ?",
+          "translation": "이 디종 머스터드는 매운 편인가요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-local-2",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la vinaigrette",
+      "translation": "비네그레트·식초 드레싱",
+      "pronunciation": "/la vinɛɡʁɛt/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Vous pouvez servir la vinaigrette à part ?",
+          "translation": "비네그레트를 따로 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-local-3",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la fleur de sel",
+      "translation": "플뢰르 드 셀·천일염 결정",
+      "pronunciation": "/la flœʁ də sɛl/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Je cherche un petit pot de fleur de sel.",
+          "translation": "플뢰르 드 셀 작은 병을 찾고 있어요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-local-4",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le vinaigre de cidre",
+      "translation": "사과 식초",
+      "pronunciation": "/lə vinɛɡʁ də sidʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Cette sauce contient du vinaigre de cidre ?",
+          "translation": "이 소스에 사과 식초가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-local-5",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "l’estragon",
+      "translation": "타라곤",
+      "pronunciation": "/lɛstʁaɡɔ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "l’"
+      },
+      "examples": [
+        {
+          "text": "Vous vendez de l’estragon frais ?",
+          "translation": "생타라곤을 판매하나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-local-6",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le romarin",
+      "translation": "로즈마리",
+      "pronunciation": "/lə ʁɔmaʁɛ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je fais rôtir les pommes de terre avec du romarin.",
+          "translation": "감자를 로즈마리와 함께 구워요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-local-7",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la noix de muscade",
+      "translation": "육두구",
+      "pronunciation": "/la nwa də myskad/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Il suffit d’un peu de noix de muscade.",
+          "translation": "육두구는 조금이면 충분해요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-local-8",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la sauce béchamel",
+      "translation": "베샤멜 소스",
+      "pronunciation": "/la sos beʃamɛl/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Ce gratin est préparé avec de la sauce béchamel ?",
+          "translation": "이 그라탱은 베샤멜 소스로 만들었나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-local-9",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la sauce au poivre",
+      "translation": "후추 소스",
+      "pronunciation": "/la sos o pwavʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "La sauce au poivre contient-elle du bouillon de viande ?",
+          "translation": "후추 소스에 고기 육수가 들어 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-seasonings-sauces-spices-local-10",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le piment d’Espelette",
+      "translation": "에스플레트 고추",
+      "pronunciation": "/lə pimɑ̃ dɛsplɛt/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Le piment d’Espelette est-il très piquant ?",
+          "translation": "에스플레트 고추는 많이 맵나요?"
+        }
+      ]
+    }
+  ]
+}

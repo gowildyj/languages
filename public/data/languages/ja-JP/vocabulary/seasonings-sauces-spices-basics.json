@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-seasonings-sauces-spices-basics",
+  "title": "기본 조미료·소스·향신료",
+  "level": "A1",
+  "description": "기본 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-basics-1",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "塩",
+      "translation": "소금",
+      "pronunciation": "しお · shio",
+      "examples": [
+        {
+          "text": "塩は少なめにしてください。",
+          "translation": "소금은 조금만 넣어 주세요.",
+          "pronunciation": "shio wa sukuname ni shite kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-basics-2",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "砂糖",
+      "translation": "설탕",
+      "pronunciation": "さとう · satō",
+      "examples": [
+        {
+          "text": "砂糖は入れないでください。",
+          "translation": "설탕은 넣지 말아 주세요.",
+          "pronunciation": "satō wa irenaide kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-basics-3",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "こしょう",
+      "translation": "후추",
+      "pronunciation": "koshō",
+      "examples": [
+        {
+          "text": "こしょうを少しください。",
+          "translation": "후추를 조금 주세요.",
+          "pronunciation": "koshō o sukoshi kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-basics-4",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "酢",
+      "translation": "식초",
+      "pronunciation": "す · su",
+      "examples": [
+        {
+          "text": "酢はありますか。",
+          "translation": "식초가 있나요?",
+          "pronunciation": "su wa arimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-basics-5",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ごま油",
+      "translation": "참기름",
+      "pronunciation": "ごまあぶら · goma abura",
+      "examples": [
+        {
+          "text": "ごま油の香りがします。",
+          "translation": "참기름 향이 나요.",
+          "pronunciation": "goma abura no kaori ga shimasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-basics-6",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "マヨネーズ",
+      "translation": "마요네즈",
+      "pronunciation": "mayonēzu",
+      "examples": [
+        {
+          "text": "マヨネーズは抜いてください。",
+          "translation": "마요네즈는 빼 주세요.",
+          "pronunciation": "mayonēzu wa nuite kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-basics-7",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ケチャップ",
+      "translation": "케첩",
+      "pronunciation": "kechappu",
+      "examples": [
+        {
+          "text": "ケチャップをください。",
+          "translation": "케첩 주세요.",
+          "pronunciation": "kechappu o kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-basics-8",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "はちみつ",
+      "translation": "꿀",
+      "pronunciation": "hachimitsu",
+      "examples": [
+        {
+          "text": "はちみつを入れてもいいですか。",
+          "translation": "꿀을 넣어도 될까요?",
+          "pronunciation": "hachimitsu o irete mo ii desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-basics-9",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "わさび",
+      "translation": "고추냉이",
+      "pronunciation": "wasabi",
+      "examples": [
+        {
+          "text": "わさびは別にしてください。",
+          "translation": "고추냉이는 따로 주세요.",
+          "pronunciation": "wasabi wa betsu ni shite kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-seasonings-sauces-spices-basics-10",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "からし",
+      "translation": "일본식 겨자",
+      "pronunciation": "karashi",
+      "examples": [
+        {
+          "text": "からしは入っていますか。",
+          "translation": "겨자가 들어 있나요?",
+          "pronunciation": "karashi wa haitte imasu ka."
+        }
+      ]
+    }
+  ]
+}

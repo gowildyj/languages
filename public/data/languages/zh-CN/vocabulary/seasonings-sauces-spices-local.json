@@ -1,0 +1,429 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-seasonings-sauces-spices-local",
+  "title": "조미료·소스·향신료",
+  "level": "A2",
+  "description": "조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-1",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "白糖",
+      "translation": "백설탕",
+      "pronunciation": "báitáng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "báitáng",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "这杯豆浆不要加白糖。",
+          "translation": "이 두유에 백설탕을 넣지 마세요.",
+          "pronunciation": "Zhè bēi dòujiāng bú yào jiā báitáng."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-2",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "陈醋",
+      "translation": "숙성 식초",
+      "pronunciation": "chéncù",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "chéncù",
+        "measureWord": "瓶"
+      },
+      "examples": [
+        {
+          "text": "饺子配陈醋吗？",
+          "translation": "만두에 숙성 식초가 함께 나오나요?",
+          "pronunciation": "Jiǎozi pèi chéncù ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-3",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "香油",
+      "translation": "참기름",
+      "pronunciation": "xiāngyóu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiāngyóu",
+        "measureWord": "瓶"
+      },
+      "examples": [
+        {
+          "text": "这个凉菜放香油了吗？",
+          "translation": "이 냉채에 참기름을 넣었나요?",
+          "pronunciation": "Zhège liángcài fàng xiāngyóu le ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-4",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "蜂蜜",
+      "translation": "꿀",
+      "pronunciation": "fēngmì",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fēngmì",
+        "measureWord": "瓶"
+      },
+      "examples": [
+        {
+          "text": "可以用蜂蜜代替糖吗？",
+          "translation": "설탕 대신 꿀을 사용할 수 있나요?",
+          "pronunciation": "Kěyǐ yòng fēngmì dàitì táng ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-5",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "番茄酱",
+      "translation": "케첩·토마토 소스",
+      "pronunciation": "fānqiéjiàng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fānqiéjiàng",
+        "measureWord": "瓶"
+      },
+      "examples": [
+        {
+          "text": "薯条可以配番茄酱吗？",
+          "translation": "감자튀김에 케첩을 곁들일 수 있나요?",
+          "pronunciation": "Shǔtiáo kěyǐ pèi fānqiéjiàng ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-6",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "辣椒酱",
+      "translation": "고추 소스",
+      "pronunciation": "làjiāojiàng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "làjiāojiàng",
+        "measureWord": "瓶"
+      },
+      "examples": [
+        {
+          "text": "辣椒酱请单独放。",
+          "translation": "고추 소스는 따로 담아 주세요.",
+          "pronunciation": "Làjiāojiàng qǐng dāndú fàng."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-7",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "味精",
+      "translation": "MSG·글루탐산나트륨",
+      "pronunciation": "wèijīng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wèijīng",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "请不要放味精。",
+          "translation": "MSG는 넣지 말아 주세요.",
+          "pronunciation": "Qǐng bú yào fàng wèijīng."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-8",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "淀粉",
+      "translation": "전분",
+      "pronunciation": "diànfěn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "diànfěn",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "这是用什么做的淀粉？",
+          "translation": "이 전분은 무엇으로 만든 건가요?",
+          "pronunciation": "Zhè shì yòng shénme zuò de diànfěn?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-9",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "料酒",
+      "translation": "요리용 술",
+      "pronunciation": "liàojiǔ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "liàojiǔ",
+        "measureWord": "瓶"
+      },
+      "examples": [
+        {
+          "text": "这道菜可以不放料酒吗？",
+          "translation": "이 요리에 요리용 술을 넣지 않을 수 있나요?",
+          "pronunciation": "Zhè dào cài kěyǐ bú fàng liàojiǔ ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-10",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "芝麻酱",
+      "translation": "참깨 페이스트",
+      "pronunciation": "zhīmajiàng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhīmajiàng",
+        "measureWord": "瓶"
+      },
+      "examples": [
+        {
+          "text": "这个蘸料里有芝麻酱吗？",
+          "translation": "이 찍어 먹는 소스에 참깨 페이스트가 들어 있나요?",
+          "pronunciation": "Zhège zhànliào li yǒu zhīmajiàng ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-11",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "豆瓣酱",
+      "translation": "두반장·발효 콩 양념",
+      "pronunciation": "dòubànjiàng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dòubànjiàng",
+        "measureWord": "瓶"
+      },
+      "examples": [
+        {
+          "text": "这个豆瓣酱辣不辣？",
+          "translation": "이 두반장은 매운가요?",
+          "pronunciation": "Zhège dòubànjiàng là bu là?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-12",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "甜面酱",
+      "translation": "톈몐장·달콤한 밀 발효 소스",
+      "pronunciation": "tiánmiànjiàng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tiánmiànjiàng",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "煎饼里可以少放点儿甜面酱吗？",
+          "translation": "젠빙에 톈몐장을 조금만 넣어 주실 수 있나요?",
+          "pronunciation": "Jiānbing li kěyǐ shǎo fàng diǎnr tiánmiànjiàng ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-13",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "花椒",
+      "translation": "화자오·중국 산초",
+      "pronunciation": "huājiāo",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "huājiāo",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "这道菜能不放花椒吗？",
+          "translation": "이 요리에 화자오를 넣지 않을 수 있나요?",
+          "pronunciation": "Zhè dào cài néng bú fàng huājiāo ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-14",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "八角",
+      "translation": "팔각",
+      "pronunciation": "bājiǎo",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bājiǎo",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "卤汁里有八角吗？",
+          "translation": "조림 양념에 팔각이 들어 있나요?",
+          "pronunciation": "Lǔzhī li yǒu bājiǎo ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-15",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "孜然",
+      "translation": "즈란·쿠민",
+      "pronunciation": "zīrán",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zīrán",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "烤串上少撒一点儿孜然。",
+          "translation": "꼬치구이에 즈란을 조금만 뿌려 주세요.",
+          "pronunciation": "Kǎochuàn shang shǎo sǎ yìdiǎnr zīrán."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-16",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "五香粉",
+      "translation": "오향분",
+      "pronunciation": "wǔxiāngfěn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǔxiāngfěn",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "我想买一小包五香粉。",
+          "translation": "오향분 작은 봉지 하나를 사고 싶어요.",
+          "pronunciation": "Wǒ xiǎng mǎi yì xiǎo bāo wǔxiāngfěn."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-17",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "香叶",
+      "translation": "월계수 잎",
+      "pronunciation": "xiāngyè",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiāngyè",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "炖菜的时候要放香叶吗？",
+          "translation": "스튜를 끓일 때 월계수 잎을 넣어야 하나요?",
+          "pronunciation": "Dùncài de shíhou yào fàng xiāngyè ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-18",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "桂皮",
+      "translation": "계피 껍질",
+      "pronunciation": "guìpí",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "guìpí",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "这个卤料包里有桂皮吗？",
+          "translation": "이 조림용 향신료 팩에 계피가 들어 있나요?",
+          "pronunciation": "Zhège lǔliàobāo li yǒu guìpí ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-19",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "辣椒油",
+      "translation": "고추기름",
+      "pronunciation": "làjiāoyóu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "làjiāoyóu",
+        "measureWord": "瓶"
+      },
+      "examples": [
+        {
+          "text": "辣椒油可以另外给我吗？",
+          "translation": "고추기름을 따로 주실 수 있나요?",
+          "pronunciation": "Làjiāoyóu kěyǐ lìngwài gěi wǒ ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-seasonings-sauces-spices-local-20",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "腐乳",
+      "translation": "푸루·발효 두부",
+      "pronunciation": "fǔrǔ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fǔrǔ",
+        "measureWord": "瓶"
+      },
+      "examples": [
+        {
+          "text": "这种腐乳咸不咸？",
+          "translation": "이 발효 두부는 짠가요?",
+          "pronunciation": "Zhè zhǒng fǔrǔ xián bu xián?"
+        }
+      ]
+    }
+  ]
+}

@@ -211,6 +211,32 @@
             "shopping",
             "restaurant"
           ]
+        },
+        {
+          "id": "es-vocabulary-seasonings-sauces-spices-basics",
+          "title": "기본 조미료·소스·향신료",
+          "level": "A1",
+          "description": "기본 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+          "path": "data/languages/es-ES/vocabulary/seasonings-sauces-spices-basics.json",
+          "count": 10,
+          "examples": 10,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
+        },
+        {
+          "id": "es-vocabulary-seasonings-sauces-spices-local",
+          "title": "현지 조미료·소스·향신료",
+          "level": "A2",
+          "description": "현지 조미료·소스·향신료 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+          "path": "data/languages/es-ES/vocabulary/seasonings-sauces-spices-local.json",
+          "count": 10,
+          "examples": 10,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
         }
       ]
     },
