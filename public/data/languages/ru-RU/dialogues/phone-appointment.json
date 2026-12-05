@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-phone-appointment",
+  "title": "전화로 미용실 커트 예약하기",
+  "level": "A2",
+  "description": "전화로 미용실 커트 예약하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-phone-appointment-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Здравствуйте, я хотела бы записаться на стрижку.",
+      "translation": "안녕하세요, 커트를 예약하고 싶어요.",
+      "pronunciation": "zdrávstvuyte, ya khotéla by zapisát'sya na strízhku.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-phone-appointment-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "На какой день?",
+      "translation": "어느 날로요?",
+      "pronunciation": "na kakóy den'?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-phone-appointment-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Есть свободное время в субботу утром?",
+      "translation": "토요일 오전에 빈 시간이 있나요?",
+      "pronunciation": "yest' svobódnoye vrémya v subbótu útrom?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-phone-appointment-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, в одиннадцать часов.",
+      "translation": "네, 11시에요.",
+      "pronunciation": "da, v odínnadtsat' chasóv.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-phone-appointment-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Отлично, запишите меня на это время, пожалуйста.",
+      "translation": "좋아요, 그 시간으로 예약해 주세요.",
+      "pronunciation": "otlíchno, zapishíte menyá na éto vrémya, pozháluysta.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-phone-appointment-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо, назовите ваше имя.",
+      "translation": "알겠습니다, 성함을 말씀해 주세요.",
+      "pronunciation": "khoroshó, nazovíte váshe ímya.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

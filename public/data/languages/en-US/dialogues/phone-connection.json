@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-phone-connection",
+  "title": "통화가 끊길 때 다시 전화하기",
+  "level": "A2",
+  "description": "통화가 끊길 때 다시 전화하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-phone-connection-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hello? Can you hear me?",
+      "translation": "여보세요? 제 말 들리세요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-phone-connection-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes, but you're breaking up.",
+      "translation": "네, 그런데 말이 끊겨서 들려요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-phone-connection-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I'll step outside. Is that better?",
+      "translation": "밖으로 나갈게요. 좀 나아졌나요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-phone-connection-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Not really. The signal is still weak.",
+      "translation": "별로요. 아직 신호가 약해요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-phone-connection-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Can I call you back in five minutes?",
+      "translation": "5분 후에 다시 전화해도 될까요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-phone-connection-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sure, talk to you then.",
+      "translation": "네, 그때 이야기해요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

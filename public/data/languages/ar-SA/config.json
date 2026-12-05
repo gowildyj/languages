@@ -1192,6 +1192,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "ar-dialogues-phone-wrong-number",
+          "title": "잘못 건 전화에 사과하기",
+          "level": "A1",
+          "description": "잘못 건 전화에 사과하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/phone-wrong-number.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ar-dialogues-phone-connection",
+          "title": "통화 연결 상태와 재통화",
+          "level": "A2",
+          "description": "통화 연결 상태와 재통화 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/phone-connection.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ar-dialogues-phone-appointment",
+          "title": "전화로 안과 진료 예약하기",
+          "level": "A2",
+          "description": "전화로 안과 진료 예약하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/phone-appointment.json",
+          "count": 6,
+          "themes": [
+            "health"
+          ]
+        },
+        {
+          "id": "ar-dialogues-message-reschedule",
+          "title": "메시지로 커피 약속을 다른 날로 변경하기",
+          "level": "B1",
+          "description": "메시지로 커피 약속을 다른 날로 변경하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/message-reschedule.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ar-dialogues-phone-written-confirmation",
+          "title": "가이드 투어 전화 문의 후 서면 안내 요청하기",
+          "level": "B1",
+          "description": "가이드 투어 전화 문의 후 서면 안내 요청하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/phone-written-confirmation.json",
+          "count": 8,
+          "themes": [
+            "sightseeing"
+          ]
         }
       ]
     }

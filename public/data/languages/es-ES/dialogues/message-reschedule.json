@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-message-reschedule",
+  "title": "메시지로 모임 취소와 대체 날짜 제안하기",
+  "level": "B1",
+  "description": "메시지로 모임 취소와 대체 날짜 제안하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-message-reschedule-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Lo siento, al final no podré ir a la cena de mañana.",
+      "translation": "미안해, 결국 내일 저녁 모임에 못 갈 것 같아.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-message-reschedule-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vaya, ¿todo bien?",
+      "translation": "아, 괜찮아?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-message-reschedule-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sí, pero tengo que resolver un asunto familiar.",
+      "translation": "응, 하지만 집안일을 처리해야 해.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-message-reschedule-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "No te preocupes, podemos quedar otro día.",
+      "translation": "걱정 마, 다른 날 만나면 돼.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-message-reschedule-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Te vendría bien el jueves de la semana que viene?",
+      "translation": "다음 주 목요일은 괜찮을까?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-message-reschedule-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sí, después de las siete estoy libre.",
+      "translation": "응, 7시 이후에는 시간이 있어.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-message-reschedule-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Genial, te confirmo la hora exacta el lunes.",
+      "translation": "좋아, 월요일에 정확한 시간을 알려 줄게.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-message-reschedule-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "De acuerdo, hablamos entonces.",
+      "translation": "좋아, 그때 이야기하자.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

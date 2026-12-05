@@ -1828,6 +1828,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "zh-dialogues-phone-wrong-number",
+          "title": "잘못 걸린 전화 확인하고 사과하기",
+          "level": "A1",
+          "description": "잘못 걸린 전화 확인하고 사과하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/phone-wrong-number.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "zh-dialogues-phone-connection",
+          "title": "전화가 잘 안 들릴 때 다시 연락하기",
+          "level": "A2",
+          "description": "전화가 잘 안 들릴 때 다시 연락하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/phone-connection.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "zh-dialogues-phone-appointment",
+          "title": "전화로 식당의 네 명 자리 예약하기",
+          "level": "A2",
+          "description": "전화로 식당의 네 명 자리 예약하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/phone-appointment.json",
+          "count": 6,
+          "themes": [
+            "restaurant"
+          ]
+        },
+        {
+          "id": "zh-dialogues-message-reschedule",
+          "title": "위챗 메시지로 약속 시간 변경하기",
+          "level": "B1",
+          "description": "위챗 메시지로 약속 시간 변경하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/message-reschedule.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "zh-dialogues-phone-written-confirmation",
+          "title": "온천 전화 문의 후 위챗으로 상세 안내 받기",
+          "level": "B1",
+          "description": "온천 전화 문의 후 위챗으로 상세 안내 받기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/zh-CN/dialogues/phone-written-confirmation.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
         }
       ]
     }

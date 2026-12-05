@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-phone-written-confirmation",
+  "title": "공연 전화 문의 후 이메일로 상세 정보 요청하기",
+  "level": "B1",
+  "description": "공연 전화 문의 후 이메일로 상세 정보 요청하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-phone-written-confirmation-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Здравствуйте, я звоню по поводу концерта в пятницу.",
+      "translation": "안녕하세요, 금요일 공연에 관해 전화드렸어요.",
+      "pronunciation": "zdrávstvuyte, ya zvonyú po póvodu kontsérta v pyátnitsu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-phone-written-confirmation-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Здравствуйте, что вас интересует?",
+      "translation": "안녕하세요, 무엇이 궁금하세요?",
+      "pronunciation": "zdrávstvuyte, shto vas interesúyet?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-phone-written-confirmation-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Хотела бы узнать, какие места остались и сколько стоят билеты.",
+      "translation": "어떤 좌석이 남아 있고 표가 얼마인지 알고 싶어요.",
+      "pronunciation": "khotéla by uznát', kakíye mestá ostális' i skól'ko stóyat biléty.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-phone-written-confirmation-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Мы можем отправить вам схему зала и цены.",
+      "translation": "객석 배치도와 가격을 보내 드릴 수 있어요.",
+      "pronunciation": "my mózhem otprávit' vam skhému zála i tsény.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-phone-written-confirmation-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Можно получить всё по электронной почте?",
+      "translation": "모두 이메일로 받을 수 있나요?",
+      "pronunciation": "mózhno poluchít' vsyo po elektrónnoy póchte?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-phone-written-confirmation-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Конечно, продиктуйте ваш адрес.",
+      "translation": "물론이죠, 이메일 주소를 불러 주세요.",
+      "pronunciation": "konéchno, prodiktúyte vash ádres.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-phone-written-confirmation-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Хорошо. Укажите также условия возврата билетов.",
+      "translation": "네, 표 환불 조건도 표시해 주세요.",
+      "pronunciation": "khoroshó. ukazhíte tákzhe uslóviya vozvráta bilétov.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-phone-written-confirmation-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Обязательно, вы сможете ознакомиться с ними до покупки.",
+      "translation": "물론입니다, 구매 전에 확인하실 수 있습니다.",
+      "pronunciation": "obyazátel'no, vy smózhete oznakómit'sya s ními do pokúpki.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

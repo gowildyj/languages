@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-phone-written-confirmation",
+  "title": "섬 투어 문의 후 라인으로 일정 받기",
+  "level": "B1",
+  "description": "섬 투어 문의 후 라인으로 일정 받기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-phone-written-confirmation-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "สวัสดีค่ะ โทรมาสอบถามเรื่องทัวร์เกาะค่ะ",
+      "translation": "안녕하세요, 섬 투어에 관해 문의하려고 전화했어요.",
+      "pronunciation": "sà-wàt-dii khâ, thoo maa sɔ̀ɔp-thǎam rʉ̂ang thua gɔ̀ khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-phone-written-confirmation-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "อยากทราบข้อมูลอะไรบ้างครับ",
+      "translation": "어떤 정보를 알고 싶으세요?",
+      "pronunciation": "yàak sâap khɔ̂ɔ-muun a-rai bâang khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-phone-written-confirmation-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "อยากทราบกำหนดการกับราคาทั้งหมดค่ะ",
+      "translation": "전체 일정과 총가격을 알고 싶어요.",
+      "pronunciation": "yàak sâap gam-nòt-gaan gàp raa-khaa tháng-mòt khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-phone-written-confirmation-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เรามีรายละเอียดให้ดูครับ",
+      "translation": "자세한 안내 자료가 있어요.",
+      "pronunciation": "rao mii raai-lá-ìiat hâi duu khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-phone-written-confirmation-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ช่วยส่งให้ทางไลน์ได้ไหมคะ",
+      "translation": "라인으로 보내 주실 수 있나요?",
+      "pronunciation": "chûai sòng hâi thaang lai dâi mǎi khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-phone-written-confirmation-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ได้ครับ เดี๋ยวผมแจ้งไอดีไลน์ของร้านให้",
+      "translation": "네, 업체의 라인 ID를 알려 드릴게요.",
+      "pronunciation": "dâi khráp, dǐao phǒm jɛ̂ɛng ai-dii lai khɔ̌ɔng ráan hâi",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-phone-written-confirmation-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอเงื่อนไขการยกเลิกด้วยนะคะ",
+      "translation": "취소 조건도 부탁드려요.",
+      "pronunciation": "khɔ̌ɔ ngʉ̂an-khǎi gaan yók-lə̂ək dûai ná khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-phone-written-confirmation-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ได้เลยครับ ดูรายละเอียดก่อนจองได้ครับ",
+      "translation": "물론이죠, 예약 전에 자세한 내용을 확인하실 수 있어요.",
+      "pronunciation": "dâi loei khráp, duu raai-lá-ìiat kɔ̀ɔn jɔɔng dâi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

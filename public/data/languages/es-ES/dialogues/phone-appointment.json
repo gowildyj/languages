@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-phone-appointment",
+  "title": "전화로 타파스 식당 예약하기",
+  "level": "A2",
+  "description": "전화로 타파스 식당 예약하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-phone-appointment-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buenas tardes, quería reservar una mesa.",
+      "translation": "안녕하세요, 테이블을 예약하고 싶은데요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-phone-appointment-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Para cuántas personas y qué día?",
+      "translation": "몇 명이고 어느 날인가요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-phone-appointment-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Para tres, este viernes por la noche.",
+      "translation": "세 명, 이번 금요일 저녁이요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-phone-appointment-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tenemos sitio a las nueve.",
+      "translation": "9시에 자리가 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-phone-appointment-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Perfecto. ¿Necesita mi nombre?",
+      "translation": "좋아요. 제 이름이 필요하세요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-phone-appointment-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, dígame su nombre, por favor.",
+      "translation": "네, 이름을 말씀해 주세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

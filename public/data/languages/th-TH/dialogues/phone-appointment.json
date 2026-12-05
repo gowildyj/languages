@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-phone-appointment",
+  "title": "전화로 발 마사지 예약하기",
+  "level": "A2",
+  "description": "전화로 발 마사지 예약하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-phone-appointment-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "สวัสดีค่ะ อยากจองนวดเท้าค่ะ",
+      "translation": "안녕하세요, 발 마사지를 예약하고 싶어요.",
+      "pronunciation": "sà-wàt-dii khâ, yàak jɔɔng nûat tháao khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-phone-appointment-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "จองวันไหนครับ",
+      "translation": "어느 날로 예약하시겠어요?",
+      "pronunciation": "jɔɔng wan nǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-phone-appointment-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "พรุ่งนี้ตอนบ่ายสองว่างไหมคะ",
+      "translation": "내일 오후 2시에 빈 시간이 있나요?",
+      "pronunciation": "phrûng-níi dtɔɔn bàai sɔ̌ɔng wâang mǎi khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-phone-appointment-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ว่างครับ จองกี่คนครับ",
+      "translation": "가능합니다. 몇 분인가요?",
+      "pronunciation": "wâang khráp, jɔɔng gìi khon khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-phone-appointment-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "สองคนค่ะ คนละหนึ่งชั่วโมง",
+      "translation": "두 명이요, 각 한 시간씩요.",
+      "pronunciation": "sɔ̌ɔng khon khâ, khon lá nʉ̀ng chûa-moong",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-phone-appointment-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ ขอชื่อสำหรับการจองด้วยครับ",
+      "translation": "네, 예약자 이름을 알려 주세요.",
+      "pronunciation": "dâi khráp, khɔ̌ɔ chʉ̂ʉ sǎm-ràp gaan-jɔɔng dûai khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

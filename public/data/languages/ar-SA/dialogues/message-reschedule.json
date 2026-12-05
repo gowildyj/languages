@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-message-reschedule",
+  "title": "메시지로 커피 약속을 다른 날로 변경하기",
+  "level": "B1",
+  "description": "메시지로 커피 약속을 다른 날로 변경하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-message-reschedule-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "آسفة، لن أتمكن من الحضور غدًا.",
+      "translation": "미안해요, 내일 참석할 수 없을 것 같아요.",
+      "pronunciation": "āsifa, lan atamakkan min al-ḥuḍūr ghadan.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-message-reschedule-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "لا مشكلة، هل نغير الموعد؟",
+      "translation": "괜찮아요, 약속을 바꿀까요?",
+      "pronunciation": "lā mushkila, hal nughayyir al-mawʿid?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-message-reschedule-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل يناسبك يوم السبت بعد الظهر؟",
+      "translation": "토요일 오후는 괜찮으세요?",
+      "pronunciation": "hal yunāsibuka yawm as-sabt baʿda aẓ-ẓuhr?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-message-reschedule-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، أنا متفرغ بعد الرابعة.",
+      "translation": "네, 4시 이후에는 시간 있어요.",
+      "pronunciation": "naʿam, anā mutafarrigh baʿda ar-rābiʿa.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-message-reschedule-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ما رأيك أن نلتقي في الخامسة؟",
+      "translation": "5시에 만나는 건 어때요?",
+      "pronunciation": "mā raʾyuka an naltaqī fī al-khāmisa?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-message-reschedule-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ممتاز، في المقهى نفسه؟",
+      "translation": "좋아요, 같은 카페에서요?",
+      "pronunciation": "mumtāz, fī al-maqhā nafsihi?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-message-reschedule-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، سأرسل لك العنوان مرة أخرى.",
+      "translation": "네, 주소를 다시 보내 드릴게요.",
+      "pronunciation": "naʿam, sa-ursil laka al-ʿunwān marra ukhrā.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-message-reschedule-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "شكرًا، أراكِ يوم السبت.",
+      "translation": "감사합니다, 토요일에 봐요.",
+      "pronunciation": "shukran, arāki yawm as-sabt.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

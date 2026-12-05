@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-phone-connection",
+  "title": "전화가 잘 안 들릴 때 다시 연락하기",
+  "level": "A2",
+  "description": "전화가 잘 안 들릴 때 다시 연락하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-phone-connection-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "喂，你能听清楚吗？",
+      "translation": "여보세요, 잘 들려요?",
+      "pronunciation": "wéi, nǐ néng tīng qīngchu ma?",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wéi, nǐ néng tīng qīngchu ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-phone-connection-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "不太清楚，声音断断续续的。",
+      "translation": "잘 안 들려요, 소리가 끊겨요.",
+      "pronunciation": "bú tài qīngchu, shēngyīn duànduànxùxù de.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bú tài qīngchu, shēngyīn duànduànxùxù de."
+      }
+    },
+    {
+      "id": "zh-dialogues-phone-connection-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我这儿信号不太好。",
+      "translation": "여기 신호가 별로 좋지 않아요.",
+      "pronunciation": "wǒ zhèr xìnhào bú tài hǎo.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ zhèr xìnhào bú tài hǎo."
+      }
+    },
+    {
+      "id": "zh-dialogues-phone-connection-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "你换个地方试试吧。",
+      "translation": "다른 곳으로 가서 해 봐요.",
+      "pronunciation": "nǐ huàn ge dìfang shìshi ba.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ huàn ge dìfang shìshi ba."
+      }
+    },
+    {
+      "id": "zh-dialogues-phone-connection-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，我过五分钟再打给你。",
+      "translation": "좋아요, 5분 후에 다시 전화할게요.",
+      "pronunciation": "hǎo, wǒ guò wǔ fēnzhōng zài dǎ gěi nǐ.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, wǒ guò wǔ fēnzhōng zài dǎ gěi nǐ."
+      }
+    },
+    {
+      "id": "zh-dialogues-phone-connection-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "行，一会儿聊。",
+      "translation": "좋아요, 이따 이야기해요.",
+      "pronunciation": "xíng, yíhuìr liáo.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xíng, yíhuìr liáo."
+      }
+    }
+  ]
+}

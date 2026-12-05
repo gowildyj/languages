@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-phone-wrong-number",
+  "title": "잘못 건 전화에 정중히 사과하기",
+  "level": "A1",
+  "description": "잘못 건 전화에 정중히 사과하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-phone-wrong-number-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Алло, это номер библиотеки?",
+      "translation": "여보세요, 도서관 번호인가요?",
+      "pronunciation": "alló, éto nómer bibliotéki?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-phone-wrong-number-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Нет, вы ошиблись номером.",
+      "translation": "아니요, 번호를 잘못 누르셨어요.",
+      "pronunciation": "nyet, vy oshíblis' nómerom.",
+      "speaker": "수신자",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-phone-wrong-number-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Извините, пожалуйста.",
+      "translation": "죄송합니다.",
+      "pronunciation": "izviníte, pozháluysta.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-phone-wrong-number-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ничего страшного.",
+      "translation": "괜찮아요.",
+      "pronunciation": "nichegó stráshnogo.",
+      "speaker": "수신자",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-phone-wrong-number-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Всего доброго.",
+      "translation": "좋은 하루 보내세요.",
+      "pronunciation": "vsegó dóbrogo.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-phone-wrong-number-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "И вам.",
+      "translation": "그쪽도요.",
+      "pronunciation": "i vam.",
+      "speaker": "수신자",
+      "speakerGender": "male"
+    }
+  ]
+}

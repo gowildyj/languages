@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-message-reschedule",
+  "title": "라인 메시지로 약속 날짜 조정하기",
+  "level": "B1",
+  "description": "라인 메시지로 약속 날짜 조정하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-message-reschedule-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "すみません、土曜日に急な用事が入ってしまいました。",
+      "translation": "미안해요, 토요일에 갑자기 일이 생겼어요.",
+      "pronunciation": "sumimasen, doyōbi ni kyū na yōji ga haitte shimaimashita.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-message-reschedule-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "では、別の日にしましょうか。",
+      "translation": "그럼 다른 날로 할까요?",
+      "pronunciation": "dewa, betsu no hi ni shimashō ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-message-reschedule-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "日曜日の午後はいかがですか。",
+      "translation": "일요일 오후는 어떠세요?",
+      "pronunciation": "nichiyōbi no gogo wa ikaga desu ka.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-message-reschedule-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "三時以降なら大丈夫です。",
+      "translation": "3시 이후라면 괜찮아요.",
+      "pronunciation": "sanji ikō nara daijōbu desu.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-message-reschedule-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "じゃあ、四時にいつものカフェで会いませんか。",
+      "translation": "그럼 4시에 늘 가던 카페에서 만날까요?",
+      "pronunciation": "jā, yoji ni itsumo no kafe de aimasen ka.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-message-reschedule-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "いいですね。場所はそのままでいいですね。",
+      "translation": "좋네요. 장소는 그대로 하면 되겠죠.",
+      "pronunciation": "ii desu ne. basho wa sono mama de ii desu ne.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-message-reschedule-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい、変更になったらまた連絡します。",
+      "translation": "네, 변경되면 다시 연락할게요.",
+      "pronunciation": "hai, henkō ni nattara mata renraku shimasu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-message-reschedule-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "了解です。日曜日に会いましょう。",
+      "translation": "알겠습니다. 일요일에 만나요.",
+      "pronunciation": "ryōkai desu. nichiyōbi ni aimashō.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-phone-wrong-number",
+  "title": "전화로 상대방 이름 확인하기",
+  "level": "A1",
+  "description": "전화로 상대방 이름 확인하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-phone-wrong-number-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Allô, je suis bien chez Madame Martin ?",
+      "translation": "여보세요, 마르탱 씨 댁인가요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-phone-wrong-number-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Non, vous vous êtes trompée de numéro.",
+      "translation": "아니요, 번호를 잘못 누르셨어요.",
+      "speaker": "수신자",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-phone-wrong-number-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ah, pardon !",
+      "translation": "아, 죄송합니다!",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-phone-wrong-number-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ce n'est pas grave.",
+      "translation": "괜찮습니다.",
+      "speaker": "수신자",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-phone-wrong-number-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Bonne journée.",
+      "translation": "좋은 하루 보내세요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-phone-wrong-number-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Merci, à vous aussi.",
+      "translation": "감사합니다, 그쪽도요.",
+      "speaker": "수신자",
+      "speakerGender": "male"
+    }
+  ]
+}

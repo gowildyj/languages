@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-message-reschedule",
+  "title": "잘로 메시지로 점심 약속 변경하기",
+  "level": "B1",
+  "description": "잘로 메시지로 점심 약속 변경하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-message-reschedule-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Xin lỗi bạn, trưa mai mình có việc đột xuất.",
+      "translation": "미안해요, 내일 점심에 갑자기 일이 생겼어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-message-reschedule-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Không sao, mình hẹn hôm khác nhé.",
+      "translation": "괜찮아요, 다른 날 만나요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-message-reschedule-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Thứ Bảy bạn có rảnh không?",
+      "translation": "토요일에 시간 있어요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-message-reschedule-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mình rảnh sau mười một giờ.",
+      "translation": "11시 이후에는 시간 있어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-message-reschedule-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vậy mình ăn trưa lúc mười hai giờ nhé?",
+      "translation": "그럼 12시에 점심 먹을까요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-message-reschedule-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Được, vẫn ở quán cũ phải không?",
+      "translation": "좋아요, 늘 가던 식당이죠?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-message-reschedule-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ừ, mình sẽ gửi lại địa chỉ qua Zalo.",
+      "translation": "네, 잘로로 주소를 다시 보내 줄게요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-message-reschedule-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hay quá, hẹn gặp bạn thứ Bảy.",
+      "translation": "좋아요, 토요일에 만나요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

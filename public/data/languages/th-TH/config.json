@@ -1210,6 +1210,61 @@
           "themes": [
             "greetings"
           ]
+        },
+        {
+          "id": "th-dialogues-phone-wrong-number",
+          "title": "잘못 건 전화에 사과하기",
+          "level": "A1",
+          "description": "잘못 건 전화에 사과하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/phone-wrong-number.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "th-dialogues-phone-connection",
+          "title": "전화 신호가 약할 때 다시 연락하기",
+          "level": "A2",
+          "description": "전화 신호가 약할 때 다시 연락하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/phone-connection.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "th-dialogues-phone-appointment",
+          "title": "전화로 발 마사지 예약하기",
+          "level": "A2",
+          "description": "전화로 발 마사지 예약하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/phone-appointment.json",
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "th-dialogues-message-reschedule",
+          "title": "라인 메시지로 저녁 약속 변경하기",
+          "level": "B1",
+          "description": "라인 메시지로 저녁 약속 변경하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/message-reschedule.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "th-dialogues-phone-written-confirmation",
+          "title": "섬 투어 문의 후 라인으로 일정 받기",
+          "level": "B1",
+          "description": "섬 투어 문의 후 라인으로 일정 받기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/phone-written-confirmation.json",
+          "count": 8,
+          "themes": [
+            "sightseeing"
+          ]
         }
       ]
     }

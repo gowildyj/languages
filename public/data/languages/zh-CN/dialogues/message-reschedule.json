@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-message-reschedule",
+  "title": "위챗 메시지로 약속 시간 변경하기",
+  "level": "B1",
+  "description": "위챗 메시지로 약속 시간 변경하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-message-reschedule-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "不好意思，明天下午临时有点儿事。",
+      "translation": "미안해요, 내일 오후에 갑자기 일이 생겼어요.",
+      "pronunciation": "bù hǎoyìsi, míngtiān xiàwǔ línshí yǒudiǎnr shì.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bù hǎoyìsi, míngtiān xiàwǔ línshí yǒudiǎnr shì."
+      }
+    },
+    {
+      "id": "zh-dialogues-message-reschedule-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "那我们改个时间吧。",
+      "translation": "그럼 시간을 바꿔요.",
+      "pronunciation": "nà wǒmen gǎi ge shíjiān ba.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà wǒmen gǎi ge shíjiān ba."
+      }
+    },
+    {
+      "id": "zh-dialogues-message-reschedule-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "周六上午你方便吗？",
+      "translation": "토요일 오전은 편하세요?",
+      "pronunciation": "zhōuliù shàngwǔ nǐ fāngbiàn ma?",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhōuliù shàngwǔ nǐ fāngbiàn ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-message-reschedule-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "上午不行，下午有空。",
+      "translation": "오전은 안 되고 오후에는 시간 있어요.",
+      "pronunciation": "shàngwǔ bù xíng, xiàwǔ yǒu kòng.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shàngwǔ bù xíng, xiàwǔ yǒu kòng."
+      }
+    },
+    {
+      "id": "zh-dialogues-message-reschedule-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "那下午三点怎么样？",
+      "translation": "그럼 오후 3시는 어때요?",
+      "pronunciation": "nà xiàwǔ sān diǎn zěnmeyàng?",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà xiàwǔ sān diǎn zěnmeyàng?"
+      }
+    },
+    {
+      "id": "zh-dialogues-message-reschedule-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "可以，还是在原来的咖啡店吗？",
+      "translation": "좋아요, 원래 카페에서 만나요?",
+      "pronunciation": "kěyǐ, háishi zài yuánlái de kāfēidiàn ma?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, háishi zài yuánlái de kāfēidiàn ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-message-reschedule-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "对，我把地址再发给你。",
+      "translation": "네, 주소를 다시 보내 줄게요.",
+      "pronunciation": "duì, wǒ bǎ dìzhǐ zài fā gěi nǐ.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, wǒ bǎ dìzhǐ zài fā gěi nǐ."
+      }
+    },
+    {
+      "id": "zh-dialogues-message-reschedule-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好的，周六见！",
+      "translation": "좋아요, 토요일에 봐요!",
+      "pronunciation": "hǎo de, zhōuliù jiàn!",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, zhōuliù jiàn!"
+      }
+    }
+  ]
+}

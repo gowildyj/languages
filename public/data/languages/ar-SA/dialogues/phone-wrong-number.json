@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-phone-wrong-number",
+  "title": "잘못 건 전화에 사과하기",
+  "level": "A1",
+  "description": "잘못 건 전화에 사과하기 상황에서 전화와 메시지로 소통하는 표현을 익혀요. 예약 시간과 서비스 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-phone-wrong-number-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ألو، هل هذا رقم المكتبة؟",
+      "translation": "여보세요, 도서관 번호인가요?",
+      "pronunciation": "alū, hal hādhā raqm al-maktaba?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-phone-wrong-number-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "لا، لقد اتصلتِ برقم خاطئ.",
+      "translation": "아니요, 번호를 잘못 누르셨어요.",
+      "pronunciation": "lā, laqad ittaṣalti biraqm khāṭiʾ.",
+      "speaker": "수신자",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-phone-wrong-number-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "آسفة، المعذرة.",
+      "translation": "죄송합니다, 실례했어요.",
+      "pronunciation": "āsifa, al-maʿdhira.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-phone-wrong-number-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "لا بأس.",
+      "translation": "괜찮아요.",
+      "pronunciation": "lā baʾs.",
+      "speaker": "수신자",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-phone-wrong-number-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "شكرًا، مع السلامة.",
+      "translation": "감사합니다, 안녕히 계세요.",
+      "pronunciation": "shukran, maʿa as-salāma.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-phone-wrong-number-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "مع السلامة.",
+      "translation": "안녕히 가세요.",
+      "pronunciation": "maʿa as-salāma.",
+      "speaker": "수신자",
+      "speakerGender": "male"
+    }
+  ]
+}
