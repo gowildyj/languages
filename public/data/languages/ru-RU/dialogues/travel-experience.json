@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-travel-experience",
+  "title": "상트페테르부르크 여행 경험 이야기하기",
+  "level": "B1",
+  "description": "상트페테르부르크 여행 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "ru-dialogues-travel-experience-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Что тебе больше всего запомнилось в поездке?",
+      "translation": "여행에서 무엇이 가장 기억에 남았어?",
+      "pronunciation": "shto tebé ból'she vsevó zapómnilos' v poyézdke?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-travel-experience-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Прогулки по Санкт-Петербургу вдоль каналов.",
+      "translation": "상트페테르부르크 운하를 따라 산책한 것.",
+      "pronunciation": "progúlki po Sankt-Peterbúrgu vdol' kanálov.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-travel-experience-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Тебе повезло с погодой?",
+      "translation": "날씨가 좋았어?",
+      "pronunciation": "tebé povezló s pogódoy?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-travel-experience-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Не всегда, но я всё равно много гуляла.",
+      "translation": "항상 그렇지는 않았지만 그래도 산책을 많이 했어.",
+      "pronunciation": "ne vsegdá, no ya vsyo ravnó mnógo gulyála.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-travel-experience-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ты успела сходить в музеи?",
+      "translation": "박물관에도 갈 수 있었어?",
+      "pronunciation": "ty uspéla skhodít' v muzéi?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-travel-experience-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, но я не старалась посмотреть всё за один день.",
+      "translation": "응, 하지만 하루 만에 전부 보려고 하지는 않았어.",
+      "pronunciation": "da, no ya ne starálas' posmotrét' vsyo za odín den'.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-travel-experience-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Наверное, так можно больше получить от поездки.",
+      "translation": "아마 그렇게 하면 여행에서 더 많은 것을 얻을 수 있겠네.",
+      "pronunciation": "navérnoye, tak mózhno ból'she poluchít' ot poyézdki.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-travel-experience-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Согласна. В следующий раз хочу остаться подольше.",
+      "translation": "동의해. 다음에는 더 오래 머물고 싶어.",
+      "pronunciation": "soglásna. v sléduyushchiy raz khochú ostát'sya podól'she.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

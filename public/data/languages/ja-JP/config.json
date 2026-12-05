@@ -944,6 +944,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "ja-dialogues-social-smalltalk",
+          "title": "지역 문화 행사에서 처음 만난 사람과 대화하기",
+          "level": "A2",
+          "description": "지역 문화 행사에서 처음 만난 사람과 대화하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ja-JP/dialogues/social-smalltalk.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ja-dialogues-travel-experience",
+          "title": "일본 소도시 여행 경험 이야기하기",
+          "level": "B1",
+          "description": "일본 소도시 여행 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ja-JP/dialogues/travel-experience.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "ja-dialogues-culture-talk",
+          "title": "일본의 대화 방식과 배려 표현 이야기하기",
+          "level": "B2",
+          "description": "일본의 대화 방식과 배려 표현 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ja-JP/dialogues/culture-talk.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ja-dialogues-language-exchange",
+          "title": "일본어 존댓말과 회화 연습하기",
+          "level": "B1",
+          "description": "일본어 존댓말과 회화 연습하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ja-JP/dialogues/language-exchange.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ja-dialogues-keep-in-touch",
+          "title": "라인 연락처를 교환하기",
+          "level": "A2",
+          "description": "라인 연락처를 교환하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/ja-JP/dialogues/keep-in-touch.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

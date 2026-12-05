@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-language-exchange",
+  "title": "아랍어 표준어와 지역 방언 이야기하기",
+  "level": "B1",
+  "description": "아랍어 표준어와 지역 방언 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-language-exchange-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "منذ متى تتعلمين العربية؟",
+      "translation": "아랍어를 언제부터 공부했어요?",
+      "pronunciation": "mundhu matā tataʿallamīn al-ʿarabiyya?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-language-exchange-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "منذ عام تقريبًا، وأدرس العربية الفصحى.",
+      "translation": "약 1년 전부터요. 표준 아랍어를 공부해요.",
+      "pronunciation": "mundhu ʿām taqrīban, wa-adrus al-ʿarabiyya al-fuṣḥā.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-language-exchange-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل تجدين صعوبة في فهم المحادثات اليومية؟",
+      "translation": "일상 대화를 이해하는 데 어려움이 있나요?",
+      "pronunciation": "hal tajidīn ṣuʿūba fī fahm al-muḥādathāt al-yawmiyya?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-language-exchange-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، أسمع تعبيرات مختلفة عما تعلمته في الكتاب.",
+      "translation": "네, 교재에서 배운 것과 다른 표현을 들어요.",
+      "pronunciation": "naʿam, asmaʿ taʿbīrāt mukhtalifa ʿammā taʿallamtuhu fī al-kitāb.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-language-exchange-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "تختلف اللهجات بحسب المنطقة، والفصحى مفيدة أيضًا.",
+      "translation": "방언은 지역에 따라 다르고, 표준어도 유용해요.",
+      "pronunciation": "takhtalif al-lahajāt biḥasab al-minṭaqa, wal-fuṣḥā mufīda ayḍan.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-language-exchange-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل يمكنك أن تشرح لي الفرق عندما نسمع تعبيرًا محليًا؟",
+      "translation": "지역 표현을 들으면 차이를 설명해 주실 수 있나요?",
+      "pronunciation": "hal yumkinuka an tashraḥa lī al-farq ʿindamā nasmaʿ taʿbīran maḥalliyyan?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-language-exchange-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "بالطبع، ويمكننا التدرب بالفصحى أولًا.",
+      "translation": "물론이죠. 먼저 표준어로 연습할 수도 있어요.",
+      "pronunciation": "biṭ-ṭabʿ, wa-yumkinunā at-tadarrub bil-fuṣḥā awwalan.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-language-exchange-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ممتاز، أريد أن أفهم الناس بشكل أفضل.",
+      "translation": "좋아요. 사람들의 말을 더 잘 이해하고 싶어요.",
+      "pronunciation": "mumtāz, urīdu an afham an-nās bishakl afḍal.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

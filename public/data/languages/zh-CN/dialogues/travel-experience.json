@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-travel-experience",
+  "title": "중국 여행에서 기억에 남는 경험 이야기하기",
+  "level": "B1",
+  "description": "중국 여행에서 기억에 남는 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "zh-dialogues-travel-experience-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "这次旅行，你印象最深的是什么？",
+      "translation": "이번 여행에서 가장 기억에 남는 건 뭐예요?",
+      "pronunciation": "zhè cì lǚxíng, nǐ yìnxiàng zuì shēn de shì shénme?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhè cì lǚxíng, nǐ yìnxiàng zuì shēn de shì shénme?"
+      }
+    },
+    {
+      "id": "zh-dialogues-travel-experience-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我最喜欢成都的茶馆。",
+      "translation": "청두의 찻집이 가장 좋았어요.",
+      "pronunciation": "wǒ zuì xǐhuan Chéngdū de cháguǎn.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ zuì xǐhuan Chéngdū de cháguǎn."
+      }
+    },
+    {
+      "id": "zh-dialogues-travel-experience-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "你在那儿待了多久？",
+      "translation": "거기서 얼마나 머물렀어요?",
+      "pronunciation": "nǐ zài nàr dāi le duō jiǔ?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ zài nàr dāi le duō jiǔ?"
+      }
+    },
+    {
+      "id": "zh-dialogues-travel-experience-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "一个下午，喝茶，还跟当地人聊了几句。",
+      "translation": "오후 내내 차를 마시고 현지인과 이야기도 조금 나눴어요.",
+      "pronunciation": "yí ge xiàwǔ, hē chá, hái gēn dāngdìrén liáo le jǐ jù.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yí ge xiàwǔ, hē chá, hái gēn dāngdìrén liáo le jǐ jù."
+      }
+    },
+    {
+      "id": "zh-dialogues-travel-experience-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "你听得懂他们说的话吗？",
+      "translation": "그분들이 하는 말을 알아들었어요?",
+      "pronunciation": "nǐ tīng de dǒng tāmen shuō de huà ma?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ tīng de dǒng tāmen shuō de huà ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-travel-experience-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "有些听不懂，不过他们愿意慢慢说。",
+      "translation": "일부는 못 알아들었지만 천천히 말해 주셨어요.",
+      "pronunciation": "yǒuxiē tīng bu dǒng, búguò tāmen yuànyì mànmàn shuō.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒuxiē tīng bu dǒng, búguò tāmen yuànyì mànmàn shuō."
+      }
+    },
+    {
+      "id": "zh-dialogues-travel-experience-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "这样的经历比赶景点更有意思吧？",
+      "translation": "그런 경험이 관광지를 바쁘게 도는 것보다 재미있죠?",
+      "pronunciation": "zhèyàng de jīnglì bǐ gǎn jǐngdiǎn gèng yǒuyìsi ba?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhèyàng de jīnglì bǐ gǎn jǐngdiǎn gèng yǒuyìsi ba?"
+      }
+    },
+    {
+      "id": "zh-dialogues-travel-experience-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "是啊，下次我想在一个地方多住几天。",
+      "translation": "맞아요. 다음에는 한 곳에서 며칠 더 머물고 싶어요.",
+      "pronunciation": "shì a, xià cì wǒ xiǎng zài yí ge dìfang duō zhù jǐ tiān.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shì a, xià cì wǒ xiǎng zài yí ge dìfang duō zhù jǐ tiān."
+      }
+    }
+  ]
+}

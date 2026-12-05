@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-keep-in-touch",
+  "title": "메신저 연락처 교환하기",
+  "level": "A2",
+  "description": "메신저 연락처 교환하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "ru-dialogues-keep-in-touch-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Было приятно с тобой пообщаться.",
+      "translation": "너와 이야기해서 즐거웠어.",
+      "pronunciation": "býlo priyátno s tobóy poobshchát'sya.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-keep-in-touch-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Мне тоже. Ты пользуешься Телеграмом?",
+      "translation": "나도. 텔레그램 사용해?",
+      "pronunciation": "mne tózhe. ty pól'zuyesh'sya Telegrámom?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-keep-in-touch-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, давай обменяемся контактами.",
+      "translation": "응, 연락처를 교환하자.",
+      "pronunciation": "da, daváy obmenyáyemsya kontáktami.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-keep-in-touch-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Отлично, я сейчас тебе напишу.",
+      "translation": "좋아, 지금 메시지를 보낼게.",
+      "pronunciation": "otlíchno, ya seychás tebé napishú.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-keep-in-touch-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Может, встретимся на следующей неделе?",
+      "translation": "다음 주에 만날까?",
+      "pronunciation": "mózhet, vstrétimsya na sléduyushchey nedéle?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-keep-in-touch-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "С удовольствием! До связи.",
+      "translation": "좋아! 또 연락하자.",
+      "pronunciation": "s udovól'stviyem! do svyázi.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

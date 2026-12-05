@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-culture-talk",
+  "title": "베트남 호칭과 인간관계 이야기하기",
+  "level": "B2",
+  "description": "베트남 호칭과 인간관계 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "vi-dialogues-culture-talk-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Khi nói tiếng Việt, có điều gì làm bạn thấy bối rối không?",
+      "translation": "베트남어로 말할 때 헷갈리는 것이 있어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-culture-talk-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Có, mình không phải lúc nào cũng biết nên gọi người đối diện là anh, chị hay em.",
+      "translation": "네, 상대를 anh, chị, em 중 무엇으로 불러야 할지 항상 아는 것은 아니에요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-culture-talk-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Cách xưng hô thường phụ thuộc vào tuổi tác và mối quan hệ giữa hai người.",
+      "translation": "호칭은 보통 나이와 두 사람의 관계에 따라 달라져요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-culture-talk-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Tiếng Hàn cũng chú ý đến tuổi tác, nhưng cách thể hiện không hoàn toàn giống nhau.",
+      "translation": "한국어도 나이를 고려하지만 표현 방식이 완전히 같지는 않아요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-culture-talk-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Ngay cả ở Việt Nam, cách xưng hô cũng thay đổi tùy vùng miền và hoàn cảnh.",
+      "translation": "베트남 안에서도 지역과 상황에 따라 호칭이 달라져요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-culture-talk-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Nếu không chắc thì mình có thể hỏi người ta muốn được gọi thế nào không?",
+      "translation": "확실하지 않으면 어떻게 불러 드리면 좋을지 물어봐도 될까요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-culture-talk-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Được chứ, hỏi một cách lịch sự sẽ giúp tránh hiểu lầm.",
+      "translation": "물론이죠. 공손하게 물으면 오해를 피하는 데 도움이 돼요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-culture-talk-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Mình hiểu rồi. Quan trọng là để cả hai cảm thấy thoải mái.",
+      "translation": "이해했어요. 두 사람 모두 편안함을 느끼는 게 중요하네요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

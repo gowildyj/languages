@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-culture-talk",
+  "title": "미국 식당의 팁 문화와 차이 이야기하기",
+  "level": "B2",
+  "description": "미국 식당의 팁 문화와 차이 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "en-dialogues-culture-talk-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Did anything about eating out here surprise you?",
+      "translation": "여기서 외식할 때 놀란 점이 있었어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-culture-talk-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "I wasn't always sure how much to tip.",
+      "translation": "팁을 얼마나 줘야 할지 항상 확신이 없었어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-culture-talk-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "It can be confusing, especially when the payment screen suggests several amounts.",
+      "translation": "특히 결제 화면에 여러 금액이 표시되면 헷갈릴 수 있죠.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-culture-talk-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Exactly. In Korea, tipping isn't generally part of the restaurant experience.",
+      "translation": "맞아요. 한국에서는 보통 식당에서 팁을 주는 문화가 없거든요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-culture-talk-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Even here, expectations can vary depending on the kind of service.",
+      "translation": "여기서도 서비스 유형에 따라 기대하는 방식이 다를 수 있어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-culture-talk-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "So a suggested tip isn't necessarily the same as a service charge?",
+      "translation": "그럼 권장 팁이 반드시 서비스 요금과 같은 건 아니군요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-culture-talk-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Right. I usually check whether a service charge is already included.",
+      "translation": "맞아요. 저는 보통 서비스 요금이 이미 포함되었는지 확인해요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-culture-talk-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "That makes sense. I'd rather check than make assumptions.",
+      "translation": "이해되네요. 지레짐작하기보다 확인하는 게 좋겠어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

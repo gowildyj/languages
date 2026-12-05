@@ -1553,6 +1553,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "zh-dialogues-social-smalltalk",
+          "title": "언어 교류 모임에서 처음 만난 사람과 대화하기",
+          "level": "A2",
+          "description": "언어 교류 모임에서 처음 만난 사람과 대화하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/zh-CN/dialogues/social-smalltalk.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "zh-dialogues-travel-experience",
+          "title": "중국 여행에서 기억에 남는 경험 이야기하기",
+          "level": "B1",
+          "description": "중국 여행에서 기억에 남는 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/zh-CN/dialogues/travel-experience.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "zh-dialogues-culture-talk",
+          "title": "중국과 한국의 식사 문화 차이 이야기하기",
+          "level": "B2",
+          "description": "중국과 한국의 식사 문화 차이 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/zh-CN/dialogues/culture-talk.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "zh-dialogues-language-exchange",
+          "title": "중국어 성조와 자연스러운 표현 연습하기",
+          "level": "B1",
+          "description": "중국어 성조와 자연스러운 표현 연습하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/zh-CN/dialogues/language-exchange.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "zh-dialogues-keep-in-touch",
+          "title": "위챗 친구 추가하고 다시 만나기",
+          "level": "A2",
+          "description": "위챗 친구 추가하고 다시 만나기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/zh-CN/dialogues/keep-in-touch.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

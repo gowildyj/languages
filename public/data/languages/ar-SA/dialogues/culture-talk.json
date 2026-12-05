@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-culture-talk",
+  "title": "아랍식 환대와 커피 문화 이야기하기",
+  "level": "B2",
+  "description": "아랍식 환대와 커피 문화 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-culture-talk-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "هل لاحظتِ شيئًا مميزًا في طريقة استقبال الضيوف هنا؟",
+      "translation": "여기서 손님을 맞이하는 방식에 특별한 점을 발견했나요?",
+      "pronunciation": "hal lāḥaẓti shayʾan mumayyazan fī ṭarīqat istiqbāl aḍ-ḍuyūf hunā?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-culture-talk-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "نعم، قدم لي بعض المضيفين القهوة العربية والتمر عند وصولي.",
+      "translation": "네, 몇몇 주인분들이 제가 도착하자 아랍 커피와 대추야자를 내주셨어요.",
+      "pronunciation": "naʿam, qaddama lī baʿḍ al-muḍīfīn al-qahwa al-ʿarabiyya wat-tamr ʿinda wuṣūlī.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-culture-talk-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "يعتبر كثير من الناس ذلك تعبيرًا عن الترحيب والكرم.",
+      "translation": "많은 사람이 그것을 환영과 후한 대접의 표현으로 여겨요.",
+      "pronunciation": "yaʿtabiru kathīr min an-nās dhālika taʿbīran ʿan at-tarḥīb wal-karam.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-culture-talk-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "في كوريا أيضًا نقدم للضيوف شيئًا يشربونه، لكن التفاصيل تختلف.",
+      "translation": "한국에서도 손님에게 마실 것을 제공하지만 세부적인 방식은 달라요.",
+      "pronunciation": "fī Kūriyā ayḍan nuqaddimu liḍ-ḍuyūf shayʾan yashrabūnahu, lākin at-tafāṣīl takhtalif.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-culture-talk-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "وتختلف العادات هنا أيضًا من أسرة إلى أخرى.",
+      "translation": "여기서도 가정마다 풍습이 달라요.",
+      "pronunciation": "wa-takhtalif al-ʿādāt hunā ayḍan min usra ilā ukhrā.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-culture-talk-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "أحيانًا لا أعرف كيف أعتذر عن قبول المزيد بأدب.",
+      "translation": "가끔 더 받지 않겠다고 어떻게 공손하게 말할지 모르겠어요.",
+      "pronunciation": "aḥyānan lā aʿrif kayfa aʿtadhir ʿan qabūl al-mazīd bi-adab.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-culture-talk-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "يمكنكِ شكر المضيف والتعبير عن اكتفائكِ بلطف.",
+      "translation": "주인에게 감사하고 충분하다는 뜻을 부드럽게 전달할 수 있어요.",
+      "pronunciation": "yumkinuki shukr al-muḍīf wat-taʿbīr ʿan iktifāʾiki biluṭf.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-culture-talk-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "هذا مفيد، ففهم المقصود من العادة أهم من تقليدها فقط.",
+      "translation": "도움이 되네요. 풍습을 단순히 따라 하기보다 그 의미를 이해하는 게 중요하니까요.",
+      "pronunciation": "hādhā mufīd, fa-fahm al-maqṣūd min al-ʿāda ahamm min taqlīdihā faqaṭ.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

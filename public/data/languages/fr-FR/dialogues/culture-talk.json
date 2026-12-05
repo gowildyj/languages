@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-culture-talk",
+  "title": "프랑스에서 인사하는 방식 이야기하기",
+  "level": "B2",
+  "description": "프랑스에서 인사하는 방식 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "fr-dialogues-culture-talk-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Tu as remarqué des différences dans les habitudes de politesse ?",
+      "translation": "예절 습관에서 차이를 느꼈어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-culture-talk-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Oui, j'ai remarqué qu'on dit souvent bonjour en entrant dans une boutique.",
+      "translation": "응, 가게에 들어갈 때 자주 봉주르라고 하는 걸 알아차렸어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-culture-talk-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "C'est une façon de reconnaître la présence de l'autre avant de demander quelque chose.",
+      "translation": "뭔가를 부탁하기 전에 상대의 존재를 인정하는 방식이야.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-culture-talk-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "En Corée aussi, on salue les gens, mais les habitudes ne sont pas tout à fait les mêmes.",
+      "translation": "한국에서도 인사하지만 습관이 완전히 같지는 않아.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-culture-talk-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Bien sûr, ça dépend aussi du lieu et de la situation.",
+      "translation": "물론 장소와 상황에 따라서도 달라.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-culture-talk-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Au début, j'avais peur de paraître impolie sans le vouloir.",
+      "translation": "처음에는 의도치 않게 무례해 보일까 봐 걱정했어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-culture-talk-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Un simple bonjour suffit souvent à mettre les gens à l'aise.",
+      "translation": "간단히 인사하는 것만으로도 상대를 편하게 하는 경우가 많아.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-culture-talk-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "C'est intéressant, ces petits gestes changent beaucoup la conversation.",
+      "translation": "흥미롭네. 이런 작은 행동이 대화를 크게 바꾸는구나.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

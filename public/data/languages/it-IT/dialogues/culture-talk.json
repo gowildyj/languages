@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-culture-talk",
+  "title": "이탈리아 커피 문화와 취향 이야기하기",
+  "level": "B2",
+  "description": "이탈리아 커피 문화와 취향 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "it-dialogues-culture-talk-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Che cosa ti ha colpito delle abitudini al bar?",
+      "translation": "카페에서 어떤 습관이 인상적이었어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-culture-talk-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Ho notato che molte persone bevono il caffè in piedi al bancone.",
+      "translation": "많은 사람이 카운터에 서서 커피를 마시는 걸 봤어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-culture-talk-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Sì, per alcuni è una breve pausa durante la giornata.",
+      "translation": "응, 어떤 사람들에게는 하루 중 짧은 휴식이야.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-culture-talk-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "In Corea, invece, spesso vado al caffè per sedermi e chiacchierare a lungo.",
+      "translation": "반면 한국에서는 자리에 앉아 오래 이야기하려고 카페에 자주 가.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-culture-talk-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Anche qui c'è chi preferisce sedersi, dipende dall'occasione.",
+      "translation": "여기서도 앉는 걸 좋아하는 사람이 있어. 상황에 따라 달라.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-culture-talk-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Mi chiedevo se fosse una questione di tradizione o di ritmo di vita.",
+      "translation": "전통 때문인지 생활 리듬 때문인지 궁금했어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-culture-talk-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Probabilmente c'entrano entrambe le cose, ma le abitudini personali contano molto.",
+      "translation": "아마 둘 다 관련이 있겠지만 개인 습관도 중요해.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-culture-talk-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Hai ragione, non si può ridurre un'intera cultura a una sola abitudine.",
+      "translation": "맞아, 한 가지 습관으로 전체 문화를 설명할 수는 없지.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

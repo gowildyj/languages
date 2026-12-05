@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-keep-in-touch",
+  "title": "잘로 연락처 교환하고 다시 만나기",
+  "level": "A2",
+  "description": "잘로 연락처 교환하고 다시 만나기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "vi-dialogues-keep-in-touch-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hôm nay nói chuyện với bạn vui quá.",
+      "translation": "오늘 이야기 나눠서 정말 즐거웠어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-keep-in-touch-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Mình cũng vậy. Bạn có dùng Zalo không?",
+      "translation": "저도요. 잘로 사용해요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-keep-in-touch-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Có, mình kết bạn trên Zalo nhé.",
+      "translation": "네, 잘로 친구 추가해요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-keep-in-touch-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Được, đây là mã QR của mình.",
+      "translation": "좋아요. 이게 제 QR 코드예요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-keep-in-touch-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hôm nào rảnh mình đi uống cà phê nhé.",
+      "translation": "언제 시간 되면 커피 마셔요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-keep-in-touch-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ừ, giữ liên lạc nhé!",
+      "translation": "좋아요, 계속 연락해요!",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

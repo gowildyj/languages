@@ -926,6 +926,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "es-dialogues-social-smalltalk",
+          "title": "요리 수업에서 현지인과 친해지기",
+          "level": "A2",
+          "description": "요리 수업에서 현지인과 친해지기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/es-ES/dialogues/social-smalltalk.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "es-dialogues-travel-experience",
+          "title": "안달루시아 여행 경험 이야기하기",
+          "level": "B1",
+          "description": "안달루시아 여행 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/es-ES/dialogues/travel-experience.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "es-dialogues-culture-talk",
+          "title": "스페인 식사 시간과 생활 습관 이야기하기",
+          "level": "B2",
+          "description": "스페인 식사 시간과 생활 습관 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/es-ES/dialogues/culture-talk.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "es-dialogues-language-exchange",
+          "title": "스페인어 대화 속도와 표현 연습하기",
+          "level": "B1",
+          "description": "스페인어 대화 속도와 표현 연습하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/es-ES/dialogues/language-exchange.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "es-dialogues-keep-in-touch",
+          "title": "메신저 연락처 교환하기",
+          "level": "A2",
+          "description": "메신저 연락처 교환하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/es-ES/dialogues/keep-in-touch.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

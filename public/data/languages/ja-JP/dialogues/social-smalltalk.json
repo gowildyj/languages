@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-social-smalltalk",
+  "title": "지역 문화 행사에서 처음 만난 사람과 대화하기",
+  "level": "A2",
+  "description": "지역 문화 행사에서 처음 만난 사람과 대화하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "ja-dialogues-social-smalltalk-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "このイベントに来るのは初めてですか。",
+      "translation": "이 행사에 오는 것은 처음이세요?",
+      "pronunciation": "kono ibento ni kuru no wa hajimete desu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-social-smalltalk-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、友達に教えてもらいました。",
+      "translation": "네, 친구가 알려 줬어요.",
+      "pronunciation": "hai, tomodachi ni oshiete moraimashita.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-social-smalltalk-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "何か面白いものはありましたか。",
+      "translation": "재미있는 것이 있었나요?",
+      "pronunciation": "nanika omoshiroi mono wa arimashita ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-social-smalltalk-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "手作りの雑貨がたくさんあって楽しいです。",
+      "translation": "수제 소품이 많아서 재미있어요.",
+      "pronunciation": "tezukuri no zakka ga takusan atte tanoshii desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-social-smalltalk-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "あちらでは体験教室もやっていますよ。",
+      "translation": "저쪽에서는 체험 교실도 하고 있어요.",
+      "pronunciation": "achira de wa taiken kyōshitsu mo yatte imasu yo.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-social-smalltalk-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "そうなんですね。後で見に行ってみます。",
+      "translation": "그렇군요. 나중에 보러 가 볼게요.",
+      "pronunciation": "sō nan desu ne. ato de mi ni itte mimasu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

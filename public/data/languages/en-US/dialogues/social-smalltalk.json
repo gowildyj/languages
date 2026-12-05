@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-social-smalltalk",
+  "title": "행사에서 처음 만난 사람과 대화하기",
+  "level": "A2",
+  "description": "행사에서 처음 만난 사람과 대화하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "en-dialogues-social-smalltalk-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Is this your first time at one of these events?",
+      "translation": "이런 행사에 처음 오셨어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-social-smalltalk-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yeah, a friend told me about it.",
+      "translation": "네, 친구가 알려 줬어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-social-smalltalk-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "How are you liking it so far?",
+      "translation": "지금까지 어떠세요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-social-smalltalk-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "It's great. Everyone's been really friendly.",
+      "translation": "좋아요. 다들 정말 친절하시네요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-social-smalltalk-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I usually come here once a month.",
+      "translation": "저는 보통 한 달에 한 번 와요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-social-smalltalk-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Nice! Maybe I'll come back next month.",
+      "translation": "좋네요! 다음 달에도 와 볼까 봐요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

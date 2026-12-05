@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-culture-talk",
+  "title": "중국과 한국의 식사 문화 차이 이야기하기",
+  "level": "B2",
+  "description": "중국과 한국의 식사 문화 차이 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "zh-dialogues-culture-talk-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "你觉得中国和韩国的用餐习惯有什么不同？",
+      "translation": "중국과 한국의 식사 습관은 어떤 차이가 있는 것 같아요?",
+      "pronunciation": "nǐ juéde Zhōngguó hé Hánguó de yòngcān xíguàn yǒu shénme bùtóng?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ juéde Zhōngguó hé Hánguó de yòngcān xíguàn yǒu shénme bùtóng?"
+      }
+    },
+    {
+      "id": "zh-dialogues-culture-talk-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "我发现这儿有些餐厅会把菜放在转盘上，大家一起吃。",
+      "translation": "여기 일부 식당에서는 회전판에 요리를 놓고 함께 먹는 걸 봤어요.",
+      "pronunciation": "wǒ fāxiàn zhèr yǒuxiē cāntīng huì bǎ cài fàng zài zhuànpán shàng, dàjiā yìqǐ chī.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ fāxiàn zhèr yǒuxiē cāntīng huì bǎ cài fàng zài zhuànpán shàng, dàjiā yìqǐ chī."
+      }
+    },
+    {
+      "id": "zh-dialogues-culture-talk-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "对，多人聚餐的时候，这样夹菜比较方便。",
+      "translation": "네, 여러 사람이 함께 식사할 때 이렇게 하면 음식을 덜기 편해요.",
+      "pronunciation": "duì, duō rén jùcān de shíhou, zhèyàng jiā cài bǐjiào fāngbiàn.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, duō rén jùcān de shíhou, zhèyàng jiā cài bǐjiào fāngbiàn."
+      }
+    },
+    {
+      "id": "zh-dialogues-culture-talk-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "韩国也有一起分享菜的习惯，不过摆放方式不太一样。",
+      "translation": "한국에도 요리를 함께 나누는 습관이 있지만 놓는 방식은 조금 달라요.",
+      "pronunciation": "Hánguó yě yǒu yìqǐ fēnxiǎng cài de xíguàn, búguò bǎifàng fāngshì bú tài yíyàng.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "Hánguó yě yǒu yìqǐ fēnxiǎng cài de xíguàn, búguò bǎifàng fāngshì bú tài yíyàng."
+      }
+    },
+    {
+      "id": "zh-dialogues-culture-talk-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "其实中国各地的习惯也有差别，不是每家餐厅都这样。",
+      "translation": "사실 중국도 지역마다 차이가 있고 모든 식당이 그런 건 아니에요.",
+      "pronunciation": "qíshí Zhōngguó gèdì de xíguàn yě yǒu chābié, bú shì měi jiā cāntīng dōu zhèyàng.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qíshí Zhōngguó gèdì de xíguàn yě yǒu chābié, bú shì měi jiā cāntīng dōu zhèyàng."
+      }
+    },
+    {
+      "id": "zh-dialogues-culture-talk-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "我觉得了解这些细节，比只记住一些礼仪规则更有帮助。",
+      "translation": "이런 세부 사항을 이해하는 게 예절 규칙만 외우는 것보다 더 도움이 되는 것 같아요.",
+      "pronunciation": "wǒ juéde liǎojiě zhèxiē xìjié, bǐ zhǐ jìzhù yìxiē lǐyí guīzé gèng yǒu bāngzhù.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ juéde liǎojiě zhèxiē xìjié, bǐ zhǐ jìzhù yìxiē lǐyí guīzé gèng yǒu bāngzhù."
+      }
+    },
+    {
+      "id": "zh-dialogues-culture-talk-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "没错，不确定的时候，直接问一下就好。",
+      "translation": "맞아요, 확실하지 않을 때는 직접 물어보면 돼요.",
+      "pronunciation": "méi cuò, bù quèdìng de shíhou, zhíjiē wèn yíxià jiù hǎo.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "méi cuò, bù quèdìng de shíhou, zhíjiē wèn yíxià jiù hǎo."
+      }
+    },
+    {
+      "id": "zh-dialogues-culture-talk-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "这样既能避免误会，也能多了解一点儿当地文化。",
+      "translation": "그러면 오해도 피하고 현지 문화도 더 알아갈 수 있겠네요.",
+      "pronunciation": "zhèyàng jì néng bìmiǎn wùhuì, yě néng duō liǎojiě yìdiǎnr dāngdì wénhuà.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhèyàng jì néng bìmiǎn wùhuì, yě néng duō liǎojiě yìdiǎnr dāngdì wénhuà."
+      }
+    }
+  ]
+}

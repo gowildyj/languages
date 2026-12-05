@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-keep-in-touch",
+  "title": "연락처 교환하고 다시 만나기",
+  "level": "A2",
+  "description": "연락처 교환하고 다시 만나기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "en-dialogues-keep-in-touch-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "It was really nice talking to you.",
+      "translation": "이야기 나눠서 정말 좋았어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-keep-in-touch-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "You too! Are you on Instagram?",
+      "translation": "저도요! 인스타그램 하세요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-keep-in-touch-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes. Want to exchange usernames?",
+      "translation": "네. 계정 이름을 서로 알려 줄까요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-keep-in-touch-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sure, here's mine.",
+      "translation": "좋아요, 이게 제 계정이에요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-keep-in-touch-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Let's grab coffee sometime.",
+      "translation": "언제 커피 한잔해요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-keep-in-touch-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I'd love that. Keep in touch!",
+      "translation": "좋아요. 계속 연락해요!",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

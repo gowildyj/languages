@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-social-smalltalk",
+  "title": "공예 수업에서 처음 만난 사람과 대화하기",
+  "level": "A2",
+  "description": "공예 수업에서 처음 만난 사람과 대화하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "th-dialogues-social-smalltalk-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มาเรียนทำงานฝีมือครั้งแรกเหรอครับ",
+      "translation": "공예 수업은 처음 오셨어요?",
+      "pronunciation": "maa riian tham ngaan fǐi-mʉʉ khráng rɛ̂ɛk rɔ̌ɔ khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-social-smalltalk-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ใช่ค่ะ เพื่อนแนะนำให้มาลอง",
+      "translation": "네, 친구가 한번 와 보라고 추천했어요.",
+      "pronunciation": "châi khâ, phʉ̂an nɛ́-nam hâi maa lɔɔng",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-social-smalltalk-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ชอบทำงานฝีมือไหมครับ",
+      "translation": "공예를 좋아하세요?",
+      "pronunciation": "chɔ̂ɔp tham ngaan fǐi-mʉʉ mǎi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-social-smalltalk-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ชอบค่ะ แต่ยังทำไม่ค่อยเก่ง",
+      "translation": "좋아해요. 하지만 아직 잘하지는 못해요.",
+      "pronunciation": "chɔ̂ɔp khâ, dtɛ̀ɛ yang tham mâi khɔ̂i gèng",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-social-smalltalk-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ไม่เป็นไรครับ เราช่วยกันได้",
+      "translation": "괜찮아요. 서로 도와주면 돼요.",
+      "pronunciation": "mâi bpen rai khráp, rao chûai kan dâi",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-social-smalltalk-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ดีเลยค่ะ ขอบคุณนะคะ",
+      "translation": "좋네요. 감사합니다.",
+      "pronunciation": "dii loei khâ, khɔ̀ɔp-khun ná khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

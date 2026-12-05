@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-language-exchange",
+  "title": "프랑스어 발음과 듣기 연습 방법 이야기하기",
+  "level": "B1",
+  "description": "프랑스어 발음과 듣기 연습 방법 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "fr-dialogues-language-exchange-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Depuis combien de temps tu apprends le français ?",
+      "translation": "프랑스어를 얼마나 오래 공부했어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-language-exchange-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Depuis deux ans, mais je manque de pratique à l'oral.",
+      "translation": "2년 됐는데 말하기 연습이 부족해.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-language-exchange-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Qu'est-ce qui te pose le plus de difficultés ?",
+      "translation": "어떤 게 가장 어려워?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-language-exchange-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Quand les gens parlent vite, j'ai du mal à distinguer les mots.",
+      "translation": "사람들이 빨리 말하면 단어를 구별하기 어려워.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-language-exchange-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "On pourrait écouter un court dialogue ensemble.",
+      "translation": "짧은 대화를 함께 들어 봐도 좋겠어.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-language-exchange-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bonne idée. Tu pourrais m'expliquer les expressions que je ne connais pas ?",
+      "translation": "좋은 생각이야. 모르는 표현을 설명해 줄 수 있어?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-language-exchange-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bien sûr, et ensuite on peut rejouer la scène.",
+      "translation": "물론이지, 그다음 장면을 다시 연기해 보자.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-language-exchange-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Super, ça me donnera l'occasion de parler aussi.",
+      "translation": "좋아, 나도 말해 볼 기회가 생기겠네.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

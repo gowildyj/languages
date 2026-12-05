@@ -926,6 +926,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "en-dialogues-social-smalltalk",
+          "title": "행사에서 처음 만난 사람과 대화하기",
+          "level": "A2",
+          "description": "행사에서 처음 만난 사람과 대화하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/en-US/dialogues/social-smalltalk.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "en-dialogues-travel-experience",
+          "title": "미국 여행에서 기억에 남는 경험 이야기하기",
+          "level": "B1",
+          "description": "미국 여행에서 기억에 남는 경험 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/en-US/dialogues/travel-experience.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "en-dialogues-culture-talk",
+          "title": "미국 식당의 팁 문화와 차이 이야기하기",
+          "level": "B2",
+          "description": "미국 식당의 팁 문화와 차이 이야기하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/en-US/dialogues/culture-talk.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "en-dialogues-language-exchange",
+          "title": "언어 교환에서 영어 말하기 연습하기",
+          "level": "B1",
+          "description": "언어 교환에서 영어 말하기 연습하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/en-US/dialogues/language-exchange.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "en-dialogues-keep-in-touch",
+          "title": "연락처 교환하고 다시 만나기",
+          "level": "A2",
+          "description": "연락처 교환하고 다시 만나기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+          "path": "data/languages/en-US/dialogues/keep-in-touch.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

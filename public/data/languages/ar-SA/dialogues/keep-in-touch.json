@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-keep-in-touch",
+  "title": "언어 교환 친구와 연락처 교환하기",
+  "level": "A2",
+  "description": "언어 교환 친구와 연락처 교환하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-keep-in-touch-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "سعدت بالحديث معكِ اليوم.",
+      "translation": "오늘 이야기 나눠서 즐거웠어요.",
+      "pronunciation": "saʿidtu bil-ḥadīth maʿaki al-yawm.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-keep-in-touch-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "وأنا أيضًا. هل تستخدم واتساب؟",
+      "translation": "저도요. 왓츠앱을 사용하세요?",
+      "pronunciation": "wa-anā ayḍan. hal tastakhdim wātsāb?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-keep-in-touch-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، يمكننا تبادل الأرقام.",
+      "translation": "네, 번호를 교환할 수 있어요.",
+      "pronunciation": "naʿam, yumkinunā tabādul al-arqām.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-keep-in-touch-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، سأرسل لك رسالة الآن.",
+      "translation": "좋아요, 지금 메시지를 보낼게요.",
+      "pronunciation": "ḥasanan, sa-ursil laka risāla al-ān.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-keep-in-touch-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "يمكننا متابعة التدريب في الأسبوع القادم.",
+      "translation": "다음 주에 연습을 계속할 수 있겠네요.",
+      "pronunciation": "yumkinunā mutābaʿat at-tadrīb fī al-usbūʿ al-qādim.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-keep-in-touch-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "فكرة جيدة، إلى اللقاء!",
+      "translation": "좋은 생각이에요. 또 봐요!",
+      "pronunciation": "fikra jayyida, ilā al-liqāʾ!",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

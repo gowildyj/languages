@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-keep-in-touch",
+  "title": "라인 연락처를 교환하기",
+  "level": "A2",
+  "description": "라인 연락처를 교환하기 상황에서 경험과 의견을 자연스럽게 나눠요. 문화와 여행 경험은 학습용 가상 대화이며 개인과 상황에 따라 달라질 수 있어요.",
+  "items": [
+    {
+      "id": "ja-dialogues-keep-in-touch-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "今日はお話しできて楽しかったです。",
+      "translation": "오늘 이야기할 수 있어서 즐거웠어요.",
+      "pronunciation": "kyō wa ohanashi dekite tanoshikatta desu.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-keep-in-touch-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "私もです。LINEは使っていますか。",
+      "translation": "저도요. 라인을 사용하세요?",
+      "pronunciation": "watashi mo desu. rain wa tsukatte imasu ka.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-keep-in-touch-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、よかったら交換しませんか。",
+      "translation": "네, 괜찮으시면 교환할까요?",
+      "pronunciation": "hai, yokattara kōkan shimasen ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-keep-in-touch-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ぜひ。私のQRコードです。",
+      "translation": "좋아요. 제 QR 코드예요.",
+      "pronunciation": "zehi. watashi no kyū āru kōdo desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-keep-in-touch-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "また時間が合ったらお茶しましょう。",
+      "translation": "다음에 시간이 맞으면 차 한잔해요.",
+      "pronunciation": "mata jikan ga attara ocha shimashō.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-keep-in-touch-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、また連絡しますね。",
+      "translation": "네, 다시 연락할게요.",
+      "pronunciation": "hai, mata renraku shimasu ne.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}
