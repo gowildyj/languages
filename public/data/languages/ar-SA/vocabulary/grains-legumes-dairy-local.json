@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-grains-legumes-dairy-local",
+  "title": "현지 곡물·콩류·유제품",
+  "level": "A2",
+  "description": "현지 곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-local-1",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "أرز بني",
+      "translation": "현미",
+      "pronunciation": "aruzz bunnī",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل يمكن استبدال الأرز الأبيض بأرز بني؟",
+          "translation": "흰쌀밥을 현미밥으로 바꿀 수 있나요?",
+          "pronunciation": "hal yumkin istibdāl al-aruzz al-abyaḍ bi-aruzz bunnī?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-local-2",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "برغل",
+      "translation": "불구르·가공 밀",
+      "pronunciation": "burghul",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل تحتوي هذه السلطة على البرغل؟",
+          "translation": "이 샐러드에 불구르가 들어 있나요?",
+          "pronunciation": "hal taḥtawī hādhihi as-salaṭa ʿalā al-burghul?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-local-3",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "شعير",
+      "translation": "보리",
+      "pronunciation": "shaʿīr",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "كم يستغرق طهي الشعير؟",
+          "translation": "보리를 익히는 데 얼마나 걸리나요?",
+          "pronunciation": "kam yastaghriqu ṭahy ash-shaʿīr?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-local-4",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "سميد",
+      "translation": "세몰리나",
+      "pronunciation": "samīd",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل هذا السميد ناعم أم خشن؟",
+          "translation": "이 세몰리나는 고운 것인가요, 굵은 것인가요?",
+          "pronunciation": "hal hādhā as-samīd nāʿim am khashin?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-local-5",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "حليب الصويا",
+      "translation": "두유",
+      "pronunciation": "ḥalīb aṣ-ṣūyā",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل يمكن تحضير القهوة بحليب الصويا؟",
+          "translation": "커피를 두유로 만들어 주실 수 있나요?",
+          "pronunciation": "hal yumkin taḥḍīr al-qahwa bi-ḥalīb aṣ-ṣūyā?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-local-6",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "حليب مكثف محلى",
+      "translation": "가당 연유",
+      "pronunciation": "ḥalīb mukaththaf muḥallā",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد القهوة بدون حليب مكثف محلى.",
+          "translation": "가당 연유 없는 커피로 주세요.",
+          "pronunciation": "urīdu al-qahwa bidūn ḥalīb mukaththaf muḥallā."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-local-7",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "لبنة",
+      "translation": "라브네·걸러낸 요거트",
+      "pronunciation": "labna",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "هل تقدم اللبنة مع الخبز؟",
+          "translation": "라브네는 빵과 함께 나오나요?",
+          "pronunciation": "hal tuqaddam al-labna maʿa al-khubz?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-local-8",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "لبن",
+      "translation": "라반·발효유(걸프 지역)",
+      "pronunciation": "laban",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل هذا اللبن بارد؟",
+          "translation": "이 라반은 차가운가요?",
+          "pronunciation": "hal hādhā al-laban bārid?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-local-9",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "جبن حلوم",
+      "translation": "할루미 치즈",
+      "pronunciation": "jubn ḥallūm",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل يمكن شوي جبن الحلوم؟",
+          "translation": "할루미 치즈를 구워 주실 수 있나요?",
+          "pronunciation": "hal yumkin shayy jubn al-ḥallūm?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-local-10",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "جبن كريمي",
+      "translation": "크림치즈",
+      "pronunciation": "jubn krīmī",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد خبزا مع جبن كريمي.",
+          "translation": "크림치즈를 곁들인 빵 주세요.",
+          "pronunciation": "urīdu khubzan maʿa jubn krīmī."
+        }
+      ]
+    }
+  ]
+}

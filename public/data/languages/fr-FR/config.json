@@ -185,6 +185,32 @@
             "shopping",
             "restaurant"
           ]
+        },
+        {
+          "id": "fr-vocabulary-grains-legumes-dairy-basics",
+          "title": "기본 곡물·콩류·유제품",
+          "level": "A1",
+          "description": "기본 곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+          "path": "data/languages/fr-FR/vocabulary/grains-legumes-dairy-basics.json",
+          "count": 10,
+          "examples": 10,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
+        },
+        {
+          "id": "fr-vocabulary-grains-legumes-dairy-local",
+          "title": "현지 곡물·콩류·유제품",
+          "level": "A2",
+          "description": "현지 곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+          "path": "data/languages/fr-FR/vocabulary/grains-legumes-dairy-local.json",
+          "count": 10,
+          "examples": 10,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
         }
       ]
     },

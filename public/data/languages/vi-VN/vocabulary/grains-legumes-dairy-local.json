@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-grains-legumes-dairy-local",
+  "title": "현지 곡물·콩류·유제품",
+  "level": "A2",
+  "description": "현지 곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-local-1",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "gạo lứt",
+      "translation": "현미",
+      "examples": [
+        {
+          "text": "Tôi đổi cơm trắng sang cơm gạo lứt được không?",
+          "translation": "흰쌀밥을 현미밥으로 바꿀 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-local-2",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "gạo nếp",
+      "translation": "찹쌀",
+      "examples": [
+        {
+          "text": "Gạo nếp này dùng để nấu xôi được không?",
+          "translation": "이 찹쌀로 찹쌀밥을 만들 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-local-3",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "yến mạch",
+      "translation": "귀리",
+      "examples": [
+        {
+          "text": "Yến mạch này có thêm đường không?",
+          "translation": "이 귀리에 설탕이 첨가되었나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-local-4",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "đậu gà",
+      "translation": "병아리콩",
+      "examples": [
+        {
+          "text": "Ở đây có đậu gà đóng hộp không?",
+          "translation": "여기 병아리콩 통조림이 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-local-5",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "đậu lăng",
+      "translation": "렌틸콩",
+      "examples": [
+        {
+          "text": "Tôi muốn nấu súp với đậu lăng.",
+          "translation": "렌틸콩으로 수프를 만들고 싶어요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-local-6",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "đậu đen",
+      "translation": "검은콩",
+      "examples": [
+        {
+          "text": "Chè đậu đen này có ngọt lắm không?",
+          "translation": "이 검은콩 디저트는 많이 단가요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-local-7",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "đậu đỏ",
+      "translation": "팥·붉은콩",
+      "examples": [
+        {
+          "text": "Cho tôi nửa ký đậu đỏ.",
+          "translation": "붉은콩 500그램 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-local-8",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "tàu hũ ky",
+      "translation": "푸주·두유 피막(남부)",
+      "examples": [
+        {
+          "text": "Tàu hũ ky này đã chiên chưa?",
+          "translation": "이 푸주는 이미 튀긴 건가요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-local-9",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "bột gạo",
+      "translation": "쌀가루",
+      "examples": [
+        {
+          "text": "Bánh này làm từ bột gạo phải không?",
+          "translation": "이 음식은 쌀가루로 만든 거죠?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-grains-legumes-dairy-local-10",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "kem tươi",
+      "translation": "생크림",
+      "examples": [
+        {
+          "text": "Món này có kem tươi không?",
+          "translation": "이 음식에 생크림이 들어 있나요?"
+        }
+      ]
+    }
+  ]
+}

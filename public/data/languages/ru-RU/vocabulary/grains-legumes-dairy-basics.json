@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-grains-legumes-dairy-basics",
+  "title": "기본 곡물·콩류·유제품",
+  "level": "A1",
+  "description": "기본 곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-basics-1",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "рис",
+      "translation": "쌀·밥",
+      "pronunciation": "ris",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "рис",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Мне нужен килограмм риса.",
+          "translation": "쌀 1킬로그램이 필요해요.",
+          "pronunciation": "mne núzhen kilogramm risa."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-basics-2",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "мука",
+      "translation": "밀가루",
+      "pronunciation": "muká",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "мука́",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Где мука?",
+          "translation": "밀가루는 어디에 있나요?",
+          "pronunciation": "gde muká?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-basics-3",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "кукуруза",
+      "translation": "옥수수",
+      "pronunciation": "kukurúza",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "кукуру́за",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Эта кукуруза сладкая.",
+          "translation": "이 옥수수는 달아요.",
+          "pronunciation": "éta kukurúza sládkaya."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-basics-4",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "фасоль",
+      "translation": "강낭콩류",
+      "pronunciation": "fasól'",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "фасо́ль",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "У вас есть фасоль?",
+          "translation": "강낭콩이 있나요?",
+          "pronunciation": "u vas yest' fasól'?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-basics-5",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "чечевица",
+      "translation": "렌틸콩",
+      "pronunciation": "chechevítsa",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "чечеви́ца",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Я хочу купить чечевицу.",
+          "translation": "렌틸콩을 사고 싶어요.",
+          "pronunciation": "ya khochú kupít' chechevítsu."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-basics-6",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "нут",
+      "translation": "병아리콩",
+      "pronunciation": "nut",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "нут",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Мне нужна банка нута.",
+          "translation": "병아리콩 통조림 한 개가 필요해요.",
+          "pronunciation": "mne nuzhná bánka nuta."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-basics-7",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "тофу",
+      "translation": "두부",
+      "pronunciation": "tófu",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "то́фу",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "У вас есть тофу?",
+          "translation": "두부가 있나요?",
+          "pronunciation": "u vas yest' tófu?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-basics-8",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "йогурт",
+      "translation": "요거트",
+      "pronunciation": "yógurt",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "йо́гурт",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "У вас есть йогурт без сахара?",
+          "translation": "설탕 없는 요거트가 있나요?",
+          "pronunciation": "u vas yest' yógurt bez sákhara?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-basics-9",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "сливочное масло",
+      "translation": "버터",
+      "pronunciation": "slívochnoye máslo",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "сли́вочное ма́сло",
+        "gender": "neuter"
+      },
+      "examples": [
+        {
+          "text": "Дайте, пожалуйста, немного сливочного масла.",
+          "translation": "버터를 조금 주세요.",
+          "pronunciation": "dáyte, pozháluysta, nemnógo slívochnogo másla."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-grains-legumes-dairy-basics-10",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "сливки",
+      "translation": "크림·생크림",
+      "pronunciation": "slívki",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "сли́вки"
+      },
+      "examples": [
+        {
+          "text": "В этом супе есть сливки?",
+          "translation": "이 수프에 크림이 들어 있나요?",
+          "pronunciation": "v étom súpe yest' slívki?"
+        }
+      ]
+    }
+  ]
+}

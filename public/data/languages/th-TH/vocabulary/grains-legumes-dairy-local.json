@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-grains-legumes-dairy-local",
+  "title": "현지 곡물·콩류·유제품",
+  "level": "A2",
+  "description": "현지 곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-local-1",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ข้าวกล้อง",
+      "translation": "현미",
+      "pronunciation": "khâao-glɔ̂ng",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "เปลี่ยนเป็นข้าวกล้องได้ไหมคะ",
+          "translation": "현미밥으로 바꿀 수 있나요?",
+          "pronunciation": "bplìan bpen khâao-glɔ̂ng dâi mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-local-2",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ข้าวเหนียว",
+      "translation": "찹쌀·찹쌀밥",
+      "pronunciation": "khâao-nǐao",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอข้าวเหนียวอีกหนึ่งห่อค่ะ",
+          "translation": "찹쌀밥 한 봉지 더 주세요.",
+          "pronunciation": "khɔ̌ɔ khâao-nǐao ìik nʉ̀ng hɔ̀ɔ khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-local-3",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ข้าวโอ๊ต",
+      "translation": "귀리",
+      "pronunciation": "khâao-óot",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ข้าวโอ๊ตนี้ใส่น้ำตาลไหมคะ",
+          "translation": "이 귀리에 설탕이 들어 있나요?",
+          "pronunciation": "khâao-óot níi sài nám-dtaan mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-local-4",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ถั่วลูกไก่",
+      "translation": "병아리콩",
+      "pronunciation": "thùa lûuk-gài",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "มีถั่วลูกไก่แบบกระป๋องไหมคะ",
+          "translation": "병아리콩 통조림이 있나요?",
+          "pronunciation": "mii thùa lûuk-gài bɛ̀ɛp grà-bpɔ̌ng mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-local-5",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ถั่วเลนทิล",
+      "translation": "렌틸콩",
+      "pronunciation": "thùa leen-thin",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ซุปนี้ใส่ถั่วเลนทิลไหมคะ",
+          "translation": "이 수프에 렌틸콩이 들어 있나요?",
+          "pronunciation": "súp níi sài thùa leen-thin mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-local-6",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ถั่วดำ",
+      "translation": "검은콩",
+      "pronunciation": "thùa-dam",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอถั่วดำครึ่งกิโลค่ะ",
+          "translation": "검은콩 500그램 주세요.",
+          "pronunciation": "khɔ̌ɔ thùa-dam khrʉ̂ng gì-loo khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-local-7",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ถั่วแดง",
+      "translation": "팥·붉은콩",
+      "pronunciation": "thùa-dɛɛng",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ไส้ขนมนี้เป็นถั่วแดงใช่ไหมคะ",
+          "translation": "이 간식의 속은 팥이죠?",
+          "pronunciation": "sâi khà-nǒm níi bpen thùa-dɛɛng châi mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-local-8",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ฟองเต้าหู้",
+      "translation": "푸주·두유 피막",
+      "pronunciation": "fɔɔng dtâo-hûu",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ฟองเต้าหู้นี้ต้องแช่น้ำก่อนไหมคะ",
+          "translation": "이 푸주는 먼저 물에 불려야 하나요?",
+          "pronunciation": "fɔɔng dtâo-hûu níi dtɔ̂ng chɛ̂ɛ nám gɔ̀ɔn mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-local-9",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "แป้งข้าวเจ้า",
+      "translation": "멥쌀가루",
+      "pronunciation": "bpɛ̂ɛng khâao-jâao",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขนมนี้ทำจากแป้งข้าวเจ้าใช่ไหมคะ",
+          "translation": "이 간식은 멥쌀가루로 만든 거죠?",
+          "pronunciation": "khà-nǒm níi tham jàak bpɛ̂ɛng khâao-jâao châi mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-grains-legumes-dairy-local-10",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ครีมสด",
+      "translation": "생크림",
+      "pronunciation": "khriim sòt",
+      "speakerGender": "female",
+      "examples": [
+        {
+          "text": "ขอครีมสดแยกได้ไหมคะ",
+          "translation": "생크림을 따로 주실 수 있나요?",
+          "pronunciation": "khɔ̌ɔ khriim sòt yɛ̂ɛk dâi mǎi khá"
+        }
+      ]
+    }
+  ]
+}

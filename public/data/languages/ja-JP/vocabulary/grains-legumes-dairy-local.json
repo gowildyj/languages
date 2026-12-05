@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-grains-legumes-dairy-local",
+  "title": "현지 곡물·콩류·유제품",
+  "level": "A2",
+  "description": "현지 곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-local-1",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "玄米",
+      "translation": "현미",
+      "pronunciation": "げんまい · genmai",
+      "examples": [
+        {
+          "text": "白米を玄米に変更できますか。",
+          "translation": "흰쌀밥을 현미밥으로 변경할 수 있나요?",
+          "pronunciation": "hakumai o genmai ni henkō dekimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-local-2",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "もち米",
+      "translation": "찹쌀",
+      "pronunciation": "もちごめ · mochigome",
+      "examples": [
+        {
+          "text": "もち米はどこで買えますか。",
+          "translation": "찹쌀은 어디에서 살 수 있나요?",
+          "pronunciation": "mochigome wa doko de kaemasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-local-3",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "オートミール",
+      "translation": "오트밀·귀리 가공품",
+      "pronunciation": "ōtomīru",
+      "examples": [
+        {
+          "text": "このオートミールは砂糖入りですか。",
+          "translation": "이 오트밀에는 설탕이 들어 있나요?",
+          "pronunciation": "kono ōtomīru wa satō iri desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-local-4",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ひよこ豆",
+      "translation": "병아리콩",
+      "pronunciation": "ひよこまめ · hiyokomame",
+      "examples": [
+        {
+          "text": "ひよこ豆の缶詰はありますか。",
+          "translation": "병아리콩 통조림이 있나요?",
+          "pronunciation": "hiyokomame no kanzume wa arimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-local-5",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "レンズ豆",
+      "translation": "렌틸콩",
+      "pronunciation": "レンズまめ · renzumame",
+      "examples": [
+        {
+          "text": "レンズ豆をスープに入れます。",
+          "translation": "렌틸콩을 수프에 넣어요.",
+          "pronunciation": "renzumame o sūpu ni iremasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-local-6",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "納豆",
+      "translation": "낫토·발효 대두",
+      "pronunciation": "なっとう · nattō",
+      "examples": [
+        {
+          "text": "納豆のたれは別にしてください。",
+          "translation": "낫토 소스는 따로 주세요.",
+          "pronunciation": "nattō no tare wa betsu ni shite kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-local-7",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "油揚げ",
+      "translation": "유부",
+      "pronunciation": "あぶらあげ · aburaage",
+      "examples": [
+        {
+          "text": "油揚げを二枚ください。",
+          "translation": "유부 두 장 주세요.",
+          "pronunciation": "aburaage o nimai kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-local-8",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "湯葉",
+      "translation": "유바·두유 피막",
+      "pronunciation": "ゆば · yuba",
+      "examples": [
+        {
+          "text": "この湯葉は生ですか。",
+          "translation": "이 유바는 생유바인가요?",
+          "pronunciation": "kono yuba wa nama desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-local-9",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "きな粉",
+      "translation": "볶은 콩가루",
+      "pronunciation": "きなこ · kinako",
+      "examples": [
+        {
+          "text": "このお餅にきな粉をかけてください。",
+          "translation": "이 떡에 볶은 콩가루를 뿌려 주세요.",
+          "pronunciation": "kono omochi ni kinako o kakete kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-grains-legumes-dairy-local-10",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "練乳",
+      "translation": "연유",
+      "pronunciation": "れんにゅう · rennyū",
+      "examples": [
+        {
+          "text": "練乳はかけないでください。",
+          "translation": "연유는 뿌리지 말아 주세요.",
+          "pronunciation": "rennyū wa kakenaide kudasai."
+        }
+      ]
+    }
+  ]
+}

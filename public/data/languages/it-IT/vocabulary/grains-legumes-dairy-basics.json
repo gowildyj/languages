@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "it-vocabulary-grains-legumes-dairy-basics",
+  "title": "기본 곡물·콩류·유제품",
+  "level": "A1",
+  "description": "기본 곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-basics-1",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il riso",
+      "translation": "쌀·밥",
+      "pronunciation": "/il ˈrizo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Vorrei un chilo di riso.",
+          "translation": "쌀 1킬로그램 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-basics-2",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la farina",
+      "translation": "밀가루",
+      "pronunciation": "/la faˈrina/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Dov’è la farina?",
+          "translation": "밀가루는 어디에 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-basics-3",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il mais",
+      "translation": "옥수수",
+      "pronunciation": "/il ˈmais/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Mi piace il mais.",
+          "translation": "저는 옥수수를 좋아해요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-basics-4",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le lenticchie",
+      "translation": "렌틸콩",
+      "pronunciation": "/le lenˈtikkje/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Avete le lenticchie?",
+          "translation": "렌틸콩이 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-basics-5",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "i ceci",
+      "translation": "병아리콩",
+      "pronunciation": "/i ˈtʃetʃi/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "i"
+      },
+      "examples": [
+        {
+          "text": "Vorrei una scatola di ceci.",
+          "translation": "병아리콩 통조림 한 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-basics-6",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "i fagioli",
+      "translation": "콩·강낭콩류",
+      "pronunciation": "/i faˈdʒɔli/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "i"
+      },
+      "examples": [
+        {
+          "text": "I fagioli sono buoni.",
+          "translation": "콩이 맛있어요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-basics-7",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il tofu",
+      "translation": "두부",
+      "pronunciation": "/il ˈtɔfu/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Avete del tofu?",
+          "translation": "두부가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-basics-8",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "lo yogurt",
+      "translation": "요거트",
+      "pronunciation": "/lo ˈjɔɡurt/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "lo"
+      },
+      "examples": [
+        {
+          "text": "Vorrei uno yogurt bianco.",
+          "translation": "플레인 요거트 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-basics-9",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il burro",
+      "translation": "버터",
+      "pronunciation": "/il ˈburro/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Mi porta un po’ di burro?",
+          "translation": "버터 좀 가져다주시겠어요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-grains-legumes-dairy-basics-10",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la panna",
+      "translation": "크림·생크림",
+      "pronunciation": "/la ˈpanna/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "C’è della panna nella zuppa?",
+          "translation": "수프에 크림이 들어 있나요?"
+        }
+      ]
+    }
+  ]
+}

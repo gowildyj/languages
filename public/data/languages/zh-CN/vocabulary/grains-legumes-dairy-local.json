@@ -1,0 +1,429 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-grains-legumes-dairy-local",
+  "title": "곡물·콩류·유제품",
+  "level": "A2",
+  "description": "곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-1",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "大米",
+      "translation": "쌀",
+      "pronunciation": "dàmǐ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dàmǐ",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "这袋大米多少钱？",
+          "translation": "이 쌀 한 봉지는 얼마예요?",
+          "pronunciation": "Zhè dài dàmǐ duōshao qián?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-2",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "糙米",
+      "translation": "현미",
+      "pronunciation": "cāomǐ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cāomǐ",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "可以把白米饭换成糙米饭吗？",
+          "translation": "흰쌀밥을 현미밥으로 바꿀 수 있나요?",
+          "pronunciation": "Kěyǐ bǎ báimǐfàn huàn chéng cāomǐfàn ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-3",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "糯米",
+      "translation": "찹쌀",
+      "pronunciation": "nuòmǐ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nuòmǐ",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "这种糯米可以包粽子吗？",
+          "translation": "이 찹쌀로 쭝쯔를 만들 수 있나요?",
+          "pronunciation": "Zhè zhǒng nuòmǐ kěyǐ bāo zòngzi ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-4",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "小米",
+      "translation": "좁쌀(조)",
+      "pronunciation": "xiǎomǐ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiǎomǐ",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "我想买点儿小米煮粥。",
+          "translation": "좁쌀을 좀 사서 죽을 끓이고 싶어요.",
+          "pronunciation": "Wǒ xiǎng mǎi diǎnr xiǎomǐ zhǔ zhōu."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-5",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "燕麦",
+      "translation": "귀리",
+      "pronunciation": "yànmài",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yànmài",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "这种燕麦加糖了吗？",
+          "translation": "이 귀리에 설탕을 넣었나요?",
+          "pronunciation": "Zhè zhǒng yànmài jiā táng le ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-6",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "荞麦",
+      "translation": "메밀",
+      "pronunciation": "qiáomài",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qiáomài",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "这个面条是荞麦做的吗？",
+          "translation": "이 국수는 메밀로 만든 건가요?",
+          "pronunciation": "Zhège miàntiáo shì qiáomài zuò de ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-7",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "藜麦",
+      "translation": "퀴노아",
+      "pronunciation": "límài",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "límài",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "藜麦要煮多久？",
+          "translation": "퀴노아는 얼마나 오래 익혀야 하나요?",
+          "pronunciation": "Límài yào zhǔ duō jiǔ?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-8",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "面粉",
+      "translation": "밀가루",
+      "pronunciation": "miànfěn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "miànfěn",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "面粉在哪儿？",
+          "translation": "밀가루는 어디에 있나요?",
+          "pronunciation": "Miànfěn zài nǎr?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-9",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "黄豆",
+      "translation": "대두·노란콩",
+      "pronunciation": "huángdòu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "huángdòu",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "这是用黄豆做的吗？",
+          "translation": "이것은 대두로 만든 건가요?",
+          "pronunciation": "Zhè shì yòng huángdòu zuò de ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-10",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "绿豆",
+      "translation": "녹두",
+      "pronunciation": "lǜdòu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lǜdòu",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "我想买半斤绿豆。",
+          "translation": "녹두 250그램을 사고 싶어요.",
+          "pronunciation": "Wǒ xiǎng mǎi bàn jīn lǜdòu."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-11",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "红豆",
+      "translation": "팥·붉은콩",
+      "pronunciation": "hóngdòu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hóngdòu",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "这个点心是红豆馅儿的吗？",
+          "translation": "이 간식은 팥소가 들어 있나요?",
+          "pronunciation": "Zhège diǎnxin shì hóngdòu xiànr de ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-12",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "鹰嘴豆",
+      "translation": "병아리콩",
+      "pronunciation": "yīngzuǐdòu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yīngzuǐdòu",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "有鹰嘴豆罐头吗？",
+          "translation": "병아리콩 통조림이 있나요?",
+          "pronunciation": "Yǒu yīngzuǐdòu guàntou ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-13",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "小扁豆",
+      "translation": "렌틸콩",
+      "pronunciation": "xiǎobiǎndòu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiǎobiǎndòu",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "这个汤里有小扁豆吗？",
+          "translation": "이 수프에 렌틸콩이 들어 있나요?",
+          "pronunciation": "Zhège tāng li yǒu xiǎobiǎndòu ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-14",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "豆浆",
+      "translation": "두유",
+      "pronunciation": "dòujiāng",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dòujiāng",
+        "measureWord": "杯"
+      },
+      "examples": [
+        {
+          "text": "来一杯无糖豆浆。",
+          "translation": "무가당 두유 한 잔 주세요.",
+          "pronunciation": "Lái yì bēi wútáng dòujiāng."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-15",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "豆腐",
+      "translation": "두부",
+      "pronunciation": "dòufu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dòufu",
+        "measureWord": "块"
+      },
+      "examples": [
+        {
+          "text": "请给我一块豆腐。",
+          "translation": "두부 한 모 주세요.",
+          "pronunciation": "Qǐng gěi wǒ yí kuài dòufu."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-16",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "豆腐皮",
+      "translation": "두부피·두부로 만든 얇은 피",
+      "pronunciation": "dòufupí",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dòufupí",
+        "measureWord": "张"
+      },
+      "examples": [
+        {
+          "text": "这个豆腐皮可以凉拌吗？",
+          "translation": "이 두부피는 차갑게 무쳐 먹을 수 있나요?",
+          "pronunciation": "Zhège dòufupí kěyǐ liángbàn ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-17",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "腐竹",
+      "translation": "푸주·말린 두유 피막",
+      "pronunciation": "fǔzhú",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "fǔzhú",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "腐竹要提前泡多久？",
+          "translation": "푸주는 미리 얼마나 오래 불려야 하나요?",
+          "pronunciation": "Fǔzhú yào tíqián pào duō jiǔ?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-18",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "油豆腐",
+      "translation": "유부·튀긴 두부",
+      "pronunciation": "yóudòufu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yóudòufu",
+        "measureWord": "块"
+      },
+      "examples": [
+        {
+          "text": "这个油豆腐里面有肉吗？",
+          "translation": "이 유부 안에 고기가 들어 있나요?",
+          "pronunciation": "Zhège yóudòufu lǐmian yǒu ròu ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-19",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "炼乳",
+      "translation": "연유",
+      "pronunciation": "liànrǔ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "liànrǔ",
+        "measureWord": "罐"
+      },
+      "examples": [
+        {
+          "text": "咖啡里不要加炼乳。",
+          "translation": "커피에 연유를 넣지 마세요.",
+          "pronunciation": "Kāfēi li bú yào jiā liànrǔ."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-grains-legumes-dairy-local-20",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "淡奶油",
+      "translation": "생크림·무가당 휘핑용 크림",
+      "pronunciation": "dànnǎiyóu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dànnǎiyóu",
+        "measureWord": "盒"
+      },
+      "examples": [
+        {
+          "text": "这款淡奶油含糖吗？",
+          "translation": "이 생크림에는 설탕이 들어 있나요?",
+          "pronunciation": "Zhè kuǎn dànnǎiyóu hán táng ma?"
+        }
+      ]
+    }
+  ]
+}

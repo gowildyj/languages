@@ -773,6 +773,19 @@
             "shopping",
             "restaurant"
           ]
+        },
+        {
+          "id": "zh-vocabulary-grains-legumes-dairy-local",
+          "title": "곡물·콩류·유제품",
+          "level": "A2",
+          "description": "곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+          "path": "data/languages/zh-CN/vocabulary/grains-legumes-dairy-local.json",
+          "count": 20,
+          "examples": 20,
+          "themes": [
+            "shopping",
+            "restaurant"
+          ]
         }
       ]
     },

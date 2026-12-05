@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-grains-legumes-dairy-basics",
+  "title": "기본 곡물·콩류·유제품",
+  "level": "A1",
+  "description": "기본 곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-basics-1",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "أرز",
+      "translation": "쌀·밥",
+      "pronunciation": "aruzz",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد كيلو من الأرز.",
+          "translation": "쌀 1킬로그램 주세요.",
+          "pronunciation": "urīdu kīlū min al-aruzz."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-basics-2",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "دقيق",
+      "translation": "밀가루·가루",
+      "pronunciation": "daqīq",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أين أجد الدقيق؟",
+          "translation": "밀가루는 어디에서 찾을 수 있나요?",
+          "pronunciation": "ayna ajidu ad-daqīq?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-basics-3",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ذرة",
+      "translation": "옥수수",
+      "pronunciation": "dhurra",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "أحب الذرة.",
+          "translation": "저는 옥수수를 좋아해요.",
+          "pronunciation": "uḥibbu adh-dhurra."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-basics-4",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "عدس",
+      "translation": "렌틸콩",
+      "pronunciation": "ʿadas",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل عندكم عدس؟",
+          "translation": "렌틸콩이 있나요?",
+          "pronunciation": "hal ʿindakum ʿadas?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-basics-5",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "فول",
+      "translation": "잠두·누에콩",
+      "pronunciation": "fūl",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد طبق فول.",
+          "translation": "잠두 요리 한 접시 주세요.",
+          "pronunciation": "urīdu ṭabaq fūl."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-basics-6",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "فاصوليا",
+      "translation": "강낭콩류",
+      "pronunciation": "fāṣūliyā",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "أريد علبة فاصوليا.",
+          "translation": "강낭콩 통조림 한 개 주세요.",
+          "pronunciation": "urīdu ʿulbat fāṣūliyā."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-basics-7",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "زبادي",
+      "translation": "요거트",
+      "pronunciation": "zabādī",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل عندكم زبادي بدون سكر؟",
+          "translation": "설탕 없는 요거트가 있나요?",
+          "pronunciation": "hal ʿindakum zabādī bidūn sukkar?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-basics-8",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "زبدة",
+      "translation": "버터",
+      "pronunciation": "zubda",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "أريد قليلا من الزبدة.",
+          "translation": "버터 조금 주세요.",
+          "pronunciation": "urīdu qalīlan min az-zubda."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-basics-9",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "قشطة",
+      "translation": "크림·응고 크림",
+      "pronunciation": "qishṭa",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "هل هذه القشطة طازجة؟",
+          "translation": "이 크림은 신선한가요?",
+          "pronunciation": "hal hādhihi al-qishṭa ṭāzija?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-grains-legumes-dairy-basics-10",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "شوفان",
+      "translation": "귀리",
+      "pronunciation": "shūfān",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "آكل الشوفان في الصباح.",
+          "translation": "저는 아침에 귀리를 먹어요.",
+          "pronunciation": "ākulu ash-shūfān fī aṣ-ṣabāḥ."
+        }
+      ]
+    }
+  ]
+}

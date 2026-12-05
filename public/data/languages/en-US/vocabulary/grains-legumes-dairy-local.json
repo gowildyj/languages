@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "en-vocabulary-grains-legumes-dairy-local",
+  "title": "현지 곡물·콩류·유제품",
+  "level": "A2",
+  "description": "현지 곡물·콩류·유제품 어휘를 장보기와 음식 주문에 활용하는 예문으로 익혀요.",
+  "items": [
+    {
+      "id": "en-vocabulary-grains-legumes-dairy-local-1",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "brown rice",
+      "translation": "현미",
+      "pronunciation": "/braʊn raɪs/",
+      "examples": [
+        {
+          "text": "Can I have brown rice instead of white rice?",
+          "translation": "흰쌀밥 대신 현미밥으로 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-grains-legumes-dairy-local-2",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "rolled oats",
+      "translation": "압착 귀리",
+      "pronunciation": "/roʊld oʊts/",
+      "examples": [
+        {
+          "text": "Are these rolled oats unsweetened?",
+          "translation": "이 압착 귀리는 설탕이 들어 있지 않나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-grains-legumes-dairy-local-3",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "quinoa",
+      "translation": "퀴노아",
+      "pronunciation": "/ˈkiːnwɑː/",
+      "examples": [
+        {
+          "text": "How long does quinoa take to cook?",
+          "translation": "퀴노아는 익히는 데 얼마나 걸리나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-grains-legumes-dairy-local-4",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "barley",
+      "translation": "보리",
+      "pronunciation": "/ˈbɑrli/",
+      "examples": [
+        {
+          "text": "I'd like to add barley to the soup.",
+          "translation": "수프에 보리를 넣고 싶어요."
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-grains-legumes-dairy-local-5",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "black beans",
+      "translation": "검은콩",
+      "pronunciation": "/blæk biːnz/",
+      "examples": [
+        {
+          "text": "Do these black beans come in a can?",
+          "translation": "이 검은콩은 통조림으로도 나오나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-grains-legumes-dairy-local-6",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "soy milk",
+      "translation": "두유",
+      "pronunciation": "/sɔɪ mɪlk/",
+      "examples": [
+        {
+          "text": "Could you make my latte with soy milk?",
+          "translation": "제 라떼를 두유로 만들어 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-grains-legumes-dairy-local-7",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "cottage cheese",
+      "translation": "코티지치즈",
+      "pronunciation": "/ˈkɑtɪdʒ tʃiːz/",
+      "examples": [
+        {
+          "text": "Is this cottage cheese low-fat?",
+          "translation": "이 코티지치즈는 저지방인가요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-grains-legumes-dairy-local-8",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "condensed milk",
+      "translation": "연유",
+      "pronunciation": "/kənˈdenst mɪlk/",
+      "examples": [
+        {
+          "text": "Could you leave out the condensed milk?",
+          "translation": "연유는 빼 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-grains-legumes-dairy-local-9",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "sour cream",
+      "translation": "사워크림",
+      "pronunciation": "/ˈsaʊər kriːm/",
+      "examples": [
+        {
+          "text": "Could I get the sour cream on the side?",
+          "translation": "사워크림을 따로 주실 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-grains-legumes-dairy-local-10",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "cream cheese",
+      "translation": "크림치즈",
+      "pronunciation": "/kriːm tʃiːz/",
+      "examples": [
+        {
+          "text": "I'd like a bagel with cream cheese.",
+          "translation": "크림치즈를 바른 베이글로 주세요."
+        }
+      ]
+    }
+  ]
+}
