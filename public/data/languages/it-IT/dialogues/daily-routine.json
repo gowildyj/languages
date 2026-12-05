@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-daily-routine",
+  "title": "아침 커피와 하루 일과",
+  "level": "A2",
+  "description": "아침 커피와 하루 일과 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "it-dialogues-daily-routine-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "A che ora ti svegli di solito?",
+      "translation": "보통 몇 시에 일어나?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-daily-routine-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Alle sette, durante la settimana.",
+      "translation": "평일에는 7시에.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-daily-routine-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Fai colazione a casa?",
+      "translation": "집에서 아침 먹어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-daily-routine-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "A volte faccio colazione al bar.",
+      "translation": "가끔 카페에서 아침을 먹어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-daily-routine-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Che cosa prendi di solito?",
+      "translation": "보통 뭘 먹어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-daily-routine-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Un cappuccino e un cornetto.",
+      "translation": "카푸치노와 코르네토.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

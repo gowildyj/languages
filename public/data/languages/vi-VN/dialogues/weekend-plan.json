@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-weekend-plan",
+  "title": "주말 카페와 서점 방문 약속",
+  "level": "B1",
+  "description": "주말 카페와 서점 방문 약속 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "vi-dialogues-weekend-plan-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Cuối tuần này bạn có kế hoạch gì chưa?",
+      "translation": "이번 주말에 계획 있어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-weekend-plan-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mình định đi hiệu sách tìm vài cuốn mới.",
+      "translation": "새 책 몇 권을 찾으러 서점에 갈까 해요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-weekend-plan-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hay mình đi cùng nhau nhé? Mình cũng muốn mua sách.",
+      "translation": "같이 갈까요? 저도 책을 사고 싶어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-weekend-plan-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Được chứ. Mình muốn đi vào buổi sáng cho đỡ đông.",
+      "translation": "좋아요. 덜 붐비게 오전에 가고 싶어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-weekend-plan-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vậy gặp nhau lúc chín giờ trước cửa hiệu sách nhé?",
+      "translation": "그럼 9시에 서점 앞에서 만나요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-weekend-plan-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Được. Sau đó mình đi uống cà phê luôn không?",
+      "translation": "좋아요. 그다음에 커피도 마실까요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-weekend-plan-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ừ, gần đó có một quán khá yên tĩnh.",
+      "translation": "네, 근처에 꽤 조용한 카페가 있어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-weekend-plan-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hay quá, hẹn gặp bạn vào thứ Bảy nhé.",
+      "translation": "좋네요, 토요일에 만나요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

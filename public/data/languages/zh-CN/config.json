@@ -1498,6 +1498,61 @@
           "themes": [
             "shopping"
           ]
+        },
+        {
+          "id": "zh-dialogues-family",
+          "title": "형제자매와 부모님 이야기하기",
+          "level": "A1",
+          "description": "형제자매와 부모님 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/family.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "zh-dialogues-occupation",
+          "title": "프로그래머의 업무 이야기하기",
+          "level": "A2",
+          "description": "프로그래머의 업무 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/occupation.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "zh-dialogues-hobby-talk",
+          "title": "배드민턴 취미 이야기하기",
+          "level": "A1",
+          "description": "배드민턴 취미 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/hobby-talk.json",
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "zh-dialogues-daily-routine",
+          "title": "평일 아침과 출근 일과",
+          "level": "A2",
+          "description": "평일 아침과 출근 일과 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/daily-routine.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "zh-dialogues-weekend-plan",
+          "title": "주말 공원 산책과 식사 약속",
+          "level": "B1",
+          "description": "주말 공원 산책과 식사 약속 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/weekend-plan.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
         }
       ]
     }

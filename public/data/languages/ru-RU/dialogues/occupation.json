@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-occupation",
+  "title": "직업과 재택근무 이야기하기",
+  "level": "A2",
+  "description": "직업과 재택근무 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-occupation-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Кем ты работаешь?",
+      "translation": "무슨 일을 해?",
+      "pronunciation": "kem ty rabótayesh'?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-occupation-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Я переводчица.",
+      "translation": "번역가야.",
+      "pronunciation": "ya perevódchitsa.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-occupation-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ты работаешь в офисе?",
+      "translation": "사무실에서 일해?",
+      "pronunciation": "ty rabótayesh' v ófise?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-occupation-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Нет, обычно работаю дома.",
+      "translation": "아니, 보통 집에서 일해.",
+      "pronunciation": "nyet, obýchno rabótayu dóma.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-occupation-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "У тебя свободный график?",
+      "translation": "근무 시간이 자유로워?",
+      "pronunciation": "u tebyá svobódnyy gráfik?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-occupation-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, но иногда работы очень много.",
+      "translation": "응, 하지만 가끔 일이 아주 많아.",
+      "pronunciation": "da, no inogdá rabóty óchen' mnógo.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

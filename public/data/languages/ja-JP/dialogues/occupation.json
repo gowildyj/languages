@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-occupation",
+  "title": "직업과 출근 방식 이야기하기",
+  "level": "A2",
+  "description": "직업과 출근 방식 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-occupation-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "どんなお仕事をしていますか。",
+      "translation": "어떤 일을 하세요?",
+      "pronunciation": "donna oshigoto o shite imasu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-occupation-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ウェブデザイナーです。",
+      "translation": "웹 디자이너예요.",
+      "pronunciation": "webu dezainā desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-occupation-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "会社で働いているんですか。",
+      "translation": "회사에서 일하세요?",
+      "pronunciation": "kaisha de hataraite iru n desu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-occupation-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、週に二日は在宅勤務です。",
+      "translation": "네, 일주일에 이틀은 재택근무예요.",
+      "pronunciation": "hai, shū ni futsuka wa zaitaku kinmu desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-occupation-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "仕事は楽しいですか。",
+      "translation": "일은 즐거우세요?",
+      "pronunciation": "shigoto wa tanoshii desu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-occupation-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、新しいことを学べるので楽しいです。",
+      "translation": "네, 새로운 것을 배울 수 있어서 즐거워요.",
+      "pronunciation": "hai, atarashii koto o manaberu node tanoshii desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

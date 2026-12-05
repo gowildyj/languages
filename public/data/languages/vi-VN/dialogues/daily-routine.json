@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-daily-routine",
+  "title": "평일 아침 식사와 출근 이야기하기",
+  "level": "A2",
+  "description": "평일 아침 식사와 출근 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "vi-dialogues-daily-routine-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bạn thường dậy lúc mấy giờ?",
+      "translation": "보통 몇 시에 일어나요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-daily-routine-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Khoảng sáu giờ sáng.",
+      "translation": "아침 6시쯤요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-daily-routine-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bạn ăn sáng ở nhà à?",
+      "translation": "집에서 아침 먹어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-daily-routine-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Không, mình thường mua bánh mì trên đường đi làm.",
+      "translation": "아니요, 출근길에 반미를 사 먹어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-daily-routine-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bạn đi làm bằng gì?",
+      "translation": "무엇을 타고 출근해요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-daily-routine-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Mình đi xe buýt, mất khoảng ba mươi phút.",
+      "translation": "버스를 타요. 약 30분 걸려요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

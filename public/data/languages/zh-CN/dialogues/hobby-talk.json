@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-hobby-talk",
+  "title": "배드민턴 취미 이야기하기",
+  "level": "A1",
+  "description": "배드민턴 취미 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-hobby-talk-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "你平时喜欢做什么？",
+      "translation": "평소에 무엇을 하는 걸 좋아해요?",
+      "pronunciation": "nǐ píngshí xǐhuan zuò shénme?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ píngshí xǐhuan zuò shénme?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hobby-talk-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "我喜欢打羽毛球。",
+      "translation": "배드민턴 치는 걸 좋아해요.",
+      "pronunciation": "wǒ xǐhuan dǎ yǔmáoqiú.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xǐhuan dǎ yǔmáoqiú."
+      }
+    },
+    {
+      "id": "zh-dialogues-hobby-talk-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "你常打吗？",
+      "translation": "자주 쳐요?",
+      "pronunciation": "nǐ cháng dǎ ma?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ cháng dǎ ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hobby-talk-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "每个星期打两次。",
+      "translation": "매주 두 번 쳐요.",
+      "pronunciation": "měi ge xīngqī dǎ liǎng cì.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "měi ge xīngqī dǎ liǎng cì."
+      }
+    },
+    {
+      "id": "zh-dialogues-hobby-talk-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "你跟谁一起打？",
+      "translation": "누구와 같이 쳐요?",
+      "pronunciation": "nǐ gēn shéi yìqǐ dǎ?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ gēn shéi yìqǐ dǎ?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hobby-talk-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "跟朋友一起打。",
+      "translation": "친구들과 같이 쳐요.",
+      "pronunciation": "gēn péngyou yìqǐ dǎ.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gēn péngyou yìqǐ dǎ."
+      }
+    }
+  ]
+}

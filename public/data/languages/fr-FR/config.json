@@ -871,6 +871,61 @@
           "themes": [
             "shopping"
           ]
+        },
+        {
+          "id": "fr-dialogues-family",
+          "title": "가족이 사는 곳 이야기하기",
+          "level": "A1",
+          "description": "가족이 사는 곳 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/family.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "fr-dialogues-occupation",
+          "title": "직업과 근무 장소 이야기하기",
+          "level": "A2",
+          "description": "직업과 근무 장소 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/occupation.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "fr-dialogues-hobby-talk",
+          "title": "독서 취향 이야기하기",
+          "level": "A1",
+          "description": "독서 취향 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/hobby-talk.json",
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "fr-dialogues-daily-routine",
+          "title": "아침 식사와 출근 일과",
+          "level": "A2",
+          "description": "아침 식사와 출근 일과 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/daily-routine.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "fr-dialogues-weekend-plan",
+          "title": "일요일 벼룩시장 방문 계획",
+          "level": "B1",
+          "description": "일요일 벼룩시장 방문 계획 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/weekend-plan.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
         }
       ]
     }

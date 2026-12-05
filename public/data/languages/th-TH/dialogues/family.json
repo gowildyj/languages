@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-family",
+  "title": "형제자매 소개하기",
+  "level": "A1",
+  "description": "형제자매 소개하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-family-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "มีพี่น้องไหมครับ",
+      "translation": "형제자매가 있어요?",
+      "pronunciation": "mii phîi nɔ́ɔng mǎi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-family-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "มีน้องสาวหนึ่งคนค่ะ",
+      "translation": "여동생이 한 명 있어요.",
+      "pronunciation": "mii nɔ́ɔng sǎao nʉ̀ng khon khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-family-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "น้องสาวอยู่ที่ไหนครับ",
+      "translation": "여동생은 어디에 살아요?",
+      "pronunciation": "nɔ́ɔng sǎao yùu thîi nǎi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-family-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "อยู่เชียงใหม่ค่ะ",
+      "translation": "치앙마이에 살아요.",
+      "pronunciation": "yùu chiiang-mài khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-family-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "เจอกันบ่อยไหมครับ",
+      "translation": "자주 만나요?",
+      "pronunciation": "jəə kan bɔ̀i mǎi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-family-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "เดือนละครั้งค่ะ",
+      "translation": "한 달에 한 번요.",
+      "pronunciation": "dʉan lá khráng khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

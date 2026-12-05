@@ -871,6 +871,61 @@
           "themes": [
             "shopping"
           ]
+        },
+        {
+          "id": "it-dialogues-family",
+          "title": "형제자매와 가족 관계 이야기하기",
+          "level": "A1",
+          "description": "형제자매와 가족 관계 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/family.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "it-dialogues-occupation",
+          "title": "직업과 근무 환경 이야기하기",
+          "level": "A2",
+          "description": "직업과 근무 환경 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/occupation.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "it-dialogues-hobby-talk",
+          "title": "사진 찍는 취미 이야기하기",
+          "level": "A1",
+          "description": "사진 찍는 취미 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/hobby-talk.json",
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "it-dialogues-daily-routine",
+          "title": "아침 커피와 하루 일과",
+          "level": "A2",
+          "description": "아침 커피와 하루 일과 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/daily-routine.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "it-dialogues-weekend-plan",
+          "title": "주말 근교 기차 여행 계획",
+          "level": "B1",
+          "description": "주말 근교 기차 여행 계획 상황에서 자연스러운 일상 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/weekend-plan.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
         }
       ]
     }

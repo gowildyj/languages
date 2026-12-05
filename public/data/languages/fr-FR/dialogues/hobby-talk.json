@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-hobby-talk",
+  "title": "독서 취향 이야기하기",
+  "level": "A1",
+  "description": "독서 취향 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-hobby-talk-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Qu'est-ce que tu aimes faire ?",
+      "translation": "뭐 하는 걸 좋아해?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hobby-talk-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "J'aime bien lire.",
+      "translation": "독서를 좋아해.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-hobby-talk-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Tu lis quoi en ce moment ?",
+      "translation": "요즘 뭐 읽어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hobby-talk-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Un roman policier.",
+      "translation": "추리소설 한 권 읽고 있어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-hobby-talk-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Tu lis souvent ?",
+      "translation": "자주 읽어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-hobby-talk-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Oui, surtout le soir.",
+      "translation": "응, 주로 저녁에.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

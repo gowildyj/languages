@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-family",
+  "title": "형제자매와 부모님 이야기하기",
+  "level": "A1",
+  "description": "형제자매와 부모님 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-family-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "你有兄弟姐妹吗？",
+      "translation": "형제자매가 있어요?",
+      "pronunciation": "nǐ yǒu xiōngdì jiěmèi ma?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ yǒu xiōngdì jiěmèi ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-family-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "有，我有一个妹妹。",
+      "translation": "네, 여동생이 한 명 있어요.",
+      "pronunciation": "yǒu, wǒ yǒu yí ge mèimei.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu, wǒ yǒu yí ge mèimei."
+      }
+    },
+    {
+      "id": "zh-dialogues-family-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "她跟你住在一起吗？",
+      "translation": "동생은 같이 살아요?",
+      "pronunciation": "tā gēn nǐ zhù zài yìqǐ ma?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tā gēn nǐ zhù zài yìqǐ ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-family-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "没有，她在国外工作。",
+      "translation": "아니요, 해외에서 일해요.",
+      "pronunciation": "méiyǒu, tā zài guówài gōngzuò.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "méiyǒu, tā zài guówài gōngzuò."
+      }
+    },
+    {
+      "id": "zh-dialogues-family-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "那你们常联系吗？",
+      "translation": "그럼 자주 연락해요?",
+      "pronunciation": "nà nǐmen cháng liánxì ma?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà nǐmen cháng liánxì ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-family-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "常联系，每个星期都打电话。",
+      "translation": "자주 연락해요. 매주 전화해요.",
+      "pronunciation": "cháng liánxì, měi ge xīngqī dōu dǎ diànhuà.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "cháng liánxì, měi ge xīngqī dōu dǎ diànhuà."
+      }
+    }
+  ]
+}

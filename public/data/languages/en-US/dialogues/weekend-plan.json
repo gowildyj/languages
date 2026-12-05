@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-weekend-plan",
+  "title": "주말 하이킹 약속과 대안 정하기",
+  "level": "B1",
+  "description": "주말 하이킹 약속과 대안 정하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-weekend-plan-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Are you doing anything this Saturday?",
+      "translation": "이번 토요일에 뭐 하세요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-weekend-plan-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Not yet. I was thinking of going hiking.",
+      "translation": "아직요. 하이킹을 갈까 생각 중이에요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-weekend-plan-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Would you like some company?",
+      "translation": "같이 갈까요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-weekend-plan-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sure. I'd prefer an easy trail this time.",
+      "translation": "좋아요. 이번에는 쉬운 코스가 좋아요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-weekend-plan-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "There's a short loop around the lake.",
+      "translation": "호수 주변에 짧은 순환 코스가 있어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-weekend-plan-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "That sounds perfect. What if it rains?",
+      "translation": "딱 좋네요. 비가 오면요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-weekend-plan-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "We could go to the art museum instead.",
+      "translation": "대신 미술관에 가도 좋겠어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-weekend-plan-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Great. Let's check the forecast on Friday.",
+      "translation": "좋아요. 금요일에 일기예보를 확인해요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

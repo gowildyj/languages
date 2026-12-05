@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-hobby-talk",
+  "title": "사진 촬영 취미 이야기하기",
+  "level": "A1",
+  "description": "사진 촬영 취미 이야기하기 상황에서 자연스러운 일상 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-hobby-talk-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ما هوايتكِ؟",
+      "translation": "취미가 뭐예요?",
+      "pronunciation": "mā hiwāyatuki?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hobby-talk-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "أحب التصوير.",
+      "translation": "사진 찍는 걸 좋아해요.",
+      "pronunciation": "uḥibb at-taṣwīr.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-hobby-talk-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ماذا تصورين عادة؟",
+      "translation": "보통 무엇을 찍으세요?",
+      "pronunciation": "mādhā tuṣawwirīn ʿādatan?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hobby-talk-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "الطبيعة والمباني القديمة.",
+      "translation": "자연과 오래된 건물들이요.",
+      "pronunciation": "aṭ-ṭabīʿa wal-mabānī al-qadīma.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-hobby-talk-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "هل تستخدمين كاميرا؟",
+      "translation": "카메라를 사용하세요?",
+      "pronunciation": "hal tastakhdimīn kāmīrā?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hobby-talk-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "لا، أستخدم هاتفي.",
+      "translation": "아니요, 휴대폰을 써요.",
+      "pronunciation": "lā, astakhdim hātifī.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

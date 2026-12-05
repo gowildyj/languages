@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-occupation",
+  "title": "프로그래머의 업무 이야기하기",
+  "level": "A2",
+  "description": "프로그래머의 업무 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-occupation-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "你是做什么工作的？",
+      "translation": "무슨 일을 하세요?",
+      "pronunciation": "nǐ shì zuò shénme gōngzuò de?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ shì zuò shénme gōngzuò de?"
+      }
+    },
+    {
+      "id": "zh-dialogues-occupation-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我是程序员。",
+      "translation": "저는 프로그래머예요.",
+      "pronunciation": "wǒ shì chéngxùyuán.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ shì chéngxùyuán."
+      }
+    },
+    {
+      "id": "zh-dialogues-occupation-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "你主要做什么项目？",
+      "translation": "주로 어떤 프로젝트를 하세요?",
+      "pronunciation": "nǐ zhǔyào zuò shénme xiàngmù?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ zhǔyào zuò shénme xiàngmù?"
+      }
+    },
+    {
+      "id": "zh-dialogues-occupation-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我主要做网站和手机应用。",
+      "translation": "주로 웹사이트와 모바일 앱을 개발해요.",
+      "pronunciation": "wǒ zhǔyào zuò wǎngzhàn hé shǒujī yìngyòng.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ zhǔyào zuò wǎngzhàn hé shǒujī yìngyòng."
+      }
+    },
+    {
+      "id": "zh-dialogues-occupation-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "你平时在家工作吗？",
+      "translation": "평소에 집에서 일하세요?",
+      "pronunciation": "nǐ píngshí zài jiā gōngzuò ma?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐ píngshí zài jiā gōngzuò ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-occupation-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "偶尔在家，大部分时间在公司。",
+      "translation": "가끔 집에서 하고 대부분 회사에서 일해요.",
+      "pronunciation": "ǒu'ěr zài jiā, dà bùfen shíjiān zài gōngsī.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ǒu'ěr zài jiā, dà bùfen shíjiān zài gōngsī."
+      }
+    }
+  ]
+}

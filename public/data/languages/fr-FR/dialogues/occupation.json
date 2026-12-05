@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-occupation",
+  "title": "직업과 근무 장소 이야기하기",
+  "level": "A2",
+  "description": "직업과 근무 장소 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-occupation-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tu fais quoi dans la vie ?",
+      "translation": "무슨 일을 해?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-occupation-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Je suis architecte.",
+      "translation": "건축가야.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-occupation-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tu travailles dans une agence ?",
+      "translation": "건축 사무소에서 일해?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-occupation-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, dans une petite agence en ville.",
+      "translation": "응, 시내 작은 사무소에서 일해.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-occupation-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tu aimes ton travail ?",
+      "translation": "일이 마음에 들어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-occupation-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, chaque projet est différent.",
+      "translation": "응, 프로젝트마다 달라.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

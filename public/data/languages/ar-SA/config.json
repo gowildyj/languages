@@ -862,6 +862,61 @@
           "themes": [
             "shopping"
           ]
+        },
+        {
+          "id": "ar-dialogues-family",
+          "title": "형제자매와 가족 이야기하기",
+          "level": "A1",
+          "description": "형제자매와 가족 이야기하기 상황에서 자연스러운 일상 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/family.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "ar-dialogues-occupation",
+          "title": "직업과 근무 환경 이야기하기",
+          "level": "A2",
+          "description": "직업과 근무 환경 이야기하기 상황에서 자연스러운 일상 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/occupation.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ar-dialogues-hobby-talk",
+          "title": "사진 촬영 취미 이야기하기",
+          "level": "A1",
+          "description": "사진 촬영 취미 이야기하기 상황에서 자연스러운 일상 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/hobby-talk.json",
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "ar-dialogues-daily-routine",
+          "title": "아침 식사와 출근 이야기하기",
+          "level": "A2",
+          "description": "아침 식사와 출근 이야기하기 상황에서 자연스러운 일상 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/daily-routine.json",
+          "count": 6,
+          "themes": [
+            "home-school"
+          ]
+        },
+        {
+          "id": "ar-dialogues-weekend-plan",
+          "title": "금요일 박물관 방문 계획하기",
+          "level": "B1",
+          "description": "금요일 박물관 방문 계획하기 상황에서 자연스러운 일상 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/weekend-plan.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
         }
       ]
     }

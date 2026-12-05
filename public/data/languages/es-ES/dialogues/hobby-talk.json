@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-hobby-talk",
+  "title": "요리 취미 이야기하기",
+  "level": "A1",
+  "description": "요리 취미 이야기하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "es-dialogues-hobby-talk-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¿Qué haces en tu tiempo libre?",
+      "translation": "여가 시간에 뭐 해?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hobby-talk-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Me gusta cocinar.",
+      "translation": "요리하는 걸 좋아해.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-hobby-talk-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¿Qué sueles preparar?",
+      "translation": "보통 뭐 만들어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hobby-talk-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Me gustan los platos de verduras.",
+      "translation": "채소 요리를 좋아해.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-hobby-talk-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¿Cocinas todos los días?",
+      "translation": "매일 요리해?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hobby-talk-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Casi todos los días.",
+      "translation": "거의 매일.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}

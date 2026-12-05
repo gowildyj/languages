@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-occupation",
+  "title": "직업과 하는 일 설명하기",
+  "level": "A2",
+  "description": "직업과 하는 일 설명하기 상황에서 자연스러운 일상 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-occupation-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "What do you do for a living?",
+      "translation": "무슨 일을 하세요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-occupation-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I'm a software developer.",
+      "translation": "소프트웨어 개발자예요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-occupation-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "What kind of software do you work on?",
+      "translation": "어떤 소프트웨어를 개발하세요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-occupation-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Mostly web applications for small businesses.",
+      "translation": "주로 소규모 사업체용 웹 애플리케이션이요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-occupation-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Do you work from home?",
+      "translation": "재택근무하세요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-occupation-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sometimes. I usually go into the office.",
+      "translation": "가끔요. 보통 사무실에 출근해요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    }
+  ]
+}
