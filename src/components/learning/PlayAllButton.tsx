@@ -1,4 +1,6 @@
 import { Pause, Play } from 'lucide-react'
+import { useEffect } from 'react'
+import { showQueue } from '../../core/audio/follow.ts'
 import { audio } from '../../core/audio/browser.ts'
 import { isActive } from '../../core/audio/engine.ts'
 import type { Track } from '../../core/audio/engine.ts'
@@ -25,6 +27,8 @@ export function PlayAllButton({ tracks, queueId, onStart, variant = 'mod', label
   ordered?: boolean
 }) {
   const state = useQueueState(queueId)
+  // While this list is on screen, play-all keeps its current item in view (see follow.ts).
+  useEffect(() => showQueue(queueId), [queueId])
   const start = () => {
     if (state === 'active') return audio.pause()
     if (state === 'paused') return audio.resume()

@@ -74,7 +74,7 @@ export function StudyCard({ item, track = toTrack(item), showMark = false }: { i
   const mark = showMark ? marks[item.id] : undefined
   const hasMore = Boolean(item.note || item.examples?.length)
   const playing = state === 'active' || state === 'paused'
-  return <li className={cx('card relative transition-colors', playing && '!border-primary/50')}>
+  return <li data-follow={track.id} className={cx('card relative scroll-my-24 transition-colors', playing && '!border-primary/50')}>
     {mark && mark !== 'new' && <span aria-label={mark === 'known' ? '아는 항목' : '모르는 항목'}
       className={cx('absolute top-4 -right-[2px] h-10 w-[4px] rounded-l-full', mark === 'known' ? 'bg-success' : 'bg-danger')} />}
     <div className="flex">

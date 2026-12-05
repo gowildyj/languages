@@ -26,7 +26,7 @@ function LetterTile({ item, selected, onSelect }: { item: LessonItem; selected: 
   const view = useView()
   const consonantClass = classOf(item)
   const playing = state === 'active' || state === 'paused'
-  return <button type="button" aria-label={`${item.text} ${item.pronunciation ?? ''} 듣기`} aria-pressed={selected}
+  return <button type="button" data-follow={item.id} aria-label={`${item.text} ${item.pronunciation ?? ''} 듣기`} aria-pressed={selected}
     onClick={() => { playTrack(toTrack(item)); onSelect() }}
     className={cx('press relative flex aspect-square w-full flex-col items-center justify-center p-2',
       (playing || selected) && '!border-mod !bg-mod-soft', obsolete(item) && 'opacity-50')}>

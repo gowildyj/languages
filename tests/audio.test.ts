@@ -239,3 +239,19 @@ test('finished utterances are reported for originals and examples, never for mea
   ends.at(-1)!()
   assert.deepEqual(finished, ['w', 'w~ex0', 'b'])
 })
+
+test('restart says the current queue step again (after the system cut speech off)', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] })
+  const spoken: string[] = []
+  const ends: (() => void)[] = []
+  const engine = new AudioEngine((track, _rate, ready, end) => { spoken.push(track.id); ends.push(end); ready(); return { pause() {}, resume() {}, stop() {} } }, () => 0)
+  engine.playQueue([a, b], { ...settings, gap: 0, repeats: 2 }, 'q')
+  ends[0](); t.mock.timers.tick(0) // a, repetition 2 starts
+  engine.restart()
+  assert.deepEqual(spoken, ['a', 'a', 'a'])
+  assert.equal(engine.snapshot().repetition, 2)
+  ends[1]() // the cut-off utterance's late end event is ignored
+  assert.deepEqual(spoken, ['a', 'a', 'a'])
+  ends[2](); t.mock.timers.tick(0)
+  assert.deepEqual(spoken, ['a', 'a', 'a', 'b'])
+})

@@ -290,6 +290,15 @@ export class AudioEngine {
     else this.pause()
   }
 
+  /**
+   * Starts the current utterance again (the learner came back after the system cut speech off,
+   * e.g. the screen locked). Keeps the queue position, repetition and part.
+   */
+  restart = () => {
+    const { phase, track, index, repetition, part, example } = this.state
+    if (track && (phase === 'loading' || phase === 'playing' || phase === 'error')) this.play({ index, repetition, part, example })
+  }
+
   retry = () => {
     const { phase, track, index, repetition, part, example } = this.state
     if (phase === 'error' && track) this.play({ index, repetition, part, example })
