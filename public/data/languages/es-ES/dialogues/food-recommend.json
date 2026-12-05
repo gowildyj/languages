@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-food-recommend",
+  "title": "타파스 바에서 추천받기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "타파스 바에서 추천받기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "es-dialogues-food-recommend-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buenas, ¿qué les pongo?",
+      "translation": "안녕하세요, 무엇을 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-recommend-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Qué nos recomienda para compartir?",
+      "translation": "나눠 먹기에 어떤 메뉴를 추천하세요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-food-recommend-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Las croquetas de setas y los pimientos de Padrón.",
+      "translation": "버섯 크로케타와 파드론 고추요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-recommend-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Los pimientos pican mucho?",
+      "translation": "고추가 많이 매워요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-food-recommend-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Algunos pican, otros no.",
+      "translation": "매운 것도 있고 안 매운 것도 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-recommend-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Pues una ración de cada, por favor.",
+      "translation": "그럼 각각 한 접시씩 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

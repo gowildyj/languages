@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-food-add-order",
+  "title": "쌀밥과 식기 추가 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "쌀밥과 식기 추가 요청하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-food-add-order-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，还要点什么吗？",
+      "translation": "안녕하세요, 더 주문할 게 있으세요?",
+      "pronunciation": "nín hǎo, hái yào diǎn shénme ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, hái yào diǎn shénme ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-add-order-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "再来两碗米饭，谢谢。",
+      "translation": "쌀밥 두 그릇 더 주세요, 감사합니다.",
+      "pronunciation": "zài lái liǎng wǎn mǐfàn, xièxie.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zài lái liǎng wǎn mǐfàn, xièxie."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-add-order-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好的，还需要别的吗？",
+      "translation": "네, 더 필요한 건요?",
+      "pronunciation": "hǎo de, hái xūyào bié de ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, hái xūyào bié de ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-add-order-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "麻烦再拿两个小碗和两把勺子。",
+      "translation": "작은 그릇 두 개와 숟가락 두 개도 부탁드려요.",
+      "pronunciation": "máfan zài ná liǎng ge xiǎowǎn hé liǎng bǎ sháozi.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "máfan zài ná liǎng ge xiǎowǎn hé liǎng bǎ sháozi."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-add-order-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "行，我马上拿过来。",
+      "translation": "네, 바로 가져다드릴게요.",
+      "pronunciation": "xíng, wǒ mǎshàng ná guòlai.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xíng, wǒ mǎshàng ná guòlai."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-add-order-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，谢谢您。",
+      "translation": "네, 감사합니다.",
+      "pronunciation": "hǎo, xièxie nín.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, xièxie nín."
+      }
+    }
+  ]
+}

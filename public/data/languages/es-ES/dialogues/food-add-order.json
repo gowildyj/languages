@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-food-add-order",
+  "title": "타파스와 빵 추가 주문하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "타파스와 빵 추가 주문하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "es-dialogues-food-add-order-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Les traigo algo más?",
+      "translation": "더 가져다드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-add-order-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, otra ración de champiñones, por favor.",
+      "translation": "네, 양송이 요리 한 접시 더 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-food-add-order-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Con ajo y perejil, como antes?",
+      "translation": "아까처럼 마늘과 파슬리를 넣을까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-add-order-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, y un poco más de pan, si puede ser.",
+      "translation": "네, 가능하면 빵도 좀 더 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-food-add-order-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Muy bien, ahora lo pido.",
+      "translation": "네, 바로 주문 넣을게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-add-order-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Muchas gracias.",
+      "translation": "정말 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

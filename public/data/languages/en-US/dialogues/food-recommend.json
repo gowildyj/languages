@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-food-recommend",
+  "title": "다이너에서 인기 메뉴 추천받기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "다이너에서 인기 메뉴 추천받기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-food-recommend-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Are you ready to order, or do you need a minute?",
+      "translation": "주문하시겠어요, 아니면 시간이 좀 더 필요하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-recommend-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "What's popular here?",
+      "translation": "여기서 인기 있는 메뉴가 뭐예요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-recommend-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Our blueberry pancakes are a big hit.",
+      "translation": "블루베리 팬케이크가 아주 인기 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-recommend-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Do they come with anything?",
+      "translation": "곁들여 나오는 게 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-food-recommend-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "They come with butter and maple syrup.",
+      "translation": "버터와 메이플 시럽이 함께 나와요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-food-recommend-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sounds good. I'll have those.",
+      "translation": "좋네요. 그걸로 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

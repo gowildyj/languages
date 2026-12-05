@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-market-prepare",
+  "title": "시장에서 살구 고르기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "시장에서 살구 고르기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-market-prepare-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Здравствуйте! Абрикосы не хотите?",
+      "translation": "안녕하세요! 살구 어떠세요?",
+      "pronunciation": "zdrástvuyte! abrikósy ne khotíte?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-market-prepare-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Они сладкие? Можно попробовать?",
+      "translation": "달아요? 맛봐도 될까요?",
+      "pronunciation": "oní sládkiye? mózhna popróbovat'?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-market-prepare-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Конечно, вот этот спелый.",
+      "translation": "물론이죠. 이게 잘 익었어요.",
+      "pronunciation": "konéchno, vot étot spélyy.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-market-prepare-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Очень вкусный. Взвесьте мне полкило.",
+      "translation": "정말 맛있네요. 500g 달아 주세요.",
+      "pronunciation": "óchen' vkúsnyy. vzvés'te mnye polkiló.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-market-prepare-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вам пакет нужен?",
+      "translation": "봉투 필요하세요?",
+      "pronunciation": "vam pakét núzhen?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-market-prepare-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, пожалуйста.",
+      "translation": "네, 부탁합니다.",
+      "pronunciation": "da, pazhálusta.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-food-recommend",
+  "title": "현지 식당에서 수프 추천받기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "현지 식당에서 수프 추천받기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-food-recommend-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вы уже выбрали?",
+      "translation": "고르셨어요?",
+      "pronunciation": "vy uzhe výbrali?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-recommend-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Пока нет. Какой суп вы посоветуете?",
+      "translation": "아직이요. 어떤 수프를 추천하세요?",
+      "pronunciation": "paká nyet. kakóy sup vy posovétuyete?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-recommend-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Сегодня у нас грибной суп.",
+      "translation": "오늘은 버섯 수프가 있어요.",
+      "pronunciation": "segódnya u nas gribnóy sup.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-recommend-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Он со сливками?",
+      "translation": "크림이 들어 있나요?",
+      "pronunciation": "on so slívkami?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-food-recommend-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, и к нему подаём хлеб.",
+      "translation": "네, 빵도 함께 드려요.",
+      "pronunciation": "da, i k nemú podayóm khleb.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-food-recommend-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Тогда мне грибной суп, пожалуйста.",
+      "translation": "그럼 버섯 수프 주세요.",
+      "pronunciation": "togdá mnye gribnóy sup, pazhálusta.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

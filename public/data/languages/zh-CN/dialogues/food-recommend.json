@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-food-recommend",
+  "title": "현지 산둥 음식 추천받기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "현지 산둥 음식 추천받기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-food-recommend-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，您想吃点儿什么？",
+      "translation": "안녕하세요, 무엇을 드시겠어요?",
+      "pronunciation": "nín hǎo, nín xiǎng chī diǎnr shénme?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, nín xiǎng chī diǎnr shénme?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-recommend-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "你们这儿有什么特色菜？",
+      "translation": "여기에는 어떤 특색 요리가 있나요?",
+      "pronunciation": "nǐmen zhèr yǒu shénme tèsècài?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nǐmen zhèr yǒu shénme tèsècài?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-recommend-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我们这儿的鲅鱼饺子很受欢迎。",
+      "translation": "저희 집 삼치 만두가 아주 인기 있어요.",
+      "pronunciation": "wǒmen zhèr de bàyú jiǎozi hěn shòu huānyíng.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒmen zhèr de bàyú jiǎozi hěn shòu huānyíng."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-recommend-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "一份有几个？",
+      "translation": "한 접시에 몇 개 들어 있나요?",
+      "pronunciation": "yí fèn yǒu jǐ ge?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yí fèn yǒu jǐ ge?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-recommend-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "一份十二个。",
+      "translation": "한 접시에 열두 개예요.",
+      "pronunciation": "yí fèn shí'èr ge.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yí fèn shí'èr ge."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-recommend-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "那先来一份吧。",
+      "translation": "그럼 일단 한 접시 주세요.",
+      "pronunciation": "nà xiān lái yí fèn ba.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà xiān lái yí fèn ba."
+      }
+    }
+  ]
+}

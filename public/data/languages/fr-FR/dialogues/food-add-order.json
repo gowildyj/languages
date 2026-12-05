@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-food-add-order",
+  "title": "빵과 물 추가 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "빵과 물 추가 요청하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-food-add-order-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tout se passe bien ?",
+      "translation": "식사는 괜찮으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-food-add-order-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, très bien. On pourrait avoir un peu plus de pain ?",
+      "translation": "네, 아주 좋아요. 빵을 조금 더 받을 수 있을까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-food-add-order-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bien sûr, je vous en apporte.",
+      "translation": "물론이죠. 가져다드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-food-add-order-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Et une autre carafe d’eau, s’il vous plaît.",
+      "translation": "수돗물 한 병도 더 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-food-add-order-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "D’accord, tout de suite.",
+      "translation": "네, 바로 가져다드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-food-add-order-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Merci, c’est gentil.",
+      "translation": "감사합니다, 친절하시네요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-food-add-order",
+  "title": "밥과 물 추가 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "밥과 물 추가 요청하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-food-add-order-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "何かお持ちしましょうか。",
+      "translation": "무엇을 가져다드릴까요?",
+      "pronunciation": "nanika omochi shimashō ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-add-order-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ご飯のおかわりをお願いします。",
+      "translation": "밥 한 그릇 더 주세요.",
+      "pronunciation": "gohan no okawari o onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-add-order-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "普通盛りでよろしいですか。",
+      "translation": "보통 양으로 드릴까요?",
+      "pronunciation": "futsūmori de yoroshii desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-add-order-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "少なめでお願いします。お水もください。",
+      "translation": "조금 적게 주세요. 물도 부탁드립니다.",
+      "pronunciation": "sukuname de onegai shimasu. omizu mo kudasai.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-add-order-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、少々お待ちください。",
+      "translation": "네, 잠시만 기다려 주세요.",
+      "pronunciation": "hai, shōshō omachi kudasai.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-add-order-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ありがとうございます。",
+      "translation": "감사합니다.",
+      "pronunciation": "arigatō gozaimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-cafe-custom",
+  "title": "연유 커피를 진하고 덜 달게 주문하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "카페",
+  "description": "연유 커피를 진하고 덜 달게 주문하기 상황에서 필요한 표현을 익혀요. 제공 옵션과 추가 요금은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-cafe-custom-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị uống gì ạ?",
+      "translation": "무엇을 마시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-cafe-custom-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Cho tôi một ly cà phê sữa đá.",
+      "translation": "아이스 연유커피 한 잔 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-cafe-custom-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị uống ngọt bình thường hay ít ngọt?",
+      "translation": "평소 당도로 드릴까요, 덜 달게 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-cafe-custom-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ít ngọt nhé, cho ít sữa đặc và nhiều cà phê hơn.",
+      "translation": "덜 달게요. 연유는 적게, 커피는 더 많이 넣어 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-cafe-custom-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ được. Chị có muốn ít đá không?",
+      "translation": "네, 가능해요. 얼음도 적게 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-cafe-custom-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Không, đá bình thường là được.",
+      "translation": "아니요, 얼음은 평소대로 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

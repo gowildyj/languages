@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-food-takeout",
+  "title": "조각 피자 포장하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "조각 피자 포장하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "it-dialogues-food-takeout-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Mi dica, quale pizza vuole?",
+      "translation": "말씀하세요. 어떤 피자 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-takeout-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Quella con le patate, per favore.",
+      "translation": "감자 올라간 저 피자 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-food-takeout-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Va bene un pezzo così?",
+      "translation": "이 정도 크기 한 조각이면 괜찮으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-takeout-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sì. Da portare via, grazie.",
+      "translation": "네. 포장이요, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-food-takeout-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Eccola, gliela incarto.",
+      "translation": "여기 있습니다. 포장해 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-takeout-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Grazie mille.",
+      "translation": "정말 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

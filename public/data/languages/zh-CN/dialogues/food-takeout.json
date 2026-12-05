@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-food-takeout",
+  "title": "남은 만두 포장하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "남은 만두 포장하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-food-takeout-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "您好，还需要什么吗？",
+      "translation": "안녕하세요, 더 필요한 게 있으세요?",
+      "pronunciation": "nín hǎo, hái xūyào shénme ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, hái xūyào shénme ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-food-takeout-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "不用了，剩下的饺子帮我打包吧。",
+      "translation": "아니요, 남은 만두 포장해 주세요.",
+      "pronunciation": "bú yòng le, shèngxià de jiǎozi bāng wǒ dǎbāo ba.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bú yòng le, shèngxià de jiǎozi bāng wǒ dǎbāo ba."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-takeout-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "好的，马上给您拿个盒子。",
+      "translation": "네, 바로 용기를 가져다드릴게요.",
+      "pronunciation": "hǎo de, mǎshàng gěi nín ná ge hézi.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, mǎshàng gěi nín ná ge hézi."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-takeout-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "麻烦您，再给我一双筷子。",
+      "translation": "번거로우시겠지만 젓가락도 한 벌 주세요.",
+      "pronunciation": "máfan nín, zài gěi wǒ yì shuāng kuàizi.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "máfan nín, zài gěi wǒ yì shuāng kuàizi."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-takeout-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "没问题。",
+      "translation": "문제없어요.",
+      "pronunciation": "méi wèntí.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "méi wèntí."
+      }
+    },
+    {
+      "id": "zh-dialogues-food-takeout-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "谢谢，买单。",
+      "translation": "감사합니다. 계산할게요.",
+      "pronunciation": "xièxie, mǎidān.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xièxie, mǎidān."
+      }
+    }
+  ]
+}

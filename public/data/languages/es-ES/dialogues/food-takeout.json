@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-food-takeout",
+  "title": "남은 토르티야 포장하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "남은 토르티야 포장하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "es-dialogues-food-takeout-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¿Todo bien?",
+      "translation": "음식은 괜찮으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-takeout-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sí, muy rico. ¿Me puede poner lo que queda para llevar?",
+      "translation": "네, 정말 맛있어요. 남은 것 포장해 주시겠어요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-food-takeout-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Claro, ahora mismo.",
+      "translation": "물론이죠, 바로 해 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-takeout-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Y la cuenta, por favor.",
+      "translation": "계산서도 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-food-takeout-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Enseguida se la traigo.",
+      "translation": "곧 가져다드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-food-takeout-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Gracias.",
+      "translation": "감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

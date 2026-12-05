@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-food-takeout",
+  "title": "오니기리 포장 주문하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "오니기리 포장 주문하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-food-takeout-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "いらっしゃいませ。",
+      "translation": "어서 오세요.",
+      "pronunciation": "irasshaimase.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-takeout-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "梅のおにぎりを二つください。",
+      "translation": "매실 오니기리 두 개 주세요.",
+      "pronunciation": "ume no onigiri o futatsu kudasai.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-takeout-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "店内でお召し上がりですか。",
+      "translation": "매장에서 드시고 가시나요?",
+      "pronunciation": "tennai de omeshiagari desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-takeout-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "持ち帰りでお願いします。",
+      "translation": "포장해 주세요.",
+      "pronunciation": "mochikaeri de onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-food-takeout-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "かしこまりました。",
+      "translation": "알겠습니다.",
+      "pronunciation": "kashikomarimashita.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-food-takeout-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ありがとうございます。",
+      "translation": "감사합니다.",
+      "pronunciation": "arigatō gozaimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

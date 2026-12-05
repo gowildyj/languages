@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-food-add-order",
+  "title": "찹쌀밥과 매운 소스 추가하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "찹쌀밥과 매운 소스 추가하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-food-add-order-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "รับอะไรเพิ่มไหมครับ",
+      "translation": "더 필요한 게 있으세요?",
+      "pronunciation": "ráp a-rai phə̂əm mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-add-order-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอข้าวเหนียวเพิ่มอีกสองห่อค่ะ",
+      "translation": "찹쌀밥 두 봉지 더 주세요.",
+      "pronunciation": "khɔ̌ɔ khâao-nǐiao phə̂əm ìik sɔ̌ɔng hɔ̀ɔ khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-food-add-order-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ เอาน้ำจิ้มเพิ่มด้วยไหมครับ",
+      "translation": "네, 찍어 먹는 소스도 더 드릴까요?",
+      "pronunciation": "dâi khráp, ao náam-jîm phə̂əm dûai mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-add-order-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เอาค่ะ ขอแบบเผ็ด ๆ นะคะ",
+      "translation": "네, 매운 걸로 주세요.",
+      "pronunciation": "ao khâ, khɔ̌ɔ bɛ̀ɛp phèt phèt ná khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-food-add-order-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ เดี๋ยวเอามาให้",
+      "translation": "네, 곧 가져다드릴게요.",
+      "pronunciation": "dâi khráp, dǐao ao maa hâi",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-food-add-order-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอบคุณมากค่ะ",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "khɔ̀ɔp-khun mâak khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

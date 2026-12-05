@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-food-add-order",
+  "title": "브루스케타와 탄산수 추가하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "식당",
+  "description": "브루스케타와 탄산수 추가하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "it-dialogues-food-add-order-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tutto bene? Desidera altro?",
+      "translation": "괜찮으세요? 더 필요한 게 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-add-order-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, un’altra porzione di bruschette, per favore.",
+      "translation": "네, 브루스케타 한 접시 더 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-food-add-order-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sempre al pomodoro?",
+      "translation": "아까처럼 토마토로 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-add-order-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, e un’altra bottiglia di acqua frizzante.",
+      "translation": "네, 탄산수도 한 병 더 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-food-add-order-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Va bene, arriva subito.",
+      "translation": "네, 곧 가져다드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-food-add-order-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Grazie, gentilissimo.",
+      "translation": "감사합니다, 정말 친절하시네요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

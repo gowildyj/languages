@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-cafe-custom",
+  "title": "카페 크렘에 우유 양 조절하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "카페",
+  "description": "카페 크렘에 우유 양 조절하기 상황에서 필요한 표현을 익혀요. 제공 옵션과 추가 요금은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-cafe-custom-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, qu’est-ce que je vous sers ?",
+      "translation": "안녕하세요, 무엇을 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-cafe-custom-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Un café crème, s’il vous plaît.",
+      "translation": "카페 크렘 한 잔 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-cafe-custom-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous le voulez plutôt serré ou allongé ?",
+      "translation": "커피를 진하게 드릴까요, 연하게 드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-cafe-custom-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Plutôt serré, avec un peu moins de lait, si possible.",
+      "translation": "진하게요. 가능하면 우유는 조금 적게 넣어 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-cafe-custom-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Pas de souci. Sur place ?",
+      "translation": "문제없어요. 여기서 드시나요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-cafe-custom-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, merci.",
+      "translation": "네, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

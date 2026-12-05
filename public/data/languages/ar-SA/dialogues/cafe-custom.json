@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-cafe-custom",
+  "title": "민트차에 설탕 따로 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "카페",
+  "description": "민트차에 설탕 따로 요청하기 상황에서 필요한 표현을 익혀요. 제공 옵션과 추가 요금은 학습용 예시예요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
+  "items": [
+    {
+      "id": "ar-dialogues-cafe-custom-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ماذا تريدين أن تشربي؟",
+      "translation": "무엇을 마시겠어요?",
+      "pronunciation": "mādhā turīdīn an tashrabī?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-cafe-custom-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "شاي بالنعناع، من فضلك.",
+      "translation": "민트차 주세요.",
+      "pronunciation": "shāy bin-naʿnāʿ, min faḍlika.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-cafe-custom-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل أضيف السكر؟",
+      "translation": "설탕을 넣을까요?",
+      "pronunciation": "hal uḍīf as-sukkar?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-cafe-custom-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "لا، أريد السكر جانبًا.",
+      "translation": "아니요, 설탕은 따로 주세요.",
+      "pronunciation": "lā, urīd as-sukkar jāniban.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-cafe-custom-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، هل تريدين المزيد من النعناع؟",
+      "translation": "네, 민트를 더 넣어 드릴까요?",
+      "pronunciation": "ḥasanan, hal turīdīn al-mazīd min an-naʿnāʿ?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-cafe-custom-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، شكرًا.",
+      "translation": "네, 감사합니다.",
+      "pronunciation": "naʿam, shukran.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

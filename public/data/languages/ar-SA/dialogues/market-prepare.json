@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-market-prepare",
+  "title": "석류를 잘라 달라고 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "석류를 잘라 달라고 요청하기 상황에서 필요한 표현을 익혀요. 현대 표준 아랍어(MSA) 중심의 학습용 표현이에요.",
+  "items": [
+    {
+      "id": "ar-dialogues-market-prepare-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أهلًا، هل تريدين رمانًا؟",
+      "translation": "어서 오세요. 석류 사실래요?",
+      "pronunciation": "ahlan, hal turīdīn rummānan?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-market-prepare-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل هذا الرمان حلو؟",
+      "translation": "이 석류는 단가요?",
+      "pronunciation": "hal hādhā ar-rummān ḥulw?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-market-prepare-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، إنه ناضج وحلو.",
+      "translation": "네, 잘 익고 달아요.",
+      "pronunciation": "naʿam, innahu nāḍij wa-ḥulw.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-market-prepare-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل يمكنك تقطيعه لي؟",
+      "translation": "잘라 주실 수 있나요?",
+      "pronunciation": "hal yumkinuka taqṭīʿuhu lī?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-market-prepare-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "طبعًا، سأضعه في علبة.",
+      "translation": "물론이죠. 용기에 담아 드릴게요.",
+      "pronunciation": "ṭabʿan, sa-aḍaʿuhu fī ʿulba.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-market-prepare-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "شكرًا، أريد واحدة فقط.",
+      "translation": "감사합니다, 한 개만 주세요.",
+      "pronunciation": "shukran, urīd wāḥida faqaṭ.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-market-prepare",
+  "title": "시장에서 치즈 맛보고 구매하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "시장에서 치즈 맛보고 구매하기 상황에서 필요한 표현을 익혀요.",
+  "items": [
+    {
+      "id": "es-dialogues-market-prepare-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buenos días, ¿busca algún queso en especial?",
+      "translation": "안녕하세요. 특별히 찾는 치즈가 있으세요?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-market-prepare-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Quiero probar un manchego que no sea muy fuerte.",
+      "translation": "맛이 너무 강하지 않은 만체고 치즈를 맛보고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-market-prepare-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Pruebe este semicurado.",
+      "translation": "이 반숙성 치즈를 맛보세요.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-market-prepare-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Está muy rico. ¿Me corta doscientos gramos?",
+      "translation": "정말 맛있네요. 200g 잘라 주시겠어요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-market-prepare-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Claro. ¿Se lo envuelvo para llevar?",
+      "translation": "물론이죠. 가져가시게 포장해 드릴까요?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-market-prepare-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, gracias.",
+      "translation": "네, 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}
