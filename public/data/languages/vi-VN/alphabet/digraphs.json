@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-alphabet-digraphs",
+  "title": "두 글자 자음",
+  "level": "A1",
+  "topic": "문자",
+  "description": "두세 글자가 모여 소리 하나를 내요. 북부(하노이) 발음 기준이에요.",
+  "layout": {
+    "columns": 4
+  },
+  "items": [
+    {
+      "id": "vi-alphabet-digraphs-ch",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ch",
+      "translation": "ㅉ",
+      "speechText": "chợ",
+      "note": "chợ · 시장"
+    },
+    {
+      "id": "vi-alphabet-digraphs-gh",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "gh",
+      "translation": "ㄱ · e·ê·i 앞에서",
+      "speechText": "ghế",
+      "note": "ghế · 의자"
+    },
+    {
+      "id": "vi-alphabet-digraphs-gi",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "gi",
+      "translation": "북부 ㅈ, 남부 y",
+      "speechText": "gió",
+      "note": "gió · 바람"
+    },
+    {
+      "id": "vi-alphabet-digraphs-kh",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "kh",
+      "translation": "목 안쪽에서 긁는 ㅋ·ㅎ",
+      "speechText": "không",
+      "note": "không · 아니다"
+    },
+    {
+      "id": "vi-alphabet-digraphs-ng",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ng",
+      "translation": "받침 ㅇ 소리로 시작",
+      "speechText": "ngủ",
+      "note": "ngủ · 자다"
+    },
+    {
+      "id": "vi-alphabet-digraphs-ngh",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ngh",
+      "translation": "ng · e·ê·i 앞에서",
+      "speechText": "nghe",
+      "note": "nghe · 듣다"
+    },
+    {
+      "id": "vi-alphabet-digraphs-nh",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "nh",
+      "translation": "냐·뇨의 ㄴ+ㅣ 소리",
+      "speechText": "nhà",
+      "note": "nhà · 집"
+    },
+    {
+      "id": "vi-alphabet-digraphs-ph",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ph",
+      "translation": "영어 f",
+      "speechText": "phở",
+      "note": "phở · 쌀국수"
+    },
+    {
+      "id": "vi-alphabet-digraphs-th",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "th",
+      "translation": "ㅌ · 숨을 세게",
+      "speechText": "thơm",
+      "note": "thơm · 향기로운"
+    },
+    {
+      "id": "vi-alphabet-digraphs-tr",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "tr",
+      "translation": "북부 ㅉ, 남부 혀를 만 ㅊ",
+      "speechText": "trà",
+      "note": "trà · 차"
+    }
+  ]
+}

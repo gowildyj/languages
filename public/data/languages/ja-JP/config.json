@@ -13,7 +13,7 @@
           "title": "히라가나 46자",
           "level": "A1",
           "topic": "문자",
-          "description": "일본어의 기본 문자예요. 조사와 어미, 고유어를 적어요.",
+          "description": "일본어의 기본 문자예요. 가로줄은 같은 자음(あ행·か행…), 세로줄은 같은 모음(あ·い·う·え·お)이에요.",
           "path": "data/languages/ja-JP/alphabet/hiragana.json",
           "count": 46
         },
@@ -22,9 +22,27 @@
           "title": "가타카나 46자",
           "level": "A1",
           "topic": "문자",
-          "description": "외래어와 외국 이름을 적는 문자예요. 히라가나와 소리가 같아요.",
+          "description": "외래어와 외국 이름을 적는 문자예요. 히라가나와 같은 자리, 같은 소리예요.",
           "path": "data/languages/ja-JP/alphabet/katakana.json",
           "count": 46
+        },
+        {
+          "id": "ja-alphabet-dakuon",
+          "title": "탁음 · 반탁음 25자",
+          "level": "A1",
+          "topic": "문자",
+          "description": "오른쪽 위에 점 두 개(゛)를 찍으면 탁한 소리, 동그라미(゜)를 찍으면 p 소리가 돼요. 가타카나도 똑같아요.",
+          "path": "data/languages/ja-JP/alphabet/dakuon.json",
+          "count": 25
+        },
+        {
+          "id": "ja-alphabet-yoon",
+          "title": "요음 33개",
+          "level": "A1",
+          "topic": "문자",
+          "description": "い단 글자 뒤에 작은 ゃ·ゅ·ょ를 붙여 한 박자로 읽어요. 작은 っ는 다음 자음을 겹쳐 읽고, 가타카나의 ー는 앞 모음을 길게 늘여요.",
+          "path": "data/languages/ja-JP/alphabet/yoon.json",
+          "count": 33
         }
       ]
     },

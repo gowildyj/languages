@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-alphabet-letters",
+  "title": "알파벳 26자",
+  "level": "A1",
+  "topic": "문자",
+  "description": "글자 이름과 대표 단어예요. 철자를 불러 줄 때 이 이름을 써요. 악센트가 붙은 글자는 아래 ‘철자와 소리’에서 익혀요.",
+  "layout": {
+    "columns": 4
+  },
+  "items": [
+    {
+      "id": "fr-alphabet-letters-a",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "A a",
+      "translation": "아",
+      "pronunciation": "/a/",
+      "speechText": "a",
+      "note": "ami · 친구"
+    },
+    {
+      "id": "fr-alphabet-letters-b",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "B b",
+      "translation": "베",
+      "pronunciation": "/be/",
+      "speechText": "bé",
+      "note": "bonjour · 안녕하세요"
+    },
+    {
+      "id": "fr-alphabet-letters-c",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "C c",
+      "translation": "세",
+      "pronunciation": "/se/",
+      "speechText": "cé",
+      "note": "chat · 고양이"
+    },
+    {
+      "id": "fr-alphabet-letters-d",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "D d",
+      "translation": "데",
+      "pronunciation": "/de/",
+      "speechText": "dé",
+      "note": "deux · 둘"
+    },
+    {
+      "id": "fr-alphabet-letters-e",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "E e",
+      "translation": "으",
+      "pronunciation": "/ə/",
+      "speechText": "e",
+      "note": "euro · 유로"
+    },
+    {
+      "id": "fr-alphabet-letters-f",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "F f",
+      "translation": "에프",
+      "pronunciation": "/ɛf/",
+      "speechText": "effe",
+      "note": "fleur · 꽃"
+    },
+    {
+      "id": "fr-alphabet-letters-g",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "G g",
+      "translation": "제",
+      "pronunciation": "/ʒe/",
+      "speechText": "gé",
+      "note": "gare · 기차역"
+    },
+    {
+      "id": "fr-alphabet-letters-h",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "H h",
+      "translation": "아슈",
+      "pronunciation": "/aʃ/",
+      "speechText": "ache",
+      "note": "hôtel · 호텔 · h는 읽지 않아요"
+    },
+    {
+      "id": "fr-alphabet-letters-i",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "I i",
+      "translation": "이",
+      "pronunciation": "/i/",
+      "speechText": "i",
+      "note": "île · 섬"
+    },
+    {
+      "id": "fr-alphabet-letters-j",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "J j",
+      "translation": "지",
+      "pronunciation": "/ʒi/",
+      "speechText": "ji",
+      "note": "jour · 날"
+    },
+    {
+      "id": "fr-alphabet-letters-k",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "K k",
+      "translation": "까",
+      "pronunciation": "/ka/",
+      "speechText": "ka",
+      "note": "kilo · 킬로"
+    },
+    {
+      "id": "fr-alphabet-letters-l",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "L l",
+      "translation": "엘",
+      "pronunciation": "/ɛl/",
+      "speechText": "elle",
+      "note": "lune · 달"
+    },
+    {
+      "id": "fr-alphabet-letters-m",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "M m",
+      "translation": "엠",
+      "pronunciation": "/ɛm/",
+      "speechText": "emme",
+      "note": "maison · 집"
+    },
+    {
+      "id": "fr-alphabet-letters-n",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "N n",
+      "translation": "엔",
+      "pronunciation": "/ɛn/",
+      "speechText": "enne",
+      "note": "nuit · 밤"
+    },
+    {
+      "id": "fr-alphabet-letters-o",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "O o",
+      "translation": "오",
+      "pronunciation": "/o/",
+      "speechText": "o",
+      "note": "orange · 오렌지"
+    },
+    {
+      "id": "fr-alphabet-letters-p",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "P p",
+      "translation": "뻬",
+      "pronunciation": "/pe/",
+      "speechText": "pé",
+      "note": "pain · 빵"
+    },
+    {
+      "id": "fr-alphabet-letters-q",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Q q",
+      "translation": "뀌",
+      "pronunciation": "/ky/",
+      "speechText": "ku",
+      "note": "quatre · 넷"
+    },
+    {
+      "id": "fr-alphabet-letters-r",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "R r",
+      "translation": "에르",
+      "pronunciation": "/ɛʁ/",
+      "speechText": "erre",
+      "note": "rouge · 빨간색"
+    },
+    {
+      "id": "fr-alphabet-letters-s",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "S s",
+      "translation": "에스",
+      "pronunciation": "/ɛs/",
+      "speechText": "esse",
+      "note": "soleil · 해"
+    },
+    {
+      "id": "fr-alphabet-letters-t",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "T t",
+      "translation": "떼",
+      "pronunciation": "/te/",
+      "speechText": "té",
+      "note": "thé · 차"
+    },
+    {
+      "id": "fr-alphabet-letters-u",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "U u",
+      "translation": "위",
+      "pronunciation": "/y/",
+      "speechText": "u",
+      "note": "une · 하나"
+    },
+    {
+      "id": "fr-alphabet-letters-v",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "V v",
+      "translation": "베",
+      "pronunciation": "/ve/",
+      "speechText": "vé",
+      "note": "vin · 와인"
+    },
+    {
+      "id": "fr-alphabet-letters-w",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "W w",
+      "translation": "두블르베",
+      "pronunciation": "/dubləve/",
+      "speechText": "double vé",
+      "note": "wagon · 객차"
+    },
+    {
+      "id": "fr-alphabet-letters-x",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "X x",
+      "translation": "익스",
+      "pronunciation": "/iks/",
+      "speechText": "ixe",
+      "note": "taxi · 택시"
+    },
+    {
+      "id": "fr-alphabet-letters-y",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Y y",
+      "translation": "이그렉",
+      "pronunciation": "/iɡʁɛk/",
+      "speechText": "i grec",
+      "note": "yaourt · 요구르트"
+    },
+    {
+      "id": "fr-alphabet-letters-z",
+      "locale": "fr-FR",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Z z",
+      "translation": "제드",
+      "pronunciation": "/zɛd/",
+      "speechText": "zède",
+      "note": "zéro · 0"
+    }
+  ]
+}

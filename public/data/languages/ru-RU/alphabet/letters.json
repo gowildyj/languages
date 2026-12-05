@@ -5,6 +5,9 @@
   "level": "A1",
   "topic": "문자",
   "description": "러시아어 알파벳 33자예요. 글자를 누르면 글자 이름을 들을 수 있어요.",
+  "layout": {
+    "columns": 4
+  },
   "items": [
     {
       "id": "ru-alphabet-letters-a",

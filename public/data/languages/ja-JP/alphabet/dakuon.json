@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-alphabet-dakuon",
+  "title": "탁음 · 반탁음 25자",
+  "level": "A1",
+  "topic": "문자",
+  "description": "오른쪽 위에 점 두 개(゛)를 찍으면 탁한 소리, 동그라미(゜)를 찍으면 p 소리가 돼요. 가타카나도 똑같아요.",
+  "layout": {
+    "columns": 5,
+    "rows": [
+      [
+        "ga",
+        "gi",
+        "gu",
+        "ge",
+        "go"
+      ],
+      [
+        "za",
+        "ji",
+        "zu",
+        "ze",
+        "zo"
+      ],
+      [
+        "da",
+        "di",
+        "du",
+        "de",
+        "do"
+      ],
+      [
+        "ba",
+        "bi",
+        "bu",
+        "be",
+        "bo"
+      ],
+      [
+        "pa",
+        "pi",
+        "pu",
+        "pe",
+        "po"
+      ]
+    ]
+  },
+  "items": [
+    {
+      "id": "ja-alphabet-dakuon-ga",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "が",
+      "translation": "가",
+      "pronunciation": "ga",
+      "note": "가타카나 ガ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-gi",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぎ",
+      "translation": "기",
+      "pronunciation": "gi",
+      "note": "가타카나 ギ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-gu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぐ",
+      "translation": "구",
+      "pronunciation": "gu",
+      "note": "가타카나 グ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-ge",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "げ",
+      "translation": "게",
+      "pronunciation": "ge",
+      "note": "가타카나 ゲ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-go",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ご",
+      "translation": "고",
+      "pronunciation": "go",
+      "note": "가타카나 ゴ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-za",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ざ",
+      "translation": "자",
+      "pronunciation": "za",
+      "note": "가타카나 ザ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-ji",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "じ",
+      "translation": "지",
+      "pronunciation": "ji",
+      "note": "가타카나 ジ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-zu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ず",
+      "translation": "즈",
+      "pronunciation": "zu",
+      "note": "가타카나 ズ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-ze",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぜ",
+      "translation": "제",
+      "pronunciation": "ze",
+      "note": "가타카나 ゼ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-zo",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぞ",
+      "translation": "조",
+      "pronunciation": "zo",
+      "note": "가타카나 ゾ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-da",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "だ",
+      "translation": "다",
+      "pronunciation": "da",
+      "note": "가타카나 ダ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-di",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぢ",
+      "translation": "지",
+      "pronunciation": "ji",
+      "note": "가타카나 ヂ · じ와 같은 소리, 드물게 써요"
+    },
+    {
+      "id": "ja-alphabet-dakuon-du",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "づ",
+      "translation": "즈",
+      "pronunciation": "zu",
+      "note": "가타카나 ヅ · ず와 같은 소리, 드물게 써요"
+    },
+    {
+      "id": "ja-alphabet-dakuon-de",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "で",
+      "translation": "데",
+      "pronunciation": "de",
+      "note": "가타카나 デ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-do",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ど",
+      "translation": "도",
+      "pronunciation": "do",
+      "note": "가타카나 ド"
+    },
+    {
+      "id": "ja-alphabet-dakuon-ba",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ば",
+      "translation": "바",
+      "pronunciation": "ba",
+      "note": "가타카나 バ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-bi",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "び",
+      "translation": "비",
+      "pronunciation": "bi",
+      "note": "가타카나 ビ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-bu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぶ",
+      "translation": "부",
+      "pronunciation": "bu",
+      "note": "가타카나 ブ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-be",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "べ",
+      "translation": "베",
+      "pronunciation": "be",
+      "note": "가타카나 ベ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-bo",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぼ",
+      "translation": "보",
+      "pronunciation": "bo",
+      "note": "가타카나 ボ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-pa",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぱ",
+      "translation": "파",
+      "pronunciation": "pa",
+      "note": "가타카나 パ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-pi",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぴ",
+      "translation": "피",
+      "pronunciation": "pi",
+      "note": "가타카나 ピ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-pu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぷ",
+      "translation": "푸",
+      "pronunciation": "pu",
+      "note": "가타카나 プ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-pe",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぺ",
+      "translation": "페",
+      "pronunciation": "pe",
+      "note": "가타카나 ペ"
+    },
+    {
+      "id": "ja-alphabet-dakuon-po",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぽ",
+      "translation": "포",
+      "pronunciation": "po",
+      "note": "가타카나 ポ"
+    }
+  ]
+}

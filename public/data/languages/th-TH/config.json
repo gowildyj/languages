@@ -10,21 +10,21 @@
       "units": [
         {
           "id": "th-alphabet-consonants",
-          "title": "자음",
+          "title": "자음 44자",
           "level": "A1",
           "topic": "문자",
-          "description": "자음 이름에는 대표 단어가 붙어 있어요. 중·고·저 자음 등급은 성조를 정하는 기준이에요.",
+          "description": "태국 자음은 모두 44자이고, 이름에 대표 단어가 붙어요(ก ไก่ = 닭의 ก). 점 색은 성조를 정하는 자음 등급이에요. ฃ와 ฅ는 지금은 쓰지 않아요.",
           "path": "data/languages/th-TH/alphabet/consonants.json",
-          "count": 21
+          "count": 44
         },
         {
           "id": "th-alphabet-vowels",
-          "title": "모음",
+          "title": "모음 28개",
           "level": "A1",
           "topic": "문자",
-          "description": "모음은 자음의 앞·뒤·위·아래에 붙어요. ◌ 자리에 자음이 들어갑니다.",
+          "description": "모음은 자음(◌ 자리)의 앞·뒤·위·아래에 붙어요. 한 줄에 짧은 모음과 긴 모음이 짝지어 있어요.",
           "path": "data/languages/th-TH/alphabet/vowels.json",
-          "count": 9
+          "count": 28
         },
         {
           "id": "th-alphabet-tones",

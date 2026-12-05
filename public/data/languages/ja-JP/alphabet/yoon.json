@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-alphabet-yoon",
+  "title": "요음 33개",
+  "level": "A1",
+  "topic": "문자",
+  "description": "い단 글자 뒤에 작은 ゃ·ゅ·ょ를 붙여 한 박자로 읽어요. 작은 っ는 다음 자음을 겹쳐 읽고, 가타카나의 ー는 앞 모음을 길게 늘여요.",
+  "layout": {
+    "columns": 3,
+    "rows": [
+      [
+        "kya",
+        "kyu",
+        "kyo"
+      ],
+      [
+        "sha",
+        "shu",
+        "sho"
+      ],
+      [
+        "cha",
+        "chu",
+        "cho"
+      ],
+      [
+        "nya",
+        "nyu",
+        "nyo"
+      ],
+      [
+        "hya",
+        "hyu",
+        "hyo"
+      ],
+      [
+        "mya",
+        "myu",
+        "myo"
+      ],
+      [
+        "rya",
+        "ryu",
+        "ryo"
+      ],
+      [
+        "gya",
+        "gyu",
+        "gyo"
+      ],
+      [
+        "ja",
+        "ju",
+        "jo"
+      ],
+      [
+        "bya",
+        "byu",
+        "byo"
+      ],
+      [
+        "pya",
+        "pyu",
+        "pyo"
+      ]
+    ]
+  },
+  "items": [
+    {
+      "id": "ja-alphabet-yoon-kya",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "きゃ",
+      "translation": "캬",
+      "pronunciation": "kya",
+      "note": "가타카나 キャ"
+    },
+    {
+      "id": "ja-alphabet-yoon-kyu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "きゅ",
+      "translation": "큐",
+      "pronunciation": "kyu",
+      "note": "가타카나 キュ"
+    },
+    {
+      "id": "ja-alphabet-yoon-kyo",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "きょ",
+      "translation": "쿄",
+      "pronunciation": "kyo",
+      "note": "가타카나 キョ"
+    },
+    {
+      "id": "ja-alphabet-yoon-sha",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "しゃ",
+      "translation": "샤",
+      "pronunciation": "sha",
+      "note": "가타카나 シャ"
+    },
+    {
+      "id": "ja-alphabet-yoon-shu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "しゅ",
+      "translation": "슈",
+      "pronunciation": "shu",
+      "note": "가타카나 シュ"
+    },
+    {
+      "id": "ja-alphabet-yoon-sho",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "しょ",
+      "translation": "쇼",
+      "pronunciation": "sho",
+      "note": "가타카나 ショ"
+    },
+    {
+      "id": "ja-alphabet-yoon-cha",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ちゃ",
+      "translation": "챠",
+      "pronunciation": "cha",
+      "note": "가타카나 チャ"
+    },
+    {
+      "id": "ja-alphabet-yoon-chu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ちゅ",
+      "translation": "츄",
+      "pronunciation": "chu",
+      "note": "가타카나 チュ"
+    },
+    {
+      "id": "ja-alphabet-yoon-cho",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ちょ",
+      "translation": "쵸",
+      "pronunciation": "cho",
+      "note": "가타카나 チョ"
+    },
+    {
+      "id": "ja-alphabet-yoon-nya",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "にゃ",
+      "translation": "냐",
+      "pronunciation": "nya",
+      "note": "가타카나 ニャ"
+    },
+    {
+      "id": "ja-alphabet-yoon-nyu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "にゅ",
+      "translation": "뉴",
+      "pronunciation": "nyu",
+      "note": "가타카나 ニュ"
+    },
+    {
+      "id": "ja-alphabet-yoon-nyo",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "にょ",
+      "translation": "뇨",
+      "pronunciation": "nyo",
+      "note": "가타카나 ニョ"
+    },
+    {
+      "id": "ja-alphabet-yoon-hya",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ひゃ",
+      "translation": "햐",
+      "pronunciation": "hya",
+      "note": "가타카나 ヒャ"
+    },
+    {
+      "id": "ja-alphabet-yoon-hyu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ひゅ",
+      "translation": "휴",
+      "pronunciation": "hyu",
+      "note": "가타카나 ヒュ"
+    },
+    {
+      "id": "ja-alphabet-yoon-hyo",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ひょ",
+      "translation": "효",
+      "pronunciation": "hyo",
+      "note": "가타카나 ヒョ"
+    },
+    {
+      "id": "ja-alphabet-yoon-mya",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "みゃ",
+      "translation": "먀",
+      "pronunciation": "mya",
+      "note": "가타카나 ミャ"
+    },
+    {
+      "id": "ja-alphabet-yoon-myu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "みゅ",
+      "translation": "뮤",
+      "pronunciation": "myu",
+      "note": "가타카나 ミュ"
+    },
+    {
+      "id": "ja-alphabet-yoon-myo",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "みょ",
+      "translation": "묘",
+      "pronunciation": "myo",
+      "note": "가타카나 ミョ"
+    },
+    {
+      "id": "ja-alphabet-yoon-rya",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "りゃ",
+      "translation": "랴",
+      "pronunciation": "rya",
+      "note": "가타카나 リャ"
+    },
+    {
+      "id": "ja-alphabet-yoon-ryu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "りゅ",
+      "translation": "류",
+      "pronunciation": "ryu",
+      "note": "가타카나 リュ"
+    },
+    {
+      "id": "ja-alphabet-yoon-ryo",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "りょ",
+      "translation": "료",
+      "pronunciation": "ryo",
+      "note": "가타카나 リョ"
+    },
+    {
+      "id": "ja-alphabet-yoon-gya",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぎゃ",
+      "translation": "갸",
+      "pronunciation": "gya",
+      "note": "가타카나 ギャ"
+    },
+    {
+      "id": "ja-alphabet-yoon-gyu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぎゅ",
+      "translation": "규",
+      "pronunciation": "gyu",
+      "note": "가타카나 ギュ"
+    },
+    {
+      "id": "ja-alphabet-yoon-gyo",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぎょ",
+      "translation": "교",
+      "pronunciation": "gyo",
+      "note": "가타카나 ギョ"
+    },
+    {
+      "id": "ja-alphabet-yoon-ja",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "じゃ",
+      "translation": "자",
+      "pronunciation": "ja",
+      "note": "가타카나 ジャ"
+    },
+    {
+      "id": "ja-alphabet-yoon-ju",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "じゅ",
+      "translation": "주",
+      "pronunciation": "ju",
+      "note": "가타카나 ジュ"
+    },
+    {
+      "id": "ja-alphabet-yoon-jo",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "じょ",
+      "translation": "조",
+      "pronunciation": "jo",
+      "note": "가타카나 ジョ"
+    },
+    {
+      "id": "ja-alphabet-yoon-bya",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "びゃ",
+      "translation": "뱌",
+      "pronunciation": "bya",
+      "note": "가타카나 ビャ"
+    },
+    {
+      "id": "ja-alphabet-yoon-byu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "びゅ",
+      "translation": "뷰",
+      "pronunciation": "byu",
+      "note": "가타카나 ビュ"
+    },
+    {
+      "id": "ja-alphabet-yoon-byo",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "びょ",
+      "translation": "뵤",
+      "pronunciation": "byo",
+      "note": "가타카나 ビョ"
+    },
+    {
+      "id": "ja-alphabet-yoon-pya",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぴゃ",
+      "translation": "퍄",
+      "pronunciation": "pya",
+      "note": "가타카나 ピャ"
+    },
+    {
+      "id": "ja-alphabet-yoon-pyu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぴゅ",
+      "translation": "퓨",
+      "pronunciation": "pyu",
+      "note": "가타카나 ピュ"
+    },
+    {
+      "id": "ja-alphabet-yoon-pyo",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぴょ",
+      "translation": "표",
+      "pronunciation": "pyo",
+      "note": "가타카나 ピョ"
+    }
+  ]
+}

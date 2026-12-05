@@ -5,6 +5,9 @@
   "level": "A1",
   "topic": "문자",
   "description": "오른쪽에서 왼쪽으로 쓰고, 단어 안의 위치에 따라 글자 모양이 바뀌어요. 글자 이름으로 들어 보세요.",
+  "layout": {
+    "columns": 4
+  },
   "items": [
     {
       "id": "ar-alphabet-letters-alif",

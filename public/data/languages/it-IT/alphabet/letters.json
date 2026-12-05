@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "id": "it-alphabet-letters",
+  "title": "알파벳 21자 + 외래 5자",
+  "level": "A1",
+  "topic": "문자",
+  "description": "이탈리아어 고유 알파벳은 21자예요. j, k, w, x, y는 외래어에만 써요.",
+  "layout": {
+    "columns": 4
+  },
+  "items": [
+    {
+      "id": "it-alphabet-letters-a",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "A a",
+      "translation": "아",
+      "pronunciation": "/a/",
+      "speechText": "a",
+      "note": "amico · 친구"
+    },
+    {
+      "id": "it-alphabet-letters-b",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "B b",
+      "translation": "비",
+      "pronunciation": "/bi/",
+      "speechText": "bi",
+      "note": "buono · 좋은"
+    },
+    {
+      "id": "it-alphabet-letters-c",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "C c",
+      "translation": "치",
+      "pronunciation": "/tʃi/",
+      "speechText": "ci",
+      "note": "casa · 집"
+    },
+    {
+      "id": "it-alphabet-letters-d",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "D d",
+      "translation": "디",
+      "pronunciation": "/di/",
+      "speechText": "di",
+      "note": "due · 둘"
+    },
+    {
+      "id": "it-alphabet-letters-e",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "E e",
+      "translation": "에",
+      "pronunciation": "/e/",
+      "speechText": "e",
+      "note": "euro · 유로"
+    },
+    {
+      "id": "it-alphabet-letters-f",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "F f",
+      "translation": "에페",
+      "pronunciation": "/ˈɛffe/",
+      "speechText": "effe",
+      "note": "fiore · 꽃"
+    },
+    {
+      "id": "it-alphabet-letters-g",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "G g",
+      "translation": "지",
+      "pronunciation": "/dʒi/",
+      "speechText": "gi",
+      "note": "gatto · 고양이"
+    },
+    {
+      "id": "it-alphabet-letters-h",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "H h",
+      "translation": "아까",
+      "pronunciation": "/ˈakka/",
+      "speechText": "acca",
+      "note": "hotel · 호텔 · h는 읽지 않아요"
+    },
+    {
+      "id": "it-alphabet-letters-i",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "I i",
+      "translation": "이",
+      "pronunciation": "/i/",
+      "speechText": "i",
+      "note": "isola · 섬"
+    },
+    {
+      "id": "it-alphabet-letters-j",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "J j",
+      "translation": "이 룽가",
+      "pronunciation": "/i ˈluŋɡa/",
+      "speechText": "i lunga",
+      "note": "jeans · 청바지 · 외래어에만 써요"
+    },
+    {
+      "id": "it-alphabet-letters-k",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "K k",
+      "translation": "까빠",
+      "pronunciation": "/ˈkappa/",
+      "speechText": "cappa",
+      "note": "kiwi · 키위 · 외래어에만 써요"
+    },
+    {
+      "id": "it-alphabet-letters-l",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "L l",
+      "translation": "엘레",
+      "pronunciation": "/ˈɛlle/",
+      "speechText": "elle",
+      "note": "luna · 달"
+    },
+    {
+      "id": "it-alphabet-letters-m",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "M m",
+      "translation": "엠메",
+      "pronunciation": "/ˈɛmme/",
+      "speechText": "emme",
+      "note": "mare · 바다"
+    },
+    {
+      "id": "it-alphabet-letters-n",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "N n",
+      "translation": "엔네",
+      "pronunciation": "/ˈɛnne/",
+      "speechText": "enne",
+      "note": "notte · 밤"
+    },
+    {
+      "id": "it-alphabet-letters-o",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "O o",
+      "translation": "오",
+      "pronunciation": "/o/",
+      "speechText": "o",
+      "note": "occhio · 눈"
+    },
+    {
+      "id": "it-alphabet-letters-p",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "P p",
+      "translation": "삐",
+      "pronunciation": "/pi/",
+      "speechText": "pi",
+      "note": "pane · 빵"
+    },
+    {
+      "id": "it-alphabet-letters-q",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Q q",
+      "translation": "꾸",
+      "pronunciation": "/ku/",
+      "speechText": "cu",
+      "note": "quattro · 넷"
+    },
+    {
+      "id": "it-alphabet-letters-r",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "R r",
+      "translation": "에레",
+      "pronunciation": "/ˈɛrre/",
+      "speechText": "erre",
+      "note": "rosso · 빨간색"
+    },
+    {
+      "id": "it-alphabet-letters-s",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "S s",
+      "translation": "에세",
+      "pronunciation": "/ˈɛsse/",
+      "speechText": "esse",
+      "note": "sole · 해"
+    },
+    {
+      "id": "it-alphabet-letters-t",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "T t",
+      "translation": "띠",
+      "pronunciation": "/ti/",
+      "speechText": "ti",
+      "note": "tè · 차"
+    },
+    {
+      "id": "it-alphabet-letters-u",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "U u",
+      "translation": "우",
+      "pronunciation": "/u/",
+      "speechText": "u",
+      "note": "uno · 하나"
+    },
+    {
+      "id": "it-alphabet-letters-v",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "V v",
+      "translation": "부",
+      "pronunciation": "/vu/",
+      "speechText": "vu",
+      "note": "vino · 와인"
+    },
+    {
+      "id": "it-alphabet-letters-w",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "W w",
+      "translation": "도삐아 부",
+      "pronunciation": "/ˈdoppja vu/",
+      "speechText": "doppia vu",
+      "note": "wifi · 와이파이 · 외래어에만 써요"
+    },
+    {
+      "id": "it-alphabet-letters-x",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "X x",
+      "translation": "익스",
+      "pronunciation": "/iks/",
+      "speechText": "ics",
+      "note": "xilofono · 실로폰 · 외래어에만 써요"
+    },
+    {
+      "id": "it-alphabet-letters-y",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Y y",
+      "translation": "입실론",
+      "pronunciation": "/ˈipsilon/",
+      "speechText": "ipsilon",
+      "note": "yogurt · 요구르트 · 외래어에만 써요"
+    },
+    {
+      "id": "it-alphabet-letters-z",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "Z z",
+      "translation": "제타",
+      "pronunciation": "/ˈdzɛːta/",
+      "speechText": "zeta",
+      "note": "zero · 0"
+    }
+  ]
+}
