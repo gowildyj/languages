@@ -1,13 +1,12 @@
 {
   "schemaVersion": 1,
-  "id": "th-sentences-travel",
-  "title": "여행과 식당",
+  "id": "th-sentences-essentials",
+  "title": "여행 필수 표현",
   "level": "A1",
-  "topic": "여행",
-  "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+  "description": "화장실·가격 묻기, 주문, 못 알아들었을 때처럼 여행에서 가장 먼저 쓰는 문장이에요.",
   "items": [
     {
-      "id": "th-sentences-travel-toilet",
+      "id": "th-sentences-essentials-toilet",
       "locale": "th-TH",
       "type": "sentences",
       "level": "A1",
@@ -18,7 +17,7 @@
       "note": "อยู่ที่ไหน = 어디에 있어요? 장소 이름 뒤에 붙여 길을 물어요."
     },
     {
-      "id": "th-sentences-travel-price",
+      "id": "th-sentences-essentials-price",
       "locale": "th-TH",
       "type": "sentences",
       "level": "A1",
@@ -29,7 +28,7 @@
       "note": "물건을 가리키며 가격을 묻는 표현이에요. อันนี้ = 이것."
     },
     {
-      "id": "th-sentences-travel-water-bottle",
+      "id": "th-sentences-essentials-water-bottle",
       "locale": "th-TH",
       "type": "sentences",
       "level": "A1",
@@ -40,7 +39,7 @@
       "note": "ขอ + 물건 = ~ 주세요. น้ำเปล่า는 맹물(생수)이에요."
     },
     {
-      "id": "th-sentences-travel-not-spicy",
+      "id": "th-sentences-essentials-not-spicy",
       "locale": "th-TH",
       "type": "sentences",
       "level": "A1",
@@ -51,7 +50,7 @@
       "note": "주문할 때 맵지 않게 해 달라는 부탁이에요. 조금만 맵게는 เผ็ดน้อย."
     },
     {
-      "id": "th-sentences-travel-delicious",
+      "id": "th-sentences-essentials-delicious",
       "locale": "th-TH",
       "type": "sentences",
       "level": "A1",
@@ -62,7 +61,7 @@
       "note": "มาก = 아주. 음식을 칭찬할 때 가장 많이 써요."
     },
     {
-      "id": "th-sentences-travel-slowly",
+      "id": "th-sentences-essentials-slowly",
       "locale": "th-TH",
       "type": "sentences",
       "level": "A1",

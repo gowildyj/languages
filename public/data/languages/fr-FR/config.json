@@ -62,41 +62,51 @@
           "id": "fr-vocabulary-food",
           "title": "음식과 음료",
           "level": "A1",
-          "topic": "음식",
           "description": "식당과 카페에서 바로 쓰는 기본 단어예요. 관사와 함께 외워요.",
           "path": "data/languages/fr-FR/vocabulary/food.json",
           "count": 4,
-          "examples": 4
+          "examples": 4,
+          "themes": [
+            "cafe",
+            "restaurant"
+          ]
         },
         {
           "id": "fr-vocabulary-people",
           "title": "사람과 동물",
           "level": "A1",
-          "topic": "사람",
           "description": "주변 사람과 동물을 가리키는 단어예요.",
           "path": "data/languages/fr-FR/vocabulary/people.json",
           "count": 4,
-          "examples": 4
+          "examples": 4,
+          "themes": [
+            "home-school"
+          ]
         },
         {
           "id": "fr-vocabulary-daily",
-          "title": "일상",
+          "title": "집과 학교, 시간",
           "level": "A1",
-          "topic": "일상",
           "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
           "path": "data/languages/fr-FR/vocabulary/daily.json",
           "count": 5,
-          "examples": 5
+          "examples": 5,
+          "themes": [
+            "home-school"
+          ]
         },
         {
           "id": "fr-vocabulary-transport",
           "title": "교통수단과 이동",
           "level": "A1",
-          "topic": "교통",
           "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
           "path": "data/languages/fr-FR/vocabulary/transport.json",
           "count": 8,
-          "examples": 8
+          "examples": 8,
+          "themes": [
+            "transport",
+            "airport"
+          ]
         }
       ]
     },
@@ -109,28 +119,36 @@
           "id": "fr-sentences-greetings",
           "title": "인사",
           "level": "A1",
-          "topic": "인사",
           "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
           "path": "data/languages/fr-FR/sentences/greetings.json",
-          "count": 7
+          "count": 7,
+          "themes": [
+            "greetings"
+          ]
         },
         {
-          "id": "fr-sentences-travel",
-          "title": "여행과 식당",
+          "id": "fr-sentences-essentials",
+          "title": "여행 필수 표현",
           "level": "A1",
-          "topic": "여행",
-          "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
-          "path": "data/languages/fr-FR/sentences/travel.json",
-          "count": 6
+          "description": "화장실·가격 묻기, 주문, 못 알아들었을 때처럼 여행에서 가장 먼저 쓰는 문장이에요.",
+          "path": "data/languages/fr-FR/sentences/essentials.json",
+          "count": 6,
+          "themes": [
+            "restaurant",
+            "shopping",
+            "sightseeing"
+          ]
         },
         {
           "id": "fr-sentences-hotel-requests",
           "title": "호텔에서 요청하기",
           "level": "A2",
-          "topic": "숙소",
           "description": "호텔 예약, 시설 이용, 짐 보관 등 숙소에서 필요한 요청을 익혀요.",
           "path": "data/languages/fr-FR/sentences/hotel-requests.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
         }
       ]
     },
@@ -143,28 +161,34 @@
           "id": "fr-dialogues-cafe",
           "title": "카페에서 주문하기",
           "level": "A1",
-          "topic": "일상",
           "description": "카페 크렘을 주문하고, 매장에서 마실지 포장할지 고른 뒤 계산해 봐요.",
           "path": "data/languages/fr-FR/dialogues/cafe.json",
-          "count": 6
+          "count": 6,
+          "themes": [
+            "cafe"
+          ]
         },
         {
           "id": "fr-dialogues-intro",
           "title": "처음 만났을 때",
           "level": "A1",
-          "topic": "만남",
           "description": "처음 만난 사람과 이름과 출신을 소개해요. Je m’appelle…은 ‘제 이름은 …’이에요.",
           "path": "data/languages/fr-FR/dialogues/intro.json",
-          "count": 4
+          "count": 4,
+          "themes": [
+            "greetings"
+          ]
         },
         {
           "id": "fr-dialogues-hotel-checkin",
           "title": "호텔 체크인",
-          "level": "A1",
-          "topic": "숙소",
+          "level": "A2",
           "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
           "path": "data/languages/fr-FR/dialogues/hotel-checkin.json",
-          "count": 8
+          "count": 8,
+          "themes": [
+            "lodging"
+          ]
         }
       ]
     }

@@ -43,7 +43,7 @@ export function withDerivedUnits(config: LanguageConfig): AppConfig {
   const units = (type: string) => config.modules.find((module) => module.type === type)?.units ?? []
   const examples: Unit[] = units('vocabulary').filter((unit) => unit.examples).map((unit) => ({
     id: `${unit.id}~ex`, title: unit.title, level: unit.level, group: unit.group ? `단어 예문 · ${unit.group}` : '단어 예문',
-    topic: unit.topic, description: `‘${unit.title}’ 단어에 딸린 예문`, path: `${unit.path}#examples`, count: unit.examples!,
+    topic: unit.topic, themes: unit.themes, description: `‘${unit.title}’ 단어에 딸린 예문`, path: `${unit.path}#examples`, count: unit.examples!,
     derived: { kind: 'examples', unit: unit.id },
   }))
   const grammar: Unit[] = units('grammar').map((unit) => ({

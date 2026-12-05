@@ -10,7 +10,7 @@
 ## 출력 형식
 - CSV 하나만 출력해. 설명 문장 없이 코드 블록 하나. UTF-8, 쉼표 구분, 줄바꿈·쉼표가 들어간 칸은 큰따옴표로 감싸.
 - 첫 줄 헤더는 정확히 이것(쓰지 않는 열은 빈칸):
-locale,module,unit_id,unit_title,unit_level,unit_group,unit_topic,unit_description,unit_explanation,unit_points,item_slug,text,translation,pronunciation,speech_text,note,speaker,speaker_gender,gender,article,stress,pinyin,measure_word,consonant_class,obsolete,image,image_alt,example1_text,example1_translation,example1_pronunciation,example2_text,example2_translation,example2_pronunciation
+locale,module,unit_id,unit_title,unit_level,unit_group,unit_topic,unit_themes,unit_description,unit_explanation,unit_points,item_slug,text,translation,pronunciation,speech_text,note,speaker,speaker_gender,gender,article,stress,pinyin,measure_word,consonant_class,obsolete,image,image_alt,example1_text,example1_translation,example1_pronunciation,example2_text,example2_translation,example2_pronunciation
 - 한 줄 = 학습 항목 하나. 단원 정보(unit_title~unit_points)는 그 단원의 첫 줄에만 적어.
 
 ## 규칙
@@ -18,7 +18,7 @@ locale,module,unit_id,unit_title,unit_level,unit_group,unit_topic,unit_descripti
 - module: vocabulary(단어) / sentences(문장) / dialogues(회화) / grammar(문법) / alphabet(문자)
 - unit_id: "<언어약어>-<module>-<영문 슬러그>" 예) fr-vocabulary-colors. 영문 소문자·숫자·하이픈만. **기존 단원과 겹치지 않는 새 단원만 만들어.** (기존 단원 ID를 쓰면 그 단원 전체가 이 CSV 내용으로 교체됨)
 - item_slug: 영문 소문자 슬러그, 단원 안에서 유일. 예) red, how-are-you
-- unit_level: A1~C2. unit_group은 레벨 대신 묶을 이름이 있을 때만(예: HSK 1급). unit_topic은 짧은 한국어(예: 색, 여행).
+- unit_level: A1~C2. unit_group은 레벨 대신 묶을 이름이 있을 때만(예: HSK 1급). unit_topic은 짧은 한국어(예: 색, 여행). unit_themes는 상황 테마를 쉼표로(greetings, cafe, restaurant, shopping, transport, home-school, hobby, delivery, airport, lodging, sightseeing, health 중에서, 문법·문자처럼 상황과 상관없으면 비움).
 - unit_description: 한두 문장 한국어로 이 단원의 상황·목표.
 - text: 학습 언어 원문. 실제 원어민이 쓰는 자연스러운 표현으로. 프랑스어·스페인어·이탈리아어 단어는 관사 포함(le café, el agua, l’acqua). 아랍어는 모음 부호 없이 쓰는 것을 기본으로 해.
 - translation: 자연스러운 한국어 뜻. "(남성 화자)" 같은 괄호 설명은 넣지 마.
@@ -60,5 +60,5 @@ fr-FR,sentences,fr-sentences-cafe-more,카페에서 더,A1,,카페,카페에서 
 CSV 대신, 단원마다 public/data/languages/<locale>/<module>/<slug>.json 파일 하나씩 출력해.
 형식은 저장소의 기존 단원 파일(예: public/data/languages/fr-FR/vocabulary/food.json)과 똑같이.
 항목 id는 "<unit_id>-<item_slug>", level은 단원 레벨과 같게.
-그리고 config.json의 해당 모듈 units에 추가할 항목({ id, title, level, topic, description, path, count })도 따로 출력해.
+그리고 config.json의 해당 모듈 units에 추가할 항목({ id, title, level, description, path, count, themes })도 따로 출력해.
 ```

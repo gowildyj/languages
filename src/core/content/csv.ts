@@ -1,4 +1,4 @@
-import { collectionSchema, configSchema, moduleSchema, unitSchema } from '../../types/content.ts'
+import { THEME_IDS, collectionSchema, configSchema, moduleSchema, unitSchema } from '../../types/content.ts'
 import type { Collection, LanguageConfig, LessonItem, ModuleType } from '../../types/content.ts'
 
 /**
@@ -7,7 +7,7 @@ import type { Collection, LanguageConfig, LessonItem, ModuleType } from '../../t
  * unchanged file produces identical JSON.
  */
 export const CSV_COLUMNS = [
-  'locale', 'module', 'unit_id', 'unit_title', 'unit_level', 'unit_group', 'unit_topic', 'unit_description', 'unit_explanation', 'unit_points',
+  'locale', 'module', 'unit_id', 'unit_title', 'unit_level', 'unit_group', 'unit_topic', 'unit_themes', 'unit_description', 'unit_explanation', 'unit_points',
   'item_slug', 'text', 'translation', 'pronunciation', 'speech_text', 'note', 'speaker', 'speaker_gender',
   'gender', 'article', 'stress', 'pinyin', 'measure_word', 'consonant_class', 'obsolete',
   'image', 'image_alt',
@@ -21,6 +21,7 @@ export type CsvRow = Partial<Record<Column, string>>
 export const CSV_GUIDE: Partial<Record<Column, string>> = {
   locale: '언어 (예: fr-FR)', module: 'alphabet / grammar / vocabulary / sentences / dialogues', unit_id: '단원 ID (영문 소문자·숫자·하이픈, 예: fr-vocabulary-colors)',
   unit_title: '단원 제목 (단원의 첫 줄에만 적어도 돼요)', unit_level: 'A1~C2', unit_group: '묶음 이름 (예: HSK 1급, 비우면 레벨)',
+  unit_themes: `상황 테마, 쉼표로 여러 개 (${THEME_IDS.join(', ')})`,
   unit_explanation: '문법 설명. 문단은 빈 줄로 구분', unit_points: '핵심 정리. 한 줄에 하나', item_slug: '항목 ID 끝부분. 비우면 자동 생성',
   pinyin: '중국어 병음. 비우면 pronunciation을 사용', speaker_gender: 'male / female', gender: 'masculine / feminine / neuter (단어)',
 }
@@ -70,7 +71,7 @@ export function csvToRows(text: string): { rows: CsvRow[]; unknownColumns: strin
 
 // ---------- content → rows ----------
 
-function itemRow(locale: string, module: ModuleType, unit: Collection, item: LessonItem, first: boolean): CsvRow {
+function itemRow(locale: string, module: ModuleType, unit: Collection, item: LessonItem, first: boolean, themes?: readonly string[]): CsvRow {
   const details = (item.details ?? {}) as Record<string, unknown>
   const text = (value: unknown) => (typeof value === 'string' ? value : value === true ? 'true' : '')
   const row: CsvRow = {
@@ -88,7 +89,7 @@ function itemRow(locale: string, module: ModuleType, unit: Collection, item: Les
     row[`example${index + 1}_pronunciation` as Column] = example.pronunciation
   })
   if (first) Object.assign(row, {
-    unit_title: unit.title, unit_level: unit.level, unit_group: unit.group, unit_topic: unit.topic, unit_description: unit.description,
+    unit_title: unit.title, unit_level: unit.level, unit_group: unit.group, unit_topic: unit.topic, unit_themes: themes?.join(', '), unit_description: unit.description,
     unit_explanation: unit.explanation?.join('\n\n'), unit_points: unit.points?.join('\n'),
   })
   return row
@@ -98,7 +99,7 @@ export function contentToRows(config: LanguageConfig, units: Collection[]): CsvR
   const byId = new Map(units.map((unit) => [unit.id, unit]))
   return config.modules.flatMap((module) => module.units.flatMap((entry) => {
     const unit = byId.get(entry.id)
-    return unit ? unit.items.map((item, index) => itemRow(config.locale, module.type, unit, item, index === 0)) : []
+    return unit ? unit.items.map((item, index) => itemRow(config.locale, module.type, unit, item, index === 0, entry.themes)) : []
   }))
 }
 
@@ -249,7 +250,13 @@ export function planImport(rows: CsvRow[], configs: Map<string, LanguageConfig>,
       continue
     }
     const path = previousEntry?.path ?? `data/languages/${draft.locale}/${draft.module}/${draft.id.replace(new RegExp(`^[a-z]+-${draft.module}-`), '') || draft.id}.json`
+    // Themes live in the manifest; an empty column keeps the unit's current themes.
+    const themeText = first('unit_themes')
+    const themes = themeText ? themeText.split(/[,\s]+/).filter(Boolean) : previousEntry?.themes
+    const bad = themeText?.split(/[,\s]+/).filter((theme) => theme && !(THEME_IDS as readonly string[]).includes(theme))
+    if (bad?.length) { errors.push({ row: draft.rows[0].line, message: `${draft.id}: 알 수 없는 테마 ${bad.join(', ')}` }); continue }
     const entry = unitSchema.parse({ id: draft.id, title, level, ...optional2('group', first('unit_group')), ...optional2('topic', first('unit_topic')), ...optional2('description', first('unit_description')), path, count: parsed.data.items.length,
+      ...(themes?.length ? { themes } : {}),
       ...(draft.module === 'vocabulary' && exampleCount(parsed.data.items) ? { examples: exampleCount(parsed.data.items) } : {}) })
     if (!module) {
       module = { type: draft.module, ...MODULE_META[draft.module], units: [] }

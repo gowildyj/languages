@@ -1,13 +1,12 @@
 {
   "schemaVersion": 1,
-  "id": "ja-sentences-travel",
-  "title": "여행과 식당",
+  "id": "ja-sentences-essentials",
+  "title": "여행 필수 표현",
   "level": "A1",
-  "topic": "여행",
-  "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+  "description": "화장실·가격 묻기, 주문, 못 알아들었을 때처럼 여행에서 가장 먼저 쓰는 문장이에요.",
   "items": [
     {
-      "id": "ja-sentences-travel-toilet",
+      "id": "ja-sentences-essentials-toilet",
       "locale": "ja-JP",
       "type": "sentences",
       "level": "A1",
@@ -17,7 +16,7 @@
       "note": "どこ = 어디."
     },
     {
-      "id": "ja-sentences-travel-ikura",
+      "id": "ja-sentences-essentials-ikura",
       "locale": "ja-JP",
       "type": "sentences",
       "level": "A1",
@@ -26,7 +25,7 @@
       "pronunciation": "kore wa ikura desu ka"
     },
     {
-      "id": "ja-sentences-travel-coffee-please",
+      "id": "ja-sentences-essentials-coffee-please",
       "locale": "ja-JP",
       "type": "sentences",
       "level": "A1",
@@ -36,7 +35,7 @@
       "note": "〜をお願いします로 무엇이든 부탁할 수 있어요."
     },
     {
-      "id": "ja-sentences-travel-kaikei",
+      "id": "ja-sentences-essentials-kaikei",
       "locale": "ja-JP",
       "type": "sentences",
       "level": "A1",
@@ -45,7 +44,7 @@
       "pronunciation": "okaikei o onegai shimasu"
     },
     {
-      "id": "ja-sentences-travel-wakarimasen",
+      "id": "ja-sentences-essentials-wakarimasen",
       "locale": "ja-JP",
       "type": "sentences",
       "level": "A1",
@@ -54,7 +53,7 @@
       "pronunciation": "wakarimasen"
     },
     {
-      "id": "ja-sentences-travel-yukkuri",
+      "id": "ja-sentences-essentials-yukkuri",
       "locale": "ja-JP",
       "type": "sentences",
       "level": "A1",

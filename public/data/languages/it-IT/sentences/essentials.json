@@ -1,13 +1,12 @@
 {
   "schemaVersion": 1,
-  "id": "it-sentences-travel",
-  "title": "여행과 식당",
+  "id": "it-sentences-essentials",
+  "title": "여행 필수 표현",
   "level": "A1",
-  "topic": "여행",
-  "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+  "description": "화장실·가격 묻기, 주문, 못 알아들었을 때처럼 여행에서 가장 먼저 쓰는 문장이에요.",
   "items": [
     {
-      "id": "it-sentences-travel-bagno",
+      "id": "it-sentences-essentials-bagno",
       "locale": "it-IT",
       "type": "sentences",
       "level": "A1",
@@ -17,7 +16,7 @@
       "note": "Dov’è = Dove è."
     },
     {
-      "id": "it-sentences-travel-quanto",
+      "id": "it-sentences-essentials-quanto",
       "locale": "it-IT",
       "type": "sentences",
       "level": "A1",
@@ -27,7 +26,7 @@
       "note": "여러 개면 Quanto costano?"
     },
     {
-      "id": "it-sentences-travel-caffe-please",
+      "id": "it-sentences-essentials-caffe-please",
       "locale": "it-IT",
       "type": "sentences",
       "level": "A1",
@@ -36,7 +35,7 @@
       "pronunciation": "/uŋ kafˈfɛ per faˈvoːre/"
     },
     {
-      "id": "it-sentences-travel-conto",
+      "id": "it-sentences-essentials-conto",
       "locale": "it-IT",
       "type": "sentences",
       "level": "A1",
@@ -45,7 +44,7 @@
       "pronunciation": "/il ˈkonto per faˈvoːre/"
     },
     {
-      "id": "it-sentences-travel-non-capisco",
+      "id": "it-sentences-essentials-non-capisco",
       "locale": "it-IT",
       "type": "sentences",
       "level": "A1",
@@ -55,7 +54,7 @@
       "note": "동사 앞에 non을 붙여 부정해요."
     },
     {
-      "id": "it-sentences-travel-piano",
+      "id": "it-sentences-essentials-piano",
       "locale": "it-IT",
       "type": "sentences",
       "level": "A1",

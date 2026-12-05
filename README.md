@@ -80,10 +80,12 @@ npm run format-content
 
 ```
 public/data/languages.json                        언어 목록: locale, name, nativeName, flag, color?, greeting
-public/data/languages/<locale>/config.json        모듈과 단원 manifest(id, title, level, topic, description, path, count)
-public/data/languages/<locale>/<module>/<slug>.json  단원 파일: title, level, topic?, description?, explanation?, points?, items
+public/data/languages/<locale>/config.json        모듈과 단원 manifest(id, title, level, topic?, description, path, count, themes?)
+public/data/languages/<locale>/<module>/<slug>.json  단원 파일: title, level, topic?, description?, explanation?, points?, layout?, items
 public/media/flags/<flag>.svg                     원형 국기 (flag-icons, MIT)
 ```
+
+**레벨과 상황별 테마**: 단원마다 CEFR 레벨(A1 입문 …) 하나와, 상황별 테마 `themes`를 manifest에 적습니다. 테마는 모든 언어가 같은 목록(`src/types/content.ts`의 `THEME_IDS`)을 쓰고, 테마마다 일상·여행 중 어디에 속하는지 정해져 있습니다(`src/features/themes/meta.ts`). 한 단원이 여러 테마에 들어갈 수 있어 카페 대화는 일상 › 카페와 여행 › 카페에, 호텔 체크인은 여행 › 숙소에만 나옵니다. 언어 홈의 ‘상황별 학습’에서 테마를 고르면 그 테마의 단어·문장·회화를 레벨과 함께 모아 보고 한 번에 들을 수 있고, 각 모듈 목록에서도 테마로 걸러 볼 수 있습니다. 내용이 없는 테마는 보이지 않습니다.
 
 - 로케일은 `ll-CC` 형식이라 `pt-BR`, `pt-PT`처럼 같은 언어의 변형을 따로 등록할 수 있고, 국기도 데이터로 지정합니다. 코드 수정은 필요 없습니다.
 - 단원의 `group`(예: `HSK 1급`)을 지정하면 모듈 화면에서 레벨 대신 그 이름으로 묶입니다. 중국어 단어에는 HSK 1~3급(HSK 2.0 목록 기준) 단원이 있습니다.

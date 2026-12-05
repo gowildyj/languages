@@ -1,13 +1,12 @@
 {
   "schemaVersion": 1,
-  "id": "vi-sentences-travel",
-  "title": "여행과 식당",
+  "id": "vi-sentences-essentials",
+  "title": "여행 필수 표현",
   "level": "A1",
-  "topic": "여행",
-  "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+  "description": "화장실·가격 묻기, 주문, 못 알아들었을 때처럼 여행에서 가장 먼저 쓰는 문장이에요.",
   "items": [
     {
-      "id": "vi-sentences-travel-toilet",
+      "id": "vi-sentences-essentials-toilet",
       "locale": "vi-VN",
       "type": "sentences",
       "level": "A1",
@@ -15,7 +14,7 @@
       "translation": "화장실이 어디예요?"
     },
     {
-      "id": "vi-sentences-travel-bao-nhieu",
+      "id": "vi-sentences-essentials-bao-nhieu",
       "locale": "vi-VN",
       "type": "sentences",
       "level": "A1",
@@ -24,7 +23,7 @@
       "note": "bao nhiêu = 얼마나."
     },
     {
-      "id": "vi-sentences-travel-ca-phe",
+      "id": "vi-sentences-essentials-ca-phe",
       "locale": "vi-VN",
       "type": "sentences",
       "level": "A1",
@@ -32,7 +31,7 @@
       "translation": "커피 한 잔 주세요."
     },
     {
-      "id": "vi-sentences-travel-tinh-tien",
+      "id": "vi-sentences-essentials-tinh-tien",
       "locale": "vi-VN",
       "type": "sentences",
       "level": "A1",
@@ -41,7 +40,7 @@
       "note": "giúp tôi = 저를 도와."
     },
     {
-      "id": "vi-sentences-travel-khong-hieu",
+      "id": "vi-sentences-essentials-khong-hieu",
       "locale": "vi-VN",
       "type": "sentences",
       "level": "A1",
@@ -50,7 +49,7 @@
       "note": "동사 앞에 không을 붙여 부정해요."
     },
     {
-      "id": "vi-sentences-travel-cham",
+      "id": "vi-sentences-essentials-cham",
       "locale": "vi-VN",
       "type": "sentences",
       "level": "A1",

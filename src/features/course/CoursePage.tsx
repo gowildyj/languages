@@ -9,6 +9,7 @@ import { useProgress } from '../../hooks/stores.ts'
 import { unitMatcher, unitProgress, useLanguage } from '../../hooks/useLanguage.ts'
 import type { ModuleType } from '../../types/content.ts'
 import { MODULE_ICONS } from '../module/meta.ts'
+import { SituationThemes } from '../themes/SituationThemes.tsx'
 import { DailyGoal } from './DailyGoal.tsx'
 
 export function CoursePage() {
@@ -93,6 +94,8 @@ export function CoursePage() {
         </Link>
       </li>
     </ul>
+
+    <SituationThemes locale={locale} units={modules.flatMap((module) => module.units)} learned={heardSet} />
 
     <Link to={`/listen?locale=${locale}`} data-module="listening" className="press mt-6 flex items-center gap-4 p-4">
       <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-mod text-on-mod"><ListenIcon size={24} strokeWidth={2.3} /></span>
