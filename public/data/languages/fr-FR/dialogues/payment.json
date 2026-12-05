@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-payment",
+  "title": "비접촉 결제와 영수증",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "비접촉 결제와 영수증 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-payment-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ça fait dix-huit euros cinquante.",
+      "translation": "18유로 50센트입니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-payment-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Je peux payer sans contact ?",
+      "translation": "비접촉 결제할 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-payment-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, approchez votre carte du terminal.",
+      "translation": "네, 카드를 단말기에 가까이 대세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-payment-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ça a marché ?",
+      "translation": "결제됐나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-payment-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, c’est bon. Vous voulez le ticket ?",
+      "translation": "네, 됐어요. 영수증 필요하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-payment-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, s’il vous plaît.",
+      "translation": "네, 부탁합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

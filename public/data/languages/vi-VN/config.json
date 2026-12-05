@@ -264,6 +264,56 @@
           "description": "호이안 바구니배 투어 문의하기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/vi-VN/dialogues/tour.json",
           "count": 6
+        },
+        {
+          "id": "vi-dialogues-airport-baggage",
+          "title": "수하물 미도착 신고하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "수하물 미도착 신고하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/airport-baggage.json",
+          "count": 8
+        },
+        {
+          "id": "vi-dialogues-transport-change",
+          "title": "차량 기사에게 하차 장소 변경하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "교통",
+          "description": "차량 기사에게 하차 장소 변경하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/transport-change.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-hotel-problem",
+          "title": "온수 문제와 객실 변경 문의하기",
+          "level": "B2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "온수 문제와 객실 변경 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/hotel-problem.json",
+          "count": 8
+        },
+        {
+          "id": "vi-dialogues-payment",
+          "title": "QR 결제가 안 될 때 현금으로 내기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "통신·결제",
+          "description": "QR 결제가 안 될 때 현금으로 내기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/vi-VN/dialogues/payment.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-pharmacy",
+          "title": "약국에서 배가 불편하다고 설명하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "병원·응급상황",
+          "description": "약국에서 배가 불편하다고 설명하기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
+          "path": "data/languages/vi-VN/dialogues/pharmacy.json",
+          "count": 6
         }
       ]
     }

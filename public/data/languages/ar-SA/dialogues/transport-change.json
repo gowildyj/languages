@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-transport-change",
+  "title": "택시에서 중간에 잠깐 들르기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "택시에서 중간에 잠깐 들르기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-transport-change-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل نذهب مباشرة إلى الفندق؟",
+      "translation": "호텔로 바로 갈까요?",
+      "pronunciation": "hal nadhhab mubāsharatan ilā al-funduq?",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-transport-change-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل يمكن أن نتوقف عند صيدلية أولًا؟",
+      "translation": "먼저 약국에 들를 수 있을까요?",
+      "pronunciation": "hal yumkin an natawaqqaf ʿinda ṣaydaliyya awwalan?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-transport-change-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، هناك صيدلية في الطريق.",
+      "translation": "네, 가는 길에 약국이 있어요.",
+      "pronunciation": "naʿam, hunāka ṣaydaliyya fī aṭ-ṭarīq.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-transport-change-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ممتاز، أحتاج إلى خمس دقائق فقط.",
+      "translation": "좋아요, 5분만 필요해요.",
+      "pronunciation": "mumtāz, aḥtāj ilā khams daqāʾiq faqaṭ.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-transport-change-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، سأنتظركِ هنا.",
+      "translation": "네, 여기서 기다릴게요.",
+      "pronunciation": "ḥasanan, sa-antaẓiruki hunā.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-transport-change-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "شكرًا لك.",
+      "translation": "감사합니다.",
+      "pronunciation": "shukran laka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

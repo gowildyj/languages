@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-payment",
+  "title": "현금으로 결제하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "현금으로 결제하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-payment-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Son veintitrés euros con cincuenta.",
+      "translation": "23유로 50센트입니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-payment-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Puedo pagar en efectivo?",
+      "translation": "현금으로 결제할 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-payment-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, claro.",
+      "translation": "네, 물론이죠.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-payment-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Solo tengo un billete de cincuenta. ¿Tiene cambio?",
+      "translation": "50유로 지폐밖에 없어요. 거스름돈 있으세요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-payment-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, aquí tiene veintiséis con cincuenta.",
+      "translation": "네, 여기 26유로 50센트입니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-payment-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Gracias. ¿Me da el tique, por favor?",
+      "translation": "감사합니다. 영수증도 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

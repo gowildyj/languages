@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-payment",
+  "title": "알리페이 결제 QR 확인하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "알리페이 결제 QR 확인하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-payment-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "一共三十六块。",
+      "translation": "총 36위안입니다.",
+      "pronunciation": "yígòng sānshíliù kuài.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yígòng sānshíliù kuài."
+      }
+    },
+    {
+      "id": "zh-dialogues-payment-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "可以用支付宝吗？",
+      "translation": "알리페이로 결제할 수 있나요?",
+      "pronunciation": "kěyǐ yòng Zhīfùbǎo ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ yòng Zhīfùbǎo ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-payment-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "可以，您扫这个码就行。",
+      "translation": "네, 이 코드를 스캔하시면 돼요.",
+      "pronunciation": "kěyǐ, nín sǎo zhège mǎ jiù xíng.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, nín sǎo zhège mǎ jiù xíng."
+      }
+    },
+    {
+      "id": "zh-dialogues-payment-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我已经付了，您看一下。",
+      "translation": "이미 결제했어요. 확인해 주세요.",
+      "pronunciation": "wǒ yǐjīng fù le, nín kàn yíxià.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ yǐjīng fù le, nín kàn yíxià."
+      }
+    },
+    {
+      "id": "zh-dialogues-payment-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "收到了，谢谢。",
+      "translation": "확인됐습니다. 감사합니다.",
+      "pronunciation": "shōu dào le, xièxie.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shōu dào le, xièxie."
+      }
+    },
+    {
+      "id": "zh-dialogues-payment-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "能给我一张小票吗？",
+      "translation": "영수증 한 장 주실 수 있나요?",
+      "pronunciation": "néng gěi wǒ yì zhāng xiǎopiào ma?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "néng gěi wǒ yì zhāng xiǎopiào ma?"
+      }
+    }
+  ]
+}

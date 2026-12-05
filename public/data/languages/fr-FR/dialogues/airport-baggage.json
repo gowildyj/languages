@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-airport-baggage",
+  "title": "파손된 여행 가방 신고하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "파손된 여행 가방 신고하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-airport-baggage-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bonjour, quel est le problème ?",
+      "translation": "안녕하세요. 어떤 문제가 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-airport-baggage-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Une roue de ma valise est cassée. Je viens de la récupérer.",
+      "translation": "여행 가방 바퀴 하나가 부러졌어요. 방금 찾았어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-airport-baggage-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vous avez gardé l’étiquette du bagage ?",
+      "translation": "수하물표를 가지고 계세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-airport-baggage-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, et j’ai pris des photos des dégâts.",
+      "translation": "네, 파손된 부분 사진도 찍었어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-airport-baggage-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Très bien. Je vais enregistrer votre déclaration.",
+      "translation": "좋습니다. 신고를 접수하겠습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-airport-baggage-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Est-ce que je dois faire réparer la valise moi-même ?",
+      "translation": "제가 직접 가방을 수리해야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-airport-baggage-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Attendez les instructions de la compagnie avant de la faire réparer.",
+      "translation": "수리하기 전에 항공사의 안내를 기다려 주세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-airport-baggage-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "D’accord. Puis-je avoir une copie de la déclaration ?",
+      "translation": "알겠습니다. 신고서 사본을 받을 수 있을까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

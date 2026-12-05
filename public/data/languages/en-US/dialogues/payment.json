@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-payment",
+  "title": "카드 결제가 되지 않을 때",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "카드 결제가 되지 않을 때 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-payment-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Your card didn't go through.",
+      "translation": "카드 결제가 되지 않았어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-payment-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Can I try tapping it again?",
+      "translation": "다시 태그해 봐도 될까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-payment-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sure. If that doesn't work, try inserting it.",
+      "translation": "네. 그래도 안 되면 카드를 꽂아 보세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-payment-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Okay, let me try.",
+      "translation": "네, 해 볼게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-payment-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "It went through this time.",
+      "translation": "이번에는 결제됐어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-payment-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Great. Could I have a receipt, please?",
+      "translation": "좋아요. 영수증 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

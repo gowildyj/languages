@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-payment",
+  "title": "카페에서 카드로 결제하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "카페에서 카드로 결제하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-payment-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sono quattro euro e cinquanta.",
+      "translation": "4유로 50센트입니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-payment-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Posso pagare con la carta?",
+      "translation": "카드로 결제할 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-payment-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Certo, avvicini la carta al POS.",
+      "translation": "네, 카드를 단말기에 가까이 대세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-payment-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Devo inserire il PIN?",
+      "translation": "비밀번호를 입력해야 하나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-payment-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No, è già andato a buon fine.",
+      "translation": "아니요, 이미 결제됐어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-payment-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Perfetto. Lo scontrino, per favore.",
+      "translation": "좋아요. 영수증 부탁드립니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

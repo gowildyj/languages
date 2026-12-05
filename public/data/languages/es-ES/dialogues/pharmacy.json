@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-pharmacy",
+  "title": "약국에서 벌레 물린 곳 보여 주기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "약국에서 벌레 물린 곳 보여 주기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
+  "items": [
+    {
+      "id": "es-dialogues-pharmacy-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hola, ¿en qué puedo ayudarla?",
+      "translation": "안녕하세요. 무엇을 도와드릴까요?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-pharmacy-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Me han picado varios mosquitos y me pica mucho la pierna.",
+      "translation": "모기에 여러 번 물려서 다리가 많이 가려워요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-pharmacy-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Desde cuándo le pasa?",
+      "translation": "언제부터 그랬나요?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-pharmacy-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Desde anoche.",
+      "translation": "어젯밤부터요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-pharmacy-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Tiene alguna alergia a medicamentos?",
+      "translation": "약물 알레르기가 있으세요?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-pharmacy-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Que yo sepa, no. ¿Qué me recomienda?",
+      "translation": "제가 알기로는 없어요. 무엇을 추천하시나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

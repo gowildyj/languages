@@ -246,6 +246,56 @@
           "description": "가이드 투어 언어와 시간 확인하기 상황에서 실제로 주고받는 표현을 익혀요. 현대 표준 아랍어(MSA) 학습용 대화예요.",
           "path": "data/languages/ar-SA/dialogues/tour.json",
           "count": 6
+        },
+        {
+          "id": "ar-dialogues-airport-baggage",
+          "title": "도착하지 않은 수하물 신고하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "도착하지 않은 수하물 신고하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/airport-baggage.json",
+          "count": 8
+        },
+        {
+          "id": "ar-dialogues-transport-change",
+          "title": "택시에서 중간에 잠깐 들르기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "교통",
+          "description": "택시에서 중간에 잠깐 들르기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/transport-change.json",
+          "count": 6
+        },
+        {
+          "id": "ar-dialogues-hotel-problem",
+          "title": "객실 에어컨 고장 해결하기",
+          "level": "B2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "객실 에어컨 고장 해결하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/hotel-problem.json",
+          "count": 8
+        },
+        {
+          "id": "ar-dialogues-payment",
+          "title": "카드와 현금 결제 문의하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "통신·결제",
+          "description": "카드와 현금 결제 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/payment.json",
+          "count": 6
+        },
+        {
+          "id": "ar-dialogues-pharmacy",
+          "title": "약국에서 피부 증상 상담하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "병원·응급상황",
+          "description": "약국에서 피부 증상 상담하기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/pharmacy.json",
+          "count": 6
         }
       ]
     }

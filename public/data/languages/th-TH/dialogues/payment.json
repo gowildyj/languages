@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-payment",
+  "title": "야시장에서 현금과 QR 결제 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "야시장에서 현금과 QR 결제 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-payment-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ทั้งหมดหนึ่งร้อยยี่สิบบาทครับ",
+      "translation": "총 120바트입니다.",
+      "pronunciation": "tháng-mòt nʉ̀ng rɔ́ɔi yîi-sìp bàat khráp",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-payment-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "สแกนจ่ายได้ไหมคะ",
+      "translation": "스캔 결제할 수 있나요?",
+      "pronunciation": "sà-kɛɛn jàai dâi mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-payment-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ สแกนตรงนี้เลย",
+      "translation": "네, 여기를 스캔하세요.",
+      "pronunciation": "dâi khráp, sà-kɛɛn dtrong níi loei",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-payment-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "สแกนไม่ได้ค่ะ จ่ายเงินสดแทนได้ไหมคะ",
+      "translation": "스캔이 안 돼요. 대신 현금으로 내도 될까요?",
+      "pronunciation": "sà-kɛɛn mâi dâi khâ, jàai ngoen sòt thɛɛn dâi mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-payment-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ ไม่มีปัญหา",
+      "translation": "네, 문제없어요.",
+      "pronunciation": "dâi khráp, mâi mii bpan-hǎa",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-payment-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "นี่ค่ะ ขอบคุณค่ะ",
+      "translation": "여기 있습니다. 감사합니다.",
+      "pronunciation": "nîi khâ, khɔ̀ɔp-khun khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-transport-change",
+  "title": "버스를 잘못 탔을 때",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "버스를 잘못 탔을 때 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-transport-change-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hola, ¿adónde va?",
+      "translation": "안녕하세요. 어디로 가세요?",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-transport-change-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "A la estación de autobuses. ¿Este autobús pasa por allí?",
+      "translation": "버스터미널이요. 이 버스가 그곳을 지나가나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-transport-change-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No, tiene que coger el doce.",
+      "translation": "아니요, 12번 버스를 타셔야 해요.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-transport-change-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Dónde me bajo entonces?",
+      "translation": "그럼 어디서 내려야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-transport-change-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "En la próxima parada. Allí puede cambiar.",
+      "translation": "다음 정류장에서요. 거기서 갈아타시면 돼요.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-transport-change-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vale, muchas gracias.",
+      "translation": "알겠습니다. 정말 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

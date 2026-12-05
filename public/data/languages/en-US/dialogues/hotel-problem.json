@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-hotel-problem",
+  "title": "소음 때문에 조용한 방으로 변경하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "소음 때문에 조용한 방으로 변경하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-hotel-problem-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Front desk. How may I help you?",
+      "translation": "프런트입니다. 무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-problem-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "I'm in room 412. There's a lot of noise coming from the street, and I haven't been able to sleep.",
+      "translation": "412호인데요. 길에서 소음이 많이 들려서 잠을 못 잤어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-hotel-problem-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "I'm sorry about that. Have you tried closing the window?",
+      "translation": "죄송합니다. 창문을 닫아 보셨나요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-problem-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "It's already closed. Would it be possible to move to a room away from the street?",
+      "translation": "이미 닫혀 있어요. 도로에서 떨어진 객실로 옮길 수 있을까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-hotel-problem-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "I have a room facing the courtyard, but it has two double beds.",
+      "translation": "안뜰 쪽 객실이 있는데 더블 침대 두 개가 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-problem-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "That's fine as long as there's no additional charge.",
+      "translation": "추가 요금만 없다면 괜찮아요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-hotel-problem-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "There won't be. We can have someone help you move your luggage.",
+      "translation": "추가 요금은 없습니다. 직원이 짐 옮기는 것을 도와드릴 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-problem-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "I appreciate it. I'll pack my things now.",
+      "translation": "감사합니다. 지금 짐을 챙길게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

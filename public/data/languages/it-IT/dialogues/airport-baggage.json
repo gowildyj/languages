@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-airport-baggage",
+  "title": "여행 가방이 도착하지 않았을 때",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "여행 가방이 도착하지 않았을 때 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-airport-baggage-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Buonasera, come posso aiutarla?",
+      "translation": "안녕하세요. 무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-airport-baggage-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Il mio bagaglio non è arrivato. Il nastro è già fermo.",
+      "translation": "제 짐이 도착하지 않았어요. 벨트가 이미 멈췄어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-airport-baggage-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ha lo scontrino del bagaglio?",
+      "translation": "수하물표를 가지고 계세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-airport-baggage-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, eccolo. La valigia è grigia, con un nastro verde.",
+      "translation": "네, 여기요. 초록색 끈이 달린 회색 가방이에요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-airport-baggage-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Le faccio una pratica di smarrimento. Dove alloggia?",
+      "translation": "분실 신고를 접수해 드릴게요. 어디에 묵으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-airport-baggage-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "In un albergo vicino alla stazione. Posso darLe l’indirizzo?",
+      "translation": "기차역 근처 호텔이요. 주소를 알려 드릴까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-airport-baggage-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, e anche un numero di telefono.",
+      "translation": "네, 전화번호도 부탁드립니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-airport-baggage-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Grazie. Mi dà il numero della pratica?",
+      "translation": "감사합니다. 접수 번호를 알려 주시겠어요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

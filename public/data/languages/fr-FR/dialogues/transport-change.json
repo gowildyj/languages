@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-transport-change",
+  "title": "기차가 취소되었을 때 다음 열차 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "기차가 취소되었을 때 다음 열차 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-transport-change-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, vous avez un billet pour Lyon ?",
+      "translation": "안녕하세요. 리옹행 기차표가 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-transport-change-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, mon train est annulé. Quand part le prochain ?",
+      "translation": "네, 제 기차가 취소됐어요. 다음 열차는 언제 출발하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-transport-change-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Il y en a un à quinze heures dix.",
+      "translation": "오후 3시 10분에 한 대 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-transport-change-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Je peux prendre ce train avec mon billet ?",
+      "translation": "이 표로 그 기차를 탈 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-transport-change-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Il faut d’abord modifier votre réservation au guichet.",
+      "translation": "먼저 창구에서 예약을 변경하셔야 해요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-transport-change-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "D’accord, merci pour votre aide.",
+      "translation": "알겠습니다. 도와주셔서 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

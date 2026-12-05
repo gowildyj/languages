@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-payment",
+  "title": "편의점에서 교통카드로 결제하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "통신·결제",
+  "description": "편의점에서 교통카드로 결제하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-payment-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "合計で六百八十円です。",
+      "translation": "총 680엔입니다.",
+      "pronunciation": "gōkei de roppyaku hachijū en desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-payment-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Suicaで払えますか。",
+      "translation": "스이카로 결제할 수 있나요?",
+      "pronunciation": "suika de haraemasu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-payment-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、こちらにタッチしてください。",
+      "translation": "네, 여기에 태그해 주세요.",
+      "pronunciation": "hai, kochira ni tatchi shite kudasai.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-payment-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "これで大丈夫ですか。",
+      "translation": "이렇게 하면 되나요?",
+      "pronunciation": "kore de daijōbu desu ka.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-payment-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、お支払い完了です。",
+      "translation": "네, 결제가 완료됐습니다.",
+      "pronunciation": "hai, oshiharai kanryō desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-payment-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "レシートもお願いします。",
+      "translation": "영수증도 부탁드려요.",
+      "pronunciation": "reshīto mo onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

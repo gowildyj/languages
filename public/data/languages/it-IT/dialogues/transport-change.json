@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-transport-change",
+  "title": "기차표 변경 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "기차표 변경 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-transport-change-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buongiorno, mi dica.",
+      "translation": "안녕하세요. 말씀하세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-transport-change-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ho perso il treno per Bologna. Posso cambiare il biglietto?",
+      "translation": "볼로냐행 기차를 놓쳤어요. 표를 변경할 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-transport-change-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dipende dal tipo di biglietto. Me lo fa vedere?",
+      "translation": "승차권 종류에 따라 달라요. 보여 주시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-transport-change-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Certo, eccolo sul telefono.",
+      "translation": "네, 휴대폰에 있어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-transport-change-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Con questa tariffa serve un nuovo biglietto.",
+      "translation": "이 요금제는 새 표를 구매해야 해요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-transport-change-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Capisco. A che ora parte il prossimo treno?",
+      "translation": "알겠습니다. 다음 기차는 몇 시에 출발하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

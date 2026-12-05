@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-hotel-problem",
+  "title": "난방이 안 돼 객실 변경 요청하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "난방이 안 돼 객실 변경 요청하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-hotel-problem-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "您好，前台，请问有什么可以帮您？",
+      "translation": "안녕하세요, 프런트입니다. 무엇을 도와드릴까요?",
+      "pronunciation": "nín hǎo, qiántái, qǐngwèn yǒu shénme kěyǐ bāng nín?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, qiántái, qǐngwèn yǒu shénme kěyǐ bāng nín?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-problem-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "我住在六零八，房间的空调开了半天还是不暖和。",
+      "translation": "608호인데 에어컨을 한참 켜 놔도 방이 따뜻해지지 않아요.",
+      "pronunciation": "wǒ zhù zài liù líng bā, fángjiān de kōngtiáo kāi le bàntiān háishi bù nuǎnhuo.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ zhù zài liù líng bā, fángjiān de kōngtiáo kāi le bàntiān háishi bù nuǎnhuo."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-problem-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "您确认一下是不是调到制热模式了？",
+      "translation": "난방 모드로 설정했는지 확인해 주시겠어요?",
+      "pronunciation": "nín quèrèn yíxià shì bu shì tiáo dào zhìrè móshì le?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín quèrèn yíxià shì bu shì tiáo dào zhìrè móshì le?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-problem-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "已经调好了，温度也调高了，但吹出来的还是冷风。",
+      "translation": "이미 설정했고 온도도 올렸는데 여전히 찬바람이 나와요.",
+      "pronunciation": "yǐjīng tiáo hǎo le, wēndù yě tiáo gāo le, dàn chuī chūlai de háishi lěngfēng.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǐjīng tiáo hǎo le, wēndù yě tiáo gāo le, dàn chuī chūlai de háishi lěngfēng."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-problem-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "不好意思，我马上安排人过去检查。",
+      "translation": "죄송합니다. 바로 직원을 보내 점검하도록 할게요.",
+      "pronunciation": "bù hǎoyìsi, wǒ mǎshàng ānpái rén guòqu jiǎnchá.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bù hǎoyìsi, wǒ mǎshàng ānpái rén guòqu jiǎnchá."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-problem-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "如果今晚修不好，能不能帮我换一间房？",
+      "translation": "오늘 밤에 수리할 수 없다면 방을 바꿔 주실 수 있을까요?",
+      "pronunciation": "rúguǒ jīnwǎn xiū bu hǎo, néng bu néng bāng wǒ huàn yì jiān fáng?",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rúguǒ jīnwǎn xiū bu hǎo, néng bu néng bāng wǒ huàn yì jiān fáng?"
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-problem-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "可以的，我们还有同房型的空房，不需要补差价。",
+      "translation": "가능합니다. 같은 객실 유형의 빈방이 있어서 차액을 내실 필요가 없어요.",
+      "pronunciation": "kěyǐ de, wǒmen hái yǒu tóng fángxíng de kōngfáng, bù xūyào bǔ chājià.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ de, wǒmen hái yǒu tóng fángxíng de kōngfáng, bù xūyào bǔ chājià."
+      }
+    },
+    {
+      "id": "zh-dialogues-hotel-problem-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "那太好了，我先在房间等一会儿。",
+      "translation": "정말 다행이네요. 일단 방에서 잠깐 기다릴게요.",
+      "pronunciation": "nà tài hǎo le, wǒ xiān zài fángjiān děng yíhuìr.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà tài hǎo le, wǒ xiān zài fángjiān děng yíhuìr."
+      }
+    }
+  ]
+}

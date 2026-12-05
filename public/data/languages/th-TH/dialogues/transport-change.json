@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-transport-change",
+  "title": "택시에서 편의점에 들르기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "택시에서 편의점에 들르기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-transport-change-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ไปโรงแรมเลยไหมครับ",
+      "translation": "호텔로 바로 갈까요?",
+      "pronunciation": "pai roong-rɛɛm loei mǎi khráp",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-transport-change-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "แวะร้านสะดวกซื้อก่อนสักครู่ได้ไหมคะ",
+      "translation": "먼저 편의점에 잠깐 들를 수 있을까요?",
+      "pronunciation": "wɛ́ ráan sà-dùak-sʉ́ʉ kɔ̀ɔn sàk khrûu dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-transport-change-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ ข้างหน้ามีร้านหนึ่ง",
+      "translation": "네, 앞에 가게가 하나 있어요.",
+      "pronunciation": "dâi khráp, khâang nâa mii ráan nʉ̀ng",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-transport-change-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอเวลาห้านาทีค่ะ",
+      "translation": "5분만 주세요.",
+      "pronunciation": "khɔ̌ɔ wee-laa hâa naa-thii khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-transport-change-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ครับ ผมจะรอตรงนี้",
+      "translation": "네, 여기서 기다릴게요.",
+      "pronunciation": "khráp, phǒm jà rɔɔ dtrong níi",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-transport-change-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอบคุณมากค่ะ",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "khɔ̀ɔp-khun mâak khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

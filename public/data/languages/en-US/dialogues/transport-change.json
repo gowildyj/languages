@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-transport-change",
+  "title": "차량에 경유지 추가하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "차량에 경유지 추가하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-transport-change-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Are we going straight to the hotel?",
+      "translation": "호텔로 바로 가나요?",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-transport-change-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Could we stop at a grocery store first?",
+      "translation": "먼저 식료품점에 들를 수 있을까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-transport-change-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sure. Can you add the stop in the app?",
+      "translation": "네. 앱에 경유지를 추가해 주실 수 있나요?",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-transport-change-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Okay, I've added it.",
+      "translation": "네, 추가했어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-transport-change-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "How long do you need there?",
+      "translation": "거기서 얼마나 필요하세요?",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-transport-change-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "About ten minutes, thanks.",
+      "translation": "10분 정도요. 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

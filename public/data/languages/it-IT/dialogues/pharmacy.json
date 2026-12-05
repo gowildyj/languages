@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-pharmacy",
+  "title": "많이 걸어 발에 물집이 생겼을 때",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "많이 걸어 발에 물집이 생겼을 때 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
+  "items": [
+    {
+      "id": "it-dialogues-pharmacy-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buongiorno, come posso aiutarla?",
+      "translation": "안녕하세요. 무엇을 도와드릴까요?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-pharmacy-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ho una vescica sul tallone. Ho camminato molto oggi.",
+      "translation": "발뒤꿈치에 물집이 생겼어요. 오늘 많이 걸었거든요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-pharmacy-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "La vescica è già scoppiata?",
+      "translation": "물집이 이미 터졌나요?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-pharmacy-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No, è ancora chiusa.",
+      "translation": "아니요, 아직 터지지 않았어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-pharmacy-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ha bisogno di un cerotto adatto alle vesciche?",
+      "translation": "물집용 밴드가 필요하신가요?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-pharmacy-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, mi può mostrare quelli che ha?",
+      "translation": "네, 어떤 제품이 있는지 보여 주시겠어요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

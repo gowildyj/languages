@@ -264,6 +264,56 @@
           "description": "마사지 강도 조절 부탁하기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/th-TH/dialogues/tour.json",
           "count": 6
+        },
+        {
+          "id": "th-dialogues-airport-baggage",
+          "title": "여행 가방이 나오지 않을 때",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "여행 가방이 나오지 않을 때 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/airport-baggage.json",
+          "count": 8
+        },
+        {
+          "id": "th-dialogues-transport-change",
+          "title": "택시에서 편의점에 들르기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "교통",
+          "description": "택시에서 편의점에 들르기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/transport-change.json",
+          "count": 6
+        },
+        {
+          "id": "th-dialogues-hotel-problem",
+          "title": "에어컨에서 물이 떨어질 때",
+          "level": "B2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "에어컨에서 물이 떨어질 때 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/hotel-problem.json",
+          "count": 8
+        },
+        {
+          "id": "th-dialogues-payment",
+          "title": "야시장에서 현금과 QR 결제 문의하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "통신·결제",
+          "description": "야시장에서 현금과 QR 결제 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/th-TH/dialogues/payment.json",
+          "count": 6
+        },
+        {
+          "id": "th-dialogues-pharmacy",
+          "title": "약국에서 모기 물린 곳 문의하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "병원·응급상황",
+          "description": "약국에서 모기 물린 곳 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
+          "path": "data/languages/th-TH/dialogues/pharmacy.json",
+          "count": 6
         }
       ]
     }

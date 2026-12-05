@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-pharmacy",
+  "title": "약국에서 목 통증 설명하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "병원·응급상황",
+  "description": "약국에서 목 통증 설명하기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-pharmacy-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Здравствуйте, чем могу помочь?",
+      "translation": "안녕하세요. 무엇을 도와드릴까요?",
+      "pronunciation": "zdrástvuyte, chem magú pamóch'?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-pharmacy-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "У меня со вчерашнего дня болит горло.",
+      "translation": "어제부터 목이 아파요.",
+      "pronunciation": "u menyá sa vcheráshneva dnya balít górla.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-pharmacy-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Температура есть?",
+      "translation": "열은 있으세요?",
+      "pronunciation": "temperatúra yest'?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-pharmacy-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Кажется, нет.",
+      "translation": "없는 것 같아요.",
+      "pronunciation": "kázhetsya, nyet.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-pharmacy-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вы сейчас принимаете какие-нибудь лекарства?",
+      "translation": "현재 복용하고 있는 약이 있나요?",
+      "pronunciation": "vy seychás prinimáyete kakíye-nibut' lekárstva?",
+      "speaker": "약사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-pharmacy-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Нет. Что вы можете посоветовать?",
+      "translation": "아니요. 무엇을 추천하시나요?",
+      "pronunciation": "nyet. shto vy mózhete pasavétavat'?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-airport-baggage",
+  "title": "수하물 파손 신고하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "수하물 파손 신고하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-airport-baggage-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "どうなさいましたか。",
+      "translation": "무슨 일이 있으세요?",
+      "pronunciation": "dō nasaimashita ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-airport-baggage-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "受け取ったスーツケースの車輪が壊れています。",
+      "translation": "받은 여행 가방의 바퀴가 망가져 있어요.",
+      "pronunciation": "uketotta sūtsukēsu no sharin ga kowarete imasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-airport-baggage-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "手荷物の引換証はお持ちですか。",
+      "translation": "수하물표를 가지고 계세요?",
+      "pronunciation": "tenimotsu no hikikaeshō wa omochi desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-airport-baggage-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい、こちらです。写真も撮りました。",
+      "translation": "네, 여기 있습니다. 사진도 찍었어요.",
+      "pronunciation": "hai, kochira desu. shashin mo torimashita.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-airport-baggage-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "確認いたしますので、少々お待ちください。",
+      "translation": "확인하겠습니다. 잠시만 기다려 주세요.",
+      "pronunciation": "kakunin itashimasu node, shōshō omachi kudasai.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-airport-baggage-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "修理の手続きはどうすればいいですか。",
+      "translation": "수리 절차는 어떻게 하면 되나요?",
+      "pronunciation": "shūri no tetsuzuki wa dō sureba ii desu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-airport-baggage-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "まずは破損の報告書を作成いたします。",
+      "translation": "먼저 파손 신고서를 작성하겠습니다.",
+      "pronunciation": "mazu wa hason no hōkokusho o sakusei itashimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-airport-baggage-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "その控えもいただけますか。",
+      "translation": "그 사본도 받을 수 있을까요?",
+      "pronunciation": "sono hikae mo itadakemasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

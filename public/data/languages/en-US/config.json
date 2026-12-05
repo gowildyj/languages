@@ -255,6 +255,56 @@
           "description": "박물관 입장 시간 변경하기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/en-US/dialogues/tour.json",
           "count": 6
+        },
+        {
+          "id": "en-dialogues-airport-baggage",
+          "title": "도착한 수하물이 나오지 않을 때",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "도착한 수하물이 나오지 않을 때 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/airport-baggage.json",
+          "count": 8
+        },
+        {
+          "id": "en-dialogues-transport-change",
+          "title": "차량에 경유지 추가하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "교통",
+          "description": "차량에 경유지 추가하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/transport-change.json",
+          "count": 6
+        },
+        {
+          "id": "en-dialogues-hotel-problem",
+          "title": "소음 때문에 조용한 방으로 변경하기",
+          "level": "B2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "소음 때문에 조용한 방으로 변경하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/hotel-problem.json",
+          "count": 8
+        },
+        {
+          "id": "en-dialogues-payment",
+          "title": "카드 결제가 되지 않을 때",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "통신·결제",
+          "description": "카드 결제가 되지 않을 때 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/en-US/dialogues/payment.json",
+          "count": 6
+        },
+        {
+          "id": "en-dialogues-pharmacy",
+          "title": "약국에서 감기 증상 설명하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "병원·응급상황",
+          "description": "약국에서 감기 증상 설명하기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
+          "path": "data/languages/en-US/dialogues/pharmacy.json",
+          "count": 6
         }
       ]
     }

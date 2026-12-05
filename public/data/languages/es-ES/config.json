@@ -255,6 +255,56 @@
           "description": "관광지 입장권 매진 시 대안 찾기 상황에서 실제로 주고받는 표현을 익혀요.",
           "path": "data/languages/es-ES/dialogues/tour.json",
           "count": 6
+        },
+        {
+          "id": "es-dialogues-airport-baggage",
+          "title": "수하물 지연 신고하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "수하물 지연 신고하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/airport-baggage.json",
+          "count": 8
+        },
+        {
+          "id": "es-dialogues-transport-change",
+          "title": "버스를 잘못 탔을 때",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "교통",
+          "description": "버스를 잘못 탔을 때 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/transport-change.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-hotel-problem",
+          "title": "예약한 객실 유형과 다를 때",
+          "level": "B2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "예약한 객실 유형과 다를 때 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/hotel-problem.json",
+          "count": 8
+        },
+        {
+          "id": "es-dialogues-payment",
+          "title": "현금으로 결제하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "통신·결제",
+          "description": "현금으로 결제하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+          "path": "data/languages/es-ES/dialogues/payment.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-pharmacy",
+          "title": "약국에서 벌레 물린 곳 보여 주기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "병원·응급상황",
+          "description": "약국에서 벌레 물린 곳 보여 주기 상황에서 실제로 주고받는 표현을 익혀요. 증상 설명 및 전문가에게 문의하는 학습용 대화예요.",
+          "path": "data/languages/es-ES/dialogues/pharmacy.json",
+          "count": 6
         }
       ]
     }

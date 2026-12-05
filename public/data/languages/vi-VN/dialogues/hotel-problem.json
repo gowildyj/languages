@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-hotel-problem",
+  "title": "온수 문제와 객실 변경 문의하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "온수 문제와 객실 변경 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-hotel-problem-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Lễ tân xin nghe ạ.",
+      "translation": "프런트입니다. 말씀하세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-hotel-problem-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Tôi ở phòng 408. Vòi sen không có nước nóng.",
+      "translation": "408호인데 샤워기에서 온수가 안 나와요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-hotel-problem-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Chị đã mở nước được vài phút chưa ạ?",
+      "translation": "물을 몇 분 동안 틀어 보셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-hotel-problem-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Rồi, tôi đã đợi khá lâu nhưng nước vẫn lạnh.",
+      "translation": "네, 꽤 오래 기다렸지만 계속 찬물만 나와요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-hotel-problem-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Tôi sẽ cho nhân viên kỹ thuật lên kiểm tra ngay.",
+      "translation": "기술 직원을 바로 보내 확인하도록 할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-hotel-problem-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Nếu tối nay không sửa được thì tôi có thể đổi phòng không?",
+      "translation": "오늘 밤에 수리할 수 없으면 객실을 바꿀 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-hotel-problem-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Dạ được. Bên tôi còn phòng cùng loại, không phải trả thêm phí.",
+      "translation": "네. 같은 유형의 객실이 남아 있고 추가 요금은 없어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-hotel-problem-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Vậy tốt quá. Tôi sẽ đợi ở phòng.",
+      "translation": "정말 좋네요. 객실에서 기다릴게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

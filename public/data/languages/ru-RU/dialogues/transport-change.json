@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-transport-change",
+  "title": "택시에서 하차 장소 변경하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "택시에서 하차 장소 변경하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-transport-change-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Мы почти приехали.",
+      "translation": "거의 도착했어요.",
+      "pronunciation": "my pachtí priyékhali.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-transport-change-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Можно остановиться чуть дальше, у аптеки?",
+      "translation": "조금 더 가서 약국 앞에 세워 주시겠어요?",
+      "pronunciation": "mózhna astanavít'sya chut' dál'she, u aptéki?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-transport-change-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, там есть место для остановки.",
+      "translation": "네, 거기에 정차할 자리가 있어요.",
+      "pronunciation": "da, tam yest' mésta dlya astanóvki.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-transport-change-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Отлично, мне здесь удобно выйти.",
+      "translation": "좋아요. 여기서 내리면 편해요.",
+      "pronunciation": "atlíchna, mnye zdes' udóbna výyti.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-transport-change-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Приехали. Не забудьте вещи.",
+      "translation": "도착했어요. 물건 잊지 마세요.",
+      "pronunciation": "priyékhali. ne zabúd'te véshchi.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-transport-change-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Спасибо, хорошего дня!",
+      "translation": "감사합니다. 좋은 하루 되세요!",
+      "pronunciation": "spasíba, kharósheva dnya!",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

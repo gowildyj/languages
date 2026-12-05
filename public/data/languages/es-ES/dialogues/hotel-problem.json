@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-hotel-problem",
+  "title": "예약한 객실 유형과 다를 때",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "예약한 객실 유형과 다를 때 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-hotel-problem-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Buenas tardes, recepción. Dígame.",
+      "translation": "안녕하세요, 프런트입니다. 말씀하세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hotel-problem-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Acabo de subir a la habitación, pero solo hay una cama. Había reservado dos camas individuales.",
+      "translation": "방에 방금 올라왔는데 침대가 하나뿐이에요. 싱글 침대 두 개를 예약했거든요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-hotel-problem-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Lo siento. ¿Me permite comprobar la reserva?",
+      "translation": "죄송합니다. 예약을 확인해도 될까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hotel-problem-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Claro. En la confirmación aparece una habitación con dos camas.",
+      "translation": "네. 예약 확인서에 침대 두 개가 있는 객실로 되어 있어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-hotel-problem-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Tiene razón. Ahora mismo estamos preparando otra habitación.",
+      "translation": "말씀하신 게 맞습니다. 지금 다른 객실을 준비 중이에요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hotel-problem-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "¿Cuánto tendremos que esperar? Llevamos todo el día viajando.",
+      "translation": "얼마나 기다려야 할까요? 하루 종일 이동했거든요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-hotel-problem-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Unos veinte minutos. Pueden dejar las maletas aquí mientras tanto.",
+      "translation": "20분 정도요. 그동안 짐을 여기에 두셔도 됩니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-hotel-problem-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "De acuerdo, siempre que sea la habitación que reservamos.",
+      "translation": "알겠습니다. 저희가 예약한 유형의 객실이면 괜찮아요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-transport-change",
+  "title": "차량 기사에게 하차 장소 변경하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "차량 기사에게 하차 장소 변경하기 상황에서 실제로 주고받는 표현을 익혀요. 시간·비용·처리 조건은 학습용 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-transport-change-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị muốn xuống ở cổng chính phải không?",
+      "translation": "정문에서 내리실 거죠?",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-transport-change-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Anh cho tôi xuống ở cửa bên kia được không?",
+      "translation": "저쪽 입구에서 내려 주실 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-transport-change-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Được, nhưng phải vòng qua bên kia đường.",
+      "translation": "가능해요. 그런데 도로 건너편으로 돌아가야 해요.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-transport-change-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vậy anh dừng ở chỗ nào tiện là được.",
+      "translation": "그러면 편한 곳에 세워 주시면 돼요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-transport-change-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị xuống ở đây nhé.",
+      "translation": "여기서 내리세요.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-transport-change-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng, cảm ơn anh.",
+      "translation": "네, 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}
