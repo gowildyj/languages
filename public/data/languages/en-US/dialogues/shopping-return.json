@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-shopping-return",
+  "title": "구매한 운동화 사이즈 교환하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "구매한 운동화 사이즈 교환하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "en-dialogues-shopping-return-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hi, what can I do for you?",
+      "translation": "안녕하세요, 무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-shopping-return-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I bought these sneakers yesterday, but they're too small.",
+      "translation": "어제 이 운동화를 샀는데 너무 작아요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-shopping-return-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Do you have your receipt?",
+      "translation": "영수증이 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-shopping-return-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes. Can I exchange them for a size eight?",
+      "translation": "네. 8 사이즈로 교환할 수 있을까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-shopping-return-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sure, let me check our stock.",
+      "translation": "네, 재고를 확인해 볼게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-shopping-return-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Thanks. I'd like the same color.",
+      "translation": "감사합니다. 같은 색상으로 원해요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

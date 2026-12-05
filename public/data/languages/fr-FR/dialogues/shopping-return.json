@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-shopping-return",
+  "title": "스웨터를 다른 색상으로 교환하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "스웨터를 다른 색상으로 교환하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "fr-dialogues-shopping-return-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bonjour, je peux vous aider ?",
+      "translation": "안녕하세요, 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-shopping-return-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "J'ai acheté ce pull hier. Je voudrais l'échanger contre le bleu.",
+      "translation": "어제 이 스웨터를 샀어요. 파란색으로 교환하고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-shopping-return-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vous avez le ticket de caisse ?",
+      "translation": "영수증이 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-shopping-return-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, et l'étiquette est toujours dessus.",
+      "translation": "네, 가격표도 아직 붙어 있어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-shopping-return-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "D'accord, je vais vérifier si nous avons la même taille en bleu.",
+      "translation": "네, 같은 사이즈의 파란색이 있는지 확인할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-shopping-return-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Merci beaucoup.",
+      "translation": "정말 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

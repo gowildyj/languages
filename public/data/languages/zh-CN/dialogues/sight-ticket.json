@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-sight-ticket",
+  "title": "관광지 입장권과 안내도 받기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "관광·길 찾기",
+  "description": "관광지 입장권과 안내도 받기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-sight-ticket-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "您好，要几张票？",
+      "translation": "안녕하세요, 표 몇 장 필요하세요?",
+      "pronunciation": "nín hǎo, yào jǐ zhāng piào?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, yào jǐ zhāng piào?"
+      }
+    },
+    {
+      "id": "zh-dialogues-sight-ticket-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "两张成人票。",
+      "translation": "성인 표 두 장이요.",
+      "pronunciation": "liǎng zhāng chéngrén piào.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "liǎng zhāng chéngrén piào."
+      }
+    },
+    {
+      "id": "zh-dialogues-sight-ticket-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "还需要景区地图吗？",
+      "translation": "관광지 지도도 필요하세요?",
+      "pronunciation": "hái xūyào jǐngqū dìtú ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hái xūyào jǐngqū dìtú ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-sight-ticket-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "需要，地图免费吗？",
+      "translation": "네, 지도는 무료인가요?",
+      "pronunciation": "xūyào, dìtú miǎnfèi ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xūyào, dìtú miǎnfèi ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-sight-ticket-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "免费的，给您。",
+      "translation": "무료예요, 여기 있습니다.",
+      "pronunciation": "miǎnfèi de, gěi nín.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "miǎnfèi de, gěi nín."
+      }
+    },
+    {
+      "id": "zh-dialogues-sight-ticket-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "谢谢！",
+      "translation": "감사합니다!",
+      "pronunciation": "xièxie!",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xièxie!"
+      }
+    }
+  ]
+}

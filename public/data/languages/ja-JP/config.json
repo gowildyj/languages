@@ -473,6 +473,56 @@
           "description": "유카타 크기 교환하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/ja-JP/dialogues/equipment-rental.json",
           "count": 6
+        },
+        {
+          "id": "ja-dialogues-sight-ticket",
+          "title": "수족관 입장권 구매하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "관광·길 찾기",
+          "description": "수족관 입장권 구매하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/ja-JP/dialogues/sight-ticket.json",
+          "count": 6
+        },
+        {
+          "id": "ja-dialogues-reservation-change",
+          "title": "기모노 체험 예약 시간 변경하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "관광·길 찾기",
+          "description": "기모노 체험 예약 시간 변경하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/ja-JP/dialogues/reservation-change.json",
+          "count": 8
+        },
+        {
+          "id": "ja-dialogues-weather-cancel",
+          "title": "강풍으로 운휴한 로프웨이 환불 문의하기",
+          "level": "B2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "강풍으로 운휴한 로프웨이 환불 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/ja-JP/dialogues/weather-cancel.json",
+          "count": 8
+        },
+        {
+          "id": "ja-dialogues-shopping-return",
+          "title": "신발 사이즈 교환 문의하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "쇼핑·시장",
+          "description": "신발 사이즈 교환 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/ja-JP/dialogues/shopping-return.json",
+          "count": 6
+        },
+        {
+          "id": "ja-dialogues-tax-free",
+          "title": "백화점 면세 절차 문의하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "쇼핑·시장",
+          "description": "백화점 면세 절차 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/ja-JP/dialogues/tax-free.json",
+          "count": 6
         }
       ]
     }

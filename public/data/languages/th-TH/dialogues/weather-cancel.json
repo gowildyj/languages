@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-weather-cancel",
+  "title": "파도가 높아 취소된 섬 투어 환불 문의하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "파도가 높아 취소된 섬 투어 환불 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-weather-cancel-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "วันนี้ต้องยกเลิกทัวร์เกาะเพราะคลื่นลมแรงครับ",
+      "translation": "오늘은 파도와 바람이 강해 섬 투어를 취소해야 합니다.",
+      "pronunciation": "wan-níi dtɔ̂ng yók-lə̂ək thua gɔ̀ phráw khlʉ̂ʉn lom rɛɛng khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-weather-cancel-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "เข้าใจค่ะ แล้วสามารถเลื่อนไปวันอื่นได้ไหมคะ",
+      "translation": "알겠습니다. 다른 날로 변경할 수 있나요?",
+      "pronunciation": "khâo-jai khâ, lɛ́ɛo sǎa-mâat lʉ̂an pai wan ʉ̀ʉn dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-weather-cancel-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ได้ครับ แต่ต้องรอดูสภาพอากาศอีกที",
+      "translation": "가능합니다. 다만 날씨를 다시 확인해야 해요.",
+      "pronunciation": "dâi khráp, dtɛ̀ɛ dtɔ̂ng rɔɔ duu sà-phâap aa-gàat ìik thii",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-weather-cancel-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "พรุ่งนี้เราต้องกลับแล้ว คงเลื่อนไม่ได้ค่ะ",
+      "translation": "내일 저희가 돌아가야 해서 변경하기 어려울 것 같아요.",
+      "pronunciation": "phrûng-níi rao dtɔ̂ng glàp lɛ́ɛo, khong lʉ̂an mâi dâi khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-weather-cancel-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ถ้าอย่างนั้นขอคืนเงินได้ครับ",
+      "translation": "그렇다면 환불을 신청할 수 있어요.",
+      "pronunciation": "thâa yàang nán khɔ̌ɔ khʉʉn ngoen dâi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-weather-cancel-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ต้องยื่นเรื่องผ่านแอปที่จองมาหรือเปล่าคะ",
+      "translation": "예약한 앱을 통해 신청해야 하나요?",
+      "pronunciation": "dtɔ̂ng yʉ̂ʉn rʉ̂ang phàan ɛ́ɛp thîi jɔɔng maa rʉ̌ʉ bplào khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-weather-cancel-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "เดี๋ยวผมตรวจสอบการจองแล้วแจ้งขั้นตอนให้ครับ",
+      "translation": "예약을 확인한 뒤 절차를 알려 드릴게요.",
+      "pronunciation": "dǐao phǒm dtrùat-sɔ̀ɔp gaan-jɔɔng lɛ́ɛo jɛ̂ɛng khân-dtɔɔn hâi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-weather-cancel-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ขอบคุณค่ะ ขอหลักฐานการยกเลิกด้วยนะคะ",
+      "translation": "감사합니다. 취소 증빙도 부탁드려요.",
+      "pronunciation": "khɔ̀ɔp-khun khâ, khɔ̌ɔ làk-thǎan gaan-yók-lə̂ək dûai ná khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

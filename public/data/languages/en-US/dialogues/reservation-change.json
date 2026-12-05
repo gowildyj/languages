@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-reservation-change",
+  "title": "도보 투어 예약 날짜 바꾸기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "관광·길 찾기",
+  "description": "도보 투어 예약 날짜 바꾸기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "en-dialogues-reservation-change-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hello, how can I help?",
+      "translation": "안녕하세요, 무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-reservation-change-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "I booked a walking tour for Friday, but our plans have changed.",
+      "translation": "금요일 도보 투어를 예약했는데 일정이 바뀌었어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-reservation-change-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Would you like to move it to another day?",
+      "translation": "다른 날짜로 변경하시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-reservation-change-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Yes, is Sunday morning available?",
+      "translation": "네, 일요일 오전에 자리가 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-reservation-change-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "We have two spots at ten.",
+      "translation": "10시에 두 자리 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-reservation-change-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Will there be a change fee?",
+      "translation": "변경 수수료가 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-reservation-change-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Not for this booking. I'll send a new confirmation.",
+      "translation": "이 예약은 없어요. 새 예약 확인서를 보내 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-reservation-change-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Perfect. Thank you for sorting that out.",
+      "translation": "좋아요. 처리해 주셔서 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

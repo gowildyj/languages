@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-weather-cancel",
+  "title": "강풍으로 취소된 해안 투어 환불받기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "강풍으로 취소된 해안 투어 환불받기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "es-dialogues-weather-cancel-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Lo sentimos, la excursión en barco no saldrá hoy por el fuerte viento.",
+      "translation": "죄송합니다. 강풍으로 오늘 보트 투어는 출항하지 않습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-weather-cancel-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Entiendo. ¿Tienen prevista otra salida para esta semana?",
+      "translation": "알겠습니다. 이번 주에 다른 출항 일정이 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-weather-cancel-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Podríamos ofrecerles una plaza el jueves, si mejora el tiempo.",
+      "translation": "날씨가 좋아지면 목요일에 자리를 제공할 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-weather-cancel-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "El jueves ya estaremos en otra ciudad, así que no nos viene bien.",
+      "translation": "목요일에는 이미 다른 도시에 있을 예정이라 어려워요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-weather-cancel-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "En ese caso, podemos tramitar la devolución.",
+      "translation": "그렇다면 환불을 처리해 드릴 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-weather-cancel-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "¿Se devuelve también el importe de la reserva en línea?",
+      "translation": "온라인 예약 금액도 환불되나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-weather-cancel-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Sí, el importe que nos abonaron íntegramente.",
+      "translation": "네, 저희에게 결제한 전액이 환불됩니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-weather-cancel-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "De acuerdo. ¿Me lo puede confirmar por correo electrónico?",
+      "translation": "알겠습니다. 이메일로 확인해 주실 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

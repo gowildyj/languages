@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-weather-cancel",
+  "title": "날씨로 취소된 전망대 투어 대안 찾기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "날씨로 취소된 전망대 투어 대안 찾기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "en-dialogues-weather-cancel-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "I'm afraid today's rooftop tour has been canceled because of strong winds.",
+      "translation": "강풍으로 오늘 옥상 투어가 취소됐습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-weather-cancel-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "That's a shame. We're leaving tomorrow, so rescheduling isn't really an option.",
+      "translation": "아쉽네요. 내일 떠나서 일정을 변경하기는 어려워요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-weather-cancel-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "We can offer an indoor guided tour instead.",
+      "translation": "대신 실내 가이드 투어를 제공할 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-weather-cancel-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Does it cover the same exhibits?",
+      "translation": "같은 전시물을 둘러보나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-weather-cancel-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Most of them, but it doesn't include rooftop access.",
+      "translation": "대부분 그렇지만 옥상 출입은 포함되지 않아요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-weather-cancel-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "In that case, could we get a refund rather than switch tours?",
+      "translation": "그렇다면 투어 변경 대신 환불받을 수 있을까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-weather-cancel-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Yes. I'll process it back to your original payment method.",
+      "translation": "네. 기존 결제 수단으로 환불 처리하겠습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-weather-cancel-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Thank you. Could you email me a confirmation?",
+      "translation": "감사합니다. 확인서를 이메일로 보내 주실 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

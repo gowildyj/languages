@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-weather-cancel",
+  "title": "우천으로 취소된 정원 투어 환불 요청",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "우천으로 취소된 정원 투어 환불 요청 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "fr-dialogues-weather-cancel-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "La visite guidée du jardin est annulée à cause de l'orage.",
+      "translation": "천둥번개 때문에 정원 가이드 투어가 취소됐습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-weather-cancel-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Ah mince. Nous repartons ce soir, donc nous ne pourrons pas revenir demain.",
+      "translation": "아쉽네요. 오늘 저녁 떠나서 내일 다시 올 수 없어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-weather-cancel-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Nous proposons une visite des salles intérieures à la place.",
+      "translation": "대신 실내 전시실 투어를 제공합니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-weather-cancel-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Nous les avons déjà visitées ce matin.",
+      "translation": "오늘 아침 이미 관람했어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-weather-cancel-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Dans ce cas, je peux vous proposer un remboursement.",
+      "translation": "그렇다면 환불을 해 드릴 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-weather-cancel-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Très bien. Le remboursement se fait sur la carte utilisée pour la réservation ?",
+      "translation": "좋아요. 예약에 사용한 카드로 환불되나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-weather-cancel-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Oui. Voici le justificatif de remboursement.",
+      "translation": "네. 여기 환불 증빙입니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-weather-cancel-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Merci, je vais le conserver.",
+      "translation": "감사합니다. 보관할게요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

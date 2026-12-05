@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-reservation-change",
+  "title": "태국 요리 교실 예약 변경하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "관광·길 찾기",
+  "description": "태국 요리 교실 예약 변경하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-reservation-change-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "จองคลาสทำอาหารไว้แล้วใช่ไหมครับ",
+      "translation": "요리 수업을 이미 예약하셨죠?",
+      "pronunciation": "jɔɔng khlâat tham aa-hǎan wái lɛ́ɛo châi mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-reservation-change-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ใช่ค่ะ จองไว้พรุ่งนี้เช้า แต่อยากเปลี่ยนเวลา",
+      "translation": "네, 내일 아침으로 예약했는데 시간을 변경하고 싶어요.",
+      "pronunciation": "châi khâ, jɔɔng wái phrûng-níi cháao, dtɛ̀ɛ yàak bplìian wee-laa",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-reservation-change-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "อยากเปลี่ยนเป็นช่วงไหนครับ",
+      "translation": "어떤 시간대로 변경하고 싶으세요?",
+      "pronunciation": "yàak bplìian bpen chûang nǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-reservation-change-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "พรุ่งนี้บ่ายยังมีที่ว่างไหมคะ",
+      "translation": "내일 오후에 아직 자리가 있나요?",
+      "pronunciation": "phrûng-níi bàai yang mii thîi wâang mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-reservation-change-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "มีครับ รอบบ่ายสองยังว่างอยู่",
+      "translation": "네, 오후 2시 회차에 자리가 있어요.",
+      "pronunciation": "mii khráp, rɔ̂ɔp bàai sɔ̌ɔng yang wâang yùu",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-reservation-change-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ต้องจ่ายเงินเพิ่มไหมคะ",
+      "translation": "추가 요금을 내야 하나요?",
+      "pronunciation": "dtɔ̂ng jàai ngoen phə̂əm mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-reservation-change-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ไม่ต้องครับ เดี๋ยวเปลี่ยนให้เลย",
+      "translation": "아니요, 바로 변경해 드릴게요.",
+      "pronunciation": "mâi dtɔ̂ng khráp, dǐao bplìian hâi loei",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-reservation-change-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ดีเลยค่ะ ขอบคุณมากนะคะ",
+      "translation": "좋네요, 정말 감사합니다.",
+      "pronunciation": "dii loei khâ, khɔ̀ɔp-khun mâak ná khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

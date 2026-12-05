@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-weather-cancel",
+  "title": "강풍으로 취소된 유람선 환불 요청하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "강풍으로 취소된 유람선 환불 요청하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-weather-cancel-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "不好意思，今天风太大，游船停航了。",
+      "translation": "죄송합니다, 오늘 바람이 너무 강해 유람선 운항이 중단됐어요.",
+      "pronunciation": "bù hǎoyìsi, jīntiān fēng tài dà, yóuchuán tíngháng le.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bù hǎoyìsi, jīntiān fēng tài dà, yóuchuán tíngháng le."
+      }
+    },
+    {
+      "id": "zh-dialogues-weather-cancel-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "那我们买的船票怎么办？",
+      "translation": "그럼 저희가 산 배표는 어떻게 하나요?",
+      "pronunciation": "nà wǒmen mǎi de chuánpiào zěnme bàn?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà wǒmen mǎi de chuánpiào zěnme bàn?"
+      }
+    },
+    {
+      "id": "zh-dialogues-weather-cancel-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "您可以改期，也可以申请退款。",
+      "translation": "일정을 변경하거나 환불을 신청하실 수 있어요.",
+      "pronunciation": "nín kěyǐ gǎiqī, yě kěyǐ shēnqǐng tuìkuǎn.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín kěyǐ gǎiqī, yě kěyǐ shēnqǐng tuìkuǎn."
+      }
+    },
+    {
+      "id": "zh-dialogues-weather-cancel-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "我们明天就要回国了，恐怕没办法改期。",
+      "translation": "저희는 내일 귀국해야 해서 일정을 변경하기 어려울 것 같아요.",
+      "pronunciation": "wǒmen míngtiān jiù yào huíguó le, kǒngpà méi bànfǎ gǎiqī.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒmen míngtiān jiù yào huíguó le, kǒngpà méi bànfǎ gǎiqī."
+      }
+    },
+    {
+      "id": "zh-dialogues-weather-cancel-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "那我建议您申请全额退款。",
+      "translation": "그렇다면 전액 환불을 신청하시는 걸 권합니다.",
+      "pronunciation": "nà wǒ jiànyì nín shēnqǐng quán'é tuìkuǎn.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà wǒ jiànyì nín shēnqǐng quán'é tuìkuǎn."
+      }
+    },
+    {
+      "id": "zh-dialogues-weather-cancel-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "退款会退到原来的支付账户吗？",
+      "translation": "환불은 기존 결제 계정으로 들어오나요?",
+      "pronunciation": "tuìkuǎn huì tuì dào yuánlái de zhīfù zhànghù ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tuìkuǎn huì tuì dào yuánlái de zhīfù zhànghù ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-weather-cancel-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "是的，处理好后会有退款通知。",
+      "translation": "네, 처리 후 환불 알림이 갈 거예요.",
+      "pronunciation": "shì de, chǔlǐ hǎo hòu huì yǒu tuìkuǎn tōngzhī.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shì de, chǔlǐ hǎo hòu huì yǒu tuìkuǎn tōngzhī."
+      }
+    },
+    {
+      "id": "zh-dialogues-weather-cancel-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "好的，那就麻烦您帮我们办理退款吧。",
+      "translation": "네, 그럼 환불 처리 부탁드립니다.",
+      "pronunciation": "hǎo de, nà jiù máfan nín bāng wǒmen bànlǐ tuìkuǎn ba.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, nà jiù máfan nín bāng wǒmen bànlǐ tuìkuǎn ba."
+      }
+    }
+  ]
+}

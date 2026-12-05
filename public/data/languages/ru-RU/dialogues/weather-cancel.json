@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-weather-cancel",
+  "title": "폭설로 취소된 야외 투어 환불 요청하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "폭설로 취소된 야외 투어 환불 요청하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-weather-cancel-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "К сожалению, сегодняшняя экскурсия отменена из-за сильного снегопада.",
+      "translation": "아쉽게도 폭설 때문에 오늘 투어가 취소됐습니다.",
+      "pronunciation": "k sozhaléniyu, segódnyashnyaya ekskúrsiya otmenená iz-za síl'nogo snegopáda.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-weather-cancel-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Понимаю. Можно перенести её на другой день?",
+      "translation": "알겠습니다. 다른 날로 변경할 수 있나요?",
+      "pronunciation": "ponimáyu. mózhno perenestí yeyó na drugóy den'?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-weather-cancel-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Мы можем предложить экскурсию послезавтра.",
+      "translation": "모레 투어를 제공할 수 있습니다.",
+      "pronunciation": "my mózhem predlozhít' ekskúrsiyu poslezávtra.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-weather-cancel-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "К сожалению, завтра мы уже уезжаем из города.",
+      "translation": "아쉽게도 내일 이미 도시를 떠나요.",
+      "pronunciation": "k sozhaléniyu, závtra my uzhé uyezzháyem iz góroda.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-weather-cancel-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Тогда можно оформить возврат денег.",
+      "translation": "그러면 환불을 처리할 수 있습니다.",
+      "pronunciation": "togdá mózhno ofórmit' vozvrát déneg.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-weather-cancel-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Деньги вернутся на ту же карту, с которой я платила?",
+      "translation": "제가 결제한 카드로 돈이 반환되나요?",
+      "pronunciation": "dén'gi vernútsya na tu zhe kártu, s kotóroy ya platíla?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-weather-cancel-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Да, мы также отправим подтверждение на электронную почту.",
+      "translation": "네, 이메일로 확인서도 보내 드리겠습니다.",
+      "pronunciation": "da, my tákzhe otprávim podtverzhdéniye na elektrónnuyu póchtu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-weather-cancel-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Отлично, спасибо за разъяснение.",
+      "translation": "좋아요, 설명해 주셔서 감사합니다.",
+      "pronunciation": "otlíchno, spasíbo za raz'yasnéniye.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

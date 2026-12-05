@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-weather-cancel",
+  "title": "악천후로 취소된 섬 투어 대안 문의",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "악천후로 취소된 섬 투어 대안 문의 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-weather-cancel-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Mi dispiace, la gita in barca è stata annullata a causa del mare mosso.",
+      "translation": "죄송합니다. 높은 파도로 보트 투어가 취소됐어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-weather-cancel-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Capisco. Ci sarebbe la possibilità di partire domani?",
+      "translation": "알겠습니다. 내일 출발할 가능성이 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-weather-cancel-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Dipenderà dalle condizioni del mare. Potremmo avvisarla in serata.",
+      "translation": "바다 상태에 따라 달라요. 저녁에 알려 드릴 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-weather-cancel-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Purtroppo domani abbiamo già un treno prenotato.",
+      "translation": "아쉽게도 내일은 이미 기차를 예약했어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-weather-cancel-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Allora possiamo rimborsarle il biglietto.",
+      "translation": "그러면 표를 환불해 드릴 수 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-weather-cancel-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Preferirei il rimborso, visto che non possiamo cambiare il resto del viaggio.",
+      "translation": "나머지 여행 일정을 바꿀 수 없으니 환불이 좋겠어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-weather-cancel-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Va bene. Le invieremo la ricevuta del rimborso.",
+      "translation": "네. 환불 영수증을 보내 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-weather-cancel-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Grazie per la disponibilità.",
+      "translation": "도와주셔서 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-tax-free",
+  "title": "세금 환급 참여 매장인지 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "세금 환급 참여 매장인지 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-tax-free-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị muốn thanh toán bằng thẻ ạ?",
+      "translation": "카드로 결제하시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-tax-free-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng. Cửa hàng có hỗ trợ hoàn thuế cho khách nước ngoài không anh?",
+      "translation": "네. 외국인 여행객의 세금 환급을 지원하나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-tax-free-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Bên tôi cần kiểm tra xem đơn hàng có đủ điều kiện không.",
+      "translation": "구매 건이 조건에 맞는지 확인해야 해요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-tax-free-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi cần mang theo giấy tờ gì?",
+      "translation": "어떤 서류를 가져와야 하나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-tax-free-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị cho tôi xem hộ chiếu và hóa đơn mua hàng nhé.",
+      "translation": "여권과 구매 영수증을 보여 주세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-tax-free-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vâng, để tôi lấy ra.",
+      "translation": "네, 꺼낼게요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

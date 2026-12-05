@@ -1078,6 +1078,56 @@
           "description": "스케이트와 보호 장비 대여하기 상황에서 필요한 표현을 익혀요. 운영 시간·요금·시설 조건은 학습용 예시예요.",
           "path": "data/languages/zh-CN/dialogues/equipment-rental.json",
           "count": 6
+        },
+        {
+          "id": "zh-dialogues-sight-ticket",
+          "title": "관광지 입장권과 안내도 받기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "관광·길 찾기",
+          "description": "관광지 입장권과 안내도 받기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/sight-ticket.json",
+          "count": 6
+        },
+        {
+          "id": "zh-dialogues-reservation-change",
+          "title": "관광지 예약 날짜 변경하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "관광·길 찾기",
+          "description": "관광지 예약 날짜 변경하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/reservation-change.json",
+          "count": 8
+        },
+        {
+          "id": "zh-dialogues-weather-cancel",
+          "title": "강풍으로 취소된 유람선 환불 요청하기",
+          "level": "B2",
+          "group": "여행회화",
+          "topic": "여가·액티비티",
+          "description": "강풍으로 취소된 유람선 환불 요청하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/weather-cancel.json",
+          "count": 8
+        },
+        {
+          "id": "zh-dialogues-shopping-return",
+          "title": "잘 맞지 않는 옷 교환하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "쇼핑·시장",
+          "description": "잘 맞지 않는 옷 교환하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/shopping-return.json",
+          "count": 6
+        },
+        {
+          "id": "zh-dialogues-tax-free",
+          "title": "백화점에서 출국 세금 환급 문의하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "쇼핑·시장",
+          "description": "백화점에서 출국 세금 환급 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/tax-free.json",
+          "count": 6
         }
       ]
     }

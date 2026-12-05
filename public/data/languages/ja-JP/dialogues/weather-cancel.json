@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-weather-cancel",
+  "title": "강풍으로 운휴한 로프웨이 환불 문의하기",
+  "level": "B2",
+  "group": "여행회화",
+  "topic": "여가·액티비티",
+  "description": "강풍으로 운휴한 로프웨이 환불 문의하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요.",
+  "items": [
+    {
+      "id": "ja-dialogues-weather-cancel-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "強風のため、本日のロープウェイは運休となりました。",
+      "translation": "강풍으로 오늘 로프웨이는 운행이 중단되었습니다.",
+      "pronunciation": "kyōfū no tame, honjitsu no rōpuwei wa unkyū to narimashita.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-weather-cancel-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "そうですか。事前に購入した往復券はどうなりますか。",
+      "translation": "그렇군요. 미리 구매한 왕복권은 어떻게 되나요?",
+      "pronunciation": "sō desu ka. jizen ni kōnyū shita ōfukuken wa dō narimasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-weather-cancel-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "日程変更か払い戻しのお手続きが可能です。",
+      "translation": "일정 변경이나 환불 처리가 가능합니다.",
+      "pronunciation": "nittei henkō ka haraimodoshi no otetsuzuki ga kanō desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-weather-cancel-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "明日は帰国するので、払い戻しをお願いしたいです。",
+      "translation": "내일 귀국해서 환불을 요청하고 싶어요.",
+      "pronunciation": "ashita wa kikoku suru node, haraimodoshi o onegai shitai desu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-weather-cancel-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "どちらでチケットを購入されましたか。",
+      "translation": "어디서 표를 구매하셨나요?",
+      "pronunciation": "dochira de chiketto o kōnyū saremashita ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-weather-cancel-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "公式サイトです。予約番号はこちらです。",
+      "translation": "공식 사이트요. 예약 번호는 여기 있어요.",
+      "pronunciation": "kōshiki saito desu. yoyaku bangō wa kochira desu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-weather-cancel-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "確認いたします。手続きが済み次第、メールでお知らせします。",
+      "translation": "확인하겠습니다. 처리가 완료되는 대로 이메일로 알려 드릴게요.",
+      "pronunciation": "kakunin itashimasu. tetsuzuki ga sumi shidai, mēru de oshirase shimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-weather-cancel-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "わかりました。ありがとうございます。",
+      "translation": "알겠습니다. 감사합니다.",
+      "pronunciation": "wakarimashita. arigatō gozaimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-tax-free",
+  "title": "공항 면세점에서 영수증과 환승 조건 확인하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "쇼핑·시장",
+  "description": "공항 면세점에서 영수증과 환승 조건 확인하기 상황에서 필요한 표현을 익혀요. 요금·예약·환불·면세 조건은 학습용 예시이며 실제 규정은 별도로 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-tax-free-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل تريدين شراء هذا العطر؟",
+      "translation": "이 향수를 구매하시겠어요?",
+      "pronunciation": "hal turīdīn shirāʾ hādhā al-ʿiṭr?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-tax-free-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم. لدي رحلة أخرى بعد هذه الرحلة. هل يمكنني حمله معي؟",
+      "translation": "네. 이 비행기 다음에 환승편이 있어요. 가지고 갈 수 있나요?",
+      "pronunciation": "naʿam. ladayya riḥla ukhrā baʿda hādhihi ar-riḥla. hal yumkinunī ḥamluhu maʿī?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-tax-free-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "يعتمد ذلك على قواعد مطار الترانزيت.",
+      "translation": "환승 공항의 규정에 따라 달라요.",
+      "pronunciation": "yaʿtamid dhālika ʿalā qawāʿid maṭār at-trānzīt.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-tax-free-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل يمكنك مساعدتي في التحقق منها؟",
+      "translation": "규정을 확인하도록 도와주실 수 있나요?",
+      "pronunciation": "hal yumkinuka musāʿadatī fī at-taḥaqquq minhā?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-tax-free-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "بالطبع، أريني تفاصيل رحلتكِ.",
+      "translation": "물론이죠, 항공편 정보를 보여 주세요.",
+      "pronunciation": "biṭ-ṭabʿ, arīnī tafāṣīl riḥlatiki.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-tax-free-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، هذه هي على هاتفي.",
+      "translation": "네, 휴대폰에 여기 있어요.",
+      "pronunciation": "ḥasanan, hādhihi hiya ʿalā hātifī.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}
