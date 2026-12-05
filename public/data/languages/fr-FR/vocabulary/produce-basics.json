@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-vocabulary-produce-basics",
+  "title": "기본 채소·과일",
+  "level": "A1",
+  "description": "기본 채소·과일 어휘와 시장에서 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "fr-vocabulary-produce-basics-1",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la carotte",
+      "translation": "당근",
+      "pronunciation": "/la ka.ʁɔt/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Il me faut deux carottes.",
+          "translation": "당근 두 개가 필요해요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-produce-basics-2",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le concombre",
+      "translation": "오이",
+      "pronunciation": "/lə kɔ̃.kɔ̃bʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je prends un concombre.",
+          "translation": "오이 하나로 할게요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-produce-basics-3",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le chou",
+      "translation": "양배추",
+      "pronunciation": "/lə ʃu/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je voudrais un demi-chou.",
+          "translation": "양배추 반 통 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-produce-basics-4",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "les épinards",
+      "translation": "시금치",
+      "pronunciation": "/lez e.pi.naʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "les"
+      },
+      "examples": [
+        {
+          "text": "J’aime les épinards.",
+          "translation": "시금치를 좋아해요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-produce-basics-5",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la laitue",
+      "translation": "상추",
+      "pronunciation": "/la lɛ.ty/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Vous avez de la laitue ?",
+          "translation": "상추가 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-produce-basics-6",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le raisin",
+      "translation": "포도",
+      "pronunciation": "/lə ʁɛ.zɛ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Ce raisin est très sucré.",
+          "translation": "이 포도는 아주 달아요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-produce-basics-7",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la fraise",
+      "translation": "딸기",
+      "pronunciation": "/la fʁɛz/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Combien coûtent les fraises ?",
+          "translation": "딸기는 얼마예요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-produce-basics-8",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la pêche",
+      "translation": "복숭아",
+      "pronunciation": "/la pɛʃ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Trois pêches, s’il vous plaît.",
+          "translation": "복숭아 세 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-produce-basics-9",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la poire",
+      "translation": "배",
+      "pronunciation": "/la pwaʁ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Cette poire est mûre.",
+          "translation": "이 배는 잘 익었어요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-produce-basics-10",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "le champignon",
+      "translation": "버섯",
+      "pronunciation": "/lə ʃɑ̃.pi.ɲɔ̃/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Il y a des champignons dans ce plat ?",
+          "translation": "이 요리에 버섯이 들어 있나요?"
+        }
+      ]
+    }
+  ]
+}

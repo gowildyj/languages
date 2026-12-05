@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-produce-basics",
+  "title": "기본 채소·과일",
+  "level": "A1",
+  "description": "기본 채소·과일 어휘와 시장에서 활용하는 예문을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-produce-basics-1",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "جزرة",
+      "translation": "당근 한 개",
+      "pronunciation": "jazara",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "أريد جزرتين.",
+          "translation": "당근 두 개 주세요.",
+          "pronunciation": "urīdu jazaratayn."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-produce-basics-2",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "خيار",
+      "translation": "오이",
+      "pronunciation": "khiyār",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل هذا الخيار طازج؟",
+          "translation": "이 오이는 신선한가요?",
+          "pronunciation": "hal hādhā al-khiyār ṭāzij?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-produce-basics-3",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ملفوف",
+      "translation": "양배추",
+      "pronunciation": "malfūf",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد نصف رأس من الملفوف.",
+          "translation": "양배추 반 통 주세요.",
+          "pronunciation": "urīdu niṣf raʾs min al-malfūf."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-produce-basics-4",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "سبانخ",
+      "translation": "시금치",
+      "pronunciation": "sabānakh",
+      "examples": [
+        {
+          "text": "أحب السبانخ.",
+          "translation": "시금치를 좋아해요.",
+          "pronunciation": "uḥibbu as-sabānakh."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-produce-basics-5",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "خس",
+      "translation": "상추",
+      "pronunciation": "khass",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل لديكم خس؟",
+          "translation": "상추가 있나요?",
+          "pronunciation": "hal ladaykum khass?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-produce-basics-6",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "عنب",
+      "translation": "포도",
+      "pronunciation": "ʿinab",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هذا العنب حلو.",
+          "translation": "이 포도는 달아요.",
+          "pronunciation": "hādhā al-ʿinab ḥulw."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-produce-basics-7",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "فراولة",
+      "translation": "딸기",
+      "pronunciation": "farāwla",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "بكم الفراولة؟",
+          "translation": "딸기는 얼마예요?",
+          "pronunciation": "bikam al-farāwla?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-produce-basics-8",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "خوخ",
+      "translation": "복숭아",
+      "pronunciation": "khawkh",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد ثلاث حبات من الخوخ.",
+          "translation": "복숭아 세 개 주세요.",
+          "pronunciation": "urīdu thalāth ḥabbāt min al-khawkh."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-produce-basics-9",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "كمثرى",
+      "translation": "배",
+      "pronunciation": "kummathrā",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "هذه الكمثرى لذيذة.",
+          "translation": "이 배는 맛있어요.",
+          "pronunciation": "hādhihi al-kummathrā ladhīdha."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-produce-basics-10",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "فطر",
+      "translation": "버섯",
+      "pronunciation": "fuṭr",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل في هذا الطبق فطر؟",
+          "translation": "이 요리에 버섯이 들어 있나요?",
+          "pronunciation": "hal fī hādhā aṭ-ṭabaq fuṭr?"
+        }
+      ]
+    }
+  ]
+}

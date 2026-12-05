@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-produce-local",
+  "title": "현지 채소·과일·버섯",
+  "level": "A2",
+  "description": "현지 채소·과일·버섯 어휘와 시장에서 활용하는 예문을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-produce-local-1",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "بامية",
+      "translation": "오크라",
+      "pronunciation": "bāmiya",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "أريد قليلًا من البامية للطبخ.",
+          "translation": "요리할 오크라를 조금 주세요.",
+          "pronunciation": "urīdu qalīlan min al-bāmiya liṭ-ṭabkh."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-produce-local-2",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "باذنجان",
+      "translation": "가지",
+      "pronunciation": "bādhinjān",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل يمكن شوي الباذنجان؟",
+          "translation": "가지를 구울 수 있나요?",
+          "pronunciation": "hal yumkin shayy al-bādhinjān?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-produce-local-3",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "كوسا",
+      "translation": "주키니호박",
+      "pronunciation": "kūsā",
+      "examples": [
+        {
+          "text": "أحتاج إلى حبتين من الكوسا.",
+          "translation": "주키니호박 두 개가 필요해요.",
+          "pronunciation": "aḥtāju ilā ḥabbatayn min al-kūsā."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-produce-local-4",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "جرجير",
+      "translation": "루콜라",
+      "pronunciation": "jarjīr",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أضف قليلًا من الجرجير، من فضلك.",
+          "translation": "루콜라를 조금 넣어 주세요.",
+          "pronunciation": "aḍif qalīlan min al-jarjīr, min faḍlika."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-produce-local-5",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "بقدونس",
+      "translation": "파슬리",
+      "pronunciation": "baqdūnis",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد حزمة صغيرة من البقدونس.",
+          "translation": "파슬리 작은 묶음 하나 주세요.",
+          "pronunciation": "urīdu ḥuzma ṣaghīra min al-baqdūnis."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-produce-local-6",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ملوخية",
+      "translation": "몰로키아·황마 잎",
+      "pronunciation": "mulūkhiyya",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "هل الملوخية طازجة أم مجمدة؟",
+          "translation": "몰로키아는 생것인가요, 냉동인가요?",
+          "pronunciation": "hal al-mulūkhiyya ṭāzija am mujammada?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-produce-local-7",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "رمان",
+      "translation": "석류",
+      "pronunciation": "rummān",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل هذا الرمان ناضج؟",
+          "translation": "이 석류는 잘 익었나요?",
+          "pronunciation": "hal hādhā ar-rummān nāḍij?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-produce-local-8",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "تين",
+      "translation": "무화과",
+      "pronunciation": "tīn",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أريد نصف كيلو من التين.",
+          "translation": "무화과 500g 주세요.",
+          "pronunciation": "urīdu niṣf kīlū min at-tīn."
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-produce-local-9",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "مانجو",
+      "translation": "망고",
+      "pronunciation": "mānjū",
+      "examples": [
+        {
+          "text": "هل يمكنني تذوق المانجو؟",
+          "translation": "망고를 맛봐도 될까요?",
+          "pronunciation": "hal yumkinunī tadhawwuq al-mānjū?"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-produce-local-10",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "فطر المحار",
+      "translation": "느타리버섯",
+      "pronunciation": "fuṭr al-maḥār",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "هل لديكم فطر المحار الطازج؟",
+          "translation": "신선한 느타리버섯이 있나요?",
+          "pronunciation": "hal ladaykum fuṭr al-maḥār aṭ-ṭāzij?"
+        }
+      ]
+    }
+  ]
+}

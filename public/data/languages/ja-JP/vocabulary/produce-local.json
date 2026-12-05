@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-produce-local",
+  "title": "현지 채소·과일·버섯",
+  "level": "A2",
+  "description": "현지 채소·과일·버섯 어휘와 시장에서 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-produce-local-1",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ごぼう",
+      "translation": "우엉",
+      "pronunciation": "gobō",
+      "examples": [
+        {
+          "text": "ごぼうを使ったおかずはありますか。",
+          "translation": "우엉을 사용한 반찬이 있나요?",
+          "pronunciation": "gobō o tsukatta okazu wa arimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-produce-local-2",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "水菜",
+      "translation": "미즈나·경수채",
+      "pronunciation": "みずな · mizuna",
+      "examples": [
+        {
+          "text": "水菜を一袋買いたいです。",
+          "translation": "미즈나 한 봉지를 사고 싶어요.",
+          "pronunciation": "mizuna o hitofukuro kaitai desu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-produce-local-3",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "大葉",
+      "translation": "시소 잎·푸른 차조기 잎",
+      "pronunciation": "おおば · ōba",
+      "examples": [
+        {
+          "text": "大葉は別にしてください。",
+          "translation": "시소 잎은 따로 주세요.",
+          "pronunciation": "ōba wa betsu ni shite kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-produce-local-4",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "れんこん",
+      "translation": "연근",
+      "pronunciation": "renkon",
+      "examples": [
+        {
+          "text": "れんこんを薄く切ってください。",
+          "translation": "연근을 얇게 썰어 주세요.",
+          "pronunciation": "renkon o usuku kitte kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-produce-local-5",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "小松菜",
+      "translation": "고마쓰나·소송채",
+      "pronunciation": "こまつな · komatsuna",
+      "examples": [
+        {
+          "text": "小松菜は炒めてもおいしいです。",
+          "translation": "고마쓰나는 볶아도 맛있어요.",
+          "pronunciation": "komatsuna wa itamete mo oishii desu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-produce-local-6",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "大根",
+      "translation": "무",
+      "pronunciation": "だいこん · daikon",
+      "examples": [
+        {
+          "text": "大根を半分だけ買えますか。",
+          "translation": "무를 반 개만 살 수 있나요?",
+          "pronunciation": "daikon o hanbun dake kaemasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-produce-local-7",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "柿",
+      "translation": "감",
+      "pronunciation": "かき · kaki",
+      "examples": [
+        {
+          "text": "この柿はもう食べられますか。",
+          "translation": "이 감은 지금 먹을 수 있나요?",
+          "pronunciation": "kono kaki wa mō taberaremasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-produce-local-8",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ゆず",
+      "translation": "유자",
+      "pronunciation": "yuzu",
+      "examples": [
+        {
+          "text": "ゆずを二つお願いします。",
+          "translation": "유자 두 개 부탁드려요.",
+          "pronunciation": "yuzu o futatsu onegai shimasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-produce-local-9",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "しいたけ",
+      "translation": "표고버섯",
+      "pronunciation": "shiitake",
+      "examples": [
+        {
+          "text": "このしいたけは生ですか。",
+          "translation": "이 표고버섯은 생버섯인가요?",
+          "pronunciation": "kono shiitake wa nama desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-produce-local-10",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "しめじ",
+      "translation": "시메지버섯",
+      "pronunciation": "shimeji",
+      "examples": [
+        {
+          "text": "しめじを一パックください。",
+          "translation": "시메지버섯 한 팩 주세요.",
+          "pronunciation": "shimeji o ichi pakku kudasai."
+        }
+      ]
+    }
+  ]
+}

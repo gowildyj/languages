@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-produce-local",
+  "title": "현지 채소·과일·버섯",
+  "level": "A2",
+  "description": "현지 채소·과일·버섯 어휘와 시장에서 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "es-vocabulary-produce-local-1",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la alcachofa",
+      "translation": "아티초크",
+      "pronunciation": "/la alkaˈtʃofa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Cómo se preparan las alcachofas?",
+          "translation": "아티초크는 어떻게 손질하나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-produce-local-2",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el puerro",
+      "translation": "리크·서양 대파",
+      "pronunciation": "/el ˈpwero/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Necesito dos puerros para la sopa.",
+          "translation": "수프용 리크 두 개가 필요해요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-produce-local-3",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la rúcula",
+      "translation": "루콜라",
+      "pronunciation": "/la ˈrukula/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Añade un poco de rúcula, por favor.",
+          "translation": "루콜라를 조금 넣어 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-produce-local-4",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el espárrago",
+      "translation": "아스파라거스",
+      "pronunciation": "/el esˈparaɣo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Se venden los espárragos por manojos?",
+          "translation": "아스파라거스는 묶음으로 파나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-produce-local-5",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la judía verde",
+      "translation": "껍질째 먹는 녹색 콩",
+      "pronunciation": "/la xuˈði.a ˈβeɾðe/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Póngame medio kilo de judías verdes.",
+          "translation": "녹색 콩 500g 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-produce-local-6",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el aguacate",
+      "translation": "아보카도",
+      "pronunciation": "/el aɣwaˈkate/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Busco un aguacate que esté maduro.",
+          "translation": "잘 익은 아보카도를 찾고 있어요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-produce-local-7",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la chirimoya",
+      "translation": "체리모야",
+      "pronunciation": "/la tʃiɾiˈmoʝa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Cómo sé si la chirimoya está madura?",
+          "translation": "체리모야가 익었는지 어떻게 알 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-produce-local-8",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el arándano",
+      "translation": "블루베리",
+      "pronunciation": "/el aˈɾandano/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Quiero una bandeja de arándanos.",
+          "translation": "블루베리 한 팩 주세요."
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-produce-local-9",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el champiñón",
+      "translation": "양송이버섯",
+      "pronunciation": "/el tʃampiˈɲon/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Puedes hacer los champiñones a la plancha?",
+          "translation": "양송이버섯을 철판에 구워 줄 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-produce-local-10",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "el níscalo",
+      "translation": "붉은젖버섯류",
+      "pronunciation": "/el ˈniskalo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Los níscalos son de temporada?",
+          "translation": "이 버섯은 제철인가요?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-produce-basics",
+  "title": "기본 채소·과일",
+  "level": "A1",
+  "description": "기본 채소·과일 어휘와 시장에서 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-produce-basics-1",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "にんじん",
+      "translation": "당근",
+      "pronunciation": "ninjin",
+      "examples": [
+        {
+          "text": "にんじんを二本ください。",
+          "translation": "당근 두 개 주세요.",
+          "pronunciation": "ninjin o nihon kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-produce-basics-2",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "きゅうり",
+      "translation": "오이",
+      "pronunciation": "kyūri",
+      "examples": [
+        {
+          "text": "きゅうりを一本買います。",
+          "translation": "오이 한 개를 사요.",
+          "pronunciation": "kyūri o ippon kaimasu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-produce-basics-3",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "キャベツ",
+      "translation": "양배추",
+      "pronunciation": "kyabetsu",
+      "examples": [
+        {
+          "text": "キャベツを半分ください。",
+          "translation": "양배추 반 통 주세요.",
+          "pronunciation": "kyabetsu o hanbun kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-produce-basics-4",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ほうれん草",
+      "translation": "시금치",
+      "pronunciation": "ほうれんそう · hōrensō",
+      "examples": [
+        {
+          "text": "ほうれん草が好きです。",
+          "translation": "시금치를 좋아해요.",
+          "pronunciation": "hōrensō ga suki desu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-produce-basics-5",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "レタス",
+      "translation": "상추",
+      "pronunciation": "retasu",
+      "examples": [
+        {
+          "text": "レタスはありますか。",
+          "translation": "상추가 있나요?",
+          "pronunciation": "retasu wa arimasu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-produce-basics-6",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ぶどう",
+      "translation": "포도",
+      "pronunciation": "budō",
+      "examples": [
+        {
+          "text": "このぶどうは甘いです。",
+          "translation": "이 포도는 달아요.",
+          "pronunciation": "kono budō wa amai desu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-produce-basics-7",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "いちご",
+      "translation": "딸기",
+      "pronunciation": "ichigo",
+      "examples": [
+        {
+          "text": "いちごはいくらですか。",
+          "translation": "딸기는 얼마예요?",
+          "pronunciation": "ichigo wa ikura desu ka."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-produce-basics-8",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "桃",
+      "translation": "복숭아",
+      "pronunciation": "もも · momo",
+      "examples": [
+        {
+          "text": "桃を三つください。",
+          "translation": "복숭아 세 개 주세요.",
+          "pronunciation": "momo o mittsu kudasai."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-produce-basics-9",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "梨",
+      "translation": "배",
+      "pronunciation": "なし · nashi",
+      "examples": [
+        {
+          "text": "この梨はおいしいです。",
+          "translation": "이 배는 맛있어요.",
+          "pronunciation": "kono nashi wa oishii desu."
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-produce-basics-10",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "きのこ",
+      "translation": "버섯",
+      "pronunciation": "kinoko",
+      "examples": [
+        {
+          "text": "きのこは入っていますか。",
+          "translation": "버섯이 들어 있나요?",
+          "pronunciation": "kinoko wa haitte imasu ka."
+        }
+      ]
+    }
+  ]
+}

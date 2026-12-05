@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "th-vocabulary-produce-local",
+  "title": "현지 채소·과일·버섯",
+  "level": "A2",
+  "description": "현지 채소·과일·버섯 어휘와 시장에서 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "th-vocabulary-produce-local-1",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ผักบุ้ง",
+      "translation": "공심채",
+      "pronunciation": "phàk-bûng",
+      "examples": [
+        {
+          "text": "ขอผัดผักบุ้งหนึ่งจานค่ะ",
+          "translation": "공심채 볶음 한 접시 주세요.",
+          "pronunciation": "khɔ̌ɔ phàt phàk-bûng nʉ̀ng jaan khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-produce-local-2",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "คะน้า",
+      "translation": "카이란·중국 브로콜리",
+      "pronunciation": "khá-náa",
+      "examples": [
+        {
+          "text": "คะน้าขายเป็นกำไหมคะ",
+          "translation": "카이란은 묶음으로 파나요?",
+          "pronunciation": "khá-náa khǎai bpen gam mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-produce-local-3",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "มะเขือเปราะ",
+      "translation": "태국 둥근 가지",
+      "pronunciation": "má-khʉ̌a-bprɔ̀",
+      "examples": [
+        {
+          "text": "ขอมะเขือเปราะห้าลูกค่ะ",
+          "translation": "태국 가지 다섯 개 주세요.",
+          "pronunciation": "khɔ̌ɔ má-khʉ̌a-bprɔ̀ hâa lûuk khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-produce-local-4",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "เห็ดฟาง",
+      "translation": "초고버섯",
+      "pronunciation": "hèt-faang",
+      "examples": [
+        {
+          "text": "ต้มยำนี้ใส่เห็ดฟางไหมคะ",
+          "translation": "이 똠얌에 초고버섯이 들어 있나요?",
+          "pronunciation": "dtôm-yam níi sài hèt-faang mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-produce-local-5",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "เห็ดหอม",
+      "translation": "표고버섯",
+      "pronunciation": "hèt-hɔ̌ɔm",
+      "examples": [
+        {
+          "text": "มีเห็ดหอมสดไหมคะ",
+          "translation": "생표고버섯이 있나요?",
+          "pronunciation": "mii hèt-hɔ̌ɔm sòt mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-produce-local-6",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "แก้วมังกร",
+      "translation": "용과",
+      "pronunciation": "gɛ̂ɛo mang-gɔɔn",
+      "examples": [
+        {
+          "text": "แก้วมังกรลูกนี้เนื้อสีอะไรคะ",
+          "translation": "이 용과는 속이 무슨 색인가요?",
+          "pronunciation": "gɛ̂ɛo mang-gɔɔn lûuk níi nʉ́a sǐi a-rai khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-produce-local-7",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "มังคุด",
+      "translation": "망고스틴",
+      "pronunciation": "mang-khút",
+      "examples": [
+        {
+          "text": "ขอมังคุดครึ่งกิโลค่ะ",
+          "translation": "망고스틴 500g 주세요.",
+          "pronunciation": "khɔ̌ɔ mang-khút khrʉ̂ng gì-loo khâ"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-produce-local-8",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "เงาะ",
+      "translation": "람부탄",
+      "pronunciation": "ngɔ́",
+      "examples": [
+        {
+          "text": "ขอชิมเงาะสักลูกได้ไหมคะ",
+          "translation": "람부탄 한 개 맛봐도 될까요?",
+          "pronunciation": "khɔ̌ɔ chim ngɔ́ sàk lûuk dâi mǎi khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-produce-local-9",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ทุเรียน",
+      "translation": "두리안",
+      "pronunciation": "thu-rian",
+      "examples": [
+        {
+          "text": "ทุเรียนนี้สุกหรือยังคะ",
+          "translation": "이 두리안은 익었나요?",
+          "pronunciation": "thu-rian níi sùk rʉ̌ʉ yang khá"
+        }
+      ]
+    },
+    {
+      "id": "th-vocabulary-produce-local-10",
+      "locale": "th-TH",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "ลำไย",
+      "translation": "용안·롱안",
+      "pronunciation": "lam-yai",
+      "examples": [
+        {
+          "text": "ลำไยนี้หวานไหมคะ",
+          "translation": "이 용안은 달아요?",
+          "pronunciation": "lam-yai níi wǎan mǎi khá"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-vocabulary-produce-local",
+  "title": "채소·버섯·과일",
+  "level": "A2",
+  "description": "채소·버섯·과일 어휘와 시장에서 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "zh-vocabulary-produce-local-1",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "小白菜",
+      "translation": "소청경채·어린 배추류",
+      "pronunciation": "xiǎobáicài",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiǎobáicài",
+        "measureWord": "把"
+      },
+      "examples": [
+        {
+          "text": "小白菜多少钱一斤？",
+          "translation": "소청경채는 한 근에 얼마예요?",
+          "pronunciation": "xiǎobáicài duōshao qián yì jīn?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-2",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "空心菜",
+      "translation": "공심채",
+      "pronunciation": "kōngxīncài",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kōngxīncài",
+        "measureWord": "把"
+      },
+      "examples": [
+        {
+          "text": "来一份清炒空心菜。",
+          "translation": "공심채 볶음 한 접시 주세요.",
+          "pronunciation": "lái yí fèn qīngchǎo kōngxīncài."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-3",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "油麦菜",
+      "translation": "유맥채",
+      "pronunciation": "yóumàicài",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yóumàicài",
+        "measureWord": "把"
+      },
+      "examples": [
+        {
+          "text": "给我称一斤油麦菜。",
+          "translation": "유맥채 500g 주세요.",
+          "pronunciation": "gěi wǒ chēng yì jīn yóumàicài."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-4",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "芥蓝",
+      "translation": "카이란·중국 브로콜리",
+      "pronunciation": "jièlán",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jièlán",
+        "measureWord": "把"
+      },
+      "examples": [
+        {
+          "text": "芥蓝可以清炒吗？",
+          "translation": "카이란을 담백하게 볶아 주실 수 있나요?",
+          "pronunciation": "jièlán kěyǐ qīngchǎo ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-5",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "苦瓜",
+      "translation": "여주",
+      "pronunciation": "kǔguā",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kǔguā",
+        "measureWord": "根"
+      },
+      "examples": [
+        {
+          "text": "这个苦瓜苦不苦？",
+          "translation": "이 여주는 많이 쓴가요?",
+          "pronunciation": "zhège kǔguā kǔ bu kǔ?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-6",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "丝瓜",
+      "translation": "수세미오이",
+      "pronunciation": "sīguā",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "sīguā",
+        "measureWord": "根"
+      },
+      "examples": [
+        {
+          "text": "我想买两根丝瓜。",
+          "translation": "수세미오이 두 개를 사고 싶어요.",
+          "pronunciation": "wǒ xiǎng mǎi liǎng gēn sīguā."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-7",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "莲藕",
+      "translation": "연근",
+      "pronunciation": "lián'ǒu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lián'ǒu",
+        "measureWord": "节"
+      },
+      "examples": [
+        {
+          "text": "莲藕能切片吗？",
+          "translation": "연근을 얇게 썰어 주실 수 있나요?",
+          "pronunciation": "lián'ǒu néng qiēpiàn ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-8",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "茼蒿",
+      "translation": "쑥갓",
+      "pronunciation": "tónghāo",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "tónghāo",
+        "measureWord": "把"
+      },
+      "examples": [
+        {
+          "text": "火锅里可以放茼蒿。",
+          "translation": "훠궈에 쑥갓을 넣을 수 있어요.",
+          "pronunciation": "huǒguō lǐ kěyǐ fàng tónghāo."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-9",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "荷兰豆",
+      "translation": "스노피·껍질째 먹는 완두",
+      "pronunciation": "hélándòu",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hélándòu",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "我要半斤荷兰豆。",
+          "translation": "스노피 250g 주세요.",
+          "pronunciation": "wǒ yào bàn jīn hélándòu."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-10",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "蒜苗",
+      "translation": "마늘잎·풋마늘",
+      "pronunciation": "suànmiáo",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "suànmiáo",
+        "measureWord": "把"
+      },
+      "examples": [
+        {
+          "text": "蒜苗和豆腐一起炒吧。",
+          "translation": "풋마늘과 두부를 함께 볶아요.",
+          "pronunciation": "suànmiáo hé dòufu yìqǐ chǎo ba."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-11",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "香菇",
+      "translation": "표고버섯",
+      "pronunciation": "xiānggū",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xiānggū",
+        "measureWord": "朵"
+      },
+      "examples": [
+        {
+          "text": "这些香菇是新鲜的吗？",
+          "translation": "이 표고버섯은 생버섯인가요?",
+          "pronunciation": "zhèxiē xiānggū shì xīnxiān de ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-12",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "金针菇",
+      "translation": "팽이버섯",
+      "pronunciation": "jīnzhēngū",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jīnzhēngū",
+        "measureWord": "把"
+      },
+      "examples": [
+        {
+          "text": "再来一份金针菇。",
+          "translation": "팽이버섯 한 접시 더 주세요.",
+          "pronunciation": "zài lái yí fèn jīnzhēngū."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-13",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "杏鲍菇",
+      "translation": "새송이버섯",
+      "pronunciation": "xìngbàogū",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "xìngbàogū",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "杏鲍菇可以烤着吃。",
+          "translation": "새송이버섯은 구워 먹을 수 있어요.",
+          "pronunciation": "xìngbàogū kěyǐ kǎozhe chī."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-14",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "木耳",
+      "translation": "목이버섯",
+      "pronunciation": "mù'ěr",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "mù'ěr",
+        "measureWord": "袋"
+      },
+      "examples": [
+        {
+          "text": "这是干木耳还是鲜木耳？",
+          "translation": "이건 말린 목이버섯인가요, 생목이버섯인가요?",
+          "pronunciation": "zhè shì gān mù'ěr háishi xiān mù'ěr?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-15",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "银耳",
+      "translation": "흰목이버섯",
+      "pronunciation": "yín'ěr",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yín'ěr",
+        "measureWord": "朵"
+      },
+      "examples": [
+        {
+          "text": "我想买一点儿银耳煮汤。",
+          "translation": "수프를 끓일 흰목이버섯을 조금 사고 싶어요.",
+          "pronunciation": "wǒ xiǎng mǎi yìdiǎnr yín'ěr zhǔ tāng."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-16",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "火龙果",
+      "translation": "용과",
+      "pronunciation": "huǒlóngguǒ",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "huǒlóngguǒ",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "这个火龙果是红心的吗？",
+          "translation": "이 용과는 속이 빨간가요?",
+          "pronunciation": "zhège huǒlóngguǒ shì hóngxīn de ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-17",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "山竹",
+      "translation": "망고스틴",
+      "pronunciation": "shānzhú",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shānzhú",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "山竹可以先尝一个吗？",
+          "translation": "망고스틴 하나를 먼저 맛봐도 될까요?",
+          "pronunciation": "shānzhú kěyǐ xiān cháng yí ge ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-18",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "荔枝",
+      "translation": "리치",
+      "pronunciation": "lìzhī",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lìzhī",
+        "measureWord": "斤"
+      },
+      "examples": [
+        {
+          "text": "给我称半斤荔枝。",
+          "translation": "리치 250g 주세요.",
+          "pronunciation": "gěi wǒ chēng bàn jīn lìzhī."
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-19",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "龙眼",
+      "translation": "용안·롱안",
+      "pronunciation": "lóngyǎn",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "lóngyǎn",
+        "measureWord": "斤"
+      },
+      "examples": [
+        {
+          "text": "这些龙眼甜吗？",
+          "translation": "이 용안은 달아요?",
+          "pronunciation": "zhèxiē lóngyǎn tián ma?"
+        }
+      ]
+    },
+    {
+      "id": "zh-vocabulary-produce-local-20",
+      "locale": "zh-CN",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "柚子",
+      "translation": "포멜로",
+      "pronunciation": "yòuzi",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yòuzi",
+        "measureWord": "个"
+      },
+      "examples": [
+        {
+          "text": "能帮我剥一个柚子吗？",
+          "translation": "포멜로 하나를 까 주실 수 있나요?",
+          "pronunciation": "néng bāng wǒ bāo yí ge yòuzi ma?"
+        }
+      ]
+    }
+  ]
+}

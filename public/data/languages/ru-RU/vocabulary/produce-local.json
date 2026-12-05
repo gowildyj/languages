@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-produce-local",
+  "title": "현지 채소·과일·버섯",
+  "level": "A2",
+  "description": "현지 채소·과일·버섯 어휘와 시장에서 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-produce-local-1",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "свёкла",
+      "translation": "비트",
+      "pronunciation": "svyókla",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "свёкла",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Я хочу купить свёклу для салата.",
+          "translation": "샐러드용 비트를 사고 싶어요.",
+          "pronunciation": "ya khochú kupít' svyóklu dlya saláta."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-produce-local-2",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "редис",
+      "translation": "래디시·작은 무",
+      "pronunciation": "redís",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "реди́с",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Дайте небольшой пучок редиса.",
+          "translation": "래디시 작은 묶음 하나 주세요.",
+          "pronunciation": "dáyte nebol'shóy puchók redísa."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-produce-local-3",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "баклажан",
+      "translation": "가지",
+      "pronunciation": "baklazhán",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "баклажа́н",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Можно приготовить баклажаны на гриле?",
+          "translation": "가지를 구워 주실 수 있나요?",
+          "pronunciation": "mózhno prigotóvit' baklazhány na gríle?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-produce-local-4",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "кабачок",
+      "translation": "주키니호박",
+      "pronunciation": "kabachók",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "кабачо́к",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Мне нужны два кабачка для ужина.",
+          "translation": "저녁 식사용 주키니호박 두 개가 필요해요.",
+          "pronunciation": "mne nuzhný dva kabachká dlya úzhina."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-produce-local-5",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "щавель",
+      "translation": "소렐·수영",
+      "pronunciation": "shchavél'",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "щаве́ль",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Вы продаёте свежий щавель?",
+          "translation": "신선한 소렐을 파나요?",
+          "pronunciation": "vy prodayóte svézhiy shchavél'?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-produce-local-6",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "черника",
+      "translation": "빌베리(야생 블루베리류)",
+      "pronunciation": "cherníka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "черни́ка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Можно попробовать чернику?",
+          "translation": "빌베리를 맛봐도 될까요?",
+          "pronunciation": "mózhno popróbovat' cherníku?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-produce-local-7",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "брусника",
+      "translation": "링곤베리",
+      "pronunciation": "brusníka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "брусни́ка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Дайте сто граммов брусники.",
+          "translation": "링곤베리 100g 주세요.",
+          "pronunciation": "dáyte sto grámmov brusníki."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-produce-local-8",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "облепиха",
+      "translation": "산자나무 열매·시벅손",
+      "pronunciation": "oblepíkha",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "облепи́ха",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "У вас есть замороженная облепиха?",
+          "translation": "냉동 시벅손 열매가 있나요?",
+          "pronunciation": "u vas yest' zamorózhennaya oblepíkha?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-produce-local-9",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "белый гриб",
+      "translation": "포르치니 버섯",
+      "pronunciation": "bélyy grib",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "бе́лый гриб",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Это сушёные белые грибы?",
+          "translation": "이건 말린 포르치니 버섯인가요?",
+          "pronunciation": "éto sushyónyye bélyye gribý?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-produce-local-10",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "лисичка",
+      "translation": "꾀꼬리버섯",
+      "pronunciation": "lisíchka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "лиси́чка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Лисички сейчас в продаже?",
+          "translation": "지금 꾀꼬리버섯을 판매하나요?",
+          "pronunciation": "lisíchki seychás v prodázhe?"
+        }
+      ]
+    }
+  ]
+}

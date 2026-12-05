@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-vocabulary-produce-local",
+  "title": "현지 채소·과일·버섯",
+  "level": "A2",
+  "description": "현지 채소·과일·버섯 어휘와 시장에서 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "fr-vocabulary-produce-local-1",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "l’artichaut",
+      "translation": "아티초크",
+      "pronunciation": "/laʁ.ti.ʃo/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Comment préparez-vous les artichauts ?",
+          "translation": "아티초크는 어떻게 손질하나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-produce-local-2",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le poireau",
+      "translation": "리크·서양 대파",
+      "pronunciation": "/lə pwa.ʁo/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Je voudrais deux poireaux pour une soupe.",
+          "translation": "수프용 리크 두 개 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-produce-local-3",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la roquette",
+      "translation": "루콜라",
+      "pronunciation": "/la ʁɔ.kɛt/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Ajoutez un peu de roquette, s’il vous plaît.",
+          "translation": "루콜라를 조금 넣어 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-produce-local-4",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "l’asperge",
+      "translation": "아스파라거스",
+      "pronunciation": "/las.pɛʁʒ/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Les asperges se vendent-elles en bottes ?",
+          "translation": "아스파라거스는 묶음으로 파나요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-produce-local-5",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "l’endive",
+      "translation": "엔다이브",
+      "pronunciation": "/lɑ̃.div/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Je vais préparer une salade d’endives.",
+          "translation": "엔다이브 샐러드를 만들 거예요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-produce-local-6",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le radis",
+      "translation": "래디시·작은 무",
+      "pronunciation": "/lə ʁa.di/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Une petite botte de radis, s’il vous plaît.",
+          "translation": "래디시 작은 묶음 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-produce-local-7",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la framboise",
+      "translation": "라즈베리",
+      "pronunciation": "/la fʁɑ̃.bwaz/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Je peux goûter une framboise ?",
+          "translation": "라즈베리 한 알 맛봐도 될까요?"
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-produce-local-8",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la myrtille",
+      "translation": "블루베리",
+      "pronunciation": "/la miʁ.tij/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Je prends une barquette de myrtilles.",
+          "translation": "블루베리 한 팩 주세요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-produce-local-9",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "le champignon de Paris",
+      "translation": "양송이버섯",
+      "pronunciation": "/lə ʃɑ̃.pi.ɲɔ̃ də pa.ʁi/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "masculine",
+        "article": "le"
+      },
+      "examples": [
+        {
+          "text": "Il me faut des champignons de Paris pour l’omelette.",
+          "translation": "오믈렛에 양송이버섯이 필요해요."
+        }
+      ]
+    },
+    {
+      "id": "fr-vocabulary-produce-local-10",
+      "locale": "fr-FR",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la girolle",
+      "translation": "꾀꼬리버섯",
+      "pronunciation": "/la ʒi.ʁɔl/",
+      "details": {
+        "locale": "fr-FR",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Ces girolles sont-elles de saison ?",
+          "translation": "이 꾀꼬리버섯은 제철인가요?"
+        }
+      ]
+    }
+  ]
+}

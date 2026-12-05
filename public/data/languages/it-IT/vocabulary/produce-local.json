@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "id": "it-vocabulary-produce-local",
+  "title": "현지 채소·과일·버섯",
+  "level": "A2",
+  "description": "현지 채소·과일·버섯 어휘와 시장에서 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "it-vocabulary-produce-local-1",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il carciofo",
+      "translation": "아티초크",
+      "pronunciation": "/il karˈtʃɔfo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Come si puliscono i carciofi?",
+          "translation": "아티초크는 어떻게 손질하나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-produce-local-2",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il porro",
+      "translation": "리크·서양 대파",
+      "pronunciation": "/il ˈporro/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Mi servono due porri per la zuppa.",
+          "translation": "수프용 리크 두 개가 필요해요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-produce-local-3",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "la rucola",
+      "translation": "루콜라",
+      "pronunciation": "/la ˈrukola/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Può aggiungere un po’ di rucola?",
+          "translation": "루콜라를 조금 넣어 주시겠어요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-produce-local-4",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "l’asparago",
+      "translation": "아스파라거스",
+      "pronunciation": "/laˈsparago/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "lo"
+      },
+      "examples": [
+        {
+          "text": "Gli asparagi si vendono a mazzi?",
+          "translation": "아스파라거스는 묶음으로 파나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-produce-local-5",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il finocchio",
+      "translation": "펜넬",
+      "pronunciation": "/il fiˈnɔkkjo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Vorrei un finocchio per l’insalata.",
+          "translation": "샐러드용 펜넬 하나 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-produce-local-6",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il radicchio",
+      "translation": "라디키오·적치커리",
+      "pronunciation": "/il raˈdikkjo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Il radicchio si può cuocere alla griglia?",
+          "translation": "라디키오는 구워 먹을 수 있나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-produce-local-7",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il fico",
+      "translation": "무화과",
+      "pronunciation": "/il ˈfiko/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Questi fichi sono maturi?",
+          "translation": "이 무화과들은 익었나요?"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-produce-local-8",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il mirtillo",
+      "translation": "블루베리류",
+      "pronunciation": "/il mirˈtillo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Prendo una vaschetta di mirtilli.",
+          "translation": "블루베리 한 팩 주세요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-produce-local-9",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il porcino",
+      "translation": "포르치니 버섯",
+      "pronunciation": "/il porˈtʃino/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Vorrei dei porcini freschi per il risotto.",
+          "translation": "리소토용 신선한 포르치니 버섯을 사고 싶어요."
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-produce-local-10",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A2",
+      "text": "il finferlo",
+      "translation": "꾀꼬리버섯",
+      "pronunciation": "/il finˈfɛrlo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "I finferli sono di stagione?",
+          "translation": "이 꾀꼬리버섯은 제철인가요?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-vocabulary-produce-basics",
+  "title": "기본 채소·과일",
+  "level": "A1",
+  "description": "기본 채소·과일 어휘와 시장에서 활용하는 예문을 익혀요.",
+  "items": [
+    {
+      "id": "ru-vocabulary-produce-basics-1",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "морковь",
+      "translation": "당근",
+      "pronunciation": "morkóv'",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "морко́вь",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Мне нужны две морковки.",
+          "translation": "당근 두 개가 필요해요.",
+          "pronunciation": "mne nuzhný dve morkóvki."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-produce-basics-2",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "огурец",
+      "translation": "오이",
+      "pronunciation": "oguréts",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "огуре́ц",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Этот огурец свежий?",
+          "translation": "이 오이는 신선한가요?",
+          "pronunciation": "étot oguréts svézhiy?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-produce-basics-3",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "капуста",
+      "translation": "양배추",
+      "pronunciation": "kapústa",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "капу́ста",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Дайте полкочана капусты.",
+          "translation": "양배추 반 통 주세요.",
+          "pronunciation": "dáyte polkochána kapústy."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-produce-basics-4",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "шпинат",
+      "translation": "시금치",
+      "pronunciation": "shpinát",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "шпина́т",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Я люблю шпинат.",
+          "translation": "시금치를 좋아해요.",
+          "pronunciation": "ya lyublyú shpinát."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-produce-basics-5",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "листовой салат",
+      "translation": "잎상추",
+      "pronunciation": "listovóy salát",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "листово́й сала́т",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "У вас есть листовой салат?",
+          "translation": "잎상추가 있나요?",
+          "pronunciation": "u vas yest' listovóy salát?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-produce-basics-6",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "виноград",
+      "translation": "포도",
+      "pronunciation": "vinográd",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "виногра́д",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Этот виноград сладкий.",
+          "translation": "이 포도는 달아요.",
+          "pronunciation": "étot vinográd sládkiy."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-produce-basics-7",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "клубника",
+      "translation": "딸기",
+      "pronunciation": "klubníka",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "клубни́ка",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Сколько стоит клубника?",
+          "translation": "딸기는 얼마예요?",
+          "pronunciation": "skól'ko stóit klubníka?"
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-produce-basics-8",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "персик",
+      "translation": "복숭아",
+      "pronunciation": "pérsik",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "пе́рсик",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "Три персика, пожалуйста.",
+          "translation": "복숭아 세 개 주세요.",
+          "pronunciation": "tri pérsika, pozháluysta."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-produce-basics-9",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "груша",
+      "translation": "배",
+      "pronunciation": "grúsha",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "гру́ша",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "Эта груша вкусная.",
+          "translation": "이 배는 맛있어요.",
+          "pronunciation": "éta grúsha vkúsnaya."
+        }
+      ]
+    },
+    {
+      "id": "ru-vocabulary-produce-basics-10",
+      "locale": "ru-RU",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "гриб",
+      "translation": "버섯",
+      "pronunciation": "grib",
+      "details": {
+        "locale": "ru-RU",
+        "stress": "гриб",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "В этом блюде есть грибы?",
+          "translation": "이 요리에 버섯이 들어 있나요?",
+          "pronunciation": "v étom blyúde yest' gribý?"
+        }
+      ]
+    }
+  ]
+}
