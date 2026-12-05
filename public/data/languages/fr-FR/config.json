@@ -134,9 +134,9 @@
           "path": "data/languages/fr-FR/sentences/essentials.json",
           "count": 6,
           "themes": [
+            "greetings",
             "restaurant",
-            "shopping",
-            "sightseeing"
+            "shopping"
           ]
         },
         {
@@ -396,7 +396,6 @@
           "path": "data/languages/fr-FR/dialogues/directions.json",
           "count": 6,
           "themes": [
-            "sightseeing",
             "transport"
           ]
         },
@@ -584,8 +583,7 @@
           "path": "data/languages/fr-FR/dialogues/lost-property.json",
           "count": 6,
           "themes": [
-            "transport",
-            "health"
+            "transport"
           ]
         },
         {

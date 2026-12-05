@@ -78,7 +78,7 @@ export function ModuleIndexPage() {
       <h2 id={`group-${groupIndex}`} className="mb-3 text-lg font-extrabold">{entry}</h2>
       <ol className="space-y-2.5">
         {units.filter((unit) => groupOf(unit) === entry).map((unit, index) => <li key={unit.id}>
-          <UnitRow unit={unit} to={`/learn/${locale}/${module.type}/${unit.id}`} number={index + 1} progress={unitProgress(unit, heardSet)} hideTheme={theme} />
+          <UnitRow unit={unit} to={`/learn/${locale}/${module.type}/${unit.id}`} number={index + 1} progress={unitProgress(unit, heardSet)} activeTheme={theme} />
         </li>)}
       </ol>
     </section>)}

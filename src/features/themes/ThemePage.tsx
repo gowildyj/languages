@@ -81,7 +81,7 @@ export function ThemePage() {
         </h2>
         <ol className="space-y-2.5">
           {module.units.map((unit) => <li key={unit.id}>
-            <UnitRow unit={unit} to={`/learn/${locale}/${module.type}/${unit.id}`} number={unit.level} progress={unitProgress(unit, heardSet)} hideTheme={theme} />
+            <UnitRow unit={unit} to={`/learn/${locale}/${module.type}/${unit.id}`} number={unit.level} progress={unitProgress(unit, heardSet)} activeTheme={theme} />
           </li>)}
         </ol>
       </section>
