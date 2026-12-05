@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "es-sentences-greetings",
+  "title": "인사",
+  "level": "A1",
+  "topic": "인사",
+  "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
+  "items": [
+    {
+      "id": "es-sentences-greetings-hola",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A1",
+      "text": "¡Hola!",
+      "translation": "안녕하세요.",
+      "pronunciation": "/ˈola/",
+      "note": "누구에게나 쓰는 기본 인사예요."
+    },
+    {
+      "id": "es-sentences-greetings-buenos-dias",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Buenos días.",
+      "translation": "좋은 아침이에요.",
+      "pronunciation": "/ˈbwenos ˈdias/",
+      "note": "점심 전까지. 오후에는 Buenas tardes, 밤에는 Buenas noches."
+    },
+    {
+      "id": "es-sentences-greetings-gracias",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Muchas gracias.",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "/ˈmutʃas ˈɡɾaθjas/",
+      "note": "대답은 De nada(천만에요)."
+    },
+    {
+      "id": "es-sentences-greetings-que-tal",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A1",
+      "text": "¿Qué tal?",
+      "translation": "잘 지내요?",
+      "pronunciation": "/ke tal/",
+      "note": "대답은 Bien, ¿y tú?(잘 지내, 너는?)"
+    },
+    {
+      "id": "es-sentences-greetings-encantado",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Encantada.",
+      "translation": "만나서 반가워요.",
+      "pronunciation": "/eŋkanˈtaða/",
+      "note": "말하는 사람이 여성이면 Encantada, 남성이면 Encantado."
+    },
+    {
+      "id": "es-sentences-greetings-perdon",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Perdón.",
+      "translation": "실례합니다. / 죄송해요.",
+      "pronunciation": "/peɾˈðon/",
+      "note": "부르거나 사과할 때 모두 써요."
+    },
+    {
+      "id": "es-sentences-greetings-hasta-luego",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A1",
+      "text": "¡Hasta luego!",
+      "translation": "나중에 봐요!",
+      "pronunciation": "/ˈasta ˈlweɣo/",
+      "note": "헤어질 때 가장 흔한 인사예요."
+    }
+  ]
+}

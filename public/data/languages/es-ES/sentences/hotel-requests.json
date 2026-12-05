@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "es-sentences-hotel-requests",
+  "title": "호텔에서 요청하기",
+  "level": "A2",
+  "topic": "숙소",
+  "description": "호텔 예약, 시설 이용, 짐 보관 등 숙소에서 필요한 요청을 익혀요.",
+  "items": [
+    {
+      "id": "es-sentences-hotel-requests-reserva",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Tengo una reserva.",
+      "translation": "예약했어요.",
+      "pronunciation": "/ˈteŋɡo una reˈseɾβa/",
+      "note": "뒤에 a nombre de Kim(김 이름으로)을 붙여요."
+    },
+    {
+      "id": "es-sentences-hotel-requests-desayuno",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A2",
+      "text": "¿A qué hora es el desayuno?",
+      "translation": "아침 식사는 몇 시예요?",
+      "pronunciation": "/a ke ˈoɾa es el desaˈʝuno/",
+      "note": "¿A qué hora …? = 몇 시에 …?"
+    },
+    {
+      "id": "es-sentences-hotel-requests-wifi",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A2",
+      "text": "¿Cuál es la contraseña del wifi?",
+      "translation": "와이파이 비밀번호가 뭐예요?",
+      "pronunciation": "/kwal es la kontɾaˈseɲa ðel ˈwifi/"
+    },
+    {
+      "id": "es-sentences-hotel-requests-salida",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A2",
+      "text": "¿A qué hora hay que dejar la habitación?",
+      "translation": "몇 시까지 방을 비워야 하나요?",
+      "pronunciation": "/a ke ˈoɾa aj ke ðeˈxaɾ la aβitaˈθjon/",
+      "note": "hay que + 동사원형 = ~해야 한다."
+    },
+    {
+      "id": "es-sentences-hotel-requests-maletas",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A2",
+      "text": "¿Puedo dejar las maletas aquí?",
+      "translation": "여기에 짐을 맡겨도 될까요?",
+      "pronunciation": "/ˈpweðo ðeˈxaɾ las maˈletas aˈki/"
+    },
+    {
+      "id": "es-sentences-hotel-requests-toalla",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A2",
+      "text": "¿Me puede dar otra toalla?",
+      "translation": "수건 한 장 더 주시겠어요?",
+      "pronunciation": "/me ˈpweðe ðaɾ ˈotɾa toˈaʎa/",
+      "note": "otra = 또 하나의."
+    },
+    {
+      "id": "es-sentences-hotel-requests-tranquila",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A2",
+      "text": "¿Tiene una habitación más tranquila?",
+      "translation": "더 조용한 방 있나요?",
+      "pronunciation": "/ˈtjene una aβitaˈθjon mas tɾaŋˈkila/",
+      "note": "más + 형용사로 비교해요."
+    },
+    {
+      "id": "es-sentences-hotel-requests-agua-caliente",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A2",
+      "text": "No hay agua caliente en mi habitación.",
+      "translation": "방에 온수가 안 나와요.",
+      "pronunciation": "/no aj ˈaɣwa kaˈljente en mi aβitaˈθjon/",
+      "note": "No hay … = …이 없어요."
+    }
+  ]
+}

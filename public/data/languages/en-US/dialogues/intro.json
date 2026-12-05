@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-intro",
+  "title": "처음 만났을 때",
+  "level": "A1",
+  "topic": "만남",
+  "description": "처음 만난 사람과 이름과 출신을 소개해요. I’m …은 ‘저는 …이에요’예요.",
+  "items": [
+    {
+      "id": "en-dialogues-intro-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Hi, I’m Min.",
+      "translation": "안녕하세요, 저는 민이에요.",
+      "speaker": "민",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-intro-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Hi! I’m Emma. Nice to meet you.",
+      "translation": "안녕하세요! 저는 엠마예요. 만나서 반가워요.",
+      "speaker": "엠마",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-intro-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Nice to meet you too. I’m from Korea.",
+      "translation": "저도 반가워요. 저는 한국에서 왔어요.",
+      "speaker": "민"
+    },
+    {
+      "id": "en-dialogues-intro-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Oh, cool! Welcome!",
+      "translation": "와, 멋지네요! 환영해요!",
+      "speaker": "엠마"
+    }
+  ]
+}

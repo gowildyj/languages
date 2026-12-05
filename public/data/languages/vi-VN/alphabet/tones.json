@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-alphabet-tones",
+  "title": "성조 6개",
+  "level": "A1",
+  "topic": "성조",
+  "description": "같은 ma도 성조에 따라 뜻이 완전히 달라져요. 성조 부호는 모음 위아래에 붙여요.",
+  "items": [
+    {
+      "id": "vi-alphabet-tones-ngang",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ma",
+      "translation": "평성 · 높고 평평하게",
+      "note": "thanh ngang · ma 유령"
+    },
+    {
+      "id": "vi-alphabet-tones-sac",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "má",
+      "translation": "위로 올리기",
+      "note": "thanh sắc · má 뺨, 엄마(남부)"
+    },
+    {
+      "id": "vi-alphabet-tones-huyen",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "mà",
+      "translation": "낮게 내리기",
+      "note": "thanh huyền · mà 그런데"
+    },
+    {
+      "id": "vi-alphabet-tones-hoi",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "mả",
+      "translation": "내렸다가 올리기",
+      "note": "thanh hỏi · mả 무덤"
+    },
+    {
+      "id": "vi-alphabet-tones-nga",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "mã",
+      "translation": "목을 꺾어 올리기",
+      "note": "thanh ngã · mã 말(馬), 코드"
+    },
+    {
+      "id": "vi-alphabet-tones-nang",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "mạ",
+      "translation": "짧고 낮게 끊기",
+      "note": "thanh nặng · mạ 모(볏모)"
+    }
+  ]
+}

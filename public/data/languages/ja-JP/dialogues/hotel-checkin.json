@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-hotel-checkin",
+  "title": "호텔 체크인",
+  "level": "A1",
+  "topic": "숙소",
+  "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-hotel-checkin-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "いらっしゃいませ。ご予約はございますか。",
+      "translation": "어서 오세요. 예약하셨나요?",
+      "pronunciation": "irasshaimase. go-yoyaku wa gozaimasu ka",
+      "speaker": "직원"
+    },
+    {
+      "id": "ja-dialogues-hotel-checkin-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい、キムで予約しています。",
+      "translation": "네, 김이라는 이름으로 예약했어요.",
+      "pronunciation": "hai, Kimu de yoyaku shite imasu",
+      "speaker": "손님"
+    },
+    {
+      "id": "ja-dialogues-hotel-checkin-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "パスポートをお願いします。",
+      "translation": "여권을 보여 주세요.",
+      "pronunciation": "pasupōto o onegai shimasu",
+      "speaker": "직원"
+    },
+    {
+      "id": "ja-dialogues-hotel-checkin-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい、どうぞ。",
+      "translation": "네, 여기요.",
+      "pronunciation": "hai, dōzo",
+      "speaker": "손님"
+    },
+    {
+      "id": "ja-dialogues-hotel-checkin-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "お部屋は三階の305号室です。こちらがカードキーです。",
+      "translation": "객실은 3층 305호입니다. 이게 카드키예요.",
+      "pronunciation": "oheya wa sangai no sanbyaku go gōshitsu desu. kochira ga kādo kī desu",
+      "speaker": "직원",
+      "note": "일본은 한국처럼 지상층이 1층이에요."
+    },
+    {
+      "id": "ja-dialogues-hotel-checkin-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ありがとうございます。エレベーターはどこですか。",
+      "translation": "감사합니다. 엘리베이터는 어디 있나요?",
+      "pronunciation": "arigatō gozaimasu. erebētā wa doko desu ka",
+      "speaker": "손님"
+    },
+    {
+      "id": "ja-dialogues-hotel-checkin-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "あちらの右側です。",
+      "translation": "저쪽 오른편에 있어요.",
+      "pronunciation": "achira no migigawa desu",
+      "speaker": "직원"
+    },
+    {
+      "id": "ja-dialogues-hotel-checkin-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "わかりました。ありがとうございます。",
+      "translation": "알겠습니다. 감사합니다.",
+      "pronunciation": "wakarimashita. arigatō gozaimasu",
+      "speaker": "손님"
+    }
+  ]
+}

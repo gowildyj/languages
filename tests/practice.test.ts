@@ -127,3 +127,10 @@ test('Chinese auto grading respects answer mode and waits for IME composition to
   assert.ok(shouldAutoGradeWritten(item('g', '소년', 'vocabulary', 'garçon'), 'garcon', 'hanzi', false))
 })
 
+
+test('written Arabic answers ignore vowel marks, tatweel and hamza seats on alif', () => {
+  const word = { ...item('ar', '내일', 'vocabulary', 'غدًا'), locale: 'ar-SA' }
+  assert.ok(isCorrectWritten(word, 'غدا'))
+  assert.ok(isCorrectWritten({ ...word, text: 'أنا طالب.' }, 'انا طالب'))
+  assert.ok(!isCorrectWritten(word, 'غد'))
+})

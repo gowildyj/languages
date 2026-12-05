@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-sentences-travel",
+  "title": "여행과 식당",
+  "level": "A1",
+  "topic": "여행",
+  "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+  "items": [
+    {
+      "id": "es-sentences-travel-bano",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A1",
+      "text": "¿Dónde está el baño?",
+      "translation": "화장실이 어디예요?",
+      "pronunciation": "/ˈdonde esˈta el ˈbaɲo/",
+      "note": "의문문은 앞뒤에 ¿ ?를 붙여요."
+    },
+    {
+      "id": "es-sentences-travel-cuanto",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A1",
+      "text": "¿Cuánto cuesta?",
+      "translation": "얼마예요?",
+      "pronunciation": "/ˈkwanto ˈkwesta/",
+      "note": "여러 개면 ¿Cuánto cuestan?"
+    },
+    {
+      "id": "es-sentences-travel-cafe-please",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Un café, por favor.",
+      "translation": "커피 한 잔 주세요.",
+      "pronunciation": "/uŋ kaˈfe poɾ faˈβoɾ/",
+      "note": "por favor = 부탁해요."
+    },
+    {
+      "id": "es-sentences-travel-cuenta",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A1",
+      "text": "La cuenta, por favor.",
+      "translation": "계산서 주세요.",
+      "pronunciation": "/la ˈkwenta poɾ faˈβoɾ/"
+    },
+    {
+      "id": "es-sentences-travel-no-entiendo",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A1",
+      "text": "No entiendo.",
+      "translation": "이해하지 못했어요.",
+      "pronunciation": "/no enˈtjendo/",
+      "note": "동사 앞에 no를 붙여 부정해요."
+    },
+    {
+      "id": "es-sentences-travel-despacio",
+      "locale": "es-ES",
+      "type": "sentences",
+      "level": "A1",
+      "text": "¿Puede hablar más despacio?",
+      "translation": "좀 더 천천히 말씀해 주시겠어요?",
+      "pronunciation": "/ˈpweðe aˈβlaɾ mas desˈpaθjo/",
+      "note": "¿Puede …?는 정중한 부탁이에요."
+    }
+  ]
+}

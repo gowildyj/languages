@@ -244,6 +244,11 @@ button:disabled { cursor: default; }
 .study-text:lang(th) { font-family: "Noto Sans Thai", "Thonburi", "Leelawadee UI", "Sukhumvit Set", var(--font-sans); line-height: 1.55; }
 .study-text:lang(zh) { font-family: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", "Source Han Sans SC", var(--font-sans); letter-spacing: 0.02em; }
 .study-text:lang(ru), .study-text:lang(fr) { letter-spacing: -0.01em; }
+.study-text:lang(ja) { font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic", "Meiryo", var(--font-sans); letter-spacing: 0.02em; }
+.study-text:lang(ar) { font-family: "Noto Naskh Arabic", "Geeza Pro", "Segoe UI", "Tahoma", var(--font-sans); line-height: 1.7; }
+/* Arabic runs right to left; plaintext picks the direction from the text itself, so Latin
+   transliteration tagged with the same lang stays left to right. */
+[lang|="ar"] { unicode-bidi: plaintext; }
 
 .safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
 .safe-top { padding-top: env(safe-area-inset-top); }

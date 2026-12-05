@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-cafe",
+  "title": "카페에서 주문하기",
+  "level": "A1",
+  "topic": "일상",
+  "description": "카페 콘 레체를 주문하고, 매장에서 마실지 포장할지 고른 뒤 계산해 봐요.",
+  "items": [
+    {
+      "id": "es-dialogues-cafe-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¡Hola! ¿Qué le pongo?",
+      "translation": "안녕하세요! 뭘 드릴까요?",
+      "speaker": "직원"
+    },
+    {
+      "id": "es-dialogues-cafe-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Un café con leche, por favor.",
+      "translation": "카페 콘 레체 한 잔 주세요.",
+      "speaker": "손님"
+    },
+    {
+      "id": "es-dialogues-cafe-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¿Para tomar aquí o para llevar?",
+      "translation": "드시고 가세요, 가져가세요?",
+      "speaker": "직원"
+    },
+    {
+      "id": "es-dialogues-cafe-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Para tomar aquí.",
+      "translation": "먹고 갈게요.",
+      "speaker": "손님"
+    },
+    {
+      "id": "es-dialogues-cafe-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Son dos euros con cincuenta.",
+      "translation": "2유로 50센트입니다.",
+      "speaker": "직원"
+    },
+    {
+      "id": "es-dialogues-cafe-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Aquí tiene. ¡Gracias!",
+      "translation": "여기 있어요. 감사합니다!",
+      "speaker": "손님"
+    }
+  ]
+}

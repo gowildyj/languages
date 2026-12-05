@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-sentences-hotel-requests",
+  "title": "호텔에서 요청하기",
+  "level": "A2",
+  "topic": "숙소",
+  "description": "호텔 예약, 시설 이용, 짐 보관 등 숙소에서 필요한 요청을 익혀요.",
+  "items": [
+    {
+      "id": "vi-sentences-hotel-requests-dat-phong",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Tôi đã đặt phòng rồi.",
+      "translation": "예약했어요.",
+      "note": "đã … rồi = 이미 ~했다."
+    },
+    {
+      "id": "vi-sentences-hotel-requests-an-sang",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Mấy giờ ăn sáng?",
+      "translation": "아침 식사는 몇 시예요?",
+      "note": "mấy giờ = 몇 시."
+    },
+    {
+      "id": "vi-sentences-hotel-requests-wifi",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Mật khẩu wifi là gì?",
+      "translation": "와이파이 비밀번호가 뭐예요?"
+    },
+    {
+      "id": "vi-sentences-hotel-requests-tra-phong",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Mấy giờ phải trả phòng?",
+      "translation": "몇 시에 체크아웃해야 해요?",
+      "note": "trả phòng = 방을 돌려주다, 체크아웃."
+    },
+    {
+      "id": "vi-sentences-hotel-requests-hanh-ly",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Tôi gửi hành lý ở đây được không?",
+      "translation": "여기에 짐을 맡겨도 될까요?"
+    },
+    {
+      "id": "vi-sentences-hotel-requests-khan-tam",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Cho tôi thêm một cái khăn tắm được không?",
+      "translation": "수건 하나 더 받을 수 있을까요?",
+      "note": "thêm = 더."
+    },
+    {
+      "id": "vi-sentences-hotel-requests-yen-tinh",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Có phòng nào yên tĩnh hơn không?",
+      "translation": "더 조용한 방 있나요?",
+      "note": "형용사 + hơn = 더 ~한."
+    },
+    {
+      "id": "vi-sentences-hotel-requests-nuoc-nong",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Phòng tôi không có nước nóng.",
+      "translation": "방에 온수가 안 나와요."
+    }
+  ]
+}

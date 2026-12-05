@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "it-sentences-hotel-requests",
+  "title": "호텔에서 요청하기",
+  "level": "A2",
+  "topic": "숙소",
+  "description": "호텔 예약, 시설 이용, 짐 보관 등 숙소에서 필요한 요청을 익혀요.",
+  "items": [
+    {
+      "id": "it-sentences-hotel-requests-prenotazione",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Ho una prenotazione.",
+      "translation": "예약했어요.",
+      "pronunciation": "/ɔ ˈuːna prenotatˈtsjoːne/",
+      "note": "h는 읽지 않아요. 뒤에 a nome Kim(김 이름으로)을 붙여요."
+    },
+    {
+      "id": "it-sentences-hotel-requests-colazione",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A2",
+      "text": "A che ora è la colazione?",
+      "translation": "아침 식사는 몇 시예요?",
+      "pronunciation": "/a ke ˈoːra ɛ la kolatˈtsjoːne/"
+    },
+    {
+      "id": "it-sentences-hotel-requests-wifi",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Qual è la password del Wi-Fi?",
+      "translation": "와이파이 비밀번호가 뭐예요?",
+      "pronunciation": "/kwaˈlɛ la ˈpasswɔrd del ˈwaifai/"
+    },
+    {
+      "id": "it-sentences-hotel-requests-check-out",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Entro che ora devo lasciare la camera?",
+      "translation": "몇 시까지 방을 비워야 하나요?",
+      "pronunciation": "/ˈentro ke ˈoːra ˈdeːvo laʃˈʃaːre la ˈkaːmera/",
+      "note": "entro = ~까지(기한)."
+    },
+    {
+      "id": "it-sentences-hotel-requests-bagagli",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Posso lasciare qui i bagagli?",
+      "translation": "여기에 짐을 맡겨도 될까요?",
+      "pronunciation": "/ˈpɔsso laʃˈʃaːre kwi i baˈɡaʎʎi/",
+      "note": "Posso …? = …해도 될까요?"
+    },
+    {
+      "id": "it-sentences-hotel-requests-asciugamano",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Potrei avere un altro asciugamano?",
+      "translation": "수건 한 장 더 받을 수 있을까요?",
+      "pronunciation": "/poˈtrɛi aˈveːre un ˈaltro aʃʃuɡaˈmaːno/",
+      "note": "Potrei …?는 정중한 부탁이에요."
+    },
+    {
+      "id": "it-sentences-hotel-requests-tranquilla",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Avete una camera più tranquilla?",
+      "translation": "더 조용한 방 있나요?",
+      "pronunciation": "/aˈveːte ˈuːna ˈkaːmera pju traŋˈkwilla/",
+      "note": "più + 형용사로 비교해요."
+    },
+    {
+      "id": "it-sentences-hotel-requests-acqua-calda",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Non c’è acqua calda in camera.",
+      "translation": "방에 온수가 안 나와요.",
+      "pronunciation": "/non tʃɛ ˈakkwa ˈkalda iŋ ˈkaːmera/",
+      "note": "c’è = ~이 있다."
+    }
+  ]
+}

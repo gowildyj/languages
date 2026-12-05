@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-cafe",
+  "title": "카페에서 주문하기",
+  "level": "A1",
+  "topic": "일상",
+  "description": "카페라테를 주문하고, 매장에서 마실지 고른 뒤 계산해 봐요.",
+  "items": [
+    {
+      "id": "ja-dialogues-cafe-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "いらっしゃいませ。ご注文はお決まりですか。",
+      "translation": "어서 오세요. 주문하시겠어요?",
+      "pronunciation": "irasshaimase. go-chūmon wa okimari desu ka",
+      "speaker": "직원"
+    },
+    {
+      "id": "ja-dialogues-cafe-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "カフェラテを一つお願いします。",
+      "translation": "카페라테 하나 주세요.",
+      "pronunciation": "kafe rate o hitotsu onegai shimasu",
+      "speaker": "손님"
+    },
+    {
+      "id": "ja-dialogues-cafe-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "店内でお召し上がりですか。",
+      "translation": "매장에서 드시나요?",
+      "pronunciation": "tennai de omeshiagari desu ka",
+      "speaker": "직원",
+      "note": "포장은 お持ち帰り라고 해요."
+    },
+    {
+      "id": "ja-dialogues-cafe-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい、店内で。",
+      "translation": "네, 매장에서요.",
+      "pronunciation": "hai, tennai de",
+      "speaker": "손님"
+    },
+    {
+      "id": "ja-dialogues-cafe-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "四百五十円です。",
+      "translation": "450엔입니다.",
+      "pronunciation": "yonhyaku gojū en desu",
+      "speaker": "직원"
+    },
+    {
+      "id": "ja-dialogues-cafe-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "はい。ありがとうございます。",
+      "translation": "여기요. 감사합니다.",
+      "pronunciation": "hai. arigatō gozaimasu",
+      "speaker": "손님"
+    }
+  ]
+}

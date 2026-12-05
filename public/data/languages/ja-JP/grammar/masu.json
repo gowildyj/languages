@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-grammar-masu",
+  "title": "〜ます (정중한 동사)",
+  "level": "A1",
+  "topic": "동사",
+  "description": "동사를 정중하게 말하는 ます형",
+  "explanation": [
+    "동사에 ます를 붙이면 정중한 말이 돼요: 飲む → 飲みます(마셔요), 食べる → 食べます(먹어요).",
+    "부정은 ません, 과거는 ました, 과거 부정은 ませんでした예요.",
+    "목적어에는 を(o로 읽어요), 시간에는 に, 방향에는 へ(e로 읽어요)를 붙여요."
+  ],
+  "points": [
+    "현재: 〜ます",
+    "부정: 〜ません",
+    "과거: 〜ました",
+    "조사: を 목적 · に 시간 · へ 방향"
+  ],
+  "items": [
+    {
+      "id": "ja-grammar-masu-nomimasu",
+      "locale": "ja-JP",
+      "type": "grammar",
+      "level": "A1",
+      "text": "毎朝コーヒーを飲みます。",
+      "translation": "매일 아침 커피를 마셔요.",
+      "pronunciation": "maiasa kōhī o nomimasu",
+      "note": "飲む → 飲みます · を는 o로 읽어요"
+    },
+    {
+      "id": "ja-grammar-masu-okimasu",
+      "locale": "ja-JP",
+      "type": "grammar",
+      "level": "A1",
+      "text": "七時に起きます。",
+      "translation": "7시에 일어나요.",
+      "pronunciation": "shichiji ni okimasu",
+      "note": "시간 + に"
+    },
+    {
+      "id": "ja-grammar-masu-ikimasu",
+      "locale": "ja-JP",
+      "type": "grammar",
+      "level": "A1",
+      "text": "駅へ行きます。",
+      "translation": "역에 가요.",
+      "pronunciation": "eki e ikimasu",
+      "note": "방향 へ는 e로 읽어요"
+    },
+    {
+      "id": "ja-grammar-masu-tabemasen",
+      "locale": "ja-JP",
+      "type": "grammar",
+      "level": "A1",
+      "text": "肉は食べません。",
+      "translation": "고기는 먹지 않아요.",
+      "pronunciation": "niku wa tabemasen",
+      "note": "부정 → ません"
+    },
+    {
+      "id": "ja-grammar-masu-mimashita",
+      "locale": "ja-JP",
+      "type": "grammar",
+      "level": "A1",
+      "text": "昨日、映画を見ました。",
+      "translation": "어제 영화를 봤어요.",
+      "pronunciation": "kinō, eiga o mimashita",
+      "note": "과거 → ました"
+    }
+  ]
+}

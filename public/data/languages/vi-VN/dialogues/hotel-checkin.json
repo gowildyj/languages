@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-hotel-checkin",
+  "title": "호텔 체크인",
+  "level": "A1",
+  "topic": "숙소",
+  "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-hotel-checkin-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Chào anh. Anh đã đặt phòng chưa ạ?",
+      "translation": "안녕하세요. 예약하셨나요?",
+      "speaker": "직원",
+      "note": "đã … chưa? = ~했어요?"
+    },
+    {
+      "id": "vi-dialogues-hotel-checkin-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Rồi, tên Kim.",
+      "translation": "네, 김이라는 이름으로요.",
+      "speaker": "손님",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-hotel-checkin-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Anh cho tôi xem hộ chiếu ạ.",
+      "translation": "여권 좀 보여 주세요.",
+      "speaker": "직원"
+    },
+    {
+      "id": "vi-dialogues-hotel-checkin-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Đây ạ.",
+      "translation": "여기요.",
+      "speaker": "손님"
+    },
+    {
+      "id": "vi-dialogues-hotel-checkin-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Phòng của anh là phòng 305 ở tầng ba. Đây là thẻ phòng.",
+      "translation": "객실은 3층 305호입니다. 여기 카드키예요.",
+      "speaker": "직원"
+    },
+    {
+      "id": "vi-dialogues-hotel-checkin-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Cảm ơn. Thang máy ở đâu ạ?",
+      "translation": "감사합니다. 엘리베이터는 어디 있나요?",
+      "speaker": "손님"
+    },
+    {
+      "id": "vi-dialogues-hotel-checkin-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ở bên phải anh ạ.",
+      "translation": "오른쪽에 있어요.",
+      "speaker": "직원"
+    },
+    {
+      "id": "vi-dialogues-hotel-checkin-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Tốt quá, cảm ơn nhiều.",
+      "translation": "좋아요, 정말 감사합니다.",
+      "speaker": "손님"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-sentences-hotel-requests",
+  "title": "호텔에서 요청하기",
+  "level": "A2",
+  "topic": "숙소",
+  "description": "호텔 예약, 시설 이용, 짐 보관 등 숙소에서 필요한 요청을 익혀요.",
+  "items": [
+    {
+      "id": "ar-sentences-hotel-requests-hajz",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A2",
+      "text": "عندي حجز.",
+      "translation": "예약했어요.",
+      "pronunciation": "ʿindī ḥajz",
+      "note": "뒤에 باسم كيم(김 이름으로)을 붙여요."
+    },
+    {
+      "id": "ar-sentences-hotel-requests-futur",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A2",
+      "text": "متى الفطور؟",
+      "translation": "아침 식사는 언제예요?",
+      "pronunciation": "matā al-fuṭūr",
+      "note": "متى = 언제."
+    },
+    {
+      "id": "ar-sentences-hotel-requests-wifi",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A2",
+      "text": "ما كلمة سر الواي فاي؟",
+      "translation": "와이파이 비밀번호가 뭐예요?",
+      "pronunciation": "mā kalimat sirr al-wāy fāy"
+    },
+    {
+      "id": "ar-sentences-hotel-requests-checkout",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A2",
+      "text": "متى موعد المغادرة؟",
+      "translation": "체크아웃은 몇 시예요?",
+      "pronunciation": "matā mawʿid al-mughādara"
+    },
+    {
+      "id": "ar-sentences-hotel-requests-haqaib",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A2",
+      "text": "هل يمكنني ترك حقائبي هنا؟",
+      "translation": "여기에 짐을 맡겨도 될까요?",
+      "pronunciation": "hal yumkinunī tark ḥaqāʼibī hunā",
+      "note": "هل يمكنني …؟ = …해도 될까요?"
+    },
+    {
+      "id": "ar-sentences-hotel-requests-minshafa",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A2",
+      "text": "هل يمكنني الحصول على منشفة إضافية؟",
+      "translation": "수건 하나 더 받을 수 있을까요?",
+      "pronunciation": "hal yumkinunī al-ḥuṣūl ʿalā minshafa iḍāfiyya"
+    },
+    {
+      "id": "ar-sentences-hotel-requests-ahda",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A2",
+      "text": "هل عندكم غرفة أهدأ؟",
+      "translation": "더 조용한 방 있나요?",
+      "pronunciation": "hal ʿindakum ghurfa ahdaʼ",
+      "note": "أهدأ = 더 조용한(비교급)."
+    },
+    {
+      "id": "ar-sentences-hotel-requests-maa-sakhin",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A2",
+      "text": "لا يوجد ماء ساخن في غرفتي.",
+      "translation": "방에 온수가 안 나와요.",
+      "pronunciation": "lā yūjad māʼ sākhin fī ghurfatī",
+      "note": "لا يوجد … = …이 없어요."
+    }
+  ]
+}

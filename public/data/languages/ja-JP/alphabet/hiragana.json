@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-alphabet-hiragana",
+  "title": "히라가나 46자",
+  "level": "A1",
+  "topic": "문자",
+  "description": "일본어의 기본 문자예요. 조사와 어미, 고유어를 적어요.",
+  "items": [
+    {
+      "id": "ja-alphabet-hiragana-a",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "あ",
+      "translation": "아",
+      "pronunciation": "a",
+      "note": "あさ · 아침"
+    },
+    {
+      "id": "ja-alphabet-hiragana-i",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "い",
+      "translation": "이",
+      "pronunciation": "i",
+      "note": "いぬ · 개"
+    },
+    {
+      "id": "ja-alphabet-hiragana-u",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "う",
+      "translation": "우",
+      "pronunciation": "u",
+      "note": "うみ · 바다"
+    },
+    {
+      "id": "ja-alphabet-hiragana-e",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "え",
+      "translation": "에",
+      "pronunciation": "e",
+      "note": "えき · 역"
+    },
+    {
+      "id": "ja-alphabet-hiragana-o",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "お",
+      "translation": "오",
+      "pronunciation": "o",
+      "note": "おちゃ · 차"
+    },
+    {
+      "id": "ja-alphabet-hiragana-ka",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "か",
+      "translation": "카",
+      "pronunciation": "ka",
+      "note": "かさ · 우산"
+    },
+    {
+      "id": "ja-alphabet-hiragana-ki",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "き",
+      "translation": "키",
+      "pronunciation": "ki",
+      "note": "きっぷ · 표"
+    },
+    {
+      "id": "ja-alphabet-hiragana-ku",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "く",
+      "translation": "쿠",
+      "pronunciation": "ku",
+      "note": "くるま · 자동차"
+    },
+    {
+      "id": "ja-alphabet-hiragana-ke",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "け",
+      "translation": "케",
+      "pronunciation": "ke",
+      "note": "けさ · 오늘 아침"
+    },
+    {
+      "id": "ja-alphabet-hiragana-ko",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "こ",
+      "translation": "코",
+      "pronunciation": "ko",
+      "note": "こども · 아이"
+    },
+    {
+      "id": "ja-alphabet-hiragana-sa",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "さ",
+      "translation": "사",
+      "pronunciation": "sa",
+      "note": "さかな · 생선"
+    },
+    {
+      "id": "ja-alphabet-hiragana-shi",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "し",
+      "translation": "시",
+      "pronunciation": "shi",
+      "note": "しお · 소금"
+    },
+    {
+      "id": "ja-alphabet-hiragana-su",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "す",
+      "translation": "스",
+      "pronunciation": "su",
+      "note": "すし · 초밥"
+    },
+    {
+      "id": "ja-alphabet-hiragana-se",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "せ",
+      "translation": "세",
+      "pronunciation": "se",
+      "note": "せんせい · 선생님"
+    },
+    {
+      "id": "ja-alphabet-hiragana-so",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "そ",
+      "translation": "소",
+      "pronunciation": "so",
+      "note": "そら · 하늘"
+    },
+    {
+      "id": "ja-alphabet-hiragana-ta",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "た",
+      "translation": "타",
+      "pronunciation": "ta",
+      "note": "たまご · 달걀"
+    },
+    {
+      "id": "ja-alphabet-hiragana-chi",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ち",
+      "translation": "치",
+      "pronunciation": "chi",
+      "note": "ちず · 지도"
+    },
+    {
+      "id": "ja-alphabet-hiragana-tsu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "つ",
+      "translation": "쓰",
+      "pronunciation": "tsu",
+      "note": "つくえ · 책상"
+    },
+    {
+      "id": "ja-alphabet-hiragana-te",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "て",
+      "translation": "테",
+      "pronunciation": "te",
+      "note": "てがみ · 편지"
+    },
+    {
+      "id": "ja-alphabet-hiragana-to",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "と",
+      "translation": "토",
+      "pronunciation": "to",
+      "note": "とけい · 시계"
+    },
+    {
+      "id": "ja-alphabet-hiragana-na",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "な",
+      "translation": "나",
+      "pronunciation": "na",
+      "note": "なつ · 여름"
+    },
+    {
+      "id": "ja-alphabet-hiragana-ni",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "に",
+      "translation": "니",
+      "pronunciation": "ni",
+      "note": "にく · 고기"
+    },
+    {
+      "id": "ja-alphabet-hiragana-nu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ぬ",
+      "translation": "누",
+      "pronunciation": "nu",
+      "note": "ぬの · 천"
+    },
+    {
+      "id": "ja-alphabet-hiragana-ne",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ね",
+      "translation": "네",
+      "pronunciation": "ne",
+      "note": "ねこ · 고양이"
+    },
+    {
+      "id": "ja-alphabet-hiragana-no",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "の",
+      "translation": "노",
+      "pronunciation": "no",
+      "note": "のみもの · 음료"
+    },
+    {
+      "id": "ja-alphabet-hiragana-ha",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "は",
+      "translation": "하",
+      "pronunciation": "ha",
+      "note": "はな · 꽃"
+    },
+    {
+      "id": "ja-alphabet-hiragana-hi",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ひ",
+      "translation": "히",
+      "pronunciation": "hi",
+      "note": "ひと · 사람"
+    },
+    {
+      "id": "ja-alphabet-hiragana-fu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ふ",
+      "translation": "후",
+      "pronunciation": "fu",
+      "note": "ふね · 배"
+    },
+    {
+      "id": "ja-alphabet-hiragana-he",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "へ",
+      "translation": "헤",
+      "pronunciation": "he",
+      "note": "へや · 방"
+    },
+    {
+      "id": "ja-alphabet-hiragana-ho",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ほ",
+      "translation": "호",
+      "pronunciation": "ho",
+      "note": "ほし · 별"
+    },
+    {
+      "id": "ja-alphabet-hiragana-ma",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ま",
+      "translation": "마",
+      "pronunciation": "ma",
+      "note": "まど · 창문"
+    },
+    {
+      "id": "ja-alphabet-hiragana-mi",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "み",
+      "translation": "미",
+      "pronunciation": "mi",
+      "note": "みず · 물"
+    },
+    {
+      "id": "ja-alphabet-hiragana-mu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "む",
+      "translation": "무",
+      "pronunciation": "mu",
+      "note": "むし · 벌레"
+    },
+    {
+      "id": "ja-alphabet-hiragana-me",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "め",
+      "translation": "메",
+      "pronunciation": "me",
+      "note": "めがね · 안경"
+    },
+    {
+      "id": "ja-alphabet-hiragana-mo",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "も",
+      "translation": "모",
+      "pronunciation": "mo",
+      "note": "もも · 복숭아"
+    },
+    {
+      "id": "ja-alphabet-hiragana-ya",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "や",
+      "translation": "야",
+      "pronunciation": "ya",
+      "note": "やま · 산"
+    },
+    {
+      "id": "ja-alphabet-hiragana-yu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ゆ",
+      "translation": "유",
+      "pronunciation": "yu",
+      "note": "ゆき · 눈(雪)"
+    },
+    {
+      "id": "ja-alphabet-hiragana-yo",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "よ",
+      "translation": "요",
+      "pronunciation": "yo",
+      "note": "よる · 밤"
+    },
+    {
+      "id": "ja-alphabet-hiragana-ra",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ら",
+      "translation": "라",
+      "pronunciation": "ra",
+      "note": "らいねん · 내년"
+    },
+    {
+      "id": "ja-alphabet-hiragana-ri",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "り",
+      "translation": "리",
+      "pronunciation": "ri",
+      "note": "りんご · 사과"
+    },
+    {
+      "id": "ja-alphabet-hiragana-ru",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "る",
+      "translation": "루",
+      "pronunciation": "ru",
+      "note": "るす · 부재중"
+    },
+    {
+      "id": "ja-alphabet-hiragana-re",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "れ",
+      "translation": "레",
+      "pronunciation": "re",
+      "note": "れきし · 역사"
+    },
+    {
+      "id": "ja-alphabet-hiragana-ro",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ろ",
+      "translation": "로",
+      "pronunciation": "ro",
+      "note": "ろうか · 복도"
+    },
+    {
+      "id": "ja-alphabet-hiragana-wa",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "わ",
+      "translation": "와",
+      "pronunciation": "wa",
+      "note": "わたし · 나"
+    },
+    {
+      "id": "ja-alphabet-hiragana-wo",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "を",
+      "translation": "오",
+      "pronunciation": "o",
+      "note": "목적격 조사 · 단어에는 쓰지 않아요"
+    },
+    {
+      "id": "ja-alphabet-hiragana-n",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ん",
+      "translation": "응",
+      "pronunciation": "n",
+      "note": "ほん · 책 · 받침처럼 ㄴ·ㅇ·ㅁ으로 읽어요"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-transport",
+  "title": "교통수단과 이동",
+  "level": "A1",
+  "topic": "교통",
+  "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-transport-bus",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "xe buýt",
+      "translation": "버스",
+      "examples": [
+        {
+          "text": "Xe buýt lại đến muộn.",
+          "translation": "버스가 또 늦게 와요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-transport-motorbike",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "xe máy",
+      "translation": "오토바이",
+      "note": "베트남의 대표 교통수단이에요.",
+      "examples": [
+        {
+          "text": "Ở Việt Nam nhiều người đi xe máy.",
+          "translation": "베트남에서는 많은 사람이 오토바이를 타요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-transport-taxi",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "taxi",
+      "translation": "택시",
+      "note": "nhé는 부드럽게 제안할 때 붙여요.",
+      "examples": [
+        {
+          "text": "Mình đi taxi nhé.",
+          "translation": "우리 택시 타요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-transport-airport",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "sân bay",
+      "translation": "공항",
+      "examples": [
+        {
+          "text": "Đi sân bay thế nào?",
+          "translation": "공항에 어떻게 가요?"
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-transport-station",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "nhà ga",
+      "translation": "역",
+      "note": "cách đây = 여기서 떨어져.",
+      "examples": [
+        {
+          "text": "Nhà ga cách đây năm phút.",
+          "translation": "역은 여기서 5분 거리예요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-transport-ticket",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "vé",
+      "translation": "표, 승차권",
+      "examples": [
+        {
+          "text": "Cho tôi một vé đi Huế.",
+          "translation": "후에행 표 한 장 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-transport-platform",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "sân ga",
+      "translation": "승강장",
+      "examples": [
+        {
+          "text": "Tàu chạy từ sân ga số ba.",
+          "translation": "기차는 3번 승강장에서 출발해요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-transport-exit",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "lối ra",
+      "translation": "출구",
+      "note": "ở đâu = 어디에.",
+      "examples": [
+        {
+          "text": "Lối ra ở đâu?",
+          "translation": "출구가 어디예요?"
+        }
+      ]
+    }
+  ]
+}

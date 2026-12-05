@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-people",
+  "title": "사람과 동물",
+  "level": "A1",
+  "topic": "사람",
+  "description": "주변 사람과 동물을 가리키는 단어예요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-people-friend",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "友達",
+      "translation": "친구",
+      "pronunciation": "ともだち · tomodachi",
+      "examples": [
+        {
+          "text": "友達は大阪に住んでいます。",
+          "translation": "친구는 오사카에 살아요.",
+          "pronunciation": "tomodachi wa Ōsaka ni sunde imasu"
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-people-teacher",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "先生",
+      "translation": "선생님",
+      "pronunciation": "せんせい · sensei",
+      "note": "의사나 변호사도 先生라고 불러요.",
+      "examples": [
+        {
+          "text": "先生はとても優しいです。",
+          "translation": "선생님은 아주 친절해요.",
+          "pronunciation": "sensei wa totemo yasashii desu"
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-people-cat",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "猫",
+      "translation": "고양이",
+      "pronunciation": "ねこ · neko",
+      "examples": [
+        {
+          "text": "猫がソファで寝ています。",
+          "translation": "고양이가 소파에서 자고 있어요.",
+          "pronunciation": "neko ga sofa de nete imasu"
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-people-dog",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "犬",
+      "translation": "개",
+      "pronunciation": "いぬ · inu",
+      "examples": [
+        {
+          "text": "毎晩、犬と散歩します。",
+          "translation": "매일 밤 개와 산책해요.",
+          "pronunciation": "maiban, inu to sanpo shimasu"
+        }
+      ]
+    }
+  ]
+}

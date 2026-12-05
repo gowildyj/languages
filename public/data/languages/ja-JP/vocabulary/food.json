@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-food",
+  "title": "음식과 음료",
+  "level": "A1",
+  "topic": "음식",
+  "description": "식당과 카페에서 바로 쓰는 기본 단어예요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-food-water",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "水",
+      "translation": "물",
+      "pronunciation": "みず · mizu",
+      "note": "식당에서는 앞에 お를 붙여 お水라고 많이 해요.",
+      "image": {
+        "path": "media/images/water.webp",
+        "alt": "유리잔에 담긴 물"
+      },
+      "examples": [
+        {
+          "text": "お水をください。",
+          "translation": "물 주세요.",
+          "pronunciation": "omizu o kudasai"
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-food-coffee",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "コーヒー",
+      "translation": "커피",
+      "pronunciation": "kōhī",
+      "note": "ー는 앞 모음을 길게 읽어요.",
+      "image": {
+        "path": "media/images/coffee.webp",
+        "alt": "커피 한 잔"
+      },
+      "examples": [
+        {
+          "text": "コーヒーを一つください。",
+          "translation": "커피 하나 주세요.",
+          "pronunciation": "kōhī o hitotsu kudasai"
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-food-orange",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "オレンジ",
+      "translation": "오렌지",
+      "pronunciation": "orenji",
+      "image": {
+        "path": "media/images/orange.webp",
+        "alt": "오렌지"
+      },
+      "examples": [
+        {
+          "text": "このオレンジはとても甘いです。",
+          "translation": "이 오렌지는 아주 달아요.",
+          "pronunciation": "kono orenji wa totemo amai desu"
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-food-bread",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "パン",
+      "translation": "빵",
+      "pronunciation": "pan",
+      "note": "포르투갈어에서 온 말이에요.",
+      "examples": [
+        {
+          "text": "パン屋でパンを買います。",
+          "translation": "빵집에서 빵을 사요.",
+          "pronunciation": "pan'ya de pan o kaimasu"
+        }
+      ]
+    }
+  ]
+}

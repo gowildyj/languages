@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-transport",
+  "title": "교통수단과 이동",
+  "level": "A1",
+  "topic": "교통",
+  "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-transport-bus",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "バス",
+      "translation": "버스",
+      "pronunciation": "basu",
+      "examples": [
+        {
+          "text": "バスがまた遅れています。",
+          "translation": "버스가 또 늦어요.",
+          "pronunciation": "basu ga mata okurete imasu"
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-transport-subway",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "地下鉄",
+      "translation": "지하철",
+      "pronunciation": "ちかてつ · chikatetsu",
+      "note": "수단 + で.",
+      "examples": [
+        {
+          "text": "地下鉄で会社に行きます。",
+          "translation": "지하철로 회사에 가요.",
+          "pronunciation": "chikatetsu de kaisha ni ikimasu"
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-transport-taxi",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "タクシー",
+      "translation": "택시",
+      "pronunciation": "takushī",
+      "note": "탈것에는 に乗る.",
+      "examples": [
+        {
+          "text": "タクシーに乗りましょう。",
+          "translation": "택시 타요.",
+          "pronunciation": "takushī ni norimashō"
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-transport-airport",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "空港",
+      "translation": "공항",
+      "pronunciation": "くうこう · kūkō",
+      "examples": [
+        {
+          "text": "空港までどうやって行きますか。",
+          "translation": "공항까지 어떻게 가요?",
+          "pronunciation": "kūkō made dō yatte ikimasu ka"
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-transport-station",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "駅",
+      "translation": "역",
+      "pronunciation": "えき · eki",
+      "examples": [
+        {
+          "text": "駅は歩いて五分です。",
+          "translation": "역은 걸어서 5분이에요.",
+          "pronunciation": "eki wa aruite gofun desu"
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-transport-ticket",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "切符",
+      "translation": "표, 승차권",
+      "pronunciation": "きっぷ · kippu",
+      "note": "종이 표는 枚로 세요.",
+      "examples": [
+        {
+          "text": "京都までの切符を一枚ください。",
+          "translation": "교토까지 가는 표 한 장 주세요.",
+          "pronunciation": "Kyōto made no kippu o ichimai kudasai"
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-transport-platform",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ホーム",
+      "translation": "승강장",
+      "pronunciation": "hōmu",
+      "note": "platform의 줄임말. 승강장 번호는 〜番線.",
+      "examples": [
+        {
+          "text": "電車は三番線から出ます。",
+          "translation": "전철은 3번 선에서 출발해요.",
+          "pronunciation": "densha wa sanbansen kara demasu"
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-transport-exit",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "出口",
+      "translation": "출구",
+      "pronunciation": "でぐち · deguchi",
+      "examples": [
+        {
+          "text": "出口はどこですか。",
+          "translation": "출구가 어디예요?",
+          "pronunciation": "deguchi wa doko desu ka"
+        }
+      ]
+    }
+  ]
+}

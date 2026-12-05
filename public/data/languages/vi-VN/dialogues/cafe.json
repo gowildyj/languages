@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-cafe",
+  "title": "카페에서 주문하기",
+  "level": "A1",
+  "topic": "일상",
+  "description": "연유 아이스커피를 주문하고, 매장에서 마실지 고른 뒤 계산해 봐요.",
+  "items": [
+    {
+      "id": "vi-dialogues-cafe-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Chào anh! Anh uống gì ạ?",
+      "translation": "안녕하세요! 뭐 드시겠어요?",
+      "speaker": "직원",
+      "note": "ạ는 문장 끝에 붙여 공손함을 나타내요."
+    },
+    {
+      "id": "vi-dialogues-cafe-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Cho tôi một ly cà phê sữa đá.",
+      "translation": "연유 아이스커피 한 잔 주세요.",
+      "speaker": "손님",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-cafe-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Anh uống ở đây hay mang về ạ?",
+      "translation": "여기서 드세요, 가져가세요?",
+      "speaker": "직원"
+    },
+    {
+      "id": "vi-dialogues-cafe-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Uống ở đây.",
+      "translation": "여기서 마실게요.",
+      "speaker": "손님"
+    },
+    {
+      "id": "vi-dialogues-cafe-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ba mươi lăm nghìn ạ.",
+      "translation": "3만 5천 동입니다.",
+      "speaker": "직원"
+    },
+    {
+      "id": "vi-dialogues-cafe-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Đây. Cảm ơn em!",
+      "translation": "여기요. 고마워요!",
+      "speaker": "손님",
+      "note": "직원이 자기보다 어리면 em이라고 불러요."
+    }
+  ]
+}

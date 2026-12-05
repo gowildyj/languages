@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "it-sentences-greetings",
+  "title": "인사",
+  "level": "A1",
+  "topic": "인사",
+  "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
+  "items": [
+    {
+      "id": "it-sentences-greetings-buongiorno",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Buongiorno!",
+      "translation": "안녕하세요.",
+      "pronunciation": "/bwɔnˈdʒorno/",
+      "note": "오후 늦게까지 쓰는 정중한 인사예요. 저녁에는 Buonasera."
+    },
+    {
+      "id": "it-sentences-greetings-ciao",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Ciao!",
+      "translation": "안녕!",
+      "pronunciation": "/ˈtʃaːo/",
+      "note": "친한 사이에서 만날 때와 헤어질 때 모두 써요."
+    },
+    {
+      "id": "it-sentences-greetings-grazie",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Grazie mille.",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "/ˈɡrattsje ˈmille/",
+      "note": "대답은 Prego(천만에요)."
+    },
+    {
+      "id": "it-sentences-greetings-come-stai",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Come stai?",
+      "translation": "어떻게 지내?",
+      "pronunciation": "/ˈkoːme ˈstai/",
+      "note": "정중하게는 Come sta? 대답은 Bene, grazie."
+    },
+    {
+      "id": "it-sentences-greetings-piacere",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Piacere.",
+      "translation": "반가워요.",
+      "pronunciation": "/pjaˈtʃeːre/",
+      "note": "처음 만나 악수하며 말해요."
+    },
+    {
+      "id": "it-sentences-greetings-scusi",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Scusi.",
+      "translation": "실례합니다.",
+      "pronunciation": "/ˈskuːzi/",
+      "note": "모르는 사람에게. 친한 사이에는 Scusa."
+    },
+    {
+      "id": "it-sentences-greetings-arrivederci",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Arrivederci!",
+      "translation": "안녕히 가세요!",
+      "pronunciation": "/arriveˈdertʃi/",
+      "note": "헤어질 때 쓰는 정중한 인사예요."
+    }
+  ]
+}

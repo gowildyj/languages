@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-transport",
+  "title": "교통수단과 이동",
+  "level": "A1",
+  "topic": "교통",
+  "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
+  "items": [
+    {
+      "id": "es-vocabulary-transport-autobus",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el autobús",
+      "translation": "버스",
+      "pronunciation": "/el awtoˈβus/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "El autobús llega tarde otra vez.",
+          "translation": "버스가 또 늦게 와요.",
+          "pronunciation": "/el awtoˈβus ˈʎeɣa ˈtaɾðe ˈotɾa βeθ/"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-transport-metro",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el metro",
+      "translation": "지하철",
+      "pronunciation": "/el ˈmetɾo/",
+      "note": "교통수단 앞에는 en: en metro, en tren.",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Voy al trabajo en metro.",
+          "translation": "지하철로 출근해요.",
+          "pronunciation": "/boj al tɾaˈβaxo en ˈmetɾo/"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-transport-taxi",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el taxi",
+      "translation": "택시",
+      "pronunciation": "/el ˈtaksi/",
+      "note": "중남미에서는 tomar un taxi라고 해요.",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Vamos a coger un taxi.",
+          "translation": "택시 타요.",
+          "pronunciation": "/ˈbamos a koˈxeɾ un ˈtaksi/"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-transport-aeropuerto",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el aeropuerto",
+      "translation": "공항",
+      "pronunciation": "/el aeɾoˈpweɾto/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "¿Cómo llego al aeropuerto?",
+          "translation": "공항에 어떻게 가요?",
+          "pronunciation": "/ˈkomo ˈʎeɣo al aeɾoˈpweɾto/"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-transport-estacion",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la estación",
+      "translation": "역",
+      "pronunciation": "/la estaˈθjon/",
+      "note": "-ción으로 끝나는 명사는 여성이에요.",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "La estación está a cinco minutos.",
+          "translation": "역은 5분 거리예요.",
+          "pronunciation": "/la estaˈθjon esˈta a ˈθiŋko miˈnutos/"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-transport-billete",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el billete",
+      "translation": "표, 승차권",
+      "pronunciation": "/el biˈʎete/",
+      "note": "중남미에서는 el boleto.",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Un billete para Toledo, por favor.",
+          "translation": "톨레도행 표 한 장 주세요.",
+          "pronunciation": "/um biˈʎete ˈpaɾa toˈleðo poɾ faˈβoɾ/"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-transport-anden",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el andén",
+      "translation": "승강장",
+      "pronunciation": "/el anˈden/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "El tren sale del andén tres.",
+          "translation": "기차는 3번 승강장에서 출발해요.",
+          "pronunciation": "/el tɾen ˈsale ðel anˈden tɾes/"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-transport-salida",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la salida",
+      "translation": "출구",
+      "pronunciation": "/la saˈliða/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "¿Dónde está la salida?",
+          "translation": "출구가 어디예요?",
+          "pronunciation": "/ˈdonde esˈta la saˈliða/"
+        }
+      ]
+    }
+  ]
+}

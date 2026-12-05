@@ -114,6 +114,8 @@ export function buildQuiz(pool: LessonItem[], modes: QuizMode[], count: number |
 /** Removes case, spacing, punctuation/symbols and accents (Latin/Cyrillic only — Thai marks are letters). */
 export function normalizeAnswer(value: string) {
   const plain = value.normalize('NFC').toLocaleLowerCase().replace(/[\p{P}\p{S}\s]+/gu, '')
+    // Arabic: vowel marks and tatweel are optional in writing, and hamza seats on alif vary.
+    .replace(/[\u064B-\u065F\u0670\u0640]/g, '').replace(/[أإآ]/g, 'ا')
   return /^[\p{Script=Latin}\p{Script=Cyrillic}\p{M}\d]*$/u.test(plain.normalize('NFD'))
     ? plain.normalize('NFD').replace(/\p{M}+/gu, '').normalize('NFC')
     : plain

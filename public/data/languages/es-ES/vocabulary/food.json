@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-food",
+  "title": "음식과 음료",
+  "level": "A1",
+  "topic": "음식",
+  "description": "식당과 카페에서 바로 쓰는 기본 단어예요.",
+  "items": [
+    {
+      "id": "es-vocabulary-food-agua",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el agua",
+      "translation": "물",
+      "pronunciation": "/el ˈaɣwa/",
+      "note": "여성 명사지만 강세 있는 a로 시작해 단수에서 el을 써요.",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "el"
+      },
+      "image": {
+        "path": "media/images/water.webp",
+        "alt": "유리잔에 담긴 물"
+      },
+      "examples": [
+        {
+          "text": "Un vaso de agua, por favor.",
+          "translation": "물 한 잔 주세요.",
+          "pronunciation": "/un ˈbaso de ˈaɣwa poɾ faˈβoɾ/"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-food-cafe",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el café",
+      "translation": "커피",
+      "pronunciation": "/el kaˈfe/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "image": {
+        "path": "media/images/coffee.webp",
+        "alt": "커피 한 잔"
+      },
+      "examples": [
+        {
+          "text": "Tomo un café cada mañana.",
+          "translation": "저는 매일 아침 커피를 마셔요.",
+          "pronunciation": "/ˈtomo un kaˈfe ˈkaða maˈɲana/"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-food-naranja",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la naranja",
+      "translation": "오렌지",
+      "pronunciation": "/la naˈɾaŋxa/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "image": {
+        "path": "media/images/orange.webp",
+        "alt": "오렌지"
+      },
+      "examples": [
+        {
+          "text": "Esta naranja está muy dulce.",
+          "translation": "이 오렌지는 아주 달아요.",
+          "pronunciation": "/ˈesta naˈɾaŋxa esˈta muj ˈdulθe/"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-food-pan",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el pan",
+      "translation": "빵",
+      "pronunciation": "/el pan/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Compro pan en la panadería.",
+          "translation": "빵집에서 빵을 사요.",
+          "pronunciation": "/ˈkompɾo pan en la panaðeˈɾia/"
+        }
+      ]
+    }
+  ]
+}

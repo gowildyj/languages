@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-people",
+  "title": "사람과 동물",
+  "level": "A1",
+  "topic": "사람",
+  "description": "주변 사람과 동물을 가리키는 단어예요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-people-friend",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "bạn",
+      "translation": "친구",
+      "note": "또래에게 ‘너’라고 부를 때도 bạn을 써요.",
+      "examples": [
+        {
+          "text": "Bạn tôi sống ở Đà Nẵng.",
+          "translation": "제 친구는 다낭에 살아요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-people-teacher",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "giáo viên",
+      "translation": "선생님",
+      "note": "부를 때는 thầy(남) · cô(여).",
+      "examples": [
+        {
+          "text": "Giáo viên của tôi rất tốt bụng.",
+          "translation": "우리 선생님은 아주 친절해요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-people-cat",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "con mèo",
+      "translation": "고양이",
+      "note": "con은 동물 앞의 분류사 · đang = ~하는 중.",
+      "examples": [
+        {
+          "text": "Con mèo đang ngủ trên ghế sofa.",
+          "translation": "고양이가 소파 위에서 자고 있어요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-people-dog",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "con chó",
+      "translation": "개",
+      "examples": [
+        {
+          "text": "Tối nào tôi cũng dắt chó đi dạo.",
+          "translation": "매일 저녁 개를 산책시켜요."
+        }
+      ]
+    }
+  ]
+}

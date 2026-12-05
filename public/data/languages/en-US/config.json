@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "locale": "en-US",
+  "direction": "ltr",
+  "modules": [
+    {
+      "type": "alphabet",
+      "title": "문자",
+      "description": "글자와 소리를 하나씩 듣기",
+      "units": [
+        {
+          "id": "en-alphabet-sounds",
+          "title": "철자와 소리",
+          "level": "A1",
+          "topic": "문자",
+          "description": "영어는 철자와 소리가 자주 달라요. 한국어에 없는 소리를 대표 단어로 들어 보세요.",
+          "path": "data/languages/en-US/alphabet/sounds.json",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "문법",
+      "description": "규칙을 이해하고 예문으로 익히기",
+      "units": [
+        {
+          "id": "en-grammar-be",
+          "title": "동사 be (~이다)",
+          "level": "A1",
+          "topic": "동사",
+          "description": "주어에 따라 바뀌는 am · is · are",
+          "path": "data/languages/en-US/grammar/be.json",
+          "count": 5
+        },
+        {
+          "id": "en-grammar-articles",
+          "title": "관사 a · an · the",
+          "level": "A1",
+          "topic": "명사",
+          "description": "처음 말하는 하나는 a/an, 서로 아는 것은 the",
+          "path": "data/languages/en-US/grammar/articles.json",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "단어",
+      "description": "주제별 단어와 예문",
+      "units": [
+        {
+          "id": "en-vocabulary-food",
+          "title": "음식과 음료",
+          "level": "A1",
+          "topic": "음식",
+          "description": "식당과 카페에서 바로 쓰는 기본 단어예요.",
+          "path": "data/languages/en-US/vocabulary/food.json",
+          "count": 4,
+          "examples": 4
+        },
+        {
+          "id": "en-vocabulary-people",
+          "title": "사람과 동물",
+          "level": "A1",
+          "topic": "사람",
+          "description": "주변 사람과 동물을 가리키는 단어예요.",
+          "path": "data/languages/en-US/vocabulary/people.json",
+          "count": 4,
+          "examples": 4
+        },
+        {
+          "id": "en-vocabulary-daily",
+          "title": "일상",
+          "level": "A1",
+          "topic": "일상",
+          "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
+          "path": "data/languages/en-US/vocabulary/daily.json",
+          "count": 5,
+          "examples": 5
+        },
+        {
+          "id": "en-vocabulary-transport",
+          "title": "교통수단과 이동",
+          "level": "A1",
+          "topic": "교통",
+          "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
+          "path": "data/languages/en-US/vocabulary/transport.json",
+          "count": 8,
+          "examples": 8
+        }
+      ]
+    },
+    {
+      "type": "sentences",
+      "title": "문장",
+      "description": "바로 쓰는 표현",
+      "units": [
+        {
+          "id": "en-sentences-greetings",
+          "title": "인사",
+          "level": "A1",
+          "topic": "인사",
+          "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
+          "path": "data/languages/en-US/sentences/greetings.json",
+          "count": 7
+        },
+        {
+          "id": "en-sentences-travel",
+          "title": "여행과 식당",
+          "level": "A1",
+          "topic": "여행",
+          "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+          "path": "data/languages/en-US/sentences/travel.json",
+          "count": 6
+        },
+        {
+          "id": "en-sentences-hotel-requests",
+          "title": "호텔에서 요청하기",
+          "level": "A2",
+          "topic": "숙소",
+          "description": "호텔 예약, 시설 이용, 짐 보관 등 숙소에서 필요한 요청을 익혀요.",
+          "path": "data/languages/en-US/sentences/hotel-requests.json",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "type": "dialogues",
+      "title": "회화",
+      "description": "상황별 대화를 화자별로 듣기",
+      "units": [
+        {
+          "id": "en-dialogues-cafe",
+          "title": "카페에서 주문하기",
+          "level": "A1",
+          "topic": "일상",
+          "description": "라테를 주문하고, 매장에서 마실지 포장할지 고른 뒤 계산해 봐요.",
+          "path": "data/languages/en-US/dialogues/cafe.json",
+          "count": 6
+        },
+        {
+          "id": "en-dialogues-intro",
+          "title": "처음 만났을 때",
+          "level": "A1",
+          "topic": "만남",
+          "description": "처음 만난 사람과 이름과 출신을 소개해요. I’m …은 ‘저는 …이에요’예요.",
+          "path": "data/languages/en-US/dialogues/intro.json",
+          "count": 4
+        },
+        {
+          "id": "en-dialogues-hotel-checkin",
+          "title": "호텔 체크인",
+          "level": "A1",
+          "topic": "숙소",
+          "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
+          "path": "data/languages/en-US/dialogues/hotel-checkin.json",
+          "count": 8
+        }
+      ]
+    }
+  ]
+}

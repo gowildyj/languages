@@ -40,6 +40,8 @@ const details = z.union([
   z.strictObject({ locale: z.literal('ru-RU'), stress: label.optional(), gender: z.enum(['masculine', 'feminine', 'neuter']).optional() }),
   z.strictObject({ locale: z.literal('fr-FR'), gender: z.enum(['masculine', 'feminine']).optional(), article: label.optional(), plural: label.optional() }),
   z.strictObject({ locale: z.literal('zh-CN'), pinyin: label, measureWord: label.optional() }),
+  z.strictObject({ locale: z.enum(['es-ES', 'it-IT']), gender: z.enum(['masculine', 'feminine']).optional(), article: label.optional(), plural: label.optional() }),
+  z.strictObject({ locale: z.literal('ar-SA'), gender: z.enum(['masculine', 'feminine']).optional() }),
 ])
 
 export const exampleSchema = z.strictObject({ text: label, translation: label, pronunciation: label.optional() })

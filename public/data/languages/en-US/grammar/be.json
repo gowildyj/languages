@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-grammar-be",
+  "title": "동사 be (~이다)",
+  "level": "A1",
+  "topic": "동사",
+  "description": "주어에 따라 바뀌는 am · is · are",
+  "explanation": [
+    "be 동사는 ‘~이다, ~에 있다’를 뜻해요. 주어에 따라 I am, you are, he/she/it is, we/they are로 바뀝니다.",
+    "말할 때는 보통 줄여서 I’m, you’re, she’s, we’re처럼 써요.",
+    "의문문은 be 동사를 주어 앞으로 보내고, 부정문은 be 동사 뒤에 not을 붙여요: Is it cold? / It isn’t cold."
+  ],
+  "points": [
+    "I → am",
+    "he · she · it → is",
+    "you · we · they → are",
+    "부정: am not · isn’t · aren’t"
+  ],
+  "items": [
+    {
+      "id": "en-grammar-be-i",
+      "locale": "en-US",
+      "type": "grammar",
+      "level": "A1",
+      "text": "I am Korean.",
+      "translation": "저는 한국인이에요.",
+      "pronunciation": "/aɪ æm kəˈɹiən/",
+      "note": "I → am · 말할 땐 I’m"
+    },
+    {
+      "id": "en-grammar-be-you",
+      "locale": "en-US",
+      "type": "grammar",
+      "level": "A1",
+      "text": "You are late.",
+      "translation": "너 늦었어.",
+      "pronunciation": "/ju ɑɹ leɪt/",
+      "note": "you → are · 단수와 복수 모두"
+    },
+    {
+      "id": "en-grammar-be-she",
+      "locale": "en-US",
+      "type": "grammar",
+      "level": "A1",
+      "text": "She is a nurse.",
+      "translation": "그녀는 간호사예요.",
+      "pronunciation": "/ʃi ɪz ə nɝs/",
+      "note": "he · she · it → is · 직업 앞에는 a/an"
+    },
+    {
+      "id": "en-grammar-be-we",
+      "locale": "en-US",
+      "type": "grammar",
+      "level": "A1",
+      "text": "We are friends.",
+      "translation": "우리는 친구예요.",
+      "pronunciation": "/wi ɑɹ fɹɛndz/",
+      "note": "we · they → are"
+    },
+    {
+      "id": "en-grammar-be-question",
+      "locale": "en-US",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Is it cold?",
+      "translation": "추워요?",
+      "pronunciation": "/ɪz ɪt koʊld/",
+      "note": "의문문은 be 동사를 주어 앞으로"
+    }
+  ]
+}

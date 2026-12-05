@@ -149,8 +149,9 @@ function buildDetails(locale: string, row: CsvRow): LessonItem['details'] | unde
   const entries = (pairs: [string, unknown][]) => Object.fromEntries(pairs.filter(([, value]) => value !== undefined && value !== ''))
   if (locale === 'zh-CN') { const pinyin = row.pinyin || row.pronunciation; return pinyin ? { locale, pinyin, ...entries([['measureWord', row.measure_word]]) } as LessonItem['details'] : undefined }
   const fields = locale === 'ru-RU' ? entries([['stress', row.stress], ['gender', row.gender]])
-    : locale === 'fr-FR' ? entries([['gender', row.gender], ['article', row.article]])
-      : locale === 'th-TH' ? entries([['consonantClass', row.consonant_class], ['obsolete', row.obsolete === 'true' ? true : undefined]])
+    : locale === 'fr-FR' || locale === 'es-ES' || locale === 'it-IT' ? entries([['gender', row.gender], ['article', row.article]])
+      : locale === 'ar-SA' ? entries([['gender', row.gender]])
+        : locale === 'th-TH' ? entries([['consonantClass', row.consonant_class], ['obsolete', row.obsolete === 'true' ? true : undefined]])
         : {}
   return Object.keys(fields).length ? { locale, ...fields } as LessonItem['details'] : undefined
 }

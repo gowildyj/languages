@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-sentences-greetings",
+  "title": "인사",
+  "level": "A1",
+  "topic": "인사",
+  "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
+  "items": [
+    {
+      "id": "vi-sentences-greetings-xin-chao",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Xin chào!",
+      "translation": "안녕하세요.",
+      "note": "누구에게나 쓰는 기본 인사예요."
+    },
+    {
+      "id": "vi-sentences-greetings-chao-chi",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Chào chị!",
+      "translation": "안녕하세요! (손위 여성에게)",
+      "note": "실제로는 호칭을 붙여요: anh(손위 남성), chị(손위 여성), em(손아래)."
+    },
+    {
+      "id": "vi-sentences-greetings-cam-on",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Cảm ơn nhiều.",
+      "translation": "정말 감사합니다.",
+      "note": "대답은 Không có gì(천만에요)."
+    },
+    {
+      "id": "vi-sentences-greetings-khoe-khong",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Bạn khỏe không?",
+      "translation": "잘 지내요?",
+      "note": "대답은 Tôi khỏe, cảm ơn."
+    },
+    {
+      "id": "vi-sentences-greetings-rat-vui",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Rất vui được gặp bạn.",
+      "translation": "만나서 반가워요."
+    },
+    {
+      "id": "vi-sentences-greetings-xin-loi",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Xin lỗi.",
+      "translation": "실례합니다. / 죄송합니다.",
+      "note": "부르거나 사과할 때 모두 써요."
+    },
+    {
+      "id": "vi-sentences-greetings-hen-gap",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Hẹn gặp lại!",
+      "translation": "또 만나요!",
+      "note": "헤어질 때 쓰는 인사예요."
+    }
+  ]
+}

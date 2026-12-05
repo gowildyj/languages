@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "en-vocabulary-food",
+  "title": "음식과 음료",
+  "level": "A1",
+  "topic": "음식",
+  "description": "식당과 카페에서 바로 쓰는 기본 단어예요.",
+  "items": [
+    {
+      "id": "en-vocabulary-food-water",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "water",
+      "translation": "물",
+      "pronunciation": "/ˈwɔtɚ/",
+      "image": {
+        "path": "media/images/water.webp",
+        "alt": "유리잔에 담긴 물"
+      },
+      "examples": [
+        {
+          "text": "Can I have some water?",
+          "translation": "물 좀 주시겠어요?",
+          "pronunciation": "/kən aɪ hæv səm ˈwɔtɚ/"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-food-coffee",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "coffee",
+      "translation": "커피",
+      "pronunciation": "/ˈkɔfi/",
+      "image": {
+        "path": "media/images/coffee.webp",
+        "alt": "커피 한 잔"
+      },
+      "examples": [
+        {
+          "text": "I drink coffee every morning.",
+          "translation": "저는 매일 아침 커피를 마셔요.",
+          "pronunciation": "/aɪ dɹɪŋk ˈkɔfi ˈɛvɹi ˈmɔɹnɪŋ/"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-food-orange",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "orange",
+      "translation": "오렌지",
+      "pronunciation": "/ˈɔɹɪndʒ/",
+      "image": {
+        "path": "media/images/orange.webp",
+        "alt": "오렌지"
+      },
+      "examples": [
+        {
+          "text": "This orange is very sweet.",
+          "translation": "이 오렌지는 아주 달아요.",
+          "pronunciation": "/ðɪs ˈɔɹɪndʒ ɪz ˈvɛɹi swit/"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-food-bread",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "bread",
+      "translation": "빵",
+      "pronunciation": "/bɹɛd/",
+      "note": "셀 수 없는 명사라 a bread라고 하지 않아요.",
+      "examples": [
+        {
+          "text": "I bought some bread.",
+          "translation": "빵을 좀 샀어요.",
+          "pronunciation": "/aɪ bɔt səm bɹɛd/"
+        }
+      ]
+    }
+  ]
+}

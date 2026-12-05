@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-people",
+  "title": "사람과 동물",
+  "level": "A1",
+  "topic": "사람",
+  "description": "주변 사람과 동물을 가리키는 단어예요.",
+  "items": [
+    {
+      "id": "es-vocabulary-people-amigo",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el amigo",
+      "translation": "친구(남)",
+      "pronunciation": "/el aˈmiɣo/",
+      "note": "여자 친구는 la amiga.",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Mi amigo vive en Sevilla.",
+          "translation": "제 친구는 세비야에 살아요.",
+          "pronunciation": "/mi aˈmiɣo ˈbiβe en seˈβiʎa/"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-people-profesora",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la profesora",
+      "translation": "선생님(여)",
+      "pronunciation": "/la pɾofeˈsoɾa/",
+      "note": "남자 선생님은 el profesor.",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "La profesora es muy simpática.",
+          "translation": "선생님은 아주 친절해요.",
+          "pronunciation": "/la pɾofeˈsoɾa es muj simˈpatika/"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-people-gato",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el gato",
+      "translation": "고양이",
+      "pronunciation": "/el ˈɡato/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "El gato duerme en el sofá.",
+          "translation": "고양이가 소파에서 자요.",
+          "pronunciation": "/el ˈɡato ˈdweɾme en el soˈfa/"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-people-perro",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el perro",
+      "translation": "개",
+      "pronunciation": "/el ˈpero/",
+      "note": "al = a + el.",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "examples": [
+        {
+          "text": "Paseo al perro por la tarde.",
+          "translation": "오후에 개를 산책시켜요.",
+          "pronunciation": "/paˈseo al ˈpero poɾ la ˈtaɾðe/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-sentences-greetings",
+  "title": "인사",
+  "level": "A1",
+  "topic": "인사",
+  "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
+  "items": [
+    {
+      "id": "ar-sentences-greetings-salam",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A1",
+      "text": "السلام عليكم.",
+      "translation": "안녕하세요.",
+      "pronunciation": "as-salāmu ʿalaykum",
+      "note": "‘평화가 함께하기를’. 대답은 وعليكم السلام."
+    },
+    {
+      "id": "ar-sentences-greetings-marhaba",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A1",
+      "text": "مرحبًا!",
+      "translation": "안녕하세요!",
+      "pronunciation": "marḥaban",
+      "note": "가볍게 쓰는 인사예요."
+    },
+    {
+      "id": "ar-sentences-greetings-sabah",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A1",
+      "text": "صباح الخير.",
+      "translation": "좋은 아침이에요.",
+      "pronunciation": "ṣabāḥ al-khayr",
+      "note": "대답은 صباح النور(빛의 아침)."
+    },
+    {
+      "id": "ar-sentences-greetings-shukran",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A1",
+      "text": "شكرًا جزيلًا.",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "shukran jazīlan",
+      "note": "대답은 عفوًا(천만에요)."
+    },
+    {
+      "id": "ar-sentences-greetings-kayfa",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A1",
+      "text": "كيف حالك؟",
+      "translation": "어떻게 지내세요?",
+      "pronunciation": "kayfa ḥāluk",
+      "note": "대답은 بخير، الحمد لله(잘 지내요, 덕분에)."
+    },
+    {
+      "id": "ar-sentences-greetings-tasharrafna",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A1",
+      "text": "تشرفنا.",
+      "translation": "만나서 반가워요.",
+      "pronunciation": "tasharrafnā",
+      "note": "‘만나서 영광이에요’라는 뜻이에요."
+    },
+    {
+      "id": "ar-sentences-greetings-maa-salama",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A1",
+      "text": "مع السلامة.",
+      "translation": "안녕히 가세요.",
+      "pronunciation": "maʿa as-salāma",
+      "note": "헤어질 때 쓰는 인사예요."
+    }
+  ]
+}

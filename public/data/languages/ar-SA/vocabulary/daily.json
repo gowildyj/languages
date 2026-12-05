@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-daily",
+  "title": "일상",
+  "level": "A1",
+  "topic": "일상",
+  "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-daily-book",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "كتاب",
+      "translation": "책",
+      "pronunciation": "kitāb",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "image": {
+        "path": "media/images/book.webp",
+        "alt": "펼친 책"
+      },
+      "examples": [
+        {
+          "text": "أقرأ كتابًا جميلًا.",
+          "translation": "좋은 책을 읽고 있어요.",
+          "pronunciation": "aqraʼ kitāban jamīlan"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-daily-house",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "بيت",
+      "translation": "집",
+      "pronunciation": "bayt",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أرجع إلى البيت في الساعة السادسة.",
+          "translation": "6시에 집에 돌아가요.",
+          "pronunciation": "arjiʿ ilā al-bayt fī as-sāʿa as-sādisa"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-daily-school",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "مدرسة",
+      "translation": "학교",
+      "pronunciation": "madrasa",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "يذهب الأطفال إلى المدرسة مشيًا.",
+          "translation": "아이들은 걸어서 학교에 가요.",
+          "pronunciation": "yadhhab al-aṭfāl ilā al-madrasa mashyan"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-daily-today",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "اليوم",
+      "translation": "오늘",
+      "pronunciation": "al-yawm",
+      "examples": [
+        {
+          "text": "الجو حار جدًا اليوم.",
+          "translation": "오늘 정말 더워요.",
+          "pronunciation": "al-jaww ḥārr jiddan al-yawm"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-daily-tomorrow",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "غدًا",
+      "translation": "내일",
+      "pronunciation": "ghadan",
+      "note": "여성에게는 أراكِ(arāki).",
+      "examples": [
+        {
+          "text": "أراك غدًا!",
+          "translation": "내일 봐요!",
+          "pronunciation": "arāka ghadan"
+        }
+      ]
+    }
+  ]
+}

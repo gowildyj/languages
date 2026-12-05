@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-intro",
+  "title": "처음 만났을 때",
+  "level": "A1",
+  "topic": "만남",
+  "description": "처음 만난 또래와 이름과 출신을 소개해요. mình은 친근하게 ‘나’를 가리켜요.",
+  "items": [
+    {
+      "id": "vi-dialogues-intro-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Chào bạn, mình tên là Min.",
+      "translation": "안녕, 내 이름은 민이야.",
+      "speaker": "민",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-intro-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Chào bạn! Mình là Linh. Rất vui được gặp bạn.",
+      "translation": "안녕! 나는 린이야. 만나서 반가워.",
+      "speaker": "린",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-intro-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Mình đến từ Hàn Quốc.",
+      "translation": "나는 한국에서 왔어.",
+      "speaker": "민"
+    },
+    {
+      "id": "vi-dialogues-intro-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ồ, hay quá! Chào mừng bạn!",
+      "translation": "와, 멋지다! 환영해!",
+      "speaker": "린"
+    }
+  ]
+}

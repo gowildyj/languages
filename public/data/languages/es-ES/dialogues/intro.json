@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-intro",
+  "title": "처음 만났을 때",
+  "level": "A1",
+  "topic": "만남",
+  "description": "처음 만난 사람과 이름과 출신을 소개해요. Me llamo …는 ‘제 이름은 …이에요’예요.",
+  "items": [
+    {
+      "id": "es-dialogues-intro-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Hola, me llamo Min.",
+      "translation": "안녕하세요, 제 이름은 민이에요.",
+      "speaker": "민",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-intro-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¡Hola! Yo soy Lucía. Encantada.",
+      "translation": "안녕하세요! 저는 루시아예요. 반가워요.",
+      "speaker": "루시아",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-intro-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Encantado. Soy de Corea.",
+      "translation": "반가워요. 저는 한국에서 왔어요.",
+      "speaker": "민"
+    },
+    {
+      "id": "es-dialogues-intro-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¡Qué bien! Bienvenido.",
+      "translation": "와, 좋네요! 환영해요.",
+      "speaker": "루시아",
+      "note": "상대가 남성이면 Bienvenido, 여성이면 Bienvenida."
+    }
+  ]
+}

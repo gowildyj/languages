@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-sentences-hotel-requests",
+  "title": "호텔에서 요청하기",
+  "level": "A2",
+  "topic": "숙소",
+  "description": "호텔 예약, 시설 이용, 짐 보관 등 숙소에서 필요한 요청을 익혀요.",
+  "items": [
+    {
+      "id": "ja-sentences-hotel-requests-yoyaku",
+      "locale": "ja-JP",
+      "type": "sentences",
+      "level": "A2",
+      "text": "予約しています。",
+      "translation": "예약했어요.",
+      "pronunciation": "yoyaku shite imasu",
+      "note": "뒤에 キムです(김입니다)를 붙여요."
+    },
+    {
+      "id": "ja-sentences-hotel-requests-choshoku",
+      "locale": "ja-JP",
+      "type": "sentences",
+      "level": "A2",
+      "text": "朝食は何時からですか。",
+      "translation": "아침 식사는 몇 시부터예요?",
+      "pronunciation": "chōshoku wa nanji kara desu ka",
+      "note": "〜から = ~부터."
+    },
+    {
+      "id": "ja-sentences-hotel-requests-wifi",
+      "locale": "ja-JP",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Wi-Fiのパスワードは何ですか。",
+      "translation": "와이파이 비밀번호가 뭐예요?",
+      "pronunciation": "waifai no pasuwādo wa nan desu ka"
+    },
+    {
+      "id": "ja-sentences-hotel-requests-checkout",
+      "locale": "ja-JP",
+      "type": "sentences",
+      "level": "A2",
+      "text": "チェックアウトは何時ですか。",
+      "translation": "체크아웃은 몇 시예요?",
+      "pronunciation": "chekkuauto wa nanji desu ka"
+    },
+    {
+      "id": "ja-sentences-hotel-requests-nimotsu",
+      "locale": "ja-JP",
+      "type": "sentences",
+      "level": "A2",
+      "text": "荷物を預かってもらえますか。",
+      "translation": "짐을 맡아 주실 수 있나요?",
+      "pronunciation": "nimotsu o azukatte moraemasu ka",
+      "note": "〜てもらえますか = ~해 주실 수 있나요?"
+    },
+    {
+      "id": "ja-sentences-hotel-requests-taoru",
+      "locale": "ja-JP",
+      "type": "sentences",
+      "level": "A2",
+      "text": "タオルをもう一枚いただけますか。",
+      "translation": "수건 한 장 더 받을 수 있을까요?",
+      "pronunciation": "taoru o mō ichimai itadakemasu ka",
+      "note": "いただけますか는 아주 정중한 부탁이에요."
+    },
+    {
+      "id": "ja-sentences-hotel-requests-shizuka",
+      "locale": "ja-JP",
+      "type": "sentences",
+      "level": "A2",
+      "text": "もう少し静かな部屋はありますか。",
+      "translation": "좀 더 조용한 방 있나요?",
+      "pronunciation": "mō sukoshi shizuka na heya wa arimasu ka",
+      "note": "静か + な + 명사."
+    },
+    {
+      "id": "ja-sentences-hotel-requests-oyu",
+      "locale": "ja-JP",
+      "type": "sentences",
+      "level": "A2",
+      "text": "部屋のお湯が出ません。",
+      "translation": "방에 온수가 안 나와요.",
+      "pronunciation": "heya no oyu ga demasen",
+      "note": "お湯 = 뜨거운 물."
+    }
+  ]
+}

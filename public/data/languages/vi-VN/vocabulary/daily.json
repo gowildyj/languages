@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-daily",
+  "title": "일상",
+  "level": "A1",
+  "topic": "일상",
+  "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-daily-book",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "sách",
+      "translation": "책",
+      "note": "책은 cuốn으로 세요.",
+      "image": {
+        "path": "media/images/book.webp",
+        "alt": "펼친 책"
+      },
+      "examples": [
+        {
+          "text": "Tôi đang đọc một cuốn sách hay.",
+          "translation": "재미있는 책을 읽고 있어요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-daily-house",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "nhà",
+      "translation": "집",
+      "note": "về nhà = 집에 돌아가다.",
+      "examples": [
+        {
+          "text": "Sáu giờ tôi về nhà.",
+          "translation": "6시에 집에 가요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-daily-school",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "trường học",
+      "translation": "학교",
+      "examples": [
+        {
+          "text": "Bọn trẻ đi bộ đến trường.",
+          "translation": "아이들은 걸어서 학교에 가요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-daily-today",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "hôm nay",
+      "translation": "오늘",
+      "note": "quá = 너무(감탄).",
+      "examples": [
+        {
+          "text": "Hôm nay trời nóng quá.",
+          "translation": "오늘 정말 더워요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-daily-tomorrow",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ngày mai",
+      "translation": "내일",
+      "examples": [
+        {
+          "text": "Hẹn gặp lại ngày mai!",
+          "translation": "내일 봐요!"
+        }
+      ]
+    }
+  ]
+}

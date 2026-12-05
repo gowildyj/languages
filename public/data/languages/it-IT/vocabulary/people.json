@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "it-vocabulary-people",
+  "title": "사람과 동물",
+  "level": "A1",
+  "topic": "사람",
+  "description": "주변 사람과 동물을 가리키는 단어예요.",
+  "items": [
+    {
+      "id": "it-vocabulary-people-amico",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’amico",
+      "translation": "친구(남)",
+      "pronunciation": "/laˈmiːko/",
+      "note": "여자 친구는 l’amica. 소유사 앞에 관사를 붙여요: il mio amico.",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Il mio amico abita a Milano.",
+          "translation": "제 친구는 밀라노에 살아요.",
+          "pronunciation": "/il ˈmiːo aˈmiːko ˈaːbita a miˈlaːno/"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-people-insegnante",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’insegnante",
+      "translation": "선생님",
+      "pronunciation": "/linseɲˈɲante/",
+      "note": "남녀 모두 같은 형태예요: il/la insegnante.",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "L’insegnante è molto gentile.",
+          "translation": "선생님은 아주 친절해요.",
+          "pronunciation": "/linseɲˈɲante ɛ ˈmolto dʒenˈtiːle/"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-people-gatto",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il gatto",
+      "translation": "고양이",
+      "pronunciation": "/il ˈɡatto/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Il gatto dorme sul divano.",
+          "translation": "고양이가 소파에서 자요.",
+          "pronunciation": "/il ˈɡatto ˈdɔrme sul diˈvaːno/"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-people-cane",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il cane",
+      "translation": "개",
+      "pronunciation": "/il ˈkaːne/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Porto fuori il cane ogni sera.",
+          "translation": "매일 저녁 개를 산책시켜요.",
+          "pronunciation": "/ˈpɔrto ˈfwɔːri il ˈkaːne ˈoɲɲi ˈseːra/"
+        }
+      ]
+    }
+  ]
+}
