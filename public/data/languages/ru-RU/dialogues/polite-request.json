@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-polite-request",
+  "title": "친구에게 도움을 요청하고 다른 시간 정하기",
+  "level": "A2",
+  "description": "친구에게 도움을 요청하고 다른 시간 정하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-polite-request-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Можешь помочь мне передвинуть стол?",
+      "translation": "테이블 옮기는 걸 도와줄 수 있어?",
+      "pronunciation": "mózhesh' pomóch' mne peredvínut' stol?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-polite-request-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Извини, мне сейчас нужно уйти.",
+      "translation": "미안해, 지금 가야 해.",
+      "pronunciation": "izviní, mne seychás núzhno uytí.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-polite-request-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ничего страшного. А вечером ты сможешь?",
+      "translation": "괜찮아. 저녁에는 가능해?",
+      "pronunciation": "nichegó stráshnogo. a vécherom ty smózhesh'?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-polite-request-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, после семи.",
+      "translation": "응, 7시 이후에.",
+      "pronunciation": "da, pósle semí.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-polite-request-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Спасибо, тогда сделаем это вечером.",
+      "translation": "고마워, 그럼 저녁에 하자.",
+      "pronunciation": "spasíbo, togdá sdélayem éto vécherom.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-polite-request-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Договорились.",
+      "translation": "좋아, 그렇게 하자.",
+      "pronunciation": "dogovorílis'.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

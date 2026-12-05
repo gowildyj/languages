@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-clear-misunderstanding",
+  "title": "메시지의 약속 취소 의미를 잘못 이해했을 때",
+  "level": "B1",
+  "description": "메시지의 약속 취소 의미를 잘못 이해했을 때 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-clear-misunderstanding-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เหมือนจะเข้าใจข้อความเมื่อวานผิดไปค่ะ",
+      "translation": "어제 메시지를 잘못 이해한 것 같아요.",
+      "pronunciation": "mʉ̌an jà khâo-jai khɔ̂ɔ-khwaam mʉ̂a-waan phìt pai khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-clear-misunderstanding-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เข้าใจว่ายังไงเหรอครับ",
+      "translation": "어떻게 이해했어요?",
+      "pronunciation": "khâo-jai wâa yang-ngai rɔ̌ɔ khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-clear-misunderstanding-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "นึกว่ายกเลิกนัดทั้งหมดค่ะ",
+      "translation": "약속을 아예 취소한 줄 알았어요.",
+      "pronunciation": "nʉ́k wâa yók-lə̂ək nát tháng-mòt khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-clear-misunderstanding-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ไม่ได้ยกเลิกครับ แค่ขอเลื่อนเวลา",
+      "translation": "취소한 게 아니에요. 시간만 늦추자는 거였어요.",
+      "pronunciation": "mâi dâi yók-lə̂ək khráp, khɛ̂ɛ khɔ̌ɔ lʉ̂an wee-laa",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-clear-misunderstanding-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "อ๋อ เข้าใจแล้วค่ะ น่าจะถามให้ชัดเจนกว่านี้",
+      "translation": "아, 이해했어요. 좀 더 확실하게 물어봤어야 했어요.",
+      "pronunciation": "ɔ̌ɔ, khâo-jai lɛ́ɛo khâ, nâa jà thǎam hâi chát-jeen gwàa níi",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-clear-misunderstanding-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ผมก็น่าจะอธิบายให้ชัดกว่านี้ครับ",
+      "translation": "저도 좀 더 명확하게 설명했어야 했어요.",
+      "pronunciation": "phǒm kɔ̂ɔ nâa jà à-thí-baai hâi chát gwàa níi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-clear-misunderstanding-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "งั้นเราหาเวลาใหม่ที่สะดวกทั้งคู่ดีไหมคะ",
+      "translation": "그럼 둘 다 편한 시간을 다시 찾아볼까요?",
+      "pronunciation": "ngán rao hǎa wee-laa mài thîi sà-dùak tháng khûu dii mǎi khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-clear-misunderstanding-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ดีครับ มาดูตารางเวลาด้วยกัน",
+      "translation": "좋아요, 함께 일정을 확인해요.",
+      "pronunciation": "dii khráp, maa duu dtaa-raang wee-laa dûai kan",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

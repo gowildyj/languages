@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-confirm-understanding",
+  "title": "약속 장소를 정확하게 확인하기",
+  "level": "A2",
+  "description": "약속 장소를 정확하게 확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-confirm-understanding-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "On se retrouve devant la gare ?",
+      "translation": "기차역 앞에서 만나는 거야?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-confirm-understanding-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Non, devant la boulangerie à côté de la gare.",
+      "translation": "아니, 역 옆 빵집 앞에서.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-confirm-understanding-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Celle qui est près de l'entrée principale ?",
+      "translation": "정문 근처에 있는 곳?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-confirm-understanding-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Oui, exactement.",
+      "translation": "응, 맞아.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-confirm-understanding-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "D'accord, devant la boulangerie à dix heures.",
+      "translation": "좋아, 10시에 빵집 앞에서.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-confirm-understanding-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Parfait, à tout à l'heure !",
+      "translation": "좋아, 이따 봐!",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

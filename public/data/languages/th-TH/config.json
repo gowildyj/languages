@@ -1155,6 +1155,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "th-dialogues-word-meaning",
+          "title": "태국어 단어의 뜻과 예문 묻기",
+          "level": "A1",
+          "description": "태국어 단어의 뜻과 예문 묻기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/th-TH/dialogues/word-meaning.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "th-dialogues-confirm-understanding",
+          "title": "약속 시간과 장소를 다시 확인하기",
+          "level": "A2",
+          "description": "약속 시간과 장소를 다시 확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/th-TH/dialogues/confirm-understanding.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "th-dialogues-polite-request",
+          "title": "충전기 빌리기와 양해 구하기",
+          "level": "A2",
+          "description": "충전기 빌리기와 양해 구하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/th-TH/dialogues/polite-request.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "th-dialogues-clear-misunderstanding",
+          "title": "메시지의 약속 취소 의미를 잘못 이해했을 때",
+          "level": "B1",
+          "description": "메시지의 약속 취소 의미를 잘못 이해했을 때 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/th-TH/dialogues/clear-misunderstanding.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "th-dialogues-resolve-disagreement",
+          "title": "공용 공간 사용 시간과 소음 조율하기",
+          "level": "B2",
+          "description": "공용 공간 사용 시간과 소음 조율하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/th-TH/dialogues/resolve-disagreement.json",
+          "count": 10,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-confirm-understanding",
+  "title": "변경된 약속 장소와 시간 확인하기",
+  "level": "A2",
+  "description": "변경된 약속 장소와 시간 확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-confirm-understanding-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我们还是在地铁站见吗？",
+      "translation": "우리 여전히 지하철역에서 만나요?",
+      "pronunciation": "wǒmen háishi zài dìtiězhàn jiàn ma?",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒmen háishi zài dìtiězhàn jiàn ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-confirm-understanding-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "改到地铁站旁边的书店吧。",
+      "translation": "지하철역 옆 서점으로 바꿔요.",
+      "pronunciation": "gǎi dào dìtiězhàn pángbiān de shūdiàn ba.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gǎi dào dìtiězhàn pángbiān de shūdiàn ba."
+      }
+    },
+    {
+      "id": "zh-dialogues-confirm-understanding-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "时间也改了吗？",
+      "translation": "시간도 바뀌었나요?",
+      "pronunciation": "shíjiān yě gǎi le ma?",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "shíjiān yě gǎi le ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-confirm-understanding-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "没有，还是下午两点。",
+      "translation": "아니요, 여전히 오후 2시예요.",
+      "pronunciation": "méiyǒu, háishi xiàwǔ liǎng diǎn.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "méiyǒu, háishi xiàwǔ liǎng diǎn."
+      }
+    },
+    {
+      "id": "zh-dialogues-confirm-understanding-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "那就是下午两点在书店见，对吗？",
+      "translation": "그럼 오후 2시에 서점에서 만나는 거죠?",
+      "pronunciation": "nà jiù shì xiàwǔ liǎng diǎn zài shūdiàn jiàn, duì ma?",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà jiù shì xiàwǔ liǎng diǎn zài shūdiàn jiàn, duì ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-confirm-understanding-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "对，到时候见！",
+      "translation": "네, 그때 봐요!",
+      "pronunciation": "duì, dào shíhou jiàn!",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, dào shíhou jiàn!"
+      }
+    }
+  ]
+}

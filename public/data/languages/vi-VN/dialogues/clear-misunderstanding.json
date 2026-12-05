@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-clear-misunderstanding",
+  "title": "주말 약속 날짜를 잘못 이해했을 때",
+  "level": "B1",
+  "description": "주말 약속 날짜를 잘못 이해했을 때 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "vi-dialogues-clear-misunderstanding-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hình như mình hiểu nhầm tin nhắn của bạn hôm qua.",
+      "translation": "어제 메시지를 잘못 이해한 것 같아요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-clear-misunderstanding-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bạn hiểu thế nào?",
+      "translation": "어떻게 이해했어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-clear-misunderstanding-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mình tưởng bạn hẹn vào Chủ nhật tuần sau.",
+      "translation": "다음 주 일요일에 만나자는 줄 알았어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-clear-misunderstanding-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "À, ý mình là Chủ nhật tuần này.",
+      "translation": "아, 이번 주 일요일이라는 뜻이었어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-clear-misunderstanding-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tiếc quá, hôm đó mình đã có việc rồi.",
+      "translation": "아쉽네요, 그날은 이미 일정이 있어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-clear-misunderstanding-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Không sao, mình đổi sang hôm khác cũng được.",
+      "translation": "괜찮아요, 다른 날로 바꿔도 돼요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-clear-misunderstanding-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vậy mình chọn ngày cụ thể rồi nhắn lại nhé.",
+      "translation": "그럼 정확한 날짜를 골라 다시 메시지 보내요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-clear-misunderstanding-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Được, như vậy sẽ rõ ràng hơn.",
+      "translation": "좋아요, 그러면 더 명확하겠어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

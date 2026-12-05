@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-polite-request",
+  "title": "부탁을 거절하고 다른 방법 제안하기",
+  "level": "A2",
+  "description": "부탁을 거절하고 다른 방법 제안하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-polite-request-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Could I borrow your laptop for a minute?",
+      "translation": "노트북을 잠깐 빌려도 될까요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-polite-request-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sorry, I need it for a meeting.",
+      "translation": "미안해요, 회의에 필요해요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-polite-request-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No worries. Is there another computer I can use?",
+      "translation": "괜찮아요. 사용할 수 있는 다른 컴퓨터가 있나요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-polite-request-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "There's one in the common room.",
+      "translation": "공용 공간에 하나 있어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-polite-request-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Thanks, I'll try that one.",
+      "translation": "감사해요, 그걸 써 볼게요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-polite-request-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I hope it works for you.",
+      "translation": "잘 이용할 수 있으면 좋겠어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

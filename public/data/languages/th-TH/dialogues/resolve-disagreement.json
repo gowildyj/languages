@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-resolve-disagreement",
+  "title": "공용 공간 사용 시간과 소음 조율하기",
+  "level": "B2",
+  "description": "공용 공간 사용 시간과 소음 조율하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-resolve-disagreement-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ขอคุยเรื่องเสียงดังในพื้นที่ส่วนกลางตอนดึกหน่อยได้ไหมคะ",
+      "translation": "늦은 밤 공용 공간의 소음에 대해 이야기해도 될까요?",
+      "pronunciation": "khɔ̌ɔ khui rʉ̂ang sǐiang dang nai phʉ́ʉn-thîi sùan-glaang dtɔɔn dʉ̀k nɔ̀i dâi mǎi khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-resolve-disagreement-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ได้ครับ รบกวนการพักผ่อนหรือเปล่าครับ",
+      "translation": "네, 휴식에 방해가 되었나요?",
+      "pronunciation": "dâi khráp, róp-guan gaan phák-phɔ̀ɔn rʉ̌ʉ bplào khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-resolve-disagreement-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "นิดหน่อยค่ะ ต้องตื่นเช้าแล้วเสียงคุยดังเข้ามาในห้อง",
+      "translation": "조금요. 일찍 일어나야 하는데 대화 소리가 방까지 들려요.",
+      "pronunciation": "nít nɔ̀i khâ, dtɔ̂ng dtʉ̀ʉn cháao lɛ́ɛo sǐiang khui dang khâo maa nai hɔ̂ng",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-resolve-disagreement-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ขอโทษครับ ผมไม่รู้ว่าได้ยินถึงในห้อง",
+      "translation": "죄송해요, 방 안까지 들리는 줄 몰랐어요.",
+      "pronunciation": "khɔ̌ɔ-thôot khráp, phǒm mâi rúu wâa dâi-yin thʉ̌ng nai hɔ̂ng",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-resolve-disagreement-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ไม่ได้อยากห้ามทุกคนใช้พื้นที่นะคะ แค่อยากให้เบาเสียงลง",
+      "translation": "모두 공간을 쓰지 못하게 하려는 건 아니에요. 소리만 줄였으면 해요.",
+      "pronunciation": "mâi dâi yàak hâam thúk khon chái phʉ́ʉn-thîi ná khá, khɛ̂ɛ yàak hâi bao sǐiang long",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-resolve-disagreement-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ถ้าตกลงกันว่าให้เบาเสียงหลังสี่ทุ่มจะดีไหมครับ",
+      "translation": "밤 10시 이후에는 소리를 줄이기로 합의하면 어떨까요?",
+      "pronunciation": "thâa dtòk-long kan wâa hâi bao sǐiang lǎng sìi thûm jà dii mǎi khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-resolve-disagreement-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ดีค่ะ ถ้าจะคุยกันนาน ๆ ก็ใช้ห้องนั่งเล่นอีกฝั่งได้",
+      "translation": "좋아요. 오래 이야기할 거라면 반대편 라운지를 이용해도 돼요.",
+      "pronunciation": "dii khâ, thâa jà khui kan naan naan kɔ̂ɔ chái hɔ̂ng nâng-lên ìik fàng dâi",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-resolve-disagreement-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ผมจะลองคุยกับคนอื่นดูนะครับ",
+      "translation": "다른 사람들과 이야기해 볼게요.",
+      "pronunciation": "phǒm jà lɔɔng khui gàp khon ʉ̀ʉn duu ná khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-resolve-disagreement-9",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ขอบคุณที่ช่วยกันหาทางออกนะคะ",
+      "translation": "함께 해결책을 찾아 주셔서 감사합니다.",
+      "pronunciation": "khɔ̀ɔp-khun thîi chûai kan hǎa thaang-ɔ̀ɔk ná khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-resolve-disagreement-10",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "ยินดีครับ ลองทำแบบนี้สักอาทิตย์ก่อน",
+      "translation": "천만에요, 일단 일주일 정도 이렇게 해 봐요.",
+      "pronunciation": "yin-dii khráp, lɔɔng tham bɛ̀ɛp níi sàk aa-thít kɔ̀ɔn",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

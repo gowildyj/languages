@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-confirm-understanding",
+  "title": "만나는 장소와 시간 확인하기",
+  "level": "A2",
+  "description": "만나는 장소와 시간 확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-confirm-understanding-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل سنلتقي أمام المتحف غدًا؟",
+      "translation": "내일 박물관 앞에서 만날까요?",
+      "pronunciation": "hal sanaltaqī amāma al-matḥaf ghadan?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-confirm-understanding-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "لا، عند المقهى بجانب المتحف.",
+      "translation": "아니요, 박물관 옆 카페에서요.",
+      "pronunciation": "lā, ʿinda al-maqhā bijānib al-matḥaf.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-confirm-understanding-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "وهل الموعد في الساعة العاشرة؟",
+      "translation": "약속은 10시인가요?",
+      "pronunciation": "wa-hal al-mawʿid fī as-sāʿa al-ʿāshira?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-confirm-understanding-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، لم يتغير الوقت.",
+      "translation": "네, 시간은 바뀌지 않았어요.",
+      "pronunciation": "naʿam, lam yataghayyar al-waqt.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-confirm-understanding-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "إذن، عند المقهى في العاشرة، صحيح؟",
+      "translation": "그럼 10시에 카페에서 만나는 거죠?",
+      "pronunciation": "idhan, ʿinda al-maqhā fī al-ʿāshira, ṣaḥīḥ?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-confirm-understanding-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، إلى الغد.",
+      "translation": "네, 내일 봐요.",
+      "pronunciation": "naʿam, ilā al-ghad.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

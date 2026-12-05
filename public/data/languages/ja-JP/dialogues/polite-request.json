@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-polite-request",
+  "title": "친구에게 우산 빌리기",
+  "level": "A2",
+  "description": "친구에게 우산 빌리기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-polite-request-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "傘を貸してもらえませんか。",
+      "translation": "우산을 빌려주실 수 있나요?",
+      "pronunciation": "kasa o kashite moraemasen ka.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-polite-request-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "すみません、今日は私も使うんです。",
+      "translation": "죄송해요, 오늘은 저도 써야 해요.",
+      "pronunciation": "sumimasen, kyō wa watashi mo tsukau n desu.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-polite-request-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "そうですか。近くで買えるところはありますか。",
+      "translation": "그렇군요. 근처에 살 수 있는 곳이 있나요?",
+      "pronunciation": "sō desu ka. chikaku de kaeru tokoro wa arimasu ka.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-polite-request-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "駅前のコンビニにあると思います。",
+      "translation": "역 앞 편의점에 있을 것 같아요.",
+      "pronunciation": "ekimae no konbini ni aru to omoimasu.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-polite-request-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ありがとうございます。行ってみます。",
+      "translation": "감사합니다. 가 볼게요.",
+      "pronunciation": "arigatō gozaimasu. itte mimasu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-polite-request-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "気をつけてくださいね。",
+      "translation": "조심해서 가세요.",
+      "pronunciation": "ki o tsukete kudasai ne.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

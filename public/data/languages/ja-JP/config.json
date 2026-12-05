@@ -1164,6 +1164,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "ja-dialogues-word-meaning",
+          "title": "일본어 단어의 뜻과 예문 묻기",
+          "level": "A1",
+          "description": "일본어 단어의 뜻과 예문 묻기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/ja-JP/dialogues/word-meaning.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ja-dialogues-confirm-understanding",
+          "title": "모임 시간과 출구 다시 확인하기",
+          "level": "A2",
+          "description": "모임 시간과 출구 다시 확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/ja-JP/dialogues/confirm-understanding.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ja-dialogues-polite-request",
+          "title": "친구에게 우산 빌리기",
+          "level": "A2",
+          "description": "친구에게 우산 빌리기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/ja-JP/dialogues/polite-request.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ja-dialogues-clear-misunderstanding",
+          "title": "모임에 가져올 물건에 관한 오해 풀기",
+          "level": "B1",
+          "description": "모임에 가져올 물건에 관한 오해 풀기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/ja-JP/dialogues/clear-misunderstanding.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ja-dialogues-resolve-disagreement",
+          "title": "공동 여행에서 서로 다른 식사 취향 조율하기",
+          "level": "B2",
+          "description": "공동 여행에서 서로 다른 식사 취향 조율하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/ja-JP/dialogues/resolve-disagreement.json",
+          "count": 10,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

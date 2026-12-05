@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-word-meaning",
+  "title": "이탈리아어 표현 뜻과 쓰는 상황 묻기",
+  "level": "A1",
+  "description": "이탈리아어 표현 뜻과 쓰는 상황 묻기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "it-dialogues-word-meaning-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Che cosa vuol dire «magari»?",
+      "translation": "magari는 무슨 뜻이야?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-word-meaning-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "In questa frase significa «forse».",
+      "translation": "이 문장에서는 아마도라는 뜻이야.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-word-meaning-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Mi fai un esempio?",
+      "translation": "예를 하나 들어 줄래?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-word-meaning-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Magari ci vediamo domani.",
+      "translation": "아마 내일 만날 수도 있겠지.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-word-meaning-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ah, ho capito.",
+      "translation": "아, 이해했어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-word-meaning-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Esatto.",
+      "translation": "맞아.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

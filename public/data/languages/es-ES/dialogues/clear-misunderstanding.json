@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-clear-misunderstanding",
+  "title": "예약 인원을 잘못 전달한 상황 해결하기",
+  "level": "B1",
+  "description": "예약 인원을 잘못 전달한 상황 해결하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "es-dialogues-clear-misunderstanding-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Creo que ha habido un malentendido con la reserva.",
+      "translation": "예약에 오해가 있었던 것 같아요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-clear-misunderstanding-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Qué ha ocurrido?",
+      "translation": "무슨 일이 있었나요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-clear-misunderstanding-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Pedí una mesa para cuatro, pero en la confirmación pone dos.",
+      "translation": "네 명 자리를 요청했는데 확인서에는 두 명으로 되어 있어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-clear-misunderstanding-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Déjeme revisar el mensaje original.",
+      "translation": "원래 메시지를 확인해 볼게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-clear-misunderstanding-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Aquí está. Quizá no lo expliqué bien.",
+      "translation": "여기 있어요. 제가 잘 설명하지 못했을 수도 있어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-clear-misunderstanding-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ya veo. Voy a comprobar si podemos cambiar la reserva.",
+      "translation": "알겠습니다. 예약을 변경할 수 있는지 확인할게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-clear-misunderstanding-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Gracias. Si no es posible, podemos venir más tarde.",
+      "translation": "감사합니다. 안 된다면 더 늦게 와도 돼요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-clear-misunderstanding-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Perfecto, voy a buscar una alternativa.",
+      "translation": "좋습니다, 대안을 찾아볼게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

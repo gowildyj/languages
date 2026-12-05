@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-confirm-understanding",
+  "title": "변경된 모임 장소와 시간 확인하기",
+  "level": "A2",
+  "description": "변경된 모임 장소와 시간 확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-confirm-understanding-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Are we still meeting at the library?",
+      "translation": "여전히 도서관에서 만나는 건가요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-confirm-understanding-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No, let's meet at the café across the street.",
+      "translation": "아니요, 길 건너 카페에서 만나요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-confirm-understanding-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "At the same time as before?",
+      "translation": "시간은 전과 같아요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-confirm-understanding-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Actually, let's make it half an hour later.",
+      "translation": "사실 30분 늦춰요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-confirm-understanding-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "So, three thirty at the café, right?",
+      "translation": "그럼 3시 반에 카페에서 만나는 거죠?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-confirm-understanding-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Exactly. See you there!",
+      "translation": "맞아요. 거기서 봐요!",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

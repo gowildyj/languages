@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-polite-request",
+  "title": "충전기 빌리기와 양해 구하기",
+  "level": "A2",
+  "description": "충전기 빌리기와 양해 구하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-polite-request-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอยืมที่ชาร์จโทรศัพท์หน่อยได้ไหมคะ",
+      "translation": "휴대폰 충전기를 좀 빌릴 수 있나요?",
+      "pronunciation": "khɔ̌ɔ yʉʉm thîi cháat thoo-rá-sàp nɔ̀i dâi mǎi khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-polite-request-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอโทษครับ ตอนนี้ผมยังใช้อยู่",
+      "translation": "미안해요, 지금 제가 아직 쓰고 있어요.",
+      "pronunciation": "khɔ̌ɔ-thôot khráp, dtɔɔn-níi phǒm yang chái yùu",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-polite-request-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ไม่เป็นไรค่ะ ขอใช้ต่อได้ไหมคะ",
+      "translation": "괜찮아요. 다음에 제가 써도 될까요?",
+      "pronunciation": "mâi bpen rai khâ, khɔ̌ɔ chái dtɔ̀ɔ dâi mǎi khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-polite-request-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ อีกประมาณสิบนาที",
+      "translation": "네, 약 10분 후에요.",
+      "pronunciation": "dâi khráp, ìik bprà-maan sìp naa-thii",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-polite-request-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอบคุณค่ะ ไม่รีบค่ะ",
+      "translation": "감사합니다. 급하지 않아요.",
+      "pronunciation": "khɔ̀ɔp-khun khâ, mâi rîip khâ",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-polite-request-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ใช้เสร็จแล้วจะเอามาให้นะครับ",
+      "translation": "다 쓰면 가져다드릴게요.",
+      "pronunciation": "chái sèt lɛ́ɛo jà ao maa hâi ná khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

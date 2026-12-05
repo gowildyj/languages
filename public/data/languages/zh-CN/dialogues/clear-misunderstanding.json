@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-clear-misunderstanding",
+  "title": "메시지에서 생긴 시간 약속 오해 풀기",
+  "level": "B1",
+  "description": "메시지에서 생긴 시간 약속 오해 풀기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-clear-misunderstanding-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我好像误会了你昨天发的消息。",
+      "translation": "어제 보낸 메시지를 잘못 이해한 것 같아요.",
+      "pronunciation": "wǒ hǎoxiàng wùhuì le nǐ zuótiān fā de xiāoxi.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ hǎoxiàng wùhuì le nǐ zuótiān fā de xiāoxi."
+      }
+    },
+    {
+      "id": "zh-dialogues-clear-misunderstanding-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "怎么了？你是怎么理解的？",
+      "translation": "무슨 일이에요? 어떻게 이해했어요?",
+      "pronunciation": "zěnme le? nǐ shì zěnme lǐjiě de?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zěnme le? nǐ shì zěnme lǐjiě de?"
+      }
+    },
+    {
+      "id": "zh-dialogues-clear-misunderstanding-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我以为你说的是下周五，不是这周五。",
+      "translation": "이번 주 금요일이 아니라 다음 주 금요일이라고 생각했어요.",
+      "pronunciation": "wǒ yǐwéi nǐ shuō de shì xià zhōu wǔ, bú shì zhè zhōu wǔ.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ yǐwéi nǐ shuō de shì xià zhōu wǔ, bú shì zhè zhōu wǔ."
+      }
+    },
+    {
+      "id": "zh-dialogues-clear-misunderstanding-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "哦，可能是我没说清楚。",
+      "translation": "아, 제가 명확히 말하지 않았나 봐요.",
+      "pronunciation": "ò, kěnéng shì wǒ méi shuō qīngchu.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ò, kěnéng shì wǒ méi shuō qīngchu."
+      }
+    },
+    {
+      "id": "zh-dialogues-clear-misunderstanding-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我这周五已经有别的安排了。",
+      "translation": "이번 주 금요일에는 이미 다른 일정이 있어요.",
+      "pronunciation": "wǒ zhè zhōu wǔ yǐjīng yǒu bié de ānpái le.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ zhè zhōu wǔ yǐjīng yǒu bié de ānpái le."
+      }
+    },
+    {
+      "id": "zh-dialogues-clear-misunderstanding-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "没事，我们可以换个时间。",
+      "translation": "괜찮아요, 시간을 바꿀 수 있어요.",
+      "pronunciation": "méi shì, wǒmen kěyǐ huàn ge shíjiān.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "méi shì, wǒmen kěyǐ huàn ge shíjiān."
+      }
+    },
+    {
+      "id": "zh-dialogues-clear-misunderstanding-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "那我们把具体日期再确认一下吧。",
+      "translation": "그럼 정확한 날짜를 다시 확인해요.",
+      "pronunciation": "nà wǒmen bǎ jùtǐ rìqī zài quèrèn yíxià ba.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà wǒmen bǎ jùtǐ rìqī zài quèrèn yíxià ba."
+      }
+    },
+    {
+      "id": "zh-dialogues-clear-misunderstanding-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好，这样就不会弄错了。",
+      "translation": "좋아요, 그러면 잘못 이해하지 않겠네요.",
+      "pronunciation": "hǎo, zhèyàng jiù bú huì nòngcuò le.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, zhèyàng jiù bú huì nòngcuò le."
+      }
+    }
+  ]
+}

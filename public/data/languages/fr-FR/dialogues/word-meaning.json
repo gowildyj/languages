@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-word-meaning",
+  "title": "프랑스어 단어의 뜻과 예문 묻기",
+  "level": "A1",
+  "description": "프랑스어 단어의 뜻과 예문 묻기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-word-meaning-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ça veut dire quoi, « bientôt » ?",
+      "translation": "bientôt는 무슨 뜻이야?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-word-meaning-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ça veut dire dans peu de temps.",
+      "translation": "머지않아라는 뜻이야.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-word-meaning-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Tu peux me donner un exemple ?",
+      "translation": "예를 하나 들어 줄래?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-word-meaning-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Le bus arrive bientôt.",
+      "translation": "버스가 곧 도착해.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-word-meaning-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ah, je comprends !",
+      "translation": "아, 이해했어!",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-word-meaning-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Voilà, c'est ça.",
+      "translation": "그래, 바로 그거야.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}
