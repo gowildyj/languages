@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-tour",
+  "title": "박물관 입장 시간 변경하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "관광",
+  "description": "박물관 입장 시간 변경하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-tour-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hi, do you have a timed-entry ticket?",
+      "translation": "안녕하세요. 시간 지정 입장권이 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-tour-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Yes, but I'm running late. Can I switch to a later time?",
+      "translation": "네, 그런데 늦었어요. 더 늦은 시간으로 바꿀 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-tour-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "We have a few spots open at two thirty.",
+      "translation": "두 시 반에 몇 자리 남아 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-tour-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Would there be a fee to change my ticket?",
+      "translation": "입장권을 변경하면 수수료가 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-tour-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Not today. I'll update it for you.",
+      "translation": "오늘은 없어요. 변경해 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-tour-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "That's a huge help. Thank you.",
+      "translation": "정말 큰 도움이 됐어요. 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

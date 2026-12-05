@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-transport",
+  "title": "차량 호출 기사 만나기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "차량 호출 기사 만나기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-transport-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，您是尾号六八二一的乘客吗？",
+      "translation": "안녕하세요. 전화번호 끝자리가 6821인 승객이세요?",
+      "pronunciation": "nín hǎo, nín shì wěihào liù bā èr yī de chéngkè ma?",
+      "speaker": "기사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, nín shì wěihào liù bā èr yī de chéngkè ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-transport-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "对，您现在在哪儿？",
+      "translation": "네, 지금 어디에 계세요?",
+      "pronunciation": "duì, nín xiànzài zài nǎr?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, nín xiànzài zài nǎr?"
+      }
+    },
+    {
+      "id": "zh-dialogues-transport-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我在二号出口，车是白色的。",
+      "translation": "2번 출구에 있어요. 흰색 차예요.",
+      "pronunciation": "wǒ zài èr hào chūkǒu, chē shì báisè de.",
+      "speaker": "기사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ zài èr hào chūkǒu, chē shì báisè de."
+      }
+    },
+    {
+      "id": "zh-dialogues-transport-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我看到了，马上过去。",
+      "translation": "보여요. 바로 갈게요.",
+      "pronunciation": "wǒ kàn dào le, mǎshàng guòqu.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ kàn dào le, mǎshàng guòqu."
+      }
+    },
+    {
+      "id": "zh-dialogues-transport-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好，我在这儿等您。",
+      "translation": "네, 여기서 기다릴게요.",
+      "pronunciation": "hǎo, wǒ zài zhèr děng nín.",
+      "speaker": "기사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, wǒ zài zhèr děng nín."
+      }
+    },
+    {
+      "id": "zh-dialogues-transport-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "麻烦您帮我开一下后备箱。",
+      "translation": "트렁크 좀 열어 주세요.",
+      "pronunciation": "máfan nín bāng wǒ kāi yíxià hòubèixiāng.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "máfan nín bāng wǒ kāi yíxià hòubèixiāng."
+      }
+    }
+  ]
+}

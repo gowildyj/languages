@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-hotel-bags",
+  "title": "객실 에어컨 온도 문의하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "객실 에어컨 온도 문의하기 상황에서 실제로 주고받는 표현을 익혀요. 현대 표준 아랍어(MSA) 학습용 대화예요.",
+  "items": [
+    {
+      "id": "ar-dialogues-hotel-bags-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "كيف يمكنني مساعدتكِ؟",
+      "translation": "어떻게 도와드릴까요?",
+      "pronunciation": "kayfa yumkinunī musāʿadatuki?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-bags-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "المكيف في غرفتي بارد جدًا. كيف أرفع درجة الحرارة؟",
+      "translation": "방 에어컨이 너무 차가워요. 온도를 어떻게 올리나요?",
+      "pronunciation": "al-mukayyif fī ghurfatī bārid jiddan. kayfa arfaʿ darajat al-ḥarāra?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-hotel-bags-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "اضغطي على السهم المتجه إلى الأعلى.",
+      "translation": "위쪽 화살표를 누르세요.",
+      "pronunciation": "iḍghaṭī ʿalā as-sahm al-muttajih ilā al-aʿlā.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-bags-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "جربت ذلك، لكنه لا يعمل.",
+      "translation": "해 봤는데 작동하지 않아요.",
+      "pronunciation": "jarrabtu dhālika, lākinnahu lā yaʿmal.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-hotel-bags-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "سأرسل أحد الموظفين إلى غرفتكِ.",
+      "translation": "직원을 객실로 보내 드릴게요.",
+      "pronunciation": "sa-ursil aḥad al-muwaẓẓafīn ilā ghurfatiki.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-hotel-bags-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "شكرًا جزيلًا.",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "shukran jazīlan.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

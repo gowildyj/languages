@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-shopping-size",
+  "title": "옷 색상과 사이즈 문의하기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "쇼핑",
+  "description": "옷 색상과 사이즈 문의하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-shopping-size-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Bonjour, je peux vous aider ?",
+      "translation": "안녕하세요. 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-shopping-size-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Vous avez ce pull en bleu ?",
+      "translation": "이 스웨터 파란색도 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-shopping-size-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Oui. Vous faites quelle taille ?",
+      "translation": "네. 사이즈가 어떻게 되세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-shopping-size-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Du M, s’il vous plaît.",
+      "translation": "M 사이즈 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-shopping-size-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Voilà. Vous pouvez l’essayer ici.",
+      "translation": "여기 있습니다. 여기서 입어 보셔도 돼요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-shopping-size-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Merci !",
+      "translation": "감사합니다!",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

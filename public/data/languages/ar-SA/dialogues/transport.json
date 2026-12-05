@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-transport",
+  "title": "택시에서 목적지 확인하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "택시에서 목적지 확인하기 상황에서 실제로 주고받는 표현을 익혀요. 현대 표준 아랍어(MSA) 학습용 대화예요.",
+  "items": [
+    {
+      "id": "ar-dialogues-transport-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "إلى أين تريدين الذهاب؟",
+      "translation": "어디로 가시겠어요?",
+      "pronunciation": "ilā ayna turīdīn adh-dhahāb?",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-transport-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "إلى هذا الفندق، من فضلك.",
+      "translation": "이 호텔로 가 주세요.",
+      "pronunciation": "ilā hādhā al-funduq, min faḍlika.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-transport-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل لديكِ العنوان؟",
+      "translation": "주소가 있으세요?",
+      "pronunciation": "hal ladayki al-ʿunwān?",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-transport-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "نعم، هذا هو الموقع على الخريطة.",
+      "translation": "네, 지도에서 여기예요.",
+      "pronunciation": "naʿam, hādhā huwa al-mawqiʿ ʿalā al-kharīṭa.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-transport-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حسنًا، سأوصلكِ إلى المدخل الرئيسي.",
+      "translation": "네, 정문까지 모셔다드릴게요.",
+      "pronunciation": "ḥasanan, sa-ūṣiluki ilā al-madkhal ar-raʾīsī.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-transport-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "شكرًا. هل يمكنك فتح صندوق السيارة؟",
+      "translation": "감사합니다. 트렁크를 열어 주시겠어요?",
+      "pronunciation": "shukran. hal yumkinuka fatḥ ṣundūq as-sayyāra?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

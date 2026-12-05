@@ -205,6 +205,56 @@
           "description": "함께 먹는 사람이 고수를 싫어할 때 재료를 따로 요청해요.",
           "path": "data/languages/en-US/dialogues/food-side.json",
           "count": 6
+        },
+        {
+          "id": "en-dialogues-airport-seat",
+          "title": "통로 좌석 요청하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "통로 좌석 요청하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/airport-seat.json",
+          "count": 6
+        },
+        {
+          "id": "en-dialogues-transport",
+          "title": "공항에서 차량 호출하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "교통",
+          "description": "공항에서 차량 호출하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/transport.json",
+          "count": 6
+        },
+        {
+          "id": "en-dialogues-hotel-bags",
+          "title": "체크인 전 짐 맡기기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "체크인 전 짐 맡기기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/hotel-bags.json",
+          "count": 6
+        },
+        {
+          "id": "en-dialogues-shopping-size",
+          "title": "다른 사이즈 입어보기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "쇼핑",
+          "description": "다른 사이즈 입어보기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/shopping-size.json",
+          "count": 6
+        },
+        {
+          "id": "en-dialogues-tour",
+          "title": "박물관 입장 시간 변경하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "관광",
+          "description": "박물관 입장 시간 변경하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/tour.json",
+          "count": 6
         }
       ]
     }

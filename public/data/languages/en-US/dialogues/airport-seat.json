@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-airport-seat",
+  "title": "통로 좌석 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "통로 좌석 요청하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-airport-seat-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Good morning. May I see your passport?",
+      "translation": "안녕하세요. 여권을 보여 주시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-airport-seat-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Here you go. Is there an aisle seat available?",
+      "translation": "여기 있습니다. 통로 좌석이 남아 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-airport-seat-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Let me check. There's one near the back.",
+      "translation": "확인해 볼게요. 뒤쪽에 하나 있네요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-airport-seat-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "That's fine. I'll take it.",
+      "translation": "괜찮아요. 그 자리로 할게요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-airport-seat-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Do you have any bags to check?",
+      "translation": "부칠 짐이 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-airport-seat-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Just this suitcase, thanks.",
+      "translation": "이 여행 가방 하나뿐이에요. 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

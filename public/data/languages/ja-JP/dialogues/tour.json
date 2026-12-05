@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-tour",
+  "title": "당일치기 온천 이용하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "관광",
+  "description": "당일치기 온천 이용하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-tour-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "いらっしゃいませ。ご宿泊ですか。",
+      "translation": "어서 오세요. 숙박하시나요?",
+      "pronunciation": "irasshaimase. goshukuhaku desu ka.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-tour-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "いいえ、日帰り入浴はできますか。",
+      "translation": "아니요, 숙박하지 않고 목욕만 할 수 있나요?",
+      "pronunciation": "iie, higaeri nyūyoku wa dekimasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-tour-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい、午後八時までご利用いただけます。",
+      "translation": "네, 저녁 8시까지 이용하실 수 있어요.",
+      "pronunciation": "hai, gogo hachiji made goriyō itadakemasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-tour-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "タオルを持ってきていないんですが、借りられますか。",
+      "translation": "수건을 가져오지 않았는데 빌릴 수 있나요?",
+      "pronunciation": "taoru o motte kite inai n desu ga, kariraremasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-tour-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい、受付で貸し出しています。",
+      "translation": "네, 접수처에서 빌려 드립니다.",
+      "pronunciation": "hai, uketsuke de kashidashite imasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-tour-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "では、入浴とタオルをお願いします。",
+      "translation": "그럼 입욕과 수건 부탁드립니다.",
+      "pronunciation": "dewa, nyūyoku to taoru o onegai shimasu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

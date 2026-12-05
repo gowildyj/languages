@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-shopping-size",
+  "title": "시장 딸기 맛보고 사기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "쇼핑",
+  "description": "시장 딸기 맛보고 사기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-shopping-size-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Здравствуйте! Что вам взвесить?",
+      "translation": "안녕하세요. 무엇을 달아 드릴까요?",
+      "pronunciation": "zdrástvuyte! shto vam vzvésit'?",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-shopping-size-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Клубника сладкая?",
+      "translation": "딸기가 달아요?",
+      "pronunciation": "klubníka sládkaya?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-shopping-size-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Да, очень. Попробуйте.",
+      "translation": "네, 아주 달아요. 맛보세요.",
+      "pronunciation": "da, óchen'. papróbuyte.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-shopping-size-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Вкусная! Сколько стоит килограмм?",
+      "translation": "맛있네요! 1kg에 얼마예요?",
+      "pronunciation": "vkúsnaya! skól'ka stóit kilagrám?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-shopping-size-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Триста рублей.",
+      "translation": "300루블입니다.",
+      "pronunciation": "trísta rubléy.",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-shopping-size-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Мне полкило, пожалуйста.",
+      "translation": "500g 주세요.",
+      "pronunciation": "mnye palkiló, pazhálusta.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

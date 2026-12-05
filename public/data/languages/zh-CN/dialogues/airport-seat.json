@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-airport-seat",
+  "title": "통로 좌석 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "통로 좌석 요청하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-airport-seat-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，请出示一下护照。",
+      "translation": "안녕하세요. 여권을 보여 주세요.",
+      "pronunciation": "nín hǎo, qǐng chūshì yíxià hùzhào.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, qǐng chūshì yíxià hùzhào."
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-seat-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "给您。还有靠过道的座位吗？",
+      "translation": "여기 있습니다. 통로 쪽 좌석이 남아 있나요?",
+      "pronunciation": "gěi nín. hái yǒu kào guòdào de zuòwèi ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "gěi nín. hái yǒu kào guòdào de zuòwèi ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-seat-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有，后面还有一个。",
+      "translation": "네, 뒤쪽에 하나 남아 있어요.",
+      "pronunciation": "yǒu, hòumian hái yǒu yí ge.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu, hòumian hái yǒu yí ge."
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-seat-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "那就这个吧。",
+      "translation": "그럼 그 자리로 할게요.",
+      "pronunciation": "nà jiù zhège ba.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà jiù zhège ba."
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-seat-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有行李要托运吗？",
+      "translation": "부칠 짐이 있으세요?",
+      "pronunciation": "yǒu xíngli yào tuōyùn ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu xíngli yào tuōyùn ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-airport-seat-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有，就这一个箱子。",
+      "translation": "네, 이 여행 가방 하나요.",
+      "pronunciation": "yǒu, jiù zhè yí ge xiāngzi.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu, jiù zhè yí ge xiāngzi."
+      }
+    }
+  ]
+}

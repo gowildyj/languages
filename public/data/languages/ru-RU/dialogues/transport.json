@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-transport",
+  "title": "지하철 환승 방법 확인하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "지하철 환승 방법 확인하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-transport-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вам помочь?",
+      "translation": "도와드릴까요?",
+      "pronunciation": "vam pamóch'?",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-transport-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, как мне доехать до станции «Арбатская»?",
+      "translation": "네, 아르바츠카야역까지 어떻게 가나요?",
+      "pronunciation": "da, kak mnye dayékhat' da stántsii arbátskaya?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-transport-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вам нужно сделать пересадку.",
+      "translation": "환승하셔야 해요.",
+      "pronunciation": "vam núzhna sdélat' peresádku.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-transport-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "А где пересесть?",
+      "translation": "어디에서 갈아타나요?",
+      "pronunciation": "a gde peresést'?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-transport-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Вот здесь, я покажу на схеме.",
+      "translation": "여기요. 노선도에서 보여 드릴게요.",
+      "pronunciation": "vot zdes', ya pakazhú na skhéme.",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-transport-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Большое спасибо!",
+      "translation": "정말 감사합니다!",
+      "pronunciation": "bal'shóye spasíba!",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-airport-seat",
+  "title": "창가 좌석 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "창가 좌석 요청하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "vi-dialogues-airport-seat-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị cho em xem hộ chiếu nhé.",
+      "translation": "여권을 보여 주세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-airport-seat-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Đây ạ. Còn ghế cạnh cửa sổ không em?",
+      "translation": "여기 있어요. 창가 자리가 남아 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-airport-seat-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ còn một ghế ở hàng hai mươi.",
+      "translation": "네, 20열에 하나 남아 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-airport-seat-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vậy cho chị ghế đó nhé.",
+      "translation": "그럼 그 자리로 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-airport-seat-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị có hành lý ký gửi không ạ?",
+      "translation": "부칠 짐이 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-airport-seat-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Có, một vali này thôi.",
+      "translation": "네, 이 여행 가방 하나뿐이에요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

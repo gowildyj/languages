@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-tour",
+  "title": "관광지 입장권 매진 시 대안 찾기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "관광",
+  "description": "관광지 입장권 매진 시 대안 찾기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "es-dialogues-tour-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Hola, ¿tiene reserva para hoy?",
+      "translation": "안녕하세요. 오늘 예약이 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-tour-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "No. Quería saber si quedan entradas para esta tarde.",
+      "translation": "아니요. 오늘 오후 입장권이 남아 있는지 알고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-tour-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Lo siento, están agotadas.",
+      "translation": "죄송하지만 매진이에요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-tour-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Y para mañana por la mañana? ¿Puedo comprarlas aquí?",
+      "translation": "내일 오전은요? 여기서 구입할 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-tour-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sí, quedan entradas para las diez y media.",
+      "translation": "네, 열 시 반 입장권이 남아 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-tour-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Perfecto, entonces quiero dos para mañana.",
+      "translation": "좋아요. 그러면 내일 표 두 장 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

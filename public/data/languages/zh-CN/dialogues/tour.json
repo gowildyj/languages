@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-tour",
+  "title": "관광지 여권으로 입장하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "관광",
+  "description": "관광지 여권으로 입장하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-tour-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "您好，请出示预约信息。",
+      "translation": "안녕하세요. 예약 정보를 보여 주세요.",
+      "pronunciation": "nín hǎo, qǐng chūshì yùyuē xìnxī.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, qǐng chūshì yùyuē xìnxī."
+      }
+    },
+    {
+      "id": "zh-dialogues-tour-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我在网上预约了，但用的是护照号码。",
+      "translation": "인터넷에서 예약했는데 여권 번호를 사용했어요.",
+      "pronunciation": "wǒ zài wǎngshang yùyuē le, dàn yòng de shì hùzhào hàomǎ.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ zài wǎngshang yùyuē le, dàn yòng de shì hùzhào hàomǎ."
+      }
+    },
+    {
+      "id": "zh-dialogues-tour-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "没关系，您带护照原件了吗？",
+      "translation": "괜찮아요. 여권 원본을 가져오셨어요?",
+      "pronunciation": "méi guānxi, nín dài hùzhào yuánjiàn le ma?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "méi guānxi, nín dài hùzhào yuánjiàn le ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-tour-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "带了。需要去窗口换票吗？",
+      "translation": "가져왔어요. 창구에서 표를 바꿔야 하나요?",
+      "pronunciation": "dài le. xūyào qù chuāngkǒu huàn piào ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "dài le. xūyào qù chuāngkǒu huàn piào ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-tour-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "不用，我核对一下信息就可以了。",
+      "translation": "아니요, 제가 정보를 대조하면 돼요.",
+      "pronunciation": "bú yòng, wǒ héduì yíxià xìnxī jiù kěyǐ le.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bú yòng, wǒ héduì yíxià xìnxī jiù kěyǐ le."
+      }
+    },
+    {
+      "id": "zh-dialogues-tour-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "好的，麻烦您了。",
+      "translation": "네, 수고 부탁드립니다.",
+      "pronunciation": "hǎo de, máfan nín le.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, máfan nín le."
+      }
+    }
+  ]
+}

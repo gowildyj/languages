@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-hotel-bags",
+  "title": "체크인 전 짐 맡기기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "숙소",
+  "description": "체크인 전 짐 맡기기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-hotel-bags-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hi! How can I help you?",
+      "translation": "안녕하세요. 무엇을 도와드릴까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-bags-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I'm a little early for check-in. Can I leave my bags here?",
+      "translation": "체크인 시간보다 조금 일찍 왔는데 짐을 맡길 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-hotel-bags-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Absolutely. Your room should be ready by three.",
+      "translation": "물론이죠. 세 시까지는 객실이 준비될 거예요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-bags-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Can I come back around four?",
+      "translation": "네 시쯤 돌아와도 되나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-hotel-bags-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Of course. Here's your luggage tag.",
+      "translation": "그럼요. 여기 수하물 보관표입니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-hotel-bags-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Perfect. Thanks so much.",
+      "translation": "좋아요. 정말 감사합니다.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

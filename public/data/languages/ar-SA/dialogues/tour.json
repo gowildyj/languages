@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-tour",
+  "title": "가이드 투어 언어와 시간 확인하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "관광",
+  "description": "가이드 투어 언어와 시간 확인하기 상황에서 실제로 주고받는 표현을 익혀요. 현대 표준 아랍어(MSA) 학습용 대화예요.",
+  "items": [
+    {
+      "id": "ar-dialogues-tour-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل لديكِ حجز للجولة؟",
+      "translation": "투어 예약이 있으세요?",
+      "pronunciation": "hal ladayki ḥajz lil-jawla?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-tour-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ليس بعد. هل توجد جولة باللغة الإنجليزية؟",
+      "translation": "아직이요. 영어로 진행하는 투어가 있나요?",
+      "pronunciation": "laysa baʿd. hal tūjad jawla bil-lugha al-inglīziyya?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-tour-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، تبدأ الجولة التالية الساعة الرابعة.",
+      "translation": "네, 다음 투어는 네 시에 시작해요.",
+      "pronunciation": "naʿam, tabdaʾ al-jawla at-tāliya as-sāʿa ar-rābiʿa.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-tour-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "كم تستغرق الجولة؟ وهل فيها وقت للتصوير؟",
+      "translation": "투어는 얼마나 걸리나요? 사진을 찍을 시간도 있나요?",
+      "pronunciation": "kam tastaghriq al-jawla? wa-hal fīhā waqt lit-taṣwīr?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-tour-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "تستغرق ساعة تقريبًا، وهناك وقت للتصوير.",
+      "translation": "약 한 시간 걸리고 사진 찍을 시간도 있어요.",
+      "pronunciation": "tastaghriq sāʿa taqrīban, wa-hunāka waqt lit-taṣwīr.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-tour-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ممتاز، أريد حجز مكان واحد.",
+      "translation": "좋아요. 한 자리 예약할게요.",
+      "pronunciation": "mumtāz, urīd ḥajz makān wāḥid.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

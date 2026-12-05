@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-tour",
+  "title": "박물관 마지막 입장 시간 확인하기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "관광",
+  "description": "박물관 마지막 입장 시간 확인하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-tour-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bonjour, vous souhaitez visiter le musée ?",
+      "translation": "안녕하세요. 박물관을 관람하시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-tour-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui. À quelle heure est la dernière admission ?",
+      "translation": "네. 마지막 입장은 몇 시인가요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-tour-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "À dix-sept heures, et le musée ferme à dix-huit heures.",
+      "translation": "오후 다섯 시예요. 박물관은 여섯 시에 문을 닫아요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-tour-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Est-ce qu’une heure suffit pour voir les collections principales ?",
+      "translation": "주요 소장품을 보는 데 한 시간이면 충분할까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-tour-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Pour les salles principales, oui. Je peux vous montrer le parcours le plus court.",
+      "translation": "주요 전시실은 가능해요. 가장 짧은 관람 동선을 알려 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-tour-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ce serait très gentil, merci.",
+      "translation": "그러면 정말 감사하겠습니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

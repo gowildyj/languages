@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-airport-seat",
+  "title": "통로 좌석 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "통로 좌석 요청하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-airport-seat-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอพาสปอร์ตด้วยครับ",
+      "translation": "여권 부탁드립니다.",
+      "pronunciation": "khɔ̌ɔ phaat-sà-pɔ̀ɔt dûai khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-airport-seat-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "นี่ค่ะ มีที่นั่งริมทางเดินไหมคะ",
+      "translation": "여기 있습니다. 통로 쪽 좌석이 있나요?",
+      "pronunciation": "nîi khâ, mii thîi nâng rim thaang doen mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-airport-seat-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีครับ อยู่แถวหลัง ๆ",
+      "translation": "네, 뒤쪽 열에 있어요.",
+      "pronunciation": "mii khráp, yùu thɛ̌ɛo lǎng lǎng",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-airport-seat-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เอาที่นั่งนั้นก็ได้ค่ะ",
+      "translation": "그 자리로 할게요.",
+      "pronunciation": "ao thîi nâng nán kɔ̂ɔ dâi khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-airport-seat-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีกระเป๋าโหลดไหมครับ",
+      "translation": "부칠 가방이 있으세요?",
+      "pronunciation": "mii grà-pǎo lòot mǎi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-airport-seat-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "มีค่ะ ใบเดียว",
+      "translation": "네, 하나 있어요.",
+      "pronunciation": "mii khâ, bai diao",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

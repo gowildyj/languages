@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-shopping-size",
+  "title": "다른 사이즈 입어보기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "쇼핑",
+  "description": "다른 사이즈 입어보기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-shopping-size-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Are you finding everything okay?",
+      "translation": "찾으시는 물건은 잘 찾고 계세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-shopping-size-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Do you have this in a medium?",
+      "translation": "이거 미디엄 사이즈 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-shopping-size-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Yes, here you go.",
+      "translation": "네, 여기 있습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-shopping-size-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Can I try it on?",
+      "translation": "입어 봐도 될까요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-shopping-size-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sure, the fitting rooms are over there.",
+      "translation": "물론이죠. 탈의실은 저쪽에 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-shopping-size-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Thanks!",
+      "translation": "감사합니다!",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

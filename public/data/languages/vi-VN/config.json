@@ -214,6 +214,56 @@
           "description": "북부식 rau mùi 표현으로 고수와 허브를 따로 요청해요.",
           "path": "data/languages/vi-VN/dialogues/food-side.json",
           "count": 6
+        },
+        {
+          "id": "vi-dialogues-airport-seat",
+          "title": "창가 좌석 요청하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "창가 좌석 요청하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/airport-seat.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-transport",
+          "title": "차량 호출 기사 만나기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "교통",
+          "description": "차량 호출 기사 만나기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/transport.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-hotel-bags",
+          "title": "체크아웃 후 짐 맡기기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "체크아웃 후 짐 맡기기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/hotel-bags.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-shopping-size",
+          "title": "시장 망고 맛보고 사기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "쇼핑",
+          "description": "시장 망고 맛보고 사기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/shopping-size.json",
+          "count": 6
+        },
+        {
+          "id": "vi-dialogues-tour",
+          "title": "호이안 바구니배 투어 문의하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "관광",
+          "description": "호이안 바구니배 투어 문의하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/tour.json",
+          "count": 6
         }
       ]
     }

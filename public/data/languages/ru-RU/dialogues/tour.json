@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-tour",
+  "title": "미술관 오디오 가이드 빌리기",
+  "level": "B1",
+  "group": "여행회화",
+  "topic": "관광",
+  "description": "미술관 오디오 가이드 빌리기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-tour-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Здравствуйте. Вам билет на выставку?",
+      "translation": "안녕하세요. 전시회 입장권 필요하세요?",
+      "pronunciation": "zdrástvuyte. vam bilét na výstavku?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-tour-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да. А у вас есть аудиогид на английском?",
+      "translation": "네. 영어 오디오 가이드가 있나요?",
+      "pronunciation": "da. a u vas yest' audiogíd na anglíyskam?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-tour-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, его можно взять у входа.",
+      "translation": "네, 입구에서 빌릴 수 있어요.",
+      "pronunciation": "da, yevó mózhna vzyat' u vkhóda.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-tour-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Он входит в стоимость билета или оплачивается отдельно?",
+      "translation": "입장권 가격에 포함되나요, 따로 결제하나요?",
+      "pronunciation": "on vkhódit v stóimast' biléta ili apláchivayetsya atdél'na?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-tour-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Отдельно. Оплатить можно здесь.",
+      "translation": "별도예요. 여기서 결제하시면 돼요.",
+      "pronunciation": "atdél'na. aplatít' mózhna zdes'.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-tour-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Тогда мне билет и аудиогид, пожалуйста.",
+      "translation": "그럼 입장권과 오디오 가이드 부탁드려요.",
+      "pronunciation": "tagdá mnye bilét i audiogíd, pazhálusta.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

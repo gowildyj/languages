@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-airport-seat",
+  "title": "일행과 나란히 앉기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "공항·비행기",
+  "description": "일행과 나란히 앉기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "es-dialogues-airport-seat-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buenos días. ¿Me deja los pasaportes?",
+      "translation": "안녕하세요. 여권을 주시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-airport-seat-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, aquí tiene. ¿Podemos sentarnos juntas?",
+      "translation": "네, 여기 있습니다. 저희가 나란히 앉을 수 있을까요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-airport-seat-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Déjeme mirar. Hay dos asientos libres en la fila dieciséis.",
+      "translation": "확인해 볼게요. 16열에 빈자리 두 개가 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-airport-seat-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Estupendo, nos vienen bien.",
+      "translation": "좋아요, 그 자리면 괜찮아요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-airport-seat-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Van a facturar alguna maleta?",
+      "translation": "부칠 가방이 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-airport-seat-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, una entre las dos.",
+      "translation": "네, 두 사람이 함께 쓰는 가방 하나요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

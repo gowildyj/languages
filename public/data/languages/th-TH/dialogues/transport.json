@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-transport",
+  "title": "택시 미터기 사용 요청하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "택시 미터기 사용 요청하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-transport-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ไปไหนครับ",
+      "translation": "어디로 가세요?",
+      "pronunciation": "pai nǎi khráp",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-transport-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ไปโรงแรมนี้ค่ะ ใช้มิเตอร์ได้ไหมคะ",
+      "translation": "이 호텔로 가 주세요. 미터기를 사용해 주실 수 있나요?",
+      "pronunciation": "pai roong-rɛɛm níi khâ, chái míi-dtə̂ə dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-transport-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ ขึ้นมาเลย",
+      "translation": "네, 타세요.",
+      "pronunciation": "dâi khráp, khʉ̂n maa loei",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-transport-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "รบกวนเปิดท้ายรถให้หน่อยค่ะ",
+      "translation": "트렁크 좀 열어 주세요.",
+      "pronunciation": "róp-kuan pə̀ət tháai rót hâi nɔ̀i khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-transport-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ วางกระเป๋าไว้ข้างหลังได้เลย",
+      "translation": "네, 가방은 뒤에 넣으시면 돼요.",
+      "pronunciation": "dâi khráp, waang grà-pǎo wái khâang lǎng dâi loei",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-transport-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอบคุณค่ะ",
+      "translation": "감사합니다.",
+      "pronunciation": "khɔ̀ɔp-khun khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -205,6 +205,56 @@
           "description": "샐러드의 기름과 식초를 직접 넣고 싶다고 설명해요.",
           "path": "data/languages/it-IT/dialogues/food-side.json",
           "count": 6
+        },
+        {
+          "id": "it-dialogues-airport-seat",
+          "title": "좌석을 통로 쪽으로 변경하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "좌석을 통로 쪽으로 변경하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/airport-seat.json",
+          "count": 6
+        },
+        {
+          "id": "it-dialogues-transport",
+          "title": "기차역에서 승강장 확인하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "교통",
+          "description": "기차역에서 승강장 확인하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/transport.json",
+          "count": 6
+        },
+        {
+          "id": "it-dialogues-hotel-bags",
+          "title": "체크인 전 짐 보관하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "체크인 전 짐 보관하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/hotel-bags.json",
+          "count": 6
+        },
+        {
+          "id": "it-dialogues-shopping-size",
+          "title": "가죽 가방 다른 색상 찾기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "쇼핑",
+          "description": "가죽 가방 다른 색상 찾기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/shopping-size.json",
+          "count": 6
+        },
+        {
+          "id": "it-dialogues-tour",
+          "title": "계단 없는 박물관 동선 문의하기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "관광",
+          "description": "계단 없는 박물관 동선 문의하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/tour.json",
+          "count": 6
         }
       ]
     }

@@ -205,6 +205,56 @@
           "description": "매운맛 선호가 다른 사람과 타파스를 나눠 먹어요.",
           "path": "data/languages/es-ES/dialogues/food-side.json",
           "count": 6
+        },
+        {
+          "id": "es-dialogues-airport-seat",
+          "title": "일행과 나란히 앉기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "공항·비행기",
+          "description": "일행과 나란히 앉기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/es-ES/dialogues/airport-seat.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-transport",
+          "title": "마드리드 지하철 표 구매하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "교통",
+          "description": "마드리드 지하철 표 구매하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/es-ES/dialogues/transport.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-hotel-bags",
+          "title": "객실에 수건 추가 요청하기",
+          "level": "A2",
+          "group": "여행회화",
+          "topic": "숙소",
+          "description": "객실에 수건 추가 요청하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/es-ES/dialogues/hotel-bags.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-shopping-size",
+          "title": "신발 사이즈 문의하기",
+          "level": "A1",
+          "group": "여행회화",
+          "topic": "쇼핑",
+          "description": "신발 사이즈 문의하기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/es-ES/dialogues/shopping-size.json",
+          "count": 6
+        },
+        {
+          "id": "es-dialogues-tour",
+          "title": "관광지 입장권 매진 시 대안 찾기",
+          "level": "B1",
+          "group": "여행회화",
+          "topic": "관광",
+          "description": "관광지 입장권 매진 시 대안 찾기 상황에서 실제로 주고받는 표현을 익혀요.",
+          "path": "data/languages/es-ES/dialogues/tour.json",
+          "count": 6
         }
       ]
     }

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-transport",
+  "title": "마드리드 지하철 표 구매하기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "마드리드 지하철 표 구매하기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "es-dialogues-transport-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buenos días. ¿Adónde va?",
+      "translation": "안녕하세요. 어디로 가세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-transport-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "A Sol. ¿Qué billete necesito?",
+      "translation": "솔역이요. 어떤 표가 필요한가요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-transport-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Solo va a hacer un viaje?",
+      "translation": "한 번만 타실 건가요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-transport-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, de momento solo uno.",
+      "translation": "네, 지금은 한 번만요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-transport-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Entonces le vale un billete sencillo para ese trayecto.",
+      "translation": "그러면 해당 구간의 편도 승차권이면 돼요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-transport-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "De acuerdo, gracias.",
+      "translation": "알겠습니다. 감사합니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

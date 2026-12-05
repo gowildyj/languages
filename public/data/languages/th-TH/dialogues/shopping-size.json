@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-shopping-size",
+  "title": "시장에서 망고스틴 사기",
+  "level": "A1",
+  "group": "여행회화",
+  "topic": "쇼핑",
+  "description": "시장에서 망고스틴 사기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-shopping-size-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "รับมังคุดไหมครับ",
+      "translation": "망고스틴 사실래요?",
+      "pronunciation": "ráp mang-khút mǎi khráp",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-shopping-size-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "กิโลละเท่าไหร่คะ",
+      "translation": "1kg에 얼마예요?",
+      "pronunciation": "gì-loo lá thâo-rài khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-shopping-size-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "กิโลละหกสิบบาทครับ",
+      "translation": "1kg에 60바트예요.",
+      "pronunciation": "gì-loo lá hòk sìp bàat khráp",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-shopping-size-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ขอชิมได้ไหมคะ",
+      "translation": "맛봐도 될까요?",
+      "pronunciation": "khɔ̌ɔ chim dâi mǎi khá",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-shopping-size-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "ได้ครับ ลองชิมดู",
+      "translation": "네, 맛보세요.",
+      "pronunciation": "dâi khráp, lɔɔng chim duu",
+      "speaker": "상인",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-shopping-size-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "หวานดีค่ะ เอาครึ่งกิโลค่ะ",
+      "translation": "달고 좋네요. 500g 주세요.",
+      "pronunciation": "wǎan dii khâ, ao khrʉ̂ng gì-loo khâ",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-transport",
+  "title": "차량 호출 기사 만나기",
+  "level": "A2",
+  "group": "여행회화",
+  "topic": "교통",
+  "description": "차량 호출 기사 만나기 상황에서 실제로 주고받는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "vi-dialogues-transport-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Alo, chị đang đứng ở đâu ạ?",
+      "translation": "여보세요, 지금 어디에 계세요?",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-transport-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi đang đứng trước cửa khách sạn. Anh tới chưa?",
+      "translation": "호텔 입구 앞에 있어요. 도착하셨어요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-transport-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tôi đến rồi, xe màu trắng, biển số cuối là 35.",
+      "translation": "도착했어요. 흰색 차이고 번호판 끝자리가 35예요.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-transport-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "À, tôi thấy xe rồi.",
+      "translation": "아, 차가 보이네요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-transport-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chị đi ra sân bay đúng không ạ?",
+      "translation": "공항으로 가시는 거 맞죠?",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-transport-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Đúng rồi. Anh mở cốp giúp tôi nhé.",
+      "translation": "맞아요. 트렁크 좀 열어 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}
