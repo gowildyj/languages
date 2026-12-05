@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-grammar-co-khong",
+  "title": "có … không? 의문문",
+  "level": "A1",
+  "topic": "문장",
+  "description": "예/아니요로 대답하는 질문 만들기",
+  "explanation": [
+    "동사나 형용사를 có와 không 사이에 넣으면 예/아니요 질문이 돼요: Bạn có khỏe không?",
+    "대답은 동사를 되풀이하거나 có(네) · không(아니요)로 해요.",
+    "là 문장은 có phải là … không?으로 물어요."
+  ],
+  "points": [
+    "(có) + 동사 + không?",
+    "네: có / 동사 반복",
+    "아니요: không + 동사",
+    "là → có phải là … không?"
+  ],
+  "items": [
+    {
+      "id": "vi-grammar-co-khong-khoe",
+      "locale": "vi-VN",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Bạn có khỏe không?",
+      "translation": "잘 지내요?",
+      "note": "có는 생략할 수 있어요: Bạn khỏe không?"
+    },
+    {
+      "id": "vi-grammar-co-khong-thich",
+      "locale": "vi-VN",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Bạn có thích cà phê không?",
+      "translation": "커피 좋아해요?",
+      "note": "có + 동사 + không?"
+    },
+    {
+      "id": "vi-grammar-co-khong-co",
+      "locale": "vi-VN",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Có, tôi thích.",
+      "translation": "네, 좋아해요.",
+      "note": "긍정 대답"
+    },
+    {
+      "id": "vi-grammar-co-khong-khong",
+      "locale": "vi-VN",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Không, tôi không thích.",
+      "translation": "아니요, 안 좋아해요.",
+      "note": "부정: không + 동사"
+    },
+    {
+      "id": "vi-grammar-co-khong-phai",
+      "locale": "vi-VN",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Anh có phải là người Việt không?",
+      "translation": "베트남 사람이세요?",
+      "note": "là 문장의 의문문"
+    }
+  ]
+}

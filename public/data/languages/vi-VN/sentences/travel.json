@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-sentences-travel",
+  "title": "여행과 식당",
+  "level": "A1",
+  "topic": "여행",
+  "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+  "items": [
+    {
+      "id": "vi-sentences-travel-toilet",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Nhà vệ sinh ở đâu?",
+      "translation": "화장실이 어디예요?"
+    },
+    {
+      "id": "vi-sentences-travel-bao-nhieu",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Cái này bao nhiêu tiền?",
+      "translation": "이거 얼마예요?",
+      "note": "bao nhiêu = 얼마나."
+    },
+    {
+      "id": "vi-sentences-travel-ca-phe",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Cho tôi một ly cà phê.",
+      "translation": "커피 한 잔 주세요."
+    },
+    {
+      "id": "vi-sentences-travel-tinh-tien",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Tính tiền giúp tôi.",
+      "translation": "계산해 주세요.",
+      "note": "giúp tôi = 저를 도와."
+    },
+    {
+      "id": "vi-sentences-travel-khong-hieu",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Tôi không hiểu.",
+      "translation": "이해하지 못했어요.",
+      "note": "동사 앞에 không을 붙여 부정해요."
+    },
+    {
+      "id": "vi-sentences-travel-cham",
+      "locale": "vi-VN",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Bạn nói chậm một chút được không?",
+      "translation": "좀 천천히 말해 줄 수 있어요?",
+      "note": "… được không? = …할 수 있어요?"
+    }
+  ]
+}

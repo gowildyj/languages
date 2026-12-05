@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "en-vocabulary-transport",
+  "title": "교통수단과 이동",
+  "level": "A1",
+  "topic": "교통",
+  "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
+  "items": [
+    {
+      "id": "en-vocabulary-transport-bus",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "bus",
+      "translation": "버스",
+      "pronunciation": "/bʌs/",
+      "examples": [
+        {
+          "text": "The bus is late again.",
+          "translation": "버스가 또 늦어요.",
+          "pronunciation": "/ðə bʌs ɪz leɪt əˈɡɛn/"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-transport-subway",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "subway",
+      "translation": "지하철",
+      "pronunciation": "/ˈsʌbweɪ/",
+      "note": "영국에서는 the Underground, 런던에서는 the Tube라고 해요.",
+      "examples": [
+        {
+          "text": "I take the subway to work.",
+          "translation": "저는 지하철로 출근해요.",
+          "pronunciation": "/aɪ teɪk ðə ˈsʌbweɪ tə wɝk/"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-transport-taxi",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "taxi",
+      "translation": "택시",
+      "pronunciation": "/ˈtæksi/",
+      "examples": [
+        {
+          "text": "Let’s take a taxi.",
+          "translation": "택시 타요.",
+          "pronunciation": "/lɛts teɪk ə ˈtæksi/"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-transport-airport",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "airport",
+      "translation": "공항",
+      "pronunciation": "/ˈɛɹpɔɹt/",
+      "examples": [
+        {
+          "text": "How do I get to the airport?",
+          "translation": "공항에 어떻게 가요?",
+          "pronunciation": "/haʊ du aɪ ɡɛt tə ði ˈɛɹpɔɹt/"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-transport-station",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "station",
+      "translation": "역",
+      "pronunciation": "/ˈsteɪʃən/",
+      "examples": [
+        {
+          "text": "The station is five minutes away.",
+          "translation": "역은 5분 거리예요.",
+          "pronunciation": "/ðə ˈsteɪʃən ɪz faɪv ˈmɪnɪts əˈweɪ/"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-transport-ticket",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ticket",
+      "translation": "표, 승차권",
+      "pronunciation": "/ˈtɪkɪt/",
+      "examples": [
+        {
+          "text": "One ticket to Boston, please.",
+          "translation": "보스턴행 표 한 장 주세요.",
+          "pronunciation": "/wʌn ˈtɪkɪt tə ˈbɔstən pliz/"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-transport-platform",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "platform",
+      "translation": "승강장",
+      "pronunciation": "/ˈplætfɔɹm/",
+      "examples": [
+        {
+          "text": "The train leaves from platform 3.",
+          "translation": "기차는 3번 승강장에서 출발해요.",
+          "pronunciation": "/ðə tɹeɪn livz fɹəm ˈplætfɔɹm θɹi/"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-transport-exit",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "exit",
+      "translation": "출구",
+      "pronunciation": "/ˈɛɡzɪt/",
+      "examples": [
+        {
+          "text": "Where is the exit?",
+          "translation": "출구가 어디예요?",
+          "pronunciation": "/wɛɹ ɪz ði ˈɛɡzɪt/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "id": "it-vocabulary-transport",
+  "title": "교통수단과 이동",
+  "level": "A1",
+  "topic": "교통",
+  "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
+  "items": [
+    {
+      "id": "it-vocabulary-transport-autobus",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’autobus",
+      "translation": "버스",
+      "pronunciation": "/ˈlautobus/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "L’autobus è di nuovo in ritardo.",
+          "translation": "버스가 또 늦어요.",
+          "pronunciation": "/ˈlautobus ɛ di ˈnwɔːvo in riˈtardo/"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-transport-metro",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la metro",
+      "translation": "지하철",
+      "pronunciation": "/la ˈmɛːtro/",
+      "note": "metropolitana의 줄임말이에요. 교통수단 앞에는 in.",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Vado al lavoro in metro.",
+          "translation": "지하철로 출근해요.",
+          "pronunciation": "/ˈvaːdo al laˈvoːro in ˈmɛːtro/"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-transport-taxi",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il taxi",
+      "translation": "택시",
+      "pronunciation": "/il ˈtaksi/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Prendiamo un taxi.",
+          "translation": "택시 타요.",
+          "pronunciation": "/prenˈdjaːmo un ˈtaksi/"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-transport-aeroporto",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’aeroporto",
+      "translation": "공항",
+      "pronunciation": "/laeroˈpɔrto/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Come arrivo all’aeroporto?",
+          "translation": "공항에 어떻게 가요?",
+          "pronunciation": "/ˈkoːme arˈriːvo allaeroˈpɔrto/"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-transport-stazione",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la stazione",
+      "translation": "역",
+      "pronunciation": "/la statˈtsjoːne/",
+      "note": "-zione로 끝나는 명사는 여성이에요.",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "La stazione è a cinque minuti.",
+          "translation": "역은 5분 거리예요.",
+          "pronunciation": "/la statˈtsjoːne ɛ a ˈtʃiŋkwe miˈnuːti/"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-transport-biglietto",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il biglietto",
+      "translation": "표, 승차권",
+      "pronunciation": "/il biʎˈʎetto/",
+      "note": "기차표는 타기 전에 각인(convalida)이 필요할 수 있어요.",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Un biglietto per Firenze, per favore.",
+          "translation": "피렌체행 표 한 장 주세요.",
+          "pronunciation": "/um biʎˈʎetto per fiˈrɛntse per faˈvoːre/"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-transport-binario",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il binario",
+      "translation": "승강장",
+      "pronunciation": "/il biˈnaːrjo/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Il treno parte dal binario tre.",
+          "translation": "기차는 3번 승강장에서 출발해요.",
+          "pronunciation": "/il ˈtrɛːno ˈparte dal biˈnaːrjo tre/"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-transport-uscita",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’uscita",
+      "translation": "출구",
+      "pronunciation": "/luʃˈʃiːta/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Dov’è l’uscita?",
+          "translation": "출구가 어디예요?",
+          "pronunciation": "/doˈvɛ luʃˈʃiːta/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "id": "es-vocabulary-daily",
+  "title": "일상",
+  "level": "A1",
+  "topic": "일상",
+  "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
+  "items": [
+    {
+      "id": "es-vocabulary-daily-libro",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "el libro",
+      "translation": "책",
+      "pronunciation": "/el ˈliβɾo/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "masculine",
+        "article": "el"
+      },
+      "image": {
+        "path": "media/images/book.webp",
+        "alt": "펼친 책"
+      },
+      "examples": [
+        {
+          "text": "Estoy leyendo un libro muy bueno.",
+          "translation": "아주 좋은 책을 읽고 있어요.",
+          "pronunciation": "/esˈtoj leˈʝendo un ˈliβɾo muj ˈbweno/"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-daily-casa",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la casa",
+      "translation": "집",
+      "pronunciation": "/la ˈkasa/",
+      "note": "a casa는 관사 없이 ‘집으로’.",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Vuelvo a casa a las seis.",
+          "translation": "6시에 집에 돌아가요.",
+          "pronunciation": "/ˈbwelβo a ˈkasa a las sejs/"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-daily-escuela",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la escuela",
+      "translation": "학교",
+      "pronunciation": "/la esˈkwela/",
+      "details": {
+        "locale": "es-ES",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Los niños van a la escuela a pie.",
+          "translation": "아이들은 걸어서 학교에 가요.",
+          "pronunciation": "/los ˈniɲos βan a la esˈkwela a pje/"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-daily-hoy",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "hoy",
+      "translation": "오늘",
+      "pronunciation": "/oj/",
+      "note": "h는 읽지 않아요.",
+      "examples": [
+        {
+          "text": "Hoy hace mucho calor.",
+          "translation": "오늘 정말 더워요.",
+          "pronunciation": "/oj ˈaθe ˈmutʃo kaˈloɾ/"
+        }
+      ]
+    },
+    {
+      "id": "es-vocabulary-daily-manana",
+      "locale": "es-ES",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "mañana",
+      "translation": "내일",
+      "pronunciation": "/maˈɲana/",
+      "note": "la mañana는 ‘아침’이에요.",
+      "examples": [
+        {
+          "text": "¡Hasta mañana!",
+          "translation": "내일 봐요!",
+          "pronunciation": "/ˈasta maˈɲana/"
+        }
+      ]
+    }
+  ]
+}

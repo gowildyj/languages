@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-food",
+  "title": "음식과 음료",
+  "level": "A1",
+  "topic": "음식",
+  "description": "식당과 카페에서 바로 쓰는 기본 단어예요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-food-water",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "ماء",
+      "translation": "물",
+      "pronunciation": "māʼ",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "image": {
+        "path": "media/images/water.webp",
+        "alt": "유리잔에 담긴 물"
+      },
+      "examples": [
+        {
+          "text": "كوب ماء من فضلك.",
+          "translation": "물 한 잔 주세요.",
+          "pronunciation": "kūb māʼ min faḍlik"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-food-coffee",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "قهوة",
+      "translation": "커피",
+      "pronunciation": "qahwa",
+      "note": "아랍식 커피는 카다멈을 넣어 작은 잔에 마셔요.",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "image": {
+        "path": "media/images/coffee.webp",
+        "alt": "커피 한 잔"
+      },
+      "examples": [
+        {
+          "text": "أشرب القهوة كل صباح.",
+          "translation": "저는 매일 아침 커피를 마셔요.",
+          "pronunciation": "ashrab al-qahwa kull ṣabāḥ"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-food-orange",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "برتقالة",
+      "translation": "오렌지",
+      "pronunciation": "burtuqāla",
+      "note": "여성 명사에는 هذه(이것)를 써요.",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "image": {
+        "path": "media/images/orange.webp",
+        "alt": "오렌지"
+      },
+      "examples": [
+        {
+          "text": "هذه البرتقالة حلوة جدًا.",
+          "translation": "이 오렌지는 아주 달아요.",
+          "pronunciation": "hādhihi al-burtuqāla ḥulwa jiddan"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-food-bread",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "خبز",
+      "translation": "빵",
+      "pronunciation": "khubz",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أشتري الخبز من المخبز.",
+          "translation": "빵집에서 빵을 사요.",
+          "pronunciation": "ashtarī al-khubz min al-makhbaz"
+        }
+      ]
+    }
+  ]
+}

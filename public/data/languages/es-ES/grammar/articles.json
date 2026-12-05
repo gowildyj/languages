@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-grammar-articles",
+  "title": "관사와 명사의 성",
+  "level": "A1",
+  "topic": "명사",
+  "description": "모든 명사는 남성 또는 여성이에요",
+  "explanation": [
+    "스페인어 명사는 남성 또는 여성이에요. -o로 끝나면 대부분 남성, -a로 끝나면 대부분 여성이에요.",
+    "정관사는 el(남성) · la(여성) · los · las(복수), 부정관사는 un · una예요.",
+    "예외도 있어요: el día(날), la mano(손). 단어를 외울 때 관사와 함께 외우세요."
+  ],
+  "points": [
+    "el / un + 남성",
+    "la / una + 여성",
+    "los / las + 복수",
+    "-o 남성, -a 여성이 대부분"
+  ],
+  "items": [
+    {
+      "id": "es-grammar-articles-el",
+      "locale": "es-ES",
+      "type": "grammar",
+      "level": "A1",
+      "text": "El libro es interesante.",
+      "translation": "그 책은 재미있어요.",
+      "pronunciation": "/el ˈliβɾo es inteɾeˈsante/",
+      "note": "libro → 남성 → el"
+    },
+    {
+      "id": "es-grammar-articles-la",
+      "locale": "es-ES",
+      "type": "grammar",
+      "level": "A1",
+      "text": "La casa es grande.",
+      "translation": "그 집은 커요.",
+      "pronunciation": "/la ˈkasa es ˈɡɾande/",
+      "note": "casa → 여성 → la"
+    },
+    {
+      "id": "es-grammar-articles-un",
+      "locale": "es-ES",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Tengo un perro.",
+      "translation": "저는 개를 한 마리 키워요.",
+      "pronunciation": "/ˈteŋɡo un ˈpero/",
+      "note": "부정관사 남성 → un"
+    },
+    {
+      "id": "es-grammar-articles-una",
+      "locale": "es-ES",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Quiero una naranja.",
+      "translation": "오렌지 하나 주세요.",
+      "pronunciation": "/ˈkjeɾo una naˈɾaŋxa/",
+      "note": "부정관사 여성 → una"
+    },
+    {
+      "id": "es-grammar-articles-dia",
+      "locale": "es-ES",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Buenos días.",
+      "translation": "좋은 아침이에요.",
+      "pronunciation": "/ˈbwenos ˈdias/",
+      "note": "día는 -a로 끝나도 남성 · buenos"
+    }
+  ]
+}

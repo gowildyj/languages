@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "locale": "ar-SA",
+  "direction": "rtl",
+  "modules": [
+    {
+      "type": "alphabet",
+      "title": "문자",
+      "description": "글자와 소리를 하나씩 듣기",
+      "units": [
+        {
+          "id": "ar-alphabet-letters",
+          "title": "알파벳 28자",
+          "level": "A1",
+          "topic": "문자",
+          "description": "오른쪽에서 왼쪽으로 쓰고, 단어 안의 위치에 따라 글자 모양이 바뀌어요. 글자 이름으로 들어 보세요.",
+          "path": "data/languages/ar-SA/alphabet/letters.json",
+          "count": 28
+        }
+      ]
+    },
+    {
+      "type": "grammar",
+      "title": "문법",
+      "description": "규칙을 이해하고 예문으로 익히기",
+      "units": [
+        {
+          "id": "ar-grammar-nominal",
+          "title": "인칭대명사와 명사문",
+          "level": "A1",
+          "topic": "문장",
+          "description": "현재 시제에는 ‘~이다’ 동사가 없어요",
+          "path": "data/languages/ar-SA/grammar/nominal.json",
+          "count": 5
+        },
+        {
+          "id": "ar-grammar-article",
+          "title": "정관사 ال와 태양 문자",
+          "level": "A1",
+          "topic": "명사",
+          "description": "정관사 ال의 l은 뒤 글자에 따라 읽거나 동화돼요",
+          "path": "data/languages/ar-SA/grammar/article.json",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "title": "단어",
+      "description": "주제별 단어와 예문",
+      "units": [
+        {
+          "id": "ar-vocabulary-food",
+          "title": "음식과 음료",
+          "level": "A1",
+          "topic": "음식",
+          "description": "식당과 카페에서 바로 쓰는 기본 단어예요.",
+          "path": "data/languages/ar-SA/vocabulary/food.json",
+          "count": 4,
+          "examples": 4
+        },
+        {
+          "id": "ar-vocabulary-people",
+          "title": "사람과 동물",
+          "level": "A1",
+          "topic": "사람",
+          "description": "주변 사람과 동물을 가리키는 단어예요.",
+          "path": "data/languages/ar-SA/vocabulary/people.json",
+          "count": 4,
+          "examples": 4
+        },
+        {
+          "id": "ar-vocabulary-daily",
+          "title": "일상",
+          "level": "A1",
+          "topic": "일상",
+          "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
+          "path": "data/languages/ar-SA/vocabulary/daily.json",
+          "count": 5,
+          "examples": 5
+        },
+        {
+          "id": "ar-vocabulary-transport",
+          "title": "교통수단과 이동",
+          "level": "A1",
+          "topic": "교통",
+          "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
+          "path": "data/languages/ar-SA/vocabulary/transport.json",
+          "count": 8,
+          "examples": 8
+        }
+      ]
+    },
+    {
+      "type": "sentences",
+      "title": "문장",
+      "description": "바로 쓰는 표현",
+      "units": [
+        {
+          "id": "ar-sentences-greetings",
+          "title": "인사",
+          "level": "A1",
+          "topic": "인사",
+          "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
+          "path": "data/languages/ar-SA/sentences/greetings.json",
+          "count": 7
+        },
+        {
+          "id": "ar-sentences-travel",
+          "title": "여행과 식당",
+          "level": "A1",
+          "topic": "여행",
+          "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+          "path": "data/languages/ar-SA/sentences/travel.json",
+          "count": 6
+        },
+        {
+          "id": "ar-sentences-hotel-requests",
+          "title": "호텔에서 요청하기",
+          "level": "A2",
+          "topic": "숙소",
+          "description": "호텔 예약, 시설 이용, 짐 보관 등 숙소에서 필요한 요청을 익혀요.",
+          "path": "data/languages/ar-SA/sentences/hotel-requests.json",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "type": "dialogues",
+      "title": "회화",
+      "description": "상황별 대화를 화자별로 듣기",
+      "units": [
+        {
+          "id": "ar-dialogues-cafe",
+          "title": "카페에서 주문하기",
+          "level": "A1",
+          "topic": "일상",
+          "description": "우유 커피를 주문하고, 매장에서 마실지 고른 뒤 계산해 봐요.",
+          "path": "data/languages/ar-SA/dialogues/cafe.json",
+          "count": 6
+        },
+        {
+          "id": "ar-dialogues-intro",
+          "title": "처음 만났을 때",
+          "level": "A1",
+          "topic": "만남",
+          "description": "처음 만난 사람과 이름과 출신을 소개해요. اسمي …는 ‘제 이름은 …이에요’예요.",
+          "path": "data/languages/ar-SA/dialogues/intro.json",
+          "count": 4
+        },
+        {
+          "id": "ar-dialogues-hotel-checkin",
+          "title": "호텔 체크인",
+          "level": "A1",
+          "topic": "숙소",
+          "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
+          "path": "data/languages/ar-SA/dialogues/hotel-checkin.json",
+          "count": 8
+        }
+      ]
+    }
+  ]
+}

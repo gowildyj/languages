@@ -22,7 +22,7 @@ test('CSV parser handles quotes, commas, line breaks and the Excel BOM', () => {
   assert.equal(round.rows[0].note, 'two\nlines')
 })
 
-for (const locale of ['th-TH', 'ru-RU', 'fr-FR', 'zh-CN']) {
+for (const locale of ['th-TH', 'ru-RU', 'fr-FR', 'zh-CN', 'en-US', 'es-ES', 'it-IT', 'ja-JP', 'ar-SA', 'vi-VN']) {
   test(`${locale}: exporting and importing unchanged content changes no file`, () => {
     const { configs, units, config } = load(locale)
     const { rows } = csvToRows(toCsv(contentToRows(config, [...units.values()])))

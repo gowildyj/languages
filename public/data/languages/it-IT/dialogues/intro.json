@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-intro",
+  "title": "처음 만났을 때",
+  "level": "A1",
+  "topic": "만남",
+  "description": "처음 만난 사람과 이름과 출신을 소개해요. Mi chiamo …는 ‘제 이름은 …이에요’예요.",
+  "items": [
+    {
+      "id": "it-dialogues-intro-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ciao, mi chiamo Min.",
+      "translation": "안녕, 내 이름은 민이야.",
+      "speaker": "민",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-intro-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ciao! Io sono Giulia. Piacere.",
+      "translation": "안녕! 나는 줄리아야. 반가워.",
+      "speaker": "줄리아",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-intro-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Piacere mio. Sono coreano.",
+      "translation": "나도 반가워. 나는 한국 사람이야.",
+      "speaker": "민"
+    },
+    {
+      "id": "it-dialogues-intro-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Che bello! Benvenuto in Italia.",
+      "translation": "멋지다! 이탈리아에 온 걸 환영해.",
+      "speaker": "줄리아"
+    }
+  ]
+}

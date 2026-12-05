@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-cafe",
+  "title": "카페에서 주문하기",
+  "level": "A1",
+  "topic": "일상",
+  "description": "우유 커피를 주문하고, 매장에서 마실지 고른 뒤 계산해 봐요.",
+  "items": [
+    {
+      "id": "ar-dialogues-cafe-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "أهلًا! ماذا تطلب؟",
+      "translation": "어서 오세요! 뭘 드릴까요?",
+      "pronunciation": "ahlan! mādhā taṭlub",
+      "speaker": "직원"
+    },
+    {
+      "id": "ar-dialogues-cafe-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "قهوة بالحليب من فضلك.",
+      "translation": "우유 넣은 커피 주세요.",
+      "pronunciation": "qahwa bil-ḥalīb min faḍlik",
+      "speaker": "손님"
+    },
+    {
+      "id": "ar-dialogues-cafe-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "تشربها هنا أم تأخذها معك؟",
+      "translation": "여기서 드세요, 가져가세요?",
+      "pronunciation": "tashrabuhā hunā am taʼkhudhuhā maʿak",
+      "speaker": "직원"
+    },
+    {
+      "id": "ar-dialogues-cafe-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "هنا من فضلك.",
+      "translation": "여기서 마실게요.",
+      "pronunciation": "hunā min faḍlik",
+      "speaker": "손님"
+    },
+    {
+      "id": "ar-dialogues-cafe-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "خمسة عشر ريالًا.",
+      "translation": "15리얄입니다.",
+      "pronunciation": "khamsata ʿashara riyālan",
+      "speaker": "직원"
+    },
+    {
+      "id": "ar-dialogues-cafe-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "تفضل. شكرًا!",
+      "translation": "여기요. 감사합니다!",
+      "pronunciation": "tafaḍḍal. shukran",
+      "speaker": "손님",
+      "note": "تفضل은 물건을 건네거나 권할 때 써요."
+    }
+  ]
+}

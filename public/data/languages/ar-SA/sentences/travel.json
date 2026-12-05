@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-sentences-travel",
+  "title": "여행과 식당",
+  "level": "A1",
+  "topic": "여행",
+  "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+  "items": [
+    {
+      "id": "ar-sentences-travel-hammam",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A1",
+      "text": "أين الحمام؟",
+      "translation": "화장실이 어디예요?",
+      "pronunciation": "ayna al-ḥammām",
+      "note": "أين = 어디."
+    },
+    {
+      "id": "ar-sentences-travel-bikam",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A1",
+      "text": "بكم هذا؟",
+      "translation": "이거 얼마예요?",
+      "pronunciation": "bikam hādhā"
+    },
+    {
+      "id": "ar-sentences-travel-qahwa",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A1",
+      "text": "قهوة من فضلك.",
+      "translation": "커피 주세요.",
+      "pronunciation": "qahwa min faḍlik",
+      "note": "من فضلك = 부탁해요."
+    },
+    {
+      "id": "ar-sentences-travel-hisab",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A1",
+      "text": "الحساب من فضلك.",
+      "translation": "계산서 주세요.",
+      "pronunciation": "al-ḥisāb min faḍlik"
+    },
+    {
+      "id": "ar-sentences-travel-la-afham",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A1",
+      "text": "لا أفهم.",
+      "translation": "이해하지 못했어요.",
+      "pronunciation": "lā afham",
+      "note": "현재 동사 앞에 لا를 붙여 부정해요."
+    },
+    {
+      "id": "ar-sentences-travel-slowly",
+      "locale": "ar-SA",
+      "type": "sentences",
+      "level": "A1",
+      "text": "هل يمكنك أن تتكلم ببطء؟",
+      "translation": "천천히 말씀해 주시겠어요?",
+      "pronunciation": "hal yumkinuka an tatakallam bi-buṭʼ",
+      "note": "هل로 시작하면 예/아니요 질문이에요."
+    }
+  ]
+}

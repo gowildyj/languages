@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-grammar-la",
+  "title": "là (~이다)",
+  "level": "A1",
+  "topic": "동사",
+  "description": "명사를 잇는 là와 형용사 문장",
+  "explanation": [
+    "là는 ‘A는 B이다’에서 명사와 명사를 이어요. 동사는 주어에 따라 형태가 바뀌지 않아요.",
+    "부정은 không phải là예요: Tôi không phải là sinh viên.",
+    "형용사 앞에는 là를 쓰지 않아요: Anh ấy rất cao(그는 키가 아주 커요)."
+  ],
+  "points": [
+    "A là B = A는 B다",
+    "부정: không phải là",
+    "형용사 앞에는 là 없음",
+    "수식어는 명사 뒤"
+  ],
+  "items": [
+    {
+      "id": "vi-grammar-la-nguoi-han",
+      "locale": "vi-VN",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Tôi là người Hàn Quốc.",
+      "translation": "저는 한국 사람이에요.",
+      "note": "người + 나라 이름 = ~ 사람"
+    },
+    {
+      "id": "vi-grammar-la-bac-si",
+      "locale": "vi-VN",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Cô ấy là bác sĩ.",
+      "translation": "그녀는 의사예요.",
+      "note": "cô ấy 그녀 · anh ấy 그"
+    },
+    {
+      "id": "vi-grammar-la-ban-toi",
+      "locale": "vi-VN",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Đây là bạn tôi.",
+      "translation": "이 사람은 제 친구예요.",
+      "note": "소유자는 명사 뒤: bạn tôi = 내 친구"
+    },
+    {
+      "id": "vi-grammar-la-khong-phai",
+      "locale": "vi-VN",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Tôi không phải là sinh viên.",
+      "translation": "저는 대학생이 아니에요.",
+      "note": "là 부정 → không phải là"
+    },
+    {
+      "id": "vi-grammar-la-cao",
+      "locale": "vi-VN",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Anh ấy rất cao.",
+      "translation": "그는 키가 아주 커요.",
+      "note": "형용사 앞에는 là를 쓰지 않아요"
+    }
+  ]
+}

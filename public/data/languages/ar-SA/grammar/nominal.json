@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-grammar-nominal",
+  "title": "인칭대명사와 명사문",
+  "level": "A1",
+  "topic": "문장",
+  "description": "현재 시제에는 ‘~이다’ 동사가 없어요",
+  "explanation": [
+    "아랍어 현재 시제에서는 ‘~이다’에 해당하는 동사를 쓰지 않아요. 주어와 술어를 나란히 놓으면 문장이 돼요: أنا طالب(나 학생 → 저는 학생이에요).",
+    "‘너, 당신’은 상대가 남성이면 أنتَ(anta), 여성이면 أنتِ(anti)로 달라요.",
+    "여성 명사와 형용사는 대부분 ة(tāʼ marbūṭa)로 끝나요: معلم(남자 선생님) → معلمة(여자 선생님)."
+  ],
+  "points": [
+    "أنا 나 · نحن 우리",
+    "أنتَ 너(남) · أنتِ 너(여)",
+    "هو 그 · هي 그녀",
+    "여성형: 끝에 ة"
+  ],
+  "items": [
+    {
+      "id": "ar-grammar-nominal-ana",
+      "locale": "ar-SA",
+      "type": "grammar",
+      "level": "A1",
+      "text": "أنا طالب.",
+      "translation": "저는 학생이에요.",
+      "pronunciation": "anā ṭālib",
+      "note": "‘이다’ 동사 없이 주어 + 명사 · 여학생은 طالبة"
+    },
+    {
+      "id": "ar-grammar-nominal-anti",
+      "locale": "ar-SA",
+      "type": "grammar",
+      "level": "A1",
+      "text": "أنتِ معلمة.",
+      "translation": "당신은 선생님이에요. (여성에게)",
+      "pronunciation": "anti muʿallima",
+      "note": "여성에게 أنتِ · 남성에게는 أنتَ معلم"
+    },
+    {
+      "id": "ar-grammar-nominal-huwa",
+      "locale": "ar-SA",
+      "type": "grammar",
+      "level": "A1",
+      "text": "هو طبيب.",
+      "translation": "그는 의사예요.",
+      "pronunciation": "huwa ṭabīb",
+      "note": "هو 그"
+    },
+    {
+      "id": "ar-grammar-nominal-hiya",
+      "locale": "ar-SA",
+      "type": "grammar",
+      "level": "A1",
+      "text": "هي من كوريا.",
+      "translation": "그녀는 한국 출신이에요.",
+      "pronunciation": "hiya min kūriyā",
+      "note": "هي 그녀 · من ~에서"
+    },
+    {
+      "id": "ar-grammar-nominal-nahnu",
+      "locale": "ar-SA",
+      "type": "grammar",
+      "level": "A1",
+      "text": "نحن أصدقاء.",
+      "translation": "우리는 친구예요.",
+      "pronunciation": "naḥnu aṣdiqāʼ",
+      "note": "نحن 우리 · أصدقاء는 صديق의 복수"
+    }
+  ]
+}

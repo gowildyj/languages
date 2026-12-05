@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-people",
+  "title": "사람과 동물",
+  "level": "A1",
+  "topic": "사람",
+  "description": "주변 사람과 동물을 가리키는 단어예요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-people-friend",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "صديق",
+      "translation": "친구(남)",
+      "pronunciation": "ṣadīq",
+      "note": "여자 친구는 صديقة. 끝에 ي를 붙이면 ‘나의’.",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "صديقي يسكن في دبي.",
+          "translation": "제 친구는 두바이에 살아요.",
+          "pronunciation": "ṣadīqī yaskun fī dubay"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-people-teacher",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "معلمة",
+      "translation": "선생님(여)",
+      "pronunciation": "muʿallima",
+      "note": "남자 선생님은 معلم.",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "المعلمة لطيفة جدًا.",
+          "translation": "선생님은 아주 친절해요.",
+          "pronunciation": "al-muʿallima laṭīfa jiddan"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-people-cat",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "قطة",
+      "translation": "고양이",
+      "pronunciation": "qiṭṭa",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "القطة نائمة على الكنبة.",
+          "translation": "고양이가 소파에서 자고 있어요.",
+          "pronunciation": "al-qiṭṭa nāʼima ʿalā al-kanaba"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-people-dog",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "كلب",
+      "translation": "개",
+      "pronunciation": "kalb",
+      "note": "عندي = 나에게 ~이 있다.",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "عندي كلب صغير.",
+          "translation": "저는 작은 개가 있어요.",
+          "pronunciation": "ʿindī kalb ṣaghīr"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "id": "en-alphabet-sounds",
+  "title": "철자와 소리",
+  "level": "A1",
+  "topic": "문자",
+  "description": "영어는 철자와 소리가 자주 달라요. 한국어에 없는 소리를 대표 단어로 들어 보세요.",
+  "items": [
+    {
+      "id": "en-alphabet-sounds-th",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "th",
+      "translation": "혀끝을 이 사이에 두고 내는 ㅆ",
+      "pronunciation": "/θ/",
+      "speechText": "thank",
+      "note": "thank · 고맙다"
+    },
+    {
+      "id": "en-alphabet-sounds-th-voiced",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "th",
+      "translation": "같은 자리에서 목을 울리는 ㄷ",
+      "pronunciation": "/ð/",
+      "speechText": "this",
+      "note": "this · 이것"
+    },
+    {
+      "id": "en-alphabet-sounds-r",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "r",
+      "translation": "혀를 말아 어디에도 닿지 않는 ㄹ",
+      "pronunciation": "/ɹ/",
+      "speechText": "red",
+      "note": "red · 빨간"
+    },
+    {
+      "id": "en-alphabet-sounds-l",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "l",
+      "translation": "혀끝을 윗잇몸에 붙이는 ㄹ",
+      "pronunciation": "/l/",
+      "speechText": "light",
+      "note": "light · 빛"
+    },
+    {
+      "id": "en-alphabet-sounds-v",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "v",
+      "translation": "윗니로 아랫입술을 살짝 물고 내는 ㅂ",
+      "pronunciation": "/v/",
+      "speechText": "very",
+      "note": "very · 매우"
+    },
+    {
+      "id": "en-alphabet-sounds-f",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "f",
+      "translation": "윗니로 아랫입술을 물고 내는 ㅍ",
+      "pronunciation": "/f/",
+      "speechText": "coffee",
+      "note": "coffee · 커피"
+    },
+    {
+      "id": "en-alphabet-sounds-z",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "z",
+      "translation": "목을 울리는 ㅈ · 벌 소리",
+      "pronunciation": "/z/",
+      "speechText": "zoo",
+      "note": "zoo · 동물원"
+    },
+    {
+      "id": "en-alphabet-sounds-sh",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "sh",
+      "translation": "입술을 내밀고 내는 쉬",
+      "pronunciation": "/ʃ/",
+      "speechText": "she",
+      "note": "she · 그녀"
+    },
+    {
+      "id": "en-alphabet-sounds-a-short",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "a",
+      "translation": "입을 크게 벌린 애",
+      "pronunciation": "/æ/",
+      "speechText": "cat",
+      "note": "cat · 고양이"
+    },
+    {
+      "id": "en-alphabet-sounds-ee",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ee",
+      "translation": "길게 이",
+      "pronunciation": "/iː/",
+      "speechText": "see",
+      "note": "see · 보다"
+    },
+    {
+      "id": "en-alphabet-sounds-i-short",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "i",
+      "translation": "짧고 느슨한 이",
+      "pronunciation": "/ɪ/",
+      "speechText": "sit",
+      "note": "sit · 앉다"
+    },
+    {
+      "id": "en-alphabet-sounds-oo",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "oo",
+      "translation": "길게 우",
+      "pronunciation": "/uː/",
+      "speechText": "food",
+      "note": "food · 음식"
+    },
+    {
+      "id": "en-alphabet-sounds-er",
+      "locale": "en-US",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "er · ir · ur",
+      "translation": "혀를 만 어",
+      "pronunciation": "/ɝ/",
+      "speechText": "bird",
+      "note": "bird · 새"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "it-sentences-travel",
+  "title": "여행과 식당",
+  "level": "A1",
+  "topic": "여행",
+  "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+  "items": [
+    {
+      "id": "it-sentences-travel-bagno",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Dov’è il bagno?",
+      "translation": "화장실이 어디예요?",
+      "pronunciation": "/doˈvɛ il ˈbaɲɲo/",
+      "note": "Dov’è = Dove è."
+    },
+    {
+      "id": "it-sentences-travel-quanto",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Quanto costa?",
+      "translation": "얼마예요?",
+      "pronunciation": "/ˈkwanto ˈkɔsta/",
+      "note": "여러 개면 Quanto costano?"
+    },
+    {
+      "id": "it-sentences-travel-caffe-please",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Un caffè, per favore.",
+      "translation": "커피 한 잔 주세요.",
+      "pronunciation": "/uŋ kafˈfɛ per faˈvoːre/"
+    },
+    {
+      "id": "it-sentences-travel-conto",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Il conto, per favore.",
+      "translation": "계산서 주세요.",
+      "pronunciation": "/il ˈkonto per faˈvoːre/"
+    },
+    {
+      "id": "it-sentences-travel-non-capisco",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Non capisco.",
+      "translation": "이해하지 못했어요.",
+      "pronunciation": "/non kaˈpisko/",
+      "note": "동사 앞에 non을 붙여 부정해요."
+    },
+    {
+      "id": "it-sentences-travel-piano",
+      "locale": "it-IT",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Può parlare più piano?",
+      "translation": "좀 더 천천히 말씀해 주시겠어요?",
+      "pronunciation": "/pwɔ parˈlaːre pju ˈpjaːno/",
+      "note": "piano = 천천히, 조용히."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "es-grammar-ser-estar",
+  "title": "ser와 estar",
+  "level": "A1",
+  "topic": "동사",
+  "description": "둘 다 ‘~이다’지만 쓰임이 달라요",
+  "explanation": [
+    "ser는 국적, 직업, 성격처럼 바뀌지 않는 성질을 말할 때 써요: soy, eres, es, somos, son.",
+    "estar는 기분, 상태, 위치처럼 지금의 상태를 말할 때 써요: estoy, estás, está, estamos, están.",
+    "스페인어는 동사 형태로 주어를 알 수 있어서 주어 대명사를 자주 생략해요."
+  ],
+  "points": [
+    "ser: 정체·국적·직업·성격",
+    "estar: 기분·상태·위치",
+    "soy / estoy (나)",
+    "es / está (그·그녀·당신)"
+  ],
+  "items": [
+    {
+      "id": "es-grammar-ser-estar-soy",
+      "locale": "es-ES",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Soy coreana.",
+      "translation": "저는 한국인이에요.",
+      "pronunciation": "/soj koɾeˈana/",
+      "note": "ser · 국적 · 여성형 coreana, 남성형 coreano"
+    },
+    {
+      "id": "es-grammar-ser-estar-es",
+      "locale": "es-ES",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Ella es médica.",
+      "translation": "그녀는 의사예요.",
+      "pronunciation": "/ˈeʎa es ˈmeðika/",
+      "note": "ser · 직업 앞에는 관사를 쓰지 않아요"
+    },
+    {
+      "id": "es-grammar-ser-estar-estoy",
+      "locale": "es-ES",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Estoy cansado.",
+      "translation": "저 피곤해요.",
+      "pronunciation": "/esˈtoj kanˈsaðo/",
+      "note": "estar · 지금 상태 · 여성은 cansada"
+    },
+    {
+      "id": "es-grammar-ser-estar-esta",
+      "locale": "es-ES",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Madrid está en España.",
+      "translation": "마드리드는 스페인에 있어요.",
+      "pronunciation": "/maˈðɾið esˈta en esˈpaɲa/",
+      "note": "estar · 위치"
+    },
+    {
+      "id": "es-grammar-ser-estar-somos",
+      "locale": "es-ES",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Somos amigos.",
+      "translation": "우리는 친구예요.",
+      "pronunciation": "/ˈsomos aˈmiɣos/",
+      "note": "ser · 관계"
+    }
+  ]
+}

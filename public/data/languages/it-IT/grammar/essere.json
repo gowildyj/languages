@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-grammar-essere",
+  "title": "동사 essere (~이다)",
+  "level": "A1",
+  "topic": "동사",
+  "description": "가장 기본이 되는 동사 essere의 현재형",
+  "explanation": [
+    "essere는 ‘~이다, ~에 있다’를 뜻해요: sono, sei, è, siamo, siete, sono.",
+    "동사 형태로 주어를 알 수 있어서 주어 대명사는 보통 생략해요.",
+    "부정은 동사 앞에 non을 붙이고, 의문문은 끝을 올려 말하면 돼요."
+  ],
+  "points": [
+    "io sono · tu sei",
+    "lui / lei è",
+    "noi siamo · voi siete · loro sono",
+    "부정: non + 동사"
+  ],
+  "items": [
+    {
+      "id": "it-grammar-essere-sono",
+      "locale": "it-IT",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Sono coreana.",
+      "translation": "저는 한국인이에요.",
+      "pronunciation": "/ˈsono koreˈaːna/",
+      "note": "io → sono · 여성형 coreana, 남성형 coreano"
+    },
+    {
+      "id": "it-grammar-essere-sei",
+      "locale": "it-IT",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Sei stanco?",
+      "translation": "너 피곤하니?",
+      "pronunciation": "/sɛi ˈstaŋko/",
+      "note": "tu → sei · 끝을 올리면 의문문"
+    },
+    {
+      "id": "it-grammar-essere-e",
+      "locale": "it-IT",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Lei è medico.",
+      "translation": "그녀는 의사예요.",
+      "pronunciation": "/lɛi ɛ ˈmɛːdiko/",
+      "note": "lui / lei → è · 악센트 없는 e는 ‘그리고’"
+    },
+    {
+      "id": "it-grammar-essere-siamo",
+      "locale": "it-IT",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Siamo amici.",
+      "translation": "우리는 친구예요.",
+      "pronunciation": "/ˈsjaːmo aˈmiːtʃi/",
+      "note": "noi → siamo"
+    },
+    {
+      "id": "it-grammar-essere-non",
+      "locale": "it-IT",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Non sono italiano.",
+      "translation": "저는 이탈리아 사람이 아니에요.",
+      "pronunciation": "/non ˈsono itaˈljaːno/",
+      "note": "동사 앞에 non"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "it-grammar-articles",
+  "title": "관사와 명사의 성",
+  "level": "A1",
+  "topic": "명사",
+  "description": "명사의 성과 첫 소리에 따라 관사가 바뀌어요",
+  "explanation": [
+    "이탈리아어 명사는 남성 또는 여성이에요. -o로 끝나면 대부분 남성, -a로 끝나면 대부분 여성이에요.",
+    "정관사는 il(남성) · la(여성)가 기본이에요. 모음 앞에서는 l’, s+자음이나 z 앞의 남성 명사에는 lo를 써요.",
+    "복수는 남성 -o → -i, 여성 -a → -e로 바뀌고 관사도 i · gli · le로 바뀌어요."
+  ],
+  "points": [
+    "il / un + 남성",
+    "la / una + 여성",
+    "l’ + 모음",
+    "lo / uno + s+자음 · z"
+  ],
+  "items": [
+    {
+      "id": "it-grammar-articles-il",
+      "locale": "it-IT",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Il libro è sul tavolo.",
+      "translation": "책은 탁자 위에 있어요.",
+      "pronunciation": "/il ˈliːbro ɛ sul ˈtaːvolo/",
+      "note": "libro → 남성 → il · sul = su + il"
+    },
+    {
+      "id": "it-grammar-articles-la",
+      "locale": "it-IT",
+      "type": "grammar",
+      "level": "A1",
+      "text": "La casa è grande.",
+      "translation": "그 집은 커요.",
+      "pronunciation": "/la ˈkaːsa ɛ ˈɡrande/",
+      "note": "casa → 여성 → la"
+    },
+    {
+      "id": "it-grammar-articles-l",
+      "locale": "it-IT",
+      "type": "grammar",
+      "level": "A1",
+      "text": "L’acqua è fredda.",
+      "translation": "물이 차가워요.",
+      "pronunciation": "/ˈlakkwa ɛ ˈfredda/",
+      "note": "모음 앞 → l’"
+    },
+    {
+      "id": "it-grammar-articles-lo",
+      "locale": "it-IT",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Lo zaino è pesante.",
+      "translation": "배낭이 무거워요.",
+      "pronunciation": "/lo ˈdzaino ɛ peˈsante/",
+      "note": "z로 시작하는 남성 명사 → lo"
+    },
+    {
+      "id": "it-grammar-articles-un",
+      "locale": "it-IT",
+      "type": "grammar",
+      "level": "A1",
+      "text": "Vorrei un caffè.",
+      "translation": "커피 한 잔 주세요.",
+      "pronunciation": "/vorˈrɛi uŋ kafˈfɛ/",
+      "note": "부정관사 남성 → un, 여성 → una"
+    }
+  ]
+}

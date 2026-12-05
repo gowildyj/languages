@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "es-alphabet-sounds",
+  "title": "철자와 소리",
+  "level": "A1",
+  "topic": "문자",
+  "description": "스페인어는 철자대로 읽어요. 한국어와 다른 몇 가지 글자만 익히면 됩니다.",
+  "items": [
+    {
+      "id": "es-alphabet-sounds-n-tilde",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ñ",
+      "translation": "냐·뇨 같은 ㄴ+ㅣ 소리",
+      "pronunciation": "/ɲ/",
+      "speechText": "niño",
+      "note": "niño · 남자아이"
+    },
+    {
+      "id": "es-alphabet-sounds-j",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "j",
+      "translation": "목 안쪽에서 긁는 ㅎ",
+      "pronunciation": "/x/",
+      "speechText": "jamón",
+      "note": "jamón · 햄"
+    },
+    {
+      "id": "es-alphabet-sounds-g-soft",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ge · gi",
+      "translation": "e, i 앞의 g는 j처럼 ㅎ",
+      "pronunciation": "/x/",
+      "speechText": "gente",
+      "note": "gente · 사람들"
+    },
+    {
+      "id": "es-alphabet-sounds-h",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "h",
+      "translation": "읽지 않아요",
+      "speechText": "hola",
+      "note": "hola · 안녕"
+    },
+    {
+      "id": "es-alphabet-sounds-ll",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ll",
+      "translation": "야·여의 ㅇ+ㅣ 소리 (지역에 따라 ㅈ)",
+      "pronunciation": "/ʝ/",
+      "speechText": "llave",
+      "note": "llave · 열쇠"
+    },
+    {
+      "id": "es-alphabet-sounds-r",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "r",
+      "translation": "혀를 한 번 튕기는 ㄹ",
+      "pronunciation": "/ɾ/",
+      "speechText": "pero",
+      "note": "pero · 그러나"
+    },
+    {
+      "id": "es-alphabet-sounds-rr",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "rr",
+      "translation": "혀를 여러 번 떠는 ㄹ",
+      "pronunciation": "/r/",
+      "speechText": "perro",
+      "note": "perro · 개"
+    },
+    {
+      "id": "es-alphabet-sounds-z",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "z · ce · ci",
+      "translation": "스페인: 혀를 이 사이에 둔 ㅆ / 중남미: ㅅ",
+      "pronunciation": "/θ/",
+      "speechText": "zapato",
+      "note": "zapato · 신발"
+    },
+    {
+      "id": "es-alphabet-sounds-v",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "v",
+      "translation": "b와 같은 소리",
+      "pronunciation": "/b/",
+      "speechText": "vino",
+      "note": "vino · 와인"
+    },
+    {
+      "id": "es-alphabet-sounds-que",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "que · qui",
+      "translation": "u를 읽지 않는 께·끼",
+      "pronunciation": "/ke/",
+      "speechText": "queso",
+      "note": "queso · 치즈"
+    },
+    {
+      "id": "es-alphabet-sounds-accent",
+      "locale": "es-ES",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "á é í ó ú",
+      "translation": "강세 위치를 표시해요",
+      "speechText": "café",
+      "note": "café · 커피"
+    }
+  ]
+}

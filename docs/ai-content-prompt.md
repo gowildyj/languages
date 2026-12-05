@@ -14,24 +14,28 @@ locale,module,unit_id,unit_title,unit_level,unit_group,unit_topic,unit_descripti
 - 한 줄 = 학습 항목 하나. 단원 정보(unit_title~unit_points)는 그 단원의 첫 줄에만 적어.
 
 ## 규칙
-- locale: th-TH, ru-RU, fr-FR, zh-CN 중 하나(새 언어는 별도 등록 필요).
+- locale: en-US, fr-FR, es-ES, it-IT, zh-CN, ja-JP, ar-SA, vi-VN, th-TH, ru-RU 중 하나(새 언어는 별도 등록 필요).
 - module: vocabulary(단어) / sentences(문장) / dialogues(회화) / grammar(문법) / alphabet(문자)
 - unit_id: "<언어약어>-<module>-<영문 슬러그>" 예) fr-vocabulary-colors. 영문 소문자·숫자·하이픈만. **기존 단원과 겹치지 않는 새 단원만 만들어.** (기존 단원 ID를 쓰면 그 단원 전체가 이 CSV 내용으로 교체됨)
 - item_slug: 영문 소문자 슬러그, 단원 안에서 유일. 예) red, how-are-you
 - unit_level: A1~C2. unit_group은 레벨 대신 묶을 이름이 있을 때만(예: HSK 1급). unit_topic은 짧은 한국어(예: 색, 여행).
 - unit_description: 한두 문장 한국어로 이 단원의 상황·목표.
-- text: 학습 언어 원문. 실제 원어민이 쓰는 자연스러운 표현으로. 프랑스어 단어는 관사 포함(le café, l’eau).
+- text: 학습 언어 원문. 실제 원어민이 쓰는 자연스러운 표현으로. 프랑스어·스페인어·이탈리아어 단어는 관사 포함(le café, el agua, l’acqua). 아랍어는 모음 부호 없이 쓰는 것을 기본으로 해.
 - translation: 자연스러운 한국어 뜻. "(남성 화자)" 같은 괄호 설명은 넣지 마.
 - pronunciation 표기 방식(기존 데이터와 통일):
   - th-TH: 성조 부호가 있는 로마자 예) sa-wàt-dii khâ
   - ru-RU: 강세 표시 로마자 예) vadá, spasíba
   - fr-FR: 슬래시 안 IPA 예) /lə ka.fe/
   - zh-CN: 성조 부호 병음 예) nǐ hǎo (pinyin 열은 비워도 됨)
+  - en-US, es-ES, it-IT: 슬래시 안 IPA 예) /həˈloʊ/, /ˈola/
+  - ja-JP: 단어는 ‘가나 · 로마자’ 예) みず · mizu, 문장은 로마자 예) kore wa hon desu
+  - ar-SA: 로마자 전사 예) shukran jazīlan
+  - vi-VN: 비워 둠(원문에 성조 부호가 있음)
 - note: 카드를 펼치면 보이는 짧은 한국어 설명(쓰임, 뉘앙스, 주의점). 문장에는 가능하면 꼭 넣어.
 - 단어(vocabulary)는 example1_text / example1_translation / example1_pronunciation 에 그 단어가 들어간 짧은 예문 하나를 넣어.
 - 성별:
-  - gender: 단어의 명사 성. masculine / feminine / neuter (프랑스어·러시아어)
-  - article: 프랑스어 정관사 le / la / les, stress: 러시아어 강세 표기 예) вода́
+  - gender: 단어의 명사 성. masculine / feminine / neuter (프랑스어·스페인어·이탈리아어·러시아어·아랍어)
+  - article: 프랑스어·스페인어·이탈리아어 정관사(le, la, el, il …), stress: 러시아어 강세 표기 예) вода́
   - speaker_gender: 말하는 사람에 따라 형태가 달라지는 문장만 male / female. 남성형·여성형은 **각각 별도 줄**로.
     예) Enchanté.(male) / Enchantée.(female), 태국어 ...ครับ(male) / ...ค่ะ(female)
 - measure_word: 중국어 양사(예: 杯, 本). consonant_class: 태국어 자음 등급 middle/high/low.

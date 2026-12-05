@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-alphabet-katakana",
+  "title": "가타카나 46자",
+  "level": "A1",
+  "topic": "문자",
+  "description": "외래어와 외국 이름을 적는 문자예요. 히라가나와 소리가 같아요.",
+  "items": [
+    {
+      "id": "ja-alphabet-katakana-a",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ア",
+      "translation": "아",
+      "pronunciation": "a",
+      "note": "アイス · 아이스크림"
+    },
+    {
+      "id": "ja-alphabet-katakana-i",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "イ",
+      "translation": "이",
+      "pronunciation": "i",
+      "note": "イギリス · 영국"
+    },
+    {
+      "id": "ja-alphabet-katakana-u",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ウ",
+      "translation": "우",
+      "pronunciation": "u",
+      "note": "ウイスキー · 위스키"
+    },
+    {
+      "id": "ja-alphabet-katakana-e",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "エ",
+      "translation": "에",
+      "pronunciation": "e",
+      "note": "エアコン · 에어컨"
+    },
+    {
+      "id": "ja-alphabet-katakana-o",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "オ",
+      "translation": "오",
+      "pronunciation": "o",
+      "note": "オレンジ · 오렌지"
+    },
+    {
+      "id": "ja-alphabet-katakana-ka",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "カ",
+      "translation": "카",
+      "pronunciation": "ka",
+      "note": "カメラ · 카메라"
+    },
+    {
+      "id": "ja-alphabet-katakana-ki",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "キ",
+      "translation": "키",
+      "pronunciation": "ki",
+      "note": "キロ · 킬로"
+    },
+    {
+      "id": "ja-alphabet-katakana-ku",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ク",
+      "translation": "쿠",
+      "pronunciation": "ku",
+      "note": "クラス · 반"
+    },
+    {
+      "id": "ja-alphabet-katakana-ke",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ケ",
+      "translation": "케",
+      "pronunciation": "ke",
+      "note": "ケーキ · 케이크"
+    },
+    {
+      "id": "ja-alphabet-katakana-ko",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "コ",
+      "translation": "코",
+      "pronunciation": "ko",
+      "note": "コーヒー · 커피"
+    },
+    {
+      "id": "ja-alphabet-katakana-sa",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "サ",
+      "translation": "사",
+      "pronunciation": "sa",
+      "note": "サラダ · 샐러드"
+    },
+    {
+      "id": "ja-alphabet-katakana-shi",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "シ",
+      "translation": "시",
+      "pronunciation": "shi",
+      "note": "シャツ · 셔츠"
+    },
+    {
+      "id": "ja-alphabet-katakana-su",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ス",
+      "translation": "스",
+      "pronunciation": "su",
+      "note": "スープ · 수프"
+    },
+    {
+      "id": "ja-alphabet-katakana-se",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "セ",
+      "translation": "세",
+      "pronunciation": "se",
+      "note": "セーター · 스웨터"
+    },
+    {
+      "id": "ja-alphabet-katakana-so",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ソ",
+      "translation": "소",
+      "pronunciation": "so",
+      "note": "ソファ · 소파"
+    },
+    {
+      "id": "ja-alphabet-katakana-ta",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "タ",
+      "translation": "타",
+      "pronunciation": "ta",
+      "note": "タクシー · 택시"
+    },
+    {
+      "id": "ja-alphabet-katakana-chi",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "チ",
+      "translation": "치",
+      "pronunciation": "chi",
+      "note": "チーズ · 치즈"
+    },
+    {
+      "id": "ja-alphabet-katakana-tsu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ツ",
+      "translation": "쓰",
+      "pronunciation": "tsu",
+      "note": "ツアー · 투어"
+    },
+    {
+      "id": "ja-alphabet-katakana-te",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "テ",
+      "translation": "테",
+      "pronunciation": "te",
+      "note": "テレビ · 텔레비전"
+    },
+    {
+      "id": "ja-alphabet-katakana-to",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ト",
+      "translation": "토",
+      "pronunciation": "to",
+      "note": "トマト · 토마토"
+    },
+    {
+      "id": "ja-alphabet-katakana-na",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ナ",
+      "translation": "나",
+      "pronunciation": "na",
+      "note": "ナイフ · 칼"
+    },
+    {
+      "id": "ja-alphabet-katakana-ni",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ニ",
+      "translation": "니",
+      "pronunciation": "ni",
+      "note": "ニュース · 뉴스"
+    },
+    {
+      "id": "ja-alphabet-katakana-nu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ヌ",
+      "translation": "누",
+      "pronunciation": "nu",
+      "note": "ヌードル · 국수"
+    },
+    {
+      "id": "ja-alphabet-katakana-ne",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ネ",
+      "translation": "네",
+      "pronunciation": "ne",
+      "note": "ネクタイ · 넥타이"
+    },
+    {
+      "id": "ja-alphabet-katakana-no",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ノ",
+      "translation": "노",
+      "pronunciation": "no",
+      "note": "ノート · 공책"
+    },
+    {
+      "id": "ja-alphabet-katakana-ha",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ハ",
+      "translation": "하",
+      "pronunciation": "ha",
+      "note": "ハンバーガー · 햄버거"
+    },
+    {
+      "id": "ja-alphabet-katakana-hi",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ヒ",
+      "translation": "히",
+      "pronunciation": "hi",
+      "note": "ヒーター · 히터"
+    },
+    {
+      "id": "ja-alphabet-katakana-fu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "フ",
+      "translation": "후",
+      "pronunciation": "fu",
+      "note": "フォーク · 포크"
+    },
+    {
+      "id": "ja-alphabet-katakana-he",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ヘ",
+      "translation": "헤",
+      "pronunciation": "he",
+      "note": "ヘルメット · 헬멧"
+    },
+    {
+      "id": "ja-alphabet-katakana-ho",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ホ",
+      "translation": "호",
+      "pronunciation": "ho",
+      "note": "ホテル · 호텔"
+    },
+    {
+      "id": "ja-alphabet-katakana-ma",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "マ",
+      "translation": "마",
+      "pronunciation": "ma",
+      "note": "マスク · 마스크"
+    },
+    {
+      "id": "ja-alphabet-katakana-mi",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ミ",
+      "translation": "미",
+      "pronunciation": "mi",
+      "note": "ミルク · 우유"
+    },
+    {
+      "id": "ja-alphabet-katakana-mu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ム",
+      "translation": "무",
+      "pronunciation": "mu",
+      "note": "ムービー · 영화"
+    },
+    {
+      "id": "ja-alphabet-katakana-me",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "メ",
+      "translation": "메",
+      "pronunciation": "me",
+      "note": "メニュー · 메뉴"
+    },
+    {
+      "id": "ja-alphabet-katakana-mo",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "モ",
+      "translation": "모",
+      "pronunciation": "mo",
+      "note": "モデル · 모델"
+    },
+    {
+      "id": "ja-alphabet-katakana-ya",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ヤ",
+      "translation": "야",
+      "pronunciation": "ya",
+      "note": "タイヤ · 타이어"
+    },
+    {
+      "id": "ja-alphabet-katakana-yu",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ユ",
+      "translation": "유",
+      "pronunciation": "yu",
+      "note": "ユニフォーム · 유니폼"
+    },
+    {
+      "id": "ja-alphabet-katakana-yo",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ヨ",
+      "translation": "요",
+      "pronunciation": "yo",
+      "note": "ヨーグルト · 요구르트"
+    },
+    {
+      "id": "ja-alphabet-katakana-ra",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ラ",
+      "translation": "라",
+      "pronunciation": "ra",
+      "note": "ラジオ · 라디오"
+    },
+    {
+      "id": "ja-alphabet-katakana-ri",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "リ",
+      "translation": "리",
+      "pronunciation": "ri",
+      "note": "リモコン · 리모컨"
+    },
+    {
+      "id": "ja-alphabet-katakana-ru",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ル",
+      "translation": "루",
+      "pronunciation": "ru",
+      "note": "ルール · 규칙"
+    },
+    {
+      "id": "ja-alphabet-katakana-re",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "レ",
+      "translation": "레",
+      "pronunciation": "re",
+      "note": "レモン · 레몬"
+    },
+    {
+      "id": "ja-alphabet-katakana-ro",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ロ",
+      "translation": "로",
+      "pronunciation": "ro",
+      "note": "ロボット · 로봇"
+    },
+    {
+      "id": "ja-alphabet-katakana-wa",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ワ",
+      "translation": "와",
+      "pronunciation": "wa",
+      "note": "ワイン · 와인"
+    },
+    {
+      "id": "ja-alphabet-katakana-wo",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ヲ",
+      "translation": "오",
+      "pronunciation": "o",
+      "note": "현대어에서는 거의 쓰지 않아요"
+    },
+    {
+      "id": "ja-alphabet-katakana-n",
+      "locale": "ja-JP",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ン",
+      "translation": "응",
+      "pronunciation": "n",
+      "note": "パン · 빵 · 받침처럼 읽어요"
+    }
+  ]
+}

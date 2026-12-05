@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "en-vocabulary-people",
+  "title": "사람과 동물",
+  "level": "A1",
+  "topic": "사람",
+  "description": "주변 사람과 동물을 가리키는 단어예요.",
+  "items": [
+    {
+      "id": "en-vocabulary-people-friend",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "friend",
+      "translation": "친구",
+      "pronunciation": "/fɹɛnd/",
+      "examples": [
+        {
+          "text": "She’s my best friend.",
+          "translation": "그녀는 제 가장 친한 친구예요.",
+          "pronunciation": "/ʃiz maɪ bɛst fɹɛnd/"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-people-teacher",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "teacher",
+      "translation": "선생님",
+      "pronunciation": "/ˈtitʃɚ/",
+      "note": "선생님을 부를 때는 Mr. Kim, Ms. Lee처럼 성을 써요.",
+      "examples": [
+        {
+          "text": "Our teacher is very kind.",
+          "translation": "우리 선생님은 아주 친절해요.",
+          "pronunciation": "/ˈaʊɚ ˈtitʃɚ ɪz ˈvɛɹi kaɪnd/"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-people-cat",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "cat",
+      "translation": "고양이",
+      "pronunciation": "/kæt/",
+      "examples": [
+        {
+          "text": "The cat is sleeping on the sofa.",
+          "translation": "고양이가 소파 위에서 자고 있어요.",
+          "pronunciation": "/ðə kæt ɪz ˈslipɪŋ ɑn ðə ˈsoʊfə/"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-people-dog",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "dog",
+      "translation": "개",
+      "pronunciation": "/dɔɡ/",
+      "examples": [
+        {
+          "text": "I walk my dog every evening.",
+          "translation": "저는 매일 저녁 개를 산책시켜요.",
+          "pronunciation": "/aɪ wɔk maɪ dɔɡ ˈɛvɹi ˈivnɪŋ/"
+        }
+      ]
+    }
+  ]
+}

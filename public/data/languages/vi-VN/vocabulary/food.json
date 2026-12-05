@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-vocabulary-food",
+  "title": "음식과 음료",
+  "level": "A1",
+  "topic": "음식",
+  "description": "식당과 카페에서 바로 쓰는 기본 단어예요.",
+  "items": [
+    {
+      "id": "vi-vocabulary-food-water",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "nước",
+      "translation": "물",
+      "note": "Cho tôi … = …을 주세요. 북부에서는 ly 대신 cốc.",
+      "image": {
+        "path": "media/images/water.webp",
+        "alt": "유리잔에 담긴 물"
+      },
+      "examples": [
+        {
+          "text": "Cho tôi một ly nước.",
+          "translation": "물 한 잔 주세요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-food-coffee",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "cà phê",
+      "translation": "커피",
+      "note": "연유를 넣은 cà phê sữa đá가 유명해요.",
+      "image": {
+        "path": "media/images/coffee.webp",
+        "alt": "커피 한 잔"
+      },
+      "examples": [
+        {
+          "text": "Sáng nào tôi cũng uống cà phê.",
+          "translation": "저는 매일 아침 커피를 마셔요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-food-orange",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "quả cam",
+      "translation": "오렌지",
+      "note": "quả는 과일 앞의 분류사예요. 남부에서는 trái.",
+      "image": {
+        "path": "media/images/orange.webp",
+        "alt": "오렌지"
+      },
+      "examples": [
+        {
+          "text": "Quả cam này ngọt lắm.",
+          "translation": "이 오렌지는 아주 달아요."
+        }
+      ]
+    },
+    {
+      "id": "vi-vocabulary-food-bread",
+      "locale": "vi-VN",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "bánh mì",
+      "translation": "빵",
+      "note": "샌드위치 반미도 같은 말이에요.",
+      "examples": [
+        {
+          "text": "Tôi ăn bánh mì vào buổi sáng.",
+          "translation": "아침에 빵을 먹어요."
+        }
+      ]
+    }
+  ]
+}

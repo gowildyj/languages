@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "en-grammar-articles",
+  "title": "관사 a · an · the",
+  "level": "A1",
+  "topic": "명사",
+  "description": "처음 말하는 하나는 a/an, 서로 아는 것은 the",
+  "explanation": [
+    "셀 수 있는 명사 하나를 처음 말할 때는 a를 붙여요. 다음 단어가 모음 소리로 시작하면 an을 써요.",
+    "a와 an은 철자가 아니라 소리로 정해요. hour는 h를 읽지 않아 an hour, university는 ‘유’ 소리라 a university예요.",
+    "이미 말했거나 서로 무엇인지 아는 것에는 the를 붙여요. the는 단수와 복수 모두에 써요."
+  ],
+  "points": [
+    "a + 자음 소리",
+    "an + 모음 소리",
+    "the: 서로 아는 것",
+    "복수·셀 수 없는 명사: 보통 관사 없이"
+  ],
+  "items": [
+    {
+      "id": "en-grammar-articles-a",
+      "locale": "en-US",
+      "type": "grammar",
+      "level": "A1",
+      "text": "I have a dog.",
+      "translation": "저는 개를 한 마리 키워요.",
+      "pronunciation": "/aɪ hæv ə dɔɡ/",
+      "note": "자음 소리 앞 → a · 처음 말하는 하나"
+    },
+    {
+      "id": "en-grammar-articles-an",
+      "locale": "en-US",
+      "type": "grammar",
+      "level": "A1",
+      "text": "She is eating an apple.",
+      "translation": "그녀는 사과를 먹고 있어요.",
+      "pronunciation": "/ʃi ɪz ˈitɪŋ ən ˈæpəl/",
+      "note": "모음 소리 앞 → an"
+    },
+    {
+      "id": "en-grammar-articles-an-hour",
+      "locale": "en-US",
+      "type": "grammar",
+      "level": "A1",
+      "text": "It’s an hour away.",
+      "translation": "한 시간 거리예요.",
+      "pronunciation": "/ɪts ən ˈaʊɚ əˈweɪ/",
+      "note": "철자가 아니라 소리 기준 · hour는 모음 소리로 시작"
+    },
+    {
+      "id": "en-grammar-articles-the",
+      "locale": "en-US",
+      "type": "grammar",
+      "level": "A1",
+      "text": "The dog is sleeping.",
+      "translation": "그 개는 자고 있어요.",
+      "pronunciation": "/ðə dɔɡ ɪz ˈslipɪŋ/",
+      "note": "이미 아는 것 → the"
+    }
+  ]
+}

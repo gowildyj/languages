@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "en-sentences-greetings",
+  "title": "인사",
+  "level": "A1",
+  "topic": "인사",
+  "description": "처음 만났을 때와 매일 나누는 기본 인사예요.",
+  "items": [
+    {
+      "id": "en-sentences-greetings-hello",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Hello!",
+      "translation": "안녕하세요.",
+      "pronunciation": "/həˈloʊ/",
+      "note": "누구에게나 쓰는 기본 인사예요. 친구끼리는 Hi!"
+    },
+    {
+      "id": "en-sentences-greetings-good-morning",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Good morning!",
+      "translation": "좋은 아침이에요.",
+      "pronunciation": "/ɡʊd ˈmɔɹnɪŋ/",
+      "note": "오전 인사예요. 오후에는 Good afternoon, 저녁에는 Good evening."
+    },
+    {
+      "id": "en-sentences-greetings-thanks",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Thank you so much.",
+      "translation": "정말 감사합니다.",
+      "pronunciation": "/θæŋk ju soʊ mʌtʃ/",
+      "note": "간단히 Thanks!도 자주 써요."
+    },
+    {
+      "id": "en-sentences-greetings-how-are-you",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A1",
+      "text": "How are you?",
+      "translation": "어떻게 지내세요?",
+      "pronunciation": "/haʊ ɑɹ ju/",
+      "note": "대답은 보통 I’m good, thanks. And you?"
+    },
+    {
+      "id": "en-sentences-greetings-nice-to-meet",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Nice to meet you.",
+      "translation": "만나서 반가워요.",
+      "pronunciation": "/naɪs tə mit ju/",
+      "note": "처음 만났을 때 써요. 헤어질 때는 Nice meeting you."
+    },
+    {
+      "id": "en-sentences-greetings-excuse-me",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Excuse me.",
+      "translation": "실례합니다.",
+      "pronunciation": "/ɪkˈskjuz mi/",
+      "note": "사람을 부르거나 지나갈 때 써요. 사과할 때는 I’m sorry."
+    },
+    {
+      "id": "en-sentences-greetings-see-you",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A1",
+      "text": "See you later!",
+      "translation": "나중에 봐요!",
+      "pronunciation": "/si ju ˈleɪtɚ/",
+      "note": "가볍게 헤어질 때 쓰는 인사예요."
+    }
+  ]
+}

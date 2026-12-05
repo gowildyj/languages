@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "en-sentences-hotel-requests",
+  "title": "호텔에서 요청하기",
+  "level": "A2",
+  "topic": "숙소",
+  "description": "호텔 예약, 시설 이용, 짐 보관 등 숙소에서 필요한 요청을 익혀요.",
+  "items": [
+    {
+      "id": "en-sentences-hotel-requests-booking",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A2",
+      "text": "I have a reservation.",
+      "translation": "예약했어요.",
+      "pronunciation": "/aɪ hæv ə ˌɹɛzɚˈveɪʃən/",
+      "note": "체크인할 때 가장 먼저 하는 말이에요. 뒤에 under Kim(김 이름으로)을 붙여요."
+    },
+    {
+      "id": "en-sentences-hotel-requests-breakfast",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A2",
+      "text": "What time is breakfast?",
+      "translation": "아침 식사는 몇 시예요?",
+      "pronunciation": "/wʌt taɪm ɪz ˈbɹɛkfəst/",
+      "note": "What time …?으로 시각을 물어요."
+    },
+    {
+      "id": "en-sentences-hotel-requests-wifi",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A2",
+      "text": "What’s the Wi-Fi password?",
+      "translation": "와이파이 비밀번호가 뭐예요?",
+      "pronunciation": "/wʌts ðə ˈwaɪfaɪ ˈpæswɝd/",
+      "note": "What’s = What is."
+    },
+    {
+      "id": "en-sentences-hotel-requests-checkout",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A2",
+      "text": "What time is checkout?",
+      "translation": "체크아웃은 몇 시예요?",
+      "pronunciation": "/wʌt taɪm ɪz ˈtʃɛkaʊt/",
+      "note": "checkout은 객실을 비우고 나가는 것이에요."
+    },
+    {
+      "id": "en-sentences-hotel-requests-luggage",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Can I leave my bags here?",
+      "translation": "여기에 짐을 맡겨도 될까요?",
+      "pronunciation": "/kən aɪ liv maɪ bæɡz hɪɹ/",
+      "note": "leave는 ‘두고 가다’예요."
+    },
+    {
+      "id": "en-sentences-hotel-requests-towel",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Could I get an extra towel?",
+      "translation": "수건 한 장 더 받을 수 있을까요?",
+      "pronunciation": "/kʊd aɪ ɡɛt ən ˈɛkstɹə ˈtaʊəl/",
+      "note": "extra = 추가의."
+    },
+    {
+      "id": "en-sentences-hotel-requests-quiet",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A2",
+      "text": "Do you have a quieter room?",
+      "translation": "더 조용한 방 있나요?",
+      "pronunciation": "/du ju hæv ə ˈkwaɪətɚ ɹum/",
+      "note": "quiet → quieter: 짧은 형용사는 -er로 비교해요."
+    },
+    {
+      "id": "en-sentences-hotel-requests-hot-water",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A2",
+      "text": "There’s no hot water in my room.",
+      "translation": "방에 온수가 안 나와요.",
+      "pronunciation": "/ðɛɹz noʊ hɑt ˈwɔtɚ ɪn maɪ ɹum/",
+      "note": "There’s no … = …이 없어요."
+    }
+  ]
+}

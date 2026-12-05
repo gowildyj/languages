@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-vocabulary-transport",
+  "title": "교통수단과 이동",
+  "level": "A1",
+  "topic": "교통",
+  "description": "대중교통, 공항과 역에서 자주 쓰는 기본 단어를 예문과 함께 익혀요.",
+  "items": [
+    {
+      "id": "ar-vocabulary-transport-bus",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "حافلة",
+      "translation": "버스",
+      "pronunciation": "ḥāfila",
+      "note": "회화에서는 باص(bāṣ)도 많이 써요.",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "الحافلة متأخرة مرة أخرى.",
+          "translation": "버스가 또 늦어요.",
+          "pronunciation": "al-ḥāfila mutaʼakhkhira marra ukhrā"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-transport-metro",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "مترو",
+      "translation": "지하철",
+      "pronunciation": "mitrū",
+      "note": "수단은 ب + 명사.",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أذهب إلى العمل بالمترو.",
+          "translation": "지하철로 출근해요.",
+          "pronunciation": "adhhab ilā al-ʿamal bil-mitrū"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-transport-taxi",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "تاكسي",
+      "translation": "택시",
+      "pronunciation": "tāksī",
+      "note": "문어에서는 سيارة أجرة라고 해요.",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "لنأخذ تاكسي.",
+          "translation": "택시 타요.",
+          "pronunciation": "linaʼkhudh tāksī"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-transport-airport",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "مطار",
+      "translation": "공항",
+      "pronunciation": "maṭār",
+      "note": "물음표는 ؟로 반대 방향이에요.",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "كيف أذهب إلى المطار؟",
+          "translation": "공항에 어떻게 가요?",
+          "pronunciation": "kayfa adhhab ilā al-maṭār"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-transport-station",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "محطة",
+      "translation": "역",
+      "pronunciation": "maḥaṭṭa",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "المحطة على بعد خمس دقائق.",
+          "translation": "역은 5분 거리예요.",
+          "pronunciation": "al-maḥaṭṭa ʿalā buʿd khams daqāʼiq"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-transport-ticket",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "تذكرة",
+      "translation": "표, 승차권",
+      "pronunciation": "tadhkira",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "feminine"
+      },
+      "examples": [
+        {
+          "text": "تذكرة إلى جدة من فضلك.",
+          "translation": "제다행 표 한 장 주세요.",
+          "pronunciation": "tadhkira ilā jidda min faḍlik"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-transport-platform",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "رصيف",
+      "translation": "승강장",
+      "pronunciation": "raṣīf",
+      "note": "동사가 주어 앞에 오는 동사문이에요.",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "يغادر القطار من الرصيف رقم ثلاثة.",
+          "translation": "기차는 3번 승강장에서 출발해요.",
+          "pronunciation": "yughādir al-qiṭār min ar-raṣīf raqm thalātha"
+        }
+      ]
+    },
+    {
+      "id": "ar-vocabulary-transport-exit",
+      "locale": "ar-SA",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "مخرج",
+      "translation": "출구",
+      "pronunciation": "makhraj",
+      "details": {
+        "locale": "ar-SA",
+        "gender": "masculine"
+      },
+      "examples": [
+        {
+          "text": "أين المخرج؟",
+          "translation": "출구가 어디예요?",
+          "pronunciation": "ayna al-makhraj"
+        }
+      ]
+    }
+  ]
+}

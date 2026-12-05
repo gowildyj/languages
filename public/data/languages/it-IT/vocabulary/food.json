@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "it-vocabulary-food",
+  "title": "음식과 음료",
+  "level": "A1",
+  "topic": "음식",
+  "description": "식당과 카페에서 바로 쓰는 기본 단어예요.",
+  "items": [
+    {
+      "id": "it-vocabulary-food-acqua",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’acqua",
+      "translation": "물",
+      "pronunciation": "/ˈlakkwa/",
+      "note": "식당에서는 naturale(일반)인지 frizzante(탄산)인지 물어봐요.",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "image": {
+        "path": "media/images/water.webp",
+        "alt": "유리잔에 담긴 물"
+      },
+      "examples": [
+        {
+          "text": "Una bottiglia d’acqua, per favore.",
+          "translation": "물 한 병 주세요.",
+          "pronunciation": "/ˈuːna botˈtiʎʎa ˈdakkwa per faˈvoːre/"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-food-caffe",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il caffè",
+      "translation": "커피",
+      "pronunciation": "/il kafˈfɛ/",
+      "note": "이탈리아에서 caffè는 보통 에스프레소예요.",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "image": {
+        "path": "media/images/coffee.webp",
+        "alt": "커피 한 잔"
+      },
+      "examples": [
+        {
+          "text": "Prendo un caffè ogni mattina.",
+          "translation": "저는 매일 아침 커피를 마셔요.",
+          "pronunciation": "/ˈprɛndo uŋ kafˈfɛ ˈoɲɲi matˈtiːna/"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-food-arancia",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "l’arancia",
+      "translation": "오렌지",
+      "pronunciation": "/laˈrantʃa/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "image": {
+        "path": "media/images/orange.webp",
+        "alt": "오렌지"
+      },
+      "examples": [
+        {
+          "text": "Questa arancia è molto dolce.",
+          "translation": "이 오렌지는 아주 달아요.",
+          "pronunciation": "/ˈkwesta aˈrantʃa ɛ ˈmolto ˈdoltʃe/"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-food-pane",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il pane",
+      "translation": "빵",
+      "pronunciation": "/il ˈpaːne/",
+      "note": "-e로 끝나는 명사는 남성도 여성도 있어요.",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "examples": [
+        {
+          "text": "Compro il pane al forno.",
+          "translation": "빵집에서 빵을 사요.",
+          "pronunciation": "/ˈkompro il ˈpaːne al ˈforno/"
+        }
+      ]
+    }
+  ]
+}

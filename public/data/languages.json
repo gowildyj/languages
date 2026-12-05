@@ -2,6 +2,93 @@
   "schemaVersion": 1,
   "languages": [
     {
+      "locale": "en-US",
+      "name": "영어",
+      "nativeName": "English",
+      "flag": "us",
+      "greeting": {
+        "text": "Hello!",
+        "translation": "안녕하세요",
+        "pronunciation": "/həˈloʊ/"
+      }
+    },
+    {
+      "locale": "fr-FR",
+      "name": "프랑스어",
+      "nativeName": "Français",
+      "flag": "fr",
+      "greeting": {
+        "text": "Bonjour !",
+        "translation": "안녕하세요",
+        "pronunciation": "/bɔ̃.ʒuʁ/"
+      }
+    },
+    {
+      "locale": "es-ES",
+      "name": "스페인어",
+      "nativeName": "Español",
+      "flag": "es",
+      "greeting": {
+        "text": "¡Hola!",
+        "translation": "안녕하세요",
+        "pronunciation": "/ˈola/"
+      }
+    },
+    {
+      "locale": "it-IT",
+      "name": "이탈리아어",
+      "nativeName": "Italiano",
+      "flag": "it",
+      "greeting": {
+        "text": "Ciao!",
+        "translation": "안녕",
+        "pronunciation": "/ˈtʃaːo/"
+      }
+    },
+    {
+      "locale": "zh-CN",
+      "name": "중국어",
+      "nativeName": "中文",
+      "flag": "cn",
+      "greeting": {
+        "text": "你好！",
+        "translation": "안녕하세요",
+        "pronunciation": "nǐ hǎo"
+      }
+    },
+    {
+      "locale": "ja-JP",
+      "name": "일본어",
+      "nativeName": "日本語",
+      "flag": "jp",
+      "greeting": {
+        "text": "こんにちは",
+        "translation": "안녕하세요",
+        "pronunciation": "konnichiwa"
+      }
+    },
+    {
+      "locale": "ar-SA",
+      "name": "아랍어",
+      "nativeName": "العربية",
+      "flag": "sa",
+      "greeting": {
+        "text": "مرحبًا",
+        "translation": "안녕하세요",
+        "pronunciation": "marḥaban"
+      }
+    },
+    {
+      "locale": "vi-VN",
+      "name": "베트남어",
+      "nativeName": "Tiếng Việt",
+      "flag": "vn",
+      "greeting": {
+        "text": "Xin chào!",
+        "translation": "안녕하세요"
+      }
+    },
+    {
       "locale": "th-TH",
       "name": "태국어",
       "nativeName": "ภาษาไทย",
@@ -21,28 +108,6 @@
         "text": "Здравствуйте!",
         "translation": "안녕하세요",
         "pronunciation": "zdrástvuyte"
-      }
-    },
-    {
-      "locale": "fr-FR",
-      "name": "프랑스어",
-      "nativeName": "Français",
-      "flag": "fr",
-      "greeting": {
-        "text": "Bonjour !",
-        "translation": "안녕하세요",
-        "pronunciation": "/bɔ̃.ʒuʁ/"
-      }
-    },
-    {
-      "locale": "zh-CN",
-      "name": "중국어",
-      "nativeName": "中文",
-      "flag": "cn",
-      "greeting": {
-        "text": "你好！",
-        "translation": "안녕하세요",
-        "pronunciation": "nǐ hǎo"
       }
     }
   ]

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-vocabulary-daily",
+  "title": "일상",
+  "level": "A1",
+  "topic": "일상",
+  "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
+  "items": [
+    {
+      "id": "ja-vocabulary-daily-book",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "本",
+      "translation": "책",
+      "pronunciation": "ほん · hon",
+      "image": {
+        "path": "media/images/book.webp",
+        "alt": "펼친 책"
+      },
+      "examples": [
+        {
+          "text": "面白い本を読んでいます。",
+          "translation": "재미있는 책을 읽고 있어요.",
+          "pronunciation": "omoshiroi hon o yonde imasu"
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-daily-house",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "家",
+      "translation": "집",
+      "pronunciation": "いえ · ie",
+      "note": "うち라고도 읽어요.",
+      "examples": [
+        {
+          "text": "六時に家に帰ります。",
+          "translation": "6시에 집에 돌아가요.",
+          "pronunciation": "rokuji ni ie ni kaerimasu"
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-daily-school",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "学校",
+      "translation": "학교",
+      "pronunciation": "がっこう · gakkō",
+      "note": "작은 っ는 다음 자음을 겹쳐 읽어요.",
+      "examples": [
+        {
+          "text": "子どもたちは歩いて学校に行きます。",
+          "translation": "아이들은 걸어서 학교에 가요.",
+          "pronunciation": "kodomotachi wa aruite gakkō ni ikimasu"
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-daily-today",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "今日",
+      "translation": "오늘",
+      "pronunciation": "きょう · kyō",
+      "examples": [
+        {
+          "text": "今日はとても暑いです。",
+          "translation": "오늘 정말 더워요.",
+          "pronunciation": "kyō wa totemo atsui desu"
+        }
+      ]
+    },
+    {
+      "id": "ja-vocabulary-daily-tomorrow",
+      "locale": "ja-JP",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "明日",
+      "translation": "내일",
+      "pronunciation": "あした · ashita",
+      "examples": [
+        {
+          "text": "また明日!",
+          "translation": "내일 봐요!",
+          "pronunciation": "mata ashita"
+        }
+      ]
+    }
+  ]
+}

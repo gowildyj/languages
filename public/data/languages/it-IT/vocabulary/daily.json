@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "it-vocabulary-daily",
+  "title": "일상",
+  "level": "A1",
+  "topic": "일상",
+  "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
+  "items": [
+    {
+      "id": "it-vocabulary-daily-libro",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "il libro",
+      "translation": "책",
+      "pronunciation": "/il ˈliːbro/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "masculine",
+        "article": "il"
+      },
+      "image": {
+        "path": "media/images/book.webp",
+        "alt": "펼친 책"
+      },
+      "examples": [
+        {
+          "text": "Sto leggendo un bel libro.",
+          "translation": "좋은 책을 읽고 있어요.",
+          "pronunciation": "/stɔ ledˈdʒɛndo um bɛl ˈliːbro/"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-daily-casa",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la casa",
+      "translation": "집",
+      "pronunciation": "/la ˈkaːsa/",
+      "note": "a casa는 관사 없이 ‘집으로’.",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "Torno a casa alle sei.",
+          "translation": "6시에 집에 돌아가요.",
+          "pronunciation": "/ˈtorno a ˈkaːsa ˈalle ˈsɛi/"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-daily-scuola",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "la scuola",
+      "translation": "학교",
+      "pronunciation": "/la ˈskwɔːla/",
+      "details": {
+        "locale": "it-IT",
+        "gender": "feminine",
+        "article": "la"
+      },
+      "examples": [
+        {
+          "text": "I bambini vanno a scuola a piedi.",
+          "translation": "아이들은 걸어서 학교에 가요.",
+          "pronunciation": "/i bamˈbiːni ˈvanno a ˈskwɔːla a ˈpjɛːdi/"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-daily-oggi",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "oggi",
+      "translation": "오늘",
+      "pronunciation": "/ˈɔddʒi/",
+      "note": "날씨는 fare 동사로 말해요.",
+      "examples": [
+        {
+          "text": "Oggi fa molto caldo.",
+          "translation": "오늘 정말 더워요.",
+          "pronunciation": "/ˈɔddʒi fa ˈmolto ˈkaldo/"
+        }
+      ]
+    },
+    {
+      "id": "it-vocabulary-daily-domani",
+      "locale": "it-IT",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "domani",
+      "translation": "내일",
+      "pronunciation": "/doˈmaːni/",
+      "examples": [
+        {
+          "text": "A domani!",
+          "translation": "내일 봐요!",
+          "pronunciation": "/a doˈmaːni/"
+        }
+      ]
+    }
+  ]
+}

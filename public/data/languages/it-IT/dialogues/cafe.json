@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-cafe",
+  "title": "바에서 주문하기",
+  "level": "A1",
+  "topic": "일상",
+  "description": "이탈리아의 바에서 카푸치노와 크루아상을 주문하고 계산해 봐요.",
+  "items": [
+    {
+      "id": "it-dialogues-cafe-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Buongiorno! Cosa prende?",
+      "translation": "안녕하세요! 뭘 드릴까요?",
+      "speaker": "직원"
+    },
+    {
+      "id": "it-dialogues-cafe-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Un cappuccino e un cornetto, per favore.",
+      "translation": "카푸치노 한 잔이랑 코르네토 하나 주세요.",
+      "speaker": "손님",
+      "note": "cornetto는 이탈리아식 크루아상이에요."
+    },
+    {
+      "id": "it-dialogues-cafe-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Al banco o al tavolo?",
+      "translation": "바에서 드세요, 테이블에서 드세요?",
+      "speaker": "직원",
+      "note": "바(banco)에 서서 마시면 보통 더 저렴해요."
+    },
+    {
+      "id": "it-dialogues-cafe-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Al banco, grazie.",
+      "translation": "바에서 먹을게요.",
+      "speaker": "손님"
+    },
+    {
+      "id": "it-dialogues-cafe-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sono tre euro.",
+      "translation": "3유로입니다.",
+      "speaker": "직원"
+    },
+    {
+      "id": "it-dialogues-cafe-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ecco a lei. Grazie!",
+      "translation": "여기 있어요. 감사합니다!",
+      "speaker": "손님"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-hotel-checkin",
+  "title": "호텔 체크인",
+  "level": "A1",
+  "topic": "숙소",
+  "description": "예약 확인, 여권 제시, 객실 카드 수령과 엘리베이터 위치를 묻는 대화예요.",
+  "items": [
+    {
+      "id": "it-dialogues-hotel-checkin-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Buonasera. Ha una prenotazione?",
+      "translation": "안녕하세요. 예약하셨나요?",
+      "speaker": "직원"
+    },
+    {
+      "id": "it-dialogues-hotel-checkin-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sì, a nome Kim.",
+      "translation": "네, 김이라는 이름으로 했어요.",
+      "speaker": "손님"
+    },
+    {
+      "id": "it-dialogues-hotel-checkin-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Mi può dare il passaporto, per favore?",
+      "translation": "여권을 주시겠어요?",
+      "speaker": "직원"
+    },
+    {
+      "id": "it-dialogues-hotel-checkin-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Certo, ecco.",
+      "translation": "물론이죠, 여기 있어요.",
+      "speaker": "손님"
+    },
+    {
+      "id": "it-dialogues-hotel-checkin-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "La sua camera è la 305, al terzo piano. Ecco la chiave.",
+      "translation": "객실은 한국식 4층의 305호입니다. 여기 열쇠예요.",
+      "speaker": "직원",
+      "note": "이탈리아는 지상층이 piano terra라서 terzo piano는 한국식 4층이에요."
+    },
+    {
+      "id": "it-dialogues-hotel-checkin-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Grazie. Dov’è l’ascensore?",
+      "translation": "감사합니다. 엘리베이터는 어디 있나요?",
+      "speaker": "손님"
+    },
+    {
+      "id": "it-dialogues-hotel-checkin-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "È lì, sulla destra.",
+      "translation": "저기 오른쪽에 있어요.",
+      "speaker": "직원"
+    },
+    {
+      "id": "it-dialogues-hotel-checkin-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Perfetto, grazie mille.",
+      "translation": "좋아요, 정말 감사합니다.",
+      "speaker": "손님"
+    }
+  ]
+}

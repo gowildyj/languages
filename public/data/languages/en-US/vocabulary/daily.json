@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": "en-vocabulary-daily",
+  "title": "일상",
+  "level": "A1",
+  "topic": "일상",
+  "description": "매일 쓰는 물건, 장소, 시간 표현이에요.",
+  "items": [
+    {
+      "id": "en-vocabulary-daily-book",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "book",
+      "translation": "책",
+      "pronunciation": "/bʊk/",
+      "image": {
+        "path": "media/images/book.webp",
+        "alt": "펼친 책"
+      },
+      "examples": [
+        {
+          "text": "I’m reading a good book.",
+          "translation": "좋은 책을 읽고 있어요.",
+          "pronunciation": "/aɪm ˈɹidɪŋ ə ɡʊd bʊk/"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-daily-house",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "house",
+      "translation": "집",
+      "pronunciation": "/haʊs/",
+      "note": "‘우리 집에 가자’처럼 사는 곳을 말할 때는 home을 써요.",
+      "examples": [
+        {
+          "text": "Their house is near the park.",
+          "translation": "그들의 집은 공원 근처에 있어요.",
+          "pronunciation": "/ðɛɹ haʊs ɪz nɪɹ ðə pɑɹk/"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-daily-school",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "school",
+      "translation": "학교",
+      "pronunciation": "/skul/",
+      "examples": [
+        {
+          "text": "The kids walk to school.",
+          "translation": "아이들은 걸어서 학교에 가요.",
+          "pronunciation": "/ðə kɪdz wɔk tə skul/"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-daily-today",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "today",
+      "translation": "오늘",
+      "pronunciation": "/təˈdeɪ/",
+      "examples": [
+        {
+          "text": "It’s really hot today.",
+          "translation": "오늘 정말 더워요.",
+          "pronunciation": "/ɪts ˈɹiəli hɑt təˈdeɪ/"
+        }
+      ]
+    },
+    {
+      "id": "en-vocabulary-daily-tomorrow",
+      "locale": "en-US",
+      "type": "vocabulary",
+      "level": "A1",
+      "text": "tomorrow",
+      "translation": "내일",
+      "pronunciation": "/təˈmɑɹoʊ/",
+      "examples": [
+        {
+          "text": "See you tomorrow!",
+          "translation": "내일 봐요!",
+          "pronunciation": "/si ju təˈmɑɹoʊ/"
+        }
+      ]
+    }
+  ]
+}

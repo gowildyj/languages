@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "en-sentences-travel",
+  "title": "여행과 식당",
+  "level": "A1",
+  "topic": "여행",
+  "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+  "items": [
+    {
+      "id": "en-sentences-travel-restroom",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Where is the restroom?",
+      "translation": "화장실이 어디예요?",
+      "pronunciation": "/wɛɹ ɪz ðə ˈɹɛstɹum/",
+      "note": "미국에서는 공공장소 화장실을 restroom이라고 해요."
+    },
+    {
+      "id": "en-sentences-travel-price",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A1",
+      "text": "How much is this?",
+      "translation": "이거 얼마예요?",
+      "pronunciation": "/haʊ mʌtʃ ɪz ðɪs/",
+      "note": "여러 개면 How much are these?"
+    },
+    {
+      "id": "en-sentences-travel-coffee-please",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Can I get a coffee, please?",
+      "translation": "커피 한 잔 주시겠어요?",
+      "pronunciation": "/kən aɪ ɡɛt ə ˈkɔfi pliz/",
+      "note": "주문할 때 Can I get …?을 많이 써요."
+    },
+    {
+      "id": "en-sentences-travel-check",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Can we get the check, please?",
+      "translation": "계산서 주시겠어요?",
+      "pronunciation": "/kən wi ɡɛt ðə tʃɛk pliz/",
+      "note": "영국에서는 the bill이라고 해요."
+    },
+    {
+      "id": "en-sentences-travel-not-understand",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A1",
+      "text": "I don’t understand.",
+      "translation": "이해하지 못했어요.",
+      "pronunciation": "/aɪ doʊnt ˌʌndɚˈstænd/",
+      "note": "don’t = do not. 동사 앞에 붙여 부정해요."
+    },
+    {
+      "id": "en-sentences-travel-slowly",
+      "locale": "en-US",
+      "type": "sentences",
+      "level": "A1",
+      "text": "Could you speak more slowly?",
+      "translation": "좀 더 천천히 말씀해 주시겠어요?",
+      "pronunciation": "/kʊd ju spik mɔɹ ˈsloʊli/",
+      "note": "Could you …?는 정중한 부탁이에요."
+    }
+  ]
+}

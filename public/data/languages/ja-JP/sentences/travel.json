@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-sentences-travel",
+  "title": "여행과 식당",
+  "level": "A1",
+  "topic": "여행",
+  "description": "길 묻기, 가격 묻기, 주문하기에 바로 쓰는 문장이에요.",
+  "items": [
+    {
+      "id": "ja-sentences-travel-toilet",
+      "locale": "ja-JP",
+      "type": "sentences",
+      "level": "A1",
+      "text": "トイレはどこですか。",
+      "translation": "화장실이 어디예요?",
+      "pronunciation": "toire wa doko desu ka",
+      "note": "どこ = 어디."
+    },
+    {
+      "id": "ja-sentences-travel-ikura",
+      "locale": "ja-JP",
+      "type": "sentences",
+      "level": "A1",
+      "text": "これはいくらですか。",
+      "translation": "이거 얼마예요?",
+      "pronunciation": "kore wa ikura desu ka"
+    },
+    {
+      "id": "ja-sentences-travel-coffee-please",
+      "locale": "ja-JP",
+      "type": "sentences",
+      "level": "A1",
+      "text": "コーヒーをお願いします。",
+      "translation": "커피 주세요.",
+      "pronunciation": "kōhī o onegai shimasu",
+      "note": "〜をお願いします로 무엇이든 부탁할 수 있어요."
+    },
+    {
+      "id": "ja-sentences-travel-kaikei",
+      "locale": "ja-JP",
+      "type": "sentences",
+      "level": "A1",
+      "text": "お会計をお願いします。",
+      "translation": "계산해 주세요.",
+      "pronunciation": "okaikei o onegai shimasu"
+    },
+    {
+      "id": "ja-sentences-travel-wakarimasen",
+      "locale": "ja-JP",
+      "type": "sentences",
+      "level": "A1",
+      "text": "わかりません。",
+      "translation": "모르겠어요.",
+      "pronunciation": "wakarimasen"
+    },
+    {
+      "id": "ja-sentences-travel-yukkuri",
+      "locale": "ja-JP",
+      "type": "sentences",
+      "level": "A1",
+      "text": "もう少しゆっくり話してください。",
+      "translation": "좀 더 천천히 말해 주세요.",
+      "pronunciation": "mō sukoshi yukkuri hanashite kudasai",
+      "note": "〜てください = ~해 주세요."
+    }
+  ]
+}

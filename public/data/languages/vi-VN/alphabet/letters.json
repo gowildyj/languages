@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-alphabet-letters",
+  "title": "특별한 글자와 소리",
+  "level": "A1",
+  "topic": "문자",
+  "description": "영어 알파벳에 없는 글자와 읽는 법이 다른 글자예요. 북부(하노이) 발음 기준이에요.",
+  "items": [
+    {
+      "id": "vi-alphabet-letters-a-breve",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ă",
+      "translation": "짧은 아",
+      "speechText": "ăn",
+      "note": "ăn · 먹다"
+    },
+    {
+      "id": "vi-alphabet-letters-a-circumflex",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "â",
+      "translation": "짧은 어",
+      "speechText": "cân",
+      "note": "cân · 저울"
+    },
+    {
+      "id": "vi-alphabet-letters-e-circumflex",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ê",
+      "translation": "입을 좁게 여는 에",
+      "speechText": "đêm",
+      "note": "đêm · 밤"
+    },
+    {
+      "id": "vi-alphabet-letters-o-circumflex",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ô",
+      "translation": "입을 둥글게 오므린 오",
+      "speechText": "cô",
+      "note": "cô · 여선생님, 아가씨"
+    },
+    {
+      "id": "vi-alphabet-letters-o-horn",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ơ",
+      "translation": "입을 펴는 어",
+      "speechText": "mơ",
+      "note": "mơ · 꿈꾸다"
+    },
+    {
+      "id": "vi-alphabet-letters-u-horn",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ư",
+      "translation": "입을 옆으로 펴는 으",
+      "speechText": "thư",
+      "note": "thư · 편지"
+    },
+    {
+      "id": "vi-alphabet-letters-d-stroke",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "đ",
+      "translation": "혀끝을 붙이는 ㄷ",
+      "speechText": "đi",
+      "note": "đi · 가다"
+    },
+    {
+      "id": "vi-alphabet-letters-d",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "d",
+      "translation": "북부 ㅈ, 남부 y",
+      "speechText": "da",
+      "note": "da · 피부"
+    },
+    {
+      "id": "vi-alphabet-letters-nh",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "nh",
+      "translation": "냐·뇨의 ㄴ+ㅣ 소리",
+      "speechText": "nhà",
+      "note": "nhà · 집"
+    },
+    {
+      "id": "vi-alphabet-letters-ng",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ng",
+      "translation": "받침 ㅇ 소리로 시작",
+      "speechText": "ngủ",
+      "note": "ngủ · 자다"
+    },
+    {
+      "id": "vi-alphabet-letters-kh",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "kh",
+      "translation": "목 안쪽에서 긁는 ㅋ·ㅎ",
+      "speechText": "không",
+      "note": "không · 아니다"
+    },
+    {
+      "id": "vi-alphabet-letters-tr",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "tr",
+      "translation": "북부 ㅉ, 남부 혀를 만 ㅊ",
+      "speechText": "trà",
+      "note": "trà · 차"
+    },
+    {
+      "id": "vi-alphabet-letters-x",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "x",
+      "translation": "ㅆ",
+      "speechText": "xe",
+      "note": "xe · 차, 탈것"
+    },
+    {
+      "id": "vi-alphabet-letters-ph",
+      "locale": "vi-VN",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ph",
+      "translation": "영어 f",
+      "speechText": "phở",
+      "note": "phở · 쌀국수"
+    }
+  ]
+}

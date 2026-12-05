@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "it-alphabet-sounds",
+  "title": "철자와 소리",
+  "level": "A1",
+  "topic": "문자",
+  "description": "이탈리아어는 철자대로 읽어요. c와 g의 두 가지 소리와 겹자음만 조심하면 됩니다.",
+  "items": [
+    {
+      "id": "it-alphabet-sounds-ci",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ce · ci",
+      "translation": "e, i 앞의 c는 ㅊ",
+      "pronunciation": "/tʃ/",
+      "speechText": "ciao",
+      "note": "ciao · 안녕"
+    },
+    {
+      "id": "it-alphabet-sounds-chi",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "che · chi",
+      "translation": "h가 붙으면 ㅋ",
+      "pronunciation": "/k/",
+      "speechText": "chiave",
+      "note": "chiave · 열쇠"
+    },
+    {
+      "id": "it-alphabet-sounds-gi",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ge · gi",
+      "translation": "e, i 앞의 g는 ㅈ",
+      "pronunciation": "/dʒ/",
+      "speechText": "gelato",
+      "note": "gelato · 아이스크림"
+    },
+    {
+      "id": "it-alphabet-sounds-ghi",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "ghe · ghi",
+      "translation": "h가 붙으면 ㄱ",
+      "pronunciation": "/ɡ/",
+      "speechText": "spaghetti",
+      "note": "spaghetti · 스파게티"
+    },
+    {
+      "id": "it-alphabet-sounds-gli",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "gli",
+      "translation": "혀를 넓게 붙인 리",
+      "pronunciation": "/ʎ/",
+      "speechText": "famiglia",
+      "note": "famiglia · 가족"
+    },
+    {
+      "id": "it-alphabet-sounds-gn",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "gn",
+      "translation": "냐·뇨의 ㄴ+ㅣ 소리",
+      "pronunciation": "/ɲ/",
+      "speechText": "bagno",
+      "note": "bagno · 화장실"
+    },
+    {
+      "id": "it-alphabet-sounds-sc",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "sce · sci",
+      "translation": "쉐·쉬",
+      "pronunciation": "/ʃ/",
+      "speechText": "pesce",
+      "note": "pesce · 생선"
+    },
+    {
+      "id": "it-alphabet-sounds-h",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "h",
+      "translation": "읽지 않아요",
+      "speechText": "hotel",
+      "note": "hotel · 호텔"
+    },
+    {
+      "id": "it-alphabet-sounds-r",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "r",
+      "translation": "혀를 떠는 ㄹ",
+      "pronunciation": "/r/",
+      "speechText": "Roma",
+      "note": "Roma · 로마"
+    },
+    {
+      "id": "it-alphabet-sounds-double",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "tt · ll · pp",
+      "translation": "겹자음은 잠깐 멈췄다 길게",
+      "speechText": "notte",
+      "note": "notte(밤) ↔ note(메모들)"
+    },
+    {
+      "id": "it-alphabet-sounds-z",
+      "locale": "it-IT",
+      "type": "alphabet",
+      "level": "A1",
+      "text": "z",
+      "translation": "ㅉ 또는 ㅈ에 가까운 소리",
+      "pronunciation": "/ts/",
+      "speechText": "pizza",
+      "note": "pizza · 피자"
+    }
+  ]
+}
