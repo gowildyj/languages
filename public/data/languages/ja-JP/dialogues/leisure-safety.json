@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-leisure-safety",
+  "title": "온천에서 개인탕과 이용 예절 문의하기",
+  "level": "B1",
+  "description": "온천에서 개인탕과 이용 예절 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "ja-dialogues-leisure-safety-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "温泉に入りたいのですが、貸切風呂はありますか。",
+      "translation": "온천에 들어가고 싶은데 전용탕이 있나요?",
+      "pronunciation": "onsen ni hairitai no desu ga, kashikiri buro wa arimasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-leisure-safety-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "はい、予約制の貸切風呂がございます。",
+      "translation": "네, 예약제로 운영되는 전용탕이 있습니다.",
+      "pronunciation": "hai, yoyakusei no kashikiri buro ga gozaimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-leisure-safety-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "家族で利用する場合、料金は一人ずつですか。",
+      "translation": "가족끼리 이용하면 요금은 인원당인가요?",
+      "pronunciation": "kazoku de riyō suru baai, ryōkin wa hitori zutsu desu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-leisure-safety-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "こちらは一室ごとの料金です。",
+      "translation": "이곳은 한 공간당 요금입니다.",
+      "pronunciation": "kochira wa isshitsu goto no ryōkin desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-leisure-safety-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "利用する前に注意することはありますか。",
+      "translation": "이용 전에 주의할 점이 있나요?",
+      "pronunciation": "riyō suru mae ni chūi suru koto wa arimasu ka.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-leisure-safety-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "入浴前の洗い場の使い方などをご説明します。",
+      "translation": "입욕 전 씻는 공간의 사용법 등을 설명하겠습니다.",
+      "pronunciation": "nyūyoku mae no araiba no tsukaikata nado o gosetsumei shimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-leisure-safety-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "熱すぎるお湯は苦手なので、温度も確認したいです。",
+      "translation": "너무 뜨거운 물은 힘들어서 온도도 확인하고 싶어요.",
+      "pronunciation": "atsusugiru oyu wa nigate na node, ondo mo kakunin shitai desu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-leisure-safety-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "かしこまりました。ご希望に合うお風呂を確認します。",
+      "translation": "알겠습니다. 원하시는 조건에 맞는 탕을 확인하겠습니다.",
+      "pronunciation": "kashikomarimashita. gokibō ni au ofuro o kakunin shimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-show-ticket",
+  "title": "발레 공연 좌석과 입장 시간 확인하기",
+  "level": "A2",
+  "description": "발레 공연 좌석과 입장 시간 확인하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-show-ticket-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Есть ещё билеты на сегодняшний балет?",
+      "translation": "오늘 발레 공연 표가 아직 있나요?",
+      "pronunciation": "yest' yeshchó biléty na segódnyashniy balét?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-show-ticket-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, есть места на балконе.",
+      "translation": "네, 발코니석이 있어요.",
+      "pronunciation": "da, yest' mestá na balkóne.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-show-ticket-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Оттуда хорошо видно сцену?",
+      "translation": "거기서 무대가 잘 보이나요?",
+      "pronunciation": "ottúda khoroshó vídno stsénu?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-show-ticket-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Посмотрите расположение мест на схеме.",
+      "translation": "배치도에서 좌석 위치를 확인하세요.",
+      "pronunciation": "posmotríte raspolozhéniye mest na skhéme.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-show-ticket-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "За сколько времени до начала можно войти?",
+      "translation": "공연 시작 얼마 전부터 입장할 수 있나요?",
+      "pronunciation": "za skól'ko vrémeni do nachála mózhno voytí?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-show-ticket-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "На этом билете указано время открытия дверей.",
+      "translation": "이 표에 입장 시작 시간이 표시되어 있어요.",
+      "pronunciation": "na étom biléte ukázano vrémya otkrýtiya dveréy.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    }
+  ]
+}

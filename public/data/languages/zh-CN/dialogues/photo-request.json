@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-photo-request",
+  "title": "관광지에서 가족사진 부탁하기",
+  "level": "A1",
+  "description": "관광지에서 가족사진 부탁하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-photo-request-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "您好，能帮我们拍张照吗？",
+      "translation": "안녕하세요, 저희 사진 한 장 찍어 주실 수 있나요?",
+      "pronunciation": "nín hǎo, néng bāng wǒmen pāi zhāng zhào ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, néng bāng wǒmen pāi zhāng zhào ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-photo-request-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "可以，用您的手机吗？",
+      "translation": "네, 휴대폰으로 찍으면 되나요?",
+      "pronunciation": "kěyǐ, yòng nín de shǒujī ma?",
+      "speaker": "관광객",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, yòng nín de shǒujī ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-photo-request-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "对，麻烦把后面的建筑也拍进去。",
+      "translation": "네, 뒤에 있는 건물도 함께 찍어 주세요.",
+      "pronunciation": "duì, máfan bǎ hòumian de jiànzhù yě pāi jìnqu.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, máfan bǎ hòumian de jiànzhù yě pāi jìnqu."
+      }
+    },
+    {
+      "id": "zh-dialogues-photo-request-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "好，来，笑一笑！",
+      "translation": "좋아요, 자, 웃으세요!",
+      "pronunciation": "hǎo, lái, xiào yi xiào!",
+      "speaker": "관광객",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo, lái, xiào yi xiào!"
+      }
+    },
+    {
+      "id": "zh-dialogues-photo-request-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "拍得真好，谢谢您！",
+      "translation": "정말 잘 찍혔네요, 감사합니다!",
+      "pronunciation": "pāi de zhēn hǎo, xièxie nín!",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "pāi de zhēn hǎo, xièxie nín!"
+      }
+    },
+    {
+      "id": "zh-dialogues-photo-request-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "不客气！",
+      "translation": "천만에요!",
+      "pronunciation": "bú kèqi!",
+      "speaker": "관광객",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bú kèqi!"
+      }
+    }
+  ]
+}

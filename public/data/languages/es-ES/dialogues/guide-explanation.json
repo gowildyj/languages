@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-guide-explanation",
+  "title": "역사 건물의 복원 부분 확인하기",
+  "level": "A2",
+  "description": "역사 건물의 복원 부분 확인하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-guide-explanation-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Esta parte del edificio es original?",
+      "translation": "건물의 이 부분은 원래 모습인가요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-guide-explanation-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, pero algunas zonas se han restaurado.",
+      "translation": "네, 하지만 일부 구역은 복원됐어요.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-guide-explanation-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Se puede ver la parte más antigua?",
+      "translation": "가장 오래된 부분을 볼 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-guide-explanation-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sí, está al final del patio.",
+      "translation": "네, 안뜰 끝에 있어요.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-guide-explanation-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Nos puede enseñar dónde está?",
+      "translation": "어디에 있는지 보여 주시겠어요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-guide-explanation-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Claro, venid por aquí.",
+      "translation": "물론이죠, 이쪽으로 오세요.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-photo-request",
+  "title": "광장에서 건물을 배경으로 사진 부탁하기",
+  "level": "A1",
+  "description": "광장에서 건물을 배경으로 사진 부탁하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-photo-request-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Perdona, ¿nos haces una foto?",
+      "translation": "실례지만 저희 사진 좀 찍어 줄래요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-photo-request-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Claro, ¿con vuestro móvil?",
+      "translation": "물론이죠, 여러분 휴대폰으로요?",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-photo-request-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sí, con el edificio de fondo.",
+      "translation": "네, 건물을 배경으로요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-photo-request-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Vale, acercaos un poco.",
+      "translation": "좋아요, 조금 가까이 모이세요.",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-photo-request-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¡Muchas gracias!",
+      "translation": "정말 감사합니다!",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-photo-request-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¡De nada!",
+      "translation": "천만에요!",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    }
+  ]
+}

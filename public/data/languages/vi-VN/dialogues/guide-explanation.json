@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-guide-explanation",
+  "title": "전통 가옥의 옛 생활 방식 질문하기",
+  "level": "A2",
+  "description": "전통 가옥의 옛 생활 방식 질문하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-guide-explanation-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ngôi nhà này được xây từ bao giờ vậy anh?",
+      "translation": "이 집은 언제 지어졌나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-guide-explanation-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Cách đây hơn một trăm năm.",
+      "translation": "100년이 넘었어요.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-guide-explanation-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ngày trước ai sống ở đây?",
+      "translation": "예전에는 누가 여기 살았나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-guide-explanation-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Một gia đình buôn bán ở địa phương.",
+      "translation": "현지에서 상업에 종사하는 한 가족이요.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-guide-explanation-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Những đồ đạc này có phải đồ cũ không?",
+      "translation": "이 가구들은 옛날 물건인가요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-guide-explanation-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Một số là đồ gốc, một số là đồ phục chế.",
+      "translation": "일부는 원래 물건이고 일부는 복원품이에요.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    }
+  ]
+}

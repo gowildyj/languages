@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-photo-request",
+  "title": "강변에서 일행 사진 부탁하기",
+  "level": "A1",
+  "description": "강변에서 일행 사진 부탁하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "vi-dialogues-photo-request-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Anh ơi, chụp ảnh giúp tôi được không?",
+      "translation": "저기요, 사진을 찍어 주실 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-photo-request-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Được chứ, bằng điện thoại này à chị?",
+      "translation": "물론이죠, 이 휴대폰으로요?",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-photo-request-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Vâng, lấy cả dòng sông phía sau nhé.",
+      "translation": "네, 뒤에 있는 강도 나오게 해 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-photo-request-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Rồi, mọi người cười lên nhé!",
+      "translation": "좋아요, 모두 웃으세요!",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-photo-request-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Đẹp quá, cảm ơn anh!",
+      "translation": "정말 예쁘네요, 감사합니다!",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-photo-request-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Không có gì ạ.",
+      "translation": "천만에요.",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    }
+  ]
+}

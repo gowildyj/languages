@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-local-workshop",
+  "title": "향수 만들기 체험에서 원하는 향 조합하기",
+  "level": "B1",
+  "description": "향수 만들기 체험에서 원하는 향 조합하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-local-workshop-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je voudrais créer un parfum, mais je ne connais rien aux fragrances.",
+      "translation": "향수를 만들어 보고 싶은데 향에 대해 아는 것이 없어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-local-workshop-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ce n'est pas un problème, nous allons découvrir les familles olfactives.",
+      "translation": "문제없어요. 향의 계열부터 알아볼 거예요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-local-workshop-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je préfère les notes fraîches aux notes très sucrées.",
+      "translation": "아주 달콤한 향보다 상쾌한 향을 좋아해요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-local-workshop-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Nous pouvons commencer par les agrumes.",
+      "translation": "시트러스 계열부터 시작할 수 있어요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-local-workshop-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Est-ce que je pourrai modifier le mélange si le résultat ne me plaît pas ?",
+      "translation": "결과가 마음에 들지 않으면 조합을 바꿀 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-local-workshop-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, nous ferons plusieurs essais en petites quantités.",
+      "translation": "네, 소량으로 여러 번 시험해 볼 거예요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-local-workshop-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Très bien. Pourrai-je repartir avec mon flacon ?",
+      "translation": "좋아요. 제 향수병을 가져갈 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-local-workshop-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, nous vous expliquerons les conditions de l'atelier avant de commencer.",
+      "translation": "네, 시작하기 전에 체험 조건을 설명해 드릴게요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-local-workshop",
+  "title": "태국 요리 체험에서 매운맛과 재료 조정 문의하기",
+  "level": "B1",
+  "description": "태국 요리 체험에서 매운맛과 재료 조정 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-local-workshop-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "อยากเรียนทำอาหารไทยค่ะ แต่กินเผ็ดไม่ค่อยได้",
+      "translation": "태국 요리를 배우고 싶은데 매운 음식을 잘 못 먹어요.",
+      "pronunciation": "yàak riian tham aa-hǎan thai khâ, dtɛ̀ɛ gin phèt mâi khɔ̂i dâi",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-local-workshop-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ไม่เป็นไรครับ เราปรับปริมาณพริกได้",
+      "translation": "괜찮아요. 고추 양을 조절할 수 있어요.",
+      "pronunciation": "mâi bpen rai khráp, rao bpràp bpa-rí-maan phrík dâi",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-local-workshop-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เลือกเมนูที่จะทำเองได้ไหมคะ",
+      "translation": "만들 메뉴를 직접 선택할 수 있나요?",
+      "pronunciation": "lʉ̂ak mee-nuu thîi jà tham eeng dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-local-workshop-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "มีรายการเมนูให้เลือกครับ",
+      "translation": "선택할 수 있는 메뉴 목록이 있어요.",
+      "pronunciation": "mii raai-gaan mee-nuu hâi lʉ̂ak khráp",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-local-workshop-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ถ้าไม่กินน้ำปลา มีเครื่องปรุงอย่างอื่นแทนไหมคะ",
+      "translation": "피시소스를 먹지 않으면 대체 조미료가 있나요?",
+      "pronunciation": "thâa mâi gin náam-bplaa, mii khrʉ̂ang-bprung yàang ʉ̀ʉn thɛɛn mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-local-workshop-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "เราต้องดูส่วนผสมของแต่ละเมนูก่อนครับ",
+      "translation": "각 메뉴의 재료를 먼저 확인해야 해요.",
+      "pronunciation": "rao dtɔ̂ng duu sùan-phà-sǒm khɔ̌ɔng dtɛ̀ɛ lá mee-nuu kɔ̀ɔn khráp",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-local-workshop-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "งั้นขอดูรายการส่วนผสมก่อนจองนะคะ",
+      "translation": "그럼 예약 전에 재료 목록을 볼게요.",
+      "pronunciation": "ngán khɔ̌ɔ duu raai-gaan sùan-phà-sǒm kɔ̀ɔn jɔɔng ná khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-local-workshop-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ได้ครับ เดี๋ยวเราช่วยกันเลือกเมนูที่เหมาะสม",
+      "translation": "네, 함께 적합한 메뉴를 골라 봐요.",
+      "pronunciation": "dâi khráp, dǐao rao chûai kan lʉ̂ak mee-nuu thîi mɔ̀-sǒm",
+      "speaker": "강사",
+      "speakerGender": "male"
+    }
+  ]
+}

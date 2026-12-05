@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-local-workshop",
+  "title": "현지 요리 수업에서 재료와 실습 방식 문의하기",
+  "level": "B1",
+  "description": "현지 요리 수업에서 재료와 실습 방식 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "es-dialogues-local-workshop-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Me gustaría participar en el taller de tapas, pero no tengo mucha experiencia.",
+      "translation": "타파스 체험에 참여하고 싶은데 경험이 별로 없어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-local-workshop-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "No pasa nada, vamos a preparar platos sencillos.",
+      "translation": "괜찮아요, 간단한 요리를 만들 거예요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-local-workshop-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Cada participante cocina o trabajamos en grupos?",
+      "translation": "참가자가 각자 요리하나요, 조별로 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-local-workshop-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Trabajamos en parejas y después compartimos lo que hemos preparado.",
+      "translation": "두 명씩 요리하고 만든 음식을 나눠 먹어요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-local-workshop-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "¿Podéis adaptar algún plato si no como carne?",
+      "translation": "고기를 먹지 않으면 일부 요리를 조정할 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-local-workshop-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Podemos revisar las recetas y hablar de las alternativas antes de reservar.",
+      "translation": "예약 전에 레시피를 살펴보고 대안을 상의할 수 있어요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-local-workshop-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Genial. Me gustaría saber qué ingredientes vamos a utilizar.",
+      "translation": "좋아요. 어떤 재료를 쓸지도 알고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-local-workshop-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Te enviaré la lista para que puedas comprobarla.",
+      "translation": "확인할 수 있도록 목록을 보내 줄게요.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    }
+  ]
+}

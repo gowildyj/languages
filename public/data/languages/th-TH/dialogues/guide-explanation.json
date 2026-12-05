@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-guide-explanation",
+  "title": "사원에서 관람 예절과 사진 촬영 문의하기",
+  "level": "A2",
+  "description": "사원에서 관람 예절과 사진 촬영 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "th-dialogues-guide-explanation-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ตรงนี้เข้าไปชมได้ไหมคะ",
+      "translation": "여기 안으로 들어가 구경할 수 있나요?",
+      "pronunciation": "dtrong níi khâo pai chom dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-guide-explanation-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ แต่ต้องถอดรองเท้าก่อน",
+      "translation": "네, 하지만 신발을 먼저 벗어야 해요.",
+      "pronunciation": "dâi khráp, dtɛ̀ɛ dtɔ̂ng thɔ̀ɔt rɔɔng-tháao kɔ̀ɔn",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-guide-explanation-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ข้างในถ่ายรูปได้ไหมคะ",
+      "translation": "안에서 사진을 찍어도 되나요?",
+      "pronunciation": "khâang nai thàai rûup dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-guide-explanation-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ตรงห้องนี้ไม่อนุญาตให้ถ่ายรูปครับ",
+      "translation": "이 방에서는 사진 촬영이 허용되지 않아요.",
+      "pronunciation": "dtrong hɔ̂ng níi mâi à-nú-yâat hâi thàai rûup khráp",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-guide-explanation-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "แล้วถ่ายด้านนอกได้ไหมคะ",
+      "translation": "그럼 밖에서는 찍어도 되나요?",
+      "pronunciation": "lɛ́ɛo thàai dâan nɔ̂ɔk dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-guide-explanation-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ครับ ตรงลานด้านนอกถ่ายได้",
+      "translation": "네, 바깥뜰에서는 찍을 수 있어요.",
+      "pronunciation": "dâi khráp, dtrong laan dâan nɔ̂ɔk thàai dâi",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    }
+  ]
+}

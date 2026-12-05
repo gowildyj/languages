@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-leisure-safety",
+  "title": "스파에서 함맘 이용 순서와 휴식 공간 묻기",
+  "level": "B1",
+  "description": "스파에서 함맘 이용 순서와 휴식 공간 묻기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-leisure-safety-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "C'est la première fois que je viens dans un hammam.",
+      "translation": "함맘에 처음 왔어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-leisure-safety-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je vais vous présenter les installations.",
+      "translation": "시설을 안내해 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-leisure-safety-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Y a-t-il un ordre particulier pour utiliser les différentes salles ?",
+      "translation": "여러 공간을 이용하는 특별한 순서가 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-leisure-safety-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Nous vous expliquerons le fonctionnement de cet établissement.",
+      "translation": "이 시설의 이용 방법을 설명해 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-leisure-safety-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je préfère éviter les salles très chaudes.",
+      "translation": "너무 뜨거운 공간은 피하고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-leisure-safety-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vous pouvez choisir des espaces moins chauds et vous reposer quand vous le souhaitez.",
+      "translation": "덜 뜨거운 공간을 선택하고 원하실 때 쉬시면 돼요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-leisure-safety-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Est-ce qu'il y a un endroit où boire de l'eau ?",
+      "translation": "물을 마실 수 있는 곳이 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-leisure-safety-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Oui, je vais vous montrer l'espace de repos.",
+      "translation": "네, 휴식 공간을 보여 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

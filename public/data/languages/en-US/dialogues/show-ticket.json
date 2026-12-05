@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-show-ticket",
+  "title": "재즈 공연 좌석과 입장 시간 문의하기",
+  "level": "A2",
+  "description": "재즈 공연 좌석과 입장 시간 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-show-ticket-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Are there any tickets left for tonight's jazz show?",
+      "translation": "오늘 밤 재즈 공연 표가 남아 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-show-ticket-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes, we still have seats near the stage.",
+      "translation": "네, 무대 가까운 좌석이 남아 있어요.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-show-ticket-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "I'd prefer somewhere a little farther back.",
+      "translation": "조금 더 뒤쪽이 좋아요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-show-ticket-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "How about this table?",
+      "translation": "이 테이블은 어떠세요?",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-show-ticket-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "That looks good. What time do the doors open?",
+      "translation": "좋네요. 몇 시에 입장할 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-show-ticket-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "At seven. The show starts at eight.",
+      "translation": "7시요. 공연은 8시에 시작해요.",
+      "speaker": "매표 직원",
+      "speakerGender": "male"
+    }
+  ]
+}

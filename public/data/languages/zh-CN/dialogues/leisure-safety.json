@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-leisure-safety",
+  "title": "온천에서 실내 탕과 휴식 공간 확인하기",
+  "level": "B1",
+  "description": "온천에서 실내 탕과 휴식 공간 확인하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-leisure-safety-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "外面太冷了，请问有没有室内温泉？",
+      "translation": "밖이 너무 추운데 실내 온천이 있나요?",
+      "pronunciation": "wàimian tài lěng le, qǐngwèn yǒu méiyǒu shìnèi wēnquán?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wàimian tài lěng le, qǐngwèn yǒu méiyǒu shìnèi wēnquán?"
+      }
+    },
+    {
+      "id": "zh-dialogues-leisure-safety-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "有，室内也有几个不同温度的池子。",
+      "translation": "네, 실내에도 온도가 다른 탕이 몇 개 있어요.",
+      "pronunciation": "yǒu, shìnèi yě yǒu jǐ ge bùtóng wēndù de chízi.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu, shìnèi yě yǒu jǐ ge bùtóng wēndù de chízi."
+      }
+    },
+    {
+      "id": "zh-dialogues-leisure-safety-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我们想找水温没那么高的池子。",
+      "translation": "수온이 그렇게 높지 않은 탕을 찾고 싶어요.",
+      "pronunciation": "wǒmen xiǎng zhǎo shuǐwēn méi nàme gāo de chízi.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒmen xiǎng zhǎo shuǐwēn méi nàme gāo de chízi."
+      }
+    },
+    {
+      "id": "zh-dialogues-leisure-safety-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "每个池子旁边都有温度提示，可以先看看。",
+      "translation": "탕마다 옆에 온도 표시가 있으니 먼저 보시면 돼요.",
+      "pronunciation": "měi ge chízi pángbiān dōu yǒu wēndù tíshì, kěyǐ xiān kànkan.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "měi ge chízi pángbiān dōu yǒu wēndù tíshì, kěyǐ xiān kànkan."
+      }
+    },
+    {
+      "id": "zh-dialogues-leisure-safety-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "泡一会儿以后，能去休息区坐坐吗？",
+      "translation": "잠시 몸을 담근 뒤 휴식 공간에 가서 앉아 있어도 되나요?",
+      "pronunciation": "pào yíhuìr yǐhòu, néng qù xiūxiqū zuòzuo ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "pào yíhuìr yǐhòu, néng qù xiūxiqū zuòzuo ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-leisure-safety-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "可以，我给您指一下休息区的位置。",
+      "translation": "네, 휴식 공간 위치를 알려 드릴게요.",
+      "pronunciation": "kěyǐ, wǒ gěi nín zhǐ yíxià xiūxiqū de wèizhi.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, wǒ gěi nín zhǐ yíxià xiūxiqū de wèizhi."
+      }
+    },
+    {
+      "id": "zh-dialogues-leisure-safety-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "那需要自己带拖鞋和浴巾吗？",
+      "translation": "그럼 슬리퍼와 목욕 수건을 직접 가져와야 하나요?",
+      "pronunciation": "nà xūyào zìjǐ dài tuōxié hé yùjīn ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà xūyào zìjǐ dài tuōxié hé yùjīn ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-leisure-safety-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "我帮您确认一下门票包含哪些用品。",
+      "translation": "입장권에 어떤 용품이 포함되는지 확인해 드릴게요.",
+      "pronunciation": "wǒ bāng nín quèrèn yíxià ménpiào bāohán nǎxiē yòngpǐn.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ bāng nín quèrèn yíxià ménpiào bāohán nǎxiē yòngpǐn."
+      }
+    }
+  ]
+}

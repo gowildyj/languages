@@ -1082,6 +1082,61 @@
           "themes": [
             "airport"
           ]
+        },
+        {
+          "id": "ar-dialogues-photo-request",
+          "title": "여행지에서 기념사진 부탁하기",
+          "level": "A1",
+          "description": "여행지에서 기념사진 부탁하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/photo-request.json",
+          "count": 6,
+          "themes": [
+            "sightseeing"
+          ]
+        },
+        {
+          "id": "ar-dialogues-guide-explanation",
+          "title": "전통 가옥의 건축 재료 질문하기",
+          "level": "A2",
+          "description": "전통 가옥의 건축 재료 질문하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/guide-explanation.json",
+          "count": 6,
+          "themes": [
+            "sightseeing"
+          ]
+        },
+        {
+          "id": "ar-dialogues-show-ticket",
+          "title": "전통 음악 공연 시간과 좌석 문의하기",
+          "level": "A2",
+          "description": "전통 음악 공연 시간과 좌석 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/show-ticket.json",
+          "count": 6,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "ar-dialogues-local-workshop",
+          "title": "아랍 서예 체험에서 이름 쓰기 배우기",
+          "level": "B1",
+          "description": "아랍 서예 체험에서 이름 쓰기 배우기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/local-workshop.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
+        },
+        {
+          "id": "ar-dialogues-leisure-safety",
+          "title": "사막 체험에서 이동 방식과 휴식 문의하기",
+          "level": "B1",
+          "description": "사막 체험에서 이동 방식과 휴식 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/leisure-safety.json",
+          "count": 8,
+          "themes": [
+            "hobby"
+          ]
         }
       ]
     }

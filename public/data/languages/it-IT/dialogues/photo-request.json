@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-photo-request",
+  "title": "분수를 배경으로 사진 부탁하기",
+  "level": "A1",
+  "description": "분수를 배경으로 사진 부탁하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "it-dialogues-photo-request-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Scusi, può farci una foto?",
+      "translation": "실례합니다, 저희 사진을 찍어 주실 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-photo-request-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Certo, con il vostro telefono?",
+      "translation": "물론이죠, 여러분 휴대폰으로요?",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-photo-request-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sì, con la fontana sullo sfondo.",
+      "translation": "네, 분수를 배경으로요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-photo-request-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Va bene, sorridete!",
+      "translation": "좋아요, 웃으세요!",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-photo-request-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Grazie mille!",
+      "translation": "정말 감사합니다!",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-photo-request-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Prego!",
+      "translation": "천만에요!",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    }
+  ]
+}

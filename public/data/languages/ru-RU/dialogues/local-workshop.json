@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-local-workshop",
+  "title": "마트료시카 채색 체험에서 도안과 준비물 문의하기",
+  "level": "B1",
+  "description": "마트료시카 채색 체험에서 도안과 준비물 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-local-workshop-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Я хотела бы попробовать расписать матрёшку, но я плохо рисую.",
+      "translation": "마트료시카에 그림을 그려 보고 싶은데 그림을 잘 못 그려요.",
+      "pronunciation": "ya khotéla by popróbovat' raspisát' matryóshku, no ya plókho risúyu.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-local-workshop-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ничего страшного, у нас есть простые образцы.",
+      "translation": "괜찮아요, 간단한 견본이 있어요.",
+      "pronunciation": "nichegó stráshnogo, u nas yest' prostýye obraztsý.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-local-workshop-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Можно выбрать собственные цвета?",
+      "translation": "제가 원하는 색을 고를 수 있나요?",
+      "pronunciation": "mózhno výbrat' sóbstvennyye tsvetá?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-local-workshop-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Конечно, я покажу вам разные варианты.",
+      "translation": "물론이죠, 다양한 선택지를 보여 드릴게요.",
+      "pronunciation": "konéchno, ya pokazhú vam ráznyye variánty.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-local-workshop-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Краски и кисти входят в стоимость занятия?",
+      "translation": "물감과 붓은 체험 요금에 포함되나요?",
+      "pronunciation": "kráski i kísti vkhódyat v stóimost' zanyátiya?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-local-workshop-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, всё необходимое уже подготовлено.",
+      "translation": "네, 필요한 것은 모두 준비되어 있어요.",
+      "pronunciation": "da, vsyo neobkhodímoye uzhé podgotóvleno.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-local-workshop-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Смогу ли я забрать свою матрёшку сегодня?",
+      "translation": "제가 만든 마트료시카를 오늘 가져갈 수 있나요?",
+      "pronunciation": "smogú li ya zabrát' svoyú matryóshku segódnya?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-local-workshop-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Проверим, успеет ли краска высохнуть к концу занятия.",
+      "translation": "체험이 끝날 때까지 물감이 마를 수 있는지 확인해 봅시다.",
+      "pronunciation": "provérim, uspéyet li kráska výsokhnut' k kontsú zanyátiya.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    }
+  ]
+}

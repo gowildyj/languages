@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-guide-explanation",
+  "title": "미술관 가이드에게 작품 설명 부탁하기",
+  "level": "A2",
+  "description": "미술관 가이드에게 작품 설명 부탁하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "en-dialogues-guide-explanation-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Could you tell me a little about this painting?",
+      "translation": "이 그림에 대해 조금 설명해 주실 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-guide-explanation-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Of course. It shows the artist's hometown.",
+      "translation": "물론이죠. 화가의 고향을 그린 작품이에요.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-guide-explanation-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "When was it painted?",
+      "translation": "언제 그려졌나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-guide-explanation-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "In the early twentieth century.",
+      "translation": "20세기 초에요.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-guide-explanation-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Is there more information in the next room?",
+      "translation": "다음 전시실에 더 많은 정보가 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-guide-explanation-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Yes, there's a section about the artist's life.",
+      "translation": "네, 화가의 생애를 소개하는 구역이 있어요.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    }
+  ]
+}

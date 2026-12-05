@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-photo-request",
+  "title": "여행지에서 기념사진 부탁하기",
+  "level": "A1",
+  "description": "여행지에서 기념사진 부탁하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-photo-request-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "عفوًا، هل يمكنك التقاط صورة لنا؟",
+      "translation": "실례합니다, 저희 사진을 찍어 주실 수 있나요?",
+      "pronunciation": "ʿafwan, hal yumkinuka iltiqāṭ ṣūra lanā?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-photo-request-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "نعم، بالتأكيد.",
+      "translation": "네, 물론이죠.",
+      "pronunciation": "naʿam, bit-taʾkīd.",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-photo-request-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "بهذا الهاتف، من فضلك.",
+      "translation": "이 휴대폰으로 부탁드려요.",
+      "pronunciation": "bihādhā al-hātif, min faḍlika.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-photo-request-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "حسنًا، ابتسموا!",
+      "translation": "좋아요, 웃으세요!",
+      "pronunciation": "ḥasanan, ibtasimū!",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-photo-request-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "شكرًا جزيلًا!",
+      "translation": "정말 감사합니다!",
+      "pronunciation": "shukran jazīlan!",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-photo-request-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "على الرحب والسعة.",
+      "translation": "천만에요.",
+      "pronunciation": "ʿalā ar-raḥb was-saʿa.",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-leisure-safety",
+  "title": "러시아 반야에서 온도와 휴식 공간 문의하기",
+  "level": "B1",
+  "description": "러시아 반야에서 온도와 휴식 공간 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-leisure-safety-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Я впервые в бане и хотела бы узнать, как здесь всё устроено.",
+      "translation": "반야에 처음 와서 이곳의 이용 방법을 알고 싶어요.",
+      "pronunciation": "ya vpervýye v báne i khotéla by uznát', kak zdes' vsyo ustróyeno.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-leisure-safety-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Я покажу вам раздевалку, парную и комнату отдыха.",
+      "translation": "탈의실, 증기욕실, 휴게실을 보여 드릴게요.",
+      "pronunciation": "ya pokazhú vam razdeválku, parnúyu i kómnatu ótdykha.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-leisure-safety-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Я плохо переношу высокую температуру. Есть менее жаркое помещение?",
+      "translation": "높은 온도를 잘 견디지 못해요. 덜 뜨거운 공간이 있나요?",
+      "pronunciation": "ya plókho perenoshú vysókuyu temperatúru. yest' méneye zhárkoye pomeshchéniye?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-leisure-safety-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Да, можете выбрать помещение с более низкой температурой.",
+      "translation": "네, 온도가 더 낮은 공간을 선택하실 수 있어요.",
+      "pronunciation": "da, mózhete výbrat' pomeshchéniye s bóleye nízkoy temperatúroy.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-leisure-safety-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Можно выходить отдыхать в любое время?",
+      "translation": "언제든 나와서 쉬어도 되나요?",
+      "pronunciation": "mózhno vykhodít' otdykhát' v lyubóye vrémya?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-leisure-safety-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Конечно, не нужно оставаться в парной, если вам некомфортно.",
+      "translation": "물론이죠, 불편하다면 증기욕실에 계속 있을 필요가 없어요.",
+      "pronunciation": "konéchno, ne núzhno ostavát'sya v parnóy, yésli vam nekomfórtno.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-leisure-safety-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Полотенца и тапочки нужно приносить с собой?",
+      "translation": "수건과 슬리퍼를 직접 가져와야 하나요?",
+      "pronunciation": "poloténtsa i tápochki núzhno prinosít' s sobóy?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-leisure-safety-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Давайте проверим, что входит в ваш билет.",
+      "translation": "입장권에 무엇이 포함되는지 확인해 봅시다.",
+      "pronunciation": "daváyte provérim, shto vkhódit v vash bilét.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

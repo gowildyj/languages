@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-local-workshop",
+  "title": "아랍 서예 체험에서 이름 쓰기 배우기",
+  "level": "B1",
+  "description": "아랍 서예 체험에서 이름 쓰기 배우기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-local-workshop-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "أود المشاركة في ورشة الخط العربي، لكنني مبتدئة.",
+      "translation": "아랍 서예 체험에 참여하고 싶은데 초보자예요.",
+      "pronunciation": "awaddu al-mushāraka fī warshat al-khaṭṭ al-ʿarabī, lākinnanī mubtadiʾa.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-local-workshop-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "لا بأس، سنبدأ بالحروف الأساسية وطريقة استخدام القلم.",
+      "translation": "괜찮아요. 기본 글자와 펜 사용법부터 시작할 거예요.",
+      "pronunciation": "lā baʾs, sanabdaʾ bil-ḥurūf al-asāsiyya wa-ṭarīqat istikhdām al-qalam.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-local-workshop-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل يمكنني تعلم كتابة اسمي بالعربية؟",
+      "translation": "제 이름을 아랍어로 쓰는 법을 배울 수 있나요?",
+      "pronunciation": "hal yumkinunī taʿallum kitābat ismī bil-ʿarabiyya?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-local-workshop-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "بالتأكيد، سنكتب الاسم معًا أولًا.",
+      "translation": "물론이죠, 먼저 이름을 함께 써 볼 거예요.",
+      "pronunciation": "bit-taʾkīd, sanaktub al-ism maʿan awwalan.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-local-workshop-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل الأدوات مشمولة في رسوم الورشة؟",
+      "translation": "도구가 체험 요금에 포함되나요?",
+      "pronunciation": "hal al-adawāt mashmūla fī rusūm al-warsha?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-local-workshop-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، الأدوات الأساسية متوفرة لكل مشارك.",
+      "translation": "네, 모든 참가자에게 기본 도구가 제공됩니다.",
+      "pronunciation": "naʿam, al-adawāt al-asāsiyya mutawaffira likulli mushārik.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-local-workshop-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "وهل أستطيع أخذ العمل الذي أنجزته معي؟",
+      "translation": "제가 완성한 작품을 가져갈 수 있나요?",
+      "pronunciation": "wa-hal astaṭīʿ akhdh al-ʿamal alladhī anjaztuhu maʿī?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-local-workshop-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، سنجهزه لكِ بعد انتهاء الورشة.",
+      "translation": "네, 체험이 끝난 뒤 가져갈 수 있도록 준비해 드릴게요.",
+      "pronunciation": "naʿam, sanujahhizuhu laki baʿda intihāʾ al-warsha.",
+      "speaker": "강사",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-photo-request",
+  "title": "광장에서 기념사진 부탁하기",
+  "level": "A1",
+  "description": "광장에서 기념사진 부탁하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "ru-dialogues-photo-request-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Извините, можете нас сфотографировать?",
+      "translation": "실례합니다, 저희 사진을 찍어 주실 수 있나요?",
+      "pronunciation": "izviníte, mózhete nas sfotografírovat'?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-photo-request-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Конечно, давайте телефон.",
+      "translation": "물론이죠, 휴대폰을 주세요.",
+      "pronunciation": "konéchno, daváyte telefón.",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-photo-request-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Чтобы здание тоже было видно, пожалуйста.",
+      "translation": "건물도 보이게 부탁드립니다.",
+      "pronunciation": "shtóby zdániye tózhe býlo vídno, pozháluysta.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-photo-request-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Хорошо, улыбнитесь!",
+      "translation": "좋아요, 웃으세요!",
+      "pronunciation": "khoroshó, ulybnítes'!",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-photo-request-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Большое спасибо!",
+      "translation": "정말 감사합니다!",
+      "pronunciation": "bol'shóye spasíbo!",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-photo-request-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Пожалуйста!",
+      "translation": "천만에요!",
+      "pronunciation": "pozháluysta!",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    }
+  ]
+}

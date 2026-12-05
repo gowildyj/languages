@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-show-ticket",
+  "title": "경극 공연과 자막 문의하기",
+  "level": "A2",
+  "description": "경극 공연과 자막 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "zh-dialogues-show-ticket-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "请问，今晚还有京剧演出的票吗？",
+      "translation": "오늘 밤 경극 공연 표가 남아 있나요?",
+      "pronunciation": "qǐngwèn, jīnwǎn hái yǒu jīngjù yǎnchū de piào ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qǐngwèn, jīnwǎn hái yǒu jīngjù yǎnchū de piào ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-show-ticket-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有，还有一些靠中间的座位。",
+      "translation": "네, 가운데 쪽 좌석이 좀 남아 있어요.",
+      "pronunciation": "yǒu, hái yǒu yìxiē kào zhōngjiān de zuòwèi.",
+      "speaker": "매표 직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu, hái yǒu yìxiē kào zhōngjiān de zuòwèi."
+      }
+    },
+    {
+      "id": "zh-dialogues-show-ticket-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "演出大概多长时间？",
+      "translation": "공연은 대략 얼마나 하나요?",
+      "pronunciation": "yǎnchū dàgài duō cháng shíjiān?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǎnchū dàgài duō cháng shíjiān?"
+      }
+    },
+    {
+      "id": "zh-dialogues-show-ticket-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "一个半小时左右。",
+      "translation": "한 시간 반 정도요.",
+      "pronunciation": "yí ge bàn xiǎoshí zuǒyòu.",
+      "speaker": "매표 직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yí ge bàn xiǎoshí zuǒyòu."
+      }
+    },
+    {
+      "id": "zh-dialogues-show-ticket-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "有字幕吗？我中文不太好。",
+      "translation": "자막이 있나요? 중국어를 잘 못해요.",
+      "pronunciation": "yǒu zìmù ma? wǒ Zhōngwén bú tài hǎo.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yǒu zìmù ma? wǒ Zhōngwén bú tài hǎo."
+      }
+    },
+    {
+      "id": "zh-dialogues-show-ticket-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我帮您确认一下今晚的字幕安排。",
+      "translation": "오늘 밤 자막 제공 여부를 확인해 드릴게요.",
+      "pronunciation": "wǒ bāng nín quèrèn yíxià jīnwǎn de zìmù ānpái.",
+      "speaker": "매표 직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ bāng nín quèrèn yíxià jīnwǎn de zìmù ānpái."
+      }
+    }
+  ]
+}

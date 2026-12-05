@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-photo-request",
+  "title": "여행지에서 세로 사진 부탁하기",
+  "level": "A1",
+  "description": "여행지에서 세로 사진 부탁하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요.",
+  "items": [
+    {
+      "id": "fr-dialogues-photo-request-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Excusez-moi, vous pouvez me prendre en photo ?",
+      "translation": "실례합니다, 제 사진을 찍어 주실 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-photo-request-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Bien sûr, donnez-moi votre téléphone.",
+      "translation": "물론이죠, 휴대폰을 주세요.",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-photo-request-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "En format vertical, s'il vous plaît.",
+      "translation": "세로로 부탁드립니다.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-photo-request-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "D'accord, comme ça ?",
+      "translation": "네, 이렇게요?",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-photo-request-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Oui, parfait. Merci beaucoup !",
+      "translation": "네, 좋아요. 정말 감사합니다!",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-photo-request-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Avec plaisir !",
+      "translation": "천만에요!",
+      "speaker": "관광객",
+      "speakerGender": "male"
+    }
+  ]
+}

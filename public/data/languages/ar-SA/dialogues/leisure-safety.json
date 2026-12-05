@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-leisure-safety",
+  "title": "사막 체험에서 이동 방식과 휴식 문의하기",
+  "level": "B1",
+  "description": "사막 체험에서 이동 방식과 휴식 문의하기 상황에서 필요한 표현을 익혀요. 운영·요금·서비스 조건은 학습용 가상 예시예요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-leisure-safety-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "أرغب في المشاركة في جولة صحراوية، لكنني لا أحب القيادة السريعة.",
+      "translation": "사막 투어에 참여하고 싶지만 빠르게 달리는 것은 좋아하지 않아요.",
+      "pronunciation": "arghab fī al-mushāraka fī jawla ṣaḥrāwiyya, lākinnanī lā uḥibb al-qiyāda as-sarīʿa.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-leisure-safety-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "يمكننا البحث عن جولة تناسب رغبتكِ.",
+      "translation": "원하시는 조건에 맞는 투어를 찾아볼 수 있어요.",
+      "pronunciation": "yumkinunā al-baḥth ʿan jawla tunāsib raghbataki.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-leisure-safety-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل توجد جولة تركز على مشاهدة غروب الشمس؟",
+      "translation": "일몰 감상 위주의 투어가 있나요?",
+      "pronunciation": "hal tūjad jawla turakkiz ʿalā mushāhadat ghurūb ash-shams?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-leisure-safety-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "سأعرض عليكِ البرامج المتاحة وطريقة التنقل في كل منها.",
+      "translation": "가능한 프로그램과 각각의 이동 방식을 보여 드릴게요.",
+      "pronunciation": "sa-aʿriḍu ʿalayki al-barāmij al-mutāḥa wa-ṭarīqat at-tanaqqul fī kull minhā.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-leisure-safety-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "أريد أيضًا معرفة ما إذا كانت هناك أماكن للاستراحة.",
+      "translation": "쉴 수 있는 장소가 있는지도 알고 싶어요.",
+      "pronunciation": "urīdu ayḍan maʿrifat mā idhā kānat hunāka amākin lil-istirāḥa.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-leisure-safety-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "سنتحقق من محطات التوقف والمرافق الموجودة على المسار.",
+      "translation": "이동 경로의 정차 장소와 시설을 확인해 볼게요.",
+      "pronunciation": "sanataḥaqqaq min maḥaṭṭāt at-tawaqquf wal-marāfiq al-mawjūda ʿalā al-masār.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-leisure-safety-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ماذا يحدث إذا كانت الظروف الجوية غير مناسبة؟",
+      "translation": "기상 조건이 적합하지 않으면 어떻게 되나요?",
+      "pronunciation": "mādhā yaḥduth idhā kānat aẓ-ẓurūf al-jawwiyya ghayr munāsiba?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-leisure-safety-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "سنوضح لكِ سياسة التأجيل والإلغاء قبل الحجز.",
+      "translation": "예약 전에 일정 연기 및 취소 규정을 설명해 드릴게요.",
+      "pronunciation": "sanuwaḍḍiḥu laki siyāsat at-taʾjīl wal-ilghāʾ qabla al-ḥajz.",
+      "speaker": "가이드",
+      "speakerGender": "male"
+    }
+  ]
+}
