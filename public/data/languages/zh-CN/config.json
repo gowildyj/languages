@@ -1773,6 +1773,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "zh-dialogues-word-meaning",
+          "title": "중국어 표현의 뜻과 예문 묻기",
+          "level": "A1",
+          "description": "중국어 표현의 뜻과 예문 묻기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/word-meaning.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "zh-dialogues-confirm-understanding",
+          "title": "변경된 약속 장소와 시간 확인하기",
+          "level": "A2",
+          "description": "변경된 약속 장소와 시간 확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/confirm-understanding.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "zh-dialogues-polite-request",
+          "title": "충전기 빌리기와 정중한 거절 받아들이기",
+          "level": "A2",
+          "description": "충전기 빌리기와 정중한 거절 받아들이기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/polite-request.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "zh-dialogues-clear-misunderstanding",
+          "title": "메시지에서 생긴 시간 약속 오해 풀기",
+          "level": "B1",
+          "description": "메시지에서 생긴 시간 약속 오해 풀기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/clear-misunderstanding.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "zh-dialogues-resolve-disagreement",
+          "title": "공동 여행 일정에서 의견 차이 조율하기",
+          "level": "B2",
+          "description": "공동 여행 일정에서 의견 차이 조율하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/zh-CN/dialogues/resolve-disagreement.json",
+          "count": 10,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

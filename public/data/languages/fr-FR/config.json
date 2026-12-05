@@ -1146,6 +1146,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "fr-dialogues-word-meaning",
+          "title": "프랑스어 단어의 뜻과 예문 묻기",
+          "level": "A1",
+          "description": "프랑스어 단어의 뜻과 예문 묻기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/word-meaning.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "fr-dialogues-confirm-understanding",
+          "title": "약속 장소를 정확하게 확인하기",
+          "level": "A2",
+          "description": "약속 장소를 정확하게 확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/confirm-understanding.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "fr-dialogues-polite-request",
+          "title": "부탁하고 어려울 때 다른 시간 정하기",
+          "level": "A2",
+          "description": "부탁하고 어려울 때 다른 시간 정하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/polite-request.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "fr-dialogues-clear-misunderstanding",
+          "title": "초대 메시지에서 생긴 오해 풀기",
+          "level": "B1",
+          "description": "초대 메시지에서 생긴 오해 풀기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/clear-misunderstanding.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "fr-dialogues-resolve-disagreement",
+          "title": "모임 비용 분담 방법 조율하기",
+          "level": "B2",
+          "description": "모임 비용 분담 방법 조율하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/fr-FR/dialogues/resolve-disagreement.json",
+          "count": 10,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

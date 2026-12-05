@@ -1137,6 +1137,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "ru-dialogues-word-meaning",
+          "title": "러시아어 단어의 뜻 묻기",
+          "level": "A1",
+          "description": "러시아어 단어의 뜻 묻기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/word-meaning.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ru-dialogues-confirm-understanding",
+          "title": "약속 장소와 시간 재확인하기",
+          "level": "A2",
+          "description": "약속 장소와 시간 재확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/confirm-understanding.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ru-dialogues-polite-request",
+          "title": "친구에게 도움을 요청하고 다른 시간 정하기",
+          "level": "A2",
+          "description": "친구에게 도움을 요청하고 다른 시간 정하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/polite-request.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ru-dialogues-clear-misunderstanding",
+          "title": "메시지에서 생긴 약속 오해 풀기",
+          "level": "B1",
+          "description": "메시지에서 생긴 약속 오해 풀기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/clear-misunderstanding.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ru-dialogues-resolve-disagreement",
+          "title": "함께 준비하는 여행의 비용 분담 조율하기",
+          "level": "B2",
+          "description": "함께 준비하는 여행의 비용 분담 조율하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/ru-RU/dialogues/resolve-disagreement.json",
+          "count": 10,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

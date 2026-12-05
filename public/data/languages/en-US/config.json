@@ -1146,6 +1146,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "en-dialogues-word-meaning",
+          "title": "단어의 뜻과 사용법 묻기",
+          "level": "A1",
+          "description": "단어의 뜻과 사용법 묻기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/word-meaning.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "en-dialogues-confirm-understanding",
+          "title": "변경된 모임 장소와 시간 확인하기",
+          "level": "A2",
+          "description": "변경된 모임 장소와 시간 확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/confirm-understanding.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "en-dialogues-polite-request",
+          "title": "부탁을 거절하고 다른 방법 제안하기",
+          "level": "A2",
+          "description": "부탁을 거절하고 다른 방법 제안하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/polite-request.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "en-dialogues-clear-misunderstanding",
+          "title": "메시지의 의미를 잘못 이해했을 때 설명하기",
+          "level": "B1",
+          "description": "메시지의 의미를 잘못 이해했을 때 설명하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/clear-misunderstanding.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "en-dialogues-resolve-disagreement",
+          "title": "공용 공간의 소음을 정중하게 조율하기",
+          "level": "B2",
+          "description": "공용 공간의 소음을 정중하게 조율하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/en-US/dialogues/resolve-disagreement.json",
+          "count": 10,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

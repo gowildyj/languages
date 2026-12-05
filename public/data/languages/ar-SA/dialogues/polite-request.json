@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-polite-request",
+  "title": "부탁을 거절당했을 때 대안 묻기",
+  "level": "A2",
+  "description": "부탁을 거절당했을 때 대안 묻기 상황에서 자연스럽게 의사소통하는 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-polite-request-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هل يمكنك مساعدتي في حمل هذه الحقيبة؟",
+      "translation": "이 가방을 드는 것을 도와주실 수 있나요?",
+      "pronunciation": "hal yumkinuka musāʿadatī fī ḥaml hādhihi al-ḥaqība?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-polite-request-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "آسف، لا أستطيع الآن.",
+      "translation": "미안해요, 지금은 할 수 없어요.",
+      "pronunciation": "āsif, lā astaṭīʿ al-ān.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-polite-request-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "لا بأس. هل تعرف أين أجد عربة للأمتعة؟",
+      "translation": "괜찮아요. 짐 카트를 어디에서 찾을 수 있는지 아세요?",
+      "pronunciation": "lā baʾs. hal taʿrif ayna ajid ʿaraba lil-amtiʿa?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-polite-request-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "هناك بعض العربات بجانب المدخل.",
+      "translation": "입구 옆에 카트가 몇 대 있어요.",
+      "pronunciation": "hunāka baʿḍ al-ʿarabāt bijānib al-madkhal.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-polite-request-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "شكرًا، سأذهب إلى هناك.",
+      "translation": "감사합니다. 그쪽으로 갈게요.",
+      "pronunciation": "shukran, sa-adhhab ilā hunāk.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-polite-request-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "على الرحب والسعة.",
+      "translation": "천만에요.",
+      "pronunciation": "ʿalā ar-raḥb was-saʿa.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

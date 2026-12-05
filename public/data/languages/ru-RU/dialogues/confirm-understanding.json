@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-confirm-understanding",
+  "title": "약속 장소와 시간 재확인하기",
+  "level": "A2",
+  "description": "약속 장소와 시간 재확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-confirm-understanding-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Мы завтра встречаемся у метро?",
+      "translation": "내일 지하철역에서 만나는 거야?",
+      "pronunciation": "my závtra vstrecháyemsya u metró?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-confirm-understanding-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Нет, давай у книжного магазина рядом.",
+      "translation": "아니, 근처 서점에서 만나자.",
+      "pronunciation": "nyet, daváy u knízhnogo magazína ryádom.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-confirm-understanding-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "А время то же самое?",
+      "translation": "시간은 그대로야?",
+      "pronunciation": "a vrémya to zhe sámoye?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-confirm-understanding-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, в два часа дня.",
+      "translation": "응, 오후 2시에.",
+      "pronunciation": "da, v dva chasá dnya.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-confirm-understanding-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Значит, в два у книжного, правильно?",
+      "translation": "그럼 2시에 서점 앞, 맞지?",
+      "pronunciation": "znáchit, v dva u knízhnogo, právil'no?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-confirm-understanding-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Да, до завтра!",
+      "translation": "응, 내일 봐!",
+      "pronunciation": "da, do závtra!",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

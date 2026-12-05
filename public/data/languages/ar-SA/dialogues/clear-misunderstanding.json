@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-clear-misunderstanding",
+  "title": "수업 일정에 관한 오해 풀기",
+  "level": "B1",
+  "description": "수업 일정에 관한 오해 풀기 상황에서 자연스럽게 의사소통하는 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-clear-misunderstanding-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "أظن أنني فهمت رسالتك بشكل خاطئ.",
+      "translation": "메시지를 잘못 이해한 것 같아요.",
+      "pronunciation": "aẓunn annanī fahimtu risālataka bishakl khāṭiʾ.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-clear-misunderstanding-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ما الذي فهمتِه منها؟",
+      "translation": "어떤 뜻으로 이해했나요?",
+      "pronunciation": "mā alladhī fahimtihi minhā?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-clear-misunderstanding-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ظننت أن الدرس أُلغي تمامًا.",
+      "translation": "수업이 완전히 취소된 줄 알았어요.",
+      "pronunciation": "ẓanantu anna ad-dars ulghiya tamāman.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-clear-misunderstanding-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "لا، تأجل إلى يوم الخميس فقط.",
+      "translation": "아니요, 목요일로 연기됐을 뿐이에요.",
+      "pronunciation": "lā, taʾajjala ilā yawm al-khamīs faqaṭ.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-clear-misunderstanding-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "فهمت الآن. هل سيبقى الوقت نفسه؟",
+      "translation": "이제 이해했어요. 시간은 그대로인가요?",
+      "pronunciation": "fahimtu al-ān. hal sayabqā al-waqt nafsuhu?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-clear-misunderstanding-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، في السادسة مساءً.",
+      "translation": "네, 저녁 6시예요.",
+      "pronunciation": "naʿam, fī as-sādisa masāʾan.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-clear-misunderstanding-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "شكرًا للتوضيح، سأعدل الموعد في تقويمي.",
+      "translation": "설명해 줘서 감사합니다. 달력의 약속을 수정할게요.",
+      "pronunciation": "shukran lit-tawḍīḥ, sa-uʿaddil al-mawʿid fī taqwīmī.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-clear-misunderstanding-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "عفوًا، أراكِ يوم الخميس.",
+      "translation": "천만에요, 목요일에 봐요.",
+      "pronunciation": "ʿafwan, arāki yawm al-khamīs.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

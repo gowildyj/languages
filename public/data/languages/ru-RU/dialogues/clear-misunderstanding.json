@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-clear-misunderstanding",
+  "title": "메시지에서 생긴 약속 오해 풀기",
+  "level": "B1",
+  "description": "메시지에서 생긴 약속 오해 풀기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ru-dialogues-clear-misunderstanding-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Кажется, я неправильно поняла твоё сообщение.",
+      "translation": "네 메시지를 잘못 이해한 것 같아.",
+      "pronunciation": "kázhetsya, ya neprávil'no ponyalá tvoyó soobshchéniye.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-clear-misunderstanding-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "А что именно ты поняла?",
+      "translation": "정확히 어떻게 이해했어?",
+      "pronunciation": "a shto ímenno ty ponyalá?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-clear-misunderstanding-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Я думала, что встречу отменили.",
+      "translation": "모임이 취소된 줄 알았어.",
+      "pronunciation": "ya dúmala, shto vstréchu otmeníli.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-clear-misunderstanding-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Нет, её просто перенесли на пятницу.",
+      "translation": "아니, 그냥 금요일로 옮겼어.",
+      "pronunciation": "nyet, yeyó prósto pereneslí na pyátnitsu.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-clear-misunderstanding-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Теперь понятно. Но в пятницу я занята.",
+      "translation": "이제 알겠어. 하지만 금요일에는 바빠.",
+      "pronunciation": "tepér' ponyátno. no v pyátnitsu ya zanyatá.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-clear-misunderstanding-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Тогда давай найдём другой день.",
+      "translation": "그럼 다른 날을 찾아보자.",
+      "pronunciation": "togdá daváy naydyóm drugóy den'.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-clear-misunderstanding-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Хорошо, в следующий раз я сразу уточню дату.",
+      "translation": "좋아, 다음에는 바로 날짜를 확인할게.",
+      "pronunciation": "khoroshó, v sléduyushchiy raz ya srázu utochnyú dátu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-clear-misunderstanding-8",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "А я постараюсь писать точнее.",
+      "translation": "나도 더 정확하게 쓰도록 할게.",
+      "pronunciation": "a ya postaráyus' pisát' tochnéye.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

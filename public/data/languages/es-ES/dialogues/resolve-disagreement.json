@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-resolve-disagreement",
+  "title": "여행 일정에서 서로의 의견 조율하기",
+  "level": "B2",
+  "description": "여행 일정에서 서로의 의견 조율하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "es-dialogues-resolve-disagreement-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "¿Podemos revisar el plan de mañana antes de confirmarlo?",
+      "translation": "확정하기 전에 내일 일정을 검토할 수 있을까?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-resolve-disagreement-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Claro, ¿hay algo que quieras cambiar?",
+      "translation": "물론이지, 바꾸고 싶은 게 있어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-resolve-disagreement-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Me preocupa que hayamos incluido demasiadas visitas en un solo día.",
+      "translation": "하루에 방문할 곳을 너무 많이 넣은 것 같아서 걱정돼.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-resolve-disagreement-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Es que quería aprovechar el poco tiempo que tenemos.",
+      "translation": "시간이 얼마 없어서 최대한 활용하고 싶었거든.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-resolve-disagreement-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Lo entiendo, pero disfrutaríamos más si tuviéramos tiempo para descansar.",
+      "translation": "이해해, 하지만 쉴 시간이 있다면 더 즐길 수 있을 거야.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-resolve-disagreement-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "¿Qué sitios consideras imprescindibles?",
+      "translation": "어떤 곳이 꼭 가야 할 곳이라고 생각해?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-resolve-disagreement-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Yo elegiría el museo y el mercado, y dejaría lo demás como opcional.",
+      "translation": "나는 박물관과 시장을 선택하고 나머지는 선택 사항으로 둘래.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-resolve-disagreement-8",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Me parece un buen equilibrio entre ver cosas y descansar.",
+      "translation": "관광과 휴식의 균형이 좋은 것 같아.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-resolve-disagreement-9",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Si nos sobra tiempo, siempre podemos añadir otra visita.",
+      "translation": "시간이 남으면 다른 방문을 추가할 수도 있어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-resolve-disagreement-10",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "De acuerdo, ajustemos el itinerario así.",
+      "translation": "좋아, 그렇게 일정을 조정하자.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

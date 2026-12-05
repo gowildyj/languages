@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-resolve-disagreement",
+  "title": "모임 비용 분담 방법 조율하기",
+  "level": "B2",
+  "description": "모임 비용 분담 방법 조율하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-resolve-disagreement-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "J'aimerais qu'on reparle du partage des frais pour la sortie.",
+      "translation": "외출 비용 분담에 대해 다시 이야기하고 싶어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-resolve-disagreement-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Bien sûr. La proposition ne te convient pas ?",
+      "translation": "물론이지. 제안이 마음에 들지 않아?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-resolve-disagreement-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Pas tout à fait. Certains ne participeront qu'à une partie des activités.",
+      "translation": "완전히 그렇지는 않아. 일부는 활동 일부에만 참여할 거야.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-resolve-disagreement-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Je comprends, mais je voulais éviter un calcul trop compliqué.",
+      "translation": "이해해, 하지만 너무 복잡한 계산은 피하고 싶었어.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-resolve-disagreement-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "On pourrait partager les frais communs et payer le reste individuellement.",
+      "translation": "공통 비용은 나누고 나머지는 각자 내면 어떨까?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-resolve-disagreement-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Ça demanderait un peu plus d'organisation.",
+      "translation": "조금 더 준비가 필요하겠네.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-resolve-disagreement-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Oui, mais un petit tableau suffirait à clarifier les dépenses.",
+      "translation": "응, 하지만 간단한 표만으로 비용을 명확히 할 수 있을 거야.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-resolve-disagreement-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "D'accord, essayons de distinguer les deux catégories.",
+      "translation": "좋아, 두 종류로 구분해 보자.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-resolve-disagreement-9",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Merci. Je pense que ce sera plus équitable pour tout le monde.",
+      "translation": "고마워. 모두에게 더 공평할 것 같아.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-resolve-disagreement-10",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Je suis d'accord, préparons le tableau ensemble.",
+      "translation": "동의해, 함께 표를 만들자.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

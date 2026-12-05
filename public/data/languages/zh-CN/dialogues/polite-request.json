@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-polite-request",
+  "title": "충전기 빌리기와 정중한 거절 받아들이기",
+  "level": "A2",
+  "description": "충전기 빌리기와 정중한 거절 받아들이기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-polite-request-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "不好意思，能借一下你的充电器吗？",
+      "translation": "미안하지만 충전기를 잠깐 빌릴 수 있나요?",
+      "pronunciation": "bù hǎoyìsi, néng jiè yíxià nǐ de chōngdiànqì ma?",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bù hǎoyìsi, néng jiè yíxià nǐ de chōngdiànqì ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-polite-request-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "对不起，我现在还在用。",
+      "translation": "미안해요, 지금 아직 사용 중이에요.",
+      "pronunciation": "duìbuqǐ, wǒ xiànzài hái zài yòng.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duìbuqǐ, wǒ xiànzài hái zài yòng."
+      }
+    },
+    {
+      "id": "zh-dialogues-polite-request-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "没关系，你用完了能借给我吗？",
+      "translation": "괜찮아요, 다 쓰고 나서 빌려줄 수 있나요?",
+      "pronunciation": "méi guānxi, nǐ yòng wán le néng jiè gěi wǒ ma?",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "méi guānxi, nǐ yòng wán le néng jiè gěi wǒ ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-polite-request-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "可以，大概还要十分钟。",
+      "translation": "네, 약 10분 더 걸려요.",
+      "pronunciation": "kěyǐ, dàgài hái yào shí fēnzhōng.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, dàgài hái yào shí fēnzhōng."
+      }
+    },
+    {
+      "id": "zh-dialogues-polite-request-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好的，不着急。",
+      "translation": "좋아요, 급하지 않아요.",
+      "pronunciation": "hǎo de, bù zháojí.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, bù zháojí."
+      }
+    },
+    {
+      "id": "zh-dialogues-polite-request-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我用完就给你。",
+      "translation": "다 쓰면 바로 줄게요.",
+      "pronunciation": "wǒ yòng wán jiù gěi nǐ.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ yòng wán jiù gěi nǐ."
+      }
+    }
+  ]
+}

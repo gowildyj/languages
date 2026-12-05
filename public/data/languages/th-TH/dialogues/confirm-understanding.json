@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-confirm-understanding",
+  "title": "약속 시간과 장소를 다시 확인하기",
+  "level": "A2",
+  "description": "약속 시간과 장소를 다시 확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "th-dialogues-confirm-understanding-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "พรุ่งนี้เจอกันที่สถานีรถไฟฟ้าใช่ไหมคะ",
+      "translation": "내일 전철역에서 만나는 거죠?",
+      "pronunciation": "phrûng-níi jəə kan thîi sà-thǎa-nii rót-fai-fáa châi mǎi khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-confirm-understanding-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "เปลี่ยนเป็นร้านกาแฟข้างสถานีครับ",
+      "translation": "역 옆 카페로 바꿨어요.",
+      "pronunciation": "bplìian bpen ráan gaa-fɛɛ khâang sà-thǎa-nii khráp",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-confirm-understanding-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ยังเป็นเวลาเก้าโมงเหมือนเดิมไหมคะ",
+      "translation": "시간은 그대로 9시인가요?",
+      "pronunciation": "yang bpen wee-laa gâao moong mʉ̌an dəəm mǎi khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-confirm-understanding-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ใช่ครับ เวลาไม่เปลี่ยน",
+      "translation": "네, 시간은 바뀌지 않았어요.",
+      "pronunciation": "châi khráp, wee-laa mâi bplìian",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-confirm-understanding-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "งั้นเจอกันที่ร้านกาแฟตอนเก้าโมงนะคะ",
+      "translation": "그럼 9시에 카페에서 만나요.",
+      "pronunciation": "ngán jəə kan thîi ráan gaa-fɛɛ dtɔɔn gâao moong ná khá",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-confirm-understanding-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ตกลงครับ แล้วเจอกัน",
+      "translation": "좋아요, 그때 봐요.",
+      "pronunciation": "dtòk-long khráp, lɛ́ɛo jəə kan",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

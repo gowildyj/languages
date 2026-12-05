@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-confirm-understanding",
+  "title": "변경된 약속 장소와 시간 확인하기",
+  "level": "A2",
+  "description": "변경된 약속 장소와 시간 확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "vi-dialogues-confirm-understanding-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chiều nay mình gặp nhau ở thư viện à?",
+      "translation": "오늘 오후 도서관에서 만나는 거예요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-confirm-understanding-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Không, gặp ở quán cà phê bên cạnh nhé.",
+      "translation": "아니요, 옆 카페에서 만나요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-confirm-understanding-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vẫn lúc ba giờ chứ?",
+      "translation": "시간은 그대로 3시죠?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-confirm-understanding-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ừ, giờ không đổi.",
+      "translation": "네, 시간은 바뀌지 않아요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-confirm-understanding-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vậy ba giờ ở quán cà phê nhé?",
+      "translation": "그럼 3시에 카페에서 만나요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-confirm-understanding-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Đúng rồi, hẹn gặp bạn.",
+      "translation": "맞아요, 그때 봐요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

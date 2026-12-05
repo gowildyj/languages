@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-resolve-disagreement",
+  "title": "친구들과 모임 장소와 예산 조율하기",
+  "level": "B2",
+  "description": "친구들과 모임 장소와 예산 조율하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "vi-dialogues-resolve-disagreement-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Mình muốn trao đổi thêm về địa điểm ăn tối của nhóm.",
+      "translation": "모임의 저녁 식사 장소에 대해 더 이야기하고 싶어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-resolve-disagreement-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Bạn có đề xuất gì khác à?",
+      "translation": "다른 제안이 있어요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-resolve-disagreement-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Nhà hàng đó có vẻ đẹp, nhưng giá hơi cao so với ngân sách của vài người.",
+      "translation": "그 식당은 좋아 보이지만 몇 사람의 예산에 비해 가격이 좀 높아요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-resolve-disagreement-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Mình chọn chỗ đó vì muốn mọi người có không gian thoải mái để nói chuyện.",
+      "translation": "모두 편하게 이야기할 공간이 있으면 해서 골랐어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-resolve-disagreement-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Mình hiểu, nhưng cũng muốn ai cũng có thể tham gia mà không ngại chi phí.",
+      "translation": "이해해요, 하지만 모두 비용 부담 없이 참여했으면 좋겠어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-resolve-disagreement-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Vậy mình tìm chỗ có mức giá vừa phải và không quá ồn nhé?",
+      "translation": "그럼 가격이 적당하고 너무 시끄럽지 않은 곳을 찾아볼까요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-resolve-disagreement-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Hay là chọn hai ba chỗ rồi gửi thực đơn cho cả nhóm xem trước?",
+      "translation": "두세 곳을 골라 메뉴를 단체에 미리 보내면 어떨까요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-resolve-disagreement-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Ý kiến hay đấy. Mọi người có thể tự cân nhắc.",
+      "translation": "좋은 생각이에요. 모두 각자 고려해 볼 수 있겠어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-resolve-disagreement-9",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Nếu thống nhất được ngân sách trước thì việc lựa chọn sẽ dễ hơn.",
+      "translation": "예산을 먼저 합의하면 선택이 더 쉬울 거예요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-resolve-disagreement-10",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Được, mình sẽ hỏi mọi người ngay hôm nay.",
+      "translation": "좋아요, 오늘 모두에게 물어볼게요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

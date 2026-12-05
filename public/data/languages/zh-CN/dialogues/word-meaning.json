@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-word-meaning",
+  "title": "중국어 표현의 뜻과 예문 묻기",
+  "level": "A1",
+  "description": "중국어 표현의 뜻과 예문 묻기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-word-meaning-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "请问，“附近”是什么意思？",
+      "translation": "실례합니다, 附近은 무슨 뜻이에요?",
+      "pronunciation": "qǐngwèn, “fùjìn” shì shénme yìsi?",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "qǐngwèn, “fùjìn” shì shénme yìsi?"
+      }
+    },
+    {
+      "id": "zh-dialogues-word-meaning-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "就是离这儿不远。",
+      "translation": "여기서 멀지 않다는 뜻이에요.",
+      "pronunciation": "jiù shì lí zhèr bù yuǎn.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jiù shì lí zhèr bù yuǎn."
+      }
+    },
+    {
+      "id": "zh-dialogues-word-meaning-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "能举个例子吗？",
+      "translation": "예를 하나 들어 주실 수 있나요?",
+      "pronunciation": "néng jǔ ge lìzi ma?",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "néng jǔ ge lìzi ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-word-meaning-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "这附近有一家咖啡店。",
+      "translation": "이 근처에 카페가 하나 있어요.",
+      "pronunciation": "zhè fùjìn yǒu yì jiā kāfēidiàn.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhè fùjìn yǒu yì jiā kāfēidiàn."
+      }
+    },
+    {
+      "id": "zh-dialogues-word-meaning-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "哦，我明白了。谢谢！",
+      "translation": "아, 이해했어요. 감사합니다!",
+      "pronunciation": "ò, wǒ míngbai le. xièxie!",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "ò, wǒ míngbai le. xièxie!"
+      }
+    },
+    {
+      "id": "zh-dialogues-word-meaning-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "不客气。",
+      "translation": "천만에요.",
+      "pronunciation": "bú kèqi.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "bú kèqi."
+      }
+    }
+  ]
+}

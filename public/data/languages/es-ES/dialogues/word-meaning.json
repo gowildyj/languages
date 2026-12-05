@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-word-meaning",
+  "title": "스페인어 표현의 뜻 묻기",
+  "level": "A1",
+  "description": "스페인어 표현의 뜻 묻기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "es-dialogues-word-meaning-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¿Qué significa «hasta luego»?",
+      "translation": "hasta luego는 무슨 뜻이야?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-word-meaning-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Es una forma de despedirse.",
+      "translation": "작별 인사하는 방법이야.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-word-meaning-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¿Puedo decirlo en una tienda?",
+      "translation": "가게에서도 말해도 돼?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-word-meaning-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sí, claro.",
+      "translation": "응, 물론이지.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-word-meaning-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Vale, muchas gracias.",
+      "translation": "알겠어, 정말 고마워.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-word-meaning-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "De nada.",
+      "translation": "천만에.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

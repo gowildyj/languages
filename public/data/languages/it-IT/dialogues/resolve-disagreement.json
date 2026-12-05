@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-resolve-disagreement",
+  "title": "함께 준비하는 행사의 업무 분담 조정하기",
+  "level": "B2",
+  "description": "함께 준비하는 행사의 업무 분담 조정하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "it-dialogues-resolve-disagreement-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Vorrei rivedere la divisione dei compiti per la festa.",
+      "translation": "파티 준비 업무 분담을 다시 검토하고 싶어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-resolve-disagreement-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Ti sembra che ci sia qualcosa da cambiare?",
+      "translation": "바꿀 게 있다고 생각해?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-resolve-disagreement-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Sì, temo di non riuscire a gestire sia gli acquisti sia le decorazioni.",
+      "translation": "응, 장보기와 장식을 모두 맡기는 어려울 것 같아.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-resolve-disagreement-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Non avevo considerato quanto tempo richiedessero.",
+      "translation": "얼마나 시간이 걸리는지 생각하지 못했어.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-resolve-disagreement-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Potrei occuparmi degli acquisti, se qualcun altro prepara la sala.",
+      "translation": "다른 사람이 장소를 준비한다면 장보기를 맡을 수 있어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-resolve-disagreement-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Allora mi occupo io della sala.",
+      "translation": "그럼 내가 장소를 맡을게.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-resolve-disagreement-7",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Grazie. Sarebbe utile anche stabilire una scadenza per ogni compito.",
+      "translation": "고마워. 각 업무의 마감 시간도 정하면 좋겠어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-resolve-disagreement-8",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Hai ragione, così sapremo a che punto siamo.",
+      "translation": "맞아, 그러면 진행 상황을 알 수 있겠지.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-resolve-disagreement-9",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Prepariamo un elenco condiviso e aggiorniamolo quando finiamo.",
+      "translation": "공유 목록을 만들어서 완료할 때 업데이트하자.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-resolve-disagreement-10",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Ottima idea, sarà più facile coordinarci.",
+      "translation": "좋은 생각이야, 조율하기 더 쉬워지겠어.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

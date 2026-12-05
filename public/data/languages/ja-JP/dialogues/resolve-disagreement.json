@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-resolve-disagreement",
+  "title": "공동 여행에서 서로 다른 식사 취향 조율하기",
+  "level": "B2",
+  "description": "공동 여행에서 서로 다른 식사 취향 조율하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-resolve-disagreement-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "明日の昼食について少し相談してもいいですか。",
+      "translation": "내일 점심에 대해 조금 상의해도 될까요?",
+      "pronunciation": "ashita no chūshoku ni tsuite sukoshi sōdan shite mo ii desu ka.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-resolve-disagreement-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "もちろんです。何か気になることがありますか。",
+      "translation": "물론이죠. 신경 쓰이는 일이 있나요?",
+      "pronunciation": "mochiron desu. nanika ki ni naru koto ga arimasu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-resolve-disagreement-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "みんなの希望が違うので、一つのお店に決めるのは難しそうです。",
+      "translation": "모두의 희망이 달라서 한 식당으로 정하기는 어려울 것 같아요.",
+      "pronunciation": "minna no kibō ga chigau node, hitotsu no omise ni kimeru no wa muzukashisō desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-resolve-disagreement-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "できれば全員で食事をしたいと思っていたんですが。",
+      "translation": "가능하면 모두 함께 식사하고 싶었는데요.",
+      "pronunciation": "dekireba zen'in de shokuji o shitai to omotte ita n desu ga.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-resolve-disagreement-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "私もそうです。だから、選択肢の多い店を探してはどうでしょうか。",
+      "translation": "저도 그래요. 그래서 선택지가 많은 식당을 찾아보면 어떨까요?",
+      "pronunciation": "watashi mo sō desu. dakara, sentakushi no ōi mise o sagashite wa dō deshō ka.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-resolve-disagreement-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "それなら、それぞれ好きなものを選べますね。",
+      "translation": "그러면 각자 좋아하는 것을 고를 수 있겠네요.",
+      "pronunciation": "sore nara, sorezore suki na mono o erabemasu ne.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-resolve-disagreement-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "事前にメニューを確認して、みんなに共有しましょう。",
+      "translation": "미리 메뉴를 확인해서 모두에게 공유해요.",
+      "pronunciation": "jizen ni menyū o kakunin shite, minna ni kyōyū shimashō.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-resolve-disagreement-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "いいですね。予算についても確認しましょうか。",
+      "translation": "좋네요. 예산도 확인할까요?",
+      "pronunciation": "ii desu ne. yosan ni tsuite mo kakunin shimashō ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-resolve-disagreement-9",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "はい、無理なく参加できるようにしたいです。",
+      "translation": "네, 부담 없이 참여할 수 있게 하고 싶어요.",
+      "pronunciation": "hai, muri naku sanka dekiru yō ni shitai desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-resolve-disagreement-10",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "では、その条件で候補を探してみます。",
+      "translation": "그럼 그 조건으로 후보를 찾아볼게요.",
+      "pronunciation": "dewa, sono jōken de kōho o sagashite mimasu.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

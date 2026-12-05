@@ -1155,6 +1155,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "vi-dialogues-word-meaning",
+          "title": "베트남어 단어의 뜻과 예문 묻기",
+          "level": "A1",
+          "description": "베트남어 단어의 뜻과 예문 묻기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/word-meaning.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "vi-dialogues-confirm-understanding",
+          "title": "변경된 약속 장소와 시간 확인하기",
+          "level": "A2",
+          "description": "변경된 약속 장소와 시간 확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/confirm-understanding.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "vi-dialogues-polite-request",
+          "title": "친구에게 부탁하고 다른 방법 찾기",
+          "level": "A2",
+          "description": "친구에게 부탁하고 다른 방법 찾기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/polite-request.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "vi-dialogues-clear-misunderstanding",
+          "title": "주말 약속 날짜를 잘못 이해했을 때",
+          "level": "B1",
+          "description": "주말 약속 날짜를 잘못 이해했을 때 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/clear-misunderstanding.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "vi-dialogues-resolve-disagreement",
+          "title": "친구들과 모임 장소와 예산 조율하기",
+          "level": "B2",
+          "description": "친구들과 모임 장소와 예산 조율하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/vi-VN/dialogues/resolve-disagreement.json",
+          "count": 10,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

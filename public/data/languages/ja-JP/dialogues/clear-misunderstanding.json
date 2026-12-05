@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-clear-misunderstanding",
+  "title": "모임에 가져올 물건에 관한 오해 풀기",
+  "level": "B1",
+  "description": "모임에 가져올 물건에 관한 오해 풀기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "ja-dialogues-clear-misunderstanding-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "昨日の連絡を勘違いしていたみたいです。",
+      "translation": "어제 연락을 잘못 이해했던 것 같아요.",
+      "pronunciation": "kinō no renraku o kanchigai shite ita mitai desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-clear-misunderstanding-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "どの部分ですか。",
+      "translation": "어떤 부분인가요?",
+      "pronunciation": "dono bubun desu ka.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-clear-misunderstanding-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "飲み物を全員分持っていくのかと思っていました。",
+      "translation": "음료를 모두의 분량만큼 가져가는 줄 알았어요.",
+      "pronunciation": "nomimono o zen'inbun motte iku no ka to omotte imashita.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-clear-misunderstanding-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "いえ、自分の分だけで大丈夫ですよ。",
+      "translation": "아니요, 본인 분량만 있으면 돼요.",
+      "pronunciation": "ie, jibun no bun dake de daijōbu desu yo.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-clear-misunderstanding-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "そうだったんですね。確認してよかったです。",
+      "translation": "그랬군요. 확인하길 잘했어요.",
+      "pronunciation": "sō datta n desu ne. kakunin shite yokatta desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-clear-misunderstanding-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "説明が足りなくてすみません。",
+      "translation": "설명이 부족해서 죄송해요.",
+      "pronunciation": "setsumei ga tarinakute sumimasen.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-clear-misunderstanding-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "いえ、私も早めに聞けばよかったです。",
+      "translation": "아니에요, 저도 일찍 물어봤으면 좋았겠어요.",
+      "pronunciation": "ie, watashi mo hayame ni kikeba yokatta desu.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-clear-misunderstanding-8",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "では、明日お会いしましょう。",
+      "translation": "그럼 내일 만나요.",
+      "pronunciation": "dewa, ashita oai shimashō.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

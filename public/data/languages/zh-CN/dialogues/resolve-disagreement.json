@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-resolve-disagreement",
+  "title": "공동 여행 일정에서 의견 차이 조율하기",
+  "level": "B2",
+  "description": "공동 여행 일정에서 의견 차이 조율하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "zh-dialogues-resolve-disagreement-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "我想跟你商量一下明天的行程。",
+      "translation": "내일 일정에 대해 상의하고 싶어요.",
+      "pronunciation": "wǒ xiǎng gēn nǐ shāngliang yíxià míngtiān de xíngchéng.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiǎng gēn nǐ shāngliang yíxià míngtiān de xíngchéng."
+      }
+    },
+    {
+      "id": "zh-dialogues-resolve-disagreement-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "好啊，你觉得哪里需要调整？",
+      "translation": "좋아요, 어디를 조정해야 한다고 생각해요?",
+      "pronunciation": "hǎo a, nǐ juéde nǎli xūyào tiáozhěng?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo a, nǐ juéde nǎli xūyào tiáozhěng?"
+      }
+    },
+    {
+      "id": "zh-dialogues-resolve-disagreement-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "我觉得安排得有点儿满，可能没时间好好休息。",
+      "translation": "일정이 좀 빡빡해서 제대로 쉴 시간이 없을 것 같아요.",
+      "pronunciation": "wǒ juéde ānpái de yǒudiǎnr mǎn, kěnéng méi shíjiān hǎohāo xiūxi.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ juéde ānpái de yǒudiǎnr mǎn, kěnéng méi shíjiān hǎohāo xiūxi."
+      }
+    },
+    {
+      "id": "zh-dialogues-resolve-disagreement-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "我只是想趁这次机会多去几个地方。",
+      "translation": "이번 기회에 몇 곳 더 가 보고 싶었어요.",
+      "pronunciation": "wǒ zhǐshì xiǎng chèn zhè cì jīhuì duō qù jǐ ge dìfang.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ zhǐshì xiǎng chèn zhè cì jīhuì duō qù jǐ ge dìfang."
+      }
+    },
+    {
+      "id": "zh-dialogues-resolve-disagreement-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "我理解，不过如果一直赶路，反而可能玩得不开心。",
+      "translation": "이해해요, 하지만 계속 서두르면 오히려 즐겁지 않을 수도 있어요.",
+      "pronunciation": "wǒ lǐjiě, búguò rúguǒ yìzhí gǎnlù, fǎn'ér kěnéng wán de bù kāixīn.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ lǐjiě, búguò rúguǒ yìzhí gǎnlù, fǎn'ér kěnéng wán de bù kāixīn."
+      }
+    },
+    {
+      "id": "zh-dialogues-resolve-disagreement-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "那你觉得哪些地方一定要去？",
+      "translation": "그럼 어느 곳은 꼭 가야 한다고 생각해요?",
+      "pronunciation": "nà nǐ juéde nǎxiē dìfang yídìng yào qù?",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà nǐ juéde nǎxiē dìfang yídìng yào qù?"
+      }
+    },
+    {
+      "id": "zh-dialogues-resolve-disagreement-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "我们先选两个最想去的地方，其他的看情况再决定。",
+      "translation": "가장 가고 싶은 두 곳을 먼저 고르고 나머지는 상황을 보고 결정해요.",
+      "pronunciation": "wǒmen xiān xuǎn liǎng ge zuì xiǎng qù de dìfang, qítā de kàn qíngkuàng zài juédìng.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒmen xiān xuǎn liǎng ge zuì xiǎng qù de dìfang, qítā de kàn qíngkuàng zài juédìng."
+      }
+    },
+    {
+      "id": "zh-dialogues-resolve-disagreement-8",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "这个办法不错，还可以留点儿时间吃饭。",
+      "translation": "좋은 방법이네요, 식사할 시간도 좀 남길 수 있어요.",
+      "pronunciation": "zhège bànfǎ búcuò, hái kěyǐ liú diǎnr shíjiān chīfàn.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "zhège bànfǎ búcuò, hái kěyǐ liú diǎnr shíjiān chīfàn."
+      }
+    },
+    {
+      "id": "zh-dialogues-resolve-disagreement-9",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "对，这样大家都能轻松一点儿。",
+      "translation": "네, 그러면 모두 조금 더 여유로울 수 있어요.",
+      "pronunciation": "duì, zhèyàng dàjiā dōu néng qīngsōng yìdiǎnr.",
+      "speaker": "민",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "duì, zhèyàng dàjiā dōu néng qīngsōng yìdiǎnr."
+      }
+    },
+    {
+      "id": "zh-dialogues-resolve-disagreement-10",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "那就这么定吧，我们现在来改行程。",
+      "translation": "그럼 그렇게 정해요, 지금 일정을 바꿔 봐요.",
+      "pronunciation": "nà jiù zhème dìng ba, wǒmen xiànzài lái gǎi xíngchéng.",
+      "speaker": "친구",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nà jiù zhème dìng ba, wǒmen xiànzài lái gǎi xíngchéng."
+      }
+    }
+  ]
+}

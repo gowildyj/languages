@@ -1146,6 +1146,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "it-dialogues-word-meaning",
+          "title": "이탈리아어 표현 뜻과 쓰는 상황 묻기",
+          "level": "A1",
+          "description": "이탈리아어 표현 뜻과 쓰는 상황 묻기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/word-meaning.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "it-dialogues-confirm-understanding",
+          "title": "만날 역과 출구 확인하기",
+          "level": "A2",
+          "description": "만날 역과 출구 확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/confirm-understanding.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "it-dialogues-polite-request",
+          "title": "친구에게 작은 부탁을 하고 양해하기",
+          "level": "A2",
+          "description": "친구에게 작은 부탁을 하고 양해하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/polite-request.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "it-dialogues-clear-misunderstanding",
+          "title": "모임 준비 역할에 관한 오해 해소하기",
+          "level": "B1",
+          "description": "모임 준비 역할에 관한 오해 해소하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/clear-misunderstanding.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "it-dialogues-resolve-disagreement",
+          "title": "함께 준비하는 행사의 업무 분담 조정하기",
+          "level": "B2",
+          "description": "함께 준비하는 행사의 업무 분담 조정하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/it-IT/dialogues/resolve-disagreement.json",
+          "count": 10,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

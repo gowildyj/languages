@@ -1137,6 +1137,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "ar-dialogues-word-meaning",
+          "title": "아랍어 단어의 뜻 묻기",
+          "level": "A1",
+          "description": "아랍어 단어의 뜻 묻기 상황에서 자연스럽게 의사소통하는 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/word-meaning.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ar-dialogues-confirm-understanding",
+          "title": "만나는 장소와 시간 확인하기",
+          "level": "A2",
+          "description": "만나는 장소와 시간 확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/confirm-understanding.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ar-dialogues-polite-request",
+          "title": "부탁을 거절당했을 때 대안 묻기",
+          "level": "A2",
+          "description": "부탁을 거절당했을 때 대안 묻기 상황에서 자연스럽게 의사소통하는 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/polite-request.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ar-dialogues-clear-misunderstanding",
+          "title": "수업 일정에 관한 오해 풀기",
+          "level": "B1",
+          "description": "수업 일정에 관한 오해 풀기 상황에서 자연스럽게 의사소통하는 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/clear-misunderstanding.json",
+          "count": 8,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "ar-dialogues-resolve-disagreement",
+          "title": "공동 모임 장소에 대한 의견 조율하기",
+          "level": "B2",
+          "description": "공동 모임 장소에 대한 의견 조율하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요. 현대 표준 아랍어(MSA)로 작성했어요.",
+          "path": "data/languages/ar-SA/dialogues/resolve-disagreement.json",
+          "count": 10,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

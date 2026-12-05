@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-resolve-disagreement",
+  "title": "공용 공간의 소음을 정중하게 조율하기",
+  "level": "B2",
+  "description": "공용 공간의 소음을 정중하게 조율하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "en-dialogues-resolve-disagreement-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Could we talk about the noise in the shared kitchen at night?",
+      "translation": "밤에 공용 주방에서 나는 소음에 대해 이야기할 수 있을까요?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-resolve-disagreement-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Of course. Has it been bothering you?",
+      "translation": "물론이죠. 불편하셨나요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-resolve-disagreement-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "A little. I get up early, and conversations carry into my room.",
+      "translation": "조금요. 일찍 일어나는데 대화 소리가 제 방까지 들려요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-resolve-disagreement-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "I hadn't realized the walls were that thin.",
+      "translation": "벽이 그렇게 얇은 줄 몰랐어요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-resolve-disagreement-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "I don't want anyone to stop using the kitchen, though.",
+      "translation": "그렇다고 누구도 주방을 사용하지 못하게 하고 싶지는 않아요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-resolve-disagreement-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Would it help if we kept our voices down after ten?",
+      "translation": "10시 이후에는 목소리를 낮추면 도움이 될까요?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-resolve-disagreement-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Yes, and perhaps longer conversations could move to the lounge.",
+      "translation": "네, 그리고 긴 대화는 라운지에서 하면 좋겠어요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-resolve-disagreement-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "That seems reasonable. I'll bring it up with the others.",
+      "translation": "합리적인 것 같아요. 다른 사람들에게도 이야기할게요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-resolve-disagreement-9",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "Thanks for being open to finding a solution together.",
+      "translation": "함께 해결책을 찾으려 해 주셔서 감사해요.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-resolve-disagreement-10",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B2",
+      "text": "No problem. Let's see how it goes this week.",
+      "translation": "괜찮아요. 이번 주에 어떻게 되는지 봐요.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1146,6 +1146,61 @@
           "themes": [
             "hobby"
           ]
+        },
+        {
+          "id": "es-dialogues-word-meaning",
+          "title": "스페인어 표현의 뜻 묻기",
+          "level": "A1",
+          "description": "스페인어 표현의 뜻 묻기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/es-ES/dialogues/word-meaning.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "es-dialogues-confirm-understanding",
+          "title": "날짜와 시간 변경을 정확하게 확인하기",
+          "level": "A2",
+          "description": "날짜와 시간 변경을 정확하게 확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/es-ES/dialogues/confirm-understanding.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "es-dialogues-polite-request",
+          "title": "갑작스러운 부탁에 양해 구하기",
+          "level": "A2",
+          "description": "갑작스러운 부탁에 양해 구하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/es-ES/dialogues/polite-request.json",
+          "count": 6,
+          "themes": [
+            "greetings"
+          ]
+        },
+        {
+          "id": "es-dialogues-clear-misunderstanding",
+          "title": "예약 인원을 잘못 전달한 상황 해결하기",
+          "level": "B1",
+          "description": "예약 인원을 잘못 전달한 상황 해결하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/es-ES/dialogues/clear-misunderstanding.json",
+          "count": 8,
+          "themes": [
+            "restaurant"
+          ]
+        },
+        {
+          "id": "es-dialogues-resolve-disagreement",
+          "title": "여행 일정에서 서로의 의견 조율하기",
+          "level": "B2",
+          "description": "여행 일정에서 서로의 의견 조율하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+          "path": "data/languages/es-ES/dialogues/resolve-disagreement.json",
+          "count": 10,
+          "themes": [
+            "greetings"
+          ]
         }
       ]
     }

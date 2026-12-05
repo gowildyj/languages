@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-confirm-understanding",
+  "title": "날짜와 시간 변경을 정확하게 확인하기",
+  "level": "A2",
+  "description": "날짜와 시간 변경을 정확하게 확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "es-dialogues-confirm-understanding-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿La clase es el martes?",
+      "translation": "수업은 화요일이야?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-confirm-understanding-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Esta semana será el miércoles.",
+      "translation": "이번 주에는 수요일이야.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-confirm-understanding-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿También cambia la hora?",
+      "translation": "시간도 바뀌어?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-confirm-understanding-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No, sigue siendo a las seis.",
+      "translation": "아니, 그대로 6시야.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-confirm-understanding-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Entonces, el miércoles a las seis, ¿verdad?",
+      "translation": "그럼 수요일 6시 맞지?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-confirm-understanding-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Eso es.",
+      "translation": "바로 그거야.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

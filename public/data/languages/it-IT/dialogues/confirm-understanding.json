@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-confirm-understanding",
+  "title": "만날 역과 출구 확인하기",
+  "level": "A2",
+  "description": "만날 역과 출구 확인하기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "it-dialogues-confirm-understanding-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ci vediamo alla stazione centrale?",
+      "translation": "중앙역에서 만나는 거야?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-confirm-understanding-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, all'uscita principale.",
+      "translation": "응, 정문 출구에서.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-confirm-understanding-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Quella vicino alla fermata del tram?",
+      "translation": "트램 정류장 근처 출구?",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-confirm-understanding-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Esatto.",
+      "translation": "맞아.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-confirm-understanding-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Allora ti aspetto lì alle nove.",
+      "translation": "그럼 9시에 거기서 기다릴게.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-confirm-understanding-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Perfetto, a domani!",
+      "translation": "좋아, 내일 봐!",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-clear-misunderstanding",
+  "title": "초대 메시지에서 생긴 오해 풀기",
+  "level": "B1",
+  "description": "초대 메시지에서 생긴 오해 풀기 상황에서 자연스럽게 의사소통하는 표현을 익혀요.",
+  "items": [
+    {
+      "id": "fr-dialogues-clear-misunderstanding-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je crois que j'ai mal compris ton invitation.",
+      "translation": "네 초대를 잘못 이해한 것 같아.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-clear-misunderstanding-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ah bon ? Qu'est-ce qui n'était pas clair ?",
+      "translation": "그래? 뭐가 명확하지 않았어?",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-clear-misunderstanding-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Je pensais que chacun devait apporter un plat.",
+      "translation": "각자 요리를 가져와야 한다고 생각했어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-clear-misunderstanding-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Non, c'était seulement une suggestion.",
+      "translation": "아니, 그냥 제안이었어.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-clear-misunderstanding-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ah, je me demandais ce que je devais préparer.",
+      "translation": "아, 뭘 준비해야 할지 고민했어.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-clear-misunderstanding-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Ne t'inquiète pas, tout est prévu.",
+      "translation": "걱정 마, 다 준비되어 있어.",
+      "speaker": "친구",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-clear-misunderstanding-7",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Merci de m'avoir expliqué. Je suis rassurée.",
+      "translation": "설명해 줘서 고마워. 안심이 돼.",
+      "speaker": "민",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-clear-misunderstanding-8",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Avec plaisir, à samedi !",
+      "translation": "천만에, 토요일에 봐!",
+      "speaker": "친구",
+      "speakerGender": "male"
+    }
+  ]
+}
