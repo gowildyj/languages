@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-delivery-order",
+  "title": "전화로 쌀국수 배달 주문하기",
+  "level": "A2",
+  "description": "쌀국수집에 전화해 메뉴와 주소를 말하고 가격과 걸리는 시간을 들어요.",
+  "items": [
+    {
+      "id": "vi-dialogues-delivery-order-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Alô, quán phở Hà Nội xin nghe ạ.",
+      "translation": "여보세요, 하노이 쌀국수집입니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-delivery-order-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Chào anh, tôi muốn đặt giao tận nơi.",
+      "translation": "안녕하세요, 배달 주문하고 싶어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-delivery-order-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Dạ, chị dùng gì ạ?",
+      "translation": "네, 뭘 드시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-delivery-order-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Cho tôi hai tô phở bò tái và một ly trà đá.",
+      "translation": "살짝 익힌 소고기 쌀국수 두 그릇이랑 아이스티 한 잔 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-delivery-order-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Địa chỉ của chị ở đâu ạ?",
+      "translation": "주소가 어디세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-delivery-order-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Số 25 đường Lê Lợi, quận 1.",
+      "translation": "1군 레러이 거리 25번지요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-delivery-order-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Tổng cộng một trăm hai mươi nghìn, khoảng hai mươi phút là tới ạ.",
+      "translation": "모두 12만 동이고 20분쯤이면 도착해요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

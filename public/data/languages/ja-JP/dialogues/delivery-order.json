@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "ja-dialogues-delivery-order",
+  "title": "전화로 피자 배달 주문하기",
+  "level": "A2",
+  "description": "피자 가게에 전화해 사이즈와 음료를 주문하고 주소를 알려 줘요.",
+  "items": [
+    {
+      "id": "ja-dialogues-delivery-order-1",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "お電話ありがとうございます。ピザハウス駅前店です。",
+      "translation": "전화 감사합니다. 피자하우스 역앞점입니다.",
+      "pronunciation": "odenwa arigatō gozaimasu. piza hausu ekimae ten desu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-delivery-order-2",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "宅配をお願いしたいんですが。",
+      "translation": "배달을 부탁하고 싶은데요.",
+      "pronunciation": "takuhai o onegai shitai n desu ga.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-delivery-order-3",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "はい、ご注文をどうぞ。",
+      "translation": "네, 주문하세요.",
+      "pronunciation": "hai, go-chūmon o dōzo.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-delivery-order-4",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "マルゲリータのMサイズを一枚と、コーラを二本お願いします。",
+      "translation": "마르게리타 M 사이즈 한 판이랑 콜라 두 병 주세요.",
+      "pronunciation": "marugerīta no emu saizu o ichimai to, kōra o nihon onegai shimasu.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "note": "피자는 枚(장), 병은 本으로 세요."
+    },
+    {
+      "id": "ja-dialogues-delivery-order-5",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ご住所をお願いします。",
+      "translation": "주소를 알려 주세요.",
+      "pronunciation": "go-jūsho o onegai shimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ja-dialogues-delivery-order-6",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "桜町3丁目5の2、ハイツ桜の201です。",
+      "translation": "사쿠라초 3초메 5-2, 하이츠 사쿠라 201호예요.",
+      "pronunciation": "sakura-chō san-chōme go no ni, haitsu sakura no ni-maru-ichi desu.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ja-dialogues-delivery-order-7",
+      "locale": "ja-JP",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "合計2,980円です。40分ほどでお届けします。",
+      "translation": "합계 2,980엔입니다. 40분 정도면 도착해요.",
+      "pronunciation": "gōkei nisen kyūhyaku hachijū en desu. yonjuppun hodo de otodoke shimasu.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

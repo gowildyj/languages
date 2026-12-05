@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-delivery-missing",
+  "title": "배달에서 빠진 티라미수 문의하기",
+  "level": "B1",
+  "description": "받은 주문에 디저트가 빠져 있어 가게에 전화하고 환불을 받아요.",
+  "items": [
+    {
+      "id": "it-dialogues-delivery-missing-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Buongiorno, mi è appena arrivato l’ordine, ma manca il tiramisù.",
+      "translation": "안녕하세요, 방금 주문이 왔는데 티라미수가 빠졌어요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-delivery-missing-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Mi scusi tanto. Mi dice il numero dell’ordine?",
+      "translation": "정말 죄송합니다. 주문 번호 알려 주시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-delivery-missing-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "È il 253.",
+      "translation": "253번이에요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-delivery-missing-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sì, ce lo siamo dimenticato. Glielo mandiamo subito o preferisce il rimborso?",
+      "translation": "네, 저희가 빠뜨렸네요. 바로 보내 드릴까요, 환불을 원하세요?",
+      "speaker": "직원",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-delivery-missing-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Preferisco il rimborso, grazie.",
+      "translation": "환불로 해 주세요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-delivery-missing-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Va bene, lo riceverà sulla carta entro qualche giorno.",
+      "translation": "알겠습니다. 며칠 안에 카드로 환불될 거예요.",
+      "speaker": "직원",
+      "speakerGender": "female"
+    }
+  ]
+}

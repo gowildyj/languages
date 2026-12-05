@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-delivery-door",
+  "title": "배달원에게 문 앞에 두라고 하기",
+  "level": "A1",
+  "description": "건물 앞에 도착한 배달원에게 층과 호수를 알려 주고 문 앞에 두라고 해요.",
+  "items": [
+    {
+      "id": "ar-dialogues-delivery-door-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "مرحبًا، أنا مندوب التوصيل. أنا أمام العمارة.",
+      "translation": "안녕하세요, 배달원이에요. 건물 앞에 있어요.",
+      "pronunciation": "marḥaban, anā mandūb at-tawṣīl. anā amāma al-ʿimāra.",
+      "speaker": "배달 기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-delivery-door-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "أهلًا، من فضلك اترك الطلب عند الباب.",
+      "translation": "안녕하세요, 주문한 건 문 앞에 두세요.",
+      "pronunciation": "ahlan, min faḍlika utruk aṭ-ṭalab ʿinda al-bāb.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-delivery-door-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "في أي طابق؟",
+      "translation": "몇 층이에요?",
+      "pronunciation": "fī ayyi ṭābiq?",
+      "speaker": "배달 기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-delivery-door-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "الطابق الثالث، شقة رقم ثمانية.",
+      "translation": "한국식 4층, 8호예요.",
+      "pronunciation": "aṭ-ṭābiq ath-thālith, shaqqa raqm thamāniya.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "note": "지상층을 الطابق الأرضي라고 해서 الطابق الثالث는 한국식 4층이에요."
+    },
+    {
+      "id": "ar-dialogues-delivery-door-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "حسنًا، سأرسل لكِ صورة بعد التسليم.",
+      "translation": "알겠어요, 두고 나서 사진 보내 드릴게요.",
+      "pronunciation": "ḥasanan, sa-ursilu laki ṣūra baʿda at-taslīm.",
+      "speaker": "배달 기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-delivery-door-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "شكرًا جزيلًا!",
+      "translation": "정말 감사합니다!",
+      "pronunciation": "shukran jazīlan!",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

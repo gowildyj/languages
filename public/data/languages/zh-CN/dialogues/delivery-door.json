@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-delivery-door",
+  "title": "배달 기사에게 동·호수 알려 주기",
+  "level": "A1",
+  "description": "단지 입구에 도착한 기사에게 동과 호수를 알려 주고 문 앞에 두라고 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-delivery-door-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "您好，您的外卖到了，我在小区门口。",
+      "translation": "안녕하세요, 배달 음식 도착했어요. 단지 입구에 있어요.",
+      "pronunciation": "nín hǎo, nín de wàimài dào le, wǒ zài xiǎoqū ménkǒu.",
+      "speaker": "배달 기사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, nín de wàimài dào le, wǒ zài xiǎoqū ménkǒu."
+      }
+    },
+    {
+      "id": "zh-dialogues-delivery-door-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "好的，麻烦您送到楼上吧。",
+      "translation": "네, 번거로우시겠지만 위층까지 갖다주세요.",
+      "pronunciation": "hǎo de, máfan nín sòng dào lóu shàng ba.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, máfan nín sòng dào lóu shàng ba."
+      }
+    },
+    {
+      "id": "zh-dialogues-delivery-door-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "几号楼几单元？",
+      "translation": "몇 동 몇 라인이에요?",
+      "pronunciation": "jǐ hào lóu jǐ dānyuán?",
+      "speaker": "배달 기사",
+      "speakerGender": "male",
+      "note": "单元은 한 동 안에서 계단·엘리베이터를 같이 쓰는 라인이에요.",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "jǐ hào lóu jǐ dānyuán?"
+      }
+    },
+    {
+      "id": "zh-dialogues-delivery-door-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "三号楼二单元，五零二。",
+      "translation": "3동 2라인 502호요.",
+      "pronunciation": "sān hào lóu èr dānyuán, wǔ líng èr.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "sān hào lóu èr dānyuán, wǔ líng èr."
+      }
+    },
+    {
+      "id": "zh-dialogues-delivery-door-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "好的，放门口可以吗？",
+      "translation": "네, 문 앞에 둬도 될까요?",
+      "pronunciation": "hǎo de, fàng ménkǒu kěyǐ ma?",
+      "speaker": "배달 기사",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, fàng ménkǒu kěyǐ ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-delivery-door-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "可以，谢谢您！",
+      "translation": "네, 감사합니다!",
+      "pronunciation": "kěyǐ, xièxie nín!",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, xièxie nín!"
+      }
+    }
+  ]
+}

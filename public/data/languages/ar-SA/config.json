@@ -666,6 +666,39 @@
           "themes": [
             "restaurant"
           ]
+        },
+        {
+          "id": "ar-dialogues-delivery-door",
+          "title": "배달원에게 문 앞에 두라고 하기",
+          "level": "A1",
+          "description": "건물 앞에 도착한 배달원에게 층과 호수를 알려 주고 문 앞에 두라고 해요.",
+          "path": "data/languages/ar-SA/dialogues/delivery-door.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "ar-dialogues-delivery-order",
+          "title": "전화로 샤와르마 배달 주문하기",
+          "level": "A2",
+          "description": "식당에 전화해 샤와르마 세트를 주문하고 주소와 가격을 확인해요.",
+          "path": "data/languages/ar-SA/dialogues/delivery-order.json",
+          "count": 7,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "ar-dialogues-delivery-missing",
+          "title": "배달에서 빠진 빵 문의하기",
+          "level": "B1",
+          "description": "받은 주문에 빵이 빠져 있어 식당에 전화하고 환불을 받아요.",
+          "path": "data/languages/ar-SA/dialogues/delivery-missing.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
         }
       ]
     }

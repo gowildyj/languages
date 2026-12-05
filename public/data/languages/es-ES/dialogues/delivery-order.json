@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-delivery-order",
+  "title": "전화로 피자 배달 주문하기",
+  "level": "A2",
+  "description": "피자집에 전화해 메뉴와 주소를 말하고 가격과 걸리는 시간을 들어요.",
+  "items": [
+    {
+      "id": "es-dialogues-delivery-order-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Pizzería Napoli, ¿dígame?",
+      "translation": "나폴리 피자집입니다, 말씀하세요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-delivery-order-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Hola, quería pedir a domicilio.",
+      "translation": "안녕하세요, 배달 주문하려고요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-delivery-order-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Muy bien. ¿Qué va a ser?",
+      "translation": "네, 뭘로 하시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-delivery-order-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Una pizza barbacoa mediana y dos refrescos.",
+      "translation": "바비큐 피자 미디엄 하나랑 탄산음료 두 개요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-delivery-order-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "¿Cuál es la dirección?",
+      "translation": "주소가 어떻게 되세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-delivery-order-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Calle Mayor, 15, segundo izquierda.",
+      "translation": "마요르 거리 15번지, 2층 왼쪽 집이요.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "note": "스페인 주소는 거리, 번지, 층, 방향(izquierda 왼쪽 / derecha 오른쪽) 순서로 말해요."
+    },
+    {
+      "id": "es-dialogues-delivery-order-7",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Son veintidós euros. Tardará unos cuarenta minutos.",
+      "translation": "22유로입니다. 40분쯤 걸려요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

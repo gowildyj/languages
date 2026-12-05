@@ -1302,6 +1302,39 @@
           "themes": [
             "restaurant"
           ]
+        },
+        {
+          "id": "zh-dialogues-delivery-door",
+          "title": "배달 기사에게 동·호수 알려 주기",
+          "level": "A1",
+          "description": "단지 입구에 도착한 기사에게 동과 호수를 알려 주고 문 앞에 두라고 해요.",
+          "path": "data/languages/zh-CN/dialogues/delivery-door.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "zh-dialogues-delivery-order",
+          "title": "전화로 중국 음식 배달 주문하기",
+          "level": "A2",
+          "description": "식당에 전화해 궁바오지딩을 덜 맵게 주문하고 주소와 가격을 확인해요.",
+          "path": "data/languages/zh-CN/dialogues/delivery-order.json",
+          "count": 7,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "zh-dialogues-delivery-missing",
+          "title": "배달에서 빠진 밀크티 문의하기",
+          "level": "B1",
+          "description": "받은 배달에 밀크티가 빠져 있어 가게에 연락하고 환불을 받아요.",
+          "path": "data/languages/zh-CN/dialogues/delivery-missing.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
         }
       ]
     }

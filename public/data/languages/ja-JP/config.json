@@ -693,6 +693,39 @@
           "themes": [
             "restaurant"
           ]
+        },
+        {
+          "id": "ja-dialogues-delivery-door",
+          "title": "문 앞 배달(置き配) 부탁하기",
+          "level": "A1",
+          "description": "맨션 입구에 도착한 배달원에게 문을 열어 주고 문 앞에 두라고 해요.",
+          "path": "data/languages/ja-JP/dialogues/delivery-door.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "ja-dialogues-delivery-order",
+          "title": "전화로 피자 배달 주문하기",
+          "level": "A2",
+          "description": "피자 가게에 전화해 사이즈와 음료를 주문하고 주소를 알려 줘요.",
+          "path": "data/languages/ja-JP/dialogues/delivery-order.json",
+          "count": 7,
+          "themes": [
+            "delivery"
+          ]
+        },
+        {
+          "id": "ja-dialogues-delivery-missing",
+          "title": "배달에서 빠진 메뉴 문의하기",
+          "level": "B1",
+          "description": "도착한 주문에 감자튀김이 빠져 있어 가게에 전화하고 환불을 받아요.",
+          "path": "data/languages/ja-JP/dialogues/delivery-missing.json",
+          "count": 6,
+          "themes": [
+            "delivery"
+          ]
         }
       ]
     }

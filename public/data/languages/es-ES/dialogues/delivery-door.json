@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "es-dialogues-delivery-door",
+  "title": "배달원에게 문 앞에 두라고 하기",
+  "level": "A1",
+  "description": "건물 현관에 도착한 배달원에게 층과 호수를 알려 주고 문을 열어 줘요.",
+  "items": [
+    {
+      "id": "es-dialogues-delivery-door-1",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Hola, soy el repartidor. Estoy en el portal.",
+      "translation": "안녕하세요, 배달원이에요. 건물 현관에 와 있어요.",
+      "speaker": "배달 기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-delivery-door-2",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¡Hola! ¿Me lo puede dejar en la puerta?",
+      "translation": "안녕하세요! 문 앞에 두고 가 주실 수 있나요?",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "es-dialogues-delivery-door-3",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Claro. ¿Qué piso es?",
+      "translation": "그럼요. 몇 층이에요?",
+      "speaker": "배달 기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-delivery-door-4",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Tercero B. Le abro ahora.",
+      "translation": "한국식 4층 B호예요. 지금 현관문 열어 드릴게요.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "note": "스페인은 지상층이 planta baja라서 tercero는 한국식 4층이에요."
+    },
+    {
+      "id": "es-dialogues-delivery-door-5",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Perfecto, ya subo.",
+      "translation": "좋아요, 지금 올라갈게요.",
+      "speaker": "배달 기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "es-dialogues-delivery-door-6",
+      "locale": "es-ES",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "¡Muchas gracias!",
+      "translation": "정말 감사합니다!",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

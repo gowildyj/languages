@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-delivery-order",
+  "title": "전화로 샤와르마 배달 주문하기",
+  "level": "A2",
+  "description": "식당에 전화해 샤와르마 세트를 주문하고 주소와 가격을 확인해요.",
+  "items": [
+    {
+      "id": "ar-dialogues-delivery-order-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "مطعم الشام، تفضلي.",
+      "translation": "알샴 식당입니다, 말씀하세요.",
+      "pronunciation": "maṭʿam ash-shām, tafaḍḍalī.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-delivery-order-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "أريد أن أطلب توصيلًا إلى البيت.",
+      "translation": "집으로 배달 주문하고 싶어요.",
+      "pronunciation": "urīdu an aṭluba tawṣīlan ilā al-bayt.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-delivery-order-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ماذا تطلبين؟",
+      "translation": "무엇을 주문하시겠어요?",
+      "pronunciation": "mādhā taṭlubīn?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-delivery-order-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "وجبة شاورما دجاج وعصير برتقال.",
+      "translation": "치킨 샤와르마 세트 하나랑 오렌지 주스요.",
+      "pronunciation": "wajbat shāwarmā dajāj wa-ʿaṣīr burtuqāl.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-delivery-order-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ما العنوان؟",
+      "translation": "주소가 어떻게 되세요?",
+      "pronunciation": "mā al-ʿunwān?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-delivery-order-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "حي النخيل، شارع الملك فهد، بيت رقم عشرين.",
+      "translation": "나킬 동네 킹파드 거리 20번지예요.",
+      "pronunciation": "ḥayy an-nakhīl, shāriʿ al-malik fahd, bayt raqm ʿishrīn.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-delivery-order-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "المجموع خمسة وأربعون ريالًا، والتوصيل خلال ثلاثين دقيقة.",
+      "translation": "모두 45리얄이고 30분 안에 배달돼요.",
+      "pronunciation": "al-majmūʿ khamsa wa-arbaʿūn riyālan, wa-t-tawṣīl khilāla thalāthīn daqīqa.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

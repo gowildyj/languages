@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-dialogues-delivery-door",
+  "title": "배달원에게 현관 비밀번호 알려 주기",
+  "level": "A1",
+  "description": "건물 아래에 도착한 배달원에게 현관 비밀번호와 층을 알려 줘요.",
+  "items": [
+    {
+      "id": "fr-dialogues-delivery-door-1",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Bonjour, c’est le livreur. Je suis en bas de l’immeuble.",
+      "translation": "안녕하세요, 배달원이에요. 건물 아래에 와 있어요.",
+      "speaker": "배달 기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-delivery-door-2",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Ah, merci ! Vous pouvez monter ? C’est au troisième étage.",
+      "translation": "아, 감사해요! 올라와 주실 수 있나요? 한국식 4층이에요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-delivery-door-3",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Il y a un digicode ?",
+      "translation": "현관 비밀번호가 있나요?",
+      "speaker": "배달 기사",
+      "speakerGender": "male",
+      "note": "프랑스 아파트는 현관에 비밀번호(digicode)를 누르는 곳이 많아요."
+    },
+    {
+      "id": "fr-dialogues-delivery-door-4",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Oui, c’est 45B2.",
+      "translation": "네, 45B2예요.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "fr-dialogues-delivery-door-5",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "D’accord, j’arrive dans deux minutes.",
+      "translation": "알겠어요, 2분 안에 갈게요.",
+      "speaker": "배달 기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "fr-dialogues-delivery-door-6",
+      "locale": "fr-FR",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Merci beaucoup !",
+      "translation": "정말 감사합니다!",
+      "speaker": "손님",
+      "speakerGender": "female"
+    }
+  ]
+}

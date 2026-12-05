@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-dialogues-delivery-order",
+  "title": "전화로 피자 배달 주문하기",
+  "level": "A2",
+  "description": "피자집에 전화해 메뉴와 주소를 말하고 배달원에게 카드로 낸다고 해요.",
+  "items": [
+    {
+      "id": "ru-dialogues-delivery-order-1",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Пиццерия «Итальяно», слушаю вас.",
+      "translation": "‘이탈리아노’ 피자집입니다, 말씀하세요.",
+      "pronunciation": "pitstseríya «ital'yána», slúshayu vas.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-delivery-order-2",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Здравствуйте, я хочу заказать доставку.",
+      "translation": "안녕하세요, 배달 주문하고 싶어요.",
+      "pronunciation": "zdrástvuytye, ya khachú zakazát' dastávku.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-delivery-order-3",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Что будете заказывать?",
+      "translation": "무엇을 주문하시겠어요?",
+      "pronunciation": "shto búditye zakázyvat'?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-delivery-order-4",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Одну пиццу «Маргарита» и морс.",
+      "translation": "마르게리타 피자 하나랑 모르스 하나요.",
+      "pronunciation": "adnú píttsu «margaríta» i mors.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "note": "морс는 베리로 만든 러시아 전통 음료예요."
+    },
+    {
+      "id": "ru-dialogues-delivery-order-5",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ваш адрес?",
+      "translation": "주소가 어떻게 되세요?",
+      "pronunciation": "vash ádris?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ru-dialogues-delivery-order-6",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Улица Ленина, дом семь, квартира двенадцать. Оплачу картой курьеру.",
+      "translation": "레닌 거리 7동 12호예요. 배달원에게 카드로 낼게요.",
+      "pronunciation": "úlitsa lyénina, dom syem', kvartíra dvinátsat'. aplachú kártay kur'yéru.",
+      "speaker": "손님",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ru-dialogues-delivery-order-7",
+      "locale": "ru-RU",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Хорошо, доставка около часа.",
+      "translation": "알겠습니다, 배달은 한 시간쯤 걸려요.",
+      "pronunciation": "kharashó, dastávka ókala chasá.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    }
+  ]
+}

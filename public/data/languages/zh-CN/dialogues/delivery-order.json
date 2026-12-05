@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-delivery-order",
+  "title": "전화로 중국 음식 배달 주문하기",
+  "level": "A2",
+  "description": "식당에 전화해 궁바오지딩을 덜 맵게 주문하고 주소와 가격을 확인해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-delivery-order-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "喂，您好，这里是川味小馆。",
+      "translation": "여보세요, 촨웨이 식당입니다.",
+      "pronunciation": "wéi, nín hǎo, zhèlǐ shì chuānwèi xiǎoguǎn.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wéi, nín hǎo, zhèlǐ shì chuānwèi xiǎoguǎn."
+      }
+    },
+    {
+      "id": "zh-dialogues-delivery-order-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，我想点外卖。",
+      "translation": "안녕하세요, 배달 주문하고 싶어요.",
+      "pronunciation": "nín hǎo, wǒ xiǎng diǎn wàimài.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, wǒ xiǎng diǎn wàimài."
+      }
+    },
+    {
+      "id": "zh-dialogues-delivery-order-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您要点什么？",
+      "translation": "무엇을 주문하시겠어요?",
+      "pronunciation": "nín yào diǎn shénme?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín yào diǎn shénme?"
+      }
+    },
+    {
+      "id": "zh-dialogues-delivery-order-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "一份宫保鸡丁，一碗米饭，少放辣。",
+      "translation": "궁바오지딩 하나, 밥 한 공기요. 덜 맵게 해 주세요.",
+      "pronunciation": "yí fèn gōngbǎo jīdīng, yì wǎn mǐfàn, shǎo fàng là.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yí fèn gōngbǎo jīdīng, yì wǎn mǐfàn, shǎo fàng là."
+      }
+    },
+    {
+      "id": "zh-dialogues-delivery-order-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好的，您的地址是？",
+      "translation": "네, 주소가 어떻게 되세요?",
+      "pronunciation": "hǎo de, nín de dìzhǐ shì?",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, nín de dìzhǐ shì?"
+      }
+    },
+    {
+      "id": "zh-dialogues-delivery-order-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "和平路十八号，三楼。",
+      "translation": "허핑로 18번지 3층이요.",
+      "pronunciation": "hépíng lù shíbā hào, sān lóu.",
+      "speaker": "손님",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hépíng lù shíbā hào, sān lóu."
+      }
+    },
+    {
+      "id": "zh-dialogues-delivery-order-7",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "一共四十二块，大概半个小时到。",
+      "translation": "모두 42위안이고, 30분 정도면 도착해요.",
+      "pronunciation": "yígòng sìshí’èr kuài, dàgài bàn ge xiǎoshí dào.",
+      "speaker": "직원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "yígòng sìshí’èr kuài, dàgài bàn ge xiǎoshí dào."
+      }
+    }
+  ]
+}
