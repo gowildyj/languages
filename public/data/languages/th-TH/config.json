@@ -715,6 +715,61 @@
           "themes": [
             "delivery"
           ]
+        },
+        {
+          "id": "th-dialogues-rail-ticket",
+          "title": "치앙마이행 야간열차 침대 예약하기",
+          "level": "A2",
+          "description": "치앙마이행 야간열차 침대 예약하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/th-TH/dialogues/rail-ticket.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "th-dialogues-bus-stop",
+          "title": "버스에서 하차할 정류장 묻기",
+          "level": "A1",
+          "description": "버스에서 하차할 정류장 묻기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/th-TH/dialogues/bus-stop.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "th-dialogues-transit-card",
+          "title": "BTS 교통카드 잔액 충전하기",
+          "level": "A2",
+          "description": "BTS 교통카드 잔액 충전하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/th-TH/dialogues/transit-card.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "th-dialogues-car-rental",
+          "title": "렌터카 인수와 보증금 확인하기",
+          "level": "B1",
+          "description": "렌터카 인수와 보증금 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/th-TH/dialogues/car-rental.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "th-dialogues-airport-transfer",
+          "title": "호텔에서 공항행 밴 예약하기",
+          "level": "B1",
+          "description": "호텔에서 공항행 밴 예약하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/th-TH/dialogues/airport-transfer.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
         }
       ]
     }

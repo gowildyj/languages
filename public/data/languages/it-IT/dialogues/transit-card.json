@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-transit-card",
+  "title": "시내 교통 일일권 이용 범위 문의하기",
+  "level": "A2",
+  "description": "시내 교통 일일권 이용 범위 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-transit-card-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buongiorno, cosa desidera?",
+      "translation": "안녕하세요, 무엇이 필요하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-transit-card-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vorrei un biglietto giornaliero per i mezzi pubblici.",
+      "translation": "대중교통 일일권을 원해요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-transit-card-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Ha già una tessera ricaricabile?",
+      "translation": "충전식 카드가 이미 있으세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-transit-card-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "No. Posso usare lo stesso biglietto per autobus e metro?",
+      "translation": "아니요. 같은 표를 버스와 지하철에 사용할 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-transit-card-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Vediamo le zone e i mezzi inclusi nel biglietto.",
+      "translation": "표에 포함된 구역과 교통수단을 확인해 봐요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-transit-card-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Sì, grazie. Vorrei restare in centro.",
+      "translation": "네, 감사합니다. 시내 중심부에서만 이용하려고요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

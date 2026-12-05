@@ -1333,6 +1333,61 @@
           "themes": [
             "delivery"
           ]
+        },
+        {
+          "id": "zh-dialogues-rail-ticket",
+          "title": "고속철도 표와 좌석 선택하기",
+          "level": "A2",
+          "description": "고속철도 표와 좌석 선택하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/rail-ticket.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "zh-dialogues-bus-stop",
+          "title": "버스에서 시장에 가는지 묻기",
+          "level": "A1",
+          "description": "버스에서 시장에 가는지 묻기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/bus-stop.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "zh-dialogues-transit-card",
+          "title": "지하철 승차 QR 코드 사용 문의하기",
+          "level": "A2",
+          "description": "지하철 승차 QR 코드 사용 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/transit-card.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "zh-dialogues-car-rental",
+          "title": "렌터카 이용 자격과 운전면허 확인하기",
+          "level": "B1",
+          "description": "렌터카 이용 자격과 운전면허 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/car-rental.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "zh-dialogues-airport-transfer",
+          "title": "공항행 차량 예약과 짐 공간 확인하기",
+          "level": "B1",
+          "description": "공항행 차량 예약과 짐 공간 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/zh-CN/dialogues/airport-transfer.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
         }
       ]
     }

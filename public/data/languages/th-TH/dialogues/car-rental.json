@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-car-rental",
+  "title": "렌터카 인수와 보증금 확인하기",
+  "level": "B1",
+  "description": "렌터카 인수와 보증금 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-car-rental-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "จองรถไว้แล้วหรือยังครับ",
+      "translation": "차량을 예약하셨나요?",
+      "pronunciation": "jɔɔng rót wái lɛ́ɛo rʉ̌ʉ yang khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-car-rental-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "จองแล้วค่ะ อยากทราบว่าต้องใช้เอกสารอะไรบ้าง",
+      "translation": "예약했어요. 어떤 서류가 필요한지 알고 싶어요.",
+      "pronunciation": "jɔɔng lɛ́ɛo khâ, yàak sâap wâa dtɔ̂ng chái èek-gà-sǎan a-rai bâang",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-car-rental-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอตรวจสอบใบขับขี่และเงื่อนไขการเช่าก่อนนะครับ",
+      "translation": "운전면허증과 대여 조건을 먼저 확인할게요.",
+      "pronunciation": "khɔ̌ɔ dtrùat-sɔ̀ɔp bai-khàp-khìi lɛ́ ngʉ̂an-khǎi gaan-châo kɔ̀ɔn ná khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-car-rental-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ต้องวางเงินมัดจำเท่าไหร่คะ",
+      "translation": "보증금을 얼마 내야 하나요?",
+      "pronunciation": "dtɔ̂ng waang ngoen mát-jam thâo-rài khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-car-rental-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ยอดเงินมัดจำระบุไว้ในสัญญาครับ",
+      "translation": "보증금은 계약서에 표시되어 있어요.",
+      "pronunciation": "yɔ̂ɔt ngoen mát-jam rá-bù wái nai sǎn-yaa khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-car-rental-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "แล้วจะได้รับเงินคืนเมื่อไหร่หลังคืนรถคะ",
+      "translation": "차량 반납 후 언제 돌려받나요?",
+      "pronunciation": "lɛ́ɛo jà dâi ráp ngoen khʉʉn mʉ̂a-rài lǎng khʉʉn rót khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-car-rental-7",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ผมจะอธิบายเงื่อนไขและระยะเวลาคืนเงินให้ครับ",
+      "translation": "반환 조건과 소요 시간을 설명해 드릴게요.",
+      "pronunciation": "phǒm jà à-thí-baai ngʉ̂an-khǎi lɛ́ rá-yá-wee-laa khʉʉn ngoen hâi khráp",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-car-rental-8",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ขอบคุณค่ะ ขออ่านสัญญาก่อนนะคะ",
+      "translation": "감사합니다. 계약서를 먼저 읽어 볼게요.",
+      "pronunciation": "khɔ̀ɔp-khun khâ, khɔ̌ɔ àan sǎn-yaa kɔ̀ɔn ná khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "ar-dialogues-airport-transfer",
+  "title": "공항으로 가는 대형 차량 예약 문의하기",
+  "level": "B1",
+  "description": "공항으로 가는 대형 차량 예약 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요. 현대 표준 아랍어(MSA)로 작성했어요.",
+  "items": [
+    {
+      "id": "ar-dialogues-airport-transfer-1",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل تريدين حجز سيارة إلى المطار؟",
+      "translation": "공항행 차량을 예약하시겠어요?",
+      "pronunciation": "hal turīdīna ḥajz sayyāra ilā al-maṭār?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-airport-transfer-2",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "نعم، نحن أربعة أشخاص ومعنا حقائب كبيرة.",
+      "translation": "네, 네 명이고 큰 가방도 있어요.",
+      "pronunciation": "naʿam, naḥnu arbaʿat ashkhāṣ wa-maʿanā ḥaqāʾib kabīra.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-airport-transfer-3",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "سنبحث عن سيارة تتسع لكم وللأمتعة.",
+      "translation": "일행과 짐이 모두 들어가는 차량을 알아볼게요.",
+      "pronunciation": "sanabḥathu ʿan sayyāra tattasiʿu lakum walil-amtiʿa.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-airport-transfer-4",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "هل يمكن أن أعرف السعر الإجمالي قبل الحجز؟",
+      "translation": "예약 전에 총금액을 알 수 있을까요?",
+      "pronunciation": "hal yumkin an aʿrif as-siʿr al-ijmālī qabla al-ḥajz?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-airport-transfer-5",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "بالطبع. إلى أي مطار ستذهبون؟",
+      "translation": "물론이죠. 어느 공항으로 가시나요?",
+      "pronunciation": "biṭ-ṭabʿ. ilā ayyi maṭār satadhhabūn?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-airport-transfer-6",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "إلى مطار الملك خالد الدولي، غدًا صباحًا.",
+      "translation": "내일 아침 킹칼리드 국제공항으로요.",
+      "pronunciation": "ilā maṭār al-malik Khālid ad-duwalī, ghadan ṣabāḥan.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "ar-dialogues-airport-transfer-7",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "سأؤكد السعر ووقت الانطلاق ومكان الالتقاء.",
+      "translation": "가격과 출발 시간, 만나는 장소를 확인할게요.",
+      "pronunciation": "sa-uʾakkid as-siʿr wa-waqt al-inṭilāq wa-makān al-iltiqāʾ.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "ar-dialogues-airport-transfer-8",
+      "locale": "ar-SA",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "ممتاز، شكرًا جزيلًا.",
+      "translation": "좋아요, 정말 감사합니다.",
+      "pronunciation": "mumtāz, shukran jazīlan.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

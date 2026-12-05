@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "it-dialogues-rail-ticket",
+  "title": "고속열차 로마행 표 구입하기",
+  "level": "A2",
+  "description": "고속열차 로마행 표 구입하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "it-dialogues-rail-ticket-1",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Buongiorno, dove vuole andare?",
+      "translation": "안녕하세요, 어디로 가시겠어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-rail-ticket-2",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "A Roma, con un treno ad alta velocità.",
+      "translation": "로마요, 고속열차로요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-rail-ticket-3",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Solo andata o andata e ritorno?",
+      "translation": "편도인가요, 왕복인가요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-rail-ticket-4",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Solo andata. Preferirei partire dopo le dieci.",
+      "translation": "편도요. 10시 이후 출발이 좋아요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "it-dialogues-rail-ticket-5",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "C'è un treno alle dieci e quaranta.",
+      "translation": "10시 40분에 열차가 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "it-dialogues-rail-ticket-6",
+      "locale": "it-IT",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "Va bene, un posto vicino al finestrino, per favore.",
+      "translation": "좋아요, 창가 자리 하나 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

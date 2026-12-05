@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "th-dialogues-transit-card",
+  "title": "BTS 교통카드 잔액 충전하기",
+  "level": "A2",
+  "description": "BTS 교통카드 잔액 충전하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "th-dialogues-transit-card-1",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ให้ช่วยอะไรไหมครับ",
+      "translation": "무엇을 도와드릴까요?",
+      "pronunciation": "hâi chûai a-rai mǎi khráp",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-transit-card-2",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "อยากเติมเงินบัตรรถไฟฟ้าค่ะ",
+      "translation": "전철 교통카드를 충전하고 싶어요.",
+      "pronunciation": "yàak dtəəm ngoen bàt rót-fai-fáa khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-transit-card-3",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ต้องการเติมเท่าไหร่ครับ",
+      "translation": "얼마를 충전하고 싶으세요?",
+      "pronunciation": "dtɔ̂ng-gaan dtəəm thâo-rài khráp",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-transit-card-4",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "หนึ่งร้อยบาทค่ะ ใช้บัตรเครดิตจ่ายได้ไหมคะ",
+      "translation": "100바트요. 신용카드로 결제할 수 있나요?",
+      "pronunciation": "nʉ̀ng rɔ́ɔi bàat khâ, chái bàt khree-dìt jàai dâi mǎi khá",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "th-dialogues-transit-card-5",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ขอเช็กวิธีชำระเงินที่รองรับก่อนนะครับ",
+      "translation": "지원되는 결제 방법부터 확인해 볼게요.",
+      "pronunciation": "khɔ̌ɔ chék wí-thii cham-rá ngoen thîi rɔɔng-ráp kɔ̀ɔn ná khráp",
+      "speaker": "역무원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "th-dialogues-transit-card-6",
+      "locale": "th-TH",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "ได้ค่ะ ขอบคุณค่ะ",
+      "translation": "네, 감사합니다.",
+      "pronunciation": "dâi khâ, khɔ̀ɔp-khun khâ",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

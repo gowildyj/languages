@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "vi-dialogues-car-rental",
+  "title": "기사 포함 차량과 대여 비용 문의하기",
+  "level": "B1",
+  "description": "기사 포함 차량과 대여 비용 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "vi-dialogues-car-rental-1",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị muốn thuê xe tự lái hay xe có tài xế?",
+      "translation": "직접 운전하는 차와 기사 포함 차량 중 어느 것을 원하세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-car-rental-2",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi muốn thuê xe có tài xế cho cả ngày.",
+      "translation": "하루 동안 기사 포함 차량을 빌리고 싶어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-car-rental-3",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Chị dự định đi những đâu ạ?",
+      "translation": "어디에 갈 예정이세요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-car-rental-4",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Từ Đà Nẵng đến Hội An rồi quay lại khách sạn.",
+      "translation": "다낭에서 호이안에 갔다가 호텔로 돌아올 거예요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-car-rental-5",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Bên tôi sẽ báo giá theo lịch trình và thời gian sử dụng xe.",
+      "translation": "일정과 차량 이용 시간에 따라 견적을 알려 드릴게요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-car-rental-6",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Giá đó đã gồm phí cầu đường và phí đỗ xe chưa?",
+      "translation": "그 가격에 통행료와 주차료가 포함되어 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "vi-dialogues-car-rental-7",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Tôi sẽ ghi rõ các khoản đã bao gồm và chưa bao gồm trong báo giá.",
+      "translation": "견적서에 포함 및 불포함 항목을 명시하겠습니다.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "vi-dialogues-car-rental-8",
+      "locale": "vi-VN",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Vâng, anh gửi báo giá cho tôi trước nhé.",
+      "translation": "네, 먼저 견적서를 보내 주세요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

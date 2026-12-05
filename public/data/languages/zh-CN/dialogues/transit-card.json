@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "zh-dialogues-transit-card",
+  "title": "지하철 승차 QR 코드 사용 문의하기",
+  "level": "A2",
+  "description": "지하철 승차 QR 코드 사용 문의하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "zh-dialogues-transit-card-1",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您好，需要帮忙吗？",
+      "translation": "안녕하세요, 도움이 필요하세요?",
+      "pronunciation": "nín hǎo, xūyào bāngmáng ma?",
+      "speaker": "역무원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín hǎo, xūyào bāngmáng ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-transit-card-2",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "我想用手机坐地铁，在哪儿开通乘车码？",
+      "translation": "휴대폰으로 지하철을 타고 싶은데 승차 QR 코드는 어디서 개통하나요?",
+      "pronunciation": "wǒ xiǎng yòng shǒujī zuò dìtiě, zài nǎr kāitōng chéngchēmǎ?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "wǒ xiǎng yòng shǒujī zuò dìtiě, zài nǎr kāitōng chéngchēmǎ?"
+      }
+    },
+    {
+      "id": "zh-dialogues-transit-card-3",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "您先看看支付宝里的出行服务。",
+      "translation": "먼저 알리페이의 교통 서비스를 확인하세요.",
+      "pronunciation": "nín xiān kànkan Zhīfùbǎo lǐ de chūxíng fúwù.",
+      "speaker": "역무원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "nín xiān kànkan Zhīfùbǎo lǐ de chūxíng fúwù."
+      }
+    },
+    {
+      "id": "zh-dialogues-transit-card-4",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "如果开通不了，可以买单程票吗？",
+      "translation": "개통할 수 없다면 편도표를 살 수 있나요?",
+      "pronunciation": "rúguǒ kāitōng bu liǎo, kěyǐ mǎi dānchéngpiào ma?",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "rúguǒ kāitōng bu liǎo, kěyǐ mǎi dānchéngpiào ma?"
+      }
+    },
+    {
+      "id": "zh-dialogues-transit-card-5",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "可以，到那边的售票机买就行。",
+      "translation": "네, 저쪽 발권기에서 구매하시면 돼요.",
+      "pronunciation": "kěyǐ, dào nàbian de shòupiàojī mǎi jiù xíng.",
+      "speaker": "역무원",
+      "speakerGender": "male",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "kěyǐ, dào nàbian de shòupiàojī mǎi jiù xíng."
+      }
+    },
+    {
+      "id": "zh-dialogues-transit-card-6",
+      "locale": "zh-CN",
+      "type": "dialogues",
+      "level": "A2",
+      "text": "好的，谢谢您。",
+      "translation": "네, 감사합니다.",
+      "pronunciation": "hǎo de, xièxie nín.",
+      "speaker": "여행객",
+      "speakerGender": "female",
+      "details": {
+        "locale": "zh-CN",
+        "pinyin": "hǎo de, xièxie nín."
+      }
+    }
+  ]
+}

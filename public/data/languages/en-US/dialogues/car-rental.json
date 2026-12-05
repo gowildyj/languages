@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-car-rental",
+  "title": "렌터카 보험과 반납 조건 확인하기",
+  "level": "B1",
+  "description": "렌터카 보험과 반납 조건 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "en-dialogues-car-rental-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Do you have a reservation?",
+      "translation": "예약하셨어요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-car-rental-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Yes, for a compact car with an automatic transmission.",
+      "translation": "네, 자동변속기 소형차로 예약했어요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-car-rental-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "May I see your driver's license and rental confirmation?",
+      "translation": "운전면허증과 예약 확인서를 볼 수 있을까요?",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-car-rental-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Sure. Could you explain what's included in the insurance?",
+      "translation": "네. 보험에 무엇이 포함되는지 설명해 주시겠어요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-car-rental-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Let's go over the coverage and deductible together.",
+      "translation": "보장 범위와 자기부담금을 함께 확인해 봐요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-car-rental-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Thanks. Do I need to return the car with a full tank?",
+      "translation": "감사합니다. 연료를 가득 채워서 반납해야 하나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-car-rental-7",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "That's the fuel policy for your booking. It's written here.",
+      "translation": "이 예약의 연료 정책은 그렇습니다. 여기 적혀 있어요.",
+      "speaker": "직원",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-car-rental-8",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "B1",
+      "text": "Okay. I'll read through the agreement before signing.",
+      "translation": "알겠습니다. 서명하기 전에 계약서를 읽어 볼게요.",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

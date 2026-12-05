@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "en-dialogues-bus-stop",
+  "title": "버스에서 내릴 정류장 확인하기",
+  "level": "A1",
+  "description": "버스에서 내릴 정류장 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+  "items": [
+    {
+      "id": "en-dialogues-bus-stop-1",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Hi, where are you going?",
+      "translation": "안녕하세요, 어디로 가세요?",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-bus-stop-2",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Does this bus go to the library?",
+      "translation": "이 버스는 도서관에 가나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-bus-stop-3",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Yes, it does.",
+      "translation": "네, 가요.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-bus-stop-4",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Could you let me know when we get there?",
+      "translation": "도착하면 알려 주실 수 있나요?",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    },
+    {
+      "id": "en-dialogues-bus-stop-5",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Sure. It's four stops from here.",
+      "translation": "네, 여기서 네 정거장이에요.",
+      "speaker": "기사",
+      "speakerGender": "male"
+    },
+    {
+      "id": "en-dialogues-bus-stop-6",
+      "locale": "en-US",
+      "type": "dialogues",
+      "level": "A1",
+      "text": "Thank you!",
+      "translation": "감사합니다!",
+      "speaker": "여행객",
+      "speakerGender": "female"
+    }
+  ]
+}

@@ -706,6 +706,61 @@
           "themes": [
             "delivery"
           ]
+        },
+        {
+          "id": "en-dialogues-rail-ticket",
+          "title": "도시간 기차 편도 승차권 구매하기",
+          "level": "A2",
+          "description": "도시간 기차 편도 승차권 구매하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/en-US/dialogues/rail-ticket.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "en-dialogues-bus-stop",
+          "title": "버스에서 내릴 정류장 확인하기",
+          "level": "A1",
+          "description": "버스에서 내릴 정류장 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/en-US/dialogues/bus-stop.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "en-dialogues-transit-card",
+          "title": "교통카드 잔액 충전하기",
+          "level": "A2",
+          "description": "교통카드 잔액 충전하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/en-US/dialogues/transit-card.json",
+          "count": 6,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "en-dialogues-car-rental",
+          "title": "렌터카 보험과 반납 조건 확인하기",
+          "level": "B1",
+          "description": "렌터카 보험과 반납 조건 확인하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/en-US/dialogues/car-rental.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
+        },
+        {
+          "id": "en-dialogues-airport-transfer",
+          "title": "호텔 공항 셔틀 예약하기",
+          "level": "B1",
+          "description": "호텔 공항 셔틀 예약하기 상황에서 필요한 표현을 익혀요. 요금·시간·이용 조건은 학습용 예시이며 실제 조건은 해당 기관에 확인해야 해요.",
+          "path": "data/languages/en-US/dialogues/airport-transfer.json",
+          "count": 8,
+          "themes": [
+            "transport"
+          ]
         }
       ]
     }
